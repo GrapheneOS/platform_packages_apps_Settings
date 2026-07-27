@@ -60,8 +60,8 @@ open class AuracastMicService : Service() {
     @VisibleForTesting internal lateinit var loopbackManager: AudioLoopbackManager
     @VisibleForTesting internal lateinit var broadcastController: LeAudioBroadcastController
 
-    private var isBroadcasting = false
-    private var isLoopbackStarted = false
+    @VisibleForTesting internal var isBroadcasting = false
+    @VisibleForTesting internal var isLoopbackStarted = false
 
     @get:VisibleForTesting
     internal val audioDeviceCallback =
@@ -152,6 +152,45 @@ open class AuracastMicService : Service() {
         }
     }
 
+    @get:VisibleForTesting
+    internal val broadcastStateCallback =
+        object : LeAudioBroadcastController.StateCallback {
+            override fun onBroadcastStarted(broadcastId: Int) {
+                Log.i(TAG, "BroadcastStarted ID: $broadcastId")
+                isBroadcasting = true
+                checkAndStartLoopback()
+            }
+
+            override fun onBroadcastStopped() {
+                Log.i(TAG, "BroadcastStopped")
+                isBroadcasting = false
+                loopbackManager.stop()
+                stopForeground(STOP_FOREGROUND_REMOVE)
+                stopSelf()
+            }
+
+            override fun onBroadcastFailed(reason: Int) {
+                Log.e(TAG, "BroadcastFailed reason: $reason")
+                isBroadcasting = false
+                stopForeground(STOP_FOREGROUND_REMOVE)
+                stopSelf()
+            }
+
+            override fun onPlaybackStarted(reason: Int, broadcastId: Int) {
+                Log.d(TAG, "onPlaybackStarted: reason=$reason, id=$broadcastId")
+                loopbackManager.onPlaybackStarted()
+                updatePlaybackState()
+                updateUmoNotification(lastBroadcastName, lastMicDeviceName)
+            }
+
+            override fun onPlaybackStopped(reason: Int, broadcastId: Int) {
+                Log.d(TAG, "onPlaybackStopped: reason=$reason, id=$broadcastId")
+                loopbackManager.onPlaybackStopped()
+                updatePlaybackState()
+                updateUmoNotification(lastBroadcastName, lastMicDeviceName)
+            }
+        }
+
     override fun onCreate() {
         super.onCreate()
         Log.i(TAG, "onCreate")
@@ -196,36 +235,7 @@ open class AuracastMicService : Service() {
         broadcastController =
             LeAudioBroadcastController(
                 this,
-                object : LeAudioBroadcastController.StateCallback {
-                    override fun onBroadcastStarted(broadcastId: Int) {
-                        Log.i(TAG, "BroadcastStarted ID: $broadcastId")
-                        isBroadcasting = true
-                        checkAndStartLoopback()
-                    }
-
-                    override fun onBroadcastStopped() {
-                        Log.i(TAG, "BroadcastStopped")
-                        isBroadcasting = false
-                        loopbackManager.stop()
-                        stopForeground(STOP_FOREGROUND_REMOVE)
-                        stopSelf()
-                    }
-
-                    override fun onBroadcastFailed(reason: Int) {
-                        Log.e(TAG, "BroadcastFailed reason: $reason")
-                        isBroadcasting = false
-                        stopForeground(STOP_FOREGROUND_REMOVE)
-                        stopSelf()
-                    }
-
-                    override fun onPlaybackStarted(reason: Int, broadcastId: Int) {
-                        Log.d(TAG, "onPlaybackStarted: reason=$reason, id=$broadcastId")
-                    }
-
-                    override fun onPlaybackStopped(reason: Int, broadcastId: Int) {
-                        Log.d(TAG, "onPlaybackStopped: reason=$reason, id=$broadcastId")
-                    }
-                },
+                broadcastStateCallback,
             )
         broadcastController.init()
     }
@@ -261,10 +271,7 @@ open class AuracastMicService : Service() {
                     }
 
                 if (forceStop || hasError) {
-                    Log.i(
-                        TAG,
-                        "Tear-down execution complete, stopping foreground and self",
-                    )
+                    Log.i(TAG, "Tear-down execution complete, stopping foreground and self")
                     stopForeground(STOP_FOREGROUND_REMOVE)
                     stopSelf()
                 }
@@ -480,8 +487,9 @@ open class AuracastMicService : Service() {
     private fun updatePlaybackState() {
         val session = mediaSession ?: return
         val isMuted = loopbackManager.isMuted
+        val isPlaybackStarted = loopbackManager.isPlaybackStarted
         val state =
-            if (isMuted) {
+            if (isMuted || !isPlaybackStarted) {
                 PlaybackState.STATE_PAUSED
             } else {
                 PlaybackState.STATE_PLAYING

@@ -58,6 +58,7 @@ class AuracastMicServiceTest {
     @get:Rule val mSetFlagsRule = SetFlagsRule()
 
     private lateinit var service: AuracastMicService
+    private lateinit var actualService: AuracastMicService
     private lateinit var contextSpy: Context
     private lateinit var loopbackManager: AudioLoopbackManager
     private lateinit var broadcastController: LeAudioBroadcastController
@@ -68,15 +69,14 @@ class AuracastMicServiceTest {
         contextSpy = spy(app)
 
         // Use Robolectric to build the service and inject base context, avoiding reflection
-        val actualService = Robolectric.buildService(AuracastMicService::class.java).create().get()
-        service = spy(actualService)
+        actualService = Robolectric.buildService(AuracastMicService::class.java).create().get()
 
-        // loopbackManager = mock<AudioLoopbackManager>()
         loopbackManager = spy(AudioLoopbackManager(contextSpy))
         broadcastController = mock<LeAudioBroadcastController>()
 
-        service.loopbackManager = loopbackManager
-        service.broadcastController = broadcastController
+        actualService.loopbackManager = loopbackManager
+        actualService.broadcastController = broadcastController
+        service = spy(actualService)
 
         doReturn(app.packageName).whenever(service).packageName
         doReturn(app.resources).whenever(service).resources
@@ -257,6 +257,51 @@ class AuracastMicServiceTest {
         verify(loopbackManager, timeout(TEST_TIMEOUT_MS)).stop()
         verify(service, timeout(TEST_TIMEOUT_MS)).stopForeground(Service.STOP_FOREGROUND_REMOVE)
         verify(service, timeout(TEST_TIMEOUT_MS)).stopSelf()
+    }
+
+    @Test
+    fun broadcastStateCallback_onPlaybackStartedAndStopped_updatesLoopbackAndPlaybackState() {
+        actualService.broadcastStateCallback.onPlaybackStarted(0, 1)
+        verify(loopbackManager).onPlaybackStarted()
+        assertThat(loopbackManager.isPlaybackStarted).isTrue()
+
+        actualService.broadcastStateCallback.onPlaybackStopped(0, 1)
+        verify(loopbackManager).onPlaybackStopped()
+        assertThat(loopbackManager.isPlaybackStarted).isFalse()
+    }
+
+    @Test
+    fun broadcastStateCallback_onBroadcastStarted_startsLoopback() {
+        actualService.broadcastStateCallback.onBroadcastStarted(101)
+
+        assertThat(actualService.isBroadcasting).isTrue()
+        assertThat(actualService.isLoopbackStarted).isTrue()
+        assertThat(actualService.loopbackManager.isRunning).isTrue()
+    }
+
+    @Test
+    fun broadcastStateCallback_onBroadcastStopped_tearsDownLoopbackAndService() {
+        actualService.broadcastStateCallback.onBroadcastStarted(101)
+
+        actualService.broadcastStateCallback.onBroadcastStopped()
+
+        assertThat(actualService.isBroadcasting).isFalse()
+        verify(loopbackManager).stop()
+        val shadowService = shadowOf(actualService as Service)
+        assertThat(shadowService.isStoppedBySelf).isTrue()
+        assertThat(shadowService.isForegroundStopped).isTrue()
+    }
+
+    @Test
+    fun broadcastStateCallback_onBroadcastFailed_tearsDownService() {
+        actualService.broadcastStateCallback.onBroadcastStarted(101)
+
+        actualService.broadcastStateCallback.onBroadcastFailed(1)
+
+        assertThat(actualService.isBroadcasting).isFalse()
+        val shadowService = shadowOf(actualService as Service)
+        assertThat(shadowService.isStoppedBySelf).isTrue()
+        assertThat(shadowService.isForegroundStopped).isTrue()
     }
 
     companion object {
