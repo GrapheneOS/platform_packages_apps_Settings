@@ -21,6 +21,7 @@ import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
 import android.os.CancellationSignal;
+import android.telephony.PhoneNumberUtils;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.text.TextUtils;
@@ -42,6 +43,8 @@ import androidx.credentials.CredentialManagerCallback;
 import androidx.credentials.exceptions.CreateCredentialException;
 import androidx.credentials.exceptions.CreateCredentialNoCreateOptionException;
 
+import java.util.Locale;
+
 import com.android.settings.R;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 
@@ -56,12 +59,6 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
     private static final String ARG_MESSAGE = "message";
     private static final String ARG_PIN = "pin";
     private static final String ARG_SUBSCRIPTION_ID = "subscription_id";
-
-    /**
-     * The number of characters to extract from the end of the phone number
-     * to append to the generated username.
-     */
-    private static final int PHONE_NUMBER_SUFFIX_LENGTH = 4;
 
     /**
      * The number of characters to extract from the end of the SIM's ICCID
@@ -175,15 +172,6 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         }
     }
 
-    private String getSubscriptionName(@Nullable SubscriptionInfo info) {
-        if (info == null) {
-            return "";
-        }
-
-        return mAutoManagedSimPinHelper.getSubscriptionName(info,
-                info.getSimSlotIndex()).toString();
-    }
-
     private String getIccidSuffix(@Nullable SubscriptionInfo info) {
         if (info == null) {
             return "";
@@ -201,21 +189,24 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         return iccid.substring(iccid.length() - ICCID_SUFFIX_LENGTH);
     }
 
-    private String getPhoneNumberSuffix(int subscriptionId) {
-        if (subscriptionId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
-            return "";
-        }
-
-        String phoneNumber = mAutoManagedSimPinHelper.getPhoneNumber(subscriptionId);
+    @Nullable
+    private String formatPhoneNumberToE164(
+            @Nullable String phoneNumber, @Nullable SubscriptionInfo info) {
         if (TextUtils.isEmpty(phoneNumber)) {
-            return "";
-        }
-
-        if (phoneNumber.length() <= PHONE_NUMBER_SUFFIX_LENGTH) {
             return phoneNumber;
         }
 
-        return phoneNumber.substring(phoneNumber.length() - PHONE_NUMBER_SUFFIX_LENGTH);
+        String countryIso = (info != null && !TextUtils.isEmpty(info.getCountryIso()))
+                ? info.getCountryIso().toUpperCase(Locale.ROOT)
+                : null;
+
+        // If country ISO is missing, return the raw phone number directly
+        if (TextUtils.isEmpty(countryIso)) {
+            return phoneNumber;
+        }
+
+        String result = PhoneNumberUtils.formatNumberToE164(phoneNumber, countryIso);
+        return !TextUtils.isEmpty(result) ? result : phoneNumber;
     }
 
     @VisibleForTesting
@@ -223,31 +214,48 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         SubscriptionManager subscriptionManager = context.getSystemService(
                 SubscriptionManager.class);
         if (subscriptionManager == null) {
-            return context.getString(R.string.sim_enter_pin);
+            return context.getString(R.string.sim_credential_manager_username_suffix);
         }
 
         SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subscriptionId);
 
-        String usernameSuffix = context.getString(R.string.sim_credential_manager_username_suffix);
-        String phoneNumberSuffix = getPhoneNumberSuffix(subscriptionId);
-        String subscriptionName = getSubscriptionName(info);
-        String iccidSuffix = getIccidSuffix(info);
+        String carrier = null;
+        if (info != null) {
+            CharSequence name = !TextUtils.isEmpty(info.getDisplayName())
+                    ? info.getDisplayName()
+                    : info.getCarrierName();
+            if (!TextUtils.isEmpty(name)) {
+                carrier = name.toString();
+            }
+        }
 
-        if (!TextUtils.isEmpty(subscriptionName)) {
-            // TODO(b/530504565): Distinguish between phone number suffix and ICCID suffix.
-            if (!TextUtils.isEmpty(phoneNumberSuffix)) {
-                return subscriptionName + " - #" + phoneNumberSuffix + " " + usernameSuffix;
-            } else {
-                return subscriptionName + " " + (TextUtils.isEmpty(iccidSuffix) ? ""
-                        : "- " + iccidSuffix + " ") + usernameSuffix;
-            }
+        String phoneNumber = null;
+        if (subscriptionId != SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+            phoneNumber = mAutoManagedSimPinHelper.getPhoneNumber(subscriptionId);
+        }
+
+        String identifier = null;
+        if (!TextUtils.isEmpty(phoneNumber)) {
+            identifier = formatPhoneNumberToE164(phoneNumber, info);
         } else {
-            if (!TextUtils.isEmpty(phoneNumberSuffix)) {
-                return "#" + phoneNumberSuffix + " " + usernameSuffix;
-            } else {
-                return (TextUtils.isEmpty(iccidSuffix) ? ""
-                        : iccidSuffix + " ") + usernameSuffix;
+            String iccidSuffix = getIccidSuffix(info);
+            if (!TextUtils.isEmpty(iccidSuffix)) {
+                identifier = "#" + iccidSuffix;
             }
+        }
+
+        boolean hasCarrier = !TextUtils.isEmpty(carrier);
+        boolean hasIdentifier = !TextUtils.isEmpty(identifier);
+
+        if (hasCarrier && hasIdentifier) {
+            return context.getString(
+                    R.string.sim_pin_username_dual_parameter, carrier, identifier);
+        } else if (hasCarrier || hasIdentifier) {
+            return context.getString(
+                    R.string.sim_pin_username_single_parameter,
+                    hasCarrier ? carrier : identifier);
+        } else {
+            return context.getString(R.string.sim_credential_manager_username_suffix);
         }
     }
 
