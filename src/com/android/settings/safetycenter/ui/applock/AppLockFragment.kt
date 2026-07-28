@@ -46,7 +46,6 @@ import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment
 import com.android.settings.safetycenter.AppLockSafetySource
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settings.spa.applock.AppLockAuthTracker
-import com.android.settings.widget.LoadingViewController
 import com.android.settingslib.search.SearchIndexable
 import com.android.settingslib.widget.BannerMessagePreference
 import com.android.settingslib.widget.ButtonPreference
@@ -70,7 +69,6 @@ class AppLockFragment : DashboardFragment() {
     private var mainFooterPreference: FooterPreference? = null
     private var privateSpaceFooterPreference: FooterPreference? = null
     private var privateSpaceButtonPreference: ButtonPreference? = null
-    private var loadingViewController: LoadingViewController? = null
 
     private var biometricManager: BiometricManager? = null
     private var lockPatternUtils: LockPatternUtils? = null
@@ -170,14 +168,6 @@ class AppLockFragment : DashboardFragment() {
         setUpPrivateSpacePromo()
     }
 
-    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-        super.onViewCreated(view, savedInstanceState)
-        val loadingView = view.findViewById<View>(R.id.loading_container)
-        if (loadingView != null) {
-            loadingViewController = LoadingViewController(loadingView, listView)
-        }
-    }
-
     override fun onResume() {
         super.onResume()
         updateIntroPreference()
@@ -206,7 +196,7 @@ class AppLockFragment : DashboardFragment() {
             val controller = use(AppLockMainAppListPreferenceController::class.java)
             val isLoaded = controller?.isLoaded ?: false
             if (!isLoaded) {
-                loadingViewController?.showLoadingView()
+                setLoading(/* loading= */ true, /* animate= */ false)
             }
             if (!AppLockAuthTracker.isAuthed) {
                 logDebug("onStart: secure & not authed, showing biometric prompt")
@@ -214,10 +204,10 @@ class AppLockFragment : DashboardFragment() {
                 cancellationSignal = CancellationSignal()
                 val context = requireContext()
                 AppLockAuthHelper.showBiometricPrompt(
-                    context,
-                    cancellationSignal!!,
-                    context.mainExecutor,
-                    authenticationCallback,
+                    context = context,
+                    cancellationSignal = cancellationSignal!!,
+                    executor = context.mainExecutor,
+                    callback = authenticationCallback,
                 )
             } else {
                 logDebug("onStart: secure & authed, showing content")
@@ -232,7 +222,7 @@ class AppLockFragment : DashboardFragment() {
         super.onStop()
         logDebug("onStop: isChangingConfig=$isChangingConfig")
 
-        loadingViewController?.showContent(/* animate= */ false)
+        setLoading(/* loading= */ false, /* animate= */ false)
         cancellationSignal?.cancel()
         cancellationSignal = null
 
@@ -275,7 +265,7 @@ class AppLockFragment : DashboardFragment() {
                 setContentVisible(true)
                 val controller = use(AppLockMainAppListPreferenceController::class.java)
                 if (controller?.isLoaded == true) {
-                    loadingViewController?.showContent(/* animate= */ true)
+                    setLoading(/* loading= */ false, /* animate= */ true)
                 }
             }
 
@@ -595,7 +585,7 @@ class AppLockFragment : DashboardFragment() {
             object : AppLockMainAppListPreferenceController.Listener {
                 override fun onAppListLoaded() {
                     if (isContentVisible == true) {
-                        loadingViewController?.showContent(/* animate= */ true)
+                        setLoading(/* loading= */ false, /* animate= */ true)
                     }
                 }
             }
