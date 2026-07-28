@@ -658,6 +658,14 @@
       ]
     },
     {
+      "screenKey": "device_access_since_last_unlock",
+      "purpose": "Allows users to configure how long associated devices retain access after their phone is unlocked.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "device_admin_settings",
       "purpose": "Allows users to view and manage applications that have device administrator privileges, which can control the security and settings of the device",
       "parameters": [],

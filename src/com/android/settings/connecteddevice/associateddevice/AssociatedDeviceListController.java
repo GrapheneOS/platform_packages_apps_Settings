@@ -26,6 +26,7 @@ import android.os.Bundle;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.preference.Preference;
+import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.core.BasePreferenceController;
@@ -34,7 +35,6 @@ import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 import com.android.settingslib.utils.ThreadUtils;
-import com.android.settingslib.widget.UntitledPreferenceCategory;
 
 import java.util.List;
 
@@ -46,7 +46,7 @@ public class AssociatedDeviceListController extends BasePreferenceController {
     private final CompanionDeviceManager mCompanionDeviceManager;
     private final MetricsFeatureProvider mMetricsFeatureProvider;
     @Nullable
-    private UntitledPreferenceCategory mPreferenceGroup;
+    private PreferenceCategory mPreferenceGroup;
     @Nullable
     private DashboardFragment mFragment;
 
