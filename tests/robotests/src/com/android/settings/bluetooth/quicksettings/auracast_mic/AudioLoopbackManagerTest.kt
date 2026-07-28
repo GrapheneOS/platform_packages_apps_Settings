@@ -156,6 +156,7 @@ class AudioLoopbackManagerTest {
     @Test
     fun testLoopbackSession_toggleMuteWhileRunning() {
         manager.start()
+        manager.onPlaybackStarted()
         Thread.sleep(200)
 
         // Mute - should pause AudioRecord
@@ -175,6 +176,7 @@ class AudioLoopbackManagerTest {
         doReturn(appOpsManager).whenever(context).getSystemService(AppOpsManager::class.java)
 
         manager.start()
+        manager.onPlaybackStarted()
         Thread.sleep(100)
         verify(appOpsManager)
             .startOpNoThrow(
@@ -203,6 +205,31 @@ class AudioLoopbackManagerTest {
 
         manager.stop()
         verify(appOpsManager, times(2))
+            .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
+    }
+
+    @Test
+    fun testOnPlaybackStartedAndStopped() {
+        val appOpsManager = mock<AppOpsManager>()
+        doReturn(appOpsManager).whenever(context).getSystemService(AppOpsManager::class.java)
+
+        manager.start()
+        assertThat(manager.isPlaybackStarted).isFalse()
+
+        manager.onPlaybackStarted()
+        assertThat(manager.isPlaybackStarted).isTrue()
+        verify(appOpsManager)
+            .startOpNoThrow(
+                eq(AppOpsManager.OPSTR_RECORD_AUDIO),
+                any<Int>(),
+                any<String>(),
+                anyOrNull<String>(),
+                anyOrNull<String>(),
+            )
+
+        manager.onPlaybackStopped()
+        assertThat(manager.isPlaybackStarted).isFalse()
+        verify(appOpsManager)
             .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
     }
 
@@ -227,6 +254,7 @@ class AudioLoopbackManagerTest {
         doReturn(appOpsManager).whenever(context).getSystemService(AppOpsManager::class.java)
 
         manager.start()
+        manager.onPlaybackStarted()
         Thread.sleep(100)
         verify(appOpsManager)
             .startOpNoThrow(
