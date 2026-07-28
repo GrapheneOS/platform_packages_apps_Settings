@@ -33,12 +33,19 @@
         android:key="trust_toggles">
         <SwitchPreference
             android:key="trust_screen_automation"
+            android:order="1"
             android:title="@string/associated_device_screen_automation_title"
-            android:summary="@string/associated_device_screen_automation_summary"
             settings:controller="com.android.settings.connecteddevice.associateddevice.AssociatedDeviceScreenAutomationController"/>
+
+        <com.android.settingslib.widget.FooterPreference
+            android:key="cross_device_screen_automation_footer"
+            android:order="2"
+            settings:searchable="false"
+            settings:controller="com.android.settings.connecteddevice.associateddevice.CrossDeviceScreenAutomationFooterPreferenceController" />
 
         <SwitchPreference
             android:key="trust_proactive_assistance"
+            android:order="3"
             android:title="@string/associated_device_proactive_assistance_title"
             android:summary="@string/associated_device_proactive_assistance_summary"
             settings:controller="com.android.settings.connecteddevice.associateddevice.AssociatedDeviceProactiveAssistanceController"/>

@@ -19,7 +19,25 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/associated_device_title">
 
-    <com.android.settingslib.widget.UntitledPreferenceCategory
+    <PreferenceCategory
         android:key="associated_device_list"
+        android:title="@string/associated_device_manage_accesses_title"
         settings:controller="com.android.settings.connecteddevice.associateddevice.AssociatedDeviceListController" />
+
+    <PreferenceCategory
+        android:key="cross_device_screen_automation_category"
+        android:title="@string/cross_device_screen_automation_title">
+
+        <Preference
+            android:key="device_access_since_last_unlock"
+            android:title="@string/device_access_since_last_unlock_title"
+            android:summary="@string/device_access_since_last_unlock_summary"
+            android:fragment="com.android.settings.connecteddevice.associateddevice.DeviceAccessSinceLastUnlockFragment"
+            settings:controller="com.android.settings.connecteddevice.associateddevice.DeviceAccessSinceLastUnlockPreferenceController" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="device_access_since_last_unlock_devices_footer"
+        android:title="@string/device_access_since_last_unlock_footer_devices"
+        settings:searchable="false" />
 </PreferenceScreen>
