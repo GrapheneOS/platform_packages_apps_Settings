@@ -228,6 +228,9 @@
     <!-- List of packages that should be allowlisted for slice uri access for debugging purpose. Do not translate -->
     <string-array name="slice_allowlist_package_names_for_dev" translatable="false"/>
 
+    <!-- Whether to hide lockscreen shortcuts settings page -->
+    <bool name="config_hide_lockscreen_shortcuts_settings_page">false</bool>
+
     <!-- Whether to hide the skip buttons on lskf screens during SetupWizard -->
     <bool name="config_hide_skip_security_options_in_suw">false</bool>
 

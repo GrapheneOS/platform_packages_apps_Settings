@@ -103,7 +103,7 @@ abstract class BaseSurveyButtonPreference(val metricsCategory: Int = METRICS_CAT
             setButtonStyle(ButtonPreference.TYPE_TONAL, ButtonPreference.SIZE_NORMAL)
         }
 
-    protected fun scheduleSurvey(context: Context) {
+    open fun scheduleSurvey(context: Context) {
         if (isAvailable(context)) {
             surveyManager?.scheduleSurveyNotification()
         } else {

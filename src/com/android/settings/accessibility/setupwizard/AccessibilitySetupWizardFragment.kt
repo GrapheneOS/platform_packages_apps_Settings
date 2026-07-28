@@ -24,6 +24,7 @@ import com.android.settings.accessibility.setupwizard.items.RestrictedItem
 import com.android.settings.accessibility.setupwizard.items.RestrictedSwitchItem
 import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
+import com.google.android.setupdesign.items.SwitchItem
 
 /** Accessibility Vision Settings for Setup Wizard. */
 class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
@@ -68,6 +69,12 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             }
             findItem<RestrictedItem>(adapter, R.id.brightness_level_in_suw)?.let {
                 put(R.id.brightness_level_in_suw, BrightnessLevelItemController(context, it))
+            }
+            findItem<SwitchItem>(adapter, R.id.remove_animations_in_suw)?.let {
+                put(
+                    R.id.remove_animations_in_suw,
+                    RemoveAnimationsSwitchItemController(context, it),
+                )
             }
         }
 

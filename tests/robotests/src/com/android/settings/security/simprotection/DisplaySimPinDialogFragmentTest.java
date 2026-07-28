@@ -149,8 +149,8 @@ public class DisplaySimPinDialogFragmentTest {
     }
 
     @Test
-    public void getSimUsername_validSubInfo_hasPhoneNumber_returnsFullUsername() {
-        setupActiveSubscription(SUB_ID, "My Carrier", "1234567890");
+    public void getSimUsername_hasPhoneNumber_hasCarrier_returnsCarrierAndPhoneNumber() {
+        setupActiveSubscription(SUB_ID, "Vodafone", "+447517100111", null);
 
         FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
                 DisplaySimPinDialogFragment.class,
@@ -160,15 +160,13 @@ public class DisplaySimPinDialogFragmentTest {
         );
         scenario.onFragment(fragment -> {
             String username = fragment.getSimUsername(mContext, SUB_ID);
-            String expectedSuffix = mContext.getString(
-                    R.string.sim_credential_manager_username_suffix);
-            assertThat(username).isEqualTo("My Carrier - #7890 " + expectedSuffix);
+            assertThat(username).isEqualTo("SIM Vodafone +447517100111");
         });
     }
 
     @Test
-    public void getSimUsername_validSubInfo_noPhoneNumber_returnsUsernameWithoutPhone() {
-        setupActiveSubscription(SUB_ID, "My Carrier", null);
+    public void getSimUsername_hasPhoneNumber_noCarrier_returnsOnlyPhoneNumber() {
+        setupActiveSubscription(SUB_ID, null, "+447517100111", null);
 
         FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
                 DisplaySimPinDialogFragment.class,
@@ -178,16 +176,13 @@ public class DisplaySimPinDialogFragmentTest {
         );
         scenario.onFragment(fragment -> {
             String username = fragment.getSimUsername(mContext, SUB_ID);
-            String expectedSuffix = mContext.getString(
-                    R.string.sim_credential_manager_username_suffix);
-            assertThat(username).isEqualTo("My Carrier " + expectedSuffix);
+            assertThat(username).isEqualTo("SIM +447517100111");
         });
     }
 
     @Test
-    public void getSimUsername_invalidSubInfo_hasPhoneNumber_returnsUsernameWithPhoneOnly() {
-        // No active subscription setup for SUB_ID
-        ShadowAutoManagedSimPinHelper.sPhoneNumber = "1234567890";
+    public void getSimUsername_noPhoneNumber_hasCarrier_hasIccId_returnsCarrierAndIccId() {
+        setupActiveSubscription(SUB_ID, "EE", null, "123456789873");
 
         FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
                 DisplaySimPinDialogFragment.class,
@@ -197,41 +192,139 @@ public class DisplaySimPinDialogFragmentTest {
         );
         scenario.onFragment(fragment -> {
             String username = fragment.getSimUsername(mContext, SUB_ID);
-            String expectedSuffix = mContext.getString(
-                    R.string.sim_credential_manager_username_suffix);
-            assertThat(username).isEqualTo("#7890 " + expectedSuffix);
+            assertThat(username).isEqualTo("SIM EE #9873");
         });
     }
 
     @Test
-    public void getSimUsername_invalidSubInfo_noPhoneNumber_returnsSuffixOnly() {
-        // No active subscription setup, no phone number
+    public void getSimUsername_noPhoneNumber_noCarrier_hasIccId_returnsOnlyIccId() {
+        setupActiveSubscription(SUB_ID, null, null, "123456784843");
+
+        FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
+                DisplaySimPinDialogFragment.class,
+                DisplaySimPinDialogFragment.newInstance(TITLE, MESSAGE, PIN, SUB_ID).getArguments(),
+                R.style.Theme_Settings,
+                (FragmentFactory) null
+        );
+        scenario.onFragment(fragment -> {
+            String username = fragment.getSimUsername(mContext, SUB_ID);
+            assertThat(username).isEqualTo("SIM #4843");
+        });
+    }
+
+    @Test
+    public void getSimUsername_noPhoneNumber_hasCarrier_noIccId_returnsCarrierOnly() {
+        setupActiveSubscription(SUB_ID, "Vodafone", null, null);
+
+        FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
+                DisplaySimPinDialogFragment.class,
+                DisplaySimPinDialogFragment.newInstance(TITLE, MESSAGE, PIN, SUB_ID).getArguments(),
+                R.style.Theme_Settings,
+                (FragmentFactory) null
+        );
+        scenario.onFragment(fragment -> {
+            String username = fragment.getSimUsername(mContext, SUB_ID);
+            assertThat(username).isEqualTo("SIM Vodafone");
+        });
+    }
+
+    @Test
+    public void getSimUsername_noPhoneNumber_noCarrier_noIccId_returnsWorstFallback() {
+        setupActiveSubscription(SUB_ID, null, null, null);
+
+        FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
+                DisplaySimPinDialogFragment.class,
+                DisplaySimPinDialogFragment.newInstance(
+                        TITLE, MESSAGE, PIN, SUB_ID).getArguments(),
+                R.style.Theme_Settings,
+                (FragmentFactory) null
+            );
+        scenario.onFragment(fragment -> {
+            String username = fragment.getSimUsername(mContext, SUB_ID);
+            assertThat(username).isEqualTo("SIM");
+        });
+    }
+
+    @Test
+    public void getSimUsername_nullSubInfo_noPhoneNumber_returnsWorstFallback() {
+        mShadowSubscriptionManager.setActiveSubscriptionInfoList(new ArrayList<>());
         ShadowAutoManagedSimPinHelper.sPhoneNumber = null;
 
         FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
                 DisplaySimPinDialogFragment.class,
+                DisplaySimPinDialogFragment.newInstance(
+                        TITLE, MESSAGE, PIN, SUB_ID).getArguments(),
+                R.style.Theme_Settings,
+                (FragmentFactory) null
+        );
+        scenario.onFragment(fragment -> {
+            String username = fragment.getSimUsername(mContext, SUB_ID);
+            assertThat(username).isEqualTo("SIM");
+        });
+    }
+
+    @Test
+    public void getSimUsername_emptyDisplayName_hasCarrierName_fallsBackToCarrierName() {
+        setupActiveSubscription(SUB_ID, "", "VodafoneCarrier", "+447517100111", null);
+
+        FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
+                DisplaySimPinDialogFragment.class,
                 DisplaySimPinDialogFragment.newInstance(TITLE, MESSAGE, PIN, SUB_ID).getArguments(),
                 R.style.Theme_Settings,
                 (FragmentFactory) null
         );
         scenario.onFragment(fragment -> {
             String username = fragment.getSimUsername(mContext, SUB_ID);
-            String expectedSuffix = mContext.getString(
-                    R.string.sim_credential_manager_username_suffix);
-            assertThat(username).isEqualTo(expectedSuffix);
+            assertThat(username).isEqualTo("SIM VodafoneCarrier +447517100111");
         });
     }
 
-    private void setupActiveSubscription(int subId, String displayName, String phoneNumber) {
+    @Test
+    public void getSimUsername_hasPhoneNumber_hasCountryIso_formatsToE164() {
+        setupActiveSubscription(SUB_ID, "Carrier", null, "US", "6505551234", null);
+
+        FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
+                DisplaySimPinDialogFragment.class,
+                DisplaySimPinDialogFragment.newInstance(
+                        TITLE, MESSAGE, PIN, SUB_ID).getArguments(),
+                R.style.Theme_Settings,
+                (FragmentFactory) null
+        );
+        scenario.onFragment(fragment -> {
+            String username = fragment.getSimUsername(mContext, SUB_ID);
+            assertThat(username).isEqualTo("SIM Carrier +16505551234");
+        });
+    }
+
+    private void setupActiveSubscription(
+            int subId,
+            String displayName,
+            String carrierName,
+            String countryIso,
+            String phoneNumber,
+            String iccId) {
         SubscriptionInfo info = ShadowSubscriptionManager.SubscriptionInfoBuilder.newBuilder()
                 .setId(subId)
                 .setSimSlotIndex(0)
                 .setDisplayName(displayName)
+                .setCarrierName(carrierName)
+                .setCountryIso(countryIso)
+                .setIccId(iccId)
                 .buildSubscriptionInfo();
         List<SubscriptionInfo> list = new ArrayList<>();
         list.add(info);
         mShadowSubscriptionManager.setActiveSubscriptionInfoList(list);
 
         ShadowAutoManagedSimPinHelper.sPhoneNumber = phoneNumber;
+    }
+
+    private void setupActiveSubscription(
+            int subId, String displayName, String carrierName, String phoneNumber, String iccId) {
+        setupActiveSubscription(subId, displayName, carrierName, null, phoneNumber, iccId);
+    }
+
+    private void setupActiveSubscription(
+            int subId, String displayName, String phoneNumber, String iccId) {
+        setupActiveSubscription(subId, displayName, null, null, phoneNumber, iccId);
     }
 }

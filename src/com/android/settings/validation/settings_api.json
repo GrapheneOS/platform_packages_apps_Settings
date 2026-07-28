@@ -313,6 +313,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_mobile_network_list",
+      "purpose": "Provides a list of installed SIM cards and allows users to add new ones, either physical or eSIM.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_mobile_network_pref_screen",
       "purpose": "Allows users to configure specific SIM card preferences connectivity, including data usage tracking, roaming toggles, network type selection, calling preferences like Wi-Fi Calling, hardware identification like IMEI, and cellular security features like 2G protection. This screen is identical on device with: mobile_network_pref_screen",
       "parameters": [
@@ -1191,25 +1199,6 @@
       "permissions": [],
       "preconditions": [
         "Private Space creation must be allowed by the administrator and profile creation limit must not be exhausted"
-      ]
-    },
-    {
-      "screenKey": "recently_opened_apps_screen",
-      "purpose": "Provides information about recently opened applications and their usage statistics.",
-      "parameters": [
-        {
-          "name": "package",
-          "type": "InstalledPackageName:no-permissions:all",
-          "purpose": "The package name of the recently opened application.",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "permissions": [
-        "android.permission.PACKAGE_USAGE_STATS"
-      ],
-      "preconditions": [
-        "The application must be among the top recently opened apps by the user."
       ]
     },
     {
@@ -4648,30 +4637,6 @@
           "There must be safety information made available for this screen from on-device safety sources."
         ]
       }
-    },
-    {
-      "screenKey": "recently_opened_apps_screen",
-      "prefKey": "last_used_time",
-      "type": "TimeDuration",
-      "purpose": "The time since the application was last used",
-      "parameters": [
-        {
-          "name": "package",
-          "type": "InstalledPackageName:no-permissions:all",
-          "purpose": "The package name of the recently opened application.",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [
-          "android.permission.PACKAGE_USAGE_STATS"
-        ],
-        "preconditions": [
-          "The application must be among the top recently opened apps by the user."
-        ]
-      },
-      "set": null
     },
     {
       "screenKey": "regional_preference_first_day_of_week",

@@ -20,10 +20,9 @@ import android.Manifest
 import android.content.Context
 import com.android.settings.R
 import com.android.settings.flags.Flags
-import com.android.settingslib.metadata.ProvidePreferenceScreen
+//import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
@@ -32,7 +31,7 @@ import com.android.settingslib.metadata.preferencesapi.types.TimeDuration
 import kotlin.time.Duration.Companion.milliseconds
 
 // LINT.IfChange
-@ProvidePreferenceScreen(RecentAppsApiScreen.KEY, parameterized = true)
+//@ProvidePreferenceScreen(RecentAppsApiScreen.KEY, parameterized = true)
 open class RecentAppsApiScreen :
     PreferencesApiScreen(
         key = KEY,
@@ -54,7 +53,8 @@ open class RecentAppsApiScreen :
         }
 
         permissions(Manifest.permission.PACKAGE_USAGE_STATS)
-        tags(APP_FUNCTION_APPS)
+
+        tags(APP_FUNCTION_NONE)
 
         precondition(R.string.recently_opened_apps_precondition) {
             val packageName = parameters.getRequired(PARAM_PACKAGE)

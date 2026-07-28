@@ -35,7 +35,6 @@ import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.widget.RadioButtonPickerFragment;
-import com.android.settingslib.display.DisplayDensityUtils;
 import com.android.settingslib.search.SearchIndexable;
 import com.android.settingslib.widget.CandidateInfo;
 import com.android.settingslib.widget.FooterPreference;
@@ -274,8 +273,6 @@ public class ScreenResolutionFragment extends RadioButtonPickerFragment {
 
     private static final class DisplayObserver implements DisplayManager.DisplayListener {
         private final @Nullable Context mContext;
-        private int mDefaultDensity;
-        private int mCurrentIndex;
         private AtomicInteger mPreviousWidth = new AtomicInteger(-1);
 
         DisplayObserver(Context context) {
@@ -287,16 +284,6 @@ public class ScreenResolutionFragment extends RadioButtonPickerFragment {
                 return;
             }
 
-            final DisplayDensityUtils density = new DisplayDensityUtils(mContext);
-            final int currentIndex = density.getCurrentIndex();
-            final int defaultDensity = density.getDefaultDensity();
-
-            if (density.getValues()[mCurrentIndex] == density.getDefaultDensity()) {
-                return;
-            }
-
-            mDefaultDensity = defaultDensity;
-            mCurrentIndex = currentIndex;
             final DisplayManager dm = mContext.getSystemService(DisplayManager.class);
             dm.registerDisplayListener(this, null);
         }
@@ -322,36 +309,9 @@ public class ScreenResolutionFragment extends RadioButtonPickerFragment {
                 return;
             }
 
-            if (!isDensityChanged() || !isResolutionChangeApplied()) {
-                return;
+            if (isResolutionChangeApplied()) {
+                stopObserve();
             }
-
-            restoreDensity();
-            stopObserve();
-        }
-
-        private void restoreDensity() {
-            final DisplayDensityUtils density = new DisplayDensityUtils(mContext);
-            /* If current density is the same as a default density of other resolutions,
-             * then mCurrentIndex may be out of boundary.
-             */
-            if (density.getValues().length <= mCurrentIndex) {
-                mCurrentIndex = density.getCurrentIndex();
-            }
-            if (density.getValues()[mCurrentIndex] != density.getDefaultDensity()) {
-                density.setForcedDisplayDensity(mCurrentIndex);
-            }
-
-            mDefaultDensity = density.getDefaultDensity();
-        }
-
-        private boolean isDensityChanged() {
-            final DisplayDensityUtils density = new DisplayDensityUtils(mContext);
-            if (density.getDefaultDensity() == mDefaultDensity) {
-                return false;
-            }
-
-            return true;
         }
 
         private int getCurrentWidth() {

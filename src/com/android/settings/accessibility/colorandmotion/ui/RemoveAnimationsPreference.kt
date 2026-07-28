@@ -25,6 +25,7 @@ import com.android.settings.contract.KEY_REMOVE_ANIMATION
 import com.android.settings.metrics.PreferenceActionMetricsProvider
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
+import com.android.settingslib.datastore.AbstractKeyedDataObservable
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.NoOpKeyedObservable
 import com.android.settingslib.datastore.SettingsGlobalStore
@@ -94,7 +95,24 @@ class RemoveAnimationsPreference :
 
     @Suppress("UNCHECKED_CAST")
     private class RemoveAnimationsStorage(private val context: Context) :
-        NoOpKeyedObservable<String>(), KeyValueStore {
+        AbstractKeyedDataObservable<String>(), KeyValueStore {
+
+        private val observer = KeyedObserver<String> { _, _ -> notifyChange(KEY, 0) }
+
+        override fun onFirstObserverAdded() {
+            val storage = SettingsGlobalStore.get(context)
+            for (key in getAnimationKeys()) {
+                storage.addObserver(key, observer, HandlerExecutor.main)
+            }
+        }
+
+        override fun onLastObserverRemoved() {
+            val storage = SettingsGlobalStore.get(context)
+            for (key in getAnimationKeys()) {
+                storage.removeObserver(key, observer)
+            }
+        }
+
         override fun contains(key: String) = key == KEY
 
         override fun <T : Any> getValue(key: String, valueType: Class<T>) =

@@ -23,7 +23,9 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.any;
 import static org.mockito.Mockito.anyInt;
+import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -93,6 +95,19 @@ public class CustomizableLockScreenQuickAffordancesPreferenceControllerTest {
     @Test
     public void getAvailabilityStatus_whenFeatureNotEnabled() {
         setEnabled(/* isWallpaperPickerInstalled= */ true, /* isFeatureEnabled = */ false);
+
+        assertThat(mUnderTest.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_whenHiddenByConfig() {
+        android.content.res.Resources spyResources = spy(
+                ApplicationProvider.getApplicationContext().getResources());
+        doReturn(spyResources).when(mContext).getResources();
+        doReturn(true).when(spyResources).getBoolean(
+                R.bool.config_hide_lockscreen_shortcuts_settings_page);
+
+        setEnabled(/* isWallpaperPickerInstalled= */ true, /* isFeatureEnabled = */ true);
 
         assertThat(mUnderTest.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
     }

@@ -20,12 +20,15 @@ import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.Application
 import android.content.ComponentName
 import android.content.Context
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.fragment.app.testing.FragmentScenario
 import androidx.fragment.app.testing.launchFragmentInContainer
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.data.AccessibilityRepository
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.setupwizard.data.ServiceData
@@ -36,6 +39,7 @@ import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal
 import com.google.android.setupdesign.GlifRecyclerLayout
 import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
+import com.google.android.setupdesign.items.SwitchItem
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -47,6 +51,7 @@ import org.junit.After
 import org.junit.AfterClass
 import org.junit.Before
 import org.junit.BeforeClass
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
@@ -61,6 +66,8 @@ import org.robolectric.annotation.Config
 @RunWith(RobolectricTestRunner::class)
 @Config(shadows = [SettingsShadowResources::class, ShadowRestrictedLockUtilsInternal::class])
 class AccessibilitySetupWizardFragmentTest {
+
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val testDispatcher = UnconfinedTestDispatcher()
 
@@ -141,6 +148,42 @@ class AccessibilitySetupWizardFragmentTest {
 
                 val selectToSpeakItem = findItem(fragment, R.id.select_to_speak_in_suw)
                 assertThat(selectToSpeakItem?.isVisible).isFalse()
+            }
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    fun onViewCreated_removeAnimationsConfigEnabled_showsRemoveAnimationsItem() {
+        SettingsShadowResources.overrideResource(
+            R.bool.config_enable_remove_animations_in_setup_wizard,
+            true,
+        )
+
+        launchFragment().use { scenario ->
+            scenario.onFragment { fragment ->
+                val item = findItem(fragment, R.id.remove_animations_in_suw) as? SwitchItem
+
+                assertThat(item).isNotNull()
+                assertThat(item?.isVisible).isTrue()
+            }
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    fun onViewCreated_removeAnimationsConfigDisabled_hidesRemoveAnimationsItem() {
+        SettingsShadowResources.overrideResource(
+            R.bool.config_enable_remove_animations_in_setup_wizard,
+            false,
+        )
+
+        launchFragment().use { scenario ->
+            scenario.onFragment { fragment ->
+                val item = findItem(fragment, R.id.remove_animations_in_suw) as? SwitchItem
+
+                assertThat(item).isNotNull()
+                assertThat(item?.isVisible).isFalse()
             }
         }
     }
