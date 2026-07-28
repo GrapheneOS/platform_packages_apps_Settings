@@ -64,10 +64,18 @@ class StatusBarSettingsSystemApiScreen :
 
             get {
                 execute {
+                    val defaultValue =
+                        if (
+                            context.resources.getBoolean(
+                                com.android.internal.R.bool.config_isAgentTaskSettingEnabledDefault
+                            )
+                        )
+                            1
+                        else 0
                     Settings.Secure.getInt(
                         context.contentResolver,
                         Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
-                        1,
+                        defaultValue,
                     ) == 1
                 }
             }
