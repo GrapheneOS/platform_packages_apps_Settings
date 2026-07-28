@@ -15913,6 +15913,16 @@
     <string name="supervision_app_limit_editor_set_limit_title">Set time limit (HH:MM)</string>
     <!-- Separator between hours and minutes scroll fields in time picker. Example: 12 : 30  [CHAR LIMIT=2] -->
     <string name="supervision_time_picker_separator">:</string>
+    <!-- Content description for hours scroll field in time picker. {count} is the selected number of hours. [CHAR LIMIT=NONE] -->
+    <string name="supervision_time_picker_hours_content_description">{count, plural,
+        =1      {# hour swipe up or swipe down to adjust the hours value}
+        other   {# hours swipe up or swipe down to adjust the hours value}
+        }</string>
+    <!-- Content description for minutes scroll field in time picker. {count} is the selected number of minutes. [CHAR LIMIT=NONE] -->
+    <string name="supervision_time_picker_minutes_content_description">{count, plural,
+        =1      {# minute swipe up or swipe down to adjust the minutes value}
+        other   {# minutes swipe up or swipe down to adjust the minutes value}
+        }</string>
     <!-- Title for app details entry in app limit editor screen [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_app_details_title">App details</string>
     <!-- Title for app limit editor footer [CHAR LIMIT=NONE] -->
