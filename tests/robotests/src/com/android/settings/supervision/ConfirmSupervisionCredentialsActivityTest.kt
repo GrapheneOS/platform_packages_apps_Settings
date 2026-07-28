@@ -1492,6 +1492,7 @@ class ConfirmSupervisionCredentialsActivityTest {
         setupDefaultMocks()
         mockActivityManager.stub { on { isUserRunning(SUPERVISING_USER_ID) } doReturn true }
         mActivityController.setup()
+        mActivity.onWindowFocusChanged(true)
 
         assertThat(mActivity.mCancellationSignal).isNotNull()
         assertThat(mActivity.mCancellationSignal!!.isCanceled).isFalse()
