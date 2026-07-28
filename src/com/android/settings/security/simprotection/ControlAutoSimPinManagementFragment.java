@@ -66,7 +66,17 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
 
         Bundle args = getArguments();
         if (args != null) {
-            mSlotIndex = args.getInt("slot_index", 0);
+            if (args.containsKey("slot_index")) {
+                mSlotIndex = args.getInt("slot_index", 0);
+            } else if (args.containsKey(android.provider.Settings.EXTRA_SUB_ID)) {
+                int subId =
+                        args.getInt(
+                                android.provider.Settings.EXTRA_SUB_ID,
+                                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+                int slotIndex = mAutoManagedSimPinHelper.getSlotIndexForSubscriptionId(subId);
+                mSlotIndex =
+                        slotIndex != SubscriptionManager.INVALID_SIM_SLOT_INDEX ? slotIndex : 0;
+            }
         }
 
         getLifecycle()
@@ -95,6 +105,16 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        getChildFragmentManager()
+                .setFragmentResultListener(
+                        DisplaySimPinDialogFragment.ACTION_DISPLAY_SIM_PIN_DISMISSED,
+                        this,
+                        (requestKey, bundle) -> {
+                            if (isShowPinDialogRequested()) {
+                                finishActivityIfAlive();
+                            }
+                        });
 
         if (!isShowPinDialogRequested()
                 && mAutoManagedSimPinHelper.getSubscriptionIdForSlot(mSlotIndex)
@@ -131,7 +151,8 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
                         .getInt(
                                 android.provider.Settings.EXTRA_SUB_ID,
                                 SubscriptionManager.INVALID_SUBSCRIPTION_ID);
-        if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+        if (!SubscriptionManager.isValidSubscriptionId(subId)) {
+            finishActivityIfAlive();
             return;
         }
 
@@ -172,8 +193,7 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
 
         if (subscriptionManager != null) {
             SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subId);
-            category.setTitle(
-                    mAutoManagedSimPinHelper.getSubscriptionName(info, mSlotIndex));
+            category.setTitle(mAutoManagedSimPinHelper.getSubscriptionName(info, mSlotIndex));
         }
     }
 

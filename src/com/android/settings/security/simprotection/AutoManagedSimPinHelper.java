@@ -194,10 +194,32 @@ public class AutoManagedSimPinHelper {
                 .toArray();
     }
 
+    /**
+     * Returns the slot index for the given subscription ID in the active slots array, or 0 if not
+     * found / invalid.
+     *
+     * @param subId subscription ID to look up.
+     * @return matching index in active slots array, or 0 as fallback.
+     */
+    public int getSlotIndexForSubscriptionId(int subId) {
+        if (!SubscriptionManager.isValidSubscriptionId(subId)) {
+            return SubscriptionManager.INVALID_SIM_SLOT_INDEX;
+        }
+        int[] activeSlots = getActiveSlots();
+        for (int i = 0; i < activeSlots.length; i++) {
+            SubscriptionInfo info =
+                    mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(activeSlots[i]);
+            if (info != null && info.getSubscriptionId() == subId) {
+                return i;
+            }
+        }
+        return SubscriptionManager.INVALID_SIM_SLOT_INDEX;
+    }
+
     public int getSubscriptionIdForSlot(int slotIndex) {
         int[] activeSlots = getActiveSlots();
 
-        if (activeSlots == null || slotIndex < 0 || activeSlots.length < (slotIndex + 1)) {
+        if (slotIndex < 0 || activeSlots.length < (slotIndex + 1)) {
             return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
         }
 

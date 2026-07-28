@@ -298,4 +298,79 @@ public class AutoManagedSimPinHelperTest {
 
         verify(mSubscriptionManager).getCarrierPresetSimPin(SUBSCRIPTION_ID, executor, callback);
     }
+
+    @Test
+    public void getSlotIndexForSubscriptionId_invalidSubId_returnsInvalidSlotIndex() {
+        assertThat(
+                        mAutoManagedSimPinHelper.getSlotIndexForSubscriptionId(
+                                SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+                .isEqualTo(SubscriptionManager.INVALID_SIM_SLOT_INDEX);
+    }
+
+    @Test
+    public void getSlotIndexForSubscriptionId_validSubId_returnsCorrectSlotIndex() {
+        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
+        // Note: getActiveSlots() sorts by isEmbedded (pSIMs first, then eSIMs).
+        // mPSimSubscriptionInfo has id=SUBSCRIPTION_ID, simSlotIndex=PSIM_SLOT_INDEX(1),
+        // isEmbedded=false.
+        // mESimSubscriptionInfo has id=ESIM_SUBSCRIPTION_ID, simSlotIndex=ESIM_SLOT_INDEX(2),
+        // isEmbedded=true.
+        subscriptionInfoList.add(mPSimSubscriptionInfo);
+        subscriptionInfoList.add(mESimSubscriptionInfo);
+
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
+                .thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(PSIM_SLOT_INDEX))
+                .thenReturn(mPSimSubscriptionInfo);
+        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(ESIM_SLOT_INDEX))
+                .thenReturn(mESimSubscriptionInfo);
+
+        // Active slots array ordered: [PSIM_SLOT_INDEX(1), ESIM_SLOT_INDEX(2)].
+        // mPSimSubscriptionInfo is at slot index 0 in the active slots array.
+        // mESimSubscriptionInfo is at slot index 1 in the active slots array.
+        assertThat(mAutoManagedSimPinHelper.getSlotIndexForSubscriptionId(SUBSCRIPTION_ID))
+                .isEqualTo(0);
+        assertThat(mAutoManagedSimPinHelper.getSlotIndexForSubscriptionId(ESIM_SUBSCRIPTION_ID))
+                .isEqualTo(1);
+    }
+
+    @Test
+    public void getSlotIndexForSubscriptionId_emptyActiveSlots_returnsInvalidSlotIndex() {
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(new ArrayList<>());
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList()).thenReturn(new ArrayList<>());
+
+        assertThat(mAutoManagedSimPinHelper.getSlotIndexForSubscriptionId(SUBSCRIPTION_ID))
+                .isEqualTo(SubscriptionManager.INVALID_SIM_SLOT_INDEX);
+    }
+
+    @Test
+    public void getSlotIndexForSubscriptionId_nullInfo_returnsInvalidSlotIndex() {
+        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
+        subscriptionInfoList.add(mPSimSubscriptionInfo);
+
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
+                .thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(PSIM_SLOT_INDEX))
+                .thenReturn(null);
+
+        assertThat(mAutoManagedSimPinHelper.getSlotIndexForSubscriptionId(SUBSCRIPTION_ID))
+                .isEqualTo(SubscriptionManager.INVALID_SIM_SLOT_INDEX);
+    }
+
+    @Test
+    public void getSlotIndexForSubscriptionId_unmatchedSubId_returnsInvalidSlotIndex() {
+        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
+        subscriptionInfoList.add(mPSimSubscriptionInfo);
+
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
+                .thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(PSIM_SLOT_INDEX))
+                .thenReturn(mPSimSubscriptionInfo);
+
+        assertThat(mAutoManagedSimPinHelper.getSlotIndexForSubscriptionId(999))
+                .isEqualTo(SubscriptionManager.INVALID_SIM_SLOT_INDEX);
+    }
 }
