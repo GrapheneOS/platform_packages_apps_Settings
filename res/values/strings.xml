@@ -3657,6 +3657,10 @@
     <string name="sim_save_platform_managed_pin">Save PIN to password manager</string>
     <!-- Suffix for the SIM PIN entry saved in the password manager. [CHAR LIMIT=40] -->
     <string name="sim_credential_manager_username_suffix" translatable="false">SIM</string>
+    <!-- Username template with carrier and phone number/serial number suffix for the SIM PIN entry saved in the password manager. [CHAR LIMIT=60] -->
+    <string name="sim_pin_username_dual_parameter" translatable="false">SIM <xliff:g id="parameter1" example="EE">%1$s</xliff:g> <xliff:g id="parameter2" example="9873">%2$s</xliff:g></string>
+    <!-- Username template with only carrier, phone number, or serial number suffix for the SIM PIN entry saved in the password manager. [CHAR LIMIT=60] -->
+    <string name="sim_pin_username_single_parameter" translatable="false">SIM <xliff:g id="parameter" example="EE">%1$s</xliff:g></string>
 
     <!-- More security and Privacy, SIM protection setting screen title  [CHAR LIMIT=40] -->
     <string name="automatic_sim_lock_protection">SIM protection settings</string>
