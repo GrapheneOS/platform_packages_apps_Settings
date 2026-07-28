@@ -35,6 +35,7 @@ import androidx.viewpager.widget.ViewPager
 import com.android.graphics.surfaceflinger.flags.Flags as SurfaceFlingerFlags
 import com.android.settings.R
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
+import com.android.settings.accessibility.ColorCorrectionSurveyButtonPreference
 import com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment
 import com.android.settings.accessibility.colorcorrection.data.ColorCorrectionModeDataStore
 import com.android.settings.testutils.SettingsStoreRule
@@ -282,6 +283,8 @@ class ColorCorrectionScreenTest {
         assertThat(hierarchy.find("daltonizer_mode_deuteranomaly")).isNotNull()
         // Should NOT contain the new correction type category wrapper
         assertThat(hierarchy.find("correction_type_category")).isNull()
+        // Should contain survey button preference
+        assertThat(hierarchy.find(ColorCorrectionSurveyButtonPreference.KEY)).isNotNull()
     }
 
     @Test
@@ -301,6 +304,8 @@ class ColorCorrectionScreenTest {
         // Should contain the redesigned categories
         assertThat(hierarchy.find("correction_type_category")).isNotNull()
         assertThat(hierarchy.find("general_categories")).isNotNull()
+        // Should contain survey button preference
+        assertThat(hierarchy.find(ColorCorrectionSurveyButtonPreference.KEY)).isNotNull()
     }
 
     @Test

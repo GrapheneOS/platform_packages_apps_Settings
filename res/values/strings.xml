@@ -5830,6 +5830,12 @@
     <string name="magnification_survey_notification_summary">How satisfied are you with magnification?</string>
     <!-- Action for a survey notification about magnification. [CHAR LIMIT=50] -->
     <string name="magnification_survey_notification_action">Take survey</string>
+    <!-- Title of a survey notification about color correction. [CHAR LIMIT=50] -->
+    <string name="color_correction_survey_notification_title">Share your feedback</string>
+    <!-- Summary for a survey notification about color correction. [CHAR LIMIT=100] -->
+    <string name="color_correction_survey_notification_summary">How satisfied are you with color correction?</string>
+    <!-- Action for a survey notification about color correction. [CHAR LIMIT=50] -->
+    <string name="color_correction_survey_notification_action">Take survey</string>
     <!-- Summary for disabled by administrator [CHAR LIMIT=50] -->
     <string name="disabled_by_admin_summary_text">Controlled by admin</string>
     <!-- Title for the accessibility preference category of services downloaded by the user. [CHAR LIMIT=50] -->

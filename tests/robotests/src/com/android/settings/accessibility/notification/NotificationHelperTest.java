@@ -115,6 +115,33 @@ public class NotificationHelperTest {
     }
 
     @Test
+    public void showSurveyNotification_withColorCorrectionPageId_createAndPostNotification() {
+        final int pageId = SettingsEnums.ACCESSIBILITY_TOGGLE_DALTONIZER;
+        final String expectedAction = Settings.ACTION_COLOR_CORRECTION_SETTINGS;
+        final String expectedTitle =
+                mContext.getString(R.string.color_correction_survey_notification_title);
+        final String expectedActionTitle =
+                mContext.getString(R.string.color_correction_survey_notification_action);
+
+        mNotificationHelper.showSurveyNotification(pageId);
+
+        Notification notification = getNotificationAndVerifyExistence(pageId);
+        verifyNotificationInfo(notification, expectedTitle, expectedActionTitle);
+        verifyNotificationIntents(notification, expectedAction);
+    }
+
+    @Test
+    public void cancelNotification_withColorCorrectionPageId_cancelExpectedNotification() {
+        mNotificationHelper.showSurveyNotification(SettingsEnums.ACCESSIBILITY_TOGGLE_DALTONIZER);
+        int notificationId = mNotificationHelper.getNotificationId(
+                SettingsEnums.ACCESSIBILITY_TOGGLE_DALTONIZER);
+
+        mNotificationHelper.cancelNotification(SettingsEnums.ACCESSIBILITY_TOGGLE_DALTONIZER);
+
+        assertThat(mShadowNotificationManager.getNotification(notificationId)).isNull();
+    }
+
+    @Test
     public void getNotificationId_returnCorrectId() {
         int pageId = 123;
         // NOTIFICATION_ID_BASE from NotificationHelper is 751131
