@@ -54,18 +54,7 @@
             android:key="bundle_notifications_preference"
             android:persistent="false"
             android:title="@string/notification_bundle_rule_title"
-            settings:controller="com.android.settings.notification.IntelligenceBundlePreferenceController"/>
-
-        <Preference
-            android:key="notification_rules"
-            android:order="2"
-            android:title="@string/notification_rules_title"
-            settings:controller="com.android.settings.notification.IntelligenceRulesLinkPreferenceController">
-        <intent
-            android:action="android.intent.action.MAIN"
-            android:targetPackage="com.android.systemui"
-            android:targetClass="com.android.systemui.notifications.intelligence.rules.ui.composable.NotificationRulesActivity" />
-        </Preference>
+            settings:controller="com.android.settings.notification.IntelligenceOrganizerBundlePreferenceController"/>
 
     </PreferenceCategory>
 

@@ -41,6 +41,7 @@ import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 @DisableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
+@DisableFlags(Flags.FLAG_HIGHLIGHTS_SECTION_UI)
 public class BundlePreferenceControllerTest {
     @Rule
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();

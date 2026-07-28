@@ -44,7 +44,7 @@ import org.robolectric.RuntimeEnvironment;
 import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
-@EnableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
+@EnableFlags(Flags.FLAG_HIGHLIGHTS_SECTION_UI)
 public class SystemHighlightPreferenceControllerTest {
     @Rule
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
