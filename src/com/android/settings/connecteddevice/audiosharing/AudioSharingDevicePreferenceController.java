@@ -202,8 +202,9 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
         public void onGroupStatusChanged(int i, int i1) {}
     };
 
-    public AudioSharingDevicePreferenceController(Context context) {
-        super(context, KEY);
+    public AudioSharingDevicePreferenceController(
+            @NonNull Context context, @NonNull String preferenceKey) {
+        super(context, preferenceKey);
         mBtManager = Utils.getLocalBtManager(mContext);
         mEventManager = mBtManager == null ? null : mBtManager.getEventManager();
         mDeviceManager = mBtManager == null ? null : mBtManager.getCachedDeviceManager();
@@ -300,7 +301,7 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
     @Override
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
-        mPreferenceGroup = screen.findPreference(KEY);
+        mPreferenceGroup = screen.findPreference(getPreferenceKey());
         if (mPreferenceGroup != null) {
             mPreferenceGroup.setVisible(false);
         }
@@ -327,11 +328,6 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
                 && mBluetoothDeviceUpdater != null)
                 ? AVAILABLE_UNSEARCHABLE
                 : UNSUPPORTED_ON_DEVICE;
-    }
-
-    @Override
-    public String getPreferenceKey() {
-        return KEY;
     }
 
     @Override

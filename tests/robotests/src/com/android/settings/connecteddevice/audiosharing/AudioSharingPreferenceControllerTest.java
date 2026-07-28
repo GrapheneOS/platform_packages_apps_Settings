@@ -87,6 +87,7 @@ import org.robolectric.shadow.api.Shadow;
 public class AudioSharingPreferenceControllerTest {
     private static final String PREF_KEY1 = "audio_sharing_settings";
     private static final String PREF_KEY2 = "connected_device_audio_sharing_settings";
+    private static final String PREF_KEY3 = "bluetooth_top_level_audio_sharing_settings";
 
     @Rule public final MockitoRule mMockitoRule = MockitoJUnit.rule();
     @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
@@ -125,6 +126,13 @@ public class AudioSharingPreferenceControllerTest {
     public void tearDown() {
         ShadowBluetoothUtils.reset();
         ShadowThreadUtils.reset();
+    }
+
+    @Test
+    public void getSummary_customKey_returnsEmpty() {
+        setupControllerWithKey("custom_key");
+
+        assertThat(mController.getSummary().toString()).isEqualTo("");
     }
 
     @Test
@@ -196,6 +204,22 @@ public class AudioSharingPreferenceControllerTest {
     }
 
     @Test
+    public void getSummary_bluetoothPage_broadcastOn() {
+        when(mBroadcast.isEnabled(any())).thenReturn(true);
+        setupControllerWithKey(PREF_KEY3);
+        assertThat(mController.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_on));
+    }
+
+    @Test
+    public void getSummary_bluetoothPage_broadcastOff() {
+        when(mBroadcast.isEnabled(any())).thenReturn(false);
+        setupControllerWithKey(PREF_KEY3);
+        assertThat(mController.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_off));
+    }
+
+    @Test
     public void getSummary_connectedDevices_broadcastOn() {
         when(mBroadcast.isEnabled(any())).thenReturn(true);
         setupControllerWithKey(PREF_KEY2);
@@ -250,6 +274,19 @@ public class AudioSharingPreferenceControllerTest {
     }
 
     @Test
+    public void onServiceConnected_profilesReady_bluetoothPage_refreshSummary() {
+        setupControllerWithKey(PREF_KEY3);
+        setAudioSharingProfilesReady(true);
+        mController.displayPreference(mScreen);
+        mController.onServiceConnected();
+        shadowOf(Looper.getMainLooper()).idle();
+        assertThat(mPreference.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_off));
+        assertThat(mPreference.isVisible()).isTrue();
+        verify(mLocalBtProfileManager).removeServiceListener(mController);
+    }
+
+    @Test
     public void onServiceConnected_profilesReady_refreshVisibility() {
         setupControllerWithKey(PREF_KEY2);
         setAudioSharingProfilesReady(true);
@@ -265,6 +302,31 @@ public class AudioSharingPreferenceControllerTest {
     @Test
     public void onBluetoothStateChanged_refreshSummary() {
         setupControllerWithKey(PREF_KEY1);
+        mController.updateState(mPreference);
+        mController.displayPreference(mScreen);
+        shadowOf(Looper.getMainLooper()).idle();
+        assertThat(mPreference.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_off));
+        assertThat(mPreference.isVisible()).isTrue();
+
+        when(mBroadcast.isEnabled(any())).thenReturn(true);
+        mController.onBluetoothStateChanged(STATE_ON);
+        shadowOf(Looper.getMainLooper()).idle();
+        assertThat(mPreference.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_on));
+        assertThat(mPreference.isVisible()).isTrue();
+
+        when(mBroadcast.isEnabled(any())).thenReturn(false);
+        mController.onBluetoothStateChanged(STATE_OFF);
+        shadowOf(Looper.getMainLooper()).idle();
+        assertThat(mPreference.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_off));
+        assertThat(mPreference.isVisible()).isTrue();
+    }
+
+    @Test
+    public void onBluetoothStateChanged_bluetoothPage_refreshSummary() {
+        setupControllerWithKey(PREF_KEY3);
         mController.updateState(mPreference);
         mController.displayPreference(mScreen);
         shadowOf(Looper.getMainLooper()).idle();
@@ -312,6 +374,31 @@ public class AudioSharingPreferenceControllerTest {
     @Test
     public void testBluetoothLeBroadcastCallbacks_refreshSummary() {
         setupControllerWithKey(PREF_KEY1);
+        mController.updateState(mPreference);
+        mController.displayPreference(mScreen);
+        shadowOf(Looper.getMainLooper()).idle();
+        assertThat(mPreference.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_off));
+        assertThat(mPreference.isVisible()).isTrue();
+
+        when(mBroadcast.isEnabled(any())).thenReturn(true);
+        mController.mBroadcastCallback.onBroadcastStarted(/* reason= */ 1, /* broadcastId= */ 1);
+        shadowOf(Looper.getMainLooper()).idle();
+        assertThat(mPreference.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_on));
+        assertThat(mPreference.isVisible()).isTrue();
+
+        when(mBroadcast.isEnabled(any())).thenReturn(false);
+        mController.mBroadcastCallback.onBroadcastStopped(/* reason= */ 1, /* broadcastId= */ 1);
+        shadowOf(Looper.getMainLooper()).idle();
+        assertThat(mPreference.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.audio_sharing_summary_off));
+        assertThat(mPreference.isVisible()).isTrue();
+    }
+
+    @Test
+    public void testBluetoothLeBroadcastCallbacks_bluetoothPage_refreshSummary() {
+        setupControllerWithKey(PREF_KEY3);
         mController.updateState(mPreference);
         mController.displayPreference(mScreen);
         shadowOf(Looper.getMainLooper()).idle();
@@ -427,4 +514,5 @@ public class AudioSharingPreferenceControllerTest {
             when(mBroadcast.isProfileReady()).thenReturn(false);
         }
     }
+
 }

@@ -106,11 +106,6 @@ public class BluetoothAutoOnPreferenceController extends TogglePreferenceControl
     }
 
     @Override
-    public String getPreferenceKey() {
-        return PREF_KEY;
-    }
-
-    @Override
     public boolean isChecked() {
         return mAutoOnValue;
     }

@@ -52,6 +52,16 @@
             settings:controller="com.android.settings.network.TopLevelNetworkEntryPreferenceController"/>
 
         <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.bluetooth.TopLevelBluetoothDashboardFragment"
+            android:icon="@drawable/ic_settings_bluetooth"
+            android:key="top_level_bluetooth"
+            android:order="-20"
+            android:title="@string/bluetooth_settings_title"
+            android:summary="@string/summary_placeholder"
+            settings:highlightableMenuKey="@string/menu_key_bluetooth"
+            settings:controller="com.android.settings.bluetooth.TopLevelBluetoothDashboardController"/>
+
+        <com.android.settings.widget.HomepagePreference
             android:fragment="com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment"
             android:icon="@drawable/ic_homepage_connected_device"
             android:key="top_level_connected_devices"
