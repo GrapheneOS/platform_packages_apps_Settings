@@ -168,9 +168,11 @@
     <string name="daltonizer_mode_selector_preconditions" translatable="false">Color correction must be on.</string>
     <string name="daltonizer_mode_selector_invalid_preference" translatable="false">Color correction is turned off.</string>
     <string name="auto_brightness_disallowed" translatable="false">Auto-brightness has disabled by device administrator.</string>
-    <string name="when_to_dream_preconditions" translatable="false">The device must support configuring when to start screensaver.</string>
-    <string name="when_to_dream_unavailable" translatable="false">The device does not support configuring when to start screensaver.</string>
-    <string name="low_light_mode_preconditions" translatable="false">The device must support low light mode for screensaver.</string>
+    <string name="when_to_dream_preconditions" translatable="false">The device must support configuring when to start screen saver.</string>
+    <string name="when_to_dream_unavailable" translatable="false">The device does not support configuring when to start screen saver.</string>
+    <string name="low_light_mode_preconditions" translatable="false">The device must support low light mode for screen saver.</string>
+    <string name="screen_saver_preconditions" translatable="false">The device must support screen saver.</string>
+    <string name="screen_saver_unsupported" translatable="false">Screen saver is not supported on this device.</string>
     <string name="use_nfc_preconditions" translatable="false">The device must have near field communication(NFC) capability.</string>
     <string name="use_nfc_unavailable" translatable="false">NFC is not available on this device.</string>
     <string name="require_device_unlock_for_nfc_preconditions" translatable="false">The device must support the require device unlock for NFC payments feature.</string>
