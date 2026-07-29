@@ -19,6 +19,7 @@ package com.android.settings.notification;
 import static android.app.Flags.nmContextualDisplayLaunch;
 
 import android.app.settings.SettingsEnums;
+import android.content.ComponentName;
 import android.content.Context;
 
 import com.android.settings.R;
@@ -52,6 +53,10 @@ public class IntelligencePreferenceFragment extends DashboardFragment
         super.onAttach(context);
 
         use(IntelligenceMainSwitchPreferenceController.class).setFragment(this);
+    }
+
+    public void setNotificationAssistantGranted(ComponentName cn) {
+        use(IntelligenceMainSwitchPreferenceController.class).setNotificationAssistantGranted(cn);
     }
 
     @Override
