@@ -30,6 +30,7 @@ import static com.android.settings.users.UserSettings.REQUEST_DELETE_USER;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyBoolean;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
@@ -101,6 +102,7 @@ import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 import com.android.settingslib.search.SearchIndexableRaw;
 import com.android.settingslib.users.CreateUserActivity;
+import com.android.settingslib.users.CreateUserDialogController;
 
 import org.junit.After;
 import org.junit.Before;
@@ -175,6 +177,8 @@ public class UserSettingsTest {
     private PackageManager mPackageManager;
     @Mock
     private MetricsFeatureProvider mMetricsFeatureProvider;
+    @Mock
+    private CreateUserDialogController mCreateUserDialogController;
 
     private FragmentActivity mActivity;
     private Context mContext;
@@ -212,6 +216,8 @@ public class UserSettingsTest {
         ReflectionHelpers.setField(mFragment, "mMetricsFeatureProvider", mMetricsFeatureProvider);
         ReflectionHelpers.setField(mFragment, "mRemoveGuestOnExitPreferenceController",
                 mock(RemoveGuestOnExitPreferenceController.class));
+        ReflectionHelpers.setField(mFragment, "mCreateUserDialogController",
+                mCreateUserDialogController);
 
         doReturn(mUserManager).when(mActivity).getSystemService(UserManager.class);
         doReturn(mPackageManager).when(mActivity).getPackageManager();
@@ -1750,5 +1756,41 @@ public class UserSettingsTest {
                 .anyMatch(filter -> filter.getSecondaryActivityName().getClassName()
                         .equals(CreateUserActivity.class.getName()));
         assertThat(hasCreateUserRule).isTrue();
+    }
+
+    @Test
+    public void onCreateDialog_addUser_shouldCallCreateDialogWithFullSecondary() {
+        final int dialogId = ReflectionHelpers.getStaticField(
+                UserSettings.class, "DIALOG_USER_PROFILE_EDITOR_ADD_USER");
+
+        mFragment.onCreateDialog(dialogId);
+
+        verify(mCreateUserDialogController).createDialog(
+                any(),
+                any(),
+                anyBoolean(),
+                anyBoolean(),
+                eq(UserManager.USER_TYPE_FULL_SECONDARY),
+                any(),
+                any()
+        );
+    }
+
+    @Test
+    public void onCreateDialog_addRestrictedProfile_shouldCallCreateDialogWithFullRestricted() {
+        final int dialogId = ReflectionHelpers.getStaticField(
+                UserSettings.class, "DIALOG_USER_PROFILE_EDITOR_ADD_RESTRICTED_PROFILE");
+
+        mFragment.onCreateDialog(dialogId);
+
+        verify(mCreateUserDialogController).createDialog(
+                any(),
+                any(),
+                anyBoolean(),
+                anyBoolean(),
+                eq(UserManager.USER_TYPE_FULL_RESTRICTED),
+                any(),
+                any()
+        );
     }
 }
