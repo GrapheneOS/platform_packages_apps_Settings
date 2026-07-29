@@ -1017,6 +1017,7 @@
     <string name="system_settings_screen_purpose" translatable="false">Allows users to modify settings that are directly available within the System Settings page. This includes modifying the circle to search toggle.</string>
     <string name="search_gesture_press_hold_purpose" translatable="false">Whether touch and hold of the home button or the navigation handle will enter circle to search mode.</string>
     <!-- System Settings screen end -->
+    <string name="app_lock_settings_screen_purpose" translatable="false">Allows users to configure app lock settings and select which apps require authentication for access.</string>
     <string name="private_space_auth_purpose" translatable="false">Authenticates to open and manage an existing private Space or initiates the setup of a new private space</string>
     <!-- Binary Transparency screen begin -->
     <string name="binary_transparency_screen_purpose" translatable="false">Allows users to verify the integrity of their device by validating its software information locally or via a trusted device.</string>
