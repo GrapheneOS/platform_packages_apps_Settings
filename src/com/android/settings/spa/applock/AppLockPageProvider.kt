@@ -20,6 +20,7 @@ import android.app.Activity
 import android.app.KeyguardManager
 import android.content.Context
 import android.content.ContextWrapper
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.hardware.biometrics.BiometricPrompt
 import android.os.Build
@@ -27,7 +28,9 @@ import android.os.Bundle
 import android.os.CancellationSignal
 import android.util.Log
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.ActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.annotation.VisibleForTesting
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -78,6 +81,25 @@ object AppLockPageProvider : SettingsPageProvider {
     @Composable
     override fun Page(arguments: Bundle?) {
         AppLockListPage()
+    }
+
+    @VisibleForTesting
+    var injector: Injector = Injector()
+        private set
+
+    /** Sets the [Injector] for testing purposes. */
+    @VisibleForTesting
+    fun setInjectorForTesting(injector: Injector?) {
+        if (!Build.isDebuggable()) {
+            throw SecurityException("Injector should only be set in debuggable builds.")
+        }
+        this.injector = injector ?: Injector()
+    }
+
+    /** An injector class for dependency injection, allowing for easier testing of App Lock. */
+    @VisibleForTesting
+    open class Injector {
+        open fun onPermissionReviewResult(callback: (ActivityResult) -> Unit) {}
     }
 }
 
@@ -195,43 +217,61 @@ private fun rememberAppLockListModel(
     }
     var pendingRecordToEnableAppLock by remember { mutableStateOf<AppLockRecord?>(null) }
 
-    val launcher =
-        rememberLauncherForActivityResult(
-            contract = ActivityResultContracts.StartActivityForResult()
-        ) { result ->
-            if (result.resultCode == Activity.RESULT_OK) {
-                // pendingRecordToEnableAppLock uses [remember], which is scoped to the current
-                // composition and is lost during configuration changes (e.g., screen rotation). In
-                // contrast, pendingPackageToEnableAppLock uses [rememberSaveable], which persists
-                // across configuration changes. If the user rotates the screen while the permission
-                // review dialog is open, pendingRecordToEnableAppLock becomes null, and we
-                // gracefully fall back to enabling App Lock directly via [setPackageAppLockEnabled]
-                // using the persisted package name.
-                val record = pendingRecordToEnableAppLock
-                if (record != null) {
-                    val success = record.controller.setEnabled(enabled = true)
-                    if (!success) {
-                        AppLockResultHelper.showEnablementFailureToast(context, record.label)
-                    }
-                } else {
-                    pendingAppLockEnablement?.let { pending ->
-                        val success =
-                            context.packageManager.setPackageAppLockEnabled(
-                                pending.packageName,
-                                /* enabled= */ true,
-                            )
-                        if (!success) {
-                            AppLockResultHelper.showEnablementFailureToast(
-                                context,
-                                pending.packageLabel,
-                            )
-                        }
-                    }
-                }
-            }
+    val onPermissionReviewResult: (ActivityResult) -> Unit = { result ->
+        val pendingEnablement = pendingAppLockEnablement
+        // Prefer the package name returned in the result Intent over pendingAppLockEnablement
+        // to prevent race conditions if multiple permission review flows were initiated
+        // rapidly.
+        val packageName = result.data?.getStringExtra(Intent.EXTRA_PACKAGE_NAME)
+            ?.takeIf { it.isNotEmpty() } ?: pendingEnablement?.packageName
+        val record = pendingRecordToEnableAppLock
+        // Clear the pending state only if the review that just completed matches the pending
+        // target.
+        if (pendingEnablement != null && packageName == pendingEnablement.packageName) {
             pendingAppLockEnablement = null
             pendingRecordToEnableAppLock = null
         }
+        if (packageName != null && result.resultCode == Activity.RESULT_OK) {
+            // pendingRecordToEnableAppLock uses [remember], which is scoped to the current
+            // composition and is lost during configuration changes (e.g., screen rotation). In
+            // contrast, pendingAppLockEnablement uses [rememberSaveable], which persists
+            // across configuration changes. Furthermore, [packageName] is extracted directly
+            // from the result data. If [record] is null due to a screen rotation while the
+            // review dialog was open, OR if [record] points to a different app because the user
+            // rapidly toggled multiple apps in succession while the review dialog was open, we
+            // gracefully fall back to enabling App Lock directly via [setPackageAppLockEnabled]
+            // for the specific [packageName] returned in the result data (or using the
+            // persisted package name if the result data is not available).
+            if (record != null && record.app.packageName == packageName) {
+                val success = record.controller.setEnabled(enabled = true)
+                if (!success) {
+                    AppLockResultHelper.showEnablementFailureToast(context, record.label)
+                }
+            } else {
+                val success =
+                    context.packageManager.setPackageAppLockEnabled(
+                        packageName,
+                        /* enabled= */ true,
+                    )
+                if (!success && pendingEnablement != null &&
+                    packageName == pendingEnablement.packageName
+                ) {
+                    AppLockResultHelper.showEnablementFailureToast(
+                        context,
+                        pendingEnablement.packageLabel,
+                    )
+                }
+            }
+        }
+    }
+
+    AppLockPageProvider.injector.onPermissionReviewResult(onPermissionReviewResult)
+
+    val launcher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.StartActivityForResult(),
+            onResult = onPermissionReviewResult,
+        )
 
     return remember(context, repository, launcher) {
         AppLockListModel(context, repository) { record, reviewType ->

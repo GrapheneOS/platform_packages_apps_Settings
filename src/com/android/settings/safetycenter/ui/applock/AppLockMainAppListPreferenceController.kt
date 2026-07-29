@@ -212,18 +212,29 @@ constructor(
      * accordingly. If the review is cancelled, the pending package state is cleared without
      * enabling App Lock.
      */
-    internal fun onPermissionReviewResult(resultCode: Int) {
+    internal fun onPermissionReviewResult(resultCode: Int, packageNameFromResult: String? = null) {
         val pendingAppLockEnablement = this.pendingAppLockEnablement
-        this.pendingAppLockEnablement = null
-        if (pendingAppLockEnablement != null && resultCode == Activity.RESULT_OK) {
+        // Prefer the package name returned in the result Intent over pendingAppLockEnablement
+        // to prevent race conditions if multiple permission review flows were initiated rapidly.
+        val packageName = packageNameFromResult?.takeIf { it.isNotEmpty() }
+            ?: pendingAppLockEnablement?.packageName
+
+        // Clear the pending state only if the review that just completed matches the pending
+        // target.
+        if (pendingAppLockEnablement != null &&
+            packageName == pendingAppLockEnablement.packageName
+        ) {
+            this.pendingAppLockEnablement = null
+        }
+
+        if (packageName != null && resultCode == Activity.RESULT_OK) {
             val success =
-                mContext.packageManager.setPackageAppLockEnabled(
-                    pendingAppLockEnablement.packageName,
-                    /* enabled= */ true,
-                )
+                mContext.packageManager.setPackageAppLockEnabled(packageName, /* enabled= */ true)
             if (success) {
-                updateAppLockEnabledState(pendingAppLockEnablement.packageName, isEnabled = true)
-            } else {
+                updateAppLockEnabledState(packageName, isEnabled = true)
+            } else if (pendingAppLockEnablement != null &&
+                packageName == pendingAppLockEnablement.packageName
+            ) {
                 AppLockResultHelper.showEnablementFailureToast(
                     mContext,
                     pendingAppLockEnablement.packageLabel,
