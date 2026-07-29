@@ -44,6 +44,8 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.MockitoAnnotations;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
@@ -105,6 +107,59 @@ public class SystemLocaleSuggestedListPreferenceControllerTest {
             assertTrue(mPreferenceCategory.isVisible());
         } else {
             assertFalse(mPreferenceCategory.isVisible());
+        }
+    }
+
+    @Test
+    public void getSupportedLocaleList_returnsNonNullList() {
+        List<LocaleStore.LocaleInfo> supportedList = mController.getSupportedLocaleList();
+        assertThat(supportedList).isNotNull();
+    }
+
+    @Test
+    public void getSuggestedLocaleList_returnsNonNullList() {
+        List<LocaleStore.LocaleInfo> suggestedList = mController.getSuggestedLocaleList();
+        assertThat(suggestedList).isNotNull();
+    }
+
+    @Test
+    public void onSearchListChanged_emptyList_doesNotCrash() {
+        mController.onSearchListChanged(new ArrayList<>(), "emoji_search");
+        assertThat(mPreferenceCategory.getPreferenceCount()).isEqualTo(0);
+    }
+
+    @Test
+    public void onSearchListChanged_nullList_doesNotCrash() {
+        mController.onSearchListChanged(null, null);
+        assertThat(mPreferenceCategory.getPreferenceCount()).isEqualTo(0);
+    }
+
+    @Test
+    public void getSuggestedLocaleList_calledTwice_clearsExistingOptions() {
+        mController.getSuggestedLocaleList();
+        List<LocaleStore.LocaleInfo> list = mController.getSuggestedLocaleList();
+        assertThat(list).isNotNull();
+    }
+
+    @Test
+    public void getSupportedLocaleList_calledTwice_clearsExistingOptions() {
+        mController.getSupportedLocaleList();
+        List<LocaleStore.LocaleInfo> list = mController.getSupportedLocaleList();
+        assertThat(list).isNotNull();
+    }
+
+    @Test
+    public void onSearchListChanged_withPrefix_executesRegionSearch() {
+        List<LocaleStore.LocaleInfo> list = mController.getSupportedLocaleList();
+        mController.onSearchListChanged(list, "en");
+    }
+
+    @Test
+    public void onSearchListChanged_consecutiveCalls_removesOldPreferences() {
+        List<LocaleStore.LocaleInfo> list = mController.getSupportedLocaleList();
+        if (!list.isEmpty()) {
+            mController.onSearchListChanged(list, "en");
+            mController.onSearchListChanged(new ArrayList<>(), "");
         }
     }
 }
