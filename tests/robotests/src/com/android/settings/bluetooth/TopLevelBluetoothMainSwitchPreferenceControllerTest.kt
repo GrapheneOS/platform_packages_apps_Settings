@@ -191,7 +191,7 @@ class TopLevelBluetoothMainSwitchPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun isAlwaysDiscoverable_flagEnabled_returnsExpected() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 

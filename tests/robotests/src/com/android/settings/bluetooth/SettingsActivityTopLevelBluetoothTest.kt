@@ -108,7 +108,7 @@ class SettingsActivityTopLevelBluetoothTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateHeaderList_topLevelBluetoothEnabled_enablesDesktopAndDisablesLegacy() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
@@ -126,7 +126,7 @@ class SettingsActivityTopLevelBluetoothTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateHeaderList_topLevelBluetoothDisabled_enablesLegacyAndDisablesDesktop() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
@@ -144,7 +144,7 @@ class SettingsActivityTopLevelBluetoothTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateHeaderList_syspropDisabled_enablesLegacyAndDisablesDesktop() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
 
@@ -162,7 +162,7 @@ class SettingsActivityTopLevelBluetoothTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateHeaderList_noBluetoothFeature_disablesBothLegacyAndDesktop() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         packageManager.setSystemFeature(PackageManager.FEATURE_BLUETOOTH, false)
@@ -181,7 +181,7 @@ class SettingsActivityTopLevelBluetoothTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateHeaderList_nonAdminUser_enablesDesktopAndDisablesLegacy() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val userManager = shadowOf(context.getSystemService(UserManager::class.java))

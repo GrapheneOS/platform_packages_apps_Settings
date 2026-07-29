@@ -121,7 +121,7 @@ public class AdvancedConnectedDeviceDashboardFragment extends DashboardFragment 
             new BaseSearchIndexProvider() {
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {
-                    return !DesktopSettingsUtils.isTopLevelBluetoothEnabled();
+                    return !DesktopSettingsUtils.isDesktopSettingsReorgEnabled();
                 }
 
                 @Override

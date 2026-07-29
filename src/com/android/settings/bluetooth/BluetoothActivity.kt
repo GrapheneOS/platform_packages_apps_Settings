@@ -30,7 +30,7 @@ open class BluetoothActivity : SettingsActivity() {
      * custom Bluetooth menu item instead of the default Connected Devices menu item.
      */
     override fun configureHighlightMenuKey(ai: ActivityInfo?): String? {
-        return if (DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+        return if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
             getString(R.string.menu_key_bluetooth)
         } else {
             super.configureHighlightMenuKey(ai)

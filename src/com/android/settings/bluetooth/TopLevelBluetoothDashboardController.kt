@@ -39,7 +39,7 @@ class TopLevelBluetoothDashboardController(private val context: Context, prefere
     @VisibleForTesting var preference: Preference? = null
 
     override fun getAvailabilityStatus(): Int =
-        if (DesktopSettingsUtils.isTopLevelBluetoothEnabled()) AVAILABLE
+        if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) AVAILABLE
         else CONDITIONALLY_UNAVAILABLE
 
     override fun displayPreference(screen: PreferenceScreen) {

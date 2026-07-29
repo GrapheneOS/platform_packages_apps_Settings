@@ -93,7 +93,7 @@ public class BluetoothSliceBuilderTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void getBluetoothSlice_topLevelBluetoothEnabled_returnsTopLevelIntent() {
         ShadowSystemProperties.override(
                 "settings.bluetooth.top_level_bluetooth.enabled", "true");
@@ -104,7 +104,7 @@ public class BluetoothSliceBuilderTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void getBluetoothSlice_topLevelBluetoothDisabled_returnsStandardIntent() {
         ShadowSystemProperties.override(
                 "settings.bluetooth.top_level_bluetooth.enabled", "false");

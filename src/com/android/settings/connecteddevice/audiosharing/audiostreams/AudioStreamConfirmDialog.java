@@ -242,7 +242,7 @@ public class AudioStreamConfirmDialog extends InstrumentedDialogFragment {
                 .setRightButtonOnClickListener(
                         dialog -> {
                             String destination =
-                                    DesktopSettingsUtils.isTopLevelBluetoothEnabled()
+                                    DesktopSettingsUtils.isDesktopSettingsReorgEnabled()
                                             ? TopLevelBluetoothDashboardFragment.class.getName()
                                             : ConnectedDeviceDashboardFragment.class.getName();
                             new SubSettingLauncher(mContext)

@@ -44,7 +44,7 @@ class DashboardFragmentRegistryTopLevelBluetoothDisabledTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun parentToCategoryKeyMap_propDisabled_doesNotContainTopLevelBluetoothFragment() {
         val categoryKey =
             DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP[

@@ -54,7 +54,7 @@ class SettingsInitializeTopLevelBluetoothTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun onReceive_topLevelBluetoothEnabled_enablesDesktopActivityAndDisablesLegacy() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
@@ -82,7 +82,7 @@ class SettingsInitializeTopLevelBluetoothTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun onReceive_flagDisabled_disablesDesktopActivityAndEnablesLegacy() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
@@ -110,7 +110,7 @@ class SettingsInitializeTopLevelBluetoothTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun onReceive_syspropDisabled_disablesDesktopActivityAndEnablesLegacy() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
 

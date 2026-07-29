@@ -49,7 +49,7 @@ class PreviouslyConnectedDeviceBluetoothDashboardFragment : DashboardFragment() 
         val SEARCH_INDEX_DATA_PROVIDER =
             object : BaseSearchIndexProvider(R.xml.previously_connected_bluetooth_devices_desktop) {
                 override fun isPageSearchEnabled(context: Context): Boolean =
-                    DesktopSettingsUtils.isTopLevelBluetoothEnabled()
+                    DesktopSettingsUtils.isDesktopSettingsReorgEnabled()
             }
     }
 }

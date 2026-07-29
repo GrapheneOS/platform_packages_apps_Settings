@@ -104,7 +104,7 @@ public class Settings extends SettingsActivity {
     public static class BluetoothDashboardActivity extends BluetoothActivity {
         @Override
         public String getInitialFragmentName(Intent intent) {
-            if (DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+            if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
                 return TopLevelBluetoothDashboardFragment.class.getName();
             }
 

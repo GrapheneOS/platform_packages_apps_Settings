@@ -93,7 +93,7 @@ class TopLevelBluetoothDashboardControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun getAvailabilityStatus_flagAndSyspropEnabled_returnsAvailable() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
@@ -101,7 +101,7 @@ class TopLevelBluetoothDashboardControllerTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun getAvailabilityStatus_flagDisabled_returnsConditionallyUnavailable() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
@@ -109,7 +109,7 @@ class TopLevelBluetoothDashboardControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun getAvailabilityStatus_syspropDisabled_returnsConditionallyUnavailable() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
 
@@ -117,7 +117,7 @@ class TopLevelBluetoothDashboardControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateSummary_bluetoothOff_showsOff() {
         mockBluetoothAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_OFF }
 
@@ -127,7 +127,7 @@ class TopLevelBluetoothDashboardControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateSummary_bluetoothOn_noConnectedDevices_showsPairToConnect() {
         mockBluetoothAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_ON }
         mockCachedDeviceManager.stub { on { cachedDevicesCopy } doReturn emptyList() }
@@ -137,7 +137,7 @@ class TopLevelBluetoothDashboardControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateSummary_bluetoothOn_hasConnectedDevice_showsFirstDeviceSummary() {
         mockBluetoothAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_ON }
 
@@ -153,7 +153,7 @@ class TopLevelBluetoothDashboardControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun updateSummary_bluetoothOn_multipleConnectedDevices_showsPluralSummary() {
         mockBluetoothAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_ON }
 

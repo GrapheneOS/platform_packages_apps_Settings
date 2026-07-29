@@ -84,7 +84,7 @@ public class BluetoothAutoOnPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void getPreferenceKey_flagDisabled_returnsFixedKey() {
         mController = new BluetoothAutoOnPreferenceController(mContext, "custom_key");
 
@@ -92,7 +92,7 @@ public class BluetoothAutoOnPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void getPreferenceKey_flagEnabled_returnsCustomKey() {
         mController = new BluetoothAutoOnPreferenceController(mContext, "custom_key");
 

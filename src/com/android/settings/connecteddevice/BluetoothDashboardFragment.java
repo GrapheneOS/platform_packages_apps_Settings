@@ -199,7 +199,7 @@ public class BluetoothDashboardFragment extends DashboardFragment {
 
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {
-                    return !DesktopSettingsUtils.isTopLevelBluetoothEnabled();
+                    return !DesktopSettingsUtils.isDesktopSettingsReorgEnabled();
                 }
             };
 

@@ -84,7 +84,7 @@ class TopLevelBluetoothDashboardFragment : DashboardFragment() {
     @VisibleForTesting
     fun isAlwaysDiscoverable(callingAppPackageName: String?, action: String?): Boolean {
         Log.i(TAG, "Dashboard Fragment Always Discoverable: $callingAppPackageName, $action")
-        if (!DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+        if (!DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
             return false
         }
         return if (TextUtils.equals(SLICE_ACTION, action)) false
@@ -102,7 +102,7 @@ class TopLevelBluetoothDashboardFragment : DashboardFragment() {
         val SEARCH_INDEX_DATA_PROVIDER =
             object : BaseSearchIndexProvider(R.xml.top_level_bluetooth_screen) {
                 override fun isPageSearchEnabled(context: Context): Boolean =
-                    DesktopSettingsUtils.isTopLevelBluetoothEnabled()
+                    DesktopSettingsUtils.isDesktopSettingsReorgEnabled()
 
                 override fun getXmlResourcesToIndex(
                     context: Context,

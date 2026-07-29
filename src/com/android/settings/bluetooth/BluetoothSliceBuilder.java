@@ -125,7 +125,7 @@ public class BluetoothSliceBuilder {
         String fragmentName = BluetoothDashboardFragment.class.getName();
         int highlightMenuRes = R.string.menu_key_connected_devices;
 
-        if (DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+        if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
             fragmentName = TopLevelBluetoothDashboardFragment.class.getName();
             highlightMenuRes = R.string.menu_key_bluetooth;
         }

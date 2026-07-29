@@ -203,7 +203,7 @@ public class SettingsInitialize extends BroadcastReceiver {
 
     private void enableTopLevelBluetoothActivity(Context context, PackageManager pm) {
         final boolean showTopLevel = com.android.settings.utils.DesktopSettingsUtils
-                .isTopLevelBluetoothEnabled();
+                .isDesktopSettingsReorgEnabled();
 
         final int enableState = PackageManager.COMPONENT_ENABLED_STATE_ENABLED;
         final int disableState = PackageManager.COMPONENT_ENABLED_STATE_DISABLED;

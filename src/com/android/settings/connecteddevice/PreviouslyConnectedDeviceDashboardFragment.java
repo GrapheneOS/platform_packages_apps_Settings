@@ -105,7 +105,7 @@ public class PreviouslyConnectedDeviceDashboardFragment extends DashboardFragmen
             new BaseSearchIndexProvider(R.xml.previously_connected_devices) {
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {
-                    return !DesktopSettingsUtils.isTopLevelBluetoothEnabled();
+                    return !DesktopSettingsUtils.isDesktopSettingsReorgEnabled();
                 }
             };
 }

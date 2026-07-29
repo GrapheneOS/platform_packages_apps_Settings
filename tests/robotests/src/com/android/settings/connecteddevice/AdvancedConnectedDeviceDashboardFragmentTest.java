@@ -88,7 +88,7 @@ public class AdvancedConnectedDeviceDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void isPageSearchEnabled_topLevelBluetoothEnabled_returnsFalse() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true");
 
@@ -101,7 +101,7 @@ public class AdvancedConnectedDeviceDashboardFragmentTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void isPageSearchEnabled_topLevelBluetoothDisabled_returnsTrue() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false");
 

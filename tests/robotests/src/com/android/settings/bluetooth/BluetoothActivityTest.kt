@@ -66,7 +66,7 @@ class BluetoothActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun configureHighlightMenuKey_flagAndSyspropEnabled_returnsBluetoothKey() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
@@ -84,7 +84,7 @@ class BluetoothActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun configureHighlightMenuKey_flagDisabled_returnsSuperKey() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
@@ -103,7 +103,7 @@ class BluetoothActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun configureHighlightMenuKey_syspropDisabled_returnsSuperKey() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
 

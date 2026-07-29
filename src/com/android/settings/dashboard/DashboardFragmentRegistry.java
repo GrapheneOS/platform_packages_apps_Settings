@@ -88,7 +88,7 @@ public class DashboardFragmentRegistry {
                 NetworkDashboardFragment.class.getName(), CategoryKey.CATEGORY_NETWORK);
         PARENT_TO_CATEGORY_KEY_MAP.put(MobileNetworkSettings.class.getName(),
                 CategoryKey.CATEGORY_MOBILE_NETWORK);
-        if (DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+        if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
             PARENT_TO_CATEGORY_KEY_MAP.put(TopLevelBluetoothDashboardFragment.class.getName(),
                     CategoryKey.CATEGORY_BLUETOOTH);
         }

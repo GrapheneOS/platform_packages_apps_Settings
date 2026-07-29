@@ -841,7 +841,7 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
                 .setRightButtonOnClickListener(
                         dialog -> {
                             String destination =
-                                    DesktopSettingsUtils.isTopLevelBluetoothEnabled()
+                                    DesktopSettingsUtils.isDesktopSettingsReorgEnabled()
                                             ? TopLevelBluetoothDashboardFragment.class.getName()
                                             : ConnectedDeviceDashboardFragment.class.getName();
                             new SubSettingLauncher(mContext)

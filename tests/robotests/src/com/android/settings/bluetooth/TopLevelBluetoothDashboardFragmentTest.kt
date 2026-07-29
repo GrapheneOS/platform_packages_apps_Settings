@@ -77,7 +77,7 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun isAlwaysDiscoverable_flagDisabled_returnsFalse() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
         assertThat(fragment.isAlwaysDiscoverable(Utils.SETTINGS_PACKAGE_NAME, "some_action"))
@@ -85,7 +85,7 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun isAlwaysDiscoverable_sliceAction_returnsFalse() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val sliceAction = "com.android.settings.SEARCH_RESULT_TRAMPOLINE"
@@ -94,7 +94,7 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun isAlwaysDiscoverable_callingPackageSettings_returnsTrue() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         assertThat(fragment.isAlwaysDiscoverable(Utils.SETTINGS_PACKAGE_NAME, "some_action"))
@@ -102,7 +102,7 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun isAlwaysDiscoverable_callingPackageSystemUi_returnsTrue() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         assertThat(fragment.isAlwaysDiscoverable(Utils.SYSTEMUI_PACKAGE_NAME, "some_action"))
@@ -110,21 +110,21 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun isAlwaysDiscoverable_otherCallingPackage_returnsFalse() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         assertThat(fragment.isAlwaysDiscoverable("com.example.otherapp", "some_action")).isFalse()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun isAlwaysDiscoverable_nullCallingPackage_returnsFalse() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         assertThat(fragment.isAlwaysDiscoverable(null, "some_action")).isFalse()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun onAttach_initializesPreferenceControllers() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val activity = Robolectric.buildActivity(FragmentActivity::class.java).create().get()
@@ -132,7 +132,7 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun onStartAndOnStop_executesWithoutError() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val intent = Intent("android.settings.BLUETOOTH_SETTINGS")
@@ -146,7 +146,7 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun searchIndexProvider_flagDisabled_returnsEmpty() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val provider = TopLevelBluetoothDashboardFragment.SEARCH_INDEX_DATA_PROVIDER
@@ -155,7 +155,7 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun searchIndexProvider_flagAndSyspropEnabled_returnsCorrectXml() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val provider = TopLevelBluetoothDashboardFragment.SEARCH_INDEX_DATA_PROVIDER
@@ -166,7 +166,7 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun searchIndexProvider_syspropDisabled_returnsEmpty() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
         val provider = TopLevelBluetoothDashboardFragment.SEARCH_INDEX_DATA_PROVIDER

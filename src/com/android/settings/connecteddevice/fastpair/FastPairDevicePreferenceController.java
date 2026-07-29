@@ -103,7 +103,7 @@ public class FastPairDevicePreferenceController extends BasePreferenceController
         super.displayPreference(screen);
         mPreferenceGroup = screen.findPreference(getPreferenceKey());
         if (mPreferenceGroup != null) {
-            if (DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+            if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
                 mSeeAllPreference =
                         mPreferenceGroup.findPreference(BLUETOOTH_PAGE_KEY_SEE_ALL);
             } else {

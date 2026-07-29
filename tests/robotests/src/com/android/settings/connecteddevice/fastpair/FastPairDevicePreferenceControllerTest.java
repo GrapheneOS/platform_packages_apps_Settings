@@ -257,7 +257,7 @@ public class FastPairDevicePreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void displayPreference_flagDisabled_findsFixedSeeAllKey() {
         FastPairDevicePreferenceController controller =
                 new FastPairDevicePreferenceController(mContext, "custom_key");
@@ -273,7 +273,7 @@ public class FastPairDevicePreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void displayPreference_flagEnabled_findsFixedBluetoothPageSeeAllKey() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true");
         FastPairDevicePreferenceController controller =

@@ -841,7 +841,7 @@ public class SettingsActivity extends SettingsBaseActivity
         final UserManager um = UserManager.get(this);
         final boolean isAdmin = um.isAdminUser();
         final boolean showTopLevelBluetooth =
-                DesktopSettingsUtils.isTopLevelBluetoothEnabled();
+                DesktopSettingsUtils.isDesktopSettingsReorgEnabled();
         boolean somethingChanged = false;
         final String packageName = getPackageName();
         final StringBuilder changedList = new StringBuilder();
