@@ -50,7 +50,6 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="@string/private_dns_title"
-                android:theme="@style/Theme.Settings"
                 app:endIconMode="clear_text"
                 app:errorEnabled="true">
 
