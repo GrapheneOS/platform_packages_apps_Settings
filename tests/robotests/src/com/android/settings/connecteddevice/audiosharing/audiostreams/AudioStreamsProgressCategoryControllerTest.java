@@ -1187,13 +1187,206 @@ public class AudioStreamsProgressCategoryControllerTest {
         assertThat(handler).isInstanceOf(SourceLostState.class);
     }
 
+    @Test
+    public void testSetScanningIconSpinning_notConnected_showsProgress() {
+        mController.displayPreference(mScreen);
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+
+        mController.setScanningIconSpinning(true);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference).setProgress(true);
+    }
+
+    @Test
+    public void testSetScanningIconSpinning_userConnected_hidesProgress() {
+        mController.displayPreference(mScreen);
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(ALREADY_CONNECTED_BROADCAST_ID, STREAMING));
+
+        mController.setScanningIconSpinning(true);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference).setProgress(false);
+    }
+
+    @Test
+    public void testIsUserConnectedToAudioStream_connectedHelperNotEmpty_returnsTrue() {
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(ALREADY_CONNECTED_BROADCAST_ID, STREAMING));
+
+        assertThat(mController.isUserConnectedToAudioStream()).isTrue();
+    }
+
+    @Test
+    public void testIsUserConnectedToAudioStream_preferenceMapHasSourceAdded_returnsTrue() {
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+        when(mMetadata.getBroadcastId()).thenReturn(NEWLY_FOUND_BROADCAST_ID);
+        mController.handleSourceFound(mMetadata);
+        mController.handleSourceStreaming(mSourceDevice,
+            createConnectedMock(NEWLY_FOUND_BROADCAST_ID));
+
+        assertThat(mController.isUserConnectedToAudioStream()).isTrue();
+    }
+
+    @Test
+    public void testIsUserConnectedToAudioStream_preferenceMapHasSourcePresent_returnsTrue() {
+        mSetFlagsRule.enableFlags(FLAG_AUDIO_SHARING_HYSTERESIS_MODE_FIX);
+        mController = new TestController(mContext, KEY);
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+        when(mMetadata.getBroadcastId()).thenReturn(NEWLY_FOUND_BROADCAST_ID);
+        mController.handleSourceFound(mMetadata);
+        mController.handleSourcePaused(
+                mSourceDevice, createPausedMock(NEWLY_FOUND_BROADCAST_ID));
+
+        assertThat(mController.isUserConnectedToAudioStream()).isTrue();
+    }
+
+    @Test
+    public void testIsUserConnectedToAudioStream_noConnectedSourcesOrPreferences_returnsFalse() {
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+        when(mMetadata.getBroadcastId()).thenReturn(NEWLY_FOUND_BROADCAST_ID);
+        mController.handleSourceFound(mMetadata);
+
+        assertThat(mController.isUserConnectedToAudioStream()).isFalse();
+    }
+
+    @Test
+    public void testUpdateCategoryProgress_whenScanningAndConnected_hidesProgress() {
+        mController.displayPreference(mScreen);
+        when(mAudioStreamScanHelper.hasStartedScanning()).thenReturn(true);
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(ALREADY_CONNECTED_BROADCAST_ID, STREAMING));
+
+        mController.setScanningIconSpinning(true);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference).setProgress(false);
+    }
+
+    @Test
+    public void testUpdateCategoryProgress_whenScanningAndNotConnected_showsProgress() {
+        mController.displayPreference(mScreen);
+        when(mAudioStreamScanHelper.hasStartedScanning()).thenReturn(true);
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+
+        mController.setScanningIconSpinning(true);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference).setProgress(true);
+    }
+
+    @Test
+    public void testUpdateCategoryProgress_whenNotScanning_hidesProgress() {
+        mController.displayPreference(mScreen);
+        when(mAudioStreamScanHelper.hasStartedScanning()).thenReturn(false);
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+
+        mController.setScanningIconSpinning(false);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference).setProgress(false);
+    }
+
+    @Test
+    public void testRemovePreference_categoryPreferenceNotNull_removesPreferenceAndUpdates() {
+        AudioStreamsProgressCategoryController realController =
+                new AudioStreamsProgressCategoryController(mContext, KEY);
+        realController.displayPreference(mScreen);
+        AudioStreamPreference preference = mock(AudioStreamPreference.class);
+
+        realController.removePreference(preference);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference).removePreference(preference);
+        verify(mPreference).setProgress(anyBoolean());
+    }
+
+    @Test
+    public void testRemovePreference_categoryPreferenceNull_doesNothing() {
+        AudioStreamsProgressCategoryController realController =
+                new AudioStreamsProgressCategoryController(mContext, KEY);
+        AudioStreamPreference preference = mock(AudioStreamPreference.class);
+
+        realController.removePreference(preference);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference, never()).removePreference(any());
+    }
+
+    @Test
+    public void testMoveToState_realController_addsPreferenceAndUpdatesProgress() {
+        AudioStreamsProgressCategoryController realController =
+                new AudioStreamsProgressCategoryController(mContext, KEY);
+        realController.displayPreference(mScreen);
+        AudioStreamPreference preference = mock(AudioStreamPreference.class);
+        when(preference.getAudioStreamState()).thenReturn(AudioStreamState.SYNCED);
+
+        realController.moveToState(preference, AudioStreamState.SYNCED);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference).addAudioStreamPreference(eq(preference), any());
+        verify(mPreference).setProgress(anyBoolean());
+    }
+
+    @Test
+    public void testMoveToState_categoryPreferenceNull_doesNotAddPreference() {
+        AudioStreamsProgressCategoryController realController =
+                new AudioStreamsProgressCategoryController(mContext, KEY);
+        AudioStreamPreference preference = mock(AudioStreamPreference.class);
+        when(preference.getAudioStreamState()).thenReturn(AudioStreamState.SYNCED);
+
+        realController.moveToState(preference, AudioStreamState.SYNCED);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference, never()).addAudioStreamPreference(any(), any());
+    }
+
+    @Test
+    public void testHandleSourceRemoved_sourceNotConnected_movesBackToSynced() {
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+        when(mMetadata.getBroadcastId()).thenReturn(NEWLY_FOUND_BROADCAST_ID);
+        mController.handleSourceFound(mMetadata);
+        mController.handleSourceStreaming(
+                mSourceDevice, createConnectedMock(NEWLY_FOUND_BROADCAST_ID));
+
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+        mController.handleSourceRemoved();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mController, times(3)).moveToState(any(), any());
+    }
+
     private static BluetoothLeBroadcastReceiveState createConnectedMock(int id) {
         var connected = mock(BluetoothLeBroadcastReceiveState.class);
         List<Long> bisSyncState = new ArrayList<>();
         bisSyncState.add(1L);
         when(connected.getBroadcastId()).thenReturn(id);
         when(connected.getBisSyncState()).thenReturn(bisSyncState);
+        BluetoothDevice sourceDevice = mock(BluetoothDevice.class);
+        when(sourceDevice.getAddress()).thenReturn("00:11:22:33:44:55");
+        when(connected.getSourceDevice()).thenReturn(sourceDevice);
         return connected;
+    }
+
+    private static BluetoothLeBroadcastReceiveState createPausedMock(int id) {
+        var paused = mock(BluetoothLeBroadcastReceiveState.class);
+        when(paused.getBroadcastId()).thenReturn(id);
+        when(paused.getPaSyncState())
+                .thenReturn(BluetoothLeBroadcastReceiveState.PA_SYNC_STATE_SYNCHRONIZED);
+        when(paused.getBisSyncState()).thenReturn(java.util.Collections.emptyList());
+        BluetoothDevice sourceDevice = mock(BluetoothDevice.class);
+        when(sourceDevice.getAddress()).thenReturn("00:11:22:33:44:55");
+        when(paused.getSourceDevice()).thenReturn(sourceDevice);
+        return paused;
     }
 
     static class TestController extends AudioStreamsProgressCategoryController {
