@@ -16,11 +16,17 @@
 
 package com.android.settings.notification
 
+import android.Manifest.permission.WRITE_SECURE_SETTINGS
+import android.provider.Settings.Secure
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settings.notification.LockScreenNotificationsGlobalPreferenceController.OFF
+import com.android.settings.notification.LockScreenNotificationsGlobalPreferenceController.ON
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 @ProvidePreferenceScreen(LockScreenNotificationsApiScreen.KEY)
 class LockScreenNotificationsApiScreen :
@@ -32,9 +38,41 @@ class LockScreenNotificationsApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
+
+        preference(
+            key = KEY_LOCK_SCREEN_NOTIFICATIONS,
+            purpose = R.string.lock_screen_notification_global_pref_purpose,
+            type = AnyBoolean,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+
+            sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
+
+            get {
+                execute {
+                    Secure.getInt(
+                        context.contentResolver,
+                        Secure.LOCK_SCREEN_SHOW_NOTIFICATIONS,
+                        OFF,
+                    ) == ON
+                }
+            }
+
+            set {
+                permissions(WRITE_SECURE_SETTINGS)
+                execute { value ->
+                    Secure.putInt(
+                        context.contentResolver,
+                        Secure.LOCK_SCREEN_SHOW_NOTIFICATIONS,
+                        if (value) ON else OFF,
+                    )
+                }
+            }
+        }
     }
 
     companion object {
         const val KEY = "lock_screen_notifications"
+        const val KEY_LOCK_SCREEN_NOTIFICATIONS = "prf_lock_screen_notification_global_enabled"
     }
 }

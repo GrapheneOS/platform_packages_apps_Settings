@@ -4101,6 +4101,24 @@
       }
     },
     {
+      "screenKey": "lock_screen_notifications",
+      "prefKey": "prf_lock_screen_notification_global_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether notifications are shown on the lock screen",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "long_press_power_pref_screen",
       "prefKey": "prf_power_button_long_press_selector",
       "type": "CustomEnum:com.android.settings.gestures.LongPressPowerActions",
