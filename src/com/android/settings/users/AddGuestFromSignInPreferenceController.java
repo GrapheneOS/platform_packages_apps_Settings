@@ -101,6 +101,7 @@ public class AddGuestFromSignInPreferenceController extends TogglePreferenceCont
         for (UserInfo user : usersWithAddUserRestriction) {
             restrictedSwitchPreference.checkRestrictionAndSetDisabled(
                     UserManager.DISALLOW_ADD_USER, user.id);
+            restrictedSwitchPreference.setSupervisionOverridable(false);
             if (restrictedSwitchPreference.isDisabledByAdmin()) {
                 return;
             }
