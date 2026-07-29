@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
@@ -24,6 +25,7 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.colorandmotion.ui.RemoveAnimationsPreference
+import com.android.settings.testutils.MetricsRule
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settingslib.datastore.KeyValueStore
@@ -56,6 +58,7 @@ class RemoveAnimationsSwitchItemControllerTest {
 
     @get:Rule val settingsStoreRule = SettingsStoreRule()
     @get:Rule val setFlagsRule = SetFlagsRule()
+    @get:Rule val metricsRule = MetricsRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val item = SwitchItem(context, null)
@@ -79,6 +82,15 @@ class RemoveAnimationsSwitchItemControllerTest {
             true,
         )
         controller = RemoveAnimationsSwitchItemController(context, item)
+    }
+
+    @Test
+    fun getMetricsCategory_returnsCorrectCategory() {
+        val expectedCategory = SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SCREEN_REMOVE_ANIMATIONS
+
+        val metricsCategory = controller.metricsCategory
+
+        assertThat(metricsCategory).isEqualTo(expectedCategory)
     }
 
     @Test
@@ -261,16 +273,29 @@ class RemoveAnimationsSwitchItemControllerTest {
         capturedListener.onCheckedChange(mockSwitchItem, true)
 
         verify(mockDataStore).setBoolean(eq(RemoveAnimationsPreference.KEY), eq(true))
+        verify(metricsRule.metricsFeatureProvider)
+            .changed(
+                eq(SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SCREEN_REMOVE_ANIMATIONS),
+                eq(RemoveAnimationsPreference.KEY),
+                eq(1),
+            )
     }
 
     @Test
     @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onItemSelected_withMockStore_togglesSwitchState() {
-        mockSwitchItem.stub { on { isChecked } doReturn false }
+        mockSwitchItem.stub { on { isChecked } doReturn true }
+        mockDataStore.stub { on { getBoolean(RemoveAnimationsPreference.KEY) } doReturn true }
 
         controllerWithMockStore.onItemSelected(mock())
 
-        verify(mockDataStore).setBoolean(eq(RemoveAnimationsPreference.KEY), eq(true))
+        verify(mockDataStore).setBoolean(RemoveAnimationsPreference.KEY, false)
+        verify(metricsRule.metricsFeatureProvider)
+            .changed(
+                eq(SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SCREEN_REMOVE_ANIMATIONS),
+                eq(RemoveAnimationsPreference.KEY),
+                eq(0),
+            )
     }
 
     @Test

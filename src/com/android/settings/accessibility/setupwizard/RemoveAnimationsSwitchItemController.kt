@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
@@ -32,6 +33,8 @@ class RemoveAnimationsSwitchItemController(
     private val metadata: RemoveAnimationsPreference = RemoveAnimationsPreference(),
     private val removeAnimationsDataStore: KeyValueStore = metadata.storage(context),
 ) : BaseItemController<SwitchItem>(item) {
+
+    override val metricsCategory: Int = SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SCREEN_REMOVE_ANIMATIONS
 
     private val key = metadata.key
     private var removeAnimationsObserver: KeyedObserver<String>? = null
@@ -75,6 +78,7 @@ class RemoveAnimationsSwitchItemController(
         if (removeAnimationsDataStore.getBoolean(key) == value) {
             return
         }
+        logItemValueChanged(key = key, value = if (value) 1 else 0)
         removeAnimationsDataStore.setBoolean(key, value)
     }
 }
