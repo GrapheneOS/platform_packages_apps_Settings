@@ -41,6 +41,7 @@ import androidx.credentials.CreateCredentialResponse;
 import androidx.credentials.CreatePasswordRequest;
 import androidx.credentials.CredentialManager;
 import androidx.credentials.CredentialManagerCallback;
+import androidx.credentials.exceptions.CreateCredentialCancellationException;
 import androidx.credentials.exceptions.CreateCredentialException;
 import androidx.credentials.exceptions.CreateCredentialNoCreateOptionException;
 
@@ -65,8 +66,8 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
     private static final String ARG_SUBSCRIPTION_ID = "subscription_id";
 
     /**
-     * The number of characters to extract from the end of the SIM's ICCID
-     * to append to the generated username.
+     * The number of characters to extract from the end of the SIM's ICCID to append to the
+     * generated username.
      */
     private static final int ICCID_SUFFIX_LENGTH = 4;
 
@@ -77,9 +78,8 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
 
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
-    static DisplaySimPinDialogFragment newInstance(String title, String message,
-                                                   @Nullable String pin,
-                                                   int subscriptionId) {
+    static DisplaySimPinDialogFragment newInstance(
+            String title, String message, @Nullable String pin, int subscriptionId) {
         DisplaySimPinDialogFragment f = new DisplaySimPinDialogFragment();
 
         Bundle args = new Bundle();
@@ -100,16 +100,17 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         mTitle = args.getString(ARG_TITLE);
         mMessage = args.getString(ARG_MESSAGE);
         mPin = args.getString(ARG_PIN);
-        mSubscriptionId = args.getInt(ARG_SUBSCRIPTION_ID,
-                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        mSubscriptionId =
+                args.getInt(ARG_SUBSCRIPTION_ID, SubscriptionManager.INVALID_SUBSCRIPTION_ID);
 
         mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(requireContext());
     }
 
     @Override
     public @NonNull Dialog onCreateDialog(@Nullable Bundle savedInstanceState) {
-        View view = LayoutInflater.from(requireContext())
-                .inflate(R.layout.dialog_sim_pin_display, null);
+        View view =
+                LayoutInflater.from(requireContext())
+                        .inflate(R.layout.dialog_sim_pin_display, null);
         TextView titleView = view.findViewById(R.id.dialog_title);
         TextView messageView = view.findViewById(R.id.dialog_message);
         Button okButton = view.findViewById(R.id.ok_button);
@@ -161,13 +162,13 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
                     public void onError(CreateCredentialException e) {
                         if (e instanceof CreateCredentialNoCreateOptionException) {
                             Log.w(TAG, "No credential manager available to save the PIN.");
+                        } else if (e instanceof CreateCredentialCancellationException) {
+                            Log.d(TAG, "User cancelled saving PIN to Credential Manager.");
                         } else {
                             Log.e(TAG, "Failed to save SIM PIN to Credential Manager.", e);
                         }
-                        dismissSafely();
                     }
-                }
-        );
+                });
     }
 
     private void dismissSafely() {
@@ -210,9 +211,10 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
             return phoneNumber;
         }
 
-        String countryIso = (info != null && !TextUtils.isEmpty(info.getCountryIso()))
-                ? info.getCountryIso().toUpperCase(Locale.ROOT)
-                : null;
+        String countryIso =
+                (info != null && !TextUtils.isEmpty(info.getCountryIso()))
+                        ? info.getCountryIso().toUpperCase(Locale.ROOT)
+                        : null;
 
         // If country ISO is missing, return the raw phone number directly
         if (TextUtils.isEmpty(countryIso)) {
@@ -225,8 +227,8 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
 
     @VisibleForTesting
     String getSimUsername(Context context, int subscriptionId) {
-        SubscriptionManager subscriptionManager = context.getSystemService(
-                SubscriptionManager.class);
+        SubscriptionManager subscriptionManager =
+                context.getSystemService(SubscriptionManager.class);
         if (subscriptionManager == null) {
             return context.getString(R.string.sim_credential_manager_username_suffix);
         }
@@ -235,9 +237,10 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
 
         String carrier = null;
         if (info != null) {
-            CharSequence name = !TextUtils.isEmpty(info.getDisplayName())
-                    ? info.getDisplayName()
-                    : info.getCarrierName();
+            CharSequence name =
+                    !TextUtils.isEmpty(info.getDisplayName())
+                            ? info.getDisplayName()
+                            : info.getCarrierName();
             if (!TextUtils.isEmpty(name)) {
                 carrier = name.toString();
             }
@@ -262,15 +265,12 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         boolean hasIdentifier = !TextUtils.isEmpty(identifier);
 
         if (hasCarrier && hasIdentifier) {
-            return context.getString(
-                    R.string.sim_pin_username_dual_parameter, carrier, identifier);
+            return context.getString(R.string.sim_pin_username_dual_parameter, carrier, identifier);
         } else if (hasCarrier || hasIdentifier) {
             return context.getString(
-                    R.string.sim_pin_username_single_parameter,
-                    hasCarrier ? carrier : identifier);
+                    R.string.sim_pin_username_single_parameter, hasCarrier ? carrier : identifier);
         } else {
             return context.getString(R.string.sim_credential_manager_username_suffix);
         }
     }
-
 }
