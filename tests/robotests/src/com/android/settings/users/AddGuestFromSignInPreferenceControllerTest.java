@@ -21,6 +21,8 @@ import static android.os.Flags.FLAG_LOGIN_ADD_USER_ENFORCEMENT;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
@@ -126,33 +128,43 @@ public class AddGuestFromSignInPreferenceControllerTest {
 
     @Test
     @EnableFlags(FLAG_DISALLOW_ADD_GUEST)
-    public void displayPref_admin_addUserRestricted_shouldDisablePreference() {
+    public void updateState_admin_addUserRestricted_shouldDisablePreference() {
         mUserManager.setIsAdminUser(true);
+        android.content.pm.UserInfo systemUser =
+                new android.content.pm.UserInfo(UserHandle.USER_SYSTEM, "system", 0);
+        systemUser.userType = UserManager.USER_TYPE_FULL_SYSTEM;
+        mUserManager.addAliveUser(systemUser);
         mUserManager.setUserRestriction(UserHandle.SYSTEM, UserManager.DISALLOW_ADD_USER, true);
 
-        mController.updateState(mPreference);
-        mController.displayPreference(mScreen);
+        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
+        when(preference.isDisabledByAdmin()).thenReturn(false);
 
-        assertThat(mPreference.isVisible()).isTrue();
-        assertThat(mPreference.isEnabled()).isFalse();
-        assertThat(mPreference.isChecked()).isFalse();
+        mController.updateState(preference);
+
+        verify(preference)
+                .checkRestrictionAndSetDisabled(
+                        UserManager.DISALLOW_ADD_USER, UserHandle.USER_SYSTEM);
+        verify(preference).setEnabled(false);
+        verify(preference).setChecked(false);
     }
 
     @Test
     @EnableFlags({FLAG_DISALLOW_ADD_GUEST, FLAG_LOGIN_ADD_USER_ENFORCEMENT})
-    public void displayPref_admin_secondaryUserRestricted_shouldDisablePreference() {
+    public void updateState_admin_secondaryUserRestricted_shouldDisablePreference() {
         mUserManager.setIsAdminUser(true);
         android.content.pm.UserInfo user = new android.content.pm.UserInfo(10, "secondary", 0);
         user.userType = UserManager.USER_TYPE_FULL_SECONDARY;
         mUserManager.addAliveUser(user);
         mUserManager.setUserRestriction(user.getUserHandle(), UserManager.DISALLOW_ADD_USER, true);
 
-        mController.updateState(mPreference);
-        mController.displayPreference(mScreen);
+        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
+        when(preference.isDisabledByAdmin()).thenReturn(true);
 
-        assertThat(mPreference.isVisible()).isTrue();
-        assertThat(mPreference.isEnabled()).isFalse();
-        assertThat(mPreference.isChecked()).isFalse();
+        mController.updateState(preference);
+
+        verify(preference).checkRestrictionAndSetDisabled(UserManager.DISALLOW_ADD_USER, 10);
+        verify(preference, never()).setEnabled(false);
+        verify(preference).setChecked(false);
     }
 
     @Test
