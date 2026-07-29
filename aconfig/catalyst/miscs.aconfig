@@ -22,3 +22,11 @@ flag {
   description: "Flag for core migrations in 26Q4"
   bug: "483615178"
 }
+
+
+flag {
+  name: "catalyst_schema_26q4"
+  namespace: "android_settings"
+  description: "Flag for enabling 26Q4 schema"
+  bug: "505638004"
+}
