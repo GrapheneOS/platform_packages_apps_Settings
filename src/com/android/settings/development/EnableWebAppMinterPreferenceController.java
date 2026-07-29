@@ -47,7 +47,7 @@ public class EnableWebAppMinterPreferenceController extends DeveloperOptionsPref
 
     @Override
     public boolean isAvailable() {
-        if (com.android.webapp.flags.Flags.enableWebAppServiceByDefault()) {
+        if (com.android.webapp.flags.Flags.enableWebAppServiceByDefaultV2()) {
             return false;
         }
 
