@@ -72,6 +72,8 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Маргааш автоматаар асаах"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Та Bluetooth-г унтраавал энэ нь дараагийн өдөр дахин асна"</string>
+    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
+    <skip />
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Баруун чих хослуулах"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Зүүн чих хослуулах"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Нөгөө чихээ хослуулах"</string>
@@ -158,6 +160,8 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Мессежинд хандах хүсэлт"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Бусад төхөөрөмжид “<xliff:g id="DEVICE_NAME">^1</xliff:g>”-р харагдана"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Бусад төхөөрөмжид холбогдохын тулд Bluetooth-г асаана уу."</string>
+    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
+    <skip />
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Таны төхөөрөмж"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Шинэ төхөөрөмж хослуулах"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth A2DP техник хангамжийн шилжүүлэлтийг идэвхгүй болгох"</string>
@@ -667,7 +671,8 @@
     <string name="privacy_header" msgid="5526002421324257007">"Нууцлал"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Ажлын профайл"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Хаалттай орон зай"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"Хувийн аппуудыг түгжээтэй, далд байлгах"</string>
+    <!-- no translation found for private_space_summary (1889597096023175712) -->
+    <skip />
     <string name="private_space_description" msgid="4059594203775816136">"Хувийн аппуудыг та нуух эсвэл түгжих боломжтой тусдаа орон зайд байлгаарай"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Администратор Хаалттай орон зай үүсгэхийг зөвшөөрсөн байх ёстой бөгөөд профайл үүсгэх хязгаар дуусаагүй байх ёстой"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Администратор Хаалттай орон зай үүсгэхийг идэвхгүй болгосон"</string>
@@ -976,16 +981,11 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Нарийвчилсан NFC лог нь зөвхөн хөгжүүлэлтийн зориулалттай. Нэмэлт NFC өгөгдлийг алдааны мэдээнд багтаасан бөгөөд энэ нь хувийн мэдээлэл агуулж байж магадгүй. Энэ тохиргоог өөрчлөхийн тулд төхөөрөмжөө дахин эхлүүлнэ үү."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Дахин эхлүүлэх"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Гадаад дэлгэц"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
+    <string name="connect_display_preference_title" msgid="3252761239843693647">"Дэлгэц холбох"</string>
+    <string name="connect_wireless_display_page_title" msgid="3723434561185661164">"Утасгүй дэлгэцэд холбох"</string>
+    <string name="available_displays_category_title" msgid="6218006960990404737">"Боломжтой дэлгэцүүд"</string>
+    <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Утасгүй дэлгэц байхгүй"</string>
+    <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Таны дэлгэц ойролцоо бөгөөд ижил Wi-Fi сүлжээнд байгаа эсэхийг шалгана уу"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Бүрэлдэхүүн дэлгэц"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Юниверсал курсор"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Дэлгэцүүдийн хооронд хулганаа зөөнө үү"</string>
@@ -1554,7 +1554,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM-н хамгаалалт"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM түгжээ"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM-н хамгаалалт"</string>
-    <string name="sim_protection_page_header" msgid="8091279884517092228">"Та SIM картаа ПИН-ээр хамгаалах боломжтой тул үүнийг энэ төхөөрөмжөөс хассан тохиолдолд ашиглах боломжгүй"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Та SIM-ээ энэ төхөөрөмжөөс салгасан үед түгжээг нь тайлахад ПИН код шаарддаг болгож хамгаалах боломжтой"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Энэ төхөөрөмжөөс eSIM-г хасах боломжгүй"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Таныг SIM картаа ПИН-ээр хамгаалахад төхөөрөмжөө дахин эхлүүлэх, үйлдвэрийн тохиргоонд шинэчлэх эсвэл SIM-ээ авахад карт автоматаар түгжигдэнэ. Өгөгдмөлөөр таныг төхөөрөмжийнхөө түгжээг тайлахад таны төхөөрөмж SIM-н тань түгжээг автоматаар тайлна.\n\nТа мөн ПИН оруулж SIM картынхаа түгжээг гар аргаар тайлахаар сонгож болно. eSIM-г мөн гар аргаар хамгаалах боломжтой.\n\nТаны SIM түгжээтэй байсан ч яаралтай тусламжийн дуудлага хийх боломжтой."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM-г түгжинэ үү"</string>
@@ -1591,9 +1591,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"ПИН авч чадсангүй"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g>-н SIM-н ПИН"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"ПИН: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nЭнэ ПИН-г хэнтэй ч бүү хуваалцаарай."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Утсыг ашиглахад ПИН шаардах"</string>
-    <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-н ПИН-г Android-с удирддаг"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Утас ашиглахад ПИН шаардлагатай"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM-г ашиглахад ПИН шаардлагагүй"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"SIM-н түгжээг тайлахын тулд төхөөрөмжийн түгжээг тайлна уу"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM-н түгжээг тайлахын тулд ПИН оруулна уу"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM-н автомат хамгаалалтад түгжээтэй дэлгэц шаардлагатай бөгөөд одоогоор зөвхөн гараар удирдах боломжтой"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM-н хамгаалалтын асаах бол ПИН оруулна уу"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Үргэлжлүүлэхийн тулд одоогийн SIM-н ПИН-ээ оруулна уу"</string>
@@ -1612,10 +1612,8 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"ПИН-үүд таарахгүй байна"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ПИН буруу байна. # оролдлого үлдсэн.}other{ПИН буруу байна. # оролдлого үлдсэн.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"SIM-н ПИН-ээ оруулна уу"</string>
-    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
-    <skip />
+    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# оролдлого үлдсэн}other{# оролдлого үлдсэн}}"</string>
+    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Үргэлжлүүлэхийн тулд SIM-н ПИН-ээ оруулна уу (# оролдлого үлдсэн).}other{Үргэлжлүүлэхийн тулд SIM-н ПИН-ээ оруулна уу (# оролдлого үлдсэн).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"SIM-н шинэ ПИН-ээ оруулна уу"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"SIM-н шинэ ПИН-ээ дахин оруулна уу"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Одоогийн SIM-н ПИН-ээ оруулна уу"</string>
@@ -2377,7 +2375,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Мэдэгдэл"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Шуурхай тохиргоо"</string>
     <string name="action_corner_action_note_title" msgid="7462485609736555141">"Тэмдэглэл хөтлөх"</string>
-    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Компьютерийн дэлгэцийг түр харуулах/түр харуулахыг болих"</string>
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Компьютерын дэлгэцийг түр харуулах/түр харуулахыг болих"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>-д товчлол сонгох"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"Зүүн доод булан"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"Баруун доод булан"</string>
@@ -2507,6 +2505,12 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Санал хүсэлтээ хуваалцах"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Та томруулахад хэр сэтгэл хангалуун байна вэ?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Судалгаа бөглөх"</string>
+    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
+    <skip />
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Админ удирддаг"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Татсан аппууд"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Туршилтын"</string>
@@ -2554,14 +2558,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"Томруулалтын тухай"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Томруулалтын тухай нэмэлт мэдээлэл авах"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Томруулах төрөл"</string>
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
-    <skip />
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"Хөвөгч тохиргооны түр зуурын самбарыг харуулах"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"Томруулах тохиргоог шуурхай сэлгэх товчийг харуулна"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"Томруулж буй контентынхоо дээд талд түр зуурын самбар харуулаaрай"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"Дэлгэцийн зөвхөн нэг хэсгийг томруулж байхад боломжгүй"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Бүтэн дэлгэц, тодорхой хэсгийг томруулах эсвэл хоёр сонголтын хооронд сэлгээрэй"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Бүтэн дэлгэц"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Хэсэгчилсэн дэлгэц"</string>
@@ -3589,10 +3589,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Суурилуулах үед админ хэрэглэгч рүү сэлгэх"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Хэрэглэгчийг устгасан"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Өөрийгөө устгах уу?"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"Энэ хэрэглэгчийг устгах уу?"</string>
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"Хэрэглэгчийг устгах уу?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Энэ профайлыг устгах уу?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Ажлын профайлыг хасах уу?"</string>
-    <string name="user_confirm_remove_message" msgid="362545924965977597">"Бүх апп болон өгөгдөл устах болно."</string>
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Бүх апп, өгөгдлийг бүрмөсөн устгана"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Хэрэв та үргэлжлүүлбэл энэ профайлын бүх апп, өгөгдөл устах болно."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Хэрэв та үргэлжлүүлбэл ажлын eSIM зэрэг энэ профайлын бүх апп, өгөгдлийг устгана."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Бүх апп болон өгөгдөл устах болно."</string>
@@ -4693,6 +4693,98 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Энэ агентад аппууд дахь мэдээлэлд хандах эсвэл үйлдэл хийхийг зөвшөөрнө үү"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Агентын хандалт"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Энэ апп дахь мэдээлэлд хандах эсвэл үйлдэл хийх боломжтой агентууд"</string>
+    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
+    <skip />
+    <!-- no translation found for pcc_query_summary (810903811935593688) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Идэвхжүүлэхийн тулд товших"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Төхөөрөмжийг идэвхжүүлэхийн тулд дэлгэцийн аль нэг хэсэгт 2 удаа товших"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Холбоосыг нээх"</string>
@@ -4835,6 +4927,14 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"туслах, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Туслахын аудиог удирдахыг зөвшөөрөх"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Энэ аппад туслахын аудиог энэ төхөөрөмж дээр удирдахыг зөвшөөрнө үү."</string>
+    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
+    <skip />
+    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Бүх файлыг удирдахын тулд хандахыг зөвшөөрөх"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Энэ аппад энэ төхөөрөмж дээрх эсвэл холбогдсон дурын хадгалах сангийн бүх файлыг унших, өөрчлөх болон устгахыг зөвшөөрөх. Зөвшөөрөл олгогдсон бол апп нь танд тодорхойлон мэдэгдэлгүйгээр файлд хандаж болзошгүй."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Бүх файлд хандах боломжтой"</string>
@@ -4945,6 +5045,8 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Төхөөрөмжөө аюулгүй байлгахын тулд Дэвшилтэт хамгаалалт ийм аюулгүй бус сүлжээнүүдэд автоматаар холбогдохгүй байхыг зөвлөж байна."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Буцах"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Ямартай ч асаах"</string>
+    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
+    <skip />
     <string name="condition_turn_off" msgid="402707350778441939">"Унтраах"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Асаах"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Харуулах"</string>
@@ -5154,12 +5256,9 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"Өгөгдмөл түрийвчийг өөрчилнө үү"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"зангаа, товчлол"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"төлөх, төлбөр"</string>
-    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
-    <skip />
-    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
-    <skip />
-    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
-    <skip />
+    <string name="double_tap_screen_to_sleep_title" msgid="327114381146057305">"Дэлгэцийг унтраахын тулд хоёр товших"</string>
+    <string name="double_tap_screen_to_sleep_summary" msgid="595365600503532716">"Дэлгэцийг унтраахын тулд үндсэн эсвэл түгжээтэй дэлгэц дээрх хоосон зайн дээр хоёр товшино уу."</string>
+    <string name="keywords_double_tap_screen_to_sleep" msgid="2365534789075090227">"идэвхгүй болгох, дэлгэцийг түгжих, үндсэн нүүр лүү очихын тулд хоёр товших"</string>
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"Сельфи авахын тулд камерыг далбилзуулах"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Навигацын горим"</string>
@@ -6064,7 +6163,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Бусад"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Цаг"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Төхөөрөмжийн төрөл сонгох"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Төхөөрөмжийн төрлийг зөв сонгох нь энэ утсыг автоматаар холбогдох үйлдлийг илүү оновчтой гүйцэтгэхэд тусална"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Олон төхөөрөмж холбогдсон үед аудиог чиглүүлэхэд төхөөрөмжийн төрлийг сонгох нь тусалдаг"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Сүлжээг татаж авах үнэлгээний хязгаар"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Интернэт холболтоор хангадаг бүх сүлжээнд хэрэглэх сүлжээний зурвасын өргөн нэвтрэх хурдны хязгаарыг тохируулна уу."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Тохируулах сүлжээг татаж авах үнэлгээний хязгаар"</string>
@@ -6540,7 +6639,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Таны аюулгүй байдлын үүднээс зөвхөн та Хурууны хээгээр түгжээ тайлах, Царайгаар түгжээ тайлах онцлог, хээгээрээ түгжээтэй аппад хандах боломжтой"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Таны аюулгүй байдлын үүднээс зөвхөн та Хурууны хээгээр түгжээ тайлах, Царайгаар түгжээ тайлах онцлог, нууц үгээрээ түгжээтэй аппад хандах боломжтой"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Таны аюулгүй байдлын үүднээс зөвхөн та биометр, дэлгэцийн түгжээгээрээ түгжээтэй аппад хандах боломжтой"</string>
-    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;Аппын түгжээний тухай&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Мэдэгдлийн контентыг нууна&lt;/li&gt;\n&lt;li&gt;Виджет, товчлолуудыг хасна&lt;/li&gt;\n&lt;li&gt;Таны түгжээтэй аппуудад хандахыг зөвшөөрсөн ХОУ-ы агент, үйлчилгээнүүд тухайн аппын өгөгдөлд хандах боломжтой хэвээр байх болно&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Аппын түгжээний тухай&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Мэдэгдлийн агуулгыг нууна&lt;/li&gt;\n&lt;li&gt;Виджет, товчлолуудыг хасна&lt;/li&gt;\n&lt;li&gt;Таны түгжээтэй аппуудад хандахыг зөвшөөрсөн ХОУ-ы агент, үйлчилгээнүүд тухайн аппын өгөгдөлд хандах боломжтой хэвээр байх болно&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Аппын түгжээний талаар нэмэлт мэдээлэл авах"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Хэрэв та төхөөрөмж хуваалцаж байгаа бол тусдаа түгжээгээр эмзэг аппуудаа харагдах байдлаас нуухыг хүсэж болно"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Эмзэг аппуудыг хэрхэн нуух вэ?"</string>
@@ -6601,12 +6700,37 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth унтраалттай"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Зураг сонгож чадсангүй"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> аппликейшн цаашид <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-г удирдахгүй"</string>
-    <string name="associated_device_title" msgid="4751352027024582910">"Холбоотой төхөөрөмжүүд"</string>
+    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <skip />
     <string name="associated_devices_summary" msgid="8089866166973271760">"Төхөөрөмжтэйгөө холбоотой төхөөрөмжүүдийг удирд."</string>
-    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI-н автоматжуулалт"</string>
+    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
+    <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Хам сэдвийг мэддэг ХОУ-ы автоматжуулалт зөвшөөрөх"</string>
-    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Хувийн хам сэдэв синк хийх"</string>
+    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
+    <skip />
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Хувийн болгосон үйлчилгээнд хам сэдвийн өгөгдөл синк хийх"</string>
+    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Нэвтрүүлэлтийн ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Аудио дамжуулалт"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Аудио чихэвч дээр Auracast-г сонсохын тулд товшино уу"</string>

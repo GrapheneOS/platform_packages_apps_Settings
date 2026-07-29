@@ -72,6 +72,8 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"הפעלה אוטומטית ביום הבא"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"‏כיבית את ה-Bluetooth? הוא יפעיל את עצמו מחדש למחרת"</string>
+    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
+    <skip />
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"התאמה באוזן ימין"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"התאמה באוזן שמאל"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"התאמה באוזן השנייה"</string>
@@ -158,6 +160,8 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"בקשת גישה להודעות"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"משתמשים אחרים רואים את המכשיר שלך בתור \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\""</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"‏צריך להפעיל Bluetooth כדי להתחבר למכשירים אחרים."</string>
+    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
+    <skip />
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"המכשירים שלך"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"התאמה של מכשיר חדש"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"‏ביטול הורדת העומס של Bluetooth A2DP מהמעבד"</string>
@@ -408,7 +412,7 @@
     <string name="account_settings_title" msgid="9138880127246241885">"חשבונות"</string>
     <string name="security_settings_title" msgid="6710768415432791970">"אבטחה"</string>
     <string name="encryption_and_credential_settings_title" msgid="5856216318961482983">"הצפנה ופרטי כניסה"</string>
-    <string name="lockscreen_settings_title" msgid="4086121748092341549">"מסך נעילה"</string>
+    <string name="lockscreen_settings_title" msgid="4086121748092341549">"מסך הנעילה"</string>
     <string name="lockscreen_settings_what_to_show_category" msgid="9205490627927741254">"מה להציג"</string>
     <string name="disabled_by_administrator_summary" msgid="5424846182313851124">"לא זמינה"</string>
     <string name="security_status_title" msgid="6958004275337618656">"סטטוס אבטחה"</string>
@@ -667,7 +671,8 @@
     <string name="privacy_header" msgid="5526002421324257007">"פרטיות"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"פרופיל העבודה"</string>
     <string name="private_space_title" msgid="1752064212078238723">"המרחב הפרטי"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"נעילה והסתרה של אפליקציות פרטיות"</string>
+    <!-- no translation found for private_space_summary (1889597096023175712) -->
+    <skip />
     <string name="private_space_description" msgid="4059594203775816136">"כדאי לשמור אפליקציות פרטיות במרחב נפרד שאפשר להסתיר או לנעול"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"האדמין צריך להפעיל את האפשרות ליצור את המרחב הפרטי, ואי אפשר לחרוג ממגבלת יצירת הפרופילים"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"האדמין השבית את האפשרות ליצור את המרחב הפרטי"</string>
@@ -976,16 +981,11 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"‏הרישום ביומן של פרטי NFC מיועד למטרות פיתוח בלבד. נתוני NFC נוספים נכללים בדוחות על באגים, שעשויים להכיל מידע פרטי. צריך להפעיל מחדש את המכשיר כדי לשנות את ההגדרה."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"הפעלה מחדש"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"מסכים חיצוניים"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
+    <string name="connect_display_preference_title" msgid="3252761239843693647">"חיבור המסך"</string>
+    <string name="connect_wireless_display_page_title" msgid="3723434561185661164">"‏התחברות לתצוגת Wi-Fi"</string>
+    <string name="available_displays_category_title" msgid="6218006960990404737">"המסכים הזמינים"</string>
+    <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"‏אין תצוגות Wi-Fi"</string>
+    <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"‏צריך לוודא שהמסך בקרבת מקום ומחובר לאותה רשת Wi-Fi"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"מסך מובנה"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"סמן אוניברסלי"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"הזזת העכבר בין מסכים"</string>
@@ -1554,7 +1554,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"‏הגנה על כרטיס ה-SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"‏נעילת כרטיס SIM"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"‏הגנה על כרטיס ה-SIM"</string>
-    <string name="sim_protection_page_header" msgid="8091279884517092228">"‏אפשר להגן על כרטיס ה-SIM באמצעות קוד סודי כדי שלא יוכלו להשתמש בו אם הוא יוסר מהמכשיר הזה"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"‏אפשר להגן על כרטיס ה-SIM באמצעות הגדרת קוד סודי לפתיחת הנעילה שלו אם הוא יוסר מהמכשיר הזה"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"‏אי אפשר להסיר את ה-eSIM מהמכשיר הזה"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"‏כשמגדירים קוד סודי לכרטיס ה-SIM, הוא ננעל כשמפעילים מחדש את המכשיר, מאפסים אותו להגדרות המקוריות או מוציאים ממנו את הכרטיס. כברירת מחדל, הנעילה של כרטיס ה-SIM נפתחת באופן אוטומטי כשפותחים את נעילת המכשיר.\n\nכדי לפתוח את כרטיס ה-SIM באופן ידני, אפשר להגדיר דרישה לקוד סודי. ההגנה הידנית זמינה גם לכרטיסי eSIM.\n\nאפשר לבצע שיחות חירום גם כשכרטיס ה-SIM נעול."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"‏נעילת כרטיס ה-SIM"</string>
@@ -1591,9 +1591,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"הקוד הסודי לא התקבל"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"‏הקוד הסודי לכרטיס ה-SIM של <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"הקוד הסודי: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nאסור לשתף את הקוד הזה עם אף אחד."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"דרישה להקליד קוד סודי כדי להשתמש בטלפון"</string>
-    <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏הקוד הסודי של כרטיס ה-SIM מנוהל על ידי Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"דרישה להקליד קוד סודי כדי להשתמש בטלפון"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"‏לא נדרש קוד סודי כדי להשתמש בכרטיס ה-SIM"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"‏כדי לבטל את הנעילה של כרטיס ה-SIM צריך לפתוח את המכשיר"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"‏כדי לפתוח את הנעילה של כרטיס ה-SIM צריך להקליד את הקוד הסודי"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏כדי להשתמש בהגנה אוטומטית על כרטיס ה-SIM, צריך להגדיר נעילת מסך. כרגע אפשר להשתמש רק בהגנה ידנית"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"‏כדי להפעיל את ההגנה על כרטיס ה-SIM, צריך להקליד את הקוד הסודי"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"‏כדי להמשיך, צריך להקליד את הקוד הסודי הנוכחי של כרטיס ה-SIM"</string>
@@ -1611,11 +1611,9 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏צריך להקליד שוב את הקוד הסודי של כרטיס ה-SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"הקודים הסודיים לא זהים"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{הקוד הסודי לא נכון. נשאר ניסיון אחד (#).}one{הקוד הסודי לא נכון. נשארו ניסיונות.}two{הקוד הסודי לא נכון. נשארו # ניסיונות.}other{הקוד הסודי לא נכון. נשארו # ניסיונות.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"‏צריך להקליד את הקוד הסודי של כרטיס ה-SIM"</string>
-    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"‏מה הקוד הסודי של ה-SIM?"</string>
+    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{נשאר ניסיון אחד}one{נשארו # ניסיונות}two{נשארו # ניסיונות}other{נשארו # ניסיונות}}"</string>
+    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{‏כדי להמשיך, צריך להקליד את הקוד הסודי של כרטיס ה-SIM (נשאר ניסיון אחד).}one{‏כדי להמשיך, צריך להקליד את הקוד הסודי של כרטיס ה-SIM (נשארו # ניסיונות).}two{‏כדי להמשיך, צריך להקליד את הקוד הסודי של כרטיס ה-SIM (נשארו # ניסיונות).}other{‏כדי להמשיך, צריך להקליד את הקוד הסודי של כרטיס ה-SIM (נשארו # ניסיונות).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"‏צריך להקליד את הקוד הסודי החדש של כרטיס ה-SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"‏צריך להקליד שוב את הקוד הסודי החדש של כרטיס ה-SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏צריך להקליד את הקוד הסודי הנוכחי של כרטיס ה-SIM"</string>
@@ -2018,7 +2016,7 @@
     <string name="lockpattern_change_lock_pin_label" msgid="7327409886587802756">"שינוי קוד גישה לביטול נעילה"</string>
     <string name="lockpattern_recording_intro_header" msgid="8325736706877916560">"מהו קו ביטול הנעילה שלך?"</string>
     <string name="lockpattern_recording_intro_footer" msgid="2656868858594487197">"לקבלת עזרה יש ללחוץ על \'תפריט\'."</string>
-    <string name="lockpattern_recording_inprogress" msgid="7268008332694009191">"כשמסיימים, פשוט מרימים את האצבע"</string>
+    <string name="lockpattern_recording_inprogress" msgid="7268008332694009191">"לסיום רק צריך להרים את האצבע"</string>
     <string name="lockpattern_recording_inprogress_click" msgid="8502597789237564270">"צריך לחבר לפחות <xliff:g id="NUMBER">%d</xliff:g> נקודות"</string>
     <string name="lockpattern_recording_incorrect_too_short" msgid="3351522018450593723">"יש לחבר לפחות <xliff:g id="NUMBER">%d</xliff:g> נקודות. אפשר לנסות שוב."</string>
     <string name="lockpattern_pattern_entered_header" msgid="7709618312713127249">"קו פתיחת הנעילה נשמר"</string>
@@ -2270,7 +2268,7 @@
     <string name="mouse_pointer_speed_make_slower_desc" msgid="5833674987434163839">"האטת מהירות הסמן"</string>
     <string name="mouse_swap_primary_button" msgid="4798006242525441304">"שינוי הכפתור הראשי של העכבר"</string>
     <string name="mouse_swap_primary_button_summary" msgid="3276638019321067902">"שימוש בכפתור השמאלי של העכבר בתור הכפתור הימני"</string>
-    <string name="mouse_pointer_acceleration" msgid="388336576055293329">"הגברת מהירות הסמן"</string>
+    <string name="mouse_pointer_acceleration" msgid="388336576055293329">"האצת הסמן"</string>
     <string name="mouse_pointer_acceleration_summary" msgid="6954407061360045792">"כשמזיזים את העכבר מהר, הסמן זז רחוק יותר"</string>
     <string name="mouse_key_main_page_title" msgid="8051692181770475257">"שליטה בעכבר מהמקלדת <xliff:g id="KEYBOARD_NAME">%s</xliff:g>"</string>
     <string name="mouse_keys_directional_summary" msgid="4579525566659216785">"כדי להזיז את סמן העכבר, מקישים על <xliff:g id="DIRECTIONAL_LABEL">%s</xliff:g>"</string>
@@ -2364,7 +2362,7 @@
     <string name="gesture_button_next" msgid="695288092704187356">"הבא"</string>
     <string name="gesture_button_restart" msgid="1895850891992530133">"הפעלה מחדש"</string>
     <string name="gesture_button_done" msgid="6387900351203032188">"סיום"</string>
-    <string name="action_corner_title" msgid="7411160165577367757">"התאמת קיצורי הדרך בפינות"</string>
+    <string name="action_corner_title" msgid="7411160165577367757">"בחירת קיצור הדרך בפינות"</string>
     <string name="action_corner_summary" msgid="695618538930535335">"ניווט במערכת בעזרת סמנים"</string>
     <string name="action_corner_intro" msgid="2170609118659718140">"כדי להתאים אישית את קיצורי הדרך בפינות, צריך לבחור את האזורים הבאים"</string>
     <string name="action_corner_bottom_left_title" msgid="2857258272736432174">"הפינה השמאלית התחתונה"</string>
@@ -2507,6 +2505,12 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"שיתוף משוב"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"מה מידת שביעות הרצון שלך מההגדלה?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"למילוי הסקר"</string>
+    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
+    <skip />
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"בשליטת אדמין"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"אפליקציות שהורדת"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ניסיוני"</string>
@@ -2554,14 +2558,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"מידע על הגדלה"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"מידע נוסף על הגדלה"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"סוג ההגדלה"</string>
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
-    <skip />
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"הצגת חלונית הגדרות צפה"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"הצגת כפתור למעבר מהיר בין הגדרות ההגדלה"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"הצגת החלונית מעל התוכן שמגדילים"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"האפשרות לא זמינה כשמגדילים רק חלק מהמסך"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"אפשר להגדיל את המסך כולו או אזור ספציפי במסך, או לעבור בין שתי האפשרויות"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"מסך מלא"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"מסך חלקי"</string>
@@ -2893,8 +2893,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"מפה לדוגמה"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"אימייל לדוגמה"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"‏בוקר טוב! הנה &lt;a href=&gt;המסמך המשותף&lt;/a&gt; של הפרויקט. צריך לבדוק את &lt;font color=red&gt;הפריטים הדחופים&lt;/font&gt; שמסומנים באדום ואת &lt;font color=green&gt;הפריטים שהושלמו&lt;/font&gt; שמסומנים בירוק."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"הצגת הצבעים המקוריים"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"אדום-ירוק, ירוק חלש"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"אדום-ירוק (דוטרנומליה)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"אדום-ירוק, אדום חלש"</string>
@@ -3590,10 +3589,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"מעבר למשתמש עם הרשאת אדמין במהלך עגינה"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"המשתמש/ת נמחק/ה"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"האם למחוק אותך?"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"למחוק את המשתמש/ת?"</string>
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"למחוק את המשתמש?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"האם להסיר פרופיל זה?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"להסיר את פרופיל העבודה?"</string>
-    <string name="user_confirm_remove_message" msgid="362545924965977597">"כל האפליקציות והנתונים יימחקו."</string>
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"כל האפליקציות והנתונים יימחקו באופן סופי"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"חשוב: כל האפליקציות והנתונים בפרופיל הזה יימחקו."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"‏כל האפליקציות והנתונים בפרופיל הזה יימחקו, כולל כרטיסי eSIM של מקום העבודה."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"כל האפליקציות והנתונים יימחקו."</string>
@@ -4181,7 +4180,7 @@
     <string name="lock_screen_notifications_summary_hide" msgid="7837303171531166789">"בלי תוכן רגיש במסך הנעילה"</string>
     <string name="lock_screen_notifications_summary_disable" msgid="3388290397947365744">"בלי התראות בכלל"</string>
     <string name="lock_screen_notifications_interstitial_message" msgid="6326229471276829730">"מה היית רוצה שיוצג במסך הנעילה?"</string>
-    <string name="lock_screen_notifications_interstitial_title" msgid="1360388192096354315">"מסך נעילה"</string>
+    <string name="lock_screen_notifications_interstitial_title" msgid="1360388192096354315">"מסך הנעילה"</string>
     <string name="lock_screen_notifications_summary_show_profile" msgid="8373401288962523946">"אפשר לראות את כל התוכן של התראות מהעבודה"</string>
     <string name="lock_screen_notifications_summary_hide_profile" msgid="2183455323048921579">"הסתרה של תוכן עבודה רגיש"</string>
     <string name="lock_screen_notifications_interstitial_message_profile" msgid="1456262034599029028">"איך להציג התראות פרופיל כשהמכשיר נעול?"</string>
@@ -4352,7 +4351,7 @@
     <string name="notification_channel_badge_title" msgid="6505542437385640049">"הצגה של סימן ההתראות"</string>
     <string name="app_notification_override_dnd_title" msgid="3769539356442226691">"התעלמות ממצב \"נא לא להפריע\""</string>
     <string name="app_notification_override_dnd_summary" msgid="4894641191397562920">"ההתראות האלה יוכלו להמשיך להופיע גם כשמצב \"נא לא להפריע\" מופעל"</string>
-    <string name="app_notification_visibility_override_title" msgid="7778628150022065920">"מסך נעילה"</string>
+    <string name="app_notification_visibility_override_title" msgid="7778628150022065920">"מסך הנעילה"</string>
     <string name="app_notifications_dialog_done" msgid="573716608705273004">"אישור"</string>
     <string name="notification_show_lights_title" msgid="5564315979007438583">"אור מהבהב"</string>
     <string name="notification_vibrate_title" msgid="1422330728336623351">"רטט"</string>
@@ -4584,9 +4583,9 @@
     <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"‏מידע נוסף על שכיחות גרסת ה-build"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"תוכנת אתחול"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"נעולה"</string>
-    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"פתוחה"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"לא נעולה"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"כשתוכנת האתחול נעולה, זה אומר שרק מערכת ההפעלה הרשמית והחתומה יכולה להיטען במכשיר.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"תוכנת אתחול לא נעולה מאפשרת להתקין גרסאות לא רשמיות של מערכות הפעלה, באופן שעוקף את בדיקות האבטחה שמתבצעות במהלך האתחול.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"זה אומר שאפשר להתקין מערכת הפעלה בגרסה לא רשמית, כי תוכנת האתחול הלא נעולה לא אוכפת את בדיקות האבטחה שמתבצעות במהלך האתחול.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"מידע נוסף על תוכנת האתחול"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"מצב האתחול"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"מאומתת"</string>
@@ -4694,6 +4693,98 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"מתן הרשאה לסוכן הזה לגשת למידע או לבצע פעולות באפליקציות"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"גישת סוכן"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"סוכנים שיכולים לגשת למידע או לבצע פעולות באפליקציה הזו"</string>
+    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
+    <skip />
+    <!-- no translation found for pcc_query_summary (810903811935593688) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"יש ללחוץ כדי להעיר"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"יש ללחוץ פעמיים בנקודה כלשהי במסך כדי להעיר את המכשיר"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"פתיחת קישורים"</string>
@@ -4836,6 +4927,14 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"‏עוזר, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"‏מתן הרשאה לניהול האודיו של Assistant"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"‏מתן הרשאה לאפליקציה הזו לנהל את האודיו של Assistant במכשיר הזה."</string>
+    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
+    <skip />
+    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"הרשאת גישה לניהול כל הקבצים"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"לאפליקציה הזו תהיה הרשאה לקרוא, לשנות ולמחוק את כל הקבצים במכשיר הזה או בכל אחסון שמחובר אליו. אם ההרשאה ניתנת, האפליקציה תורשה לגשת לקבצים מבלי ליידע אותך במפורש."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"יכולת גישה לכל הקבצים"</string>
@@ -4946,6 +5045,8 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"כדי לשמור על אבטחת המכשיר, ההגנה המתקדמת ממליצה לא להתחבר אוטומטית לרשתות לא מאובטחות כאלה."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"חזרה"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"אני רוצה להפעיל בכל זאת"</string>
+    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
+    <skip />
     <string name="condition_turn_off" msgid="402707350778441939">"כיבוי"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"הפעלה"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"הצגה"</string>
@@ -5155,12 +5256,9 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"שינוי הארנק שמוגדר כברירת המחדל"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"תנועות, קיצור דרך"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"ביצוע תשלום, תשלומים"</string>
-    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
-    <skip />
-    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
-    <skip />
-    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
-    <skip />
+    <string name="double_tap_screen_to_sleep_title" msgid="327114381146057305">"כדי לכבות את המסך, לוחצים לחיצה כפולה"</string>
+    <string name="double_tap_screen_to_sleep_summary" msgid="595365600503532716">"כדי לכבות את המסך, לוחצים לחיצה כפולה על אזור ריק במסך הבית או הנעילה."</string>
+    <string name="keywords_double_tap_screen_to_sleep" msgid="2365534789075090227">"לוחצים לחיצה כפולה כדי להעביר למצב שינה, לנעול את מסך הנעילה ולעבור למסך הבית"</string>
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"סיבוב לסלפי במצלמה"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"מעבר בין מסכים"</string>
@@ -5867,8 +5965,8 @@
       <item quantity="two"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"צריך לפתוח את הנעילה כדי להיכנס להגדרות המהירות"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"‏כדי למנוע שינויים לא מורשים, צריך לפתוח את נעילת המכשיר בשביל להיכנס להגדרות של ה-Wi-Fi, ה-Bluetooth, חבילת הגלישה ומצב הטיסה."</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"נעילת ההגדרות המהירות"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"‏צריך יהיה לפתוח את נעילת המכשיר כדי לשנות את ההגדרות של ה-Wi-Fi, ה-Bluetooth, חבילת הגלישה ומצב הטיסה. זה מונע גישה לא מורשית."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"אפשר להשתמש בטקסט כדי לתקשר במהלך שיחה"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6066,7 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"אחר"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"שעון"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"מה סוג המכשיר?"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"סימון סוג המכשיר עוזר לחיבור האוטומטי של הטלפון"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"בחירת סוג מכשיר עוזרת לנתב את האודיו כשכמה מכשירים מחוברים"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"הגבלה לקצב ההורדה ברשת"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"הגדרת הגבלה לקצב של תעבורת הנתונים הנכנסת ברוחב הפס של הרשת. ההגבלה תחול על כל הרשתות שמאפשרות חיבור לאינטרנט."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"הגדרת הגבלה לקצב ההורדה ברשת"</string>
@@ -6542,7 +6640,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"מטעמי אבטחה, רק לך יש אפשרות לגשת לאפליקציה נעולה באמצעות פתיחה בטביעת אצבע, פתיחה בזיהוי פנים או קו פתיחת הנעילה שהגדרת"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"מטעמי אבטחה, רק לך יש אפשרות לגשת לאפליקציה נעולה באמצעות פתיחה בטביעת אצבע, פתיחה בזיהוי פנים או הסיסמה שהגדרת"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"מטעמי אבטחה, רק לך יש אפשרות לגשת לאפליקציה נעולה באמצעות הנתונים הביומטריים או השיטה לפתיחת הנעילה שהגדרת"</string>
-    <string name="app_lock_main_footer" msgid="6530616311682972036">"‏&lt;b&gt;מידע על נעילת אפליקציות&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;התוכן של ההתראות יוסתר&lt;/li&gt;\n&lt;li&gt;הווידג\'טים וקיצורי הדרך יוסרו&lt;/li&gt;\n&lt;li&gt;סוכני AI ושירותים שקיבלו ממך הרשאת גישה לאפליקציות נעולות עדיין יוכלו לגשת לנתונים של האפליקציות&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"‏&lt;b&gt;מידע על נעילת אפליקציות &lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;התוכן של ההתראות יוסתר&lt;/li&gt;\n&lt;li&gt;הווידג\'טים וקיצורי הדרך יוסרו&lt;/li&gt;\n&lt;li&gt;סוכני AI ושירותים שקיבלו ממך הרשאת גישה לאפליקציות נעולות עדיין יוכלו לגשת לנתונים שלהן&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"מידע נוסף על נעילת אפליקציות"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"אם משתמשים במכשיר משותף, כדאי גם להסתיר אפליקציות עם מידע אישי רגיש באמצעות נעילה נפרדת"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"איך להסתיר אפליקציות עם מידע רגיש"</string>
@@ -6603,12 +6701,37 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"‏‫Bluetooth כבוי"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"לא ניתן לבחור את התמונה"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"האפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לא תנהל יותר את <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="associated_device_title" msgid="4751352027024582910">"מכשירים משויכים"</string>
+    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <skip />
     <string name="associated_devices_summary" msgid="8089866166973271760">"ניהול מכשירים שמשויכים למכשיר שלך."</string>
-    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"אוטומציה של ממשק המשתמש"</string>
+    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
+    <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"‏הרשאה לאוטומציה בעזרת AI בהתאם להקשר"</string>
-    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"סנכרון ההקשר האישי"</string>
+    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
+    <skip />
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"סנכרון נתוני ההקשר לשירותים בהתאמה אישית"</string>
+    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"מזהה השידור: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"שידור אודיו"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"‏צריך ללחוץ כדי להאזין ל-Auracast באוזניות כפתור LE Audio"</string>
@@ -6626,14 +6749,9 @@
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"שידור האודיו נוסף"</string>
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"שידור האודיו הופסק"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"שידור האודיו הסתיים"</string>
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"הצעות שימושיות"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"התכונה \"הצעות שימושיות\" משתמשת בתוכן שמוצג במסך שלך, בהתראות ובמידע מאפליקציות שבחרת כדי להציג לך הצעות ברגע הנכון."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"הפעלת ההצעות השימושיות"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"המכשיר חייב לתמוך בתכונה \"הצעות שימושיות\""</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"התכונה \"הצעות שימושיות\" לא זמינה במכשיר הזה"</string>
 </resources>

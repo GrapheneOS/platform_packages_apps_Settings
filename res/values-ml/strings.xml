@@ -72,6 +72,8 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"നാളെ സ്വയമേവ ഓണാക്കുക"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Bluetooth ഓഫാക്കുകയാണെങ്കിൽ, അടുത്ത ദിവസം വീണ്ടും ഓണാകും"</string>
+    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
+    <skip />
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"വലതു ചെവി ജോടിയാക്കൂ"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"ഇടത് ചെവി ജോടിയാക്കൂ"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"അടുത്ത ചെവി ജോടിയാക്കുക"</string>
@@ -158,6 +160,8 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"സന്ദേശ ആക്‌സസ്സ് അഭ്യർത്ഥന"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"<xliff:g id="DEVICE_NAME">^1</xliff:g> എന്ന പേരിൽ മറ്റ് ഉപകരണങ്ങൾക്ക് ദൃശ്യമാകും"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"മറ്റ് ഉപകരണങ്ങളിലേക്ക് കണക്‌റ്റ് ചെയ്യാൻ ബ്ലൂടൂത്ത് ഓണാക്കുക."</string>
+    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
+    <skip />
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"നിങ്ങളുടെ ഉപകരണങ്ങൾ"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"പുതിയ ഉപകരണവുമായി ജോടിയാക്കുക"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth A2DP ഹാര്‍ഡ്‍വെയര്‍ ഓഫ്‌ലോഡ് പ്രവർത്തനരഹിതമാക്കുക"</string>
@@ -667,7 +671,8 @@
     <string name="privacy_header" msgid="5526002421324257007">"സ്വകാര്യത"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"ഔദ്യോഗിക പ്രൊഫൈൽ"</string>
     <string name="private_space_title" msgid="1752064212078238723">"സ്വകാര്യ സ്പേസ്"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"സ്വകാര്യ ആപ്പുകൾ ലോക്ക് ചെയ്ത് മറയ്‌ക്കുക"</string>
+    <!-- no translation found for private_space_summary (1889597096023175712) -->
+    <skip />
     <string name="private_space_description" msgid="4059594203775816136">"നിങ്ങൾക്ക് മറയ്ക്കാനോ ലോക്ക് ചെയ്യാനോ കഴിയുന്ന പ്രത്യേക സ്പേസിൽ സ്വകാര്യ ആപ്പുകൾ സൂക്ഷിക്കുക"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"സ്വകാര്യ സ്പേസ് സൃഷ്ടിക്കാൻ അഡ്മിൻ അനുവദിക്കണം, പ്രൊഫൈൽ സൃഷ്ടിക്കൽ പരിധി കവിയുകയും ചെയ്യരുത്"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"സ്വകാര്യ സ്പേസ് സൃഷ്ടിക്കൽ അഡ്മിൻ പ്രവർത്തനരഹിതമാക്കി"</string>
@@ -976,16 +981,11 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"ഡെവലപ്പ്മെന്റ് ആവശ്യങ്ങൾക്ക് മാത്രം ഉദ്ദേശിച്ചുള്ളതാണ് വിശദമായ NFC ലോഗ് ചെയ്യൽ. ബഗ് റിപ്പോർട്ടുകളിൽ അധിക NFC ഡാറ്റ ഉൾപ്പെടുത്തിയിരിക്കുന്നു, അവയിൽ സ്വകാര്യ വിവരങ്ങൾ അടങ്ങിയിരിക്കാം. ഈ ക്രമീകരണം മാറ്റാൻ നിങ്ങളുടെ ഉപകരണം റീസ്റ്റാർട്ട് ചെയ്യുക."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"റീസ്റ്റാർട്ട് ചെയ്യൂ"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"ബാഹ്യ ഡിസ്‌പ്ലേകൾ"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
+    <string name="connect_display_preference_title" msgid="3252761239843693647">"ഡിസ്പ്ലേ കണക്റ്റ് ചെയ്യുക"</string>
+    <string name="connect_wireless_display_page_title" msgid="3723434561185661164">"വയർലെസ് ഡിസ്പ്ലേയിലേക്ക് കണക്റ്റ് ചെയ്യുക"</string>
+    <string name="available_displays_category_title" msgid="6218006960990404737">"ലഭ്യമായ ഡിസ്പ്ലേകൾ"</string>
+    <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"വയർലെസ് ഡിസ്പ്ലേകളൊന്നുമില്ല"</string>
+    <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"നിങ്ങളുടെ ഡിസ്പ്ലേ അടുത്തുണ്ടെന്നും ഒരേ വൈഫൈ നെറ്റ്‌വർക്കിലാണെന്നും പരിശോധിക്കുക"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"ബിൽറ്റ് ഇൻ ഡിസ്‌പ്ലേ"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"യൂണിവേഴ്‌സൽ കഴ്‌സർ"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ഡിസ്പ്ലേകൾക്കിടയിൽ നിങ്ങളുടെ മൗസ് നീക്കുക"</string>
@@ -1554,7 +1554,8 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"സിം പരിരക്ഷ"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"സിം ലോക്ക്"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"സിം പരിരക്ഷ"</string>
-    <string name="sim_protection_page_header" msgid="8091279884517092228">"നിങ്ങൾക്ക് ഒരു പിൻ ഉപയോഗിച്ച് സിം കാർഡ് പരിരക്ഷിക്കാം, അതിനാൽ ഈ ഉപകരണത്തിൽ നിന്ന് നീക്കം ചെയ്താൽ അത് ഉപയോഗിക്കാനാകില്ല"</string>
+    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
+    <skip />
     <string name="convert_to_esim_summary" msgid="179303374667673353">"ഈ ഉപകരണത്തിൽ നിന്ന് ഇ-സിം നീക്കം ചെയ്യാനാകില്ല"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"പിൻ ഉപയോഗിച്ച് നിങ്ങളുടെ സിം കാർഡ് പരിരക്ഷിക്കുമ്പോൾ, നിങ്ങൾ റീസ്റ്റാർട്ട് ചെയ്യുമ്പോഴോ ഫാക്‌ടറി റീസെറ്റ് ചെയ്യുമ്പോഴോ സിം നീക്കം ചെയ്യുമ്പോഴോ അത് ലോക്ക് ചെയ്യും. ഡിഫോൾട്ടായി, നിങ്ങളുടെ ഉപകരണം അൺലോക്ക് ചെയ്യുമ്പോൾ നിങ്ങളുടെ സിം സ്വയമേവ അൺലോക്ക് ചെയ്യും.\n\nപിൻ നൽകി നിങ്ങളുടെ സിം കാർഡ് നേരിട്ട് അൺലോക്ക് ചെയ്യാനും നിങ്ങൾക്ക് തിരഞ്ഞെടുക്കാം. ഇ-സിമ്മുകൾക്കും നേരിട്ടുള്ള പരിരക്ഷ ലഭ്യമാണ്.\n\nനിങ്ങളുടെ സിം ലോക്ക് ആണെങ്കിൽ പോലും എമർജൻസി കോളിംഗ് ലഭ്യമാണ്."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"സിം ലോക്ക് ചെയ്യുക"</string>
@@ -1591,9 +1592,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"പിൻ നേടാനായില്ല"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> സിം പിൻ"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"പിൻ: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nഈ പിൻ ആരുമായും പങ്കിടരുത്."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ഫോൺ ഉപയോഗിക്കുന്നതിന് പിൻ ആവശ്യമാണ്"</string>
-    <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android മാനേജ് ചെയ്യുന്ന സിം പിൻ"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ഫോൺ ഉപയോഗിക്കുന്നതിന് പിൻ ആവശ്യമാണ്"</string>
+    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
+    <skip />
+    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
+    <skip />
+    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"സ്വയമേവയുള്ള സിം പരിരക്ഷയ്ക്ക് ലോക്ക് സ്ക്രീൻ ആവശ്യമാണ്, ഇപ്പോൾ നേരിട്ടുള്ളത് മാത്രമേ ലഭ്യമാകൂ"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"സിം പരിരക്ഷ ഓണാക്കാൻ പിൻ നൽകുക"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"തുടരാൻ നിങ്ങളുടെ നിലവിലെ സിം പിൻ നൽകുക"</string>
@@ -1612,10 +1616,8 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"പിന്നുകൾ പൊരുത്തപ്പെടുന്നില്ല"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{പിൻ തെറ്റാണ്. # ശ്രമം ശേഷിക്കുന്നു.}other{പിൻ തെറ്റാണ്. # ശ്രമങ്ങൾ ശേഷിക്കുന്നു.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"നിങ്ങളുടെ സിം പിൻ നൽകുക"</string>
-    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
-    <skip />
+    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# തവണ കൂടി ശ്രമിക്കാം}other{# തവണ കൂടി ശ്രമിക്കാം}}"</string>
+    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{തുടരാൻ നിങ്ങളുടെ സിം പിൻ നൽകുക (# തവണ കൂടി ശ്രമിക്കാം).}other{തുടരാൻ നിങ്ങളുടെ സിം പിൻ നൽകുക (# തവണ കൂടി ശ്രമിക്കാം).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"നിങ്ങളുടെ പുതിയ സിം പിൻ നൽകുക"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"നിങ്ങളുടെ പുതിയ സിം പിൻ വീണ്ടും നൽകുക"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"നിങ്ങളുടെ നിലവിലുള്ള സിം പിൻ നൽകുക"</string>
@@ -2507,6 +2509,12 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"നിങ്ങളുടെ ഫീഡ്ബാക്ക് പങ്കിടുക"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"മാഗ്നിഫിക്കേഷനിൽ നിങ്ങൾക്ക് എത്രത്തോളം തൃപ്തിയുണ്ട്?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"സർവേയിൽ പങ്കെടുക്കുക"</string>
+    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
+    <skip />
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"അഡ്‌മിൻ നിയന്ത്രിക്കുന്നത്"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ഡൗൺലോഡ് ചെയ്‌ത ആപ്പുകൾ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"പരീക്ഷണാത്മകം!"</string>
@@ -2554,14 +2562,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"മാഗ്നിഫിക്കേഷനെ കുറിച്ച്"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"മാഗ്നിഫിക്കേഷനെ കുറിച്ച് കൂടുതലറിയുക"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"മാഗ്നിഫിക്കേഷൻ തരം"</string>
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
-    <skip />
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"ഫ്ലോട്ടിംഗ് ക്രമീകരണ പാനൽ കാണിക്കുക"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"മാഗ്‌നിഫിക്കേഷൻ ക്രമീകരണം അതിവേഗം മാറാനുള്ള ഒരു ബട്ടൺ കാണിക്കുന്നു"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"നിങ്ങൾ വലുതാക്കുന്ന ഉള്ളടക്കത്തിന് മുകളിൽ പാനൽ കാണിക്കുക"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"സ്ക്രീനിന്റെ ഒരു ഭാഗം മാത്രം മാഗ്നിഫൈ ചെയ്യുമ്പോൾ ലഭ്യമല്ല"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"സ്ക്രീൻ പൂർണ്ണമായോ, ഒരു പ്രത്യേക ഭാഗമോ മാഗ്നിഫൈ ചെയ്യുക അല്ലെങ്കിൽ ഈ രണ്ട് ഓപ്ഷനുകൾക്കിടയിൽ പരസ്‌പരം മാറുക"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"പൂര്‍ണ്ണ സ്ക്രീന്‍"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"ഭാഗിക സ്ക്രീൻ"</string>
@@ -3589,10 +3593,12 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"ഡോക്ക് ചെയ്യുമ്പോൾ അഡ്‌മിൻ ഉപയോക്താവിലേക്ക് മാറുക"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"ഉപയോക്താവിനെ ഇല്ലാതാക്കി"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"നിങ്ങളെ സ്വയം ഇല്ലാതാക്കണോ?"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"ഈ ഉപയോക്താവിനെ ഇല്ലാതാക്കണോ?"</string>
+    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
+    <skip />
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"ഈ പ്രൊഫൈൽ നീക്കംചെയ്യണോ?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"ഔദ്യോഗിക പ്രൊഫൈൽ നീക്കംചെയ്യണോ?"</string>
-    <string name="user_confirm_remove_message" msgid="362545924965977597">"എല്ലാ ആപ്പുകളും ഡാറ്റയും ഇല്ലാതാക്കും."</string>
+    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
+    <skip />
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"നിങ്ങൾ തുടരുകയാണെങ്കിൽ, ഈ പ്രൊഫൈലിലെ എല്ലാ ആപ്പുകളും ഡാറ്റയും ഇല്ലാതാക്കും."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"നിങ്ങൾ തുടരുകയാണെങ്കിൽ, ജോലിക്കായുള്ള ഇ-സിമ്മുകൾ ഉൾപ്പെടെ ഈ പ്രൊഫൈലിലെ എല്ലാ ആപ്പുകളും ഡാറ്റയും ഇല്ലാതാക്കും."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"എല്ലാ ആപ്പുകളും ഡാറ്റയും ഇല്ലാതാക്കും."</string>
@@ -4693,6 +4699,98 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"ആപ്പുകളിൽ വിവരങ്ങൾ ആക്‌സസ് ചെയ്യാനോ പ്രവർത്തനങ്ങൾ നടത്താനോ ഈ ഏജന്റിനെ അനുവദിക്കുക"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"ഏജന്റ് ആക്സസ്"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"ഈ ആപ്പിൽ വിവരങ്ങൾ ആക്‌സസ് ചെയ്യാനോ പ്രവർത്തനങ്ങൾ നടത്താനോ കഴിയുന്ന ഏജന്റുകൾ"</string>
+    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
+    <skip />
+    <!-- no translation found for pcc_query_summary (810903811935593688) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"സജീവമാക്കാൻ ടാപ്പുചെയ്യുക"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ഉപകരണം സജീവമാക്കാൻ സ്‌ക്രീനിലെവിടെയെങ്കിലും ഡബിൾ ടാപ്പ് ചെയ്യുക"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"ലിങ്കുകൾ തുറക്കൽ"</string>
@@ -4835,6 +4933,14 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"Assistant, LLM"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Assistant ഓഡിയോ മാനേജ് ചെയ്യാൻ അനുവദിക്കുക"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"ഈ ഉപകരണത്തിൽ Assistant ഓഡിയോ മാനേജ് ചെയ്യാൻ ഈ ആപ്പിനെ അനുവദിക്കുക."</string>
+    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
+    <skip />
+    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"എല്ലാ ഫയലുകളും മാനേജ് ചെയ്യാൻ ആക്സസ് അനുവദിക്കൂ"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ഈ ഉപകരണത്തിലെയോ ഇതുമായി ബന്ധിപ്പിച്ചിട്ടുള്ള ഏതെങ്കിലും സ്‌റ്റോറേജുകളിലെയോ എല്ലാ ഫയലുകളും വായിക്കാനും പരിഷ്ക്കരിക്കാനും ഇല്ലാതാക്കാനും ഈ ആപ്പിനെ അനുവദിക്കുക. അനുമതി നൽകിയിട്ടുണ്ടെങ്കിൽ, നിങ്ങളുടെ അറിവില്ലാതെ തന്നെ ആപ്പ് ഫയലുകൾ ആക്സസ് ചെയ്തേക്കാം."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"എല്ലാ ഫയലുകളും ആക്സസ് ചെയ്യാനാവും"</string>
@@ -4945,6 +5051,8 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"നിങ്ങളുടെ ഉപകരണം സുരക്ഷിതമായി നിലനിർത്താൻ, സുരക്ഷിതമല്ലാത്ത അത്തരം നെറ്റ്‌വർക്കുകളിലേക്ക് സ്വയമേവ കണക്റ്റ് ചെയ്യരുതെന്ന് വിപുലമായ പരിരക്ഷ നിർദ്ദേശിക്കുന്നു."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"മടങ്ങുക"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"എന്തായാലും ഓണാക്കുക"</string>
+    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
+    <skip />
     <string name="condition_turn_off" msgid="402707350778441939">"ഓഫാക്കുക"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"ഓണാക്കുക"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"കാണിക്കുക"</string>
@@ -5154,12 +5262,9 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"ഡിഫോൾട്ട് വാലറ്റ് മാറ്റുക"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"ജെസ്ച്ചറുകൾ, കുറുക്കുവഴി"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"പേ ചെയ്യൽ, പേയ്മെന്റുകൾ"</string>
-    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
-    <skip />
-    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
-    <skip />
-    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
-    <skip />
+    <string name="double_tap_screen_to_sleep_title" msgid="327114381146057305">"സ്ക്രീൻ ഓഫാക്കാൻ ഡബിൾ ടാപ്പ് ചെയ്യുക"</string>
+    <string name="double_tap_screen_to_sleep_summary" msgid="595365600503532716">"സ്ക്രീൻ ഓഫാക്കാൻ, ഹോം അല്ലെങ്കിൽ ലോക്ക് സ്ക്രീനിലുള്ള ശൂന്യമായ ഒരിടത്ത് ഡബിൾ ടാപ്പ് ചെയ്യുക."</string>
+    <string name="keywords_double_tap_screen_to_sleep" msgid="2365534789075090227">"സ്ലീപ്പ് മോഡിലേക്ക് പോകാനും സ്ക്രീൻ ലോക്ക് ചെയ്യാനും ഹോം സ്ക്രീനിലേക്ക് പോകാനും ഡബിൾ ടാപ്പ് ചെയ്യുക"</string>
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"സെൽഫിക്ക് ക്യാമറ ഫ്ലിപ്പ് ചെയ്യുക"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"നാവിഗേഷൻ മോഡ്"</string>
@@ -6064,7 +6169,8 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"മറ്റുള്ളവ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"കാണുക"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ഉപകരണ തരം തിരഞ്ഞെടുക്കുക"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"ശരിയായ ഉപകരണ തരം തിരഞ്ഞെടുക്കുന്നത്, സ്വയമേവയുള്ള കണക്ഷൻ ലോജിക്കിൽ ഈ ഫോണിനെ സഹായിക്കുന്നു"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"നെറ്റ്‌വർക്ക് ഡൗൺലോഡ് നിരക്ക് പരിധി"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ഇന്റർനെറ്റ് കണക്റ്റിവിറ്റി നൽകുന്ന എല്ലാ നെറ്റ്‌വർക്കുകൾക്കും ബാധകമായ നെറ്റ്‌വർക്ക് ബാൻഡ്‌വിഡ്‌ത് ഇൻഗ്രസ് നിരക്ക് പരിധി കോൺഫിഗർ ചെയ്യുക."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"നെറ്റ്‌വർക്ക് ഡൗൺലോഡ് നിരക്ക് പരിധി കോൺഫിഗർ ചെയ്യുക"</string>
@@ -6540,7 +6646,8 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"നിങ്ങളുടെ സുരക്ഷയ്ക്കായി, ലോക്ക് ചെയ്ത ആപ്പ്, നിങ്ങൾക്ക് മാത്രമേ ഫിംഗർപ്രിന്റ് അൺലോക്ക്, ഫെയ്‌സ് അൺലോക്ക്, അല്ലെങ്കിൽ നിങ്ങളുടെ പാറ്റേൺ ഉപയോഗിച്ച് ആക്‌സസ് ചെയ്യാനാകൂ"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"നിങ്ങളുടെ സുരക്ഷയ്ക്കായി, ലോക്ക് ചെയ്ത ആപ്പ്, നിങ്ങൾക്ക് മാത്രമേ ഫിംഗർപ്രിന്റ് അൺലോക്ക്, ഫെയ്‌സ് അൺലോക്ക്, അല്ലെങ്കിൽ നിങ്ങളുടെ പാസ്‌വേഡ് ഉപയോഗിച്ച് ആക്‌സസ് ചെയ്യാനാകൂ"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"നിങ്ങളുടെ സുരക്ഷയ്ക്കായി, ലോക്ക് ചെയ്ത ആപ്പ്, നിങ്ങൾക്ക് മാത്രമേ ബയോമെട്രിക്സ് അല്ലെങ്കിൽ സ്ക്രീൻ ലോക്ക് ഉപയോഗിച്ച് ആക്‌സസ് ചെയ്യാനാകൂ"</string>
-    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;ആപ്പ് ലോക്കിനെ കുറിച്ച്&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;അറിയിപ്പ് ഉള്ളടക്കം മറയ്ക്കും&lt;/li&gt;\n&lt;li&gt;വിജറ്റുകളും കുറുക്കുവഴികളും നീക്കം ചെയ്യും&lt;/li&gt;\n&lt;li&gt;ലോക്ക് ചെയ്ത ആപ്പുകൾ ആക്‌സസ് ചെയ്യാൻ നിങ്ങൾ അനുവദിച്ചിട്ടുള്ള AI ഏജന്റുകൾക്കും സേവനങ്ങൾക്കും തുടർന്നും അതിന്റെ ഡാറ്റ ആക്‌സസ് ചെയ്യാനാകും&lt;/li&gt;&lt;/ul&gt;"</string>
+    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
+    <skip />
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"ആപ്പ് ലോക്കിനെ കുറിച്ച് കൂടുതലറിയുക"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"നിങ്ങൾ ഒരു ഉപകരണം പങ്കിടുകയാണെങ്കിൽ, നിങ്ങളുടെ സെൻസിറ്റീവ് ആപ്പുകൾ പ്രത്യേക ലോക്ക് ഉപയോഗിച്ച് കാഴ്ചയിൽ നിന്ന് മറയ്ക്കാനും നിങ്ങൾ ആഗ്രഹിച്ചേക്കാം"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"സെൻസിറ്റീവ് ആപ്പുകൾ എങ്ങനെ മറയ്ക്കാം"</string>
@@ -6601,12 +6708,37 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ബ്ലൂടൂത്ത് ഓഫാണ്"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"ചിത്രം തിരഞ്ഞെടുക്കാനായില്ല"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ആപ്പ് ഇനി <xliff:g id="DEVICE_NAME">%2$s</xliff:g> മാനേജ് ചെയ്യില്ല"</string>
-    <string name="associated_device_title" msgid="4751352027024582910">"അനുബന്ധ ഉപകരണങ്ങൾ"</string>
+    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <skip />
     <string name="associated_devices_summary" msgid="8089866166973271760">"ഉപകരണവുമായി ബന്ധപ്പെട്ട ഉപകരണങ്ങൾ മാനേജ് ചെയ്യുക."</string>
-    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI ഓട്ടോമേഷൻ"</string>
+    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
+    <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"കോൺടെക്സ്റ്റ് അധിഷ്ഠിത AI ഓട്ടോമേഷൻ അനുവദിക്കുക"</string>
-    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"പേഴ്‌സണൽ കോൺടെക്സ്റ്റ് സമന്വയം"</string>
+    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
+    <skip />
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"വ്യക്തിഗത സേവനത്തിന് സന്ദർഭ ഡാറ്റ സമന്വയിപ്പിക്കൂ"</string>
+    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ബ്രോഡ്കാസ്റ്റ് ഐഡി: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"ഓഡിയോ സ്ട്രീം"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ഓഡിയോ ഇയർ ബഡുകളിലൂടെ Auracast കേൾക്കാൻ ടാപ്പ് ചെയ്യുക"</string>
