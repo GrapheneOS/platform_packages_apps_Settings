@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (C) 2026 The Android Open Source Project
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+  -->
+
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="pcc_audit_log_dashboard_screen"
+    android:title="@string/pcc_audit_log_dashboard_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="pcc_audit_log_dashboard_top_intro"
+        android:title="@string/pcc_audit_log_dashboard_summary" />
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="pcc_audit_log_enable_toggle"
+        android:title="@string/pcc_audit_log_enable_title"/>
+
+    <PreferenceCategory
+        android:key="pcc_audit_log_scope_category">
+
+        <com.android.settingslib.widget.SelectorWithWidgetPreference
+            android:key="pcc_audit_log_scope_limited"
+            android:title="@string/pcc_audit_log_scope_limited_title"
+            android:summary="@string/pcc_audit_log_scope_limited_summary" />
+
+        <com.android.settingslib.widget.SelectorWithWidgetPreference
+            android:key="pcc_audit_log_scope_extensive"
+            android:title="@string/pcc_audit_log_scope_detailed_title"
+            android:summary="@string/pcc_audit_log_scope_detailed_summary" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="pcc_audit_log_download_category"
+        android:title="@string/pcc_audit_log_download_category_title">
+
+        <com.android.settingslib.widget.BannerMessagePreference
+            android:key="pcc_audit_log_download_banner"
+            android:title="@string/pcc_audit_log_download_banner_title"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="pcc_audit_log_summary_category"
+        android:title="@string/pcc_audit_log_summary_title">
+
+        <Preference
+            android:key="pcc_audit_log_summary_entry"
+            android:title="@string/pcc_audit_log_viewer_view_button_text"
+            android:summary="@string/pcc_audit_log_summary_summary"
+            android:fragment="com.android.settings.privacy.pcc.AuditLogViewerFragment" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="pcc_log_viewer_no_logs"
+        android:title="@string/pcc_audit_log_viewer_no_logs"
+        android:selectable="false" />
+
+</PreferenceScreen>
