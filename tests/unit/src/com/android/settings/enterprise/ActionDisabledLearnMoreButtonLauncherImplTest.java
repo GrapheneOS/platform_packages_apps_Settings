@@ -125,7 +125,7 @@ public class ActionDisabledLearnMoreButtonLauncherImplTest {
     private void assertDeviceAdminAddIntent(Intent intent) {
         assertThat(intent.getComponent().getClassName())
                 .isEqualTo(DeviceAdminAdd.class.getName());
-        assertThat((ComponentName) intent.getParcelableExtra(EXTRA_DEVICE_ADMIN))
+        assertThat(intent.getParcelableExtra(EXTRA_DEVICE_ADMIN, ComponentName.class))
                 .isEqualTo(ADMIN_COMPONENT);
         assertThat(intent.getBooleanExtra(
                 EXTRA_CALLED_FROM_SUPPORT_DIALOG,
