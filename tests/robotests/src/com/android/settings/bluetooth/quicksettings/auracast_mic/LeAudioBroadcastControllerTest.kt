@@ -35,6 +35,7 @@ import org.mockito.kotlin.any
 import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
@@ -335,5 +336,80 @@ class LeAudioBroadcastControllerTest {
         verify(stateCallback).onBroadcastStopped()
         assertThat(controller.broadcastState)
             .isEqualTo(LeAudioBroadcastController.BroadcastState.STOPPED)
+    }
+
+    @Test
+    fun testStopBroadcast_whenStarting_setsIsStopPending() {
+        val mocks = setupMockProfiles()
+
+        // 1. Start broadcast to transition to STARTING state
+        controller.startBroadcast(TEST_BROADCAST_NAME, TEST_BROADCAST_CODE, TEST_CAPTURE_SESSION_ID)
+        assertThat(controller.broadcastState)
+            .isEqualTo(LeAudioBroadcastController.BroadcastState.STARTING)
+
+        // 2. Call stopBroadcast while in STARTING state
+        controller.stopBroadcast()
+
+        // Verify that it doesn't call stopBroadcast on leBroadcaster yet, but marks it as pending
+        verify(mocks.mockBroadcaster, never()).stopBroadcast(any())
+
+        // 3. Simulate the broadcast starting successfully
+        mocks.broadcastCallback.onBroadcastStarted(0, TEST_BROADCAST_ID)
+
+        // 4. Since isStopPending was true, it should immediately call stopBroadcast on the proxy
+        verify(mocks.mockBroadcaster).stopBroadcast(TEST_BROADCAST_ID)
+        assertThat(controller.broadcastState)
+            .isEqualTo(LeAudioBroadcastController.BroadcastState.STOPPING)
+    }
+
+    @Test
+    fun testStopBroadcast_whenStartedAndBroadcasterNull_stopsSafely() {
+        val mocks = setupMockProfiles()
+
+        // 1. Start broadcast and transition to STARTED
+        controller.startBroadcast(TEST_BROADCAST_NAME, TEST_BROADCAST_CODE, TEST_CAPTURE_SESSION_ID)
+        mocks.broadcastCallback.onBroadcastStarted(0, TEST_BROADCAST_ID)
+        assertThat(controller.broadcastState)
+            .isEqualTo(LeAudioBroadcastController.BroadcastState.STARTED)
+
+        // 2. Simulate broadcaster disconnect (e.g., Bluetooth turned off)
+        mocks.serviceListener.onServiceDisconnected(BluetoothProfile.LE_AUDIO_BROADCAST)
+
+        // 3. Call stopBroadcast
+        controller.stopBroadcast()
+
+        ShadowLooper.idleMainLooper()
+
+        // 4. Verify state is safely reverted to STOPPED and callback is triggered
+        assertThat(controller.broadcastState)
+            .isEqualTo(LeAudioBroadcastController.BroadcastState.STOPPED)
+        verify(stateCallback).onBroadcastStopped()
+    }
+
+    @Test
+    fun testStopBroadcast_whenStopping_doesNothing() {
+        val mocks = setupMockProfiles()
+
+        // 1. Start broadcast and transition to STARTED
+        controller.startBroadcast(TEST_BROADCAST_NAME, TEST_BROADCAST_CODE, TEST_CAPTURE_SESSION_ID)
+        mocks.broadcastCallback.onBroadcastStarted(0, TEST_BROADCAST_ID)
+
+        // 2. Call stopBroadcast to transition to STOPPING
+        controller.stopBroadcast()
+        assertThat(controller.broadcastState)
+            .isEqualTo(LeAudioBroadcastController.BroadcastState.STOPPING)
+
+        // 3. Call stopBroadcast again while already STOPPING
+        controller.stopBroadcast()
+
+        // 4. Verify stopBroadcast on proxy was only called once (ignored the second call)
+        verify(mocks.mockBroadcaster).stopBroadcast(TEST_BROADCAST_ID)
+    }
+
+    companion object {
+        private const val TEST_BROADCAST_NAME = "TestCast"
+        private const val TEST_BROADCAST_CODE = "1234"
+        private const val TEST_CAPTURE_SESSION_ID = 101
+        private const val TEST_BROADCAST_ID = 123
     }
 }

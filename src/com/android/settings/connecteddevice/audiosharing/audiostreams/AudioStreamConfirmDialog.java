@@ -35,10 +35,12 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
+import com.android.settings.bluetooth.TopLevelBluetoothDashboardFragment;
 import com.android.settings.bluetooth.Utils;
 import com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settingslib.bluetooth.BluetoothLeBroadcastMetadataExt;
 import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
@@ -239,9 +241,12 @@ public class AudioStreamConfirmDialog extends InstrumentedDialogFragment {
                 .setRightButtonText(getString(R.string.audio_streams_dialog_no_le_device_button))
                 .setRightButtonOnClickListener(
                         dialog -> {
+                            String destination =
+                                    DesktopSettingsUtils.isDesktopSettingsReorgEnabled()
+                                            ? TopLevelBluetoothDashboardFragment.class.getName()
+                                            : ConnectedDeviceDashboardFragment.class.getName();
                             new SubSettingLauncher(mContext)
-                                    .setDestination(
-                                            ConnectedDeviceDashboardFragment.class.getName())
+                                    .setDestination(destination)
                                     .setSourceMetricsCategory(
                                             SettingsEnums.DIALOG_AUDIO_STREAM_CONFIRM_NO_LE_DEVICE)
                                     .launch();

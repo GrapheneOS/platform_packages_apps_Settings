@@ -147,6 +147,8 @@
     <string name="bluetooth_screen_auto_on_title">Automatically turn on tomorrow</string>
     <!-- Summary for bluetooth auto on toggle [CHAR LIMIT=60] -->
     <string name="bluetooth_screen_auto_on_summary">If you turn off Bluetooth, it turns on again the next day</string>
+    <!-- Title of slices group for bluetooth nearby pairing devices -->
+    <string name="bluetooth_screen_nearby_devices_group_title">Available device nearby</string>
 
     <!-- Button to help user to pair right ear of the hearing aid device. It will show when only one of the hearing aid device set is connected. [CHAR LIMIT=20] -->
     <string name="bluetooth_pair_right_ear_button">Pair right ear</string>
@@ -314,6 +316,8 @@
     <string name="bluetooth_device_name_summary">Visible as \u201C<xliff:g id="device_name">^1</xliff:g>\u201D to other devices</string>
     <!-- Footer description for discoverable mode in bluetooth off state [CHAR LIMIT=none] -->
     <string name="bluetooth_off_footer">Turn on Bluetooth to connect to other devices.</string>
+    <!-- Description for previously connected devices in bluetooth off state [CHAR LIMIT=none] -->
+    <string name="bluetooth_previously_connected_devices_off">Turn on Bluetooth to see all saved devices</string>
 
     <!-- Title for paired device group [CHAR LIMIT=none] -->
     <string name="bluetooth_paired_device_title">Your devices</string>
@@ -1475,7 +1479,7 @@
     <!-- Title for the Private Space page. [CHAR LIMIT=60] -->
     <string name="private_space_title">Private space</string>
     <!-- Summary for the Private Space page. [CHAR LIMIT=NONE] -->
-    <string name="private_space_summary">Keep private apps locked and hidden</string>
+    <string name="private_space_summary">Create a separate space to hide apps even when sharing a device</string>
     <!-- Description for the Private Space page. [CHAR LIMIT=NONE] -->
     <string name="private_space_description">Keep private apps in a separate space that you can hide or lock</string>
     <!-- Title for the precondition to check if Private Space authentication is allowed. [CHAR LIMIT=NONE] -->
@@ -1866,7 +1870,15 @@
     <string name="unlock_set_unlock_mode_password">Password</string>
 
     <!-- Title of the dialog shown when the user removes the device lock [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_frp_warning_title">Remove all types of device unlock?</string>
+    <string name="unlock_disable_frp_warning_title">Remove screen lock?</string>
+    <!-- Message shown in the dialog when removing screen lock. [CHAR LIMIT=NONE] -->
+    <string name="unlock_disable_warning_content_screen_lock">If you remove your screen lock, your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <!-- Message shown in the dialog when removing screen lock and face unlock. [CHAR LIMIT=NONE] -->
+    <string name="unlock_disable_warning_content_face">If you remove your screen lock, Face Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <!-- Message shown in the dialog when removing screen lock and fingerprint unlock. [CHAR LIMIT=NONE] -->
+    <string name="unlock_disable_warning_content_fingerprint">If you remove your screen lock, Fingerprint Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <!-- Message shown in the dialog when removing screen lock, face, and fingerprint unlock. [CHAR LIMIT=NONE] -->
+    <string name="unlock_disable_warning_content_face_fingerprint">If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
     <!-- Title of the dialog shown when the user removes the profile lock [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_title_profile">Remove profile protection?</string>
 
@@ -2718,6 +2730,8 @@
     <string name="wifi_auto_connect_title">Auto\u2011connect</string>
     <!-- Hint for Wi-Fi Auto-connect [CHAR LIMIT=NONE]  -->
     <string name="wifi_auto_connect_summary">Allow connection to this network when in range</string>
+    <!-- Message shown when Wi-Fi network selection is restricted by IT policy [CHAR LIMIT=200] -->
+    <string name="wifi_auto_connect_policy_message" translatable="false">This device is provisioned by IT policy. Some networks are blocked. IT policy dictates which saved networks to connect to.</string>
     <!-- Label for "Use a QR code to add a device to this network" [CHAR LIMIT=50]  -->
     <string name="wifi_dpp_add_device">Add device</string>
     <!-- Hint for "Add device" [CHAR LIMIT=NONE]  -->
@@ -8918,6 +8932,8 @@
     <string name="connected_devices_dashboard_title">Connected devices</string>
     <!-- Summary for Connected devices settings, explaining default settings under it [CHAR LIMIT=NONE]-->
     <string name="connected_devices_dashboard_default_summary">Bluetooth, pairing</string>
+    <!-- Summary for Connected Devices on Desktop (reorganized, no Bluetooth/USB) [CHAR LIMIT=none] -->
+    <string name="connected_devices_dashboard_desktop_summary">Cast, print, sharing, cross-device services</string>
     <!-- Summary for Connected devices settings, explaning a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="connected_devices_dashboard_summary">Bluetooth, driving mode, NFC</string>
     <!-- Summary for Connected devices settings, explaning a few important settings under it [CHAR LIMIT=NONE]-->
@@ -12116,6 +12132,16 @@
     <string name="write_settings_description">This permission allows an app to modify system settings.</string>
     <!-- Title of switch preference that controls whether an external app source is trusted or not [CHAR LIMIT=50] -->
     <string name="external_source_switch_title">Allow from this source</string>
+    <!-- Summary text for setting that controls whether an app can install other apps [CHAR LIMIT=NONE] -->
+    <string name="install_other_apps_summary">Allow this app to install other apps</string>
+    <!-- Title of radio button that allows an external app source to be always trusted [CHAR LIMIT=50] -->
+    <string name="external_source_always_allow">Always allow</string>
+    <!-- Title of radio button that allows an external app source to be asked every time [CHAR LIMIT=50] -->
+    <string name="external_source_ask_every_time">Ask every time</string>
+    <!-- Summary text for when in-call restricted settings are shown [CHAR LIMIT=NONE] -->
+    <string name="in_call_restricted_summary">These settings cannot be changed during an active call.</string>
+    <!-- Warning text for when installing apps from unknown sources [CHAR LIMIT=NONE] -->
+    <string name="install_apps_from_unknown_sources_warning">Allowing this source to install apps may put your device and data at risk.</string>
 
     <!-- Title of setting that controls gesture to open camera [CHAR LIMIT=40] -->
     <string name="camera_gesture_title">Double twist for camera</string>
@@ -12713,6 +12739,10 @@
 
     <!-- Summary for Bluetooth when disabled. [CHAR LIMIT=NONE] -->
     <string name="bluetooth_disabled">Off</string>
+    <!-- Summary for Bluetooth preference on Desktop when no devices are paired [CHAR LIMIT=none] -->
+    <string name="bluetooth_pair_to_connect">Pair to connect</string>
+    <!-- Summary for Bluetooth preference on Desktop when multiple devices are paired, showing the first device name and the remaining count [CHAR LIMIT=none] -->
+    <string name="top_level_bluetooth_device_summary_multiple">{device_name}, and {count, plural, =1 {1 other device} other {# other devices}}</string>
 
     <!-- Summary for Bluetooth when connected to one device. [CHAR LIMIT=NONE] -->
     <string name="bluetooth_connected_summary">Connected to <xliff:g name="device">%1$s</xliff:g></string>
@@ -15062,6 +15092,8 @@
     <string name="virtual_device_forget_dialog_confirm_button">Forget</string>
     <!-- The title of the companion app section in the virtual device details page [CHAR LIMIT=50] -->
     <string name="virtual_device_companion_app_category">Connection managed by</string>
+    <!-- The title of the virtual devices list's group in Connection preferences. -->
+    <string name="virtual_device_list_title">Virtual devices</string>
 
     <!-- Title for UWB preference [CHAR_LIMIT=60] -->
     <string name="uwb_settings_title">Ultra-Wideband (UWB)</string>
@@ -16478,17 +16510,39 @@
     <!-- Dialog message for confirming that a user wishes to forget an associated device. -->
     <string name="associated_device_unpair_dialog_body">Application <xliff:g id="app_name">%1$s</xliff:g> will no longer manage <xliff:g id="device_name">%2$s</xliff:g></string>
     <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] -->
-    <string name="associated_device_title">Associated Devices</string>
-    <!-- The summary of the associated devices in connection preference page [CHAR LIMIT=50] -->
+    <string name="associated_device_title">Companion Devices</string>
+    <!-- The summary of the associated devices in connection preference page [CHAR LIMIT=100] -->
     <string name="associated_devices_summary">Manage devices that are associated with your device.</string>
-    <!-- Title of UI Automation [CHAR LIMIT=20] -->
-    <string name="associated_device_screen_automation_title">UI Automation</string>
-    <!-- Summary of UI Automation [CHAR LIMIT=50] -->
+    <!-- Title of UI Automation [CHAR LIMIT=50] -->
+    <string name="associated_device_screen_automation_title">Cross-device screen automation</string>
+    <!-- Summary of UI Automation [CHAR LIMIT=60] -->
     <string name="associated_device_screen_automation_summary">Allow context aware AI automation</string>
     <!-- Title of Personal Context Sync [CHAR LIMIT=30] -->
-    <string name="associated_device_proactive_assistance_title">Personal Context Sync</string>
-    <!-- Summary of Personal Context Sync [CHAR LIMIT=50] -->
+    <string name="associated_device_proactive_assistance_title">Proactive Assistance</string>
+    <!-- Summary of Personal Context Sync [CHAR LIMIT=60] -->
     <string name="associated_device_proactive_assistance_summary">Sync context data for personalized services</string>
+    <!-- Title for manage accesses category [CHAR LIMIT=30] -->
+    <string name="associated_device_manage_accesses_title">Your devices</string>
+    <!-- Title for cross device screen automation category [CHAR LIMIT=40] -->
+    <string name="cross_device_screen_automation_title">Cross device screen automation</string>
+    <!-- Title for device access since last time unlock preference [CHAR LIMIT=50] -->
+    <string name="device_access_since_last_unlock_title">Allow access if phone was unlocked</string>
+    <!-- Option for 5 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
+    <string name="device_access_since_last_unlock_5_minutes">5 minutes</string>
+    <!-- Option for 10 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
+    <string name="device_access_since_last_unlock_10_minutes">10 minutes</string>
+    <!-- Option for 30 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
+    <string name="device_access_since_last_unlock_30_minutes">30 minutes</string>
+    <!-- Option for 60 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
+    <string name="device_access_since_last_unlock_60_minutes">60 minutes</string>
+    <!-- Summary for device access since last unlock preference [CHAR LIMIT=100] -->
+    <string name="device_access_since_last_unlock_summary">%1$d minute ago</string>
+    <!-- Footer text for the device access since last unlock preference page [CHAR LIMIT=NONE] -->
+    <string name="device_access_since_last_unlock_footer">For your security, this device only accepts cross-device screen automation requests. This ensures that your device remains protected when not in active use.</string>
+    <!-- Footer text describing devices without biometric authentication [CHAR LIMIT=NONE] -->
+    <string name="device_access_since_last_unlock_footer_devices">Applies to vehicles, TVs, and other devices without biometric authentication</string>
+    <!-- Footer text describing cross device screen automation settings with a link to change the time limit [CHAR LIMIT=NONE] -->
+    <string name="cross_device_screen_automation_footer">Cross-device screen automation helps you complete tasks on your device even when it\'s locked.\nFor devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can <annotation id="link">change the time limit</annotation> anytime.</string>
     <!-- Associated Device end -->
 
     <!-- Auracast Dialog Activity UX Strings -->
@@ -16534,6 +16588,9 @@
     <!-- Summary for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_summary">Proactive Assistance uses what\'s on your screen, your notifications, and info from apps you choose to show you suggestions at the right moment.</string>
 
+    <!-- Text for link to learn more about the PersonalContext / Proactive Assistance [CHAR LIMIT=NONE] -->
+    <string name="personal_context_settings_learn_more">Learn more about features that use Proactive Assistance</string>
+
     <!-- Title for the PersonalContext / Proactive Assistance settings main switch [CHAR LIMIT=NONE] -->
     <string name="personal_context_main_switch_title">Use Proactive Assistance</string>
 
@@ -16542,4 +16599,26 @@
 
     <!-- Error message shown when PersonalContext / Proactive Assistance is unavailable [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_unavailable">Proactive Assistance is not available on this device</string>
+
+    <!-- Title for the personal context app inclusion settings screen [CHAR LIMIT=35] -->
+    <string name="personal_context_app_inclusion_title">Connected apps</string>
+    <!-- Description for the personal context app inclusion settings screen [CHAR LIMIT=NONE] -->
+    <string name="personal_context_app_inclusion_summary">Choose which apps Proactive Assistance can use for suggestions</string>
+
+    <!-- Category title for Personal Context app inclusion [CHAR LIMIT=60] -->
+    <string name="personal_context_apps_category_title">Apps that Proactive Assistance can use</string>
+
+    <!-- Registered App Store Settings UI -->
+    <!-- Title of the preference row in App Info settings that links to the store details screen, and also the screen title of the Store details screen itself. [CHAR_LIMIT=30] -->
+    <string name="ras_store_details_title">Store details</string>
+    <!-- Summary/subtext shown under the "Store details" row in App Info settings. [CHAR_LIMIT=60] -->
+    <string name="ras_store_details_summary">This app store is registered with Android</string>
+    <!-- Title of the preference row in the Store details screen that links to the developer's website/terms. [CHAR_LIMIT=30] -->
+    <string name="ras_store_info_title">Store information</string>
+    <!-- Summary/subtext shown under the "Store information" row in the Store details screen. [CHAR_LIMIT=60] -->
+    <string name="ras_store_info_summary">Store terms, policies &amp; support</string>
+    <!-- Informational warning text shown in the footer of the Store details screen. [CHAR_LIMIT=NONE] -->
+    <string name="ras_store_description_text">This app store is registered with Android and can install and manage apps on your device. Any app reviews, downloads and updates are managed by the developer.</string>
+    <!-- Text for the hyperlink that opens a help page about registered app stores. [CHAR_LIMIT=20] -->
+    <string name="ras_store_learn_more_text">Learn more</string>
 </resources>

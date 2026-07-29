@@ -492,6 +492,16 @@
       "preconditions": []
     },
     {
+      "screenKey": "app_lock_settings_screen",
+      "purpose": "Allows users to configure app lock settings and select which apps require authentication for access.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "App Lock is only available for full users on supported phone and tablet devices."
+      ]
+    },
+    {
       "screenKey": "app_notifications",
       "purpose": "Allows the user to manage permissions and other settings related to a specific app's usage of notifications.",
       "parameters": [
@@ -656,6 +666,14 @@
       "preconditions": [
         "The device must support changing Content Protection settings."
       ]
+    },
+    {
+      "screenKey": "device_access_since_last_unlock",
+      "purpose": "Allows users to configure how long associated devices retain access after their phone is unlocked.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
     },
     {
       "screenKey": "device_admin_settings",

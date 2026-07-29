@@ -223,4 +223,8 @@
     <string name="associated_device_list_screen_unavailable" translatable="false">Associated Devices screen is unavailable because there are no trusted associated devices.</string>
     <string name="double_tap_screen_to_sleep_preconditions" translatable="false">The device must support double tap to sleep via system resource configs.</string>
     <string name="double_tap_screen_to_sleep_hardware_unsupported" translatable="false">This device does not support the double tap to sleep feature.</string>
+    <string name="app_lock_settings_screen_precondition" translatable="false">App Lock is only available for full users on supported phone and tablet devices.</string>
+    <string name="app_lock_settings_screen_precondition_unsupported_device" translatable="false">App Lock is not supported on watches, TVs, vehicles, or if disabled by the device manufacturer.</string>
+    <string name="app_lock_settings_screen_precondition_unsupported_user" translatable="false">App Lock is only available for full users, and cannot be used with profile users (such as work profiles), supervised users, or fully managed enterprise users.</string>
+    <string name="app_lock_settings_screen_precondition_unsupported" translatable="false">App Lock is not supported on this device or for this user profile.</string>
 </resources>

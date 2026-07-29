@@ -50,6 +50,8 @@ public class AudioSharingPreferenceController extends BasePreferenceController
     private static final String CONNECTED_DEVICES_PREF_KEY =
             "connected_device_audio_sharing_settings";
     private static final String CONNECTION_PREFERENCES_PREF_KEY = "audio_sharing_settings";
+    private static final String BLUETOOTH_PAGE_PREF_KEY =
+            "bluetooth_top_level_audio_sharing_settings";
 
     @Nullable private final LocalBluetoothManager mBtManager;
     @Nullable private final LocalBluetoothProfileManager mProfileManager;
@@ -94,7 +96,8 @@ public class AudioSharingPreferenceController extends BasePreferenceController
                 public void onPlaybackStopped(int reason, int broadcastId) {}
             };
 
-    public AudioSharingPreferenceController(Context context, String preferenceKey) {
+    public AudioSharingPreferenceController(
+            @NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
         mBtManager = Utils.getLocalBtManager(context);
         mProfileManager = mBtManager == null ? null : mBtManager.getProfileManager();
@@ -177,9 +180,10 @@ public class AudioSharingPreferenceController extends BasePreferenceController
     @Override
     public CharSequence getSummary() {
         return switch (getPreferenceKey()) {
-            case CONNECTION_PREFERENCES_PREF_KEY -> BluetoothUtils.isBroadcasting(mBtManager)
-                    ? mContext.getString(R.string.audio_sharing_summary_on)
-                    : mContext.getString(R.string.audio_sharing_summary_off);
+            case CONNECTION_PREFERENCES_PREF_KEY, BLUETOOTH_PAGE_PREF_KEY ->
+                    BluetoothUtils.isBroadcasting(mBtManager)
+                            ? mContext.getString(R.string.audio_sharing_summary_on)
+                            : mContext.getString(R.string.audio_sharing_summary_off);
             default -> "";
         };
     }
@@ -196,7 +200,7 @@ public class AudioSharingPreferenceController extends BasePreferenceController
             case CONNECTED_DEVICES_PREF_KEY -> updateVisibility();
             // Audio sharing entrance on Connection preferences page always show up, but its summary
             // will change based on audio sharing state
-            case CONNECTION_PREFERENCES_PREF_KEY -> refreshSummary();
+            case CONNECTION_PREFERENCES_PREF_KEY, BLUETOOTH_PAGE_PREF_KEY -> refreshSummary();
         }
     }
 

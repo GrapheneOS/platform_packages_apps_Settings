@@ -216,15 +216,22 @@ public class SliceBuilderUtils {
         return "";
     }
 
-    public static Intent buildSearchResultPageIntent(Context context, String className, String key,
-            String screenTitle, int sourceMetricsCategory, int highlightMenuRes) {
+    /**
+     * Build a search result page intent for a setting page.
+     */
+    public static Intent buildSearchResultPageIntent(Context context, String className,
+            @Nullable String key, String screenTitle, int sourceMetricsCategory,
+            int highlightMenuRes) {
         return buildSearchResultPageIntent(context, className, key, /* extraArguments= */ null,
                 screenTitle, sourceMetricsCategory, highlightMenuRes);
     }
 
-    public static Intent buildSearchResultPageIntent(Context context, String className, String key,
-            @Nullable Bundle extraArguments, String screenTitle, int sourceMetricsCategory,
-            int highlightMenuRes) {
+    /**
+     * Build a search result page intent for a setting page with extra arguments.
+     */
+    public static Intent buildSearchResultPageIntent(Context context, String className,
+            @Nullable String key, @Nullable Bundle extraArguments, String screenTitle,
+            int sourceMetricsCategory, int highlightMenuRes) {
         final Bundle args = new Bundle();
         String highlightMenuKey = null;
         if (highlightMenuRes != 0) {
@@ -257,8 +264,9 @@ public class SliceBuilderUtils {
     /**
      * Build a search result page intent for {@link CustomSliceable}
      */
-    public static Intent buildSearchResultPageIntent(Context context, String className, String key,
-            String screenTitle, int sourceMetricsCategory, CustomSliceable sliceable) {
+    public static Intent buildSearchResultPageIntent(Context context, String className,
+            @Nullable String key, String screenTitle, int sourceMetricsCategory,
+            CustomSliceable sliceable) {
         return buildSearchResultPageIntent(context, className, key, screenTitle,
                 sourceMetricsCategory, sliceable.getSliceHighlightMenuRes());
     }

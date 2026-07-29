@@ -59,6 +59,7 @@ public class SettingsInitialize extends BroadcastReceiver {
     private static final String PRIMARY_PROFILE_SETTING =
             "com.android.settings.PRIMARY_PROFILE_CONTROLLED";
     private static final String WEBVIEW_IMPLEMENTATION_ACTIVITY = ".WebViewImplementation";
+    private static final String BLUETOOTH_SETTINGS_ACTIVITY_ALIAS = ".bluetooth.BluetoothSettings";
 
     @Override
     public void onReceive(Context context, Intent broadcast) {
@@ -72,6 +73,7 @@ public class SettingsInitialize extends BroadcastReceiver {
         enableTwoPaneDeepLinkActivityIfNecessary(pm, context);
         storeSuwCompleteTimestamp(context, broadcast);
         syncRegulatoryInfoVisibility(context, pm);
+        enableTopLevelBluetoothActivity(context, pm);
     }
 
     private void managedProfileSetup(Context context, final PackageManager pm, Intent broadcast,
@@ -196,6 +198,50 @@ public class SettingsInitialize extends BroadcastReceiver {
             }
         } catch (IllegalArgumentException e) {
             Log.e(TAG, "Unable to sync RegulatoryInfoDisplayActivity state", e);
+        }
+    }
+
+    private void enableTopLevelBluetoothActivity(Context context, PackageManager pm) {
+        final boolean showTopLevel = com.android.settings.utils.DesktopSettingsUtils
+                .isDesktopSettingsReorgEnabled();
+
+        final int enableState = PackageManager.COMPONENT_ENABLED_STATE_ENABLED;
+        final int disableState = PackageManager.COMPONENT_ENABLED_STATE_DISABLED;
+
+        final List<ComponentName> topLevelBluetoothGroup = new ArrayList<>();
+        topLevelBluetoothGroup.add(new ComponentName(context,
+                Settings.BluetoothSettingsDesktopActivity.class));
+        topLevelBluetoothGroup.add(new ComponentName(context,
+                Settings.PreviouslyBluetoothConnectedDeviceActivity.class));
+
+        final List<ComponentName> legacyBluetoothGroup = new ArrayList<>();
+        legacyBluetoothGroup.add(new ComponentName(SETTINGS_PACKAGE_NAME,
+                SETTINGS_PACKAGE_NAME + BLUETOOTH_SETTINGS_ACTIVITY_ALIAS));
+        legacyBluetoothGroup.add(new ComponentName(context,
+                Settings.BluetoothSettingsActivity.class));
+
+        final int topLevelTargetState = showTopLevel ? enableState : disableState;
+        final int legacyTargetState = showTopLevel ? disableState : enableState;
+
+        try {
+            for (ComponentName cn : topLevelBluetoothGroup) {
+                if (pm.getComponentEnabledSetting(cn) != topLevelTargetState) {
+                    Log.i(TAG, "Syncing component state: " + cn.flattenToShortString()
+                            + " to " + topLevelTargetState);
+                    pm.setComponentEnabledSetting(cn, topLevelTargetState,
+                            PackageManager.DONT_KILL_APP);
+                }
+            }
+            for (ComponentName cn : legacyBluetoothGroup) {
+                if (pm.getComponentEnabledSetting(cn) != legacyTargetState) {
+                    Log.i(TAG, "Syncing component state: " + cn.flattenToShortString()
+                            + " to " + legacyTargetState);
+                    pm.setComponentEnabledSetting(cn, legacyTargetState,
+                            PackageManager.DONT_KILL_APP);
+                }
+            }
+        } catch (IllegalArgumentException e) {
+            Log.e(TAG, "Unable to sync top-level Bluetooth activity state", e);
         }
     }
 }

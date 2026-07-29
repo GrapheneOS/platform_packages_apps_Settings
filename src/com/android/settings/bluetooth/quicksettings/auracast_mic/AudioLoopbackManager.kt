@@ -32,20 +32,21 @@ import android.media.MediaRecorder
 import android.os.Process
 import android.os.SystemClock
 import android.util.Log
+import androidx.annotation.VisibleForTesting
 import com.android.settings.overlay.FeatureFactory
 import kotlin.math.max
 import kotlin.time.Duration.Companion.milliseconds
 
 open class AudioLoopbackManager(private val context: Context) {
     private var loopbackThread: Thread? = null
-    @Volatile private var isRunning = false
+    @VisibleForTesting @Volatile internal var isRunning = false
     @Volatile private var audioRecord: AudioRecord? = null
 
     private inline fun <T> withAppOpUpdate(action: () -> T): T {
         synchronized(lock) {
-            val wasStarted = isRunning && !isMuted
+            val wasStarted = isRunning && !isMuted && isPlaybackStarted
             val result = action()
-            val shouldBeStarted = isRunning && !isMuted
+            val shouldBeStarted = isRunning && !isMuted && isPlaybackStarted
 
             if (wasStarted != shouldBeStarted) {
                 val appOps = context.getSystemService(AppOpsManager::class.java)
@@ -99,6 +100,27 @@ open class AudioLoopbackManager(private val context: Context) {
                 }
             context.sendBroadcast(stateIntent)
         }
+
+    @Volatile
+    var isPlaybackStarted = false
+        @VisibleForTesting
+        internal set(value) {
+            withAppOpUpdate {
+                if (field == value) return@withAppOpUpdate
+                Log.i(TAG, "isPlaybackStarted changed: $value")
+                field = value
+            }
+        }
+
+    open fun onPlaybackStarted() {
+        Log.i(TAG, "onPlaybackStarted")
+        isPlaybackStarted = true
+    }
+
+    open fun onPlaybackStopped() {
+        Log.i(TAG, "onPlaybackStopped")
+        isPlaybackStarted = false
+    }
 
     open fun setRecordingDeviceId(deviceId: Int) {
         preferredRecordingDeviceId = deviceId
@@ -161,6 +183,9 @@ open class AudioLoopbackManager(private val context: Context) {
             )
             if (!isRunning) return@withAppOpUpdate
             isRunning = false
+            // Keep isRunning = false before resetting isPlaybackStarted = false so that the nested
+            // withAppOpUpdate evaluates wasStarted as false and avoids duplicating finishOp call.
+            isPlaybackStarted = false
             try {
                 audioRecord?.stop()
             } catch (e: Exception) {
@@ -381,9 +406,13 @@ open class AudioLoopbackManager(private val context: Context) {
 
             // High-reliability audio read and anti-underrun playback loop
             while (isRunning) {
-                if (isMuted) {
+                if (isMuted || !isPlaybackStarted) {
                     if (audioRecord?.recordingState == AudioRecord.RECORDSTATE_RECORDING) {
-                        Log.i(TAG, "Muted: stopping audioRecord to pause recording")
+                        Log.i(
+                            TAG,
+                            "Stopped recording (isMuted=$isMuted, " +
+                                "isPlaybackStarted=$isPlaybackStarted)",
+                        )
                         audioRecord?.stop()
                     }
                     buffer.fill(0)
@@ -398,7 +427,11 @@ open class AudioLoopbackManager(private val context: Context) {
                     continue
                 } else {
                     if (audioRecord?.recordingState != AudioRecord.RECORDSTATE_RECORDING) {
-                        Log.i(TAG, "Unmuted: starting audioRecord")
+                        Log.i(
+                            TAG,
+                            "Started recording (isMuted=$isMuted, " +
+                                "isPlaybackStarted=$isPlaybackStarted)",
+                        )
                         audioRecord?.startRecording()
                     }
                 }

@@ -249,6 +249,7 @@ import com.android.settings.safetycenter.ui.MoreSecurityPrivacyScreenApi
 import com.android.settings.safetycenter.ui.PrivacyControlsScreenApi
 import com.android.settings.safetycenter.ui.SafetyCenterApiScreen
 import com.android.settings.safetycenter.ui.SystemAndUpdatesScreenApi
+import com.android.settings.safetycenter.ui.applock.AppLockApiScreen
 import com.android.settings.security.ContentProtectionScreenApi
 import com.android.settings.security.CredentialManagementAppScreenApi
 import com.android.settings.security.EncryptionAndCredentialScreenApi
@@ -1030,6 +1031,7 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = KeyboardRepeatKeysApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = AppLockApiScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = PrivateSpaceAuthenticationApiScreen.KEY,

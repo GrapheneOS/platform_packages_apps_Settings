@@ -34,6 +34,7 @@ import android.text.style.BulletSpan
 import android.util.Log
 import android.view.View
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.annotation.VisibleForTesting
 import androidx.core.net.toUri
 import androidx.core.text.HtmlCompat
 import com.android.internal.widget.LockPatternUtils
@@ -60,6 +61,7 @@ import com.android.settingslib.widget.TopIntroPreference
  * state. If other fragments need to manage this capability, coordination should be moved to the
  * Activity level.
  */
+// LINT.IfChange
 @SearchIndexable
 class AppLockFragment : DashboardFragment() {
 
@@ -85,8 +87,7 @@ class AppLockFragment : DashboardFragment() {
      */
     private val permissionReviewLauncher =
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-            use(AppLockMainAppListPreferenceController::class.java)
-                ?.onPermissionReviewResult(result.resultCode)
+            onPermissionReviewResult(result.resultCode, result.data)
         }
 
     private val isDeviceSecure: Boolean
@@ -631,6 +632,16 @@ class AppLockFragment : DashboardFragment() {
         }
     }
 
+    @VisibleForTesting
+    internal fun onPermissionReviewResult(resultCode: Int, data: Intent?) {
+        // Extract EXTRA_PACKAGE_NAME from result data to identify exactly which app's review
+        // finished, ensuring accurate state updates when multiple reviews are triggered rapidly.
+        val packageName =
+            data?.getStringExtra(Intent.EXTRA_PACKAGE_NAME)?.takeIf { it.isNotEmpty() }
+        use(AppLockMainAppListPreferenceController::class.java)
+            ?.onPermissionReviewResult(resultCode, packageName)
+    }
+
     private fun logDebug(msg: String) {
         if (DEBUG) {
             Log.d(TAG, msg)
@@ -686,3 +697,4 @@ class AppLockFragment : DashboardFragment() {
             }
     }
 }
+// LINT.ThenChange(AppLockApiScreen.kt)

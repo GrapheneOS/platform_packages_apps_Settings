@@ -25,16 +25,16 @@ import com.android.settingslib.dream.DreamBackend
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
-import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
-import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
-import com.android.settingslib.metadata.preferencesapi.types.FiniteOptionsType
-import com.android.settingslib.metadata.preferencesapi.types.EType
-import com.android.settingslib.metadata.preferencesapi.safe
-import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.safe
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
+import com.android.settingslib.metadata.preferencesapi.types.EType
+import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
+import com.android.settingslib.metadata.preferencesapi.types.FiniteOptionsType
 
 // LINT.IfChange
 @ProvidePreferenceScreen(DreamSettingsApiScreen.KEY)
@@ -49,37 +49,23 @@ class DreamSettingsApiScreen :
 
     enum class WhenToDream(
         override val asApiValue: Int,
-        @param:StringRes @get:StringRes override val purpose: Int
+        @param:StringRes @get:StringRes override val purpose: Int,
     ) : EnumApiWithRes<Int> {
-        WHILE_CHARGING(
-            DreamBackend.WHILE_CHARGING,
-            R.string.screensaver_settings_summary_sleep
-        ),
-        WHILE_DOCKED(
-            DreamBackend.WHILE_DOCKED,
-            R.string.screensaver_settings_summary_dock
-        ),
+        WHILE_CHARGING(DreamBackend.WHILE_CHARGING, R.string.screensaver_settings_summary_sleep),
+        WHILE_DOCKED(DreamBackend.WHILE_DOCKED, R.string.screensaver_settings_summary_dock),
         WHILE_CHARGING_OR_DOCKED(
             DreamBackend.WHILE_CHARGING_OR_DOCKED,
-            R.string.screensaver_settings_summary_either_long
+            R.string.screensaver_settings_summary_either_long,
         ),
-        WHILE_POSTURED(
-            DreamBackend.WHILE_POSTURED,
-            R.string.screensaver_settings_summary_postured
-        ),
-        NEVER(
-            DreamBackend.NEVER,
-            R.string.screensaver_settings_summary_never
-        );
+        WHILE_POSTURED(DreamBackend.WHILE_POSTURED, R.string.screensaver_settings_summary_postured),
+        NEVER(DreamBackend.NEVER, R.string.screensaver_settings_summary_never);
 
         companion object {
             fun from(backend: DreamBackend): WhenToDream {
                 if (!backend.isEnabled) {
                     return NEVER
                 }
-                return entries.firstOrNull {
-                    it.asApiValue == backend.whenToDreamSetting
-                } ?: NEVER
+                return entries.firstOrNull { it.asApiValue == backend.whenToDreamSetting } ?: NEVER
             }
         }
     }
@@ -87,10 +73,12 @@ class DreamSettingsApiScreen :
     private object WhenToDreamType : FiniteOptionsType<WhenToDream, Int> {
         override val externalType: EType<Int> = EType.Int
 
-        override suspend fun getOptions(context: Context, apiContext: ApiContext): List<Pair<SafetyAnnotated<Int>, SafetyAnnotated<String>>> {
+        override suspend fun getOptions(
+            context: Context,
+            apiContext: ApiContext,
+        ): List<Pair<SafetyAnnotated<Int>, SafetyAnnotated<String>>> {
             val validValues = DreamUtils.getWhenToDreamOptions(context.resources).toSet()
-            val posturingSupported =
-                context.resources.getBoolean(R.bool.config_posturing_supported)
+            val posturingSupported = context.resources.getBoolean(R.bool.config_posturing_supported)
             return WhenToDream.entries
                 .filter { it.asApiValue in validValues }
                 .filter { it != WhenToDream.WHILE_POSTURED || posturingSupported }
@@ -102,7 +90,8 @@ class DreamSettingsApiScreen :
 
         override fun getKey(): String = "WhenToDream"
 
-        override fun convertInternalToExternal(internalValue: WhenToDream): Int = internalValue.asApiValue
+        override fun convertInternalToExternal(internalValue: WhenToDream): Int =
+            internalValue.asApiValue
 
         override fun convertExternalToInternal(externalValue: Int): WhenToDream =
             WhenToDream.entries.firstOrNull { it.asApiValue == externalValue } ?: WhenToDream.NEVER
@@ -118,20 +107,21 @@ class DreamSettingsApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.when_to_dream_preconditions) {
-                if (context.resources.getBoolean(
-                        com.android.internal.R.bool.config_dreamsShowWhenToDreamSetting)
+                if (
+                    context.resources.getBoolean(
+                        com.android.internal.R.bool.config_dreamsShowWhenToDreamSetting
+                    )
                 ) {
                     Allowed
                 } else {
-                    Custom(R.string.when_to_dream_unavailable, stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                    Custom(
+                        R.string.when_to_dream_unavailable,
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                    )
                 }
             }
 
-            get {
-                execute {
-                    WhenToDream.from(DreamBackend.getInstance(context))
-                }
-            }
+            get { execute { WhenToDream.from(DreamBackend.getInstance(context)) } }
             set {
                 execute { whenToDreamSetting ->
                     val backend = DreamBackend.getInstance(context)
@@ -148,20 +138,18 @@ class DreamSettingsApiScreen :
             flag { android.os.Flags.lowLightDreamBehavior() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-
             precondition(R.string.low_light_mode_preconditions) {
                 if (!DreamUtils.getLowLightBehaviors(context.resources).isEmpty()) {
                     Allowed
                 } else {
-                    Custom(R.string.screensaver_unavailable_due_to_mode, stability = PreconditionStability.UNSTABLE)
+                    Custom(
+                        R.string.screensaver_unavailable_due_to_mode,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 }
             }
 
-            get {
-                execute {
-                    DreamBackend.getInstance(context).lowLightDisplayBehaviorEnabled
-                }
-            }
+            get { execute { DreamBackend.getInstance(context).lowLightDisplayBehaviorEnabled } }
             set {
                 execute { value ->
                     DreamBackend.getInstance(context).lowLightDisplayBehaviorEnabled = value

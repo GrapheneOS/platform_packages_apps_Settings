@@ -172,7 +172,7 @@ public class AvailableMediaDeviceGroupControllerTest {
         when(mCachedBluetoothDevice.getAddress()).thenReturn(TEST_DEVICE_ADDRESS);
 
         mAvailableMediaDeviceGroupController =
-                spy(new AvailableMediaDeviceGroupController(mContext));
+                spy(new AvailableMediaDeviceGroupController(mContext, "available_device_list"));
         mAvailableMediaDeviceGroupController.setBluetoothDeviceUpdater(
                 mAvailableMediaBluetoothDeviceUpdater);
         mAvailableMediaDeviceGroupController.setDialogHandler(mDialogHandler);
@@ -440,11 +440,42 @@ public class AvailableMediaDeviceGroupControllerTest {
         when(mLocalBtProfileManager.getLeAudioBroadcastProfile()).thenReturn(mBroadcast);
         when(mLocalBtProfileManager.getLeAudioBroadcastAssistantProfile()).thenReturn(mAssistant);
         mAvailableMediaDeviceGroupController =
-                spy(new AvailableMediaDeviceGroupController(mContext));
+                spy(new AvailableMediaDeviceGroupController(mContext, "available_device_list"));
         mAvailableMediaDeviceGroupController.setBluetoothDeviceUpdater(
                 mAvailableMediaBluetoothDeviceUpdater);
         mAvailableMediaDeviceGroupController.setDialogHandler(mDialogHandler);
         mAvailableMediaDeviceGroupController.setFragmentManager(mFragManager);
         mAvailableMediaDeviceGroupController.mPreferenceGroup = mPreferenceGroup;
+    }
+
+    @Test
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void getPreferenceKey_flagDisabled_returnsFixedKey() {
+        AvailableMediaDeviceGroupController controller =
+                new AvailableMediaDeviceGroupController(mContext, "custom_key");
+
+        assertThat(controller.getPreferenceKey()).isEqualTo("custom_key");
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void getPreferenceKey_flagEnabled_returnsCustomKey() {
+        AvailableMediaDeviceGroupController controller =
+                new AvailableMediaDeviceGroupController(mContext, "custom_key");
+
+        assertThat(controller.getPreferenceKey()).isEqualTo("custom_key");
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void displayPreference_flagEnabled_findsCustomKey() {
+        AvailableMediaDeviceGroupController controller =
+                new AvailableMediaDeviceGroupController(mContext, "custom_key");
+        PreferenceScreen screen = org.mockito.Mockito.mock(PreferenceScreen.class);
+        when(screen.findPreference("custom_key")).thenReturn(mPreferenceGroup);
+
+        controller.displayPreference(screen);
+
+        verify(screen, org.mockito.Mockito.atLeastOnce()).findPreference("custom_key");
     }
 }

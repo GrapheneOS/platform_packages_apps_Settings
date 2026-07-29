@@ -379,11 +379,13 @@ public final class BluetoothDevicePreference extends GearPreference {
                                 mCachedDevice,
                                 result -> {
                                     if (result != null) {
+                                        String address = mCachedDevice.getDevice() != null
+                                                ? mCachedDevice.getDevice().getAnonymizedAddress()
+                                                : null;
                                         Log.d(
                                                 TAG,
                                                 "Showing bonding failure alert dialog for "
-                                                        + mCachedDevice.getAddress()
-                                                        + " at "
+                                                        + address + " at "
                                                         + mCachedDevice.getBondFailureTimeMillis());
                                         getContext().getMainExecutor().execute(() -> {
                                             if (mPairingFailureDialog != null) {

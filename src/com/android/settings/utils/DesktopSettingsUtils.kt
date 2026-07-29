@@ -17,11 +17,19 @@
 package com.android.settings.utils
 
 import android.content.Context
+import android.os.SystemProperties
 import com.android.settings.R
 import com.android.settings.flags.Flags
 
 class DesktopSettingsUtils {
     companion object {
+        /** Returns true if the desktop settings reorg is enabled via flag and sysprop. */
+        @JvmStatic
+        fun isDesktopSettingsReorgEnabled(): Boolean {
+            return Flags.desktopSettingsReorg() &&
+                SystemProperties.getBoolean("settings.bluetooth.top_level_bluetooth.enabled", false)
+        }
+
         /** Returns true if the top-level device category should be shown. */
         @JvmStatic
         fun shouldShowTopLevelDeviceCategory(context: Context): Boolean {
@@ -43,13 +51,6 @@ class DesktopSettingsUtils {
         fun shouldShowDesktopSettingsReorg(context: Context): Boolean {
             return Flags.desktopSettingsReorg() &&
                 context.resources.getBoolean(R.bool.config_show_desktop_settings_reorg)
-        }
-
-        /** Returns true if the top-level bluetooth category should be shown. */
-        @JvmStatic
-        fun shouldShowTopLevelBluetoothCategory(context: Context): Boolean {
-            return Flags.topLevelBluetooth() &&
-                context.resources.getBoolean(R.bool.config_show_top_level_bluetooth_category)
         }
 
         /** Returns true if the print settings should be moved to device & accessories. */

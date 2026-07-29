@@ -17,6 +17,7 @@
 package com.android.settings.notification;
 
 import static android.app.Flags.nmContextualDisplayLaunch;
+import static android.app.Flags.highlightsSectionUi;
 
 import android.content.Context;
 
@@ -24,7 +25,8 @@ import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
 
 /**
- * Controller for the (toggable) link to the bundled notifications settings page.
+ * Controller for the (toggable) link to the bundled notifications settings page from
+ * notifications > intelligence.
  */
 public class IntelligenceBundlePreferenceController extends TogglePreferenceController {
 
@@ -40,7 +42,7 @@ public class IntelligenceBundlePreferenceController extends TogglePreferenceCont
         boolean areAllOrganizerFeaturesDisabled =
                 !mBackend.isNotificationBundlingEnabled(mContext.getUserId())
                         && !mBackend.isNotificationRulesKeyEnabled(mContext.getUserId());
-        return nmContextualDisplayLaunch()
+        return nmContextualDisplayLaunch() && !highlightsSectionUi()
                 && mBackend.isNotificationBundlingSupported()
                 && !areAllOrganizerFeaturesDisabled
                 ? AVAILABLE

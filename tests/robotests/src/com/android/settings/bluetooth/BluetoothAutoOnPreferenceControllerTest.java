@@ -28,16 +28,24 @@ import static org.mockito.Mockito.spy;
 import android.bluetooth.BluetoothAdapter;
 import android.content.ContentResolver;
 import android.content.Context;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.test.core.app.ApplicationProvider;
 
+import com.android.settings.flags.Flags;
+
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 
 @RunWith(RobolectricTestRunner.class)
 public class BluetoothAutoOnPreferenceControllerTest {
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     private Context mContext;
     private ContentResolver mContentResolver;
     private BluetoothAutoOnPreferenceController mController;
@@ -73,5 +81,21 @@ public class BluetoothAutoOnPreferenceControllerTest {
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
         assertThat(mController.isChecked()).isEqualTo(true);
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void getPreferenceKey_flagDisabled_returnsFixedKey() {
+        mController = new BluetoothAutoOnPreferenceController(mContext, "custom_key");
+
+        assertThat(mController.getPreferenceKey()).isEqualTo("custom_key");
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void getPreferenceKey_flagEnabled_returnsCustomKey() {
+        mController = new BluetoothAutoOnPreferenceController(mContext, "custom_key");
+
+        assertThat(mController.getPreferenceKey()).isEqualTo("custom_key");
     }
 }

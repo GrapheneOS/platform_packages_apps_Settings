@@ -27,13 +27,22 @@ import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.net.wifi.WifiManager;
 import android.os.Bundle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+import android.view.View;
+import android.widget.TextView;
 
 import androidx.test.core.app.ApplicationProvider;
 
+import com.android.settings.R;
+import com.android.settings.flags.Flags;
 import com.android.wifitrackerlib.NetworkDetailsTracker;
+import com.android.wifitrackerlib.WifiEntry;
 
 import org.junit.Before;
 import org.junit.Ignore;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -44,6 +53,9 @@ import org.robolectric.shadows.androidx.fragment.FragmentController;
 @RunWith(RobolectricTestRunner.class)
 public class ConfigureWifiEntryFragmentTest {
 
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     private static final String KEY_SSID = "key_ssid";
     private static final String KEY_SECURITY = "key_security";
 
@@ -51,22 +63,64 @@ public class ConfigureWifiEntryFragmentTest {
 
     @Mock
     private NetworkDetailsTracker mNetworkDetailsTracker;
+    @Mock
+    private WifiEntry mWifiEntry;
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         Context context = spy(ApplicationProvider.getApplicationContext());
         when(context.getSystemService(Context.WIFI_SERVICE)).thenReturn(mock(WifiManager.class));
+        when(mNetworkDetailsTracker.getWifiEntry()).thenReturn(mWifiEntry);
 
         Bundle bundle = new Bundle();
         bundle.putString(KEY_SSID, "Test AP");
         bundle.putInt(KEY_SECURITY, 1 /* WEP */);
-        mConfigureWifiEntryFragment = spy(new ConfigureWifiEntryFragment());
+        mConfigureWifiEntryFragment = new ConfigureWifiEntryFragment();
         mConfigureWifiEntryFragment.setArguments(bundle);
         mConfigureWifiEntryFragment.mNetworkDetailsTracker = mNetworkDetailsTracker;
-        when(mConfigureWifiEntryFragment.getContext()).thenReturn(context);
+    }
 
-        FragmentController.setupFragment(mConfigureWifiEntryFragment);
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void onCreateView_canOnlyAutoConnect_showsFooterView() {
+        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(true);
+        setupFragment();
+
+        View rootView = mConfigureWifiEntryFragment.getView();
+        View footerView = rootView.findViewById(R.id.wifi_footer);
+        assertThat(footerView).isNotNull();
+        assertThat(footerView.getVisibility()).isEqualTo(View.VISIBLE);
+
+        TextView footerMessageView = footerView.findViewById(R.id.wifi_footer_message);
+        assertThat(footerMessageView).isNotNull();
+        assertThat(footerMessageView.getText().toString())
+                .isEqualTo(ApplicationProvider.getApplicationContext().getString(
+                        R.string.wifi_auto_connect_policy_message));
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void onCreateView_notCanOnlyAutoConnect_flagEnabled_hidesFooterView() {
+        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(false);
+        setupFragment();
+
+        View rootView = mConfigureWifiEntryFragment.getView();
+        View footerView = rootView.findViewById(R.id.wifi_footer);
+        assertThat(footerView).isNotNull();
+        assertThat(footerView.getVisibility()).isEqualTo(View.GONE);
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void onCreateView_canOnlyAutoConnect_flagDisabled_hidesFooterView() {
+        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(true);
+        setupFragment();
+
+        View rootView = mConfigureWifiEntryFragment.getView();
+        View footerView = rootView.findViewById(R.id.wifi_footer);
+        assertThat(footerView).isNotNull();
+        assertThat(footerView.getVisibility()).isEqualTo(View.GONE);
     }
 
     @Ignore
@@ -117,5 +171,9 @@ public class ConfigureWifiEntryFragmentTest {
         mConfigureWifiEntryFragment.getCancelButton().performClick();
 
         verify(mConfigureWifiEntryFragment).handleCancelAction();
+    }
+
+    private void setupFragment() {
+        FragmentController.setupFragment(mConfigureWifiEntryFragment);
     }
 }

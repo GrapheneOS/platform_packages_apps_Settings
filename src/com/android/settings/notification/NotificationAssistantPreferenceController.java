@@ -96,7 +96,7 @@ public class NotificationAssistantPreferenceController extends TogglePreferenceC
 
     protected void showDialog(ComponentName cn) {
         NotificationAssistantDialogFragment dialogFragment =
-                new NotificationAssistantDialogFragment(mFragment, cn, this);
+                NotificationAssistantDialogFragment.newInstance(mFragment, cn);
         dialogFragment.show(mFragment.getFragmentManager(), TAG);
     }
 

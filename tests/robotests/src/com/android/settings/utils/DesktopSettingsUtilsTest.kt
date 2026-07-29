@@ -31,9 +31,10 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowSystemProperties
 
 @RunWith(RobolectricTestRunner::class)
-@Config(shadows = [SettingsShadowResources::class])
+@Config(shadows = [SettingsShadowResources::class, ShadowSystemProperties::class])
 class DesktopSettingsUtilsTest {
 
     @get:Rule val mSetFlagsRule = SetFlagsRule()
@@ -84,47 +85,35 @@ class DesktopSettingsUtilsTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
-    fun shouldShowTopLevelBluetoothCategory_flagOnAndConfigTrue_returnsTrue() {
-        SettingsShadowResources.overrideResource(
-            R.bool.config_show_top_level_bluetooth_category,
-            true,
-        )
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun isDesktopSettingsReorgEnabled_flagOnAndSyspropTrue_returnsTrue() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
-        assertThat(DesktopSettingsUtils.shouldShowTopLevelBluetoothCategory(mContext)).isTrue()
+        assertThat(DesktopSettingsUtils.isDesktopSettingsReorgEnabled()).isTrue()
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
-    fun shouldShowTopLevelBluetoothCategory_flagOffAndConfigTrue_returnsFalse() {
-        SettingsShadowResources.overrideResource(
-            R.bool.config_show_top_level_bluetooth_category,
-            true,
-        )
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun isDesktopSettingsReorgEnabled_flagOffAndSyspropTrue_returnsFalse() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
-        assertThat(DesktopSettingsUtils.shouldShowTopLevelBluetoothCategory(mContext)).isFalse()
+        assertThat(DesktopSettingsUtils.isDesktopSettingsReorgEnabled()).isFalse()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
-    fun shouldShowTopLevelBluetoothCategory_flagOnAndConfigFalse_returnsFalse() {
-        SettingsShadowResources.overrideResource(
-            R.bool.config_show_top_level_bluetooth_category,
-            false,
-        )
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun isDesktopSettingsReorgEnabled_flagOnAndSyspropFalse_returnsFalse() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
 
-        assertThat(DesktopSettingsUtils.shouldShowTopLevelBluetoothCategory(mContext)).isFalse()
+        assertThat(DesktopSettingsUtils.isDesktopSettingsReorgEnabled()).isFalse()
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
-    fun shouldShowTopLevelBluetoothCategory_flagOffAndConfigFalse_returnsFalse() {
-        SettingsShadowResources.overrideResource(
-            R.bool.config_show_top_level_bluetooth_category,
-            false,
-        )
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun isDesktopSettingsReorgEnabled_flagOffAndSyspropFalse_returnsFalse() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
 
-        assertThat(DesktopSettingsUtils.shouldShowTopLevelBluetoothCategory(mContext)).isFalse()
+        assertThat(DesktopSettingsUtils.isDesktopSettingsReorgEnabled()).isFalse()
     }
 
     @Test

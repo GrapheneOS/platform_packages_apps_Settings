@@ -27,6 +27,7 @@ import static org.mockito.Mockito.when;
 import android.app.Flags;
 import android.app.INotificationManager;
 import android.content.Context;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
@@ -43,6 +44,7 @@ import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 @EnableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
+@DisableFlags(Flags.FLAG_HIGHLIGHTS_SECTION_UI)
 public class IntelligenceBundlePreferenceControllerTest {
     @Rule
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();

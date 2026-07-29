@@ -16,7 +16,7 @@
 
 package com.android.settings.notification;
 
-import static android.app.Flags.nmContextualDisplayLaunch;
+import static android.app.Flags.highlightsSectionUi;
 
 import android.app.settings.SettingsEnums;
 import android.content.Context;
@@ -62,11 +62,11 @@ public class IntelligenceOrganizerPreferenceFragment extends DashboardFragment
     }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.bundle_notifications_settings) {
+            new BaseSearchIndexProvider(R.xml.notification_organizer_settings) {
 
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {
-                    return nmContextualDisplayLaunch();
+                    return highlightsSectionUi();
                 }
             };
 

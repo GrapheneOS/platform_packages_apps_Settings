@@ -20,6 +20,7 @@ import android.content.Context;
 
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
+import com.android.settings.utils.DesktopSettingsUtils;
 
 // LINT.IfChange
 public class TopLevelConnectedDevicesPreferenceController extends BasePreferenceController {
@@ -33,6 +34,14 @@ public class TopLevelConnectedDevicesPreferenceController extends BasePreference
     public int getAvailabilityStatus() {
         return mContext.getResources().getBoolean(R.bool.config_show_top_level_connected_devices)
                 ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
+    }
+
+    @Override
+    public CharSequence getSummary() {
+        if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+            return mContext.getText(R.string.connected_devices_dashboard_desktop_summary);
+        }
+        return super.getSummary();
     }
 }
 // LINT.ThenChange(ConnectedDeviceDashboardScreen.kt)

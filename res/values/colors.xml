@@ -54,6 +54,8 @@
     <!-- Dashboard/homepage icon colors -->
     <color name="homepage_network_foreground">@color/homepage_blue_variant_fg</color>
     <color name="homepage_network_background">@color/homepage_blue_variant_bg</color>
+    <color name="homepage_bluetooth_foreground">@color/homepage_blue_variant_fg</color>
+    <color name="homepage_bluetooth_background">@color/homepage_blue_variant_bg</color>
     <color name="homepage_connected_device_foreground">@color/homepage_blue_variant_fg</color>
     <color name="homepage_connected_device_background">@color/homepage_blue_variant_bg</color>
     <color name="homepage_device_foreground">@color/homepage_blue_fg</color>

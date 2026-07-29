@@ -27,6 +27,7 @@ import androidx.annotation.VisibleForTesting;
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.search.BaseSearchIndexProvider;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settingslib.search.SearchIndexable;
 import com.android.settingslib.utils.ThreadUtils;
 
@@ -101,6 +102,11 @@ public class PreviouslyConnectedDeviceDashboardFragment extends DashboardFragmen
      * For Search.
      */
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.previously_connected_devices);
+            new BaseSearchIndexProvider(R.xml.previously_connected_devices) {
+                @Override
+                protected boolean isPageSearchEnabled(Context context) {
+                    return !DesktopSettingsUtils.isDesktopSettingsReorgEnabled();
+                }
+            };
 }
 // LINT.ThenChange(PreviouslyConnectedDeviceScreen.kt)

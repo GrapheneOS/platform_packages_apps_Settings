@@ -40,7 +40,7 @@ import org.robolectric.RuntimeEnvironment;
 
 import java.util.List;
 
-@EnableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
+@EnableFlags(Flags.FLAG_HIGHLIGHTS_SECTION_UI)
 @RunWith(RobolectricTestRunner.class)
 public class OrganizerLinkPreferenceControllerTest {
 

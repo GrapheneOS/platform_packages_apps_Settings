@@ -25,6 +25,7 @@ import android.content.pm.PackageManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.lifecycle.DefaultLifecycleObserver;
 import androidx.lifecycle.LifecycleOwner;
@@ -35,6 +36,7 @@ import androidx.preference.PreferenceScreen;
 import com.android.settings.connecteddevice.DevicePreferenceCallback;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.overlay.FeatureFactory;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settingslib.utils.ThreadUtils;
 
 import java.util.ArrayList;
@@ -53,14 +55,16 @@ public class FastPairDevicePreferenceController extends BasePreferenceController
 
     private static final int MAX_DEVICE_NUM = 3;
     private static final String KEY_SEE_ALL = "fast_pair_devices_see_all";
+    private static final String BLUETOOTH_PAGE_KEY_SEE_ALL =
+            "bluetooth_top_level_fast_pair_devices_see_all";
 
     private final List<Preference> mPreferenceList = new ArrayList<>();
 
-    private PreferenceGroup mPreferenceGroup;
+    private @Nullable PreferenceGroup mPreferenceGroup;
     private FastPairDeviceUpdater mFastPairDeviceUpdater;
     private BluetoothAdapter mBluetoothAdapter;
 
-    @VisibleForTesting Preference mSeeAllPreference;
+    @VisibleForTesting @Nullable Preference mSeeAllPreference;
     @VisibleForTesting IntentFilter mIntentFilter;
 
     @VisibleForTesting
@@ -72,7 +76,8 @@ public class FastPairDevicePreferenceController extends BasePreferenceController
                 }
             };
 
-    public FastPairDevicePreferenceController(Context context, String preferenceKey) {
+    public FastPairDevicePreferenceController(
+            @NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
 
         FastPairFeatureProvider fastPairFeatureProvider =
@@ -97,7 +102,14 @@ public class FastPairDevicePreferenceController extends BasePreferenceController
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
         mPreferenceGroup = screen.findPreference(getPreferenceKey());
-        mSeeAllPreference = mPreferenceGroup.findPreference(KEY_SEE_ALL);
+        if (mPreferenceGroup != null) {
+            if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+                mSeeAllPreference =
+                        mPreferenceGroup.findPreference(BLUETOOTH_PAGE_KEY_SEE_ALL);
+            } else {
+                mSeeAllPreference = mPreferenceGroup.findPreference(KEY_SEE_ALL);
+            }
+        }
         updatePreferenceVisibility();
         if (isAvailable()) {
             final Context context = screen.getContext();
@@ -181,10 +193,14 @@ public class FastPairDevicePreferenceController extends BasePreferenceController
                 && mBluetoothAdapter.isEnabled()
                 && mPreferenceList.size() > 0) {
             mPreferenceGroup.setVisible(true);
-            mSeeAllPreference.setVisible(mPreferenceList.size() > MAX_DEVICE_NUM);
+            if (mSeeAllPreference != null) {
+                mSeeAllPreference.setVisible(mPreferenceList.size() > MAX_DEVICE_NUM);
+            }
         } else {
             mPreferenceGroup.setVisible(false);
-            mSeeAllPreference.setVisible(false);
+            if (mSeeAllPreference != null) {
+                mSeeAllPreference.setVisible(false);
+            }
         }
     }
 

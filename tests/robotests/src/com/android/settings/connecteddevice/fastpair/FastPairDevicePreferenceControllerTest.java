@@ -32,21 +32,27 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.os.Looper;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.lifecycle.LifecycleOwner;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceManager;
+import androidx.preference.PreferenceScreen;
 
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.flags.Flags;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 import com.android.settings.widget.GearPreference;
 import com.android.settingslib.core.lifecycle.Lifecycle;
 
+import org.junit.After;
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
@@ -58,9 +64,14 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
+import org.robolectric.shadows.ShadowSystemProperties;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = ShadowBluetoothAdapter.class)
+@Config(
+        shadows = {
+            ShadowBluetoothAdapter.class,
+            ShadowSystemProperties.class
+        })
 public class FastPairDevicePreferenceControllerTest {
 
     private static final String KEY = "test_key";
@@ -69,6 +80,8 @@ public class FastPairDevicePreferenceControllerTest {
 
     @Rule
     public final CheckFlagsRule mCheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule();
+
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Mock private DashboardFragment mDashboardFragment;
     @Mock private FastPairDeviceUpdater mFastPairDeviceUpdater;
@@ -236,5 +249,43 @@ public class FastPairDevicePreferenceControllerTest {
 
         shadowOf(Looper.getMainLooper()).idle();
         assertThat(mPreferenceGroup.isVisible()).isFalse();
+    }
+
+    @After
+    public void tearDown() {
+        ShadowSystemProperties.reset();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void displayPreference_flagDisabled_findsFixedSeeAllKey() {
+        FastPairDevicePreferenceController controller =
+                new FastPairDevicePreferenceController(mContext, "custom_key");
+        PreferenceScreen screen = org.mockito.Mockito.mock(PreferenceScreen.class);
+        doReturn(mPreferenceGroup).when(screen).findPreference("custom_key");
+        doReturn(mSeeAllPreference)
+                .when(mPreferenceGroup)
+                .findPreference("fast_pair_devices_see_all");
+
+        controller.displayPreference(screen);
+
+        verify(mPreferenceGroup).findPreference("fast_pair_devices_see_all");
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void displayPreference_flagEnabled_findsFixedBluetoothPageSeeAllKey() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true");
+        FastPairDevicePreferenceController controller =
+                new FastPairDevicePreferenceController(mContext, "custom_key");
+        PreferenceScreen screen = org.mockito.Mockito.mock(PreferenceScreen.class);
+        doReturn(mPreferenceGroup).when(screen).findPreference("custom_key");
+        doReturn(mSeeAllPreference)
+                .when(mPreferenceGroup)
+                .findPreference("bluetooth_top_level_fast_pair_devices_see_all");
+
+        controller.displayPreference(screen);
+
+        verify(mPreferenceGroup).findPreference("bluetooth_top_level_fast_pair_devices_see_all");
     }
 }

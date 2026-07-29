@@ -50,10 +50,19 @@
 
         <Preference
             android:fragment="com.android.settings.notification.IntelligenceOrganizerPreferenceFragment"
+            android:key="organizer_link_notifications_preference"
+            android:persistent="false"
+            android:title="@string/notification_bundle_title"
+            android:summary="@string/notification_organizer_summary"
+            settings:controller="com.android.settings.notification.OrganizerLinkPreferenceController"/>
+
+        <Preference
+            android:fragment="com.android.settings.notification.BundlePreferenceFragment"
             android:key="bundle_notifications_preference"
             android:persistent="false"
             android:title="@string/notification_bundle_title"
-            settings:controller="com.android.settings.notification.OrganizerLinkPreferenceController"/>
+            android:summary="@string/notification_bundle_summary"
+            settings:controller="com.android.settings.notification.IntelligenceBundlePreferenceController"/>
 
         <Preference
             android:fragment="com.android.settings.notification.PoliteNotificationsPreferenceFragment"

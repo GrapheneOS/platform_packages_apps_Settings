@@ -16,6 +16,8 @@
 
 package com.android.settings.notification;
 
+import static com.android.settings.Utils.getTargetFragment;
+
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
@@ -32,16 +34,16 @@ public class NotificationAssistantDialogFragment extends InstrumentedDialogFragm
         implements DialogInterface.OnClickListener {
     static final String KEY_COMPONENT = "c";
 
-    private UpdateNotificationAssistant mUpdateNotificationAssistant;
-
-    public NotificationAssistantDialogFragment(Fragment target,
-            ComponentName cn, UpdateNotificationAssistant updateNotificationAssistant) {
+    public static NotificationAssistantDialogFragment newInstance(Fragment target,
+            ComponentName cn) {
+        final NotificationAssistantDialogFragment dialogFragment =
+                new NotificationAssistantDialogFragment();
         final Bundle args = new Bundle();
         args.putString(KEY_COMPONENT, cn == null ? "" : cn.flattenToString());
-        setArguments(args);
-        setTargetFragment(target, 0);
+        dialogFragment.setArguments(args);
+        dialogFragment.setTargetFragment(target, 0);
 
-        mUpdateNotificationAssistant = updateNotificationAssistant;
+        return dialogFragment;
     }
 
     @Override
@@ -65,6 +67,14 @@ public class NotificationAssistantDialogFragment extends InstrumentedDialogFragm
         final Bundle args = getArguments();
         final ComponentName cn = ComponentName.unflattenFromString(args
                 .getString(KEY_COMPONENT));
-        mUpdateNotificationAssistant.setNotificationAssistantGranted(cn);
+        if (getTargetFragment() instanceof ConfigureNotificationSettings) {
+            ConfigureNotificationSettings parent =
+                    (ConfigureNotificationSettings) getTargetFragment();
+            parent.enableNAS(cn);
+        } else if (getTargetFragment() instanceof IntelligencePreferenceFragment) {
+            IntelligencePreferenceFragment parent =
+                    (IntelligencePreferenceFragment) getTargetFragment();
+            parent.setNotificationAssistantGranted(cn);
+        }
     }
 }

@@ -56,9 +56,6 @@ import android.os.SystemClock;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.os.storage.StorageManager;
-import android.security.AndroidKeyStoreMaintenance;
-import android.security.GateKeeper;
-import android.security.KeyStoreException;
 import android.service.persistentdata.PersistentDataBlockManager;
 import android.text.TextUtils;
 import android.util.EventLog;
@@ -535,7 +532,7 @@ public class ChooseLockGeneric extends SettingsActivity {
             if (!isUnlockMethodSecure(key) && mLockPatternUtils.isSecure(mUserId)) {
                 // Show the disabling FRP warning only when the user is switching from a secure
                 // unlock method to an insecure one
-                showFactoryResetProtectionWarningDialog(key, GateKeeper.getSecureUserId(mUserId));
+                showFactoryResetProtectionWarningDialog(key);
                 return true;
             } else if (KEY_SKIP_FINGERPRINT.equals(key) || KEY_SKIP_FACE.equals(key)
                     || KEY_SKIP_BIOMETRICS.equals(key)) {
@@ -1171,8 +1168,7 @@ public class ChooseLockGeneric extends SettingsActivity {
                     : R.string.unlock_disable_frp_warning_title;
         }
 
-        private int getResIdForFactoryResetProtectionWarningMessage(
-                boolean hasAppsWithAuthBoundKeys) {
+        private int getResIdForFactoryResetProtectionWarningMessage() {
             final boolean hasFingerprints;
             final boolean hasFace;
             if (mFingerprintManager != null && mFingerprintManager.isHardwareDetected()) {
@@ -1187,95 +1183,14 @@ public class ChooseLockGeneric extends SettingsActivity {
                 hasFace = false;
             }
 
-            switch (mLockPatternUtils.getKeyguardStoredPasswordQuality(mUserId)) {
-                case DevicePolicyManager.PASSWORD_QUALITY_SOMETHING:
-                    if (hasFingerprints && hasFace) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_face_fingerprint_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_pattern_face_fingerprint;
-                    } else if (hasFingerprints) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_fingerprint_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_pattern_fingerprint;
-                    } else if (hasFace) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_face_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_pattern_face;
-                    } else {
-                        return hasAppsWithAuthBoundKeys
-                                ? R.string.unlock_disable_frp_warning_content_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_pattern;
-                    }
-                case DevicePolicyManager.PASSWORD_QUALITY_NUMERIC:
-                case DevicePolicyManager.PASSWORD_QUALITY_NUMERIC_COMPLEX:
-                    if (hasFingerprints && hasFace) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_face_fingerprint_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_pin_face_fingerprint;
-                    } else if (hasFingerprints) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_fingerprint_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_pin_fingerprint;
-                    } else if (hasFace) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_face_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_pin_face;
-                    } else {
-                        return hasAppsWithAuthBoundKeys
-                                ? R.string.unlock_disable_frp_warning_content_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_pin;
-                    }
-                case DevicePolicyManager.PASSWORD_QUALITY_ALPHABETIC:
-                case DevicePolicyManager.PASSWORD_QUALITY_ALPHANUMERIC:
-                case DevicePolicyManager.PASSWORD_QUALITY_COMPLEX:
-                case DevicePolicyManager.PASSWORD_QUALITY_MANAGED:
-                    if (hasFingerprints && hasFace) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_face_fingerprint_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_password_face_fingerprint;
-                    } else if (hasFingerprints) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_fingerprint_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_password_fingerprint;
-                    } else if (hasFace) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_face_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_password_face;
-                    } else {
-                        return hasAppsWithAuthBoundKeys
-                                ? R.string.unlock_disable_frp_warning_content_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_password;
-                    }
-                default:
-                    if (hasFingerprints && hasFace) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_face_fingerprint_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_unknown_face_fingerprint;
-                    } else if (hasFingerprints) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_fingerprint_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_unknown_fingerprint;
-                    } else if (hasFace) {
-                        return hasAppsWithAuthBoundKeys
-                                ?
-                                R.string.unlock_disable_frp_warning_content_face_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_unknown_face;
-                    } else {
-                        return hasAppsWithAuthBoundKeys
-                                ? R.string.unlock_disable_frp_warning_content_authbound_keys
-                                : R.string.unlock_disable_frp_warning_content_unknown;
-                    }
+            if (hasFingerprints && hasFace) {
+                return R.string.unlock_disable_warning_content_face_fingerprint;
+            } else if (hasFingerprints) {
+                return R.string.unlock_disable_warning_content_fingerprint;
+            } else if (hasFace) {
+                return R.string.unlock_disable_warning_content_face;
+            } else {
+                return R.string.unlock_disable_warning_content_screen_lock;
             }
         }
 
@@ -1307,26 +1222,9 @@ public class ChooseLockGeneric extends SettingsActivity {
             return false;
         }
 
-        private void showFactoryResetProtectionWarningDialog(String unlockMethodToSet,
-                long userSecureId) {
-            // Call Keystore to find out if this user has apps with authentication-bound
-            // keys associated with the userSecureId of the LSKF to be removed.
-            boolean appsAffectedByFRPRemovalExist;
-            try {
-                long[] appsAffectedByFRPRemoval =
-                        AndroidKeyStoreMaintenance.getAllAppUidsAffectedBySid(mUserId,
-                                userSecureId);
-                appsAffectedByFRPRemovalExist = appsAffectedByFRPRemoval.length > 0;
-            } catch (KeyStoreException e) {
-                Log.w(TAG, String.format("Failed to get list of apps affected by SID %d removal",
-                        userSecureId), e);
-                // Fail closed: If Settings can't reach Keystore, assume (out of caution) that
-                // there are authentication-bound keys that will be invalidated.
-                appsAffectedByFRPRemovalExist = true;
-            }
+        private void showFactoryResetProtectionWarningDialog(String unlockMethodToSet) {
             int title = getResIdForFactoryResetProtectionWarningTitle();
-            int message = getResIdForFactoryResetProtectionWarningMessage(
-                    appsAffectedByFRPRemovalExist);
+            int message = getResIdForFactoryResetProtectionWarningMessage();
             FactoryResetProtectionWarningDialog dialog =
                     FactoryResetProtectionWarningDialog.newInstance(
                             title, message, unlockMethodToSet);
@@ -1434,26 +1332,36 @@ public class ChooseLockGeneric extends SettingsActivity {
             public Dialog onCreateDialog(Bundle savedInstanceState) {
                 final Bundle args = getArguments();
 
+                View view = LayoutInflater.from(requireContext())
+                        .inflate(R.layout.dialog_remove_screen_lock, null);
+
+                TextView titleView = view.findViewById(R.id.dialog_title);
+                TextView messageView = view.findViewById(R.id.dialog_message);
+
+                titleView.setText(args.getInt(ARG_TITLE_RES));
+                messageView.setText(args.getInt(ARG_MESSAGE_RES));
+
+                view.findViewById(R.id.remove_button).setOnClickListener(v -> {
+                    ((ChooseLockGenericFragment) getParentFragment())
+                            .addOnboardingAction(
+                                    OnboardingAction
+                                            .ACTION_REMOVE_LOCK_DIALOG_OK_VALUE);
+                    String unlockMethod = args.getString(ARG_UNLOCK_METHOD_TO_SET);
+                    ((ChooseLockGenericFragment) getParentFragment())
+                            .setUnlockMethod(unlockMethod);
+                    dismiss();
+                });
+
+                view.findViewById(R.id.cancel_button).setOnClickListener(v -> {
+                    ((ChooseLockGenericFragment) getParentFragment())
+                            .addOnboardingAction(
+                                    OnboardingAction
+                                            .ACTION_REMOVE_LOCK_DIALOG_CANCEL_VALUE);
+                    dismiss();
+                });
+
                 return new AlertDialog.Builder(getActivity())
-                        .setTitle(args.getInt(ARG_TITLE_RES))
-                        .setMessage(args.getInt(ARG_MESSAGE_RES))
-                        .setPositiveButton(R.string.unlock_disable_frp_warning_ok,
-                                (dialog, whichButton) -> {
-                                    ((ChooseLockGenericFragment) getParentFragment())
-                                            .addOnboardingAction(
-                                                    OnboardingAction
-                                                            .ACTION_REMOVE_LOCK_DIALOG_OK_VALUE);
-                                    String unlockMethod = args.getString(ARG_UNLOCK_METHOD_TO_SET);
-                                    ((ChooseLockGenericFragment) getParentFragment())
-                                            .setUnlockMethod(unlockMethod);
-                                })
-                        .setNegativeButton(R.string.cancel, (dialog, whichButton) -> {
-                            ((ChooseLockGenericFragment) getParentFragment())
-                                    .addOnboardingAction(
-                                            OnboardingAction
-                                                    .ACTION_REMOVE_LOCK_DIALOG_CANCEL_VALUE);
-                            dismiss();
-                        })
+                        .setView(view)
                         .create();
             }
 
