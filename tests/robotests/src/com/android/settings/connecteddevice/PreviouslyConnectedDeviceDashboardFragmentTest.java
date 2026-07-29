@@ -18,20 +18,31 @@ package com.android.settings.connecteddevice;
 import static com.google.common.truth.Truth.assertThat;
 
 import android.bluetooth.BluetoothAdapter;
+import android.content.Context;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
+import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
+import org.robolectric.shadows.ShadowSystemProperties;
+import org.robolectric.util.ReflectionHelpers;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = ShadowBluetoothAdapter.class)
+@Config(shadows = {ShadowBluetoothAdapter.class, ShadowSystemProperties.class})
 public class PreviouslyConnectedDeviceDashboardFragmentTest {
+
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private ShadowBluetoothAdapter mShadowBluetoothAdapter;
     private PreviouslyConnectedDeviceDashboardFragment mFragment;
@@ -53,5 +64,33 @@ public class PreviouslyConnectedDeviceDashboardFragmentTest {
         mFragment.enableBluetoothIfNecessary();
 
         assertThat(mFragment.mBluetoothAdapter.isEnabled()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void isPageSearchEnabled_topLevelBluetoothEnabled_returnsFalse() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true");
+        final Context context = RuntimeEnvironment.application;
+
+        boolean enabled = (Boolean) ReflectionHelpers.callInstanceMethod(
+                PreviouslyConnectedDeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER,
+                "isPageSearchEnabled",
+                ReflectionHelpers.ClassParameter.from(Context.class, context));
+
+        assertThat(enabled).isFalse();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void isPageSearchEnabled_topLevelBluetoothDisabled_returnsTrue() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false");
+        final Context context = RuntimeEnvironment.application;
+
+        boolean enabled = (Boolean) ReflectionHelpers.callInstanceMethod(
+                PreviouslyConnectedDeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER,
+                "isPageSearchEnabled",
+                ReflectionHelpers.ClassParameter.from(Context.class, context));
+
+        assertThat(enabled).isTrue();
     }
 }

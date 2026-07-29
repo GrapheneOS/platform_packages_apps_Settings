@@ -23,10 +23,10 @@ import com.android.settings.flags.Flags
 
 class DesktopSettingsUtils {
     companion object {
-        /** Returns true if the top-level bluetooth category is enabled via flag and sysprop. */
+        /** Returns true if the desktop settings reorg is enabled via flag and sysprop. */
         @JvmStatic
-        fun isTopLevelBluetoothEnabled(): Boolean {
-            return Flags.topLevelBluetooth() &&
+        fun isDesktopSettingsReorgEnabled(): Boolean {
+            return Flags.desktopSettingsReorg() &&
                 SystemProperties.getBoolean("settings.bluetooth.top_level_bluetooth.enabled", false)
         }
 

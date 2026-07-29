@@ -42,6 +42,7 @@ import com.android.settings.network.SatelliteRepository;
 import com.android.settings.slices.CustomSliceRegistry;
 import com.android.settings.slices.SliceBroadcastReceiver;
 import com.android.settings.slices.SliceBuilderUtils;
+import com.android.settings.utils.DesktopSettingsUtils;
 
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Executors;
@@ -120,10 +121,19 @@ public class BluetoothSliceBuilder {
         final String screenTitle = context.getText(R.string.bluetooth_settings_title).toString();
         final Uri contentUri = new Uri.Builder().appendPath(
                 SettingsContractKt.KEY_BLUETOOTH).build();
+
+        String fragmentName = BluetoothDashboardFragment.class.getName();
+        int highlightMenuRes = R.string.menu_key_connected_devices;
+
+        if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+            fragmentName = TopLevelBluetoothDashboardFragment.class.getName();
+            highlightMenuRes = R.string.menu_key_bluetooth;
+        }
+
         return SliceBuilderUtils.buildSearchResultPageIntent(context,
-                BluetoothDashboardFragment.class.getName(), null /* key */, screenTitle,
+                fragmentName, null /* key */, screenTitle,
                 SettingsEnums.SETTINGS_CONNECTED_DEVICE_CATEGORY,
-                R.string.menu_key_connected_devices)
+                highlightMenuRes)
                 .setClassName(context.getPackageName(), SubSettings.class.getName())
                 .setData(contentUri);
     }

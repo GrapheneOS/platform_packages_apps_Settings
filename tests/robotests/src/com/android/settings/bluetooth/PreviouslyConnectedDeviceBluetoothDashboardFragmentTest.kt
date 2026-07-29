@@ -86,7 +86,7 @@ class PreviouslyConnectedDeviceBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun searchIndexProvider_flagDisabled_returnsNonIndexableKeys() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val provider =
@@ -96,7 +96,7 @@ class PreviouslyConnectedDeviceBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun searchIndexProvider_flagAndSyspropEnabled_returnsCorrectXml() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val provider =
@@ -109,7 +109,7 @@ class PreviouslyConnectedDeviceBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun searchIndexProvider_syspropDisabled_returnsNonIndexableKeys() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
         val provider =

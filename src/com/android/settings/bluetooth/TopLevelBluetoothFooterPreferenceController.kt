@@ -171,7 +171,7 @@ class TopLevelBluetoothFooterPreferenceController(context: Context, preferenceKe
 
     @VisibleForTesting
     fun isAlwaysDiscoverable(callingAppPackageName: String?, action: String?): Boolean {
-        if (!DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+        if (!DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
             return false
         }
         return if (TextUtils.equals(SLICE_ACTION, action)) false

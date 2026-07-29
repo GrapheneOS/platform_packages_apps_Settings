@@ -85,35 +85,35 @@ class DesktopSettingsUtilsTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
-    fun isTopLevelBluetoothEnabled_flagOnAndSyspropTrue_returnsTrue() {
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun isDesktopSettingsReorgEnabled_flagOnAndSyspropTrue_returnsTrue() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
-        assertThat(DesktopSettingsUtils.isTopLevelBluetoothEnabled()).isTrue()
+        assertThat(DesktopSettingsUtils.isDesktopSettingsReorgEnabled()).isTrue()
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
-    fun isTopLevelBluetoothEnabled_flagOffAndSyspropTrue_returnsFalse() {
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun isDesktopSettingsReorgEnabled_flagOffAndSyspropTrue_returnsFalse() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
 
-        assertThat(DesktopSettingsUtils.isTopLevelBluetoothEnabled()).isFalse()
+        assertThat(DesktopSettingsUtils.isDesktopSettingsReorgEnabled()).isFalse()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
-    fun isTopLevelBluetoothEnabled_flagOnAndSyspropFalse_returnsFalse() {
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun isDesktopSettingsReorgEnabled_flagOnAndSyspropFalse_returnsFalse() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
 
-        assertThat(DesktopSettingsUtils.isTopLevelBluetoothEnabled()).isFalse()
+        assertThat(DesktopSettingsUtils.isDesktopSettingsReorgEnabled()).isFalse()
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
-    fun isTopLevelBluetoothEnabled_flagOffAndSyspropFalse_returnsFalse() {
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun isDesktopSettingsReorgEnabled_flagOffAndSyspropFalse_returnsFalse() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
 
-        assertThat(DesktopSettingsUtils.isTopLevelBluetoothEnabled()).isFalse()
+        assertThat(DesktopSettingsUtils.isDesktopSettingsReorgEnabled()).isFalse()
     }
 
     @Test

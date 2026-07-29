@@ -44,6 +44,7 @@ import androidx.slice.core.SliceAction;
 import androidx.slice.widget.SliceLiveData;
 
 import com.android.settings.R;
+import com.android.settings.SettingsActivity;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.testutils.DevicePolicyUtils;
 import com.android.settings.testutils.FakeInvalidSliderController;
@@ -537,5 +538,16 @@ public class SliceBuilderUtilsTest {
                 List.of(DevicePolicyUtils.DPC_ADMIN) : new ArrayList<>();
         ShadowDevicePolicyManager.getShadow().setPolicyEnforcementInfoForUserRestriction(
                 userRestriction, new PolicyEnforcementInfo(enforcingAdmins));
+    }
+
+    @Test
+    public void buildSearchResultPageIntent_nullKey_returnsIntent() {
+        final Intent intent = SliceBuilderUtils.buildSearchResultPageIntent(
+                mContext, FRAGMENT_NAME, null /* key */, SCREEN_TITLE,
+                0 /* sourceMetricsCategory */, R.string.menu_key_bluetooth);
+
+        assertThat(intent).isNotNull();
+        assertThat(intent.getStringExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT))
+                .isEqualTo(FRAGMENT_NAME);
     }
 }

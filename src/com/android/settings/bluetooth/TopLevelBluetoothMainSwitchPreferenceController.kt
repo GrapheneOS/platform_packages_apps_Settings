@@ -130,7 +130,7 @@ class TopLevelBluetoothMainSwitchPreferenceController(context: Context, preferen
     @VisibleForTesting
     fun isAlwaysDiscoverable(callingAppPackageName: String?, action: String?): Boolean {
         Log.i(TAG, "Main Switch Always Discoverable: $callingAppPackageName, $action")
-        if (!DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+        if (!DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
             return false
         }
         return if (TextUtils.equals(SLICE_ACTION, action)) false

@@ -12719,6 +12719,10 @@
 
     <!-- Summary for Bluetooth when disabled. [CHAR LIMIT=NONE] -->
     <string name="bluetooth_disabled">Off</string>
+    <!-- Summary for Bluetooth preference on Desktop when no devices are paired [CHAR LIMIT=none] -->
+    <string name="bluetooth_pair_to_connect">Pair to connect</string>
+    <!-- Summary for Bluetooth preference on Desktop when multiple devices are paired, showing the first device name and the remaining count [CHAR LIMIT=none] -->
+    <string name="top_level_bluetooth_device_summary_multiple">{device_name}, and {count, plural, =1 {1 other device} other {# other devices}}</string>
 
     <!-- Summary for Bluetooth when connected to one device. [CHAR LIMIT=NONE] -->
     <string name="bluetooth_connected_summary">Connected to <xliff:g name="device">%1$s</xliff:g></string>

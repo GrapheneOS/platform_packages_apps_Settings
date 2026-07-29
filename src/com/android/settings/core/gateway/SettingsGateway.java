@@ -84,6 +84,8 @@ import com.android.settings.biometrics.fingerprint.FingerprintSettings;
 import com.android.settings.biometrics.fingerprint2.ui.settings.fragment.FingerprintSettingsV2Fragment;
 import com.android.settings.bluetooth.BluetoothDeviceDetailsFragment;
 import com.android.settings.bluetooth.BluetoothPairingDetail;
+import com.android.settings.bluetooth.PreviouslyConnectedDeviceBluetoothDashboardFragment;
+import com.android.settings.bluetooth.TopLevelBluetoothDashboardFragment;
 import com.android.settings.bugreporthandler.BugReportHandlerPicker;
 import com.android.settings.communal.CommunalDashboardFragment;
 import com.android.settings.connecteddevice.AdvancedConnectedDeviceDashboardFragment;
@@ -243,6 +245,7 @@ public class SettingsGateway {
     public static final String[] ENTRY_FRAGMENTS = {
         ControlAutoSimPinManagementFragment.class.getName(),
         ProtectSimPrimaryScreenFragment.class.getName(),
+        TopLevelBluetoothDashboardFragment.class.getName(),
         AdvancedConnectedDeviceDashboardFragment.class.getName(),
         CreateShortcut.class.getName(),
         BluetoothPairingDetail.class.getName(),
@@ -397,6 +400,7 @@ public class SettingsGateway {
         DataUsageList.class.getName(),
         ToggleBackupSettingFragment.class.getName(),
         PreviouslyConnectedDeviceDashboardFragment.class.getName(),
+        PreviouslyConnectedDeviceBluetoothDashboardFragment.class.getName(),
         BatterySaverScheduleSettings.class.getName(),
         MobileNetworkListFragment.class.getName(),
         PowerMenuSettings.class.getName(),
@@ -461,6 +465,7 @@ public class SettingsGateway {
     public static final String[] SETTINGS_FOR_RESTRICTED = {
         // Home page
         Settings.NetworkDashboardActivity.class.getName(),
+        Settings.BluetoothSettingsDesktopActivity.class.getName(),
         Settings.ConnectedDeviceDashboardActivity.class.getName(),
         Settings.AppDashboardActivity.class.getName(),
         Settings.DisplaySettingsActivity.class.getName(),

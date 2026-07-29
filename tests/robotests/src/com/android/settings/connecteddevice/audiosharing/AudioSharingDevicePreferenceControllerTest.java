@@ -689,7 +689,7 @@ public class AudioSharingDevicePreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(com.android.settings.flags.Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void getPreferenceKey_flagDisabled_returnsFixedKey() {
         AudioSharingDevicePreferenceController controller =
                 new AudioSharingDevicePreferenceController(mContext, "custom_key");
@@ -698,7 +698,7 @@ public class AudioSharingDevicePreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.settings.flags.Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void getPreferenceKey_flagEnabled_returnsCustomKey() {
         AudioSharingDevicePreferenceController controller =
                 new AudioSharingDevicePreferenceController(mContext, "custom_key");
@@ -707,7 +707,7 @@ public class AudioSharingDevicePreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.settings.flags.Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_DESKTOP_SETTINGS_REORG)
     public void displayPreference_flagEnabled_findsCustomKey() {
         AudioSharingDevicePreferenceController controller =
                 new AudioSharingDevicePreferenceController(mContext, "custom_key");

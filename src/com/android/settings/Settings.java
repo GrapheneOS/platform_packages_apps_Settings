@@ -46,6 +46,8 @@ import com.android.settings.applications.specialaccess.SpecialAccessSettingsScre
 import com.android.settings.backup.AccountsAndBackupDashboardFragment;
 import com.android.settings.backup.AccountsAndBackupScreen;
 import com.android.settings.biometrics.face.FaceSettings;
+import com.android.settings.bluetooth.BluetoothActivity;
+import com.android.settings.bluetooth.TopLevelBluetoothDashboardFragment;
 import com.android.settings.communal.CommunalPreferenceController;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.datausage.BillingCycleScreen;
@@ -72,6 +74,7 @@ import com.android.settings.spa.app.catalyst.AppInfoStorageScreen;
 import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ResetDashboardScreen;
 import com.android.settings.system.ShadePanelsPreferenceController;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settings.wifi.WifiUtils;
 import com.android.settingslib.core.instrumentation.Instrumentable;
 
@@ -94,8 +97,19 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
-    public static class BluetoothDashboardActivity extends SettingsActivity {
+    public static class BluetoothSettingsDesktopActivity extends BluetoothActivity {
         /* empty */
+    }
+
+    public static class BluetoothDashboardActivity extends BluetoothActivity {
+        @Override
+        public String getInitialFragmentName(Intent intent) {
+            if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+                return TopLevelBluetoothDashboardFragment.class.getName();
+            }
+
+            return super.getInitialFragmentName(intent);
+        }
     }
 
     public static class CreateShortcutActivity extends SettingsActivity {
@@ -385,7 +399,7 @@ public class Settings extends SettingsActivity {
     }
 
     /** Activity for bluetooth pairing settings. */
-    public static class BlueToothPairingActivity extends SettingsActivity {
+    public static class BlueToothPairingActivity extends BluetoothActivity {
         /* empty */
     }
 
@@ -1043,7 +1057,7 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
-    public static class BluetoothDeviceDetailActivity extends SettingsActivity {
+    public static class BluetoothDeviceDetailActivity extends BluetoothActivity {
         /* empty */
     }
 
@@ -1242,6 +1256,10 @@ public class Settings extends SettingsActivity {
     }
 
     public static class PreviouslyConnectedDeviceActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PreviouslyBluetoothConnectedDeviceActivity extends BluetoothActivity {
         /* empty */
     }
 

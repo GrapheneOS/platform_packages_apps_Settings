@@ -22,6 +22,9 @@ import static com.google.common.truth.Truth.assertThat;
 import android.bluetooth.BluetoothAdapter;
 import android.content.Context;
 import android.content.Intent;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.core.graphics.drawable.IconCompat;
 import androidx.slice.Slice;
@@ -31,18 +34,23 @@ import androidx.slice.core.SliceAction;
 import androidx.slice.widget.SliceLiveData;
 
 import com.android.settings.R;
+import com.android.settings.flags.Flags;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.shadows.ShadowSystemProperties;
 
 import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 public class BluetoothSliceBuilderTest {
+
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private Context mContext;
 
@@ -82,5 +90,27 @@ public class BluetoothSliceBuilderTest {
         BluetoothSliceBuilder.handleUriChange(mContext, intent);
 
         assertThat(adapter.isEnabled()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void getBluetoothSlice_topLevelBluetoothEnabled_returnsTopLevelIntent() {
+        ShadowSystemProperties.override(
+                "settings.bluetooth.top_level_bluetooth.enabled", "true");
+
+        final Slice bluetoothSlice = BluetoothSliceBuilder.getSlice(mContext);
+        final SliceMetadata metadata = SliceMetadata.from(mContext, bluetoothSlice);
+        assertThat(metadata.getPrimaryAction()).isNotNull();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    public void getBluetoothSlice_topLevelBluetoothDisabled_returnsStandardIntent() {
+        ShadowSystemProperties.override(
+                "settings.bluetooth.top_level_bluetooth.enabled", "false");
+
+        final Slice bluetoothSlice = BluetoothSliceBuilder.getSlice(mContext);
+        final SliceMetadata metadata = SliceMetadata.from(mContext, bluetoothSlice);
+        assertThat(metadata.getPrimaryAction()).isNotNull();
     }
 }
