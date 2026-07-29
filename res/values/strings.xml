@@ -12132,6 +12132,16 @@
     <string name="write_settings_description">This permission allows an app to modify system settings.</string>
     <!-- Title of switch preference that controls whether an external app source is trusted or not [CHAR LIMIT=50] -->
     <string name="external_source_switch_title">Allow from this source</string>
+    <!-- Summary text for setting that controls whether an app can install other apps [CHAR LIMIT=NONE] -->
+    <string name="install_other_apps_summary">Allow this app to install other apps</string>
+    <!-- Title of radio button that allows an external app source to be always trusted [CHAR LIMIT=50] -->
+    <string name="external_source_always_allow">Always allow</string>
+    <!-- Title of radio button that allows an external app source to be asked every time [CHAR LIMIT=50] -->
+    <string name="external_source_ask_every_time">Ask every time</string>
+    <!-- Summary text for when in-call restricted settings are shown [CHAR LIMIT=NONE] -->
+    <string name="in_call_restricted_summary">These settings cannot be changed during an active call.</string>
+    <!-- Warning text for when installing apps from unknown sources [CHAR LIMIT=NONE] -->
+    <string name="install_apps_from_unknown_sources_warning">Allowing this source to install apps may put your device and data at risk.</string>
 
     <!-- Title of setting that controls gesture to open camera [CHAR LIMIT=40] -->
     <string name="camera_gesture_title">Double twist for camera</string>
