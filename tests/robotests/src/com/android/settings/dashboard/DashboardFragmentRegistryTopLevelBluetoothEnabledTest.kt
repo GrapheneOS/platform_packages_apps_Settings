@@ -19,6 +19,7 @@ package com.android.settings.dashboard
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import com.android.settings.bluetooth.TopLevelBluetoothDashboardFragment
+import com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment
 import com.android.settings.flags.Flags
 import com.android.settingslib.drawer.CategoryKey
 import com.google.common.truth.Truth.assertThat
@@ -42,6 +43,10 @@ class DashboardFragmentRegistryTopLevelBluetoothEnabledTest {
         DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP[
                 TopLevelBluetoothDashboardFragment::class.java.name] =
             CategoryKey.CATEGORY_BLUETOOTH
+        DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP[
+                ConnectedDeviceDashboardFragment::class.java.name] = CategoryKey.CATEGORY_DEVICE
+        DashboardFragmentRegistry.CATEGORY_KEY_TO_PARENT_MAP[CategoryKey.CATEGORY_DEVICE] =
+            ConnectedDeviceDashboardFragment::class.java.name
     }
 
     @Test
@@ -51,5 +56,22 @@ class DashboardFragmentRegistryTopLevelBluetoothEnabledTest {
             DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP[
                     TopLevelBluetoothDashboardFragment::class.java.name]
         assertThat(categoryKey).isEqualTo(CategoryKey.CATEGORY_BLUETOOTH)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun parentToCategoryKeyMap_desktopSettingsReorgEnabled_mapsConnectedDeviceFragmentToDeviceCategory() {
+        val categoryKey =
+            DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP[
+                    ConnectedDeviceDashboardFragment::class.java.name]
+        assertThat(categoryKey).isEqualTo(CategoryKey.CATEGORY_DEVICE)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun categoryKeyToParentMap_desktopSettingsReorgEnabled_mapsDeviceCategoryToConnectedDeviceFragment() {
+        val fragmentName =
+            DashboardFragmentRegistry.CATEGORY_KEY_TO_PARENT_MAP[CategoryKey.CATEGORY_DEVICE]
+        assertThat(fragmentName).isEqualTo(ConnectedDeviceDashboardFragment::class.java.name)
     }
 }

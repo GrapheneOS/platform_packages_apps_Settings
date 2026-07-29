@@ -22,16 +22,17 @@ import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.Settings.ConnectedDeviceDashboardActivity
 import com.android.settings.core.PreferenceScreenMixin
+import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceIconProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.SettingsThemeHelper.isExpressiveTheme
 import kotlinx.coroutines.CoroutineScope
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 
 // LINT.IfChange
 @ProvidePreferenceScreen(ConnectedDeviceDashboardScreen.KEY)
@@ -50,7 +51,12 @@ open class ConnectedDeviceDashboardScreen :
         get() = R.string.connected_devices_dashboard_title
 
     override val summary: Int
-        get() = R.string.connected_devices_dashboard_default_summary
+        get() =
+            if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+                R.string.connected_devices_dashboard_desktop_summary
+            } else {
+                R.string.connected_devices_dashboard_default_summary
+            }
 
     override fun getMetricsCategory() = SettingsEnums.SETTINGS_CONNECTED_DEVICE_CATEGORY
 
@@ -68,7 +74,8 @@ open class ConnectedDeviceDashboardScreen :
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
         makeLaunchIntent(context, ConnectedDeviceDashboardActivity::class.java, metadata?.key)
 
-    override val availabilityDescription = "The device must support the 'connected devices' top level Settings category."
+    override val availabilityDescription =
+        "The device must support the 'connected devices' top level Settings category."
 
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 

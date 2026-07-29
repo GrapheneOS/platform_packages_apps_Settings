@@ -175,5 +175,12 @@ public class DashboardFragmentRegistry {
         // For injection index, redirect CATEGORY_ACCOUNT_DETAIL to AccountDashboardFragment.
         CATEGORY_KEY_TO_PARENT_MAP.put(CategoryKey.CATEGORY_ACCOUNT_DETAIL,
                 AccountDashboardFragment.class.getName());
+
+        if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+            PARENT_TO_CATEGORY_KEY_MAP.put(ConnectedDeviceDashboardFragment.class.getName(),
+                    CategoryKey.CATEGORY_DEVICE);
+            CATEGORY_KEY_TO_PARENT_MAP.put(CategoryKey.CATEGORY_DEVICE,
+                    ConnectedDeviceDashboardFragment.class.getName());
+        }
     }
 }

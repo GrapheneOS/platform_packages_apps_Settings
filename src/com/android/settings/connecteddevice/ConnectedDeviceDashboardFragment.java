@@ -19,6 +19,7 @@ import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
+import android.provider.SearchIndexableResource;
 import android.text.TextUtils;
 import android.util.Log;
 
@@ -35,10 +36,15 @@ import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.overlay.SurveyFeatureProvider;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.slices.SlicePreferenceController;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.hearingdevices.metrics.HearingDeviceStatsLogUtils;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
+import com.android.settingslib.drawer.CategoryKey;
 import com.android.settingslib.search.SearchIndexable;
+
+import java.util.Arrays;
+import java.util.List;
 
 // LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
@@ -73,6 +79,9 @@ public class ConnectedDeviceDashboardFragment extends DashboardFragment {
 
     @Override
     protected int getPreferenceScreenResId() {
+        if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+            return R.xml.connected_devices_desktop;
+        }
         return R.xml.connected_devices;
     }
 
@@ -91,16 +100,18 @@ public class ConnectedDeviceDashboardFragment extends DashboardFragment {
                         + ", action : "
                         + action);
 
-        if (BluetoothUtils.isAudioSharingUIAvailable(context)) {
-            use(AudioSharingDevicePreferenceController.class).init(this);
+        if (!DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+            if (BluetoothUtils.isAudioSharingUIAvailable(context)) {
+                use(AudioSharingDevicePreferenceController.class).init(this);
+            }
+            use(AvailableMediaDeviceGroupController.class).init(this);
+            use(ConnectedDeviceGroupController.class).init(this);
+            use(PreviouslyConnectedDevicePreferenceController.class).init(this);
+            use(SlicePreferenceController.class)
+                    .setSliceUri(Uri.parse(getString(R.string.config_nearby_devices_slice_uri)));
+            use(DiscoverableFooterPreferenceController.class)
+                    .setAlwaysDiscoverable(isAlwaysDiscoverable(callingAppPackageName, action));
         }
-        use(AvailableMediaDeviceGroupController.class).init(this);
-        use(ConnectedDeviceGroupController.class).init(this);
-        use(PreviouslyConnectedDevicePreferenceController.class).init(this);
-        use(SlicePreferenceController.class)
-                .setSliceUri(Uri.parse(getString(R.string.config_nearby_devices_slice_uri)));
-        use(DiscoverableFooterPreferenceController.class)
-                .setAlwaysDiscoverable(isAlwaysDiscoverable(callingAppPackageName, action));
 
         logPageEntrypoint(context, callingAppPackageName, intent);
     }
@@ -131,6 +142,14 @@ public class ConnectedDeviceDashboardFragment extends DashboardFragment {
     @Override
     public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {
         return ConnectedDeviceDashboardScreen.KEY;
+    }
+
+    @Override
+    public String getCategoryKey() {
+        if (DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
+            return CategoryKey.CATEGORY_DEVICE;
+        }
+        return super.getCategoryKey();
     }
 
     private void logPageEntrypoint(Context context, String callingAppPackageName, Intent intent) {
@@ -172,6 +191,16 @@ public class ConnectedDeviceDashboardFragment extends DashboardFragment {
 
     /** For Search. */
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.connected_devices);
+            new BaseSearchIndexProvider() {
+                @Override
+                public List<SearchIndexableResource> getXmlResourcesToIndex(
+                        Context context, boolean enabled) {
+                    final SearchIndexableResource sir = new SearchIndexableResource(context);
+                    sir.xmlResId = DesktopSettingsUtils.isDesktopSettingsReorgEnabled()
+                            ? R.xml.connected_devices_desktop
+                            : R.xml.connected_devices;
+                    return Arrays.asList(sir);
+                }
+            };
 }
 // LINT.ThenChange(ConnectedDeviceDashboardScreen.kt)

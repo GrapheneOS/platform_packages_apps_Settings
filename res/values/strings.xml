@@ -8924,6 +8924,8 @@
     <string name="connected_devices_dashboard_title">Connected devices</string>
     <!-- Summary for Connected devices settings, explaining default settings under it [CHAR LIMIT=NONE]-->
     <string name="connected_devices_dashboard_default_summary">Bluetooth, pairing</string>
+    <!-- Summary for Connected Devices on Desktop (reorganized, no Bluetooth/USB) [CHAR LIMIT=none] -->
+    <string name="connected_devices_dashboard_desktop_summary">Cast, print, sharing, cross-device services</string>
     <!-- Summary for Connected devices settings, explaning a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="connected_devices_dashboard_summary">Bluetooth, driving mode, NFC</string>
     <!-- Summary for Connected devices settings, explaning a few important settings under it [CHAR LIMIT=NONE]-->
@@ -15072,6 +15074,8 @@
     <string name="virtual_device_forget_dialog_confirm_button">Forget</string>
     <!-- The title of the companion app section in the virtual device details page [CHAR LIMIT=50] -->
     <string name="virtual_device_companion_app_category">Connection managed by</string>
+    <!-- The title of the virtual devices list's group in Connection preferences. -->
+    <string name="virtual_device_list_title">Virtual devices</string>
 
     <!-- Title for UWB preference [CHAR_LIMIT=60] -->
     <string name="uwb_settings_title">Ultra-Wideband (UWB)</string>
