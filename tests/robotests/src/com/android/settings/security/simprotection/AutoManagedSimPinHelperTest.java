@@ -23,10 +23,16 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.KeyguardManager;
 import android.content.Context;
+import android.os.PersistableBundle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 import android.platform.test.flag.junit.SetFlagsRule;
+import android.security.Flags;
+import android.telephony.CarrierConfigManager;
 import android.telephony.PinResult;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
@@ -63,6 +69,8 @@ public class AutoManagedSimPinHelperTest {
 
     @Mock protected TelephonyManager mTelephonyManager;
     @Mock protected SubscriptionManager mSubscriptionManager;
+    @Mock protected KeyguardManager mKeyguardManager;
+    @Mock protected CarrierConfigManager mCarrierConfigManager;
     protected Context mContext;
 
     AutoManagedSimPinHelper mAutoManagedSimPinHelper;
@@ -76,6 +84,9 @@ public class AutoManagedSimPinHelperTest {
 
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
         when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(mSubscriptionManager);
+        when(mContext.getSystemService(KeyguardManager.class)).thenReturn(mKeyguardManager);
+        when(mContext.getSystemService(CarrierConfigManager.class))
+                .thenReturn(mCarrierConfigManager);
         when(mTelephonyManager.createForSubscriptionId(eq(SUBSCRIPTION_ID)))
                 .thenReturn(mTelephonyManager);
 
@@ -372,5 +383,91 @@ public class AutoManagedSimPinHelperTest {
 
         assertThat(mAutoManagedSimPinHelper.getSlotIndexForSubscriptionId(999))
                 .isEqualTo(SubscriptionManager.INVALID_SIM_SLOT_INDEX);
+    }
+
+    @Test
+    public void isAutoPinAllowed_nullBundle_returnsTrue() {
+        when(mCarrierConfigManager.getConfigForSubId(SUBSCRIPTION_ID)).thenReturn(null);
+        assertThat(mAutoManagedSimPinHelper.isAutoPinAllowed(SUBSCRIPTION_ID)).isTrue();
+    }
+
+    @Test
+    public void isAutoPinAllowed_hideTrue_returnsFalse() {
+        PersistableBundle bundle = new PersistableBundle();
+        bundle.putBoolean(CarrierConfigManager.KEY_HIDE_AUTOMATIC_SIM_PIN_MANAGEMENT_BOOL, true);
+        when(mCarrierConfigManager.getConfigForSubId(SUBSCRIPTION_ID)).thenReturn(bundle);
+
+        assertThat(mAutoManagedSimPinHelper.isAutoPinAllowed(SUBSCRIPTION_ID)).isFalse();
+    }
+
+    @Test
+    public void isAutoPinAllowed_hideFalse_returnsTrue() {
+        PersistableBundle bundle = new PersistableBundle();
+        bundle.putBoolean(CarrierConfigManager.KEY_HIDE_AUTOMATIC_SIM_PIN_MANAGEMENT_BOOL, false);
+        when(mCarrierConfigManager.getConfigForSubId(SUBSCRIPTION_ID)).thenReturn(bundle);
+
+        assertThat(mAutoManagedSimPinHelper.isAutoPinAllowed(SUBSCRIPTION_ID)).isTrue();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void isAutoPinManagementAvailable_flagDisabled_returnsFalse() {
+        setupAutoPinManagementAvailableEnvironment(
+                /* secure= */ true, /* isPSim= */ true, /* carrierAllowed= */ true);
+
+        assertThat(mAutoManagedSimPinHelper.isAutoPinManagementAvailable(SUBSCRIPTION_ID))
+                .isFalse();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void isAutoPinManagementAvailable_eSim_returnsFalse() {
+        setupAutoPinManagementAvailableEnvironment(
+                /* secure= */ true, /* isPSim= */ false, /* carrierAllowed= */ true);
+
+        assertThat(mAutoManagedSimPinHelper.isAutoPinManagementAvailable(SUBSCRIPTION_ID))
+                .isFalse();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void isAutoPinManagementAvailable_insecureDevice_returnsFalse() {
+        setupAutoPinManagementAvailableEnvironment(
+                /* secure= */ false, /* isPSim= */ true, /* carrierAllowed= */ true);
+
+        assertThat(mAutoManagedSimPinHelper.isAutoPinManagementAvailable(SUBSCRIPTION_ID))
+                .isFalse();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void isAutoPinManagementAvailable_carrierDisallowed_returnsFalse() {
+        setupAutoPinManagementAvailableEnvironment(
+                /* secure= */ true, /* isPSim= */ true, /* carrierAllowed= */ false);
+
+        assertThat(mAutoManagedSimPinHelper.isAutoPinManagementAvailable(SUBSCRIPTION_ID))
+                .isFalse();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void isAutoPinManagementAvailable_allConditionsMet_returnsTrue() {
+        setupAutoPinManagementAvailableEnvironment(
+                /* secure= */ true, /* isPSim= */ true, /* carrierAllowed= */ true);
+
+        assertThat(mAutoManagedSimPinHelper.isAutoPinManagementAvailable(SUBSCRIPTION_ID)).isTrue();
+    }
+
+    private void setupAutoPinManagementAvailableEnvironment(
+            boolean secure, boolean isPSim, boolean carrierAllowed) {
+        when(mKeyguardManager.isDeviceSecure()).thenReturn(secure);
+
+        when(mSubscriptionManager.getActiveSubscriptionInfo(SUBSCRIPTION_ID))
+                .thenReturn(isPSim ? mPSimSubscriptionInfo : mESimSubscriptionInfo);
+
+        PersistableBundle bundle = new PersistableBundle();
+        bundle.putBoolean(
+                CarrierConfigManager.KEY_HIDE_AUTOMATIC_SIM_PIN_MANAGEMENT_BOOL, !carrierAllowed);
+        when(mCarrierConfigManager.getConfigForSubId(SUBSCRIPTION_ID)).thenReturn(bundle);
     }
 }

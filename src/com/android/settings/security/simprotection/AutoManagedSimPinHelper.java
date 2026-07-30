@@ -16,6 +16,7 @@
 
 package com.android.settings.security.simprotection;
 
+import android.app.KeyguardManager;
 import android.content.Context;
 import android.hardware.biometrics.BiometricManager;
 import android.hardware.biometrics.BiometricPrompt;
@@ -108,6 +109,23 @@ public class AutoManagedSimPinHelper {
             return true;
         }
         return !b.getBoolean(CarrierConfigManager.KEY_HIDE_AUTOMATIC_SIM_PIN_MANAGEMENT_BOOL);
+    }
+
+    /** Returns whether automatic PIN management is available for the subscription ID. */
+    public boolean isAutoPinManagementAvailable(int subId) {
+        if (!android.security.Flags.enableAutoSimPinUi()) {
+            return false;
+        }
+
+        SubscriptionInfo subInfo = mSubscriptionManager.getActiveSubscriptionInfo(subId);
+        boolean isEmbeddedSim = subInfo != null && subInfo.isEmbedded();
+
+        KeyguardManager keyguardManager = mContext.getSystemService(KeyguardManager.class);
+        boolean isDeviceSecure = keyguardManager != null && keyguardManager.isDeviceSecure();
+
+        boolean isAutoPinAllowed = isAutoPinAllowed(subId);
+
+        return isAutoPinAllowed && !isEmbeddedSim && isDeviceSecure;
     }
 
     /** Returns whether any SIM protection is enabled, manual or automatic. */
