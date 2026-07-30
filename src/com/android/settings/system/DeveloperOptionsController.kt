@@ -17,11 +17,13 @@
 package com.android.settings.system
 
 import android.app.settings.SettingsEnums
+import android.app.supervision.flags.Flags
 import android.content.Context
 import android.os.Build
 import android.os.UserManager
 import android.provider.Settings
 import androidx.compose.runtime.Composable
+import com.android.settings.supervision.SupervisionBypassUtils
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
@@ -65,6 +67,8 @@ constructor(
                 when {
                     !isDevelopmentSettingsEnabled -> CONDITIONALLY_UNAVAILABLE
                     !isAdminUser() -> DISABLED_FOR_USER
+                    Flags.enableDevOptionsRestrictionOverride() &&
+                        isRestrictionOnlyEnforcedBySupervision() -> CONDITIONALLY_UNAVAILABLE
                     else -> AVAILABLE
                 }
             preference.isVisible = availabilityStatus == AVAILABLE
@@ -73,6 +77,14 @@ constructor(
 
     private suspend fun isAdminUser(): Boolean =
         withContext(Dispatchers.Default) { mContext.userManager.isAdminUser }
+
+    private suspend fun isRestrictionOnlyEnforcedBySupervision(): Boolean =
+        withContext(Dispatchers.Default) {
+            SupervisionBypassUtils.isRestrictionOnlyEnforcedBySupervision(
+                mContext,
+                UserManager.DISALLOW_DEBUGGING_FEATURES,
+            )
+        }
 
     @Composable
     override fun Content() {
