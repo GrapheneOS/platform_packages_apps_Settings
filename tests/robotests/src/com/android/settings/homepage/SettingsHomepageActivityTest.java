@@ -330,6 +330,45 @@ public class SettingsHomepageActivityTest {
         verify(activity).initSplitPairRules();
     }
 
+    /**
+     * The Settings homepage is never launched during Setup Wizard (SUW). However, a warm Settings
+     * process spawned during SUW skips split-rule initialization; if that process is reused for the
+     * first normal launch (no CLEAR_TOP) after setup completes, the homepage would come up
+     * single-pane, so the split rules must be registered on a normal launch as well. Gated on the
+     * desktop-first search-in-primary-pane feature.
+     */
+    @Test
+    @Config(shadows = ShadowActivityEmbeddingUtils.class)
+    public void onCreate_searchInPrimaryPaneEnabled_noClearTop_shouldInitRules() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(true);
+        SettingsHomepageActivity activity =
+                spy(Robolectric.buildActivity(SettingsHomepageActivity.class,
+                        new Intent().addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)).get());
+
+        activity.onCreate(/* savedInstanceState= */ null);
+
+        verify(activity).initSplitPairRules();
+    }
+
+    /**
+     * Ensures split rules are not initialized on a normal launch if the feature flag is
+     * disabled.
+     */
+    @Test
+    @Config(shadows = ShadowActivityEmbeddingUtils.class)
+    public void onCreate_searchInPrimaryPaneDisabled_noClearTop_shouldNotInitRules() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(false);
+        SettingsHomepageActivity activity =
+                spy(Robolectric.buildActivity(SettingsHomepageActivity.class,
+                        new Intent().addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)).get());
+
+        activity.onCreate(/* savedInstanceState= */ null);
+
+        verify(activity, never()).initSplitPairRules();
+    }
+
     @Test
     public void onCreate_homepageContainerIsNotFocusable() {
         final SettingsHomepageActivity activity = Robolectric.buildActivity(
