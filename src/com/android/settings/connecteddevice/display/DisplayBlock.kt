@@ -139,6 +139,13 @@ class DisplayBlock(uiContext: Context, val injector: ConnectedDisplayInjector) :
                 )
                 .filter { it.isVisible && it.isFocusable }
 
+    // Simple forwarder to keep SurfaceRenderer private
+    var onSurfaceRendered: (() -> Unit)?
+        get() = surfaceRenderer.onSurfaceRendered
+        set(value) {
+            surfaceRenderer.onSurfaceRendered = value
+        }
+
     @VisibleForTesting
     internal val surfaceRenderer =
         DisplayBlockSurfaceRenderer(injector, wallpaperView, cornerRadiusPx)
@@ -253,7 +260,12 @@ class DisplayBlock(uiContext: Context, val injector: ConnectedDisplayInjector) :
         surfaceScale: Float,
         surfaceSize: Size,
         arrowMovement: ArrowMovement,
+        hideBlock: Boolean = false,
     ) {
+        animate().cancel()
+        onSurfaceRendered = null
+        alpha = if (hideBlock) 0.0f else 1.0f
+
         surfaceRenderer.reset(logicalDisplayId, displayIdToShowWallpaper, surfaceScale, surfaceSize)
         a11yController.arrowMovement = arrowMovement
         a11yController.updateArrowVisibility()
@@ -273,6 +285,14 @@ class DisplayBlock(uiContext: Context, val injector: ConnectedDisplayInjector) :
                 (contentBottomRightWithoutMargins.y - contentTopLeftWithoutMargins.y).toInt(),
             )
         )
+    }
+
+    fun fadeIn(onEndAction: Runnable? = null) {
+        animate().alpha(1.0f).setDuration(FADE_DURATION_MS).withEndAction(onEndAction).start()
+    }
+
+    fun fadeOut(onEndAction: Runnable? = null) {
+        animate().alpha(0f).setDuration(FADE_DURATION_MS).withEndAction(onEndAction).start()
     }
 
     /**
@@ -306,12 +326,15 @@ class DisplayBlock(uiContext: Context, val injector: ConnectedDisplayInjector) :
         val paddedHeight = bounds.height + 2 * highlightPx + 2 * verticalArrowMargin
 
         val wallpaperLayoutParams = wallpaperView.layoutParams as? MarginLayoutParams
-        if (width == paddedWidth && height == paddedHeight &&
-            wallpaperLayoutParams != null &&
-            wallpaperLayoutParams.width == bounds.width &&
-            wallpaperLayoutParams.height == bounds.height &&
-            wallpaperLayoutParams.leftMargin == highlightPx + horizontalArrowMargin &&
-            wallpaperLayoutParams.topMargin == highlightPx + verticalArrowMargin) {
+        if (
+            width == paddedWidth &&
+                height == paddedHeight &&
+                wallpaperLayoutParams != null &&
+                wallpaperLayoutParams.width == bounds.width &&
+                wallpaperLayoutParams.height == bounds.height &&
+                wallpaperLayoutParams.leftMargin == highlightPx + horizontalArrowMargin &&
+                wallpaperLayoutParams.topMargin == highlightPx + verticalArrowMargin
+        ) {
             // Will not receive a surfaceChanged callback, so in case the wallpaper is different,
             // apply it.
             surfaceRenderer.updateSurfaceView()
@@ -366,5 +389,9 @@ class DisplayBlock(uiContext: Context, val injector: ConnectedDisplayInjector) :
         wallpaperView.clipToOutline = true
 
         requestLayout()
+    }
+
+    companion object {
+        const val FADE_DURATION_MS = 200L
     }
 }
