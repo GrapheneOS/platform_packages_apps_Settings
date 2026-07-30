@@ -572,7 +572,33 @@ public class Settings extends SettingsActivity {
     }
 
     public static class PccDashboardActivity extends SettingsActivity {
-        /* empty */
+        @Override
+        protected void onCreate(@NonNull Bundle savedState) {
+            super.onCreate(savedState);
+            if (!com.android.settings.flags.Flags.privacyDashboardPccAuditLogsEnabled()) {
+                finish();
+            }
+        }
+
+        @Override
+        @NonNull
+        public String getInitialFragmentName(@NonNull Intent intent) {
+            if (com.android.settings.flags.Flags.pccKotlinMigrationEnabled()) {
+                return com.android.settings.privacy.pcc
+                        .PccDashboardFragmentKotlin.class.getName();
+            }
+            return com.android.settings.privacy.pcc.PccDashboardFragment.class.getName();
+        }
+
+        @Override
+        protected boolean isValidFragment(@NonNull String fragmentName) {
+            return com.android.settings.privacy.pcc.PccDashboardFragment.class
+                            .getName()
+                            .equals(fragmentName)
+                    || com.android.settings.privacy.pcc.PccDashboardFragmentKotlin.class
+                            .getName()
+                            .equals(fragmentName);
+        }
     }
 
     public static class PrivacySettingsActivity extends SettingsActivity {

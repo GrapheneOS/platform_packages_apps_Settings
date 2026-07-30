@@ -202,6 +202,7 @@ import com.android.settings.privacy.PrivacyControlsFragment;
 import com.android.settings.privacy.PrivacyDashboardFragment;
 import com.android.settings.privacy.pcc.AuditLogViewerFragment;
 import com.android.settings.privacy.pcc.PccDashboardFragment;
+import com.android.settings.privacy.pcc.PccDashboardFragmentKotlin;
 import com.android.settings.privatespace.delete.PrivateSpaceDeleteFragment;
 import com.android.settings.privatespace.delete.PrivateSpaceDeletionProgressFragment;
 import com.android.settings.privatespace.onelock.PrivateSpaceBiometricSettings;
@@ -299,6 +300,7 @@ public class SettingsGateway {
         WifiScanningFragment.class.getName(),
         PrivacyDashboardFragment.class.getName(),
         PccDashboardFragment.class.getName(),
+        PccDashboardFragmentKotlin.class.getName(),
         AuditLogViewerFragment.class.getName(),
         PrivacyControlsFragment.class.getName(),
         LocationServices.class.getName(),

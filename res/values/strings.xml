@@ -11603,6 +11603,12 @@
     <string name="pcc_audit_log_summary_summary">See summary</string>
     <!-- Button text to view detailed transaction summary. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_viewer_view_button_text">Proactive Assistance logs</string>
+    <!-- Title for category displaying the features that uses Private Compute Core [CHAR LIMIT=50] -->
+    <string name="pcc_features_category_title">Features using Private Compute Core</string>
+   <!-- Preference title to navigate to view a full summary of Proactive Assistance logs. [CHAR LIMIT=30] -->
+    <string name="pcc_proactive_assistance_preference_title">Proactive Assistance logs</string>
+    <!-- Summary for the summary logs entry preference. [CHAR LIMIT=80] -->
+    <string name="pcc_proactive_assistance_preference_summary">See data sent to your default digital assistant</string>
     <!-- Button text to download transaction logs. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_viewer_download_button_text">Download</string>
     <!-- Status message shown while logs are downloading. [CHAR LIMIT=50] -->

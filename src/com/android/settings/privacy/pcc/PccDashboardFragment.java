@@ -344,7 +344,8 @@ public class PccDashboardFragment extends DashboardFragment {
             new BaseSearchIndexProvider(R.xml.pcc_audit_log_dashboard) {
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {
-                    return Flags.privacyDashboardPccAuditLogsEnabled()
+                    return !Flags.pccKotlinMigrationEnabled()
+                            && Flags.privacyDashboardPccAuditLogsEnabled()
                             && android.app.privatecompute.flags.Flags
                                     .enablePccAuditabilityUpdates();
                 }
