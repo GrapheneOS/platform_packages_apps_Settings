@@ -23,11 +23,15 @@ import android.content.res.Resources
 import android.os.BadParcelableException
 import android.os.Binder
 import android.os.Bundle
+import android.os.SystemClock
 import android.provider.Settings
 import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateMetadataProviderExecutorResult
+import com.android.settings.appfunctions.executors.timeoutrunner.AsyncScreenTimeoutRunner
+import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutResult
+import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutRunner
 import com.android.settings.appfunctions.utils.buildDescriptionParagraph
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.PreferenceGetterFlags
@@ -63,24 +67,26 @@ import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationT
 import com.google.android.appfunctions.schema.common.v1.devicestate.PerScreenMetadata
 import com.google.android.appfunctions.schema.common.v1.devicestate.Sensitivity
 import java.util.concurrent.ConcurrentHashMap
+import kotlin.time.Duration
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
-import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.supervisorScope
 import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
-import kotlinx.coroutines.withTimeout
 import kotlinx.coroutines.withTimeoutOrNull
 
 /* A [DeviceStateExecutor] that provides device state metadata information for Settings that are
 exposed using Catalyst framework. Configured in [CatalystStateProviderConfig]. */
-class CatalystStateMetadataProviderExecutor(
+class CatalystStateMetadataProviderExecutor
+@JvmOverloads
+constructor(
     val config: CatalystConfig,
     private val context: Context,
     private val englishContext: Context,
+    private val timeoutRunner: ScreenTimeoutRunner = AsyncScreenTimeoutRunner(),
 ) : DeviceStateExecutor {
     private val perScreenConfigMap = config.screenConfigs.associateBy { it.screenKey }
     private val screenKeyList = perScreenConfigMap.keys.toList()
@@ -115,95 +121,51 @@ class CatalystStateMetadataProviderExecutor(
                 )
                 .milliseconds
         val logAppFunctionTime =
-            Settings.Global.getInt(context.contentResolver, SETTING_LOG_APPFUNCTION_TIME, 0) == 1
+            Settings.Global.getInt(context.contentResolver, SETTING_LOG_APPFUNCTION_TIME, 1) == 1
 
         val semaphore = Semaphore(maxParallelism)
         var deferredList =
             emptyList<Pair<String, Deferred<DeviceStateMetadataProviderExecutorResult?>>>()
         val timeLogs = ConcurrentHashMap<String, Long>()
 
-        val startTimeAll = android.os.SystemClock.elapsedRealtime()
+        val startTimeAll = SystemClock.elapsedRealtime()
         withTimeoutOrNull(maxExecutionTimeMs) {
             supervisorScope {
-                deferredList =
-                    screenKeyList.map { screenKey ->
-                        screenKey to
-                            async {
-                                var executionTime = -1L
-                                try {
-                                    semaphore.withPermit {
-                                        val startTime = android.os.SystemClock.elapsedRealtime()
-                                        try {
-                                            withTimeout(perScreenTimeoutMs) {
-                                                try {
-                                                    val screenMetadata =
-                                                        PreferenceScreenRegistry
-                                                            .createScreenInstanceForMetadata(
-                                                                context,
-                                                                screenKey,
-                                                                apiContext,
-                                                            )
-                                                    val result =
-                                                        if (
-                                                            screenMetadata != null &&
-                                                                screenMetadata.isExposable(
-                                                                    context
-                                                                ) &&
-                                                                screenMetadata.isFlagEnabled(
-                                                                    context
-                                                                )
-                                                        ) {
-                                                            buildPerScreenDeviceStatesMetadata(
-                                                                screenKey
-                                                            )
-                                                        } else {
-                                                            val factory =
-                                                                PreferenceScreenRegistry
-                                                                    .apiPreferenceScreenFactories[
-                                                                        screenKey]
-                                                            val isParameterized =
-                                                                factory is
-                                                                    PreferenceScreenMetadataParameterizedFactory
-                                                            if (isParameterized) {
-                                                                /* Try and build the metadata with no itemization entries
-                                                                 */
-                                                                buildPerScreenDeviceStatesMetadata(
-                                                                    factory,
-                                                                    screenKey,
-                                                                )
-                                                            } else {
-                                                                null
-                                                            }
-                                                        }
-                                                    result
-                                                } catch (e: Exception) {
-                                                    Log.e(TAG, "error building $screenKey", e)
-                                                    null
-                                                }
+                deferredList = screenKeyList.map { screenKey ->
+                    screenKey to
+                        async {
+                            var executionTime = -1L
+                            try {
+                                semaphore.withPermit {
+                                    val startTime = SystemClock.elapsedRealtime()
+                                    try {
+                                        val result =
+                                            timeoutRunner.runWithTimeout(perScreenTimeoutMs) {
+                                                processScreenKeyInternal(screenKey)
                                             }
-                                        } finally {
-                                            executionTime =
-                                                android.os.SystemClock.elapsedRealtime() - startTime
-                                        }
+                                        handleScreenTimeoutResult(
+                                            screenKey,
+                                            perScreenTimeoutMs,
+                                            result,
+                                            logAppFunctionTime,
+                                            timeLogs,
+                                        )
+                                    } finally {
+                                        executionTime = SystemClock.elapsedRealtime() - startTime
                                     }
-                                } catch (e: TimeoutCancellationException) {
-                                    Log.e(TAG, "Timed out building screen: $screenKey", e)
-                                    if (logAppFunctionTime) {
+                                }
+                            } finally {
+                                if (logAppFunctionTime && !timeLogs.containsKey(screenKey)) {
+                                    if (executionTime == -1L) {
+                                        Log.e(TAG, "executionTime is -1 for screen: $screenKey")
                                         timeLogs[screenKey] = -1L
-                                    }
-                                    null
-                                } finally {
-                                    if (logAppFunctionTime && !timeLogs.containsKey(screenKey)) {
-                                        if (executionTime == -1L) {
-                                            Log.e(TAG, "executionTime is -1 for screen: $screenKey")
-                                            timeLogs[screenKey] = -1L
-                                        } else {
-                                            timeLogs[screenKey] = executionTime
-                                        }
+                                    } else {
+                                        timeLogs[screenKey] = executionTime
                                     }
                                 }
                             }
-                    }
+                        }
+                }
                 try {
                     deferredList.map { it.second }.awaitAll()
                 } catch (e: Exception) {
@@ -213,7 +175,7 @@ class CatalystStateMetadataProviderExecutor(
         } ?: Log.w(TAG, "Max execution time of $maxExecutionTimeMs exceeded.")
 
         if (logAppFunctionTime) {
-            val totalTime = android.os.SystemClock.elapsedRealtime() - startTimeAll
+            val totalTime = SystemClock.elapsedRealtime() - startTimeAll
             Log.d(TAG, "AppFunction $appFunctionType took ${totalTime}ms")
             timeLogs.entries
                 .sortedByDescending { if (it.value == -1L) Long.MAX_VALUE else it.value }
@@ -272,6 +234,38 @@ class CatalystStateMetadataProviderExecutor(
         )
     }
 
+    private suspend fun CoroutineScope.processScreenKeyInternal(
+        screenKey: String
+    ): DeviceStateMetadataProviderExecutorResult? {
+        return try {
+            val screenMetadata =
+                PreferenceScreenRegistry.createScreenInstanceForMetadata(
+                    context,
+                    screenKey,
+                    apiContext,
+                )
+            if (
+                screenMetadata != null &&
+                    screenMetadata.isExposable(context) &&
+                    screenMetadata.isFlagEnabled(context)
+            ) {
+                buildPerScreenDeviceStatesMetadata(screenKey)
+            } else {
+                val factory = PreferenceScreenRegistry.apiPreferenceScreenFactories[screenKey]
+                val isParameterized = factory is PreferenceScreenMetadataParameterizedFactory
+                if (isParameterized) {
+                    /* Try and build the metadata with no itemization entries */
+                    buildPerScreenDeviceStatesMetadata(factory, screenKey)
+                } else {
+                    null
+                }
+            }
+        } catch (e: Exception) {
+            Log.e(TAG, "error building $screenKey", e)
+            null
+        }
+    }
+
     private suspend fun CoroutineScope.buildPerScreenDeviceStatesMetadata(
         parameterizedFactory: PreferenceScreenMetadataParameterizedFactory,
         screenKey: String,
@@ -319,16 +313,15 @@ class CatalystStateMetadataProviderExecutor(
         hierarchy: Map<PreferenceScreenMetadata, List<PreferenceHierarchyNode>>,
         isParameterized: Boolean,
     ): DeviceStateMetadataProviderExecutorResult {
-        val metadata =
-            hierarchy.map { entry ->
-                val screenMetaData = entry.key
-                val preferencesHierarchy = entry.value
-                buildPerScreenDeviceStatesMetadata(
-                    screenMetaData,
-                    preferencesHierarchy,
-                    isParameterized,
-                )
-            }
+        val metadata = hierarchy.map { entry ->
+            val screenMetaData = entry.key
+            val preferencesHierarchy = entry.value
+            buildPerScreenDeviceStatesMetadata(
+                screenMetaData,
+                preferencesHierarchy,
+                isParameterized,
+            )
+        }
 
         val types = mutableMapOf<String, ItemizationType>()
         hierarchy.values.flatten().forEach { node ->
@@ -523,19 +516,34 @@ class CatalystStateMetadataProviderExecutor(
             this.key
         }
 
+    private fun handleScreenTimeoutResult(
+        screenKey: String,
+        perScreenTimeoutMs: Duration,
+        result: ScreenTimeoutResult<DeviceStateMetadataProviderExecutorResult?>,
+        logAppFunctionTime: Boolean,
+        timeLogs: ConcurrentHashMap<String, Long>,
+    ): DeviceStateMetadataProviderExecutorResult? =
+        when (result) {
+            is ScreenTimeoutResult.Success -> result.value
+            is ScreenTimeoutResult.TimedOut -> {
+                Log.e(
+                    TAG,
+                    "Timed out building screen: $screenKey, with timeout $perScreenTimeoutMs",
+                )
+                if (logAppFunctionTime) {
+                    timeLogs[screenKey] = -1L
+                }
+                null
+            }
+
+            is ScreenTimeoutResult.Failure -> {
+                Log.e(TAG, "Failed building screen: $screenKey", result.cause)
+                null
+            }
+        }
+
     companion object {
-        private const val TAG = "CatalystStateMetadataProviderExecutor"
-        private const val DEFAULT_MAX_PARALLELISM = 3
-        private const val DEFAULT_PER_SCREEN_TIMEOUT_MS = 10000L
-        private const val DEFAULT_MAX_EXECUTION_TIME_MS = 25000L
-        private const val SETTING_MAX_PARALLELISM =
-            "com.android.settings.APP_FUNCTION_MAX_PARALLELISM"
-        private const val SETTING_PER_SCREEN_TIMEOUT_MS =
-            "com.android.settings.APP_FUNCTION_PER_SCREEN_TIMEOUT_MS"
-        private const val SETTING_MAX_EXECUTION_TIME_MS =
-            "com.android.settings.APP_FUNCTION_MAX_EXECUTION_TIME_MS"
-        private const val SETTING_LOG_APPFUNCTION_TIME =
-            "com.android.settings.APP_FUNCTION_LOG_TIME"
+        internal const val TAG = "CatalystStateMetadataProviderExecutor"
 
         /** Returns an LLM readable string describing the value type. */
         internal fun PreferenceValueDescriptorProto.toDeviceStateString(): String {
@@ -567,6 +575,7 @@ class CatalystStateMetadataProviderExecutor(
                                 "INTEGER($filter)"
                             }
                         }
+
                         PreferenceValueDescriptorProto.TypeCase.STRING_TYPE -> "STRING"
                         else -> ""
                     }

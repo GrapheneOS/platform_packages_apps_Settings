@@ -27,6 +27,9 @@ import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
+import com.android.settings.appfunctions.executors.timeoutrunner.AsyncScreenTimeoutRunner
+import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutResult
+import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutRunner
 import com.android.settings.appfunctions.utils.buildDescriptionParagraph
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.getStorage
@@ -60,21 +63,22 @@ import kotlin.time.Duration
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
-import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
-import kotlinx.coroutines.withTimeout
 import kotlinx.coroutines.withTimeoutOrNull
 
 /* A [DeviceStateProvider] that provides device state information for Settings that are
 exposed using Catalyst framework. Configured in [CatalystStateProviderConfig]. */
-class CatalystStateProviderExecutor(
+class CatalystStateProviderExecutor
+@JvmOverloads
+constructor(
     val config: CatalystConfig,
     private val context: Context,
     private val englishContext: Context,
+    private val timeoutRunner: ScreenTimeoutRunner = AsyncScreenTimeoutRunner(),
 ) : DeviceStateExecutor {
     private val perScreenConfigMap = config.screenConfigs.associateBy { it.screenKey }
     private val screenKeyList = perScreenConfigMap.keys.toList()
@@ -110,7 +114,7 @@ class CatalystStateProviderExecutor(
                     .milliseconds
 
             val logAppFunctionTime =
-                Global.getInt(context.contentResolver, SETTING_LOG_APPFUNCTION_TIME, 0) == 1
+                Global.getInt(context.contentResolver, SETTING_LOG_APPFUNCTION_TIME, 1) == 1
             val shouldIncludeScreenKey =
                 AppUtils.isDebuggable() &&
                     Global.getInt(
@@ -126,21 +130,20 @@ class CatalystStateProviderExecutor(
             val startTimeAll = SystemClock.elapsedRealtime()
             withTimeoutOrNull(maxExecutionTimeMs) {
                 coroutineScope {
-                    deferredList =
-                        screenKeyList.map { screenKey ->
-                            screenKey to
-                                async {
-                                    processScreenKey(
-                                        screenKey,
-                                        appFunctionType,
-                                        perScreenTimeoutMs,
-                                        semaphore,
-                                        shouldIncludeScreenKey,
-                                        logAppFunctionTime,
-                                        timeLogs,
-                                    )
-                                }
-                        }
+                    deferredList = screenKeyList.map { screenKey ->
+                        screenKey to
+                            async {
+                                processScreenKey(
+                                    screenKey,
+                                    appFunctionType,
+                                    perScreenTimeoutMs,
+                                    semaphore,
+                                    shouldIncludeScreenKey,
+                                    logAppFunctionTime,
+                                    timeLogs,
+                                )
+                            }
+                    }
                     deferredList.map { it.second }.awaitAll()
                 }
             } ?: Log.w(TAG, "Max execution time of $maxExecutionTimeMs exceeded.")
@@ -196,19 +199,25 @@ class CatalystStateProviderExecutor(
             return semaphore.withPermit {
                 val startTime = SystemClock.elapsedRealtime()
                 try {
-                    withTimeout(perScreenTimeoutMs) {
-                        processScreenKeyInternal(screenKey, appFunctionType, shouldIncludeScreenKey)
-                    }
+                    val result =
+                        timeoutRunner.runWithTimeout(perScreenTimeoutMs) {
+                            processScreenKeyInternal(
+                                screenKey,
+                                appFunctionType,
+                                shouldIncludeScreenKey,
+                            )
+                        }
+                    handleScreenTimeoutResult(
+                        screenKey,
+                        perScreenTimeoutMs,
+                        result,
+                        logAppFunctionTime,
+                        timeLogs,
+                    )
                 } finally {
                     executionTime = SystemClock.elapsedRealtime() - startTime
                 }
             }
-        } catch (e: TimeoutCancellationException) {
-            Log.e(TAG, "Timed out building screen: $screenKey", e)
-            if (logAppFunctionTime) {
-                timeLogs[screenKey] = -1L
-            }
-            return null
         } finally {
             if (logAppFunctionTime && !timeLogs.containsKey(screenKey)) {
                 if (executionTime == -1L) {
@@ -220,6 +229,31 @@ class CatalystStateProviderExecutor(
             }
         }
     }
+
+    private fun handleScreenTimeoutResult(
+        screenKey: String,
+        perScreenTimeoutMs: Duration,
+        result: ScreenTimeoutResult<List<PerScreenDeviceStates>?>,
+        logAppFunctionTime: Boolean,
+        timeLogs: ConcurrentHashMap<String, Long>,
+    ): List<PerScreenDeviceStates>? =
+        when (result) {
+            is ScreenTimeoutResult.Success -> result.value
+            is ScreenTimeoutResult.TimedOut -> {
+                Log.e(
+                    TAG,
+                    "Timed out building screen: $screenKey, with timeout $perScreenTimeoutMs",
+                )
+                if (logAppFunctionTime) {
+                    timeLogs[screenKey] = -1L
+                }
+                null
+            }
+            is ScreenTimeoutResult.Failure -> {
+                Log.e(TAG, "Failed building screen: $screenKey", result.cause)
+                null
+            }
+        }
 
     private suspend fun CoroutineScope.processScreenKeyInternal(
         screenKey: String,
@@ -251,8 +285,9 @@ class CatalystStateProviderExecutor(
                     (firstScreenMetadata as? PreferenceAvailabilityProvider)
                         ?.availabilityDescription != null
 
-            val hasStateProvidingPreference =
-                firstPreferences.any { it.metadata.isExposable(context) }
+            val hasStateProvidingPreference = firstPreferences.any {
+                it.metadata.isExposable(context)
+            }
 
             return if (hasNonStaticInfo || hasStateProvidingPreference) {
                 hierarchyMap.mapNotNull { (screenMetadata, preferences) ->
@@ -411,18 +446,5 @@ class CatalystStateProviderExecutor(
 
     companion object {
         private const val TAG = "CatalystStateProviderExecutor"
-        private const val DEFAULT_MAX_PARALLELISM = 3
-        private const val DEFAULT_PER_SCREEN_TIMEOUT_MS = 20000L
-        private const val DEFAULT_MAX_EXECUTION_TIME_MS = 25000L
-        private const val SETTING_MAX_PARALLELISM =
-            "com.android.settings.APP_FUNCTION_MAX_PARALLELISM"
-        private const val SETTING_PER_SCREEN_TIMEOUT_MS =
-            "com.android.settings.APP_FUNCTION_PER_SCREEN_TIMEOUT_MS"
-        private const val SETTING_MAX_EXECUTION_TIME_MS =
-            "com.android.settings.APP_FUNCTION_MAX_EXECUTION_TIME_MS"
-        private const val SETTING_LOG_APPFUNCTION_TIME =
-            "com.android.settings.APP_FUNCTION_LOG_TIME"
-        private const val APP_FUNCTION_INCLUDE_SCREEN_KEY_IN_DESCRIPTION =
-            "com.android.settings.APP_FUNCTION_INCLUDE_SCREEN_KEY_IN_DESCRIPTION"
     }
 }
