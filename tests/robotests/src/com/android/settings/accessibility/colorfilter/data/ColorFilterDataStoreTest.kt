@@ -412,6 +412,114 @@ class ColorFilterDataStoreTest {
         assertThat(hue).isEqualTo(240) // Blue hue is 240
     }
 
+    @Test
+    fun setValue_nullEnabled_removesKey() {
+        dataStore.setValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType, true)
+        assertThat(
+                Settings.Secure.getInt(
+                    appContext.contentResolver,
+                    ColorFilterDataStore.KEY_ENABLED,
+                    -1,
+                )
+            )
+            .isEqualTo(1)
+
+        dataStore.setValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType, null)
+        assertThat(
+                Settings.Secure.getInt(
+                    appContext.contentResolver,
+                    ColorFilterDataStore.KEY_ENABLED,
+                    -1,
+                )
+            )
+            .isEqualTo(-1)
+    }
+
+    @Test
+    fun contains_systemKeys_returnsTrue() {
+        assertThat(dataStore.contains(ColorFilterDataStore.KEY_ENABLED)).isTrue()
+        assertThat(dataStore.contains(ColorFilterDataStore.KEY_INTENSITY)).isTrue()
+        assertThat(dataStore.contains(ColorFilterDataStore.KEY_HUE)).isTrue()
+    }
+
+    @Test
+    fun getDefaultValue_systemKeys_returnsExpectedType() {
+        assertThat(
+                dataStore.getDefaultValue(
+                    ColorFilterDataStore.KEY_ENABLED,
+                    Boolean::class.javaObjectType,
+                )
+            )
+            .isNotNull()
+        assertThat(
+                dataStore.getDefaultValue(
+                    ColorFilterDataStore.KEY_INTENSITY,
+                    Int::class.javaObjectType,
+                )
+            )
+            .isNotNull()
+        assertThat(
+                dataStore.getDefaultValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+            )
+            .isNotNull()
+    }
+
+    @Test
+    fun getValue_enabledKey_returnsFalseByDefault() {
+        assertThat(
+                dataStore.getValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType)
+            )
+            .isFalse()
+    }
+
+    @Test
+    fun getValue_enabledKey_returnsTrueWhenEnabled() {
+        Settings.Secure.putInt(appContext.contentResolver, ColorFilterDataStore.KEY_ENABLED, 1)
+        assertThat(
+                dataStore.getValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType)
+            )
+            .isTrue()
+    }
+
+    @Test
+    fun setValue_enabledKey_updatesSetting() {
+        dataStore.setValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType, true)
+        val enabled =
+            Settings.Secure.getInt(appContext.contentResolver, ColorFilterDataStore.KEY_ENABLED, -1)
+        assertThat(enabled).isEqualTo(1)
+    }
+
+    @Test
+    fun onKeyChanged_keyEnabled_handlesChange() {
+        Settings.Secure.putInt(appContext.contentResolver, ColorFilterDataStore.KEY_ENABLED, 1)
+        dataStore.onKeyChanged(ColorFilterDataStore.KEY_ENABLED, 0)
+    }
+
+    @Test
+    fun onKeyChanged_keyColorFilter_handlesChange() {
+        setSecureColorFilter(buildColorFilterValue(0, TEST_INTENSITY_MID))
+        dataStore.onKeyChanged(ColorFilterDataStore.KEY_COLOR_FILTER, 0)
+
+        setSecureColorFilter(buildColorFilterValue(COLOR_ROSE, TEST_INTENSITY_MID))
+        dataStore.onKeyChanged(ColorFilterDataStore.KEY_COLOR_FILTER, 0)
+
+        setSecureColorFilter(buildColorFilterValue(COLOR_BLUE, TEST_INTENSITY_LOW))
+        dataStore.onKeyChanged(ColorFilterDataStore.KEY_COLOR_FILTER, 0)
+    }
+
+    @Test
+    fun setValue_modeToNull_disablesMode() {
+        setSecureColorFilter(COLOR_BLUE)
+        dataStore.setValue(KEY_MODE_BLUE, Boolean::class.javaObjectType, null)
+        val currentColor =
+            Settings.Secure.getInt(
+                appContext.contentResolver,
+                ColorFilterDataStore.KEY_COLOR_FILTER,
+                -1,
+            )
+        assertThat(currentColor and ColorFilterDataStore.MASK_RGB_COLOR).isEqualTo(0)
+    }
+
     private fun setSecureColorFilter(value: Int) {
         Settings.Secure.putInt(
             appContext.contentResolver,
