@@ -72,6 +72,8 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Ertaga avtomatik yoqilsin"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Agar Bluetoothni oʻchirsangiz, u ertasi kuni yana yonadi"</string>
+    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
+    <skip />
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Oʻng quloqni ulash"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Chap quloqni ulash"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Boshqa quloqni ulash"</string>
@@ -158,6 +160,8 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Xabarga kirish so‘rovi"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Boshqa qurilmalarda chiqadigan nomi: <xliff:g id="DEVICE_NAME">^1</xliff:g>"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Boshqa qurilmalarga ulanish uchun Bluetooth aloqasini yoqing"</string>
+    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
+    <skip />
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Qurilmalaringiz"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Yangi qurilmani juftlash"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth A2DP apparat yukini kamaytirish funksiyasini faolsizlantirish"</string>
@@ -667,7 +671,8 @@
     <string name="privacy_header" msgid="5526002421324257007">"Maxfiylik"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Ish profili"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Maxfiy makon"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"Maxfiy ilovalar qulflangan va yashirin saqlansin"</string>
+    <!-- no translation found for private_space_summary (1889597096023175712) -->
+    <skip />
     <string name="private_space_description" msgid="4059594203775816136">"Maxfiy ilovalarni berkitish yoki qulflash mumkin alohida joyda saqlang"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Maxfiy makon yaratishga administrator ruxsat berishi va profil yaratish limiti tugamagan boʻlishi kerak"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Maxfiy makon yaratishni administrator faolsizlantirgan"</string>
@@ -976,16 +981,11 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Tafsilotli NFC jurnali faqat ishlab chiqish maqsadlari uchun moʻljallangan. Qoʻshimcha NFC maʼlumotlari shaxsiy maʼlumotlar bor xato hisobotlariga kiritilgan. Bu sozlamani oʻzgartirish uchun qurilmangizni qayta ishga tushiring."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Qayta yoqish"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Tashqi displeylar"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
+    <string name="connect_display_preference_title" msgid="3252761239843693647">"Displeyni ulash"</string>
+    <string name="connect_wireless_display_page_title" msgid="3723434561185661164">"Simsiz displeyga ulanish"</string>
+    <string name="available_displays_category_title" msgid="6218006960990404737">"Mavjud displeylar"</string>
+    <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Simsiz ekranlar yoʻq"</string>
+    <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Ekran atrofda va bir xil Wi-Fi tarmoqda ekanini tekshiring"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Ichki displey"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universal kursor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Kursorni displeylar orasida harakatlantirish"</string>
@@ -1554,7 +1554,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM kartani himoyalash"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM karta qulfi"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM kartani himoyalash"</string>
-    <string name="sim_protection_page_header" msgid="8091279884517092228">"SIM kartani PIN kod bilan himoyalash mumkin, ammo u bu qurilmadan olib tashlansa, qayta foydalanish imkoni boʻlmaydi"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"SIM kartangiz ushbu qurilmadan chiqarib olinganda uni qulfdan chiqarishda PIN kod talab qilish orqali himoyalashingiz mumkin"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM kartani bu quriolmadan olib tashlash imkonsiz"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"SIM kartani PIN kod bilan himoyalasangiz, qurilma qayta yoqilganda asliga qaytarilganda yoki SIM karta chiqarib olinganda u qulflanadi. Odatda, qurilmangiz qulfini ochganingizda SIM karta ham avtomatik tarzda qulfdan chiqariladi.\n\nShuningdek, PIN-kod kiritish orqali SIM kartani mustaqil qulfdan chiqarish usulini tanlashingiz mumkin. eSIM kartalar uchun ham mustaqil himoyalash imkoniyati mavjud.\n\nSIM karta qulflangan boʻlsa ham, favqulodda chaqiruvlarni amalga oshirish mumkin."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM kartani qulflash"</string>
@@ -1591,9 +1591,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN kod olinmadi"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM kartasi PIN kodi"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nBu PIN kodni hech kim bilan ulashmang."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Telefonni yoqishda PIN kod talab qilinadi"</string>
-    <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN kod Android tomonidan boshqariladi"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Telefonni yoqishda PIN kod talab qilinadi"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM kartadan foydalanish uchun PIN kod kerak emas"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"SIM kartani qulfdan chiqarish uchun qurilma qulfini oching"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM-kartani qulfdan chiqarish uchun PIN-kodni kiriting"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM kartani avtomatik himoyalash uchun ekran qulfi talab etiladi, hozir faqat oddiy usulda himoyalash mumkin"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM kartani himoyalash uchun PIN kodni kiriting"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Davom etish uchun joriy SIM karta PIN kodini kiriting"</string>
@@ -1612,10 +1612,8 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN kod mos kelmadi"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN kod xato. # urinish qoldi.}other{PIN kod xato. # urinish qoldi.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"SIM karta PIN kodini kiriting"</string>
-    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
-    <skip />
+    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# ta urinish qoldi}other{# ta urinish qoldi}}"</string>
+    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Davom etish uchun SIM karta PIN kodini kiriting (# ta urinish qoldi).}other{Davom etish uchun SIM karta PIN kodini kiriting (# ta urinish qoldi).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Yangi SIM karta PIN kodni kiriting"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Yangi SIM karta PIN kodini qayta kiriting"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Joriy SIM karta PIN kodni kiriting"</string>
@@ -2507,6 +2505,12 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Fikr-mulohaza bildiring"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Lupa ishlashidan qanchalik qoniqdingiz?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Ishtirok etish"</string>
+    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
+    <skip />
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Administrator tomonidan boshqariladi"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Yuklab olingan ilovalar"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Tajribaviy"</string>
@@ -3585,10 +3589,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Dok-stantsiyasiga ulanganda administratorga oʻtish"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Foydalanuvchi oʻchirildi"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Profilingiz o‘chirilsinmi?"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"Olib tashlansinmi?"</string>
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"Aniq oʻchirilsinmi?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Profil o‘chirilsinmi?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Ish profili olib tashlansinmi?"</string>
-    <string name="user_confirm_remove_message" msgid="362545924965977597">"Barcha ilovalar va ma’lumotlar o‘chirib tashlanadi."</string>
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Barcha ilovalar va ma’lumotlar butunlay oʻchirib tashlanadi"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Agar davom etsangiz, ushbu profildagi barcha ilova va ma’lumotlar o‘chib ketadi."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Davom etsangiz, bu profildagi barcha ilovalar va maʼlumotlar, jumladan, ish eSIM kartalari oʻchirib tashlanadi."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Barcha ilovalar va ma’lumotlar o‘chirib tashlanadi."</string>
@@ -4689,6 +4693,98 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Bu agentga ilovalarda maʼlumotlarga kirish yoki amallar bajarish ruxsatini berish"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Agent ruxsati"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Bu ilovada maʼlumotlarga kira oladigan yoki amallar bajara oladigan agentlar"</string>
+    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
+    <skip />
+    <!-- no translation found for pcc_query_summary (810903811935593688) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Teginib yoqish"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Qurilmani yoqish uchun ekranning istalgan joyiga ikki marta bosing"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Havolalarni ochish"</string>
@@ -4831,6 +4927,14 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"yordamchi, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Yordamchi audiosini boshqarishga ruxsat berish"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Ushbu ilovaga qurilmadagi yordamchi audiosini boshqarishga ruxsat bering."</string>
+    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
+    <skip />
+    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Barcha fayllarni boshqarishga ruxsat"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Bu ilovaga mazkur qurilmadagi yoki ulangan xotira qurilmalaridagi barcha fayllarni oʻqish, tahrirlash va oʻchirib tashlash uchun ruxsat beriladi. Ruxsat berilgandan keyin ilova fayllardan sizning xabaringizsiz foydalana oladi."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Barcha fayllarga ruxsati bor ilova"</string>
@@ -4941,6 +5045,8 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Qurilmangizni himoyalash uchun Kuchaytirilgan himoya bunday himoyalanmagan tarmoqlarga avtomatik ulanmaslikni tavsiya qiladi."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Orqaga"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Baribir yoqilsin"</string>
+    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
+    <skip />
     <string name="condition_turn_off" msgid="402707350778441939">"Faolsizlantirish"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Yoqish"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Ko‘rsatish"</string>
@@ -5150,12 +5256,9 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"Birlamchi hamyonni oʻzgartirish"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"ishoralar, tezkor tugma"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"toʻlash, toʻlovlar"</string>
-    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
-    <skip />
-    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
-    <skip />
-    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
-    <skip />
+    <string name="double_tap_screen_to_sleep_title" msgid="327114381146057305">"Ekranni ikki marta bosib oʻchirish"</string>
+    <string name="double_tap_screen_to_sleep_summary" msgid="595365600503532716">"Ekranni oʻchirish uchun bosh ekran yoki ekran qulfidagi boʻshliqqa ikki marta bosing."</string>
+    <string name="keywords_double_tap_screen_to_sleep" msgid="2365534789075090227">"uyqu rejimiga oʻtish uchun ikki marta bosish, ekran qulfi, boshqa ekran"</string>
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"Selfi uchun old kamera"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Navigatsiya rejimi"</string>
@@ -6060,7 +6163,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Boshqa"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Soat"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Qurilma turini tanlang"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Kerakli qurilma turini tanlash telefonga avtomatik ulanishni osonlashtiradi"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Bir nechta qurilma ulanganida, qurilma turini tanlash audioni toʻgʻri yoʻnaltirishga yordam beradi"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Tarmoq uchun yuklab olish tezligi limiti"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Tarmoq uchun kiruvchi tezlik limitini internet aloqasini taʼminlovchi barcha tarmoqlar uchun belgilash mumkin."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Tarmoq uchun yuklab olish tezligi limitini sozlash"</string>
@@ -6536,7 +6639,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Xavfsizlik maqsadida qulflangan ilovaga faqat barmoq izi, yuz bilan ochish yoki grafik kalit orqali ruxsat olish mumkin"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Xavfsizlik maqsadida qulflangan ilovaga faqat barmoq izi, yuz bilan ochish yoki parol orqali ruxsat olish mumkin"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Xavfsizlik maqsadida qulflangan ilovaga faqat biometriya yoki ekran qulfi orqali ruxsat olish mumkin"</string>
-    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;Ilova qulfi haqida&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Bildirishnoma kontenti berkitiladi&lt;/li&gt;\n&lt;li&gt;Vidjetlar va buyruqlar olib tashlanadi&lt;/li&gt;\n&lt;li&gt;Qulflangan ilovalarga kirishga ruxsat bergan AI agentlari va xizmatlari uning maʼlumotlariga kirishda davom etadi&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Ilova qulfi haqida&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Bildirishnoma kontenti berkitiladi&lt;/li&gt;\n&lt;li&gt;Vidjetlar va buyruqlar olib tashlanadi&lt;/li&gt;\n&lt;li&gt;Qulflangan ilovalarga kirishga ruxsat bergan AI agentlari va xizmatlari uning maʼlumotlariga kirishda davom etadi&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Ilova qulfi haqida batafsil"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Agar qurilmadan boshqalar ham foydalansa, maxfiy ilovalaringizni alohida qulf yordamida begona koʻzlardan yashirishingiz mumkin"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Maxfiy ilovalarni berkitish tartibi"</string>
@@ -6597,12 +6700,37 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth oʻchiq"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Rasm tanlanmadi"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ilovasi endi <xliff:g id="DEVICE_NAME">%2$s</xliff:g> qurilmasini boshqarmaydi"</string>
-    <string name="associated_device_title" msgid="4751352027024582910">"Aloqador qurilmalar"</string>
+    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <skip />
     <string name="associated_devices_summary" msgid="8089866166973271760">"Qurilmangizga ulangan qurilmalarni boshqaring."</string>
-    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"Interfeysni avtomatlashtirish"</string>
+    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
+    <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Kontekstga mos AI avtomatizatsiyasiga ruxsat berish"</string>
-    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Shaxsiy kontekstni sinxronlash"</string>
+    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
+    <skip />
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Moslashtirilgan xizmatlar uchun kontekst maʼlumotlarini sinxronlash"</string>
+    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Translatsiya identifikatori: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Audio oqim"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio quloqliklarida Auracast tinglash uchun bosing"</string>
