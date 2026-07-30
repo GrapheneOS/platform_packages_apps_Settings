@@ -15984,6 +15984,10 @@
     <string name="supervision_manage_all_apps_filter_by_limits">With limits (<xliff:g id="count" example="3">%1$d</xliff:g>)</string>
     <!-- Title for supervision app filter option to display all apps. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_filter_all_apps">All apps</string>
+    <!-- Title for zero state when there are no blocked apps [CHAR LIMIT=NONE] -->
+    <string name="supervision_manage_all_apps_no_blocked_apps">No blocked apps</string>
+    <!-- Title for zero state when there are no apps with limits [CHAR LIMIT=NONE] -->
+    <string name="supervision_manage_all_apps_no_apps_with_limits">No apps with time limits</string>
     <!-- Summary for app entry to indicate the daily usage duration in minutes [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_usage_summary_minutes">{count, plural,
         =1      {# min}
