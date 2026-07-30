@@ -44,10 +44,11 @@ import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
  * used for the preference on the main "SIM lock protection mode" screen or in the inner screen
  * (when the UI for automatic SIM PIN management is turned on).
  *
- * <p>To differentiate between the two, the controller checks if its preference key equals
- * PREFERENCE_ON_PRIMARY_SCREEN. If the controller is for the preference that is on the primary
- * screen, and the UI for automatic SIM PIN management is turned on, then the controller will mark
- * the preference as unavailable.
+ * <p>To differentiate between the two, the controller checks if its preference key starts with
+ * PREFERENCE_ON_PRIMARY_SCREEN. On the primary screen, it will mark the preference as unavailable
+ * if automatic SIM PIN management is available. Furthermore, if the UI for automatic SIM PIN
+ * management is enabled overall, it will also remain hidden when the PIN cannot be changed (instead
+ * of being shown as disabled).
  */
 public class ChangeSimPinPreferenceController extends BasePreferenceController
         implements Preference.OnPreferenceClickListener {
@@ -185,6 +186,10 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
 
         // Hide entirely on the inner screen if the master toggle is OFF
         if (!isPrimaryScreen && !isMainToggleOn) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+
+        if (isPrimaryScreen && mAutoManagedSimPinHelper.isAutoPinManagementAvailable(mSubId)) {
             return CONDITIONALLY_UNAVAILABLE;
         }
 

@@ -180,7 +180,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withText(R.string.sim_auto_pin_management_toggle))
                             .check(matches(isDisplayed()));
                     assertMainToggle(fragment, /* expectedState= */ true);
-                    onView(withText(R.string.sim_pin_change)).check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_pin_change)).check(doesNotExist());
                     onView(withText(R.string.sim_protection_screen_lock_missing_title))
                             .check(doesNotExist());
                     onView(withText(R.string.sim_protection_mode_manually_managed))

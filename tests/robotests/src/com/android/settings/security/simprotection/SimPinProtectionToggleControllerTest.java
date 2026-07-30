@@ -193,7 +193,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         builder.setEmbedded(true);
 
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(builder.build());
-        when(mAutoManagedSimPinHelper.isAutoPinAllowed(anyInt())).thenReturn(true);
+        when(mAutoManagedSimPinHelper.isAutoPinManagementAvailable(anyInt())).thenReturn(false);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
         assertThat(mControllerForAutoPinManagement.getAvailabilityStatus())
                 .isEqualTo(CONDITIONALLY_UNAVAILABLE);
@@ -204,7 +204,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     public void getAvailabilityStatus_pSim_autoManagedPinEnabled() {
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt()))
                 .thenReturn(mSubscriptionInfo);
-        when(mAutoManagedSimPinHelper.isAutoPinAllowed(anyInt())).thenReturn(true);
+        when(mAutoManagedSimPinHelper.isAutoPinManagementAvailable(anyInt())).thenReturn(true);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
         assertThat(mControllerForAutoPinManagement.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
@@ -546,7 +546,8 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         when(mSubscriptionManager.getActiveSubscriptionInfo(eq(SUBSCRIPTION_ID)))
                 .thenReturn(builder.build());
         when(mKeyguardManager.isDeviceSecure()).thenReturn(true);
-        when(mAutoManagedSimPinHelper.isAutoPinAllowed(eq(SUBSCRIPTION_ID))).thenReturn(true);
+        when(mAutoManagedSimPinHelper.isAutoPinManagementAvailable(eq(SUBSCRIPTION_ID)))
+                .thenReturn(true);
 
         mController.setChecked(true);
         shadowOf(Looper.getMainLooper()).idle();

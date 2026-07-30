@@ -17,6 +17,7 @@ package com.android.settings.network.telephony;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.Mockito.any;
 import static org.mockito.Mockito.doAnswer;
@@ -28,10 +29,15 @@ import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.content.res.Resources;
+import android.os.Bundle;
 import android.os.Looper;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
+import android.provider.Settings;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
+import android.telephony.TelephonyManager;
 
 import androidx.fragment.app.Fragment;
 import androidx.preference.PreferenceCategory;
@@ -40,7 +46,9 @@ import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
+import com.android.internal.telephony.flags.Flags;
 import com.android.settings.R;
+import com.android.settings.network.telephony.cellularsecurity.SecurityInformationFragment;
 import com.android.settingslib.RestrictedSwitchPreference;
 
 import org.junit.Before;
@@ -54,7 +62,6 @@ import org.mockito.stubbing.Answer;
 
 import java.util.ArrayList;
 import java.util.List;
-
 @RunWith(AndroidJUnit4.class)
 public final class Enable2gToggleListControllerTest {
     private static final int SUB_ID = 2;
@@ -70,6 +77,7 @@ public final class Enable2gToggleListControllerTest {
     private PreferenceScreen mPreferenceScreen;
     private Enable2gToggleListController mController;
     private Context mContext;
+    private TelephonyManager mTelephonyManager;
 
     @Before
     public void setUp() {
@@ -80,21 +88,21 @@ public final class Enable2gToggleListControllerTest {
         MockitoAnnotations.initMocks(this);
 
         mContext = spy(ApplicationProvider.getApplicationContext());
-
+        mTelephonyManager = spy(mContext.getSystemService(TelephonyManager.class));
         Resources resources = spy(mContext.getResources());
         when(mContext.getResources()).thenReturn(resources);
         when(resources.getString(R.string.enable_2g_title)).thenReturn(ENABLE_2G);
         when(mContext.getString(R.string.enable_2g_title)).thenReturn(ENABLE_2G);
 
         when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(mSubscriptionManager);
-
+        when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
         mController = new Enable2gToggleListController(mContext, PREFERENCE_KEY);
         mController.init(mFragment);
         mPreferenceCategory = spy(new PreferenceCategory(mContext));
         mPreferenceCategory.setKey(PREFERENCE_KEY);
         RestrictedSwitchPreference preferenceCategory =
                 spy(new com.android.settingslib.RestrictedSwitchPreference(mContext));
-        preferenceCategory.setKey(ENABLE_2G + SUB_ID);
+        preferenceCategory.setKey(Enable2gToggleListController.RESTRICTED_SWITCH_KEY + SUB_ID);
         mPreferenceScreen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
         mPreferenceScreen.addPreference(mPreferenceCategory);
         mPreferenceScreen.addPreference(preferenceCategory);
@@ -120,6 +128,7 @@ public final class Enable2gToggleListControllerTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
     public void displayPreference_withOneActiveSim() {
         String simName = "SIM1";
         List<SubscriptionInfo> subInfos = new ArrayList();
@@ -135,12 +144,65 @@ public final class Enable2gToggleListControllerTest {
         }).when(mPreferenceCategory).addPreference(any(RestrictedSwitchPreference.class));
 
         mController.displayPreference(mPreferenceScreen);
-        assertThat(capturedObject[0].getKey()).isEqualTo(ENABLE_2G + SUB_ID);
+
+        assertThat(capturedObject[0].getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + SUB_ID);
         assertTrue(capturedObject[0].getTitle().toString().contentEquals(ENABLE_2G));
-        verify(mPreferenceCategory).addPreference(any());
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void displayPreference_withOneActiveSim_cellularSecurityAlgorithmNotSupported() {
+        String simName = "SIM1";
+        List<SubscriptionInfo> subInfos = new ArrayList();
+        subInfos.add(getSubscriptionInfo(SUB_ID, simName));
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subInfos);
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenThrow(
+                new UnsupportedOperationException("Test Exception"));
+        RestrictedSwitchPreference[] capturedObject = new RestrictedSwitchPreference[1];
+        doAnswer(new Answer<Void>() {
+            @Override
+            public Void answer(InvocationOnMock invocation) throws Throwable {
+                capturedObject[0] = (RestrictedSwitchPreference) invocation.getArguments()[0];
+                return null;
+            }
+        }).when(mPreferenceCategory).addPreference(any(RestrictedSwitchPreference.class));
+
+        mController.displayPreference(mPreferenceScreen);
+
+        assertThat(capturedObject[0].getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + SUB_ID);
+        assertTrue(capturedObject[0].getTitle().toString().contentEquals(ENABLE_2G));
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void displayPreference_withOneActiveSim_cellularSecurityAlgorithmSupported() {
+        String simName = "SIM1";
+        List<SubscriptionInfo> subInfos = new ArrayList();
+        subInfos.add(getSubscriptionInfo(SUB_ID, simName));
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subInfos);
+        when(mSubscriptionManager.getAllSubscriptionInfoList()).thenReturn(subInfos);
+
+        mController.displayPreference(mPreferenceScreen);
+
+        PreferenceCategory preferenceCategory =
+                (PreferenceCategory) mPreferenceScreen.getPreference(2);
+        assertEquals(simName, preferenceCategory.getPreference(0).getTitle().toString());
+        assertTrue(preferenceCategory.getPreference(0).getSummary().toString().contains(simName));
+        assertEquals(SecurityInformationFragment.class.getName(),
+                preferenceCategory.getPreference(0).getFragment());
+        Bundle extras = preferenceCategory.getPreference(0).getExtras();
+        assertEquals(SUB_ID, extras.getInt(Settings.EXTRA_SUB_ID));
+        assertEquals(simName, extras.getString(SecurityInformationFragment.CARRIER_DISPLAY_NAME));
+        assertThat(preferenceCategory.getPreference(1).getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + SUB_ID);
+        assertTrue(
+                preferenceCategory.getPreference(1).getTitle().toString().contentEquals(ENABLE_2G));
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
     public void displayPreference_withTwoActiveSim() {
         String simOneName = "SIM1";
         String simSecondName = "SIM2";
@@ -160,9 +222,77 @@ public final class Enable2gToggleListControllerTest {
 
         mController.displayPreference(mPreferenceScreen);
 
-        assertThat(capturedObject.get(0).getKey()).isEqualTo(ENABLE_2G + SUB_ID);
+        assertThat(capturedObject.get(0).getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + SUB_ID);
         assertTrue(capturedObject.get(0).getTitle().toString().contentEquals(ENABLE_2G));
-        assertThat(capturedObject.get(1).getKey()).isEqualTo(ENABLE_2G + simSecondSubId);
+        assertThat(capturedObject.get(1).getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + simSecondSubId);
+        assertTrue(capturedObject.get(1).getTitle().toString().contentEquals(ENABLE_2G));
+        verify(mPreferenceCategory, times(2)).addPreference(any());
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void displayPreference_withTwoActiveSim_cellularSecurityAlgorithmSupported() {
+        String simOneName = "SIM1";
+        String simSecondName = "SIM2";
+        int simSecondSubId = 1;
+        List<SubscriptionInfo> subInfos = new ArrayList();
+        subInfos.add(getSubscriptionInfo(SUB_ID, simOneName));
+        subInfos.add(getSubscriptionInfo(simSecondSubId, simSecondName));
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subInfos);
+        when(mSubscriptionManager.getAllSubscriptionInfoList()).thenReturn(subInfos);
+
+        mController.displayPreference(mPreferenceScreen);
+
+        PreferenceCategory preferenceCategory =
+                (PreferenceCategory) mPreferenceScreen.getPreference(2);
+        assertEquals(simOneName, preferenceCategory.getPreference(0).getTitle().toString());
+        assertTrue(
+                preferenceCategory.getPreference(0).getSummary().toString().contains(simOneName));
+        assertThat(preferenceCategory.getPreference(1).getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + SUB_ID);
+        assertTrue(
+                preferenceCategory.getPreference(1).getTitle().toString().contentEquals(ENABLE_2G));
+
+        preferenceCategory = (PreferenceCategory) mPreferenceScreen.getPreference(3);
+        assertEquals(simSecondName, preferenceCategory.getPreference(0).getTitle().toString());
+        assertTrue(preferenceCategory.getPreference(0).getSummary().toString()
+                                     .contains(simSecondName));
+        assertThat(preferenceCategory.getPreference(1).getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + simSecondSubId);
+        assertTrue(
+                preferenceCategory.getPreference(1).getTitle().toString().contentEquals(ENABLE_2G));
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void displayPreference_withTwoActiveSim_cellularSecurityAlgorithmNotSupported() {
+        String simOneName = "SIM1";
+        String simSecondName = "SIM2";
+        int simSecondSubId = 2;
+        List<SubscriptionInfo> subInfos = new ArrayList();
+        subInfos.add(getSubscriptionInfo(SUB_ID, simOneName));
+        subInfos.add(getSubscriptionInfo(simSecondSubId, simSecondName));
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subInfos);
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenThrow(
+                new UnsupportedOperationException("Test Exception"));
+        List<RestrictedSwitchPreference> capturedObject = new ArrayList<>();
+        doAnswer(new Answer<Void>() {
+            @Override
+            public Void answer(InvocationOnMock invocation) throws Throwable {
+                capturedObject.add((RestrictedSwitchPreference) invocation.getArguments()[0]);
+                return null;
+            }
+        }).when(mPreferenceCategory).addPreference(any(RestrictedSwitchPreference.class));
+
+        mController.displayPreference(mPreferenceScreen);
+
+        assertThat(capturedObject.get(0).getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + SUB_ID);
+        assertTrue(capturedObject.get(0).getTitle().toString().contentEquals(ENABLE_2G));
+        assertThat(capturedObject.get(1).getKey()).isEqualTo(
+                Enable2gToggleListController.RESTRICTED_SWITCH_KEY + simSecondSubId);
         assertTrue(capturedObject.get(1).getTitle().toString().contentEquals(ENABLE_2G));
         verify(mPreferenceCategory, times(2)).addPreference(any());
     }

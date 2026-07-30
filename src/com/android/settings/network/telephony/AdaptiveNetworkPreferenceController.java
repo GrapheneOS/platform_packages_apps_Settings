@@ -26,12 +26,13 @@ import android.safetycenter.SafetySourceIssue.Action;
 import android.telephony.TelephonyManager;
 import android.util.Log;
 
-import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
+import com.android.settings.core.BasePreferenceController;
 import com.android.settingslib.widget.BannerMessagePreference;
 import com.android.settingslib.widget.BannerMessagePreference.AttentionLevel;
 
@@ -39,50 +40,60 @@ import com.android.settingslib.widget.BannerMessagePreference.AttentionLevel;
  * This controller for Cellular Security settings Screen, adds Cellular Security alerts for
  * Device ID Disclosure and Network encryption/unencryption to the screen.
  */
-public class AdaptiveNetworkPreferenceController {
+public class AdaptiveNetworkPreferenceController extends BasePreferenceController{
     private static final String TAG = "AdaptiveNetworkPreferenceController";
     private static final String CELLULAR_SECURITY_SAFETY_SOURCE_ID =
             "AndroidCellularNetworkSecurity";
     private static final String ACTION_LEARN_MORE_ID = "learn_more";
     private final Context mContext;
     private @Nullable TelephonyManager mTelephonyManager;
+    private SafetyCenterManager mSafetyCenterManager;
 
     /**
      * Class constructor of "Cellular Security banner" preference.
      *
      * @param context of settings
      */
-    public AdaptiveNetworkPreferenceController(@NonNull Context context) {
+    /*public AdaptiveNetworkPreferenceController(@NonNull Context context) {
+        mContext = context;
+    }*/
+
+    public AdaptiveNetworkPreferenceController(Context context, String preferenceKey) {
+        super(context, preferenceKey);
         mContext = context;
         mTelephonyManager = context.getSystemService(TelephonyManager.class);
+        mSafetyCenterManager = mContext.getSystemService(SafetyCenterManager.class);
     }
 
-    /**
-     * Adds the controlled preference to the provided preference screen.
-     */
-    public void addToScreen(@NonNull PreferenceScreen screen) {
-        if (!areNotificationsEnabled()) {
-            // Notification are not enabled for cellular security.
-            return;
+    @Override
+    public int getAvailabilityStatus() {
+        if (!areNotificationsEnabled() || !isSafetyCenterSupported()) {
+            return UNSUPPORTED_ON_DEVICE;
         }
-        if (!isSafetyCenterSupported()) {
-            // SafetyCenter is not supported on the device.
-            return;
+        SafetySourceData data =
+                mSafetyCenterManager.getSafetySourceData(CELLULAR_SECURITY_SAFETY_SOURCE_ID);
+        if (data != null && !data.getIssues().isEmpty()) {
+            return AVAILABLE;
         }
-        SafetyCenterManager safetyCenterManager = mContext.getSystemService(
-                SafetyCenterManager.class);
-        SafetySourceData data = safetyCenterManager.getSafetySourceData(
-                CELLULAR_SECURITY_SAFETY_SOURCE_ID);
+        return CONDITIONALLY_UNAVAILABLE;
+    }
+
+    @Override
+    public void displayPreference(PreferenceScreen screen) {
+        PreferenceCategory preferenceCategory = screen.findPreference(getPreferenceKey());
+        SafetySourceData data =
+                mSafetyCenterManager.getSafetySourceData(CELLULAR_SECURITY_SAFETY_SOURCE_ID);
         if (data != null && !data.getIssues().isEmpty()) {
             for (SafetySourceIssue safetySourceIssue : data.getIssues()) {
-                screen.addPreference(getBannerpreference(safetySourceIssue));
+                preferenceCategory.addPreference(getBannerpreference(safetySourceIssue));
             }
+        } else {
+            preferenceCategory.setVisible(false);
         }
     }
 
     private BannerMessagePreference getBannerpreference(SafetySourceIssue safetySourceIssue) {
         BannerMessagePreference preference = new BannerMessagePreference(mContext);
-        preference.setOrder(1);
         preference.setTitle(safetySourceIssue.getTitle());
         preference.setSummary(safetySourceIssue.getSummary());
         preference.setAttentionLevel(getBannerAttentionLevel(safetySourceIssue.getSeverityLevel()));

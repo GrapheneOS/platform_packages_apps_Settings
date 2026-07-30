@@ -183,10 +183,10 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
             return;
         }
 
-        if (mShowSummaryAsSimName) {
+        if (mShowSummaryAsSimName && !MobileNetworkUtils.isCellularSecurityAlgorithmSupported(
+                mContext, mTelephonyManager)) {
             preference.setSummary(getSimCardName());
         }
-
         // The device admin decision overrides any carrier preferences
         if (isDisabledByAdmin()) {
             return;

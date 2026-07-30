@@ -29,12 +29,14 @@ import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.spy;
+import static org.robolectric.Shadows.shadowOf;
 
 import android.app.usage.IUsageStatsManager;
 import android.app.usage.UsageEvents;
 import android.content.ContentValues;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.PackageInfo;
 import android.database.Cursor;
 import android.database.MatrixCursor;
 import android.os.BatteryManager;
@@ -677,6 +679,10 @@ public final class DataProcessManagerTest {
 
     private List<BatteryLevelData.PeriodBatteryLevelData> prepareUsageDataForSeveralDays(
             final String packageName) throws RemoteException {
+        final PackageInfo packageInfo = new PackageInfo();
+        packageInfo.packageName = packageName;
+        shadowOf(mContext.getPackageManager()).installPackage(packageInfo);
+
         final List<BatteryLevelData.PeriodBatteryLevelData> hourlyBatteryLevelsPerDay =
                 new ArrayList<>();
         // Adds the day 1 data.

@@ -18,6 +18,8 @@ package com.android.settings.network.telephony;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
+import android.telephony.SubscriptionInfo;
+import android.telephony.SubscriptionManager;
 import android.view.View;
 
 import androidx.annotation.NonNull;
@@ -27,7 +29,9 @@ import androidx.lifecycle.LifecycleOwner;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.core.AbstractPreferenceController;
+import com.android.settingslib.search.SearchIndexable;
 
 import kotlin.Unit;
 
@@ -38,12 +42,12 @@ import java.util.List;
  * Cellular Security features (insecure network notifications, network security controls, etc)
  */
 // LINT.IfChange
+@SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class CellularSecuritySettingsFragment extends DashboardFragment {
 
     private static final String TAG = "CellularSecuritySettingsFragment";
 
     public static final String KEY_CELLULAR_SECURITY_PREFERENCE = "cellular_security";
-    private AdaptiveNetworkPreferenceController mAdaptiveNetworkPreferenceController;
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
@@ -59,14 +63,7 @@ public class CellularSecuritySettingsFragment extends DashboardFragment {
     @Override
     public void onAttach(@NonNull Context context) {
         super.onAttach(context);
-        mAdaptiveNetworkPreferenceController = new AdaptiveNetworkPreferenceController(context);
         use(Enable2gToggleListController.class).init(this);
-    }
-
-    @Override
-    public void onCreatePreferences(@NonNull Bundle savedInstanceState, @NonNull String rootKey) {
-        super.onCreatePreferences(savedInstanceState, rootKey);
-        mAdaptiveNetworkPreferenceController.addToScreen(getPreferenceScreen());
     }
 
     @Override
@@ -103,5 +100,23 @@ public class CellularSecuritySettingsFragment extends DashboardFragment {
         getPreferenceControllers().forEach(controllers -> result.addAll(controllers));
         return result;
     }
+
+    /**
+     * For Search.
+     */
+    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
+            new BaseSearchIndexProvider(R.xml.cellular_security) {
+                @Override
+                protected boolean isPageSearchEnabled(@NonNull Context context) {
+                    SubscriptionManager subscriptionManager =
+                            context.getSystemService(SubscriptionManager.class);
+                    if (subscriptionManager == null) {
+                        return false;
+                    }
+                    final List<SubscriptionInfo> subInfos =
+                            subscriptionManager.getActiveSubscriptionInfoList();
+                    return subInfos != null && !subInfos.isEmpty();
+                }
+            };
 }
 // LINT.ThenChange(CellularSecurityScreenApi.kt)

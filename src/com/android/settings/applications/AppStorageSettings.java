@@ -188,7 +188,7 @@ public class AppStorageSettings extends AppInfoWithHeader
         // Cache section
         mButtonsPref
                 .setButton2Text(R.string.clear_cache_btn_text)
-                .setButton2Icon(R.drawable.ic_settings_delete);
+                .setButton2Icon(R.drawable.ic_delete_history);
 
         // URI permissions section
         mUri = (PreferenceCategory) findPreference(KEY_URI_CATEGORY);

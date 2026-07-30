@@ -16,19 +16,27 @@
 
 package com.android.settings.notification
 
+import android.Manifest.permission.WRITE_SECURE_SETTINGS
+import android.app.Application
 import android.content.Context
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings.Secure
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
+import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q4
+import com.android.settings.notification.LockScreenNotificationsApiScreen.Companion.KEY_LOCK_SCREEN_NOTIFICATIONS
+import com.android.settings.notification.LockScreenNotificationsGlobalPreferenceController.OFF
+import com.android.settings.notification.LockScreenNotificationsGlobalPreferenceController.ON
 import com.android.settings.testutils2.ApiTester
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.Shadows.shadowOf
 
 @RunWith(AndroidJUnit4::class)
 class LockScreenNotificationsApiScreenTest {
@@ -53,5 +61,28 @@ class LockScreenNotificationsApiScreenTest {
     @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q4)
+    fun get_lockScreenNotifications_returnsValueFromSettings() {
+        Secure.putInt(context.contentResolver, Secure.LOCK_SCREEN_SHOW_NOTIFICATIONS, ON)
+        assertThat(tester.get<Boolean>(KEY_LOCK_SCREEN_NOTIFICATIONS)).isTrue()
+
+        Secure.putInt(context.contentResolver, Secure.LOCK_SCREEN_SHOW_NOTIFICATIONS, OFF)
+        assertThat(tester.get<Boolean>(KEY_LOCK_SCREEN_NOTIFICATIONS)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q4)
+    fun set_lockScreenNotifications_updatesSettings() {
+        shadowOf(context as Application).grantPermissions(WRITE_SECURE_SETTINGS)
+        tester.set(KEY_LOCK_SCREEN_NOTIFICATIONS, true)
+        assertThat(Secure.getInt(context.contentResolver, Secure.LOCK_SCREEN_SHOW_NOTIFICATIONS))
+            .isEqualTo(ON)
+
+        tester.set(KEY_LOCK_SCREEN_NOTIFICATIONS, false)
+        assertThat(Secure.getInt(context.contentResolver, Secure.LOCK_SCREEN_SHOW_NOTIFICATIONS))
+            .isEqualTo(OFF)
     }
 }

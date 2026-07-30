@@ -18,6 +18,7 @@ package com.android.settings.network.telephony;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.Mockito.any;
@@ -37,11 +38,13 @@ import android.safetycenter.SafetySourceData;
 import android.safetycenter.SafetySourceIssue;
 import android.telephony.TelephonyManager;
 
+import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
 import com.android.settings.R;
+import com.android.settings.core.BasePreferenceController;
 import com.android.settingslib.widget.BannerMessagePreference;
 
 import org.junit.Assume;
@@ -70,6 +73,9 @@ public class AdaptiveNetworkPreferenceControllerTest {
     private SafetyCenterManager mSafetyCenterManager;
     @Mock
     private PreferenceScreen mPreferenceScreen;
+    @Mock
+    private PreferenceCategory mPreferenceCategory;
+
     private Context mContext;
     private AdaptiveNetworkPreferenceController mController;
 
@@ -83,68 +89,134 @@ public class AdaptiveNetworkPreferenceControllerTest {
         mContext = spy(ApplicationProvider.getApplicationContext());
         when(mContext.getSystemService(SafetyCenterManager.class)).thenReturn(mSafetyCenterManager);
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
-        mController = new AdaptiveNetworkPreferenceController(mContext);
+        mController = new AdaptiveNetworkPreferenceController(mContext, "preferenceKey");
     }
 
     @Test
-    public void addToScreen_telephonyManagerNotInit() {
+    public void getAvailabilityStatus_telephonyManagerNull() {
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(null);
 
-        mController.addToScreen(mPreferenceScreen);
+        int result = mController.getAvailabilityStatus();
 
-        verify(mPreferenceScreen, never()).addPreference(any(BannerMessagePreference.class));
+        assertEquals(BasePreferenceController.UNSUPPORTED_ON_DEVICE, result);
     }
 
     @Test
-    public void addToScreen_safetyCenterManagerNotInit() {
+    public void getAvailabilityStatus_nullCipherNotificationsDisable() {
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
+
+        int result = mController.getAvailabilityStatus();
+
+        assertEquals(BasePreferenceController.UNSUPPORTED_ON_DEVICE, result);
+    }
+
+    @Test
+    public void getAvailabilityStatus_disclosureNotificationsDisable() {
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
+        when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenReturn(
+                false);
+
+        int result = mController.getAvailabilityStatus();
+
+        assertEquals(BasePreferenceController.UNSUPPORTED_ON_DEVICE, result);
+    }
+
+    @Test
+    public void getAvailabilityStatus_disclosureNotificationsThrowException() {
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
+        when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenThrow(
+                new UnsupportedOperationException("Test Exception"));
+
+        int result = mController.getAvailabilityStatus();
+
+        assertEquals(BasePreferenceController.UNSUPPORTED_ON_DEVICE, result);
+    }
+
+    @Test
+    public void getAvailabilityStatus_safetyCenterManagerNull() {
         when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
         when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenReturn(
                 true);
         when(mContext.getSystemService(SafetyCenterManager.class)).thenReturn(null);
 
-        mController.addToScreen(mPreferenceScreen);
+        int result = mController.getAvailabilityStatus();
 
-        verify(mPreferenceScreen, never()).addPreference(any(BannerMessagePreference.class));
+        assertEquals(BasePreferenceController.UNSUPPORTED_ON_DEVICE, result);
     }
 
     @Test
-    public void addToScreen_SafetySourceData_issuesIsEmpty() {
-        when(mSafetyCenterManager.isSafetyCenterEnabled()).thenReturn(true);
-        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
-        when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenReturn(
-                true);
+    public void getAvailabilityStatus_SafetySourceData_issuesIsEmpty() {
         SafetySourceData data = mock(SafetySourceData.class);
         when(data.getIssues()).thenReturn(new ArrayList<SafetySourceIssue>());
         when(mSafetyCenterManager.getSafetySourceData(
                 CELLULAR_SECURITY_SAFETY_SOURCE_ID)).thenReturn(data);
-
-        mController.addToScreen(mPreferenceScreen);
-
-        verify(mPreferenceScreen, never()).addPreference(any(BannerMessagePreference.class));
-    }
-
-    @Test
-    public void addToScreen_bannerMessagePreference() {
-        String learMoreTitle = "Learn More";
-        String IssueTitle = "Title";
-        String IssueSummary = "Summary";
-        when(mSafetyCenterManager.isSafetyCenterEnabled()).thenReturn(true);
         when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
         when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenReturn(
                 true);
+        when(mSafetyCenterManager.isSafetyCenterEnabled()).thenReturn(true);
+
+        int result = mController.getAvailabilityStatus();
+
+        assertEquals(BasePreferenceController.CONDITIONALLY_UNAVAILABLE, result);
+    }
+
+    @Test
+    public void getAvailabilityStatus_available() {
+        String learMoreTitle = "Learn More";
+        String IssueTitle = "Title";
+        String IssueSummary = "Summary";
         SafetySourceData data = mock(SafetySourceData.class);
 
         PendingIntent pendIntent = mock(PendingIntent.class);
         List<SafetySourceIssue> issues = new ArrayList<>();
-        SafetySourceIssue.Builder builder = new SafetySourceIssue.Builder(
-                "1",
-                IssueTitle,
-                IssueSummary,
-                SafetySourceData.SEVERITY_LEVEL_INFORMATION,
-                IDENTIFIER_DISCLOSURE_ISSUE_ID);
-        builder.addAction(new SafetySourceIssue.Action.Builder(
-                ACTION_LEARN_MORE_ID,
-                learMoreTitle,
+        SafetySourceIssue.Builder builder =
+                new SafetySourceIssue.Builder("1", IssueTitle, IssueSummary,
+                        SafetySourceData.SEVERITY_LEVEL_INFORMATION,
+                        IDENTIFIER_DISCLOSURE_ISSUE_ID);
+        builder.addAction(new SafetySourceIssue.Action.Builder(ACTION_LEARN_MORE_ID, learMoreTitle,
+                pendIntent).build());
+        issues.add(builder.build());
+        when(data.getIssues()).thenReturn(issues);
+        when(mSafetyCenterManager.getSafetySourceData(
+                CELLULAR_SECURITY_SAFETY_SOURCE_ID)).thenReturn(data);
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
+        when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenReturn(
+                true);
+        when(mSafetyCenterManager.isSafetyCenterEnabled()).thenReturn(true);
+
+        int result = mController.getAvailabilityStatus();
+
+        assertEquals(BasePreferenceController.AVAILABLE, result);
+    }
+
+    @Test
+    public void displayPreference_SafetySourceData_issuesIsEmpty() {
+        SafetySourceData data = mock(SafetySourceData.class);
+        when(data.getIssues()).thenReturn(new ArrayList<SafetySourceIssue>());
+        when(mSafetyCenterManager.getSafetySourceData(
+                CELLULAR_SECURITY_SAFETY_SOURCE_ID)).thenReturn(data);
+        when(mPreferenceScreen.findPreference(any())).thenReturn(mPreferenceCategory);
+
+        mController.displayPreference(mPreferenceScreen);
+
+        verify(mPreferenceScreen, never()).addPreference(any(BannerMessagePreference.class));
+        verify(mPreferenceCategory).setVisible(false);
+    }
+
+    @Test
+    public void displayPreference_bannerMessagePreference() {
+        String learMoreTitle = "Learn More";
+        String IssueTitle = "Title";
+        String IssueSummary = "Summary";
+        SafetySourceData data = mock(SafetySourceData.class);
+
+        PendingIntent pendIntent = mock(PendingIntent.class);
+        List<SafetySourceIssue> issues = new ArrayList<>();
+        SafetySourceIssue.Builder builder =
+                new SafetySourceIssue.Builder("1", IssueTitle, IssueSummary,
+                        SafetySourceData.SEVERITY_LEVEL_INFORMATION,
+                        IDENTIFIER_DISCLOSURE_ISSUE_ID);
+        builder.addAction(new SafetySourceIssue.Action.Builder(ACTION_LEARN_MORE_ID, learMoreTitle,
                 pendIntent).build());
         issues.add(builder.build());
         when(data.getIssues()).thenReturn(issues);
@@ -159,15 +231,14 @@ public class AdaptiveNetworkPreferenceControllerTest {
                 capturedObject[0] = (BannerMessagePreference) invocation.getArguments()[0];
                 return null;
             }
-        }).when(mPreferenceScreen).addPreference(any(BannerMessagePreference.class));
+        }).when(mPreferenceCategory).addPreference(any(BannerMessagePreference.class));
+        when(mPreferenceScreen.findPreference(any())).thenReturn(mPreferenceCategory);
 
-        mController.addToScreen(mPreferenceScreen);
+        mController.displayPreference(mPreferenceScreen);
 
-        assertThat(capturedObject[0].getOrder()).isEqualTo(1);
         assertTrue(capturedObject[0].getTitle().toString().contentEquals(IssueTitle));
         assertTrue(capturedObject[0].getSummary().toString().contentEquals(IssueSummary));
         assertThat(capturedObject[0].getIcon()).isEqualTo(drawable);
-        verify(mPreferenceScreen).addPreference(any(BannerMessagePreference.class));
     }
 
     @Test
@@ -227,8 +298,7 @@ public class AdaptiveNetworkPreferenceControllerTest {
 
     @Test
     public void areNotificationsEnabled_enable() {
-        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(
-                true);
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
         when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenReturn(
                 true);
 

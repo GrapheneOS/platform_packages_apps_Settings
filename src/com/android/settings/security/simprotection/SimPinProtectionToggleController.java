@@ -293,9 +293,7 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             return;
         }
 
-        boolean isAutoPinAllowed = mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
-        boolean useAuto =
-                isDeviceSecure() && !isEmbedded() && Flags.enableAutoSimPinUi() && isAutoPinAllowed;
+        boolean useAuto = mAutoManagedSimPinHelper.isAutoPinManagementAvailable(mSubId);
 
         if (useAuto) {
             Log.i(TAG, "Enrolling into automatic PIN management.");
@@ -334,29 +332,17 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             return CONDITIONALLY_UNAVAILABLE;
         }
 
-        SubscriptionInfo subInfo = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
-        boolean isEmbeddedSim = subInfo != null && subInfo.isEmbedded();
-
-        boolean isAutoPinAllowed = mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
-        boolean isDeviceSecure = isDeviceSecure();
+        boolean isAutoAvailable = mAutoManagedSimPinHelper.isAutoPinManagementAvailable(mSubId);
 
         // Manual PIN management only available: Show this preference as available but not
         // the other one.
-        if (getPreferenceKey().startsWith(MANUAL_PIN_ONLY_KEY)
-                && (!Flags.enableAutoSimPinUi()
-                        || !isAutoPinAllowed
-                        || isEmbeddedSim
-                        || !isDeviceSecure)) {
+        if (getPreferenceKey().startsWith(MANUAL_PIN_ONLY_KEY) && !isAutoAvailable) {
             return AVAILABLE;
         }
 
         // Automatic PIN management as well as manual PIN management: Show this preference as
         // available but not the other one.
-        if (getPreferenceKey().startsWith(AUTO_PIN_KEY)
-                && Flags.enableAutoSimPinUi()
-                && isAutoPinAllowed
-                && !isEmbeddedSim
-                && isDeviceSecure) {
+        if (getPreferenceKey().startsWith(AUTO_PIN_KEY) && isAutoAvailable) {
             return AVAILABLE;
         }
 

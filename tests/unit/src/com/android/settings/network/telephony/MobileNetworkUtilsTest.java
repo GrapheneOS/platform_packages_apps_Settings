@@ -47,6 +47,9 @@ import android.net.Network;
 import android.net.NetworkCapabilities;
 import android.os.PersistableBundle;
 import android.os.UserManager;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.telecom.PhoneAccountHandle;
 import android.telecom.TelecomManager;
 import android.telephony.CarrierConfigManager;
@@ -57,11 +60,13 @@ import android.telephony.TelephonyManager;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
+import com.android.internal.telephony.flags.Flags;
 import com.android.settings.network.CarrierConfigCache;
 import com.android.settings.network.ims.MockWfcQueryImsState;
 
 import org.junit.Before;
 import org.junit.Ignore;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -80,6 +85,8 @@ public class MobileNetworkUtilsTest {
     private static final String PLMN_FROM_SUB_ID_1 = "testPlmnSub1";
     private static final String PLMN_FROM_SUB_ID_2 = "testPlmnSub2";
 
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     @Mock
     private TelephonyManager mTelephonyManager;
     @Mock
@@ -467,6 +474,70 @@ public class MobileNetworkUtilsTest {
 
         assertFalse(MobileNetworkUtils.isWifiCallingEnabled(mContext, SUB_ID_1,
                 mMockQueryWfcState));
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void isCellularSecurityAlgorithmSupported_flagDisabled() {
+        boolean result = MobileNetworkUtils.isCellularSecurityAlgorithmSupported(mContext,
+                mTelephonyManager);
+
+        assertFalse(result);
+        verify(mSubscriptionManager, never()).getActiveSubscriptionInfoList();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void isCellularSecurityAlgorithmSupported_noActiveSim() {
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(new ArrayList<>());
+
+        boolean result = MobileNetworkUtils.isCellularSecurityAlgorithmSupported(mContext,
+                mTelephonyManager);
+
+        assertFalse(result);
+        verify(mSubscriptionManager).getActiveSubscriptionInfoList();
+
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void isCellularSecurityAlgorithmSupported_NullCipherNotificationsUnsupportedException() {
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenThrow(
+                new UnsupportedOperationException("Test Exception"));
+
+        boolean result = MobileNetworkUtils.isCellularSecurityAlgorithmSupported(mContext,
+                mTelephonyManager);
+
+        assertFalse(result);
+        verify(mTelephonyManager).isNullCipherNotificationsEnabled();
+        verify(mTelephonyManager, never()).isCellularIdentifierDisclosureNotificationsEnabled();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void isCellularSecurityAlgorithmSupported_isCellularIdentifierDisclosureException() {
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
+        when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenThrow(
+                new UnsupportedOperationException("Test Exception"));
+
+        boolean result = MobileNetworkUtils.isCellularSecurityAlgorithmSupported(mContext,
+                mTelephonyManager);
+
+        assertFalse(result);
+        verify(mTelephonyManager).isCellularIdentifierDisclosureNotificationsEnabled();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void isCellularSecurityAlgorithmSupported() {
+        when(mTelephonyManager.isNullCipherNotificationsEnabled()).thenReturn(true);
+        when(mTelephonyManager.isCellularIdentifierDisclosureNotificationsEnabled()).thenReturn(
+                true);
+
+        boolean result = MobileNetworkUtils.isCellularSecurityAlgorithmSupported(mContext,
+                mTelephonyManager);
+
+        assertTrue(result);
     }
 
     private void setWifiCallingEnabled(boolean enabled){
