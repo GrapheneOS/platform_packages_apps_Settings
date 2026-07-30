@@ -22,6 +22,8 @@ import static android.view.flags.Flags.sensitiveContentAppProtectionApi;
 
 import android.app.Activity;
 import android.app.settings.SettingsEnums;
+import android.app.supervision.SupervisionManager;
+import android.app.supervision.flags.Flags;
 import android.content.BroadcastReceiver;
 import android.content.ContentResolver;
 import android.content.Context;
@@ -35,6 +37,7 @@ import android.os.Looper;
 import android.os.SystemProperties;
 import android.os.UserManager;
 import android.provider.Settings;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -192,7 +195,8 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
                             Toast.LENGTH_SHORT)
                     .show();
             finish();
-        } else if (!DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(context)) {
+        } else if ((!Flags.enableDevOptionsRestrictionOverride() || icicle == null)
+                && !DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(context)) {
             Toast.makeText(context, R.string.dev_settings_disabled_warning, Toast.LENGTH_SHORT)
                     .show();
             finish();
@@ -249,6 +253,40 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
         unregisterReceivers();
 
         SystemProperties.removeChangeCallback(mSystemPropertiesChanged);
+    }
+
+    @Override
+    public void onDestroy() {
+        super.onDestroy();
+
+        Activity activity = getActivity();
+        if (Flags.enableDevOptionsRestrictionOverride()
+                && activity != null
+                && !activity.isChangingConfigurations()
+                && !DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(activity)) {
+            // TODO(b/538283722): Fix  edge case of settings crashing after toggling off dev options
+            reapplySupervisionRestrictionIfEnabled();
+        }
+    }
+
+    private void reapplySupervisionRestrictionIfEnabled() {
+        Activity activity = getActivity();
+        if (activity == null) {
+            return;
+        }
+        SupervisionManager supervisionManager =
+                activity.getSystemService(SupervisionManager.class);
+        if (supervisionManager != null) {
+            final int userId = activity.getUserId();
+            try {
+                if (supervisionManager.isSupervisionEnabledForUser(userId)) {
+                    supervisionManager.setUserRestrictionForUser(
+                             userId, UserManager.DISALLOW_DEBUGGING_FEATURES, true);
+                }
+            } catch (RuntimeException e) {
+                Log.e(TAG, "Failed to reapply supervision restriction", e);
+            }
+        }
     }
 
     @Override
