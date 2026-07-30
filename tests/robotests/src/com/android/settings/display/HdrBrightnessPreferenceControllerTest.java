@@ -16,6 +16,7 @@
 
 package com.android.settings.display;
 
+import static android.provider.Settings.Secure.HDR_BRIGHTNESS_BOOST_LEVEL;
 import static android.provider.Settings.Secure.HDR_BRIGHTNESS_ENABLED;
 import static android.view.Display.HdrCapabilities.HDR_TYPE_HDR10;
 
@@ -25,6 +26,7 @@ import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
 import android.hardware.display.DisplayManager;
@@ -33,11 +35,13 @@ import android.platform.test.annotations.RequiresFlagsEnabled;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 import android.provider.Settings;
+import org.robolectric.shadows.ShadowSystemProperties;
 import android.testing.TestableContext;
 import android.view.Display;
 import android.view.DisplayAdjustments;
 import android.view.DisplayInfo;
 
+import androidx.preference.Preference;
 import androidx.test.platform.app.InstrumentationRegistry;
 
 import org.junit.Before;
@@ -66,11 +70,14 @@ public class HdrBrightnessPreferenceControllerTest {
     @Rule
     public final CheckFlagsRule mCheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule();
 
+
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         mContext.addMockSystemService(DisplayManager.class, mDisplayManager);
         mPreferenceController = new HdrBrightnessPreferenceController(mContext, "test");
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "false");
     }
 
     @Test
@@ -132,6 +139,62 @@ public class HdrBrightnessPreferenceControllerTest {
         mPreferenceController.setChecked(false);
         assertEquals(0, Settings.Secure.getInt(mContext.getContentResolver(),
                 HDR_BRIGHTNESS_ENABLED, /* def= */ -1));
+    }
+    @Test
+    public void getAvailabilityStatus_sysPropHideSliderTrue_available() {
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "true");
+
+        DisplayAdjustments daj = null;
+        DisplayInfo info = new DisplayInfo();
+        info.hdrCapabilities = new Display.HdrCapabilities(
+                new int[]{HDR_TYPE_HDR10}, 1000, 1000, 0);
+        info.hdrSdrRatio = 5;
+        Display.Mode mode = new Display.Mode(0, 800, 600, 60, new float[0],
+                new int[]{HDR_TYPE_HDR10});
+        info.supportedModes = new Display.Mode[]{mode};
+        Display display = new Display(mDisplayManagerGlobal, 0, info, daj);
+
+        when(mDisplayManager.getDisplays(DisplayManager.DISPLAY_CATEGORY_ALL_INCLUDING_DISABLED))
+                .thenReturn(new Display[]{display});
+
+        assertEquals(AVAILABLE, mPreferenceController.getAvailabilityStatus());
+    }
+
+    @Test
+    public void setChecked_true_sysPropHideSliderTrue_forcesBoostLevelToMax() {
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "true");
+        Settings.Secure.putFloat(mContext.getContentResolver(), HDR_BRIGHTNESS_BOOST_LEVEL, 0.5f);
+
+        mPreferenceController.setChecked(true);
+
+        assertEquals(1.0f, Settings.Secure.getFloat(mContext.getContentResolver(),
+                HDR_BRIGHTNESS_BOOST_LEVEL, -1f), 0.001f);
+    }
+
+    @Test
+    public void setChecked_false_sysPropHideSliderTrue_doesNotForceBoostLevel() {
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "true");
+        Settings.Secure.putFloat(mContext.getContentResolver(), HDR_BRIGHTNESS_BOOST_LEVEL, 0.5f);
+
+        mPreferenceController.setChecked(false);
+
+        assertEquals(0.5f, Settings.Secure.getFloat(mContext.getContentResolver(),
+                HDR_BRIGHTNESS_BOOST_LEVEL, -1f), 0.001f);
+    }
+
+    @Test
+    public void setChecked_true_sysPropHideSliderFalse_doesNotForceBoostLevel() {
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "false");
+        Settings.Secure.putFloat(mContext.getContentResolver(), HDR_BRIGHTNESS_BOOST_LEVEL, 0.5f);
+
+        mPreferenceController.setChecked(true);
+
+        assertEquals(0.5f, Settings.Secure.getFloat(mContext.getContentResolver(),
+                HDR_BRIGHTNESS_BOOST_LEVEL, -1f), 0.001f);
     }
 }
 // LINT.ThenChange(HdrBrightnessApiScreenTest.kt)

@@ -141,4 +141,4 @@ public class HdrBrightnessSettings extends DashboardFragment {
                 }
             };
 }
-// LINT.ThenChange(HdrBrightnessScreenApi.kt)
+// LINT.ThenChange(HdrBrightnessApiScreen.kt)

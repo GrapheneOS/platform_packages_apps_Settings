@@ -22,6 +22,7 @@ import android.content.Context;
 import android.provider.Settings;
 
 import androidx.annotation.NonNull;
+import androidx.preference.Preference;
 
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
@@ -40,6 +41,10 @@ public class HdrBrightnessPreferenceController extends TogglePreferenceControlle
 
     @Override
     public boolean setChecked(boolean isChecked) {
+        if (isChecked && HdrBrightnessUtils.isHdrBrightnessSliderHidden()) {
+            Settings.Secure.putFloat(mContext.getContentResolver(),
+                    Settings.Secure.HDR_BRIGHTNESS_BOOST_LEVEL, 1.0f);
+        }
         return Settings.Secure.putInt(mContext.getContentResolver(), HDR_BRIGHTNESS_ENABLED,
                 isChecked ? 1 : 0);
     }
@@ -54,4 +59,4 @@ public class HdrBrightnessPreferenceController extends TogglePreferenceControlle
         return R.string.menu_key_display;
     }
 }
-// LINT.ThenChange(HdrBrightnessScreenApi.kt)
+// LINT.ThenChange(HdrBrightnessApiScreen.kt)

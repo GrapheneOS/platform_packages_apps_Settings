@@ -47,6 +47,9 @@ public class HdrBrightnessLevelPreferenceController extends SliderPreferenceCont
 
     @Override
     public int getAvailabilityStatus() {
+        if (HdrBrightnessUtils.isHdrBrightnessSliderHidden()) {
+            return UNSUPPORTED_ON_DEVICE;
+        }
         return HdrBrightnessUtils.getAvailabilityStatus(mContext);
     }
 
@@ -119,4 +122,4 @@ public class HdrBrightnessLevelPreferenceController extends SliderPreferenceCont
         return Math.floor(Math.max(0.0f, Math.min(1.0f, percent)) * 100) / 100;
     }
 }
-// LINT.ThenChange(HdrBrightnessScreenApi.kt)
+// LINT.ThenChange(HdrBrightnessApiScreen.kt)
