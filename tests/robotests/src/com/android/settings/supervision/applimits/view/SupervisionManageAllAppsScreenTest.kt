@@ -43,6 +43,7 @@ import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepos
 import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel
 import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel.SortOption
 import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.widget.ZeroStatePreference
 import com.google.common.truth.Truth.assertThat
 import java.time.Duration
 import java.time.Instant
@@ -615,6 +616,70 @@ class SupervisionManageAllAppsScreenTest {
 
         assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
         assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App D")
+    }
+
+    @Test
+    fun onCreate_filterOptionBlocked_noBlockedApps_showsZeroState() {
+        val testApps = listOf(appA, appB)
+        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(testApps) }
+        testFragment.viewModelStore.clear()
+
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        val factory = ManageAllAppsViewModel.Factory(mockRepository)
+        fragmentViewModel =
+            ViewModelProvider(testFragment, factory).get(ManageAllAppsViewModel::class.java)
+
+        fragmentViewModel.setFilterOption(ManageAllAppsViewModel.FilterOption.BLOCKED)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
+        val pref = preferenceGroup.getPreference(0)
+        assertThat(pref).isInstanceOf(ZeroStatePreference::class.java)
+        assertThat(pref.title)
+            .isEqualTo(context.getString(R.string.supervision_manage_all_apps_no_blocked_apps))
+        assertThat(shadowOf(pref.icon).createdFromResId).isEqualTo(R.drawable.ic_block_24px)
+    }
+
+    @Test
+    fun onCreate_filterOptionWithLimits_noAppsWithLimits_showsZeroState() {
+        val testApps = listOf(appA, appB)
+        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(testApps) }
+        testFragment.viewModelStore.clear()
+
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        val factory = ManageAllAppsViewModel.Factory(mockRepository)
+        fragmentViewModel =
+            ViewModelProvider(testFragment, factory).get(ManageAllAppsViewModel::class.java)
+
+        fragmentViewModel.setFilterOption(ManageAllAppsViewModel.FilterOption.WITH_LIMITS)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
+        val pref = preferenceGroup.getPreference(0)
+        assertThat(pref).isInstanceOf(ZeroStatePreference::class.java)
+        assertThat(pref.title)
+            .isEqualTo(context.getString(R.string.supervision_manage_all_apps_no_apps_with_limits))
+        assertThat(shadowOf(pref.icon).createdFromResId).isEqualTo(R.drawable.ic_hourglass_top)
     }
 
     @Test
