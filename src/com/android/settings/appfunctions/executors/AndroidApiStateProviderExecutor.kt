@@ -22,7 +22,6 @@ import android.util.Log
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
 import com.android.settings.appfunctions.stateprovidersources.AppsStateSource
-import com.android.settings.appfunctions.stateprovidersources.BatteryStatusStateSource
 import com.android.settings.appfunctions.stateprovidersources.DeviceStateSource
 import com.android.settings.appfunctions.stateprovidersources.ManagedProfileStateSource
 import com.android.settings.appfunctions.stateprovidersources.MobileDataUsageStateSource
@@ -51,7 +50,6 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
     // List of all active DeviceStateSource
     private val settingStates: List<DeviceStateSource> =
         listOf(
-            BatteryStatusStateSource(),
             ManagedProfileStateSource(),
             MobileDataUsageStateSource(),
             MobileNetworkStateSource(),
@@ -59,7 +57,6 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
             RecentAppsStateSource(),
             ScreenTimeoutStateSource(),
             AppsStateSource(),
-            // Add other sources instances here
         )
 
     override suspend fun execute(
