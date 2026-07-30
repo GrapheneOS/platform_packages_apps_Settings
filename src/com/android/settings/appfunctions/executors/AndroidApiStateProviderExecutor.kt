@@ -24,7 +24,6 @@ import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
 import com.android.settings.appfunctions.stateprovidersources.AppsStateSource
 import com.android.settings.appfunctions.stateprovidersources.BatteryStatusStateSource
 import com.android.settings.appfunctions.stateprovidersources.DeviceStateSource
-import com.android.settings.appfunctions.stateprovidersources.LockScreenStateSource
 import com.android.settings.appfunctions.stateprovidersources.ManagedProfileStateSource
 import com.android.settings.appfunctions.stateprovidersources.MobileDataUsageStateSource
 import com.android.settings.appfunctions.stateprovidersources.MobileNetworkStateSource
@@ -53,7 +52,6 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
     private val settingStates: List<DeviceStateSource> =
         listOf(
             BatteryStatusStateSource(),
-            LockScreenStateSource(),
             ManagedProfileStateSource(),
             MobileDataUsageStateSource(),
             MobileNetworkStateSource(),
