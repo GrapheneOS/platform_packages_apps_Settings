@@ -32,11 +32,13 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.android.settings.R
+import com.android.settingslib.utils.StringUtil
 import java.time.Duration
 import java.util.concurrent.TimeUnit
 
@@ -50,6 +52,7 @@ fun SupervisionTimePicker(
     onDurationChanged: (Duration) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val context = LocalContext.current
     val initialHours = initialDuration.toHours().toInt() % HOURS_IN_DAY
     val initialMinutes = initialDuration.toMinutes().toInt() % MINUTES_IN_HOUR
 
@@ -84,6 +87,12 @@ fun SupervisionTimePicker(
     ) {
         ScrollField(
             state = hourState,
+            contentDescription =
+                StringUtil.getIcuPluralsString(
+                    context,
+                    currentHour,
+                    R.string.supervision_time_picker_hours_content_description,
+                ),
             modifier = Modifier.size(width = 80.dp, height = 160.dp).disallowParentIntercept(),
             colors =
                 ScrollFieldDefaults.colors(
@@ -103,6 +112,12 @@ fun SupervisionTimePicker(
 
         ScrollField(
             state = minuteState,
+            contentDescription =
+                StringUtil.getIcuPluralsString(
+                    context,
+                    currentMinute,
+                    R.string.supervision_time_picker_minutes_content_description,
+                ),
             modifier = Modifier.size(width = 80.dp, height = 160.dp).disallowParentIntercept(),
             colors =
                 ScrollFieldDefaults.colors(
