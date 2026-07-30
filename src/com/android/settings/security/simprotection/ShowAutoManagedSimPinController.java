@@ -16,8 +16,6 @@
 
 package com.android.settings.security.simprotection;
 
-import static com.google.common.base.Preconditions.checkNotNull;
-
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
 import android.os.Bundle;
@@ -57,8 +55,6 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
 
     @Nullable private Fragment mFragment;
 
-    @Nullable private Preference mPreference;
-
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
     @Nullable private String mRequestKey;
@@ -90,8 +86,10 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
 
-        mPreference = checkNotNull(screen.findPreference(getPreferenceKey()));
-        mPreference.setOnPreferenceClickListener(this);
+        Preference preference = screen.findPreference(getPreferenceKey());
+        if (preference != null) {
+            preference.setOnPreferenceClickListener(this);
+        }
     }
 
     @Override
