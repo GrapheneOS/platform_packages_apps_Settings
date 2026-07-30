@@ -23,6 +23,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 import android.content.Context;
+import android.content.res.Configuration;
 import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
@@ -465,6 +466,50 @@ public class DisplaySimPinDialogFragmentTest {
 
                     assertThat(dialog.isShowing()).isTrue();
                 });
+    }
+
+    @Test
+    public void shouldShowIcon_portrait_returnsTrue() {
+        DisplaySimPinDialogFragment fragment = new DisplaySimPinDialogFragment();
+        Configuration config = new Configuration();
+        config.orientation = Configuration.ORIENTATION_PORTRAIT;
+        config.fontScale = 1.5f;
+        config.screenHeightDp = 300;
+
+        assertThat(fragment.shouldShowIcon(config)).isTrue();
+    }
+
+    @Test
+    public void shouldShowIcon_landscape_fontSmall_heightLarge_returnsTrue() {
+        DisplaySimPinDialogFragment fragment = new DisplaySimPinDialogFragment();
+        Configuration config = new Configuration();
+        config.orientation = Configuration.ORIENTATION_LANDSCAPE;
+        config.fontScale = 1.0f;
+        config.screenHeightDp = 700;
+
+        assertThat(fragment.shouldShowIcon(config)).isTrue();
+    }
+
+    @Test
+    public void shouldShowIcon_landscape_fontTooLarge_returnsFalse() {
+        DisplaySimPinDialogFragment fragment = new DisplaySimPinDialogFragment();
+        Configuration config = new Configuration();
+        config.orientation = Configuration.ORIENTATION_LANDSCAPE;
+        config.fontScale = 1.2f;
+        config.screenHeightDp = 700;
+
+        assertThat(fragment.shouldShowIcon(config)).isFalse();
+    }
+
+    @Test
+    public void shouldShowIcon_landscape_screenTooShort_returnsFalse() {
+        DisplaySimPinDialogFragment fragment = new DisplaySimPinDialogFragment();
+        Configuration config = new Configuration();
+        config.orientation = Configuration.ORIENTATION_LANDSCAPE;
+        config.fontScale = 1.0f;
+        config.screenHeightDp = 500;
+
+        assertThat(fragment.shouldShowIcon(config)).isFalse();
     }
 
     private void setupActiveSubscription(
