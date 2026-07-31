@@ -21,12 +21,26 @@ import android.content.Intent
 import android.provider.Settings
 import android.view.accessibility.Flags
 import com.android.settings.R
+import com.android.settings.accessibility.AccessibilityUtil
+import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
+import com.android.settingslib.datastore.HandlerExecutor
+import com.android.settingslib.datastore.KeyedObserver
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
-class ColorFilterPreference : PreferenceMetadata, PreferenceAvailabilityProvider {
+class ColorFilterPreference :
+    PreferenceMetadata,
+    PreferenceLifecycleProvider,
+    PreferenceAvailabilityProvider,
+    PreferenceSummaryProvider {
+
+    private var settingsKeyedObserver: KeyedObserver<String>? = null
 
     override val key: String
         get() = KEY
@@ -50,6 +64,29 @@ class ColorFilterPreference : PreferenceMetadata, PreferenceAvailabilityProvider
 
     override fun intent(context: Context): Intent =
         Intent(Settings.ACTION_ACCESSIBILITY_COLOR_FILTER_SETTINGS).setPackage(context.packageName)
+
+    override fun getSummary(context: Context): CharSequence? =
+        AccessibilityUtil.getSummary(
+            context,
+            ColorFilterDataStore.KEY_ENABLED,
+            R.string.color_filter_state_on,
+            R.string.color_filter_state_off,
+        )
+
+    override fun onCreate(context: PreferenceLifecycleContext) {
+        val observer = KeyedObserver<String> { _, _ -> context.notifyPreferenceChange(bindingKey) }
+        val storage = SettingsSecureStore.get(context)
+        storage.addObserver(ColorFilterDataStore.KEY_ENABLED, observer, HandlerExecutor.main)
+        settingsKeyedObserver = observer
+    }
+
+    override fun onDestroy(context: PreferenceLifecycleContext) {
+        settingsKeyedObserver?.let {
+            val storage = SettingsSecureStore.get(context)
+            storage.removeObserver(ColorFilterDataStore.KEY_ENABLED, it)
+            settingsKeyedObserver = null
+        }
+    }
 
     companion object {
         internal const val KEY = "pref_color_filter_preference"

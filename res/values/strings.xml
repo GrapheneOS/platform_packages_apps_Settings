@@ -15517,6 +15517,14 @@
     <!-- TODO(b/535741984): finalize below strings and mark as translatable. -->
     <!-- Title for the accessibility color filter preference screen and feature, which applies a color matrix of screen. [CHAR_LIMIT=NONE] -->
     <string name="accessibility_display_color_filter_preference_title" translatable="false">Color filter</string>
+    <!-- Title text of the button to enable the accessibility color filter feature [CHAR_LIMIT=NONE] -->
+    <string name="accessibility_color_filter_primary_switch_title" translatable="false">Use color filter</string>
+    <!-- Summary text of the button to enable the accessibility color filter feature [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_main_switch_summary" translatable="false">Adjust how colors display on your device</string>
+    <!-- Summary text indicating that the accessibility color filter feature is currently enabled (turned on). [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_state_on" translatable="false">On</string>
+    <!-- Summary text indicating that the accessibility color filter feature is currently disabled (turned off). [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_state_off" translatable="false">Off</string>
     <!-- Representing daltonizer (color correction) feature is turned on -->
     <string name="daltonizer_state_on">On</string>
     <!-- Representing daltonizer (color correction) feature is turned off -->

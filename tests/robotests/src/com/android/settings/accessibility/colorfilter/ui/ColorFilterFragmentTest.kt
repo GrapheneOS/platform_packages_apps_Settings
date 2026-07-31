@@ -71,8 +71,9 @@ class ColorFilterFragmentTest {
     }
 
     @Test
-    fun getPreferenceScreenResId_returnsZero() {
-        assertThat(TestFragment().testGetPreferenceScreenResId()).isEqualTo(0)
+    fun getPreferenceScreenResId_returnsColorFilterSettingsResId() {
+        assertThat(TestFragment().testGetPreferenceScreenResId())
+            .isEqualTo(R.xml.color_filter_settings)
     }
 
     private class TestFragment : ColorFilterFragment() {

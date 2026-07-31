@@ -154,6 +154,7 @@
     <string name="daltonizer_preview_purpose" translatable="false">daltonizer_preview</string>
     <string name="daltonizer_shortcut_key_purpose" translatable="false">Whether a shortcut is enabled to quickly toggle color correction</string>
     <string name="color_filter_preference_purpose" translatable="false">Allows users to configure color filter settings</string>
+    <string name="color_filter_main_switch_purpose" translatable="false">Whether color filter is enabled or disabled</string>
     <string name="daltonizer_mode_selector_purpose" translatable="false">Allows users to set color correction mode, selecting from Deuteranomaly, Protanomaly, Tritanomaly, or Grayscale</string>
     <string name="daltonizer_mode_selector_customenum_description" translatable="false">Options for color correction mode</string>
     <string name="dark_theme_connection_footer_purpose" translatable="false">dark_theme_connection_footer</string>
