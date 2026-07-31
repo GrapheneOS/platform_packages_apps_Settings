@@ -220,4 +220,52 @@ public class LongPressWifiEntryPreferenceTest {
         verify(mPreference, never()).setDisabledByAdmin(any(EnforcingAdmin.class));
         verify(mPreference).setDisabledByAdmin(any(RestrictedLockUtils.EnforcedAdmin.class));
     }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void refresh_unmanagedAndPolicyEnforced_rechecksRestriction() {
+        when(mWifiEntry.isManaged()).thenReturn(false);
+        when(mWifiEntry.hasWifiSelectionPolicyEnforced()).thenReturn(true);
+        org.mockito.Mockito.clearInvocations(mPreference);
+
+        mPreference.refresh();
+
+        verify(mPreference).checkRestrictionAndSetDisabled();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void refresh_isManaged_doesNotRecheckRestriction() {
+        when(mWifiEntry.isManaged()).thenReturn(true);
+        when(mWifiEntry.hasWifiSelectionPolicyEnforced()).thenReturn(true);
+        org.mockito.Mockito.clearInvocations(mPreference);
+
+        mPreference.refresh();
+
+        verify(mPreference, never()).checkRestrictionAndSetDisabled();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void refresh_noPolicyEnforced_doesNotRecheckRestriction() {
+        when(mWifiEntry.isManaged()).thenReturn(false);
+        when(mWifiEntry.hasWifiSelectionPolicyEnforced()).thenReturn(false);
+        org.mockito.Mockito.clearInvocations(mPreference);
+
+        mPreference.refresh();
+
+        verify(mPreference, never()).checkRestrictionAndSetDisabled();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void refresh_flagDisabled_doesNotRecheckRestriction() {
+        when(mWifiEntry.isManaged()).thenReturn(false);
+        when(mWifiEntry.hasWifiSelectionPolicyEnforced()).thenReturn(true);
+        org.mockito.Mockito.clearInvocations(mPreference);
+
+        mPreference.refresh();
+
+        verify(mPreference, never()).checkRestrictionAndSetDisabled();
+    }
 }

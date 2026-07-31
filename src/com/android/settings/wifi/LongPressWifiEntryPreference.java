@@ -54,6 +54,15 @@ public class LongPressWifiEntryPreference extends WifiEntryPreference {
     public void refresh() {
         super.refresh();
         setEnabled(shouldBeEnabled());
+        // For unmanaged networks, re-evaluate policy restrictions on refresh if a managed network
+        // selection policy is enforced, as managed network availability may have changed.
+        if (Flags.enableWifiCommercialNetworking()) {
+            WifiEntry wifiEntry = getWifiEntry();
+            if (wifiEntry != null && !wifiEntry.isManaged()
+                    && wifiEntry.hasWifiSelectionPolicyEnforced()) {
+                checkRestrictionAndSetDisabled();
+            }
+        }
     }
 
     @VisibleForTesting
