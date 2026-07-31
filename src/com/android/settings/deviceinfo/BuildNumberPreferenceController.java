@@ -16,10 +16,13 @@
 
 package com.android.settings.deviceinfo;
 
+import static android.app.supervision.flags.Flags.enableDevOptionsRestrictionOverride;
+
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.ecm.EnhancedConfirmationManager;
 import android.app.settings.SettingsEnums;
+import android.app.supervision.SupervisionManager;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager.NameNotFoundException;
@@ -46,6 +49,8 @@ import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.password.ConfirmDeviceCredentialActivity;
+import com.android.settings.supervision.ConfirmSupervisionCredentialsActivity;
+import com.android.settings.supervision.SupervisionBypassUtils;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
@@ -62,6 +67,7 @@ public class BuildNumberPreferenceController extends BasePreferenceController im
     static final int TAPS_TO_BE_A_DEVELOPER = 7;
     static final int REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF = 100;
     static final int REQUEST_IDENTITY_CHECK_FOR_DEV_PREF = 101;
+    static final int REQUEST_CONFIRM_SUPERVISION_FOR_DEV_PREF = 102;
 
     private static final String TAG = "BuildNumberPrefCtrl";
 
@@ -98,8 +104,12 @@ public class BuildNumberPreferenceController extends BasePreferenceController im
                 mContext, UserManager.DISALLOW_DEBUGGING_FEATURES, UserHandle.myUserId());
         mDebuggingFeaturesDisallowedBySystem = RestrictedLockUtilsInternal.hasBaseUserRestriction(
                 mContext, UserManager.DISALLOW_DEBUGGING_FEATURES, UserHandle.myUserId());
-        mDevHitCountdown = DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(mContext)
-                ? -1 : TAPS_TO_BE_A_DEVELOPER;
+        if (enableDevOptionsRestrictionOverride() && mProcessingLastDevHit) {
+            mProcessingLastDevHit = false;
+        } else {
+            mDevHitCountdown = DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(mContext)
+                    ? -1 : TAPS_TO_BE_A_DEVELOPER;
+        }
         mDevHitToast = null;
     }
 
@@ -136,29 +146,71 @@ public class BuildNumberPreferenceController extends BasePreferenceController im
         }
 
         if (mUm.hasUserRestriction(UserManager.DISALLOW_DEBUGGING_FEATURES)) {
-            // Route to active device admin to lift the debugging restriction.
-            if (mDebuggingFeaturesDisallowedAdmin != null
-                    && mDebuggingFeaturesDisallowedAdmin.component != null) {
-                final Intent requestDebugFeatures = new Intent()
-                        .setPackage(mDebuggingFeaturesDisallowedAdmin.component.getPackageName())
-                        .setAction("com.android.settings.action.REQUEST_DEBUG_FEATURES");
-                final ResolveInfo resolveInfo = mContext.getPackageManager().resolveActivity(
-                        requestDebugFeatures, 0);
-                if (resolveInfo != null) {
-                    mContext.startActivity(requestDebugFeatures);
+            boolean isSupervisionOnly = enableDevOptionsRestrictionOverride()
+                    && SupervisionBypassUtils.isRestrictionOnlyEnforcedBySupervision(
+                            mContext, UserManager.DISALLOW_DEBUGGING_FEATURES);
+
+            if (isSupervisionOnly) {
+                if (mDevHitCountdown > 1) {
+                    return handleCountdown();
+                }
+
+                if (tryLaunchSupervisionCredentialsIntent()) {
                     return false;
                 }
             }
-            if (mDebuggingFeaturesDisallowedAdmin != null &&
-                    !mDebuggingFeaturesDisallowedBySystem) {
-                RestrictedLockUtils.sendShowAdminSupportDetailsIntent(mContext,
-                        mDebuggingFeaturesDisallowedAdmin);
-            }
-            mMetricsFeatureProvider.action(
-                    mContext, SettingsEnums.ACTION_SETTINGS_BUILD_NUMBER_PREF);
+
+            handleAdminDisallowedRestriction();
             return false;
         }
 
+        return handleCountdown();
+    }
+
+    private boolean tryLaunchSupervisionCredentialsIntent() {
+        SupervisionManager supervisionManager = mContext.getSystemService(SupervisionManager.class);
+        if (supervisionManager == null) {
+            return false;
+        }
+        Intent intent = supervisionManager.createConfirmSupervisionCredentialsIntent();
+        if (intent == null) {
+            return false;
+        }
+        intent.putExtra(ConfirmSupervisionCredentialsActivity.EXTRA_FORCE_CONFIRMATION, true);
+        intent.putExtra(
+                Settings.EXTRA_SUPERVISION_RESTRICTION,
+                UserManager.DISALLOW_DEBUGGING_FEATURES);
+        mProcessingLastDevHit = true;
+        mFragment.startActivityForResult(intent, REQUEST_CONFIRM_SUPERVISION_FOR_DEV_PREF);
+        return true;
+    }
+
+    private void handleAdminDisallowedRestriction() {
+        // Route to active device admin to lift the debugging restriction.
+        if (mDebuggingFeaturesDisallowedAdmin != null
+                && mDebuggingFeaturesDisallowedAdmin.component != null) {
+            final Intent requestDebugFeatures = new Intent()
+                    .setPackage(mDebuggingFeaturesDisallowedAdmin.component
+                            .getPackageName())
+                    .setAction("com.android.settings.action.REQUEST_DEBUG_FEATURES");
+            final ResolveInfo resolveInfo = mContext.getPackageManager()
+                    .resolveActivity(requestDebugFeatures, 0);
+            if (resolveInfo != null) {
+                mContext.startActivity(requestDebugFeatures);
+                return;
+            }
+        }
+        if (mDebuggingFeaturesDisallowedAdmin != null
+                && !mDebuggingFeaturesDisallowedBySystem) {
+            RestrictedLockUtils.sendShowAdminSupportDetailsIntent(mContext,
+                    mDebuggingFeaturesDisallowedAdmin);
+        }
+        mMetricsFeatureProvider.action(
+                mContext, SettingsEnums.ACTION_SETTINGS_BUILD_NUMBER_PREF);
+    }
+
+
+  private boolean handleCountdown() {
         if (mDevHitCountdown > 0) {
             mDevHitCountdown--;
 
@@ -243,44 +295,82 @@ public class BuildNumberPreferenceController extends BasePreferenceController im
      * @return if activity result is handled.
      */
     public boolean onActivityResult(int requestCode, int resultCode, Intent data) {
-        if (requestCode != REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF
-                && requestCode != REQUEST_IDENTITY_CHECK_FOR_DEV_PREF) {
-            return false;
-        }
-        if (requestCode == REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF
-                && resultCode == Activity.RESULT_OK) {
-            final int userId = mContext.getUserId();
-            final Utils.BiometricStatus biometricAuthStatus =
-                    Utils.requestBiometricAuthenticationForMandatoryBiometrics(mContext,
-                            false /* biometricsAuthenticationRequested */,
-                            userId);
-            if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
-                Utils.launchBiometricPromptForMandatoryBiometrics(mFragment,
-                        REQUEST_IDENTITY_CHECK_FOR_DEV_PREF,
-                        userId, false /* hideBackground */);
-            } else {
-                enableDevelopmentSettings();
-            }
-        } else if (requestCode == REQUEST_IDENTITY_CHECK_FOR_DEV_PREF) {
+        if (enableDevOptionsRestrictionOverride()
+                && requestCode == REQUEST_CONFIRM_SUPERVISION_FOR_DEV_PREF) {
+            mProcessingLastDevHit = false;
             if (resultCode == Activity.RESULT_OK) {
-                enableDevelopmentSettings();
-            } else if (resultCode
-                    == ConfirmDeviceCredentialActivity.BIOMETRIC_LOCKOUT_ERROR_RESULT) {
-                IdentityCheckBiometricErrorDialog.showBiometricErrorDialog(mFragment.getActivity(),
-                        Utils.BiometricStatus.LOCKOUT, true /* twoFactorAuthentication */);
+                handleCountdown();
+            } else {
+                // Reset countdown if canceled or crashed
+                mDevHitCountdown = TAPS_TO_BE_A_DEVELOPER;
             }
+            return true;
         }
-        mProcessingLastDevHit = false;
-        return true;
+
+        switch (requestCode) {
+            case REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF:
+                if (resultCode == Activity.RESULT_OK) {
+                    final int userId = mContext.getUserId();
+                    final Utils.BiometricStatus biometricAuthStatus =
+                            Utils.requestBiometricAuthenticationForMandatoryBiometrics(mContext,
+                                    false /* biometricsAuthenticationRequested */,
+                                    userId);
+                    if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
+                        Utils.launchBiometricPromptForMandatoryBiometrics(mFragment,
+                                REQUEST_IDENTITY_CHECK_FOR_DEV_PREF,
+                                userId, false /* hideBackground */);
+                    } else {
+                        enableDevelopmentSettings();
+                    }
+                }
+                mProcessingLastDevHit = false;
+                return true;
+
+            case REQUEST_IDENTITY_CHECK_FOR_DEV_PREF:
+                if (resultCode == Activity.RESULT_OK) {
+                    enableDevelopmentSettings();
+                } else if (resultCode
+                        == ConfirmDeviceCredentialActivity.BIOMETRIC_LOCKOUT_ERROR_RESULT) {
+                    IdentityCheckBiometricErrorDialog.showBiometricErrorDialog(
+                            mFragment.getActivity(),
+                            Utils.BiometricStatus.LOCKOUT,
+                            true /* twoFactorAuthentication */);
+                }
+                mProcessingLastDevHit = false;
+                return true;
+
+            default:
+                // If it's none of the above, we don't handle it
+                return false;
+        }
     }
+
 
     /**
      * Enables development settings. Only call this after confirming password.
      */
     private void enableDevelopmentSettings() {
-        mDevHitCountdown = 0;
+        mDevHitCountdown = enableDevOptionsRestrictionOverride() ? -1 : 0;
         mProcessingLastDevHit = false;
         DevelopmentSettingsEnabler.setDevelopmentSettingsEnabled(mContext, true);
+
+        if (enableDevOptionsRestrictionOverride()
+                && SupervisionBypassUtils.isRestrictionOnlyEnforcedBySupervision(
+                        mContext, UserManager.DISALLOW_DEBUGGING_FEATURES)) {
+            final SupervisionManager supervisionManager =
+                    mContext.getSystemService(SupervisionManager.class);
+            if (supervisionManager != null) {
+                try {
+                    supervisionManager.setUserRestrictionForUser(
+                            mContext.getUserId(),
+                            UserManager.DISALLOW_DEBUGGING_FEATURES,
+                            false /* enabled */);
+                } catch (RuntimeException e) {
+                    Log.e(TAG, "Failed to clear supervision restriction", e);
+                }
+            }
+        }
+
         if (mDevHitToast != null) {
             mDevHitToast.cancel();
         }

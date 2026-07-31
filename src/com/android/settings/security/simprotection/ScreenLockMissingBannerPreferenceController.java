@@ -38,14 +38,12 @@ import com.android.settingslib.widget.BannerMessagePreference;
 public class ScreenLockMissingBannerPreferenceController extends BasePreferenceController {
 
     private final KeyguardManager mKeyguardManager;
-    private final SubscriptionManager mSubscriptionManager;
     private final AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
     public ScreenLockMissingBannerPreferenceController(
             @NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
         mKeyguardManager = context.getSystemService(KeyguardManager.class);
-        mSubscriptionManager = context.getSystemService(SubscriptionManager.class);
         mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(context);
     }
 

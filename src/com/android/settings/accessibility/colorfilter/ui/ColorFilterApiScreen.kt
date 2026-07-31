@@ -18,9 +18,13 @@ package com.android.settings.accessibility.colorfilter.ui
 
 import android.view.accessibility.Flags
 import com.android.settings.R
+import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
+import com.android.settings.api.asSettings
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
 @ProvidePreferenceScreen(ColorFilterApiScreen.KEY)
@@ -34,10 +38,35 @@ class ColorFilterApiScreen :
 
     init {
         flag { Flags.enableColorFilter() }
+
+        preference(
+            key = KEY_COLOR_FILTER_ENABLED,
+            purpose = R.string.color_filter_main_switch_purpose,
+            type = AnyBoolean,
+        ) {
+            // TODO (b/540619736): Update sensitivity after Security approval during IC review.
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                execute {
+                    val context = apiContext.asSettings().context
+                    ColorFilterDataStore(context).getBoolean(ColorFilterDataStore.KEY_ENABLED)
+                        ?: false
+                }
+            }
+            set {
+                permissions(android.Manifest.permission.WRITE_SECURE_SETTINGS)
+                execute { value ->
+                    val context = apiContext.asSettings().context
+                    ColorFilterDataStore(context)
+                        .setBoolean(ColorFilterDataStore.KEY_ENABLED, value)
+                }
+            }
+        }
     }
 
     companion object {
         const val KEY = "api_color_filter_settings"
+        const val KEY_COLOR_FILTER_ENABLED = "color_filter_enabled"
     }
 }
 // LINT.ThenChange(ColorFilterFragment.kt)

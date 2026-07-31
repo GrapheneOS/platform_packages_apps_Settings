@@ -20,6 +20,7 @@ import android.app.Dialog;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.DialogInterface;
+import android.content.res.Configuration;
 import android.os.Bundle;
 import android.os.CancellationSignal;
 import android.telephony.PhoneNumberUtils;
@@ -71,6 +72,9 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
      */
     private static final int ICCID_SUFFIX_LENGTH = 4;
 
+    private static final float A11Y_FONT_SCALE_THRESHOLD = 1.1f;
+    private static final int MIN_HEIGHT_FOR_ICON_DP = 600;
+
     private String mTitle;
     private String mMessage;
     private String mPin;
@@ -118,6 +122,11 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         titleView.setText(mTitle);
         messageView.setText(mMessage);
         okButton.setOnClickListener(v -> dismiss());
+
+        View iconView = view.findViewById(R.id.dialog_icon);
+        if (iconView != null && !shouldShowIcon(getResources().getConfiguration())) {
+            iconView.setVisibility(View.GONE);
+        }
 
         Button saveToCredManButton = view.findViewById(R.id.save_to_credential_manager_button);
         if (!TextUtils.isEmpty(mPin)) {
@@ -272,5 +281,18 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         } else {
             return context.getString(R.string.sim_credential_manager_username_suffix);
         }
+    }
+
+    @VisibleForTesting
+    boolean shouldShowIcon(Configuration configuration) {
+        boolean isLandscape = configuration.orientation == Configuration.ORIENTATION_LANDSCAPE;
+        if (!isLandscape) {
+            return true;
+        }
+
+        boolean isFontTooLarge = configuration.fontScale > A11Y_FONT_SCALE_THRESHOLD;
+        boolean isScreenTooShort = configuration.screenHeightDp < MIN_HEIGHT_FOR_ICON_DP;
+
+        return !(isFontTooLarge || isScreenTooShort);
     }
 }

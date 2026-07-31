@@ -72,6 +72,8 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"ხვალ ავტომატურად ჩართვა"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"თუ Bluetooth-ს გამორთავთ, ის მეორე დღეს ხელახლა ჩაირთვება"</string>
+    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
+    <skip />
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"დააწყვილეთ მარჯვენა დინამიკი"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"მარცხენა დინამიკის დაკავშირება"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"დააწყვილეთ სხვა დინამიკი"</string>
@@ -158,6 +160,8 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"შეტყობინებებზე წვდომის მოთხოვნა"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"სხვა მოწყობილობებისთვის ჩანს, როგორც „<xliff:g id="DEVICE_NAME">^1</xliff:g>“"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"ჩართეთ Bluetooth სხვა მოწყობილობებთან დასაკავშირებლად."</string>
+    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
+    <skip />
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"თქვენი მოწყობილობები"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"ახალი მოწყობილობის დაწყვილება"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth A2DP-ის აპარატული განტვირთვის გათიშვა"</string>
@@ -667,7 +671,8 @@
     <string name="privacy_header" msgid="5526002421324257007">"კონფიდენციალურობა"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"სამსახურის პროფილი"</string>
     <string name="private_space_title" msgid="1752064212078238723">"კერძო სივრცე"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"ჩაკეტეთ და დამალეთ პირადი აპები"</string>
+    <!-- no translation found for private_space_summary (1889597096023175712) -->
+    <skip />
     <string name="private_space_description" msgid="4059594203775816136">"შეინახეთ პირადი აპები ცალკე სივრცეში, რომლის დამალვა ან ჩაკეტვა შეგიძლიათ"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"კერძო სივრცის შექმნა უნდა იყოს ნებადართული ადმინისტრატორის მიერ და პროფილის შექმნის ლიმიტი არ უნდა იყოს ამოწურული"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"კერძო სივრცის შექმნა გათიშულია ადმინისტრატორის მიერ"</string>
@@ -976,16 +981,11 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"დეტალური NFC აღრიცხვა გათვალისწინებულია მხოლოდ დეველოპერული მიზნებისთვის. დამატებითი NFC მონაცემები მოყვანილია სისტემის ხარვეზის ანგარიშებში, რომლებიც შეიძლება მოიცავდეს პირად ინფორმაციას. გადატვირთეთ თქვენი მოწყობილობა ამ პარამეტრის შესაცვლელად."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"გადატვირთვა"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"გარე ეკრანები"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
+    <string name="connect_display_preference_title" msgid="3252761239843693647">"ეკრანის დაკავშირება"</string>
+    <string name="connect_wireless_display_page_title" msgid="3723434561185661164">"უსადენო ეკრანთან დაკავშირება"</string>
+    <string name="available_displays_category_title" msgid="6218006960990404737">"ხელმისაწვდომი ეკრანები"</string>
+    <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"უსადენო ეკრანები არ არის"</string>
+    <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"დარწმუნდით, რომ თქვენი ეკრანი ახლოსაა და იმავე Wi-Fi ქსელშია ჩართული"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"ჩაშენებული ეკრანი"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"უნივერსალური კურსორი"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ამოძრავეთ თქვენი მაუსი ეკრანებს შორის"</string>
@@ -1554,7 +1554,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM-ის დაცვა"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-ის ჩაკეტვა"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM-ის დაცვა"</string>
-    <string name="sim_protection_page_header" msgid="8091279884517092228">"შეგიძლიათ დაიცვათ თქვენი SIM ბარათი PIN-კოდით, რათა მისი გამოყენება შეუძლებელი იყოს ამ მოწყობილობიდან ამოღების შემთხვევაში"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"შეგიძლიათ დაიცვათ თქვენი SIM ბარათი PIN-კოდის მოთხოვნით მის განსაბლოკად, როდესაც ის ამოღებულია ამ მოწყობილობიდან"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"ამ მოწყობილობიდან eSIM-ის ამოშლა შეუძლებელია"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"თუ SIM ბარათს PIN-კოდით დაიცავთ, ის დაიბლოკება მოწყობილობის გადატვირთვის, ქარხნულ პარამეტრებზე დაბრუნების ან SIM-ის ამოღების შემთხვევაში. ნაგულისხმევად, თქვენი მოწყობილობა ავტომატურად განბლოკავს თქვენს SIM ბარათს, როდესაც განბლოკავთ მოწყობილობას.\n\nასევე, შეგიძლიათ აირჩიოთ თქვენი SIM ბარათის ხელით განბლოკვა PIN-კოდის შეყვანით. eSIM-ების დაცვა ხელითაც არის შესაძლებელი.\n\nგადაუდებელი ზარის განხორციელებას მაშინაც შეძლებთ, თუ SIM ბარათი დაბლოკილია."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM-ის ჩაკეტვა"</string>
@@ -1591,9 +1591,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN-კოდის მიღება ვერ მოხერხდა"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM-ის PIN-კოდი:"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN-კოდი: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nარავის გაუზიაროთ ეს PIN-კოდი."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ტელეფონზე წვდომისთვის PIN-კოდის მოთხოვნა"</string>
-    <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-ის PIN-კოდს მართავს Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ტელეფონზე წვდომისთვის PIN-კოდის მოთხოვნა"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM-ის გამოსაყენებლად PIN-კოდი არ არის საჭირო"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"განბლოკეთ მოწყობილობა SIM-ის განსაბლოკად"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"შეიყვანეთ PIN-კოდი SIM-ის განსაბლოკად"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM-ის ავტომატური დაცვისთვის საჭიროა ეკრანის დაბლოკვის ფუნქცია, ახლა ხელმისაწვდომია მხოლოდ მექანიკური ვარიანტი"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"შეიყვანეთ PIN-კოდი SIM-ის დაცვის ჩასართავად"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"გასაგრძელებლად შეიყვანეთ თქვენი მიმდინარე SIM-ის PIN-კოდი"</string>
@@ -1612,10 +1612,8 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-კოდები არ ემთხვევა"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN-კოდი არასწორია. დარჩენილია # მცდელობა.}other{PIN-კოდი არასწორია. დარჩენილია # მცდელობა.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"შეიყვანეთ SIM-ის PIN-კოდი"</string>
-    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
-    <skip />
+    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{დარჩენილია # მცდელობა}other{დარჩენილია # მცდელობა}}"</string>
+    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{გასაგრძელებლად შეიყვანეთ SIM-ბარათის PIN-კოდი (დარჩენილია # მცდელობა).}other{გასაგრძელებლად შეიყვანეთ SIM-ბარათის PIN-კოდი (დარჩენილია # მცდელობა).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"შეიყვანეთ SIM-ის ახალი PIN-კოდი"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"ხელახლა შეიყვანეთ SIM-ის ახალი PIN-კოდი"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"შეიყვანეთ თქვენი მიმდინარე SIM-ის PIN-კოდი"</string>
@@ -2507,6 +2505,12 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"გაგვიზიარეთ გამოხმაურება"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"რამდენად კმაყოფილი ხართ გადიდებით?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"გამოკითხვაში მონაწილეობის მიღება"</string>
+    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
+    <skip />
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"იმართება ადმინისტრატორის მიერ"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ჩამოტვირთული აპები"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ექსპერიმენტული"</string>
@@ -3585,10 +3589,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"ადმინისტრატორ მომხმარებელზე გადართვა ჩამაგრებისას"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"მომხმარებელი წაშლილია"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"წავშალო თქვენი ანგარიში?"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"წაიშალოს ეს მომხმარებელი?"</string>
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"გსურთ მომხმარებლის წაშლა?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"გსურთ ამ პროფილის წაშლა?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"სამუშაო პროფილის წაშლა?"</string>
-    <string name="user_confirm_remove_message" msgid="362545924965977597">"ყველა აპი და მონაცემები წაიშლება."</string>
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"ყველა აპი და მონაცემი სამუდამოდ წაიშლება"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"თუ გააგრძელებთ, წაიშლება ყველა აპი და მონაცემი ამ პროფილში."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"თუ გააგრძელებთ, ამ პროფილის ყველა აპი და მონაცემი, მათ შორის, სამუშაო eSIM-ები, წაიშლება."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"ყველა აპი და მონაცემები წაიშლება."</string>
@@ -4689,6 +4693,98 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"მიეცით ამ აგენტს ინფორმაციაზე წვდომის ან აპებში მოქმედებების შესრულების ნებართვა"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"აგენტის წვდომა"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"აგენტები, რომლებსაც შეუძლიათ ინფორმაციაზე წვდომა ან ამ აპში მოქმედება"</string>
+    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
+    <skip />
+    <!-- no translation found for pcc_query_summary (810903811935593688) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"შეეხეთ გამოსაღვიძებლად"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ორმაგად შეეხეთ ეკრანის ნებისმიერ ადგილას მოწყობილობის გამოსაღვიძებლად"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"ბმულების გახსნა"</string>
@@ -4831,6 +4927,14 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"ასისტენტი, LLM"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"ასისტენტის აუდიოს მართვის დაშვება"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"მიეცით ამ აპს ასისტენტის აუდიოს მართვის უფლება ამ მოწყობილობაზე."</string>
+    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
+    <skip />
+    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"წვდომის დაშვება ყველა ფაილის სამართავად"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"აპს აძლევს უფლებას, წაიკითხოს, შეცვალოს და წაშალოს ყველა ფაილი ამ მოწყობილობაზე და ნებისმიერ დაკავშირებულ მეხსიერებაზე. ამ უფლების მინიჭების შემთხვევაში, აპს შეიძლება ფაილებზე წვდომა ჰქონდეს ისე, რომ ამის შესახებ არ იცოდეთ."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"შეუძლია ჰქონდეს წვდომა ყველა ფაილზე"</string>
@@ -4941,6 +5045,8 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"„დამატებითი დაცვის“ მიხედვით, თქვენი მოწყობილობის უსაფრთხოების შესანარჩუნებლად ასეთ დაუცველ ქსელებთან ავტომატური დაკავშირება არ არის რეკომენდებული."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"უკან"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"მაინც ჩართვა"</string>
+    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
+    <skip />
     <string name="condition_turn_off" msgid="402707350778441939">"გამორთვა"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"ჩართვა"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"ჩვენება"</string>
@@ -5150,12 +5256,9 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"შეცვალეთ ნაგულისხმევი საფულე"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"ჟესტები, მალსახმობი"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"გადახდა, გადახდები"</string>
-    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
-    <skip />
-    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
-    <skip />
-    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
-    <skip />
+    <string name="double_tap_screen_to_sleep_title" msgid="327114381146057305">"ორმაგად შეეხეთ, რათა გამორთოთ ეკრანი"</string>
+    <string name="double_tap_screen_to_sleep_summary" msgid="595365600503532716">"ორმაგად შეეხეთ ცარიელ ადგილს მთავარ ან ჩაკეტილ ეკრანზე მის გამოსართავად."</string>
+    <string name="keywords_double_tap_screen_to_sleep" msgid="2365534789075090227">"ორმაგად შეეხეთ, რათა გადახვიდეთ ძილის რეჟიმში, ჩაკეტოთ ეკრანი, მთავარი ეკრანი"</string>
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"კამერის ამობრუნება სელფისთვის"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"ნავიგაციის რეჟიმი"</string>
@@ -6060,7 +6163,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"სხვა"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"საათი"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"აირჩიეთ მოწყობილობის ტიპი"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"მოწყობილობის სწორი ტიპის არჩევა ამ ტელეფონს ავტომატური დაკავშირების ლოგიკაში ეხმარება"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"მოწყობილობის ტიპის არჩევა ხელს უწყობს აუდიოს გადამისამართებას, როდესაც რამდენიმე მოწყობილობაა დაკავშირებული"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ქსელიდან ჩამოტვირთვისას სიჩქარის შეზღუდვა"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"დააყენეთ შემავალი ქსელის გამტარუნარიანობის შეზღუდვა, რომელიც ეხება ინტერნეტთან კავშირის უზრუნველმყოფ ყველა ქსელს."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"დააყენეთ ქსელიდან ჩამოტვირთვისას სიჩქარის შეზღუდვა"</string>
@@ -6536,7 +6639,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"თქვენი უსაფრთხოებისთვის მხოლოდ თქვენ შეგიძლიათ დაბლოკილ აპზე წვდომა თითის ანაბეჭდით განბლოკვით, სახით განბლოკვით ან თქვენი ნიმუშით"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"თქვენი უსაფრთხოებისთვის მხოლოდ თქვენ შეგიძლიათ დაბლოკილ აპზე წვდომა თითის ანაბეჭდით განბლოკვით, სახით განბლოკვით ან თქვენი პაროლით"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"თქვენი უსაფრთხოებისთვის მხოლოდ თქვენ შეგიძლიათ დაბლოკილ აპზე წვდომა თქვენი ბიომეტრიული მონაცემებით ან ეკრანის დაბლოკვით"</string>
-    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;აპის ჩაკეტვის შესახებ&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;შეტყობინების შინაარსი დამალული იქნება&lt;/li&gt;\n&lt;li&gt;ვიჯეტები და მალსახმობები გაუქმდება&lt;/li&gt;\n&lt;li&gt;ხელოვნური ინტელექტის აგენტები და სერვისები, რომლებსაც დაბლოკილ აპებზე წვდომის ნება დართეთ, კვლავ შეძლებენ მათ მონაცემებზე წვდომას&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;აპის დაბლოკვის შესახებ&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;შეტყობინების კონტენტი დაიმალება&lt;/li&gt;\n&lt;li&gt;ვიჯეტები და მალსახმობები ამოიშლება&lt;/li&gt;\n&lt;li&gt;ხელოვნური ინტელექტის აგენტები და სერვისები, რომლებსაც ნება დართეთ დაბლოკილ აპებზე წვდომაზე, კვლავ შეძლებენ მათ მონაცემებზე წვდომას&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"შეიტყვეთ მეტი აპის ჩაკეტვის შესახებ"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"თუ მოწყობილობას სხვებს უზიარებთ, შესაძლოა დაგჭირდეთ სენსიტიური აპების დამალვა ცალკე ჩაკეტვით"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"სენსიტიური აპების დამალვის წესი"</string>
@@ -6596,13 +6699,38 @@
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"პაროლის ჩვენება"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth გამორთულია"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"სურათის არჩევა ვერ მოხერხდა"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"აპლიკაცია <xliff:g id="APP_NAME">%1$s</xliff:g> აღარ მართავს <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-ს"</string>
-    <string name="associated_device_title" msgid="4751352027024582910">"დაკავშირებული მოწყობილობები"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"აპი <xliff:g id="APP_NAME">%1$s</xliff:g> აღარ მართავს <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-ს"</string>
+    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <skip />
     <string name="associated_devices_summary" msgid="8089866166973271760">"თქვენს მოწყობილობასთან დაკავშირებული მოწყობილობების მართვა."</string>
-    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI ავტომატიზაცია"</string>
+    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
+    <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"კონტექსტის გათვალისწინებით AI ავტომატიზაციის დაშვება"</string>
-    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"პერს. კონტექსტის სინქრონიზაცია"</string>
+    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
+    <skip />
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"კონტექსტის მონაცემების სინქრ. პერს. სერვისებისთვის"</string>
+    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"მაუწყებლობის ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"აუდიონაკადი"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"შეეხეთ LE-აუდიო ყურსაცვამებში Auracast-ის მოსასმენად"</string>

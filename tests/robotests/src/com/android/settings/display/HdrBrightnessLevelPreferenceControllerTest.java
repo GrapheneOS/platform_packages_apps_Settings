@@ -18,11 +18,19 @@ package com.android.settings.display;
 
 import static android.provider.Settings.Secure.HDR_BRIGHTNESS_BOOST_LEVEL;
 
+import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
 import static org.junit.Assert.assertEquals;
 import static org.mockito.Mockito.clearInvocations;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
+
+import android.hardware.display.DisplayManager;
+import android.hardware.display.DisplayManagerGlobal;
+import android.view.Display;
+import android.view.DisplayAdjustments;
+import android.view.DisplayInfo;
 
 import android.content.res.Configuration;
 import android.os.LocaleList;
@@ -34,6 +42,7 @@ import androidx.test.platform.app.InstrumentationRegistry;
 
 import com.android.settingslib.widget.SliderPreference;
 
+import org.robolectric.shadows.ShadowSystemProperties;
 import com.google.testing.junit.testparameterinjector.TestParameters;
 
 import org.junit.After;
@@ -56,13 +65,25 @@ public class HdrBrightnessLevelPreferenceControllerTest {
     @Mock
     private SliderPreference mPreference;
 
+    @Mock
+    private DisplayManager mDisplayManager;
+
+    @Mock
+    private DisplayManagerGlobal mDisplayManagerGlobal;
+
     @Rule
     public final TestableContext mContext = new TestableContext(
             InstrumentationRegistry.getInstrumentation().getContext());
 
+
     @Before
     public void setUp() {
         mOpenMocks = MockitoAnnotations.openMocks(this);
+        mContext.addMockSystemService(DisplayManager.class, mDisplayManager);
+
+        Display display = mock(Display.class);
+        when(mDisplayManager.getDisplays(DisplayManager.DISPLAY_CATEGORY_ALL_INCLUDING_DISABLED))
+                .thenReturn(new Display[]{display});
 
         Configuration configuration = mock(Configuration.class);
         LocaleList locales = mock(LocaleList.class);
@@ -70,6 +91,8 @@ public class HdrBrightnessLevelPreferenceControllerTest {
         when(locales.get(0)).thenReturn(Locale.US);
         mContext.getOrCreateTestableResources().overrideConfiguration(configuration);
         mPreferenceController = new HdrBrightnessLevelPreferenceController(mContext, "test");
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "false");
 
         PreferenceScreen screen = mock(PreferenceScreen.class);
         when(screen.findPreference(mPreferenceController.getPreferenceKey())).thenReturn(
@@ -133,6 +156,54 @@ public class HdrBrightnessLevelPreferenceControllerTest {
 
         mPreferenceController.setSliderPosition(Math.round(value * mPreferenceController.getMax()));
         verify(mPreference).setSliderStateDescription(percentage);
+    }
+
+    @Test
+    public void getAvailabilityStatus_sysPropHideSliderTrue_unsupported() {
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "true");
+
+        assertEquals(UNSUPPORTED_ON_DEVICE, mPreferenceController.getAvailabilityStatus());
+    }
+
+    @Test
+    public void getAvailabilityStatus_sysPropHideSliderFalse_available() {
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "false");
+
+        DisplayAdjustments daj = null;
+        DisplayInfo info = new DisplayInfo();
+        info.hdrCapabilities = new Display.HdrCapabilities(
+                new int[]{Display.HdrCapabilities.HDR_TYPE_HDR10}, 1000, 1000, 0);
+        info.hdrSdrRatio = 5f;
+        Display.Mode mode = new Display.Mode(0, 800, 600, 60, new float[0],
+                new int[]{Display.HdrCapabilities.HDR_TYPE_HDR10});
+        info.supportedModes = new Display.Mode[]{mode};
+        Display display = new Display(mDisplayManagerGlobal, 0, info, daj);
+
+        when(mDisplayManager.getDisplays(DisplayManager.DISPLAY_CATEGORY_ALL_INCLUDING_DISABLED))
+                .thenReturn(new Display[]{display});
+
+        assertEquals(AVAILABLE, mPreferenceController.getAvailabilityStatus());
+    }
+
+    @Test
+    public void getAvailabilityStatus_sysPropHideSliderFalse_unsupportedDevice() {
+        ShadowSystemProperties.override(
+                HdrBrightnessUtils.PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, "false");
+
+        DisplayAdjustments daj = null;
+        DisplayInfo info = new DisplayInfo();
+        info.hdrCapabilities = new Display.HdrCapabilities(new int[0], 0, 0, 0);
+        info.hdrSdrRatio = Float.NaN;
+        Display.Mode mode = new Display.Mode(0, 800, 600, 60, new float[0], new int[0]);
+        info.supportedModes = new Display.Mode[]{mode};
+        Display display = new Display(mDisplayManagerGlobal, 0, info, daj);
+
+        when(mDisplayManager.getDisplays(DisplayManager.DISPLAY_CATEGORY_ALL_INCLUDING_DISABLED))
+                .thenReturn(new Display[]{display});
+
+        assertEquals(UNSUPPORTED_ON_DEVICE, mPreferenceController.getAvailabilityStatus());
     }
 }
 // LINT.ThenChange(HdrBrightnessApiScreenTest.kt)

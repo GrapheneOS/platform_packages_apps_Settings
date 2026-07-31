@@ -224,10 +224,40 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
         mSourceFromQrCodeOriginForLogging = sourceOriginForLogging;
     }
 
-    void setScanningIconSpinning(boolean isScanning) {
+    boolean isUserConnectedToAudioStream() {
+        if (!mAudioStreamsHelper
+                .getConnectedBroadcastIdAndState(mHysteresisModeFixAvailable)
+                .isEmpty()) {
+            return true;
+        }
+        for (AudioStreamPreference preference : mBroadcastIdToPreferenceMap.values()) {
+            AudioStreamState state = preference.getAudioStreamState();
+            if (state == AudioStreamState.SOURCE_ADDED
+                    || (mHysteresisModeFixAvailable && state == AudioStreamState.SOURCE_PRESENT)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private void updateCategoryProgress() {
+        boolean showCategoryProgress =
+                mScanHelper.hasStartedScanning() && !isUserConnectedToAudioStream();
         ThreadUtils.postOnMainThread(
                 () -> {
-                    if (mCategoryPreference != null) mCategoryPreference.setProgress(isScanning);
+                    if (mCategoryPreference != null) {
+                        mCategoryPreference.setProgress(showCategoryProgress);
+                    }
+                });
+    }
+
+    void setScanningIconSpinning(boolean isScanning) {
+        boolean showCategoryProgress = isScanning && !isUserConnectedToAudioStream();
+        ThreadUtils.postOnMainThread(
+                () -> {
+                    if (mCategoryPreference != null) {
+                        mCategoryPreference.setProgress(showCategoryProgress);
+                    }
                 });
     }
 
@@ -597,6 +627,7 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
                 () -> {
                     if (mCategoryPreference != null) {
                         mCategoryPreference.removePreference(preference);
+                        updateCategoryProgress();
                     }
                 });
     }
@@ -749,6 +780,7 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
                     if (mCategoryPreference != null) {
                         mCategoryPreference.removeAudioStreamPreferences();
                         mCategoryPreference.setVisible(false);
+                        mCategoryPreference.setProgress(false);
                     }
                 });
     }
@@ -787,6 +819,7 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
                 () -> {
                     if (mCategoryPreference != null) {
                         mCategoryPreference.addAudioStreamPreference(preference, mComparator);
+                        updateCategoryProgress();
                     }
                 });
     }

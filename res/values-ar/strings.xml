@@ -72,6 +72,8 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"بلوتوث"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"التفعيل تلقائيًا غدًا"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"عند إيقاف البلوتوث، سيُعاد تفعيله تلقائيًا في اليوم التالي"</string>
+    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
+    <skip />
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"إقران السماعة اليمنى"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"إقران السماعة اليسرى"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"إقران السماعة الأخرى"</string>
@@ -158,6 +160,8 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"طلب الدخول إلى الرسائل"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"يظهر باسم \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\" للأجهزة الأخرى"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"يجب تفعيل بلوتوث للاتصال بالأجهزة الأخرى."</string>
+    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
+    <skip />
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"أجهزتك"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"إقران جهاز جديد"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"‏إيقاف نقل بيانات أجهزة بلوتوث A2DP"</string>
@@ -667,7 +671,8 @@
     <string name="privacy_header" msgid="5526002421324257007">"الخصوصية"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"ملف العمل"</string>
     <string name="private_space_title" msgid="1752064212078238723">"المساحة الخاصة"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"إبقاء التطبيقات الخاصة مقفلة ومخفية"</string>
+    <!-- no translation found for private_space_summary (1889597096023175712) -->
+    <skip />
     <string name="private_space_description" msgid="4059594203775816136">"احتفِظ بالتطبيقات الخاصة في مساحة منفصلة يمكنك إخفاؤها أو قفلها"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"يجب أن يسمح المشرف بإنشاء المساحة الخاصّة، وألا يبلغ عدد الملفات الشخصية الحدّ الأقصى"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"أوقَف المشرف إمكانية إنشاء المساحة الخاصّة"</string>
@@ -976,16 +981,11 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"‏تسجيل الدخول عبر اتصال قصير المدى (NFC) مفصَّل مصمَّم لأغراض التطوير فقط. يتم تضمين بيانات إضافية عن الاتصال القصير المدى (NFC) في تقارير الأخطاء وقد تحتوي على معلومات خاصة. عليك إعادة تشغيل جهازك لتغيير هذا الخيار."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"إعادة التشغيل"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"شاشات العرض الخارجية"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
+    <string name="connect_display_preference_title" msgid="3252761239843693647">"الاتصال بالشاشة"</string>
+    <string name="connect_wireless_display_page_title" msgid="3723434561185661164">"الاتصال بشاشة لاسلكية"</string>
+    <string name="available_displays_category_title" msgid="6218006960990404737">"شاشات العرض المتاحة"</string>
+    <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"لم يتم العثور على شاشات لاسلكية"</string>
+    <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"‏يُرجى التأكّد من أنّ الشاشة قريبة منك ومتصلة بشبكة Wi-Fi نفسها"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"الشاشة المضمَّنة"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"مؤشر الماوس العام"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"تحريك الماوس بين الشاشات"</string>
@@ -1554,7 +1554,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"‏حماية شريحة SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"‏قفل شريحة SIM"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"‏حماية شريحة SIM"</string>
-    <string name="sim_protection_page_header" msgid="8091279884517092228">"‏يمكنك حماية شريحة SIM باستخدام رقم تعريف شخصي، وبالتالي لن يتمكّن أحد من استخدامها إذا تمت إزالتها من هذا الجهاز"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"‏يمكنك حماية شريحة SIM من خلال طلب إدخال رقم تعريف شخصي لفتح قفلها عند إزالتها من هذا الجهاز"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"‏لا يمكن إزالة بطاقة eSIM من هذا الجهاز"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"‏عند حماية شريحة SIM باستخدام رقم تعريف شخصي، سيتم قفلها عند إعادة تشغيل الجهاز أو إعادة ضبطه على الإعدادات الأصلية أو إزالة الشريحة. وبشكل تلقائي، سيفتح جهازك قفل شريحة SIM عند فتح قفله.\n\nيمكنك أيضًا اختيار فتح قفل شريحة SIM يدويًا من خلال إدخال رقم تعريف شخصي. تتوفّر أيضًا إمكانية الحماية اليدوية لشرائح eSIM.\n\nوتتوفّر ميزة \"الاتصال بخدمات الطوارئ\" حتى إذا كانت شريحة SIM مقفلة."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"‏قفل شريحة SIM"</string>
@@ -1591,9 +1591,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"تعذّر الوصول إلى رقم التعريف الشخصي"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"‏رقم التعريف الشخصي لشريحة SIM من \"<xliff:g id="CARRIER_NAME">%1$s</xliff:g>\""</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"رقم التعريف الشخصي: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nيُرجى عدم مشاركة رقم التعريف الشخصي هذا مع أي شخص."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"يجب إدخال رقم التعريف الشخصي لاستخدام الهاتف"</string>
-    <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏رقم التعريف الشخصي لشريحة SIM مُدار بواسطة Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"يجب إدخال رقم التعريف الشخصي لاستخدام الهاتف"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"‏لا يلزم إدخال رقم التعريف الشخصي لاستخدام شريحة SIM"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"‏يجب فتح الجهاز لفتح قفل شريحة SIM"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"‏يجب إدخال رقم التعريف الشخصي لفتح قفل شريحة SIM"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏يجب إعداد قفل الشاشة لتفعيل ميزة \"حماية شريحة SIM\" تلقائيًا، ولا يمكن حاليًا إلا إدارتها يدويًا"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"‏يُرجى إدخال رقم التعريف الشخصي لتفعيل حماية شريحة SIM"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"‏للمتابعة، يجب إدخال رقم التعريف الشخصي الحالي لشريحة SIM"</string>
@@ -1612,10 +1612,8 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"رقما التعريف الشخصي غير متطابقَين"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{رقم التعريف الشخصي غير صحيح. تتبقّى محاولة واحدة.}zero{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}two{رقم التعريف الشخصي غير صحيح. تتبقّى محاولتان.}few{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولات.}many{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}other{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM"</string>
-    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
-    <skip />
+    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{تتبقّى محاولة واحدة}zero{تتبقّى # محاولة}two{تتبقّى محاولتان}few{تتبقّى # محاولات}many{تتبقّى # محاولة}other{تتبقّى # محاولة}}"</string>
+    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى محاولة واحدة).}zero{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}two{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى محاولتان).}few{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولات).}many{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}other{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"‏يُرجى إدخال رقم التعريف الشخصي الجديد لشريحة SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"‏يُرجى إعادة إدخال رقم التعريف الشخصي الجديد لشريحة SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏يُرجى إدخال رقم التعريف الشخصي الحالي لشريحة SIM"</string>
@@ -2507,6 +2505,12 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"ملاحظاتك تهمنا"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"ما مدى رضاك عن ميزة التكبير؟"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"المشاركة في الاستطلاع"</string>
+    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
+    <skip />
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"إعدادات يتحكّم فيها المشرف"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"التطبيقات التي نزّلتها"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"إعدادات تجريبية"</string>
@@ -2554,14 +2558,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"لمحة عن التكبير"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"مزيد من المعلومات حول التكبير"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"نوع التكبير"</string>
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
-    <skip />
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"عرض لوحة الإعدادات العائمة"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"يعرض زرًا للتبديل بسرعة بين إعدادات التكبير"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"يعرض اللوحة في أعلى المحتوى الذي يتم تكبيره"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"لا يتوفّر هذا الخيار عند تكبير جزء من الشاشة فقط"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"تكبير الشاشة كلها أو جزء معيّن منها أو التبديل بين الخيارين"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"ملء الشاشة"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"جزء من الشاشة"</string>
@@ -3589,10 +3589,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"التبديل إلى المستخدم المشرف عند إرساء الجهاز"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"تم حذف المستخدم"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"هل تريد حذف نفسك؟"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"هل تريد حذف هذا المستخدم؟"</string>
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"حذف المستخدم؟"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"هل تريد حذف هذا الملف الشخصي؟"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"إزالة ملف العمل؟"</string>
-    <string name="user_confirm_remove_message" msgid="362545924965977597">"سيتم حذف جميع التطبيقات والبيانات."</string>
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"سيتم حذف جميع التطبيقات والبيانات نهائيًا"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"في حال المتابعة، سيتم حذف جميع التطبيقات والبيانات في ملف العمل هذا."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"‏في حال المتابعة، سيتم حذف جميع التطبيقات والبيانات في هذا الملف الشخصي، بما في ذلك شرائح eSIM الخاصة بالعمل."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"سيتم حذف جميع التطبيقات والبيانات."</string>
@@ -4510,7 +4510,7 @@
     <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"قد يتم تفعيل هذا الوضع تلقائيًا بناءً على إعداداته"</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"تفعيل"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"يمكن إعداد وضع لتفعيله وفق جدول زمني منتظم"</string>
-    <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"يمكن إعداد وضع لمزامنة إعداداته مع الأحداث في التقويم والردّ على الدعوات"</string>
+    <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"يمكنك إعداد وضع يتم تفعيله تزامنًا مع الأحداث في التقويم والردود على الدعوات"</string>
     <string name="zen_mode_blurb_bedtime" msgid="6155075956151013457">"يمكنك إعداد روتين لنوم هادئ. ما عليك سوى ضبط المنبّهات وتعتيم الشاشة وحظر الإشعارات."</string>
     <string name="zen_mode_blurb_driving" msgid="1316054379000667305">"يمكن منْح الأولوية للسلامة من أجل الحفاظ على تركيزك وعدم التشتت أثناء القيادة"</string>
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"يمكن حظر مصادر تشتيت الانتباه أو الإزعاج على جهازك للحفاظ على تركيزك"</string>
@@ -4693,6 +4693,98 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"السماح لهذا الوكيل بالوصول إلى المعلومات أو اتخاذ الإجراءات في التطبيقات"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"أذونات وصول الوكلاء"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"الوكلاء الذين يمكنهم الوصول إلى المعلومات أو اتخاذ الإجراءات في هذا التطبيق"</string>
+    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
+    <skip />
+    <!-- no translation found for pcc_query_summary (810903811935593688) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"انقر للتنبيه من وضع السكون"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"انقر مرّتين على أي مكان بالشاشة لتنبيه الجهاز من وضع السكون"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"فتح الروابط"</string>
@@ -4835,6 +4927,14 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"‏مساعد، نموذج لغوي كبير (LLM)"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"السماح بإدارة صوت المساعد"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"يمكنك منح هذا التطبيق إذنًا بإدارة صوت المساعد على هذا الجهاز."</string>
+    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
+    <skip />
+    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"السماح بالوصول إلى كل الملفات لإدارتها"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"يسمح هذا الإعداد لهذا التطبيق بقراءة كل الملفات وتعديلها وحذفها من هذا الجهاز أو أي وحدات تخزين متصلة. في حال تفعيله، يمكن أن يصل التطبيق إلى الملفات بدون إعلامك بذلك."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"يمكن الوصول إلى كل الملفات"</string>
@@ -4945,6 +5045,8 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"للحفاظ على أمان جهازك، تنصح ميزة \"الحماية المتقدّمة\" بعدم الاتصال تلقائيًا بهذه الشبكات غير الآمنة."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"رجوع"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"التفعيل على أي حال"</string>
+    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
+    <skip />
     <string name="condition_turn_off" msgid="402707350778441939">"إيقاف"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"تفعيل"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"إظهار"</string>
@@ -5154,12 +5256,9 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"تغيير المحفظة التلقائية"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"إيماءات، اختصار"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"الدفع، الدفعات"</string>
-    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
-    <skip />
-    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
-    <skip />
-    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
-    <skip />
+    <string name="double_tap_screen_to_sleep_title" msgid="327114381146057305">"النقر مرّتين لإطفاء الشاشة"</string>
+    <string name="double_tap_screen_to_sleep_summary" msgid="595365600503532716">"يُرجى النقر مرّتين على مساحة فارغة على الشاشة الرئيسية أو شاشة القفل لإطفاء الشاشة."</string>
+    <string name="keywords_double_tap_screen_to_sleep" msgid="2365534789075090227">"النقر مرّتين لتفعيل وضع السكون، شاشة القفل، الشاشة الرئيسية"</string>
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"قلب الكاميرا لالتقاط سيلفي"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"وضع التنقّل"</string>
@@ -6068,7 +6167,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"غير ذلك"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ساعة"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"اختيار نوع الجهاز"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"إنّ اختيار نوع الجهاز المناسب يساعد هذا الهاتف في إكمال عملية الاتصال التلقائي"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"يساعد اختيار نوع الجهاز في توجيه الصوت عند توصيل عدة أجهزة"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"الحد الأقصى لمعدّل تنزيل الشبكة"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ضبط الحد الأقصى لحركة البيانات الواردة في معدّل نقل البيانات للشبكة الذي يتم تطبيقه على جميع الشبكات التي توفّر اتصالاً بالإنترنت"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ضبط الحد الأقصى لمعدّل تنزيل الشبكة"</string>
@@ -6544,7 +6643,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"للحفاظ على أمانك، لا يمكن لأحد غيرك الوصول إلى تطبيق مقفل باستخدام \"فتح الجهاز ببصمة الإصبع\" أو \"فتح الجهاز ببصمة الوجه\" أو النقش"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"للحفاظ على أمانك، لا يمكن لأحد غيرك الوصول إلى تطبيق مقفل باستخدام \"فتح الجهاز ببصمة الإصبع\" أو \"فتح الجهاز ببصمة الوجه\" أو كلمة المرور"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"للحفاظ على أمانك، لا يمكن لأحد غيرك الوصول إلى تطبيق مقفل باستخدام المقاييس الحيوية أو قفل الشاشة"</string>
-    <string name="app_lock_main_footer" msgid="6530616311682972036">"‏&lt;b&gt;لمحة عن قفل التطبيقات&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;سيتم إخفاء محتوى الإشعارات&lt;/li&gt;\n&lt;li&gt;ستتم إزالة التطبيقات المصغّرة والاختصارات&lt;/li&gt;\n&lt;li&gt;بالنسبة إلى كل من وكلاء الذكاء الاصطناعي والخدمات المسموح لهم بالوصول إلى التطبيقات المقفلة، سيظلّ بإمكانهم الوصول إلى بيانات تلك التطبيقات&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"‏&lt;b&gt;لمحة عن قفل التطبيقات&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;سيتم إخفاء محتوى الإشعارات&lt;/li&gt;\n&lt;li&gt;ستتم إزالة التطبيقات المصغّرة والاختصارات&lt;/li&gt;\n&lt;li&gt;بالنسبة إلى وكلاء الذكاء الاصطناعي والخدمات التي سمحت لها بالوصول إلى التطبيقات المقفلة، سيظل بإمكانها الوصول إلى بيانات تلك التطبيقات&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"مزيد من المعلومات حول قفل التطبيقات"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"في حال مشاركة الجهاز مع شخص آخر، يمكنك أيضًا إخفاء تطبيقاتك الحسّاسة باستخدام قفل منفصل"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"كيفية إخفاء التطبيقات الحساسة"</string>
@@ -6605,12 +6704,37 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"البلوتوث غير مفعّل"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"تعذّر اختيار صورة"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"لن يدير التطبيق \"<xliff:g id="APP_NAME">%1$s</xliff:g>\"‏ \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\" بعد الآن"</string>
-    <string name="associated_device_title" msgid="4751352027024582910">"الأجهزة المرتبطة"</string>
+    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <skip />
     <string name="associated_devices_summary" msgid="8089866166973271760">"يمكنك إدارة الأجهزة المرتبطة بجهازك."</string>
-    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"أتمتة واجهة المستخدم"</string>
+    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
+    <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"السماح بـ \"الأتمتة بالذكاء الاصطناعي\" وفقًا للسياق"</string>
-    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"مزامنة \"سياقك الشخصي\""</string>
+    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
+    <skip />
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"مزامنة بيانات السياق للحصول على خدمات مخصّصة"</string>
+    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"رقم تعريف البث: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"البث الصوتي"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"‏يُرجى النقر للاستماع إلى محتوى Auracast على سمّاعات أذن متوافقة مع LE Audio"</string>

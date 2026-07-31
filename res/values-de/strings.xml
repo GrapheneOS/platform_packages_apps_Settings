@@ -72,6 +72,8 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Morgen automatisch aktivieren"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Wenn du Bluetooth deaktivierst, wird es am nächsten Tag wieder aktiviert"</string>
+    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
+    <skip />
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Rechtes Gerät koppeln"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Linkes Gerät koppeln"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Anderes Ohr koppeln"</string>
@@ -158,6 +160,8 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Anforderung für Nachrichtenzugriff"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Für andere Geräte als „<xliff:g id="DEVICE_NAME">^1</xliff:g>“ sichtbar"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Bluetooth aktivieren, um eine Verbindung mit anderen Geräten herzustellen."</string>
+    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
+    <skip />
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Meine Geräte"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Neues Gerät koppeln"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth-A2DP-Hardware-Offload deaktivieren"</string>
@@ -667,7 +671,8 @@
     <string name="privacy_header" msgid="5526002421324257007">"Datenschutz"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Arbeitsprofil"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Vertrauliches Profil"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"Apps vor anderen verbergen und für andere sperren"</string>
+    <!-- no translation found for private_space_summary (1889597096023175712) -->
+    <skip />
     <string name="private_space_description" msgid="4059594203775816136">"Du kannst Apps in einem vertraulichen Profil installieren, sodass sie nur für dich sichtbar sind und nur von dir geöffnet werden können"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Die Erstellung eines vertraulichen Profils muss vom Administrator zugelassen werden und das Limit für die Profilerstellung darf nicht überschritten sein"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Die Erstellung vertraulicher Profile wurde vom Administrator deaktiviert"</string>
@@ -976,16 +981,11 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Die detaillierte NFC-Protokollierung wird nur zu Entwicklungszwecken verwendet. Dazu gehören auch zusätzliche NFC-Daten in Fehlerberichten, die private Informationen enthalten können. Starte dein Gerät neu, um diese Einstellung zu ändern."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Neu starten"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Externe Displays und Bildschirme"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
+    <string name="connect_display_preference_title" msgid="3252761239843693647">"Display verbinden"</string>
+    <string name="connect_wireless_display_page_title" msgid="3723434561185661164">"Mit einem kabellosen Display verbinden"</string>
+    <string name="available_displays_category_title" msgid="6218006960990404737">"Verfügbare Displays"</string>
+    <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Keine kabellosen Displays"</string>
+    <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Prüfe, ob sich dein Display in der Nähe befindet und mit demselben WLAN verbunden ist"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Integriertes Display"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universeller Cursor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Cursor zwischen Bildschirmen bewegen"</string>
@@ -1554,7 +1554,8 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM-Schutz"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-Lock"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM-Schutz"</string>
-    <string name="sim_protection_page_header" msgid="8091279884517092228">"Du kannst deine SIM-Karte mit einer PIN schützen, damit sie nicht verwendet werden kann, wenn sie aus diesem Gerät entfernt wird"</string>
+    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
+    <skip />
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM kann nicht von diesem Gerät entfernt werden"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Wenn du deine SIM-Karte mit einer PIN schützt, wird sie gesperrt, wenn du das Gerät neu startest, es auf die Werkseinstellungen zurücksetzt oder die SIM entfernst. Standardmäßig entsperrt dein Gerät deine SIM automatisch, wenn du dein Gerät entsperrst.\n\nDu kannst deine SIM-Karte auch manuell entsperren, indem du eine PIN eingibst. Der manuelle Schutz ist auch für eSIMs verfügbar.\n\nNotrufe sind auch bei gesperrter SIM möglich."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM sperren"</string>
@@ -1591,9 +1592,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN konnte nicht abgerufen werden"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"SIM-PIN von <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nGib diesen PIN an niemanden weiter."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Smartphone kann nur mit PIN genutzt werden"</string>
-    <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-PIN von Android verwaltet"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Smartphone kann nur mit PIN genutzt werden"</string>
+    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
+    <skip />
+    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
+    <skip />
+    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Für den automatischen SIM-Schutz ist ein Sperrbildschirm erforderlich; nur manueller SIM-Schutz verfügbar"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"PIN eingeben, um SIM-Schutz zu aktivieren"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Gib deine aktuelle PIN für die SIM-Karte ein, um fortzufahren"</string>
@@ -1612,10 +1616,8 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Die PINs stimmen nicht überein"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Falsche PIN. Noch # Versuch.}other{Falsche PIN. Noch # Versuche.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"SIM-PIN eingeben"</string>
-    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
-    <skip />
+    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Noch # Versuch}other{Noch # Versuche}}"</string>
+    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Gib deine SIM-PIN ein, um fortzufahren (noch # Versuch).}other{Gib deine SIM-PIN ein, um fortzufahren (noch # Versuche).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Neue SIM-PIN eingeben"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Neue SIM-PIN noch einmal eingeben"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Aktuelle SIM-PIN eingeben"</string>
@@ -2507,6 +2509,12 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Feedback geben"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Wie zufrieden bist du mit der Vergrößerung?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Zur Umfrage"</string>
+    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
+    <skip />
+    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
+    <skip />
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Durch den Administrator verwaltet"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Heruntergeladene Apps"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimentell"</string>
@@ -2554,14 +2562,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"Über die Vergrößerung"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Weitere Informationen zur Vergrößerung"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Art der Vergrößerung"</string>
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
-    <skip />
-    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
-    <skip />
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"Unverankertes Einstellungsfeld einblenden"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"Zeigt einen Button an, mit der du schnell zwischen den Vergrößerungseinstellungen wechseln kannst"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"Feld über dem vergrößerten Inhalt anzeigen"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"Nicht verfügbar, solange nur ein Teil des Bildschirms vergrößert wird"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Den gesamten Bildschirm oder einen bestimmten Bereich vergrößern und zwischen beiden Optionen wechseln"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Ganzer Bildschirm"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Teil des Bildschirms"</string>
@@ -2893,8 +2897,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Beispielkarte"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Beispiel-E-Mail"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Guten Morgen! Hier ist das &lt;a href=&gt;freigegebene Dokument&lt;/a&gt; für das Projekt. Bitte überprüfe die rot markierten &lt;font color=red&gt;dringenden Punkte&lt;/font&gt; und die grün markierten &lt;font color=green&gt;erledigten Punkte&lt;/font&gt;."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"Originalfarben anzeigen"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Rot-Grün-Sehschwäche, Grün-Sehschwäche"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Rot-Grün (Deuteranomalie)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Rot-Grün-Sehschwäche, Rot-Sehschwäche"</string>
@@ -3590,10 +3593,12 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Zu Administrator wechseln, wenn angedockt"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Nutzer gelöscht"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Dich selbst löschen?"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"Diesen Nutzer löschen?"</string>
+    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
+    <skip />
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Dieses Profil entfernen?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Arbeitsprofil entfernen?"</string>
-    <string name="user_confirm_remove_message" msgid="362545924965977597">"Sämtliche Apps und Daten werden gelöscht."</string>
+    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
+    <skip />
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Wenn du den Vorgang fortsetzt, werden alle Apps und Daten in diesem Profil gelöscht."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Wenn du fortfährst, werden alle Apps und Daten in diesem Profil, einschließlich geschäftlicher eSIMs, gelöscht."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Sämtliche Apps und Daten werden gelöscht."</string>
@@ -3989,7 +3994,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Bearbeiten"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Zeitpläne"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Zeitplan"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Moduseinstellungen"</string>
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Einstellungen für den Modus"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Terminplan"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Aktivieren während Terminen für"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Wenn die Einladungsantwort so lautet:"</string>
@@ -4694,6 +4699,98 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Diesem KI-Agenten erlauben, in Apps auf Informationen zuzugreifen oder Aktionen auszuführen"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"KI-Agenten-Zugriff"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"KI-Agenten, die in dieser App auf Informationen zugreifen oder Aktionen ausführen können"</string>
+    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
+    <skip />
+    <!-- no translation found for pcc_query_summary (810903811935593688) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Zum Aktivieren tippen"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Tippe doppelt auf den Bildschirm, um das Gerät zu aktivieren."</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Links öffnen"</string>
@@ -4836,6 +4933,14 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"Assistent, LLM"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Verwaltung der Assistent-Audioausgabe zulassen"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Du kannst dieser App erlauben, die Audioausgabe des Assistenten auf diesem Gerät zu verwalten."</string>
+    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
+    <skip />
+    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
+    <skip />
+    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Zugriff zum Verwalten aller Dateien zulassen"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Du kannst dieser App erlauben, alle Dateien auf diesem Gerät und auf allen verbundenen Laufwerken zu lesen, zu ändern und zu löschen. Sie kann dann ohne deine explizite Zustimmung auf Dateien zugreifen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Auf alle Dateien zugreifen"</string>
@@ -4946,6 +5051,8 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Zum Schutz deines Geräts empfiehlt das erweiterte Sicherheitsprogramm, keine automatische Verbindung zu solchen ungesicherten Netzwerken herzustellen."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Zurück"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Trotzdem aktivieren"</string>
+    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
+    <skip />
     <string name="condition_turn_off" msgid="402707350778441939">"Deaktivieren"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Aktivieren"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Anzeigen"</string>
@@ -5155,15 +5262,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"Standard-Wallet ändern"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"Touchgesten, Tastenkombination"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"Bezahlen, Zahlungen"</string>
-    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
-    <skip />
-    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
-    <skip />
-    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
-    <skip />
+    <string name="double_tap_screen_to_sleep_title" msgid="327114381146057305">"Zum Ausschalten des Displays doppeltippen"</string>
+    <string name="double_tap_screen_to_sleep_summary" msgid="595365600503532716">"Tippe doppelt auf einen leeren Bereich des Start- oder Sperrbildschirms, um das Display auszuschalten."</string>
+    <string name="keywords_double_tap_screen_to_sleep" msgid="2365534789075090227">"für Ruhemodus doppeltippen, Sperrbildschirm, Startbildschirm"</string>
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"Für Selfie-Modus Handgelenk drehen"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
-    <string name="system_navigation_title" msgid="4890381153527184636">"Navigationsmodus"</string>
+    <string name="system_navigation_title" msgid="4890381153527184636">"Bedienungsart"</string>
     <string name="update_device_category_title" msgid="6588608879793647296">"Gerät aktualisieren"</string>
     <string name="interaction_category_title" msgid="5712424978503035872">"Interaktion"</string>
     <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Automatisierung &amp; intelligente Funktionen"</string>
@@ -5392,7 +5496,7 @@
     <string name="credman_confirmation_change_provider_positive_button" msgid="7732302992885116967">"Ändern"</string>
     <string name="credman_limit_error_msg_title" msgid="1525814645803612135">"Es können nur fünf Dienste aktiviert sein"</string>
     <string name="credman_limit_error_msg" msgid="2521803280130310063">"Einen weiteren Dienst kannst du erst hinzufügen, nachdem du mindestens einen der aktivierten Dienste deaktiviert hast"</string>
-    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"Wähle den Dienst aus, in dem Anmeldedaten und Autofill-Vorschläge gespeichert werden sollen („Bevorzugter Dienst“). Aktiviere weitere Dienste, wenn du von diesen Verschläge erhalten möchtest."</string>
+    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"Wähle den Dienst aus, in dem Anmeldedaten und Autofill-Vorschläge gespeichert werden sollen („Bevorzugter Dienst“). Aktiviere weitere Dienste, wenn du von diesen Vorschläge erhalten möchtest."</string>
     <string name="credman_enable_confirmation_message" msgid="8407841892310870169">"%1$s ermittelt anhand der Inhalte auf deinem Bildschirm, welche Informationen automatisch ausgefüllt werden können."</string>
     <string name="credman_error_message_title" msgid="4099557206946333568">"Beschränkung für Passwörter, Passkeys und Datendienste"</string>
     <string name="credman_error_message" msgid="8334797097200415449">"Es können bis zu 5 Passwörter, Passkeys und Datendienste gleichzeitig aktiviert sein. Wenn du einen weiteren Dienst hinzufügen möchtest, deaktiviere einen anderen."</string>
@@ -6065,7 +6169,8 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Sonstiges"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Smartwatch"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Gerätetyp auswählen"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Wenn du den richtigen Gerätetyp auswählst, kann dieses Smartphone automatische Verbindungen besser nutzen"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ratenbegrenzung für Downloads im Netzwerk"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Damit kannst du die Ratenbegrenzung für eingehenden Traffic über die Netzwerkbandbreite konfigurieren, die für alle Netzwerke angewendet wird, die eine Internetverbindung zur Verfügung stellen."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Ratenbegrenzung für Downloads im Netzwerk konfigurieren"</string>
@@ -6541,7 +6646,8 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Aus Sicherheitsgründen kannst nur du mit der Entsperrung per Fingerabdruck oder per Gesichtserkennung oder deinem Muster auf eine gesperrte App zugreifen"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Aus Sicherheitsgründen kannst nur du mit der Entsperrung per Fingerabdruck oder per Gesichtserkennung oder deinem Passwort auf eine gesperrte App zugreifen"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Aus Sicherheitsgründen kannst nur du mit deinen biometrischen Daten oder der Displaysperre auf eine gesperrte App zugreifen"</string>
-    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;Informationen zur App-Sperre&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Benachrichtigungsinhalte werden ausgeblendet&lt;/li&gt;\n&lt;li&gt;Widgets und Verknüpfungen werden entfernt&lt;/li&gt;\n&lt;li&gt;KI-Agenten und -Dienste, denen du den Zugriff auf gesperrte Apps erlaubt hast, können weiterhin auf die Daten zugreifen&lt;/li&gt;&lt;/ul&gt;"</string>
+    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
+    <skip />
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Weitere Informationen zur App-Sperre"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Wenn du ein Gerät mit anderen teilst, kannst du deine sensiblen Apps mit einer separaten Sperre vor unerwünschten Zugriffen schützen"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"So blendest du sensible Apps aus"</string>
@@ -6602,12 +6708,37 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth deaktiviert"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Bild konnte nicht ausgewählt werden"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Die App „<xliff:g id="APP_NAME">%1$s</xliff:g>“ verwaltet „<xliff:g id="DEVICE_NAME">%2$s</xliff:g>“ dann nicht mehr"</string>
-    <string name="associated_device_title" msgid="4751352027024582910">"Verknüpfte Geräte"</string>
+    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <skip />
     <string name="associated_devices_summary" msgid="8089866166973271760">"Mit deinem Gerät verknüpfte Geräte verwalten."</string>
-    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI-Automatisierung"</string>
+    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
+    <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Kontextbezogene KI-Automatisierung zulassen"</string>
-    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Synchronisierung des persönlichen Kontexts"</string>
+    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
+    <skip />
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Kontextdaten für personalisierte Dienste synchronisieren"</string>
+    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
+    <skip />
+    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Übertragungs-ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Audiostream"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tippen, um per Auracast auf LE Audio-Kopfhörern zu hören"</string>

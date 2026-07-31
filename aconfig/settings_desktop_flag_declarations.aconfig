@@ -130,3 +130,10 @@ flag {
     description: "Enables warning the user that formatting removable storage will erase all partitions."
     bug: "518937455"
 }
+
+flag {
+    name: "enable_formatting_unmountable_volumes"
+    namespace: "documentsui"
+    description: "Enables formatting unmountable public volumes in the PublicVolumeSettings fragment."
+    bug: "522075975"
+}

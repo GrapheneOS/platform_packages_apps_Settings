@@ -21,9 +21,22 @@ import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_
 
 import android.content.Context;
 import android.hardware.display.DisplayManager;
+import android.os.SystemProperties;
+import android.provider.Settings;
 import android.view.Display;
 
+import androidx.annotation.NonNull;
+
 public class HdrBrightnessUtils {
+    public static final String PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER =
+            "ro.settings.hide_hdr_brightness_slider";
+
+    public static boolean isHdrBrightnessSliderHidden() {
+        return SystemProperties.getBoolean(PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, false);
+    }
+
+
+
     static int getAvailabilityStatus(Context context) {
         DisplayManager dm = context.getSystemService(DisplayManager.class);
         for (Display display : dm.getDisplays(

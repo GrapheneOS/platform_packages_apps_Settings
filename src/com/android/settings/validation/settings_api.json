@@ -2285,6 +2285,24 @@
       }
     },
     {
+      "screenKey": "api_color_filter_settings",
+      "prefKey": "color_filter_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether color filter is enabled or disabled",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "api_color_mode_settings",
       "prefKey": "prf_color_mode_selector",
       "type": "GeneratedType:color_mode_options_purpose",

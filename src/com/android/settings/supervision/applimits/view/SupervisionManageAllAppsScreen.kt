@@ -41,6 +41,7 @@ import com.android.settings.core.SubSettingLauncher
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepositoryImpl
 import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel
+import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel.FilterOption
 import com.android.settingslib.metadata.EXTRA_BINDING_SCREEN_KEY
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
@@ -49,6 +50,7 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.supervision.SupervisionIntentProvider
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
+import com.android.settingslib.widget.ZeroStatePreference
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
@@ -116,45 +118,76 @@ open class SupervisionManageAllAppsScreen :
         SupervisionAppLimitsRepositoryImpl(context)
 
     override fun onCreate(context: PreferenceLifecycleContext) {
-        if (isContainer(context)) {
-            lifeCycleContext = context
-            val appLimitsRepository = createRepository(context)
-            val factory = ManageAllAppsViewModel.Factory(appLimitsRepository)
-            val fragment = context.lifecycleOwner as CatalystFragment
-            fragmentViewModel =
-                ViewModelProvider(fragment, factory).get(ManageAllAppsViewModel::class.java)
+        if (!isContainer(context)) return
 
-            supervisionCredentialLauncher =
-                context.registerForActivityResult(StartActivityForResult(), ::onConfirmCredentials)
+        lifeCycleContext = context
+        val appLimitsRepository = createRepository(context)
+        val factory = ManageAllAppsViewModel.Factory(appLimitsRepository)
+        val fragment = context.lifecycleOwner as CatalystFragment
+        fragmentViewModel =
+            ViewModelProvider(fragment, factory).get(ManageAllAppsViewModel::class.java)
 
-            supervisionManager = context.getSystemService(SupervisionManager::class.java)
-            // Register here instead of onResume()/onStart() to listen to policy changes even when
-            // this fragment is in the backstack after a configuration change (e.g. device
-            // rotation).
-            supervisionManager?.registerSupervisionListener(supervisionListener)
+        supervisionCredentialLauncher =
+            context.registerForActivityResult(StartActivityForResult(), ::onConfirmCredentials)
 
-            val preferenceGroup = context.findPreference<PreferenceGroup>(INSTALLED_APPS_GROUP)
-            preferenceGroup?.let { group ->
-                context.lifecycleScope.launch {
-                    fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                        // Combine sortedApps with sortOption because sortedApps is a StateFlow,
-                        // and if a sort option change does not alter the order or content of the
-                        // list (e.g., if there is only one app), sortedApps will not emit due to
-                        // StateFlow skipping emissions for identical values. Combining with
-                        // sortOption ensures that we always re-bind the preferences to update their
-                        // summaries (which depend on the sort option) whenever the sort option
-                        // changes.
-                        combine(fragmentViewModel.sortedApps, fragmentViewModel.sortOption) {
-                                apps,
-                                sortOption ->
-                                apps to sortOption
-                            }
-                            .collect { (apps, sortOption) ->
-                                val currentPreferences =
-                                    (0 until group.preferenceCount)
-                                        .map { group.getPreference(it) }
-                                        .associateBy { it.key }
+        supervisionManager = context.getSystemService(SupervisionManager::class.java)
+        // Register here instead of onResume()/onStart() to listen to policy changes even when
+        // this fragment is in the backstack after a configuration change (e.g. device
+        // rotation).
+        supervisionManager?.registerSupervisionListener(supervisionListener)
 
+        val preferenceGroup = context.findPreference<PreferenceGroup>(INSTALLED_APPS_GROUP)
+        preferenceGroup?.let { group ->
+            context.lifecycleScope.launch {
+                fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                    // Combine sortedApps with sortOption and filterOption because sortedApps is
+                    // a StateFlow, and if a sort or filter option change does not alter the
+                    // content of the list (e.g., if the filtered list remains empty),
+                    // sortedApps will not emit due to StateFlow skipping emissions for
+                    // identical values. Combining with sortOption and filterOption ensures that
+                    // we always re-bind preferences and zero state whenever sort or filter
+                    // option changes.
+                    combine(
+                            fragmentViewModel.sortedApps,
+                            fragmentViewModel.sortOption,
+                            fragmentViewModel.filterOption,
+                        ) { apps, sortOption, filterOption ->
+                            Triple(apps, sortOption, filterOption)
+                        }
+                        .collect { (apps, sortOption, filterOption) ->
+                            val currentPreferences =
+                                (0 until group.preferenceCount)
+                                    .map { group.getPreference(it) }
+                                    .associateBy { it.key }
+
+                            if (apps.isEmpty() && filterOption != FilterOption.ALL) {
+                                currentPreferences.forEach { (key, pref) ->
+                                    if (key != ZERO_STATE_KEY) {
+                                        group.removePreference(pref)
+                                    }
+                                }
+                                val zeroStatePref =
+                                    currentPreferences[ZERO_STATE_KEY] as? ZeroStatePreference
+                                        ?: ZeroStatePreference(context).apply {
+                                            key = ZERO_STATE_KEY
+                                            group.addPreference(this)
+                                        }
+                                when (filterOption) {
+                                    FilterOption.BLOCKED -> {
+                                        zeroStatePref.setTitle(
+                                            R.string.supervision_manage_all_apps_no_blocked_apps
+                                        )
+                                        zeroStatePref.setIcon(R.drawable.ic_block_24px)
+                                    }
+                                    FilterOption.WITH_LIMITS -> {
+                                        zeroStatePref.setTitle(
+                                            R.string.supervision_manage_all_apps_no_apps_with_limits
+                                        )
+                                        zeroStatePref.setIcon(R.drawable.ic_hourglass_top)
+                                    }
+                                    else -> {}
+                                }
+                            } else {
                                 val updatedPackageNames = apps.map { it.packageName }.toSet()
 
                                 // Remove preferences that are no longer in the list
@@ -177,16 +210,15 @@ open class SupervisionManageAllAppsScreen :
                                     pref.setAppItemData(app, sortOption)
                                 }
                             }
-                    }
+                        }
                 }
             }
         }
     }
 
     override fun onDestroy(context: PreferenceLifecycleContext) {
-        if (isContainer(context)) {
-            supervisionManager?.unregisterSupervisionListener(supervisionListener)
-        }
+        if (!isContainer(context)) return
+        supervisionManager?.unregisterSupervisionListener(supervisionListener)
     }
 
     override fun onActivityResult(
@@ -270,5 +302,6 @@ open class SupervisionManageAllAppsScreen :
         const val KEY = "supervision_manage_all_apps"
         internal const val INSTALLED_APPS_GROUP = "installed_apps_group"
         internal const val REQUEST_CODE_APP_LIMIT_EDITOR = 47392
+        internal const val ZERO_STATE_KEY = "zero_state_key"
     }
 }

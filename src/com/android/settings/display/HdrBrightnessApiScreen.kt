@@ -70,6 +70,13 @@ class HdrBrightnessApiScreen :
                         Settings.Secure.HDR_BRIGHTNESS_ENABLED,
                         if (value) ON else OFF,
                     )
+                    if (value && HdrBrightnessUtils.isHdrBrightnessSliderHidden()) {
+                        Settings.Secure.putFloat(
+                            context.contentResolver,
+                            Settings.Secure.HDR_BRIGHTNESS_BOOST_LEVEL,
+                            1.0f,
+                        )
+                    }
                 }
             }
         }
@@ -81,7 +88,9 @@ class HdrBrightnessApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.hdr_brightness_boost_level_preconditions) {
-                if (context.isHdrBrightnessEnabled()) {
+                if (HdrBrightnessUtils.isHdrBrightnessSliderHidden()) {
+                    HardwareUnsupported(R.string.hdr_brightness_screen_unsupported)
+                } else if (context.isHdrBrightnessEnabled()) {
                     Allowed
                 } else {
                     InvalidPreference(

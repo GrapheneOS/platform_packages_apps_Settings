@@ -17,7 +17,11 @@
 package com.android.settings.deviceinfo
 
 import android.app.Activity
+import android.app.admin.DevicePolicyIdentifiers
+import android.app.admin.DevicePolicyManager
+import android.app.admin.PolicyEnforcementInfo
 import android.app.ecm.EnhancedConfirmationManager
+import android.app.supervision.SupervisionManager
 import android.content.Context
 import android.content.Intent
 import android.hardware.biometrics.BiometricManager
@@ -58,11 +62,9 @@ import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
 class BuildNumberPreferenceControllerTest {
-    @get:Rule
-    val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
+    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
 
-    @get:Rule
-    val setFlagsRule = SetFlagsRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val enhancedConfirmationManager = mock<EnhancedConfirmationManager>()
 
@@ -71,13 +73,22 @@ class BuildNumberPreferenceControllerTest {
     private val fragmentActivity = mock<FragmentActivity>()
     private val userManager = mock<UserManager>()
     private val biometricManager = mock<BiometricManager>()
+    private val devicePolicyManager = mock<DevicePolicyManager>()
+    private val supervisionManager = mock<SupervisionManager>()
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { getSystemService(Context.USER_SERVICE) } doReturn userManager
-        on { getSystemService(EnhancedConfirmationManager::class.java) } doReturn enhancedConfirmationManager
-        on { getSystemService(BiometricManager::class.java) } doReturn biometricManager
-        doNothing().whenever(mock).startActivity(any())
-    }
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { getSystemService(Context.USER_SERVICE) } doReturn userManager
+            on { getSystemService(UserManager::class.java) } doReturn userManager
+            on { getSystemService(EnhancedConfirmationManager::class.java) } doReturn
+                enhancedConfirmationManager
+            on { getSystemService(BiometricManager::class.java) } doReturn biometricManager
+            on { getSystemService(Context.DEVICE_POLICY_SERVICE) } doReturn devicePolicyManager
+            on { getSystemService(DevicePolicyManager::class.java) } doReturn devicePolicyManager
+            on { getSystemService(Context.SUPERVISION_SERVICE) } doReturn supervisionManager
+            on { getSystemService(SupervisionManager::class.java) } doReturn supervisionManager
+            doNothing().whenever(mock).startActivity(any())
+        }
 
     private val factory = FakeFeatureFactory()
 
@@ -96,19 +107,22 @@ class BuildNumberPreferenceControllerTest {
         whenever(userManager.getProfileIdsWithDisabled(userId)).thenReturn(intArrayOf(userId))
 
         whenever(
-            biometricManager.canAuthenticate(
-                userId,
-                BiometricManager.Authenticators.IDENTITY_CHECK
+                biometricManager.canAuthenticate(
+                    userId,
+                    BiometricManager.Authenticators.IDENTITY_CHECK,
+                )
             )
-        ).thenReturn(BiometricManager.BIOMETRIC_ERROR_HW_UNAVAILABLE)
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_HW_UNAVAILABLE)
 
         controller.setHost(fragment)
 
-        preference = Preference(context).apply {
-            key = controller.preferenceKey
-        }
+        preference = Preference(context).apply { key = controller.preferenceKey }
         DevelopmentSettingsEnabler.setDevelopmentSettingsEnabled(context, false)
         Settings.Global.putInt(context.contentResolver, Settings.Global.DEVICE_PROVISIONED, 1)
+
+        val defaultPolicyInfo = mock<PolicyEnforcementInfo>()
+        whenever(devicePolicyManager.getEnforcingAdminsForPolicy(any<String>(), anyInt()))
+            .thenReturn(defaultPolicyInfo)
 
         controller.onStart()
     }
@@ -150,10 +164,8 @@ class BuildNumberPreferenceControllerTest {
         Settings.Global.putInt(context.contentResolver, Settings.Global.DEVICE_PROVISIONED, 0)
 
         assertThat(controller.handlePreferenceTreeClick(preference)).isFalse()
-        verify(factory.metricsFeatureProvider).action(
-            any(),
-            eq(MetricsProto.MetricsEvent.ACTION_SETTINGS_BUILD_NUMBER_PREF)
-        )
+        verify(factory.metricsFeatureProvider)
+            .action(any(), eq(MetricsProto.MetricsEvent.ACTION_SETTINGS_BUILD_NUMBER_PREF))
     }
 
     @Test
@@ -170,10 +182,8 @@ class BuildNumberPreferenceControllerTest {
             .thenReturn(true)
 
         assertThat(controller.handlePreferenceTreeClick(preference)).isFalse()
-        verify(factory.metricsFeatureProvider).action(
-            any(),
-            eq(MetricsProto.MetricsEvent.ACTION_SETTINGS_BUILD_NUMBER_PREF)
-        )
+        verify(factory.metricsFeatureProvider)
+            .action(any(), eq(MetricsProto.MetricsEvent.ACTION_SETTINGS_BUILD_NUMBER_PREF))
     }
 
     @Test
@@ -224,11 +234,12 @@ class BuildNumberPreferenceControllerTest {
             .thenReturn(true)
         val intent = Intent("test_action")
         whenever(
-            enhancedConfirmationManager.createRestrictedSettingDialogIntent(
-                anyString(),
-                anyString()
+                enhancedConfirmationManager.createRestrictedSettingDialogIntent(
+                    anyString(),
+                    anyString(),
+                )
             )
-        ).thenReturn(intent)
+            .thenReturn(intent)
 
         repeat(BuildNumberPreferenceController.TAPS_TO_BE_A_DEVELOPER) {
             assertThat(controller.handlePreferenceTreeClick(preference)).isTrue()
@@ -240,11 +251,12 @@ class BuildNumberPreferenceControllerTest {
 
     @Test
     fun onActivityResult_notConfirmPasswordRequest_doNothing() {
-        val activityResultHandled = controller.onActivityResult(
-            BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF + 2,
-            Activity.RESULT_OK,
-            null
-        )
+        val activityResultHandled =
+            controller.onActivityResult(
+                BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF + 3,
+                Activity.RESULT_OK,
+                null,
+            )
 
         assertThat(activityResultHandled).isFalse()
         assertThat(DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(context)).isFalse()
@@ -252,11 +264,12 @@ class BuildNumberPreferenceControllerTest {
 
     @Test
     fun onActivityResult_confirmPasswordRequestFailed_doNotEnableDevPref() {
-        val activityResultHandled = controller.onActivityResult(
-            BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF,
-            Activity.RESULT_CANCELED,
-            null
-        )
+        val activityResultHandled =
+            controller.onActivityResult(
+                BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF,
+                Activity.RESULT_CANCELED,
+                null,
+            )
 
         assertThat(activityResultHandled).isTrue()
         assertThat(DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(context)).isFalse()
@@ -266,24 +279,27 @@ class BuildNumberPreferenceControllerTest {
     fun onActivityResult_confirmPasswordRequestCompleted_launchBiometricPrompt() {
         whenever(userManager.isAdminUser).thenReturn(true)
         whenever(
-            biometricManager.canAuthenticate(
-                context.userId,
-                BiometricManager.Authenticators.IDENTITY_CHECK
+                biometricManager.canAuthenticate(
+                    context.userId,
+                    BiometricManager.Authenticators.IDENTITY_CHECK,
+                )
             )
-        ).thenReturn(BiometricManager.BIOMETRIC_SUCCESS)
+            .thenReturn(BiometricManager.BIOMETRIC_SUCCESS)
 
-        val activityResultHandled = controller.onActivityResult(
-            BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF,
-            Activity.RESULT_OK,
-            null
-        )
+        val activityResultHandled =
+            controller.onActivityResult(
+                BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF,
+                Activity.RESULT_OK,
+                null,
+            )
 
         assertThat(activityResultHandled).isTrue()
         assertThat(DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(context)).isFalse()
-        verify(fragment).startActivityForResult(
-            any(),
-            eq(BuildNumberPreferenceController.REQUEST_IDENTITY_CHECK_FOR_DEV_PREF)
-        )
+        verify(fragment)
+            .startActivityForResult(
+                any(),
+                eq(BuildNumberPreferenceController.REQUEST_IDENTITY_CHECK_FOR_DEV_PREF),
+            )
     }
 
     @Test
@@ -291,23 +307,26 @@ class BuildNumberPreferenceControllerTest {
     fun onActivityResult_confirmPasswordRequestCompleted_mandatoryBiometricsError() {
         whenever(userManager.isAdminUser).thenReturn(true)
         whenever(
-            biometricManager.canAuthenticate(
-                context.userId,
-                BiometricManager.Authenticators.IDENTITY_CHECK
+                biometricManager.canAuthenticate(
+                    context.userId,
+                    BiometricManager.Authenticators.IDENTITY_CHECK,
+                )
             )
-        ).thenReturn(BiometricManager.BIOMETRIC_ERROR_IDENTITY_CHECK_NOT_ACTIVE)
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_IDENTITY_CHECK_NOT_ACTIVE)
 
-        val activityResultHandled = controller.onActivityResult(
-            BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF,
-            Activity.RESULT_OK,
-            null
-        )
+        val activityResultHandled =
+            controller.onActivityResult(
+                BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF,
+                Activity.RESULT_OK,
+                null,
+            )
 
         assertThat(activityResultHandled).isTrue()
-        verify(fragment, never()).startActivityForResult(
-            any(),
-            eq(BuildNumberPreferenceController.REQUEST_IDENTITY_CHECK_FOR_DEV_PREF)
-        )
+        verify(fragment, never())
+            .startActivityForResult(
+                any(),
+                eq(BuildNumberPreferenceController.REQUEST_IDENTITY_CHECK_FOR_DEV_PREF),
+            )
     }
 
     @Test
@@ -315,23 +334,26 @@ class BuildNumberPreferenceControllerTest {
     fun onActivityResult_confirmPasswordRequestCompleted_biometricHardwareError() {
         whenever(userManager.isAdminUser).thenReturn(true)
         whenever(
-            biometricManager.canAuthenticate(
-                context.userId,
-                BiometricManager.Authenticators.IDENTITY_CHECK
+                biometricManager.canAuthenticate(
+                    context.userId,
+                    BiometricManager.Authenticators.IDENTITY_CHECK,
+                )
             )
-        ).thenReturn(BiometricManager.BIOMETRIC_ERROR_HW_UNAVAILABLE)
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_HW_UNAVAILABLE)
 
-        val activityResultHandled = controller.onActivityResult(
-            BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF,
-            Activity.RESULT_OK,
-            null
-        )
+        val activityResultHandled =
+            controller.onActivityResult(
+                BuildNumberPreferenceController.REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF,
+                Activity.RESULT_OK,
+                null,
+            )
 
         assertThat(activityResultHandled).isTrue()
-        verify(fragment).startActivityForResult(
-            any(),
-            eq(BuildNumberPreferenceController.REQUEST_IDENTITY_CHECK_FOR_DEV_PREF)
-        )
+        verify(fragment)
+            .startActivityForResult(
+                any(),
+                eq(BuildNumberPreferenceController.REQUEST_IDENTITY_CHECK_FOR_DEV_PREF),
+            )
     }
 
     @Test
@@ -339,14 +361,135 @@ class BuildNumberPreferenceControllerTest {
     fun onActivityResult_confirmBiometricAuthentication_enableDevPref() {
         whenever(userManager.isAdminUser).thenReturn(true)
 
-        val activityResultHandled = controller.onActivityResult(
-            BuildNumberPreferenceController.REQUEST_IDENTITY_CHECK_FOR_DEV_PREF,
-            Activity.RESULT_OK,
-            null
-        )
+        val activityResultHandled =
+            controller.onActivityResult(
+                BuildNumberPreferenceController.REQUEST_IDENTITY_CHECK_FOR_DEV_PREF,
+                Activity.RESULT_OK,
+                null,
+            )
 
         assertThat(activityResultHandled).isTrue()
         assertThat(DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(context)).isTrue()
+    }
+
+    @Test
+    @UiThreadTest
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_DEV_OPTIONS_RESTRICTION_OVERRIDE)
+    fun handlePreferenceTreeClick_supervisionOnlyRestrictionAndNotConfirmed_shouldLaunchBypassIntent() {
+        whenever(userManager.isAdminUser).thenReturn(true)
+        whenever(userManager.isDemoUser).thenReturn(false)
+        whenever(userManager.hasUserRestriction(UserManager.DISALLOW_DEBUGGING_FEATURES))
+            .thenReturn(true)
+        val intent = Intent("confirm_credential_action")
+        whenever(supervisionManager.createConfirmSupervisionCredentialsIntent()).thenReturn(intent)
+
+        val mockInfo = mock<PolicyEnforcementInfo>()
+        val userId = context.userId
+        whenever(
+                devicePolicyManager.getEnforcingAdminsForPolicy(
+                    eq(
+                        DevicePolicyIdentifiers.getIdentifierForUserRestriction(
+                            UserManager.DISALLOW_DEBUGGING_FEATURES
+                        )
+                    ),
+                    eq(userId),
+                )
+            )
+            .thenReturn(mockInfo)
+        whenever(mockInfo.isOnlyEnforcedBySupervision).thenReturn(true)
+        whenever(mockInfo.isOnlyEnforcedBySupervisionSystemEntity).thenReturn(true)
+
+        repeat(BuildNumberPreferenceController.TAPS_TO_BE_A_DEVELOPER - 1) {
+            assertThat(controller.handlePreferenceTreeClick(preference)).isTrue()
+        }
+
+        assertThat(controller.handlePreferenceTreeClick(preference)).isFalse()
+
+        verify(fragment)
+            .startActivityForResult(
+                any(),
+                eq(BuildNumberPreferenceController.REQUEST_CONFIRM_SUPERVISION_FOR_DEV_PREF),
+            )
+    }
+
+    @Test
+    @UiThreadTest
+    @DisableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_DEV_OPTIONS_RESTRICTION_OVERRIDE)
+    fun handlePreferenceTreeClick_supervisionOnlyRestrictionAndNotConfirmed_flagDisabled_shouldNotLaunchBypassIntent() {
+        whenever(userManager.isAdminUser).thenReturn(true)
+        whenever(userManager.isDemoUser).thenReturn(false)
+        whenever(userManager.hasUserRestriction(UserManager.DISALLOW_DEBUGGING_FEATURES))
+            .thenReturn(true)
+
+        val mockInfo = mock<PolicyEnforcementInfo>()
+        val userId = context.userId
+        whenever(
+                devicePolicyManager.getEnforcingAdminsForPolicy(
+                    eq(
+                        DevicePolicyIdentifiers.getIdentifierForUserRestriction(
+                            UserManager.DISALLOW_DEBUGGING_FEATURES
+                        )
+                    ),
+                    eq(userId),
+                )
+            )
+            .thenReturn(mockInfo)
+        whenever(mockInfo.isOnlyEnforcedBySupervision).thenReturn(true)
+        whenever(mockInfo.isOnlyEnforcedBySupervisionSystemEntity).thenReturn(true)
+
+        assertThat(controller.handlePreferenceTreeClick(preference)).isFalse()
+
+        verify(fragment, never()).startActivityForResult(any(), anyInt())
+    }
+
+    @Test
+    @DisableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_DEV_OPTIONS_RESTRICTION_OVERRIDE)
+    fun onActivityResult_confirmSupervisionSuccess_flagDisabled_shouldReturnFalse() {
+        whenever(userManager.isAdminUser).thenReturn(true)
+
+        val activityResultHandled =
+            controller.onActivityResult(
+                BuildNumberPreferenceController.REQUEST_CONFIRM_SUPERVISION_FOR_DEV_PREF,
+                Activity.RESULT_OK,
+                null,
+            )
+
+        assertThat(activityResultHandled).isFalse()
+    }
+
+    @Test
+    @UiThreadTest
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_DEV_OPTIONS_RESTRICTION_OVERRIDE)
+    fun onActivityResult_confirmSupervisionSuccess_flagEnabled_shouldReturnTrue() {
+        whenever(userManager.isAdminUser).thenReturn(true)
+        whenever(userManager.isDemoUser).thenReturn(false)
+        whenever(userManager.hasUserRestriction(UserManager.DISALLOW_DEBUGGING_FEATURES))
+            .thenReturn(true)
+
+        val mockInfo = mock<PolicyEnforcementInfo>()
+        val userId = context.userId
+        whenever(
+                devicePolicyManager.getEnforcingAdminsForPolicy(
+                    eq(
+                        DevicePolicyIdentifiers.getIdentifierForUserRestriction(
+                            UserManager.DISALLOW_DEBUGGING_FEATURES
+                        )
+                    ),
+                    eq(userId),
+                )
+            )
+            .thenReturn(mockInfo)
+        whenever(mockInfo.isOnlyEnforcedBySupervision).thenReturn(true)
+        whenever(mockInfo.isOnlyEnforcedBySupervisionSystemEntity).thenReturn(true)
+
+        val activityResultHandled =
+            controller.onActivityResult(
+                BuildNumberPreferenceController.REQUEST_CONFIRM_SUPERVISION_FOR_DEV_PREF,
+                Activity.RESULT_OK,
+                null,
+            )
+
+        assertThat(activityResultHandled).isTrue()
     }
 
     companion object {
