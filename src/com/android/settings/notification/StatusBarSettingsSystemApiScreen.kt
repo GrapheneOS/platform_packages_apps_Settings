@@ -51,6 +51,7 @@ class StatusBarSettingsSystemApiScreen :
             purpose = R.string.status_bar_agent_task_toggle_purpose,
         ) {
             flag { Flags.statusBarAgentIcon() }
+            sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
 
             precondition(R.string.status_bar_agent_icon_precondition) {
                 val statusBarManager = context.getSystemService(StatusBarManager::class.java)
