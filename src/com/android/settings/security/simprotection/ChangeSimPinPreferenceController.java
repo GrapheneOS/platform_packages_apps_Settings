@@ -63,7 +63,6 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
     private String mRequestKey;
 
-    @Nullable private Preference mPreference;
     @Nullable private DashboardFragment mFragment;
     @Nullable private ChangeSimPinViewModel mViewModel;
 
@@ -213,8 +212,10 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     @Override
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
-        mPreference = screen.findPreference(getPreferenceKey());
-        mPreference.setOnPreferenceClickListener(this);
+        Preference preference = screen.findPreference(getPreferenceKey());
+        if (preference != null) {
+            preference.setOnPreferenceClickListener(this);
+        }
     }
 
     @Override

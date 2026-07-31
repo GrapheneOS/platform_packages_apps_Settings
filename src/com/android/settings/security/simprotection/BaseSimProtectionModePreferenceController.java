@@ -20,7 +20,6 @@ import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
 import android.os.Bundle;
 import android.telephony.SubscriptionManager;
-import android.telephony.TelephonyManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -49,7 +48,6 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
 
     protected int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
     protected AutoManagedSimPinHelper mAutoManagedSimPinHelper;
-    protected TelephonyManager mTelephonyManager;
     protected SubscriptionManager mSubscriptionManager;
 
     protected String mRequestKey;
@@ -67,7 +65,6 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
             @NonNull AutoManagedSimPinHelper helper) {
         super(context, preferenceKey);
         mAutoManagedSimPinHelper = helper;
-        mTelephonyManager = context.getSystemService(TelephonyManager.class);
         mSubscriptionManager = context.getSystemService(SubscriptionManager.class);
     }
 
