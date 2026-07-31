@@ -146,11 +146,9 @@ public abstract class LocalePickerBaseListPreferenceController extends
     @Override
     public void onSearchListChanged(@NonNull List<LocaleStore.LocaleInfo> newList,
             @Nullable CharSequence prefix) {
-        if (mPreferenceCategory == null) {
-            return;
-        }
+        mPreferenceCategory.removeAll();
+        mPreferences.clear();
         final Map<String, LocalePreference> existingPreferences = mPreferences;
-        mPreferences = new ArrayMap<>();
 
         List<LocaleStore.LocaleInfo> sortedList =
                 mIsSuggestedCategory ? getSuggestedLocaleList() : getSupportedLocaleList();
@@ -158,27 +156,15 @@ public abstract class LocalePickerBaseListPreferenceController extends
         if (mIsSuggestedCategory && getParentLocale() != null) {
             newList = getSortedSuggestedRegionFromSearchList(prefix, newList, sortedList);
         }
-
         setupPreference(newList, existingPreferences);
-
-        List<LocalePreference> toRemove = new ArrayList<>(existingPreferences.values());
-        for (LocalePreference pref : toRemove) {
-            mPreferenceCategory.removePreference(pref);
-        }
     }
 
     private List<LocaleStore.LocaleInfo> getSortedSuggestedLocaleFromSearchList(
             List<LocaleStore.LocaleInfo> listOptions,
             List<LocaleStore.LocaleInfo> listSuggested) {
         List<LocaleStore.LocaleInfo> searchItem = new ArrayList<>();
-        // Prevent NPE: add null checks for input lists
-        if (listOptions == null || listSuggested == null) {
-            return searchItem;
-        }
         for (LocaleStore.LocaleInfo option : listOptions) {
-            if (option == null) continue;
             for (LocaleStore.LocaleInfo suggested : listSuggested) {
-                if (suggested == null) continue;
                 if (suggested.toString().equals(option.toString())) {
                     searchItem.add(suggested);
                 }
@@ -193,16 +179,12 @@ public abstract class LocalePickerBaseListPreferenceController extends
             List<LocaleStore.LocaleInfo> listOptions,
             List<LocaleStore.LocaleInfo> listSuggested) {
         List<LocaleStore.LocaleInfo> searchItem = new ArrayList<>();
-        // Prevent NPE: add null checks for input lists
-        if (listOptions == null || listSuggested == null) {
-            return searchItem;
-        }
         if (prefix == null || prefix.isEmpty()) {
             return getSortedLocaleList(listSuggested);
         }
 
         for (LocaleStore.LocaleInfo option : listOptions) {
-            if (option != null && listSuggested.contains(option)) {
+            if (listSuggested.contains(option)) {
                 searchItem.add(option);
             }
         }
@@ -273,13 +255,6 @@ public abstract class LocalePickerBaseListPreferenceController extends
 
     protected List<LocaleStore.LocaleInfo> getSuggestedLocaleList() {
         setupLocaleList();
-        // Prevent NPE: ensure mLocaleOptions is initialized so it never returns null even if
-        // mLocaleList is empty
-        if (mLocaleOptions == null) {
-            mLocaleOptions = new ArrayList<>();
-        } else {
-            mLocaleOptions.clear();
-        }
         if (mLocaleList != null && !mLocaleList.isEmpty()) {
             mLocaleOptions.addAll(mLocaleList.stream()
                     .filter(localeInfo -> localeInfo.isSuggested())
@@ -293,13 +268,6 @@ public abstract class LocalePickerBaseListPreferenceController extends
 
     protected List<LocaleStore.LocaleInfo> getSupportedLocaleList() {
         setupLocaleList();
-        // Prevent NPE: ensure mLocaleOptions is initialized so it never returns null even if
-        // mLocaleList is empty
-        if (mLocaleOptions == null) {
-            mLocaleOptions = new ArrayList<>();
-        } else {
-            mLocaleOptions.clear();
-        }
         if (mLocaleList != null && !mLocaleList.isEmpty()) {
             mLocaleOptions.addAll(mLocaleList.stream()
                     .filter(localeInfo -> !localeInfo.isSuggested())
@@ -314,18 +282,11 @@ public abstract class LocalePickerBaseListPreferenceController extends
     private void setupLocaleList() {
         mLocaleList = getLocaleCollectorController(mContext).getSupportedLocaleList(
                 mParentLocale, false, mIsCountryMode);
-        if (mLocaleList != null) {
-            mLocaleOptions = new ArrayList<>(mLocaleList.size());
-        } else {
-            mLocaleOptions = new ArrayList<>();
-        }
+        mLocaleOptions = new ArrayList<>(mLocaleList.size());
     }
 
     private List<LocaleStore.LocaleInfo> getSortedLocaleList(
             List<LocaleStore.LocaleInfo> localeInfos) {
-        if (localeInfos == null) {
-            return new ArrayList<>();
-        }
         final Locale sortingLocale = Locale.getDefault();
         final LocaleHelper.LocaleInfoComparator comp =
                 new LocaleHelper.LocaleInfoComparator(sortingLocale, mIsCountryMode);
@@ -387,8 +348,8 @@ public abstract class LocalePickerBaseListPreferenceController extends
                         + mayHaveDifferentNumberingSystem + ", isSuggested = "
                         + localeInfo.isSuggested() + ", isNumberingMode = " + isNumberingMode());
 
-        return (mLocaleList != null && mLocaleList.size() == 1) || isSystemLocale
-                || localeInfo.isSuggested() || (isRegionLocale && !mayHaveDifferentNumberingSystem)
+        return mLocaleList.size() == 1 || isSystemLocale || localeInfo.isSuggested()
+                || (isRegionLocale && !mayHaveDifferentNumberingSystem)
                 || isNumberingMode();
     }
 
