@@ -189,22 +189,6 @@ open class ColorFilterDataStore(private val context: Context) :
         if (key == KEY_HUE) {
             if (currentValue == null) return null
             val currentBaseColor = getBaseColor(currentValue)
-
-            // Try to use stored hue if it matches the current base color (or if no base color is
-            // selected)
-            val storedHue = secureStore.getInt(KEY_HUE)
-            if (storedHue != null) {
-                if (currentBaseColor == 0) {
-                    return storedHue as? T
-                }
-                val expectedColor =
-                    Color.HSVToColor(floatArrayOf(storedHue.toFloat(), 1.0f, 1.0f)) and
-                        MASK_RGB_COLOR
-                if (expectedColor == currentBaseColor) {
-                    return storedHue as? T
-                }
-            }
-
             val baseColor = if (currentBaseColor == 0) DEFAULT_COLOR else currentBaseColor
             val hsv = FloatArray(3)
             Color.colorToHSV(baseColor or MASK_OPAQUE_ALPHA, hsv)
@@ -249,15 +233,11 @@ open class ColorFilterDataStore(private val context: Context) :
             return
         }
         if (key == KEY_HUE) {
-            if (value == null) {
-                secureStore.setInt(KEY_HUE, null)
-                return
-            }
+            if (value == null) return
             if (value !is Int) return
             val enabled = enabledValue ?: false
             val hsv = floatArrayOf(value.toFloat(), 1.0f, 1.0f)
             val selectedBaseColor = Color.HSVToColor(hsv) and MASK_RGB_COLOR
-            secureStore.setInt(KEY_HUE, value)
             updateSystemColorFilter(selectedBaseColor, getStoredIntensity(), enabled)
             return
         }
