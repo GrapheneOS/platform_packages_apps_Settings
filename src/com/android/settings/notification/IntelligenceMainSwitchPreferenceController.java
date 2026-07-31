@@ -17,6 +17,7 @@
 package com.android.settings.notification;
 
 import static android.app.Flags.nmContextualDisplayLaunch;
+import static android.app.Flags.nmOldNasMigrationCleanup;
 
 import android.content.ComponentName;
 import android.content.Context;
@@ -94,9 +95,11 @@ public class IntelligenceMainSwitchPreferenceController
     }
 
     public void setNotificationAssistantGranted(ComponentName cn) {
-        if (Settings.Secure.getIntForUser(mContext.getContentResolver(),
-                Settings.Secure.NAS_SETTINGS_UPDATED, 0, UserHandle.myUserId()) == 0) {
-            mBackend.setNASMigrationDoneAndResetDefault(UserHandle.myUserId(), cn != null);
+        if (!nmOldNasMigrationCleanup()) {
+            if (Settings.Secure.getIntForUser(mContext.getContentResolver(),
+                    Settings.Secure.NAS_SETTINGS_UPDATED, 0, UserHandle.myUserId()) == 0) {
+                mBackend.setNASMigrationDoneAndResetDefault(UserHandle.myUserId(), cn != null);
+            }
         }
         mBackend.setNotificationAssistantGranted(cn);
         if (mPreference != null) {

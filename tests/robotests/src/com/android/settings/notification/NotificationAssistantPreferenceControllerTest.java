@@ -16,6 +16,8 @@
 
 package com.android.settings.notification;
 
+import static android.app.Flags.FLAG_NM_OLD_NAS_MIGRATION_CLEANUP;
+
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.ArgumentMatchers.any;
@@ -31,6 +33,7 @@ import static org.mockito.Mockito.when;
 
 import android.content.ComponentName;
 import android.content.Context;
+import android.platform.test.annotations.DisableFlags;
 import android.provider.Settings;
 
 import androidx.fragment.app.FragmentManager;
@@ -119,6 +122,7 @@ public class NotificationAssistantPreferenceControllerTest {
 
     @Test
     @Config(shadows = ShadowSecureSettings.class)
+    @DisableFlags(FLAG_NM_OLD_NAS_MIGRATION_CLEANUP)
     public void testMigrationFromSetting_userEnable_multiProfile() throws Exception {
         Settings.Secure.putIntForUser(mContext.getContentResolver(),
                 Settings.Secure.NAS_SETTINGS_UPDATED, 0, 0);
@@ -135,6 +139,7 @@ public class NotificationAssistantPreferenceControllerTest {
 
     @Test
     @Config(shadows = ShadowSecureSettings.class)
+    @DisableFlags(FLAG_NM_OLD_NAS_MIGRATION_CLEANUP)
     public void testMigrationFromSetting_userEnable_multiUser() throws Exception {
         Settings.Secure.putIntForUser(mContext.getContentResolver(),
                 Settings.Secure.NAS_SETTINGS_UPDATED, 0, 0);
@@ -151,6 +156,7 @@ public class NotificationAssistantPreferenceControllerTest {
 
     @Test
     @Config(shadows = ShadowSecureSettings.class)
+    @DisableFlags(FLAG_NM_OLD_NAS_MIGRATION_CLEANUP)
     public void testMigrationFromSetting_userDisable_multiProfile() throws Exception {
         Settings.Secure.putIntForUser(mContext.getContentResolver(),
                 Settings.Secure.NAS_SETTINGS_UPDATED, 0, 0);
