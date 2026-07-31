@@ -21,12 +21,10 @@ import android.content.Context
 import android.content.ContextWrapper
 import android.content.pm.PackageManager
 import android.os.PowerManager
-import com.android.internal.R
 import com.android.settingslib.widget.SetupWizardHelper
 
 fun Context.isWindowMagnificationSupported(): Boolean {
-    return resources.getBoolean(R.bool.config_magnification_area) &&
-        packageManager.hasSystemFeature(PackageManager.FEATURE_WINDOW_MAGNIFICATION)
+    return packageManager.hasSystemFeature(PackageManager.FEATURE_WINDOW_MAGNIFICATION)
 }
 
 fun Context.isInSetupWizard(): Boolean {
