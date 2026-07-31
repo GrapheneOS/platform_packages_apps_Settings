@@ -149,6 +149,11 @@ public abstract class RadioButtonPickerFragment extends SettingsPreferenceFragme
         return false;
     }
 
+    @StringRes
+    protected int getNoneStringRes() {
+        return R.string.app_list_preference_none;
+    }
+
     /**
      * Populate any static preferences, independent of the radio buttons.
      * These might be used to provide extra information about the choices.
@@ -218,7 +223,7 @@ public abstract class RadioButtonPickerFragment extends SettingsPreferenceFragme
                 nonePref.setLayoutResource(customLayoutResId);
             }
             nonePref.setIcon(R.drawable.ic_remove_circle);
-            nonePref.setTitle(R.string.app_list_preference_none);
+            nonePref.setTitle(getNoneStringRes());
             nonePref.setChecked(TextUtils.isEmpty(defaultKey));
             nonePref.setOnClickListener(this);
             radioButtonsGroup.addPreference(nonePref);

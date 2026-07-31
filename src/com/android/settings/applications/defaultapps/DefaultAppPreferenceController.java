@@ -28,6 +28,7 @@ import android.text.TextUtils;
 import android.util.Log;
 
 import androidx.annotation.Nullable;
+import androidx.annotation.StringRes;
 import androidx.preference.Preference;
 
 import com.android.settings.R;
@@ -79,10 +80,10 @@ public abstract class DefaultAppPreferenceController extends AbstractPreferenceC
         } else {
             Log.d(TAG, "No default app");
             if (showLabelAsTitle()) {
-                preference.setTitle(R.string.app_list_preference_none);
+                preference.setTitle(getNoneStringRes());
                 preference.setSummary(null);
             } else {
-                preference.setSummary(R.string.app_list_preference_none);
+                preference.setSummary(getNoneStringRes());
             }
             preference.setIcon(null);
         }
@@ -121,6 +122,11 @@ public abstract class DefaultAppPreferenceController extends AbstractPreferenceC
     /** Whether to show the app summary. */
     protected boolean showAppSummary() {
         return false;
+    }
+
+    @StringRes
+    protected int getNoneStringRes() {
+        return R.string.app_list_preference_none;
     }
 
     public Drawable getDefaultAppIcon() {

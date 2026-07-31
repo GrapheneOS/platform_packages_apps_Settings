@@ -23,6 +23,7 @@ import android.provider.Settings;
 import android.text.TextUtils;
 import android.view.autofill.AutofillManager;
 
+import com.android.settings.R;
 import com.android.settingslib.applications.DefaultAppInfo;
 
 public class DefaultAutofillPreferenceController extends DefaultAppPreferenceController {
@@ -73,5 +74,10 @@ public class DefaultAutofillPreferenceController extends DefaultAppPreferenceCon
     @Override
     protected boolean showLabelAsTitle() {
         return true;
+    }
+
+    @Override
+    protected int getNoneStringRes() {
+        return R.string.service_list_preference_none;
     }
 }
