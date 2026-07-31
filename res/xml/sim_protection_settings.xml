@@ -18,7 +18,7 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/automatic_sim_lock_protection">
 
-    <SwitchPreferenceCompat
+    <com.android.settings.widget.SettingsMainSwitchPreference
         android:key="sim_pin_auto_management_toggle_inner"
         android:title="@string/sim_auto_pin_management_toggle"
         settings:controller="com.android.settings.security.simprotection.SimPinProtectionToggleController" />

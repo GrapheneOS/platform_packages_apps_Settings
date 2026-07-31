@@ -47,11 +47,11 @@ import android.telephony.TelephonyManager;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.testing.FragmentScenario;
 import androidx.preference.Preference;
-import androidx.preference.SwitchPreferenceCompat;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.testutils.FakeFeatureFactory;
+import com.android.settings.widget.SettingsMainSwitchPreference;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
@@ -1614,7 +1614,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     private void assertMainToggleChecked(TestFragment fragment, boolean expected) {
-        SwitchPreferenceCompat mainToggle = fragment.findPreference(KEY_MAIN_TOGGLE);
+        SettingsMainSwitchPreference mainToggle = fragment.findPreference(KEY_MAIN_TOGGLE);
         assertThat(mainToggle).isNotNull();
         assertThat(mainToggle.isChecked()).isEqualTo(expected);
     }

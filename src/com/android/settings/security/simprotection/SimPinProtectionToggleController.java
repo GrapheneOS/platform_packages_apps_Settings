@@ -26,6 +26,8 @@ import android.security.Flags;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.util.Log;
+import android.widget.CompoundButton;
+import android.widget.CompoundButton.OnCheckedChangeListener;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -42,6 +44,7 @@ import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.security.simprotection.model.ActionRequest;
 import com.android.settings.security.simprotection.model.SimPinToggleViewModel;
 import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
+import com.android.settings.widget.SettingsMainSwitchPreference;
 import com.android.settingslib.PrimarySwitchPreference;
 
 /**
@@ -51,7 +54,8 @@ import com.android.settingslib.PrimarySwitchPreference;
  * automatically managed), triggering the authentication dialog for enrollment/unenrollment and
  * reporting the correct status for the toggle.
  */
-public class SimPinProtectionToggleController extends TogglePreferenceController {
+public class SimPinProtectionToggleController extends TogglePreferenceController
+        implements OnCheckedChangeListener {
     private static final String TAG = "AutoManagedSimPin";
     private static final String MANUAL_PIN_ONLY_KEY = "sim_pin_manual_management_only_toggle";
     private static final String AUTO_PIN_KEY = "sim_pin_auto_management_toggle";
@@ -63,11 +67,16 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
     @Nullable private String mRequestKey;
 
-    // Used when android.security.Flags.enableAutoSimPinUi() is false.
+    // Used when android.security.Flags.enableAutoSimPinUi() is false or when auto mode unavailable,
+    // in ProtectSimPrimaryScreenFragment.
     @Nullable private SwitchPreferenceCompat mSwitchPreference = null;
 
-    // Used when android.security.Flags.enableAutoSimPinUi() is true.
+    // Used when android.security.Flags.enableAutoSimPinUi() is true and auto mode available, in
+    // ProtectSimPrimaryScreenFragment.
     @Nullable private PrimarySwitchPreference mPrimarySwitchPreference = null;
+
+    // Used in ControlAutoSimPinManagementFragment.
+    @Nullable private SettingsMainSwitchPreference mSettingsMainSwitchPreference = null;
     @Nullable private DashboardFragment mFragment;
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
     @Nullable private SimPinToggleViewModel mViewModel;
@@ -386,6 +395,9 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         Preference pref = screen.findPreference(getPreferenceKey());
         if (pref instanceof PrimarySwitchPreference) {
             mPrimarySwitchPreference = (PrimarySwitchPreference) pref;
+        } else if (pref instanceof SettingsMainSwitchPreference) {
+            mSettingsMainSwitchPreference = (SettingsMainSwitchPreference) pref;
+            mSettingsMainSwitchPreference.addOnSwitchChangeListener(this);
         } else if (pref instanceof SwitchPreferenceCompat) {
             mSwitchPreference = (SwitchPreferenceCompat) pref;
         } else {
@@ -406,6 +418,13 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         setPreferenceSummary(getSummary());
     }
 
+    @Override
+    public void onCheckedChanged(@NonNull CompoundButton buttonView, boolean isChecked) {
+        if (isChecked != isChecked()) {
+            setChecked(isChecked);
+        }
+    }
+
     private boolean isDeviceSecure() {
         return mKeyguardManager != null ? mKeyguardManager.isDeviceSecure() : false;
     }
@@ -417,6 +436,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
         if (mPrimarySwitchPreference != null) {
             mPrimarySwitchPreference.setSummary(summary);
+        } else if (mSettingsMainSwitchPreference != null) {
+            mSettingsMainSwitchPreference.setSummary(summary);
         } else if (mSwitchPreference != null) {
             mSwitchPreference.setSummary(summary);
         }
@@ -429,6 +450,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     private void setPreferenceState(boolean isChecked, @Nullable CharSequence tempSummary) {
         if (mPrimarySwitchPreference != null) {
             mPrimarySwitchPreference.setChecked(isChecked);
+        } else if (mSettingsMainSwitchPreference != null) {
+            mSettingsMainSwitchPreference.setChecked(isChecked);
         } else if (mSwitchPreference != null) {
             mSwitchPreference.setChecked(isChecked);
         }

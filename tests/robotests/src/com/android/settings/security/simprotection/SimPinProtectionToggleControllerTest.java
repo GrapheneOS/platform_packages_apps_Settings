@@ -52,6 +52,7 @@ import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.security.simprotection.model.SimPinToggleViewModel;
 import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
+import com.android.settings.widget.SettingsMainSwitchPreference;
 import com.android.settingslib.PrimarySwitchPreference;
 import com.android.settingslib.utils.StringUtil;
 
@@ -624,6 +625,57 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         controller.updateState(pref);
 
         assertThat(pref.getSummary()).isNull();
+    }
+
+    @Test
+    public void updateState_innerToggleKey_settingsMainSwitchPreference_setsSummaryNull() {
+        SimPinProtectionToggleController controller =
+                new SimPinProtectionToggleController(
+                        mContext, "sim_pin_auto_management_toggle_inner", mAutoManagedSimPinHelper);
+        controller.init(SLOT_INDEX, mParent);
+        controller.setViewModelForTesting(mViewModelForAutoPinManagement);
+        controller.setupObservers(mParent.getViewLifecycleOwner());
+
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
+                .thenReturn(false);
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
+
+        SettingsMainSwitchPreference pref = new SettingsMainSwitchPreference(mContext);
+        controller.updateState(pref);
+
+        assertThat(pref.getSummary()).isNull();
+    }
+
+    @Test
+    public void displayPreference_settingsMainSwitchPreference_setsTitleAndSummary() {
+        SettingsMainSwitchPreference pref = new SettingsMainSwitchPreference(mContext);
+        when(mScreen.findPreference("sim_pin_auto_management_toggle_inner")).thenReturn(pref);
+
+        SimPinProtectionToggleController controller =
+                new SimPinProtectionToggleController(
+                        mContext, "sim_pin_auto_management_toggle_inner", mAutoManagedSimPinHelper);
+        controller.init(SLOT_INDEX, mParent);
+        controller.displayPreference(mScreen);
+
+        assertThat(pref.getTitle().toString())
+                .isEqualTo(mContext.getString(R.string.sim_auto_pin_management_toggle));
+        assertThat(pref.getSummary()).isNull();
+    }
+
+    @Test
+    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    public void onCheckedChanged_differentState_triggersSetChecked() {
+        mControllerForAutoPinManagement.displayPreference(mScreen);
+
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
+                .thenReturn(true);
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
+
+        mControllerForAutoPinManagement.onCheckedChanged(
+                /* buttonView= */ null, /* isChecked= */ false);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(any());
     }
 
     private void configureControllerForUiTest() {
