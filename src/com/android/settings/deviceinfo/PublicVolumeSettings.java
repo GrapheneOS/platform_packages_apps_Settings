@@ -16,8 +16,10 @@
 
 package com.android.settings.deviceinfo;
 
+import static com.android.settings.flags.Flags.enableFormattingUnmountableVolumes;
 import static com.android.settings.flags.Flags.enableRenameInPublicVolumeSettings;
 
+import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
@@ -98,6 +100,31 @@ public class PublicVolumeSettings extends SettingsPreferenceFragment {
                 && mVolume.isMountedReadable();
     }
 
+    /**
+     * Determines whether the volume is in an unmountable state.
+     *
+     * <p>Mirrors the safety constraints of {@link #isVolumeValid()}, verifying that the volume is
+     * non-null and belongs to a public volume type, but specifically validates that its state is
+     * unmountable.
+     *
+     * @return true if the volume is non-null, is a public volume, and is unmountable.
+     */
+    private boolean isVolumeUnmountable() {
+        return (mVolume != null)
+                && (mVolume.getType() == VolumeInfo.TYPE_PUBLIC)
+                && (mVolume.getState() == VolumeInfo.STATE_UNMOUNTABLE);
+    }
+
+    /**
+     * Launches the {@link StorageWizardInit} activity to prompt the user to reformat the
+     * unmountable public volume.
+     */
+    private void launchFormatWizard() {
+        final Intent intent = new Intent(getActivity(), StorageWizardInit.class);
+        intent.putExtra(VolumeInfo.EXTRA_VOLUME_ID, mVolume.getId());
+        startActivity(intent);
+    }
+
     @Override
     public int getMetricsCategory() {
         return SettingsEnums.PUBLIC_VOLUME_SETTINGS;
@@ -107,7 +134,8 @@ public class PublicVolumeSettings extends SettingsPreferenceFragment {
     public void onCreate(Bundle icicle) {
         super.onCreate(icicle);
 
-        final Context context = getActivity();
+        final Context context = getContext();
+        final Activity activity = getActivity();
 
         mIsPermittedToAdopt = UserManager.get(context).isAdminUser()
                 && !ActivityManager.isUserAMonkey();
@@ -115,10 +143,17 @@ public class PublicVolumeSettings extends SettingsPreferenceFragment {
         mStorageManager = context.getSystemService(StorageManager.class);
 
         if (DocumentsContract.ACTION_DOCUMENT_ROOT_SETTINGS.equals(
-                getActivity().getIntent().getAction())) {
-            final Uri rootUri = getActivity().getIntent().getData();
+                activity.getIntent().getAction())) {
+            final Uri rootUri = activity.getIntent().getData();
             final String fsUuid = DocumentsContract.getRootId(rootUri);
             mVolume = mStorageManager.findVolumeByUuid(fsUuid);
+
+            // Unmountable volumes can only be reformatted
+            if (enableFormattingUnmountableVolumes() && isVolumeUnmountable()) {
+                launchFormatWizard();
+                activity.finish();
+                return;
+            }
         } else {
             final String volId = getArguments().getString(VolumeInfo.EXTRA_VOLUME_ID);
             if (volId != null) {
@@ -127,7 +162,7 @@ public class PublicVolumeSettings extends SettingsPreferenceFragment {
         }
 
         if (!isVolumeValid()) {
-            getActivity().finish();
+            activity.finish();
             return;
         }
 
@@ -142,7 +177,7 @@ public class PublicVolumeSettings extends SettingsPreferenceFragment {
         mSummary = new UsageProgressBarPreference(getPrefContext());
 
         mMount = buildAction(R.string.storage_menu_mount);
-        mUnmount = new Button(getActivity());
+        mUnmount = new Button(activity);
         mUnmount.setText(R.string.storage_menu_unmount);
         mUnmount.setOnClickListener(mUnmountListener);
         mFormatPublic = buildAction(R.string.storage_menu_format_option);
