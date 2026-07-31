@@ -82,6 +82,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "all_app_list_screen",
+      "purpose": "Provides a complete list of all installed applications, enabling users to find and access management settings for specific apps.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_adaptive_connectivity",
       "purpose": "Allows users to manage adaptive connectivity features, such as automatically switching between Wi-Fi and mobile networks to ensure connection stability or optimize battery life.",
       "parameters": [],
@@ -1902,6 +1910,51 @@
       "sensitivity": "DeepLinkOnly",
       "get": {
         "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "all_app_list_screen",
+      "prefKey": "prf_app_name_list",
+      "type": "List(AnyString)",
+      "purpose": "Provides a list of package names and application names for all installed applications.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.QUERY_ALL_PACKAGES"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "all_app_list_screen",
+      "prefKey": "prf_app_version_list",
+      "type": "List(AnyString)",
+      "purpose": "Provides a list of package names and version names for all installed applications.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.QUERY_ALL_PACKAGES"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "all_app_list_screen",
+      "prefKey": "prf_package_name_list",
+      "type": "List(AnyString)",
+      "purpose": "Provides a list of package names for all installed applications.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.QUERY_ALL_PACKAGES"
+        ],
         "preconditions": []
       },
       "set": null
