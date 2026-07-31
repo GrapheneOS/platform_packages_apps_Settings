@@ -85,20 +85,28 @@ public class RecentAppStatsMixin implements LifecycleObserver, OnStart {
         ));
     }
 
-    public RecentAppStatsMixin(Context context, int maximumApps, boolean excludeProfiles) {
+    public RecentAppStatsMixin(@NonNull Context context, int maximumApps, boolean excludeProfiles,
+            @NonNull ApplicationsState applicationsState) {
         mContext = context;
         mMaximumApps = maximumApps;
         mExcludeProfiles = excludeProfiles;
         mPm = mContext.getPackageManager();
         mPowerManager = mContext.getSystemService(PowerManager.class);
         mUserManager = mContext.getSystemService(UserManager.class);
-        mApplicationsState = ApplicationsState.getInstance(
-                (Application) mContext.getApplicationContext());
+        mApplicationsState = applicationsState;
         mRecentApps = new ArrayList<>();
         mAppStatsListeners = new ArrayList<>();
+        // Initialized here to satisfy the NullAway compiler check.
+        // It is explicitly updated later in loadDisplayableRecentApps() before use.
+        mCalendar = Calendar.getInstance();
     }
 
-    public RecentAppStatsMixin(Context context, int maximumApps) {
+    public RecentAppStatsMixin(@NonNull Context context, int maximumApps, boolean excludeProfiles) {
+        this(context, maximumApps, excludeProfiles, ApplicationsState.getInstance(
+                (Application) context.getApplicationContext()));
+    }
+
+    public RecentAppStatsMixin(@NonNull Context context, int maximumApps) {
         this(context, maximumApps, false);
     }
 
