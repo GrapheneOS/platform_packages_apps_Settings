@@ -18,6 +18,7 @@ package com.android.settings.accessibility.colorfilter.ui
 
 import android.content.Context
 import android.util.AttributeSet
+import androidx.preference.PreferenceViewHolder
 import com.android.settingslib.widget.SliderPreference
 
 class ColorFilterIntensitySliderPreference
@@ -30,7 +31,25 @@ constructor(context: Context, attrs: AttributeSet? = null, defStyleAttr: Int = 0
         setTickVisible(false)
         setMax(INTENSITY_MAX)
         setMin(INTENSITY_MIN)
+
+        setLabelFormater { value -> formatIntensityDescription(value.toInt()) }
+        setExtraChangeListener { slider, value, _ ->
+            val description = formatIntensityDescription(value.toInt())
+            slider.stateDescription = description
+            setSliderStateDescription(description)
+        }
     }
+
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        getSlider()?.let { slider ->
+            val description = formatIntensityDescription(value)
+            slider.stateDescription = description
+            setSliderStateDescription(description)
+        }
+    }
+
+    private fun formatIntensityDescription(intensity: Int): String = "$intensity%"
 
     companion object {
         internal const val INTENSITY_MIN = 20
