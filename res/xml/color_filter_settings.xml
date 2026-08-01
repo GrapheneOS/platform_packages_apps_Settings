@@ -26,4 +26,17 @@
         android:summary="@string/color_filter_main_switch_summary"
         settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterMainSwitchPreferenceController"/>
 
+    <PreferenceCategory
+        android:key="color_filter_category"
+        android:title="@string/color_filter_color_picker_category_title">
+
+        <com.android.settings.accessibility.colorfilter.ui.ColorFilterIntensitySliderPreference
+            android:key="color_filter_intensity"
+            android:title="@string/color_filter_intensity_title"
+            settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterIntensityPreferenceController"/>
+    </PreferenceCategory>
+
+    <com.android.settings.accessibility.AccessibilityFooterPreference
+        android:key="color_filter_footer"
+        settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterFooterPreferenceController"/>
 </PreferenceScreen>

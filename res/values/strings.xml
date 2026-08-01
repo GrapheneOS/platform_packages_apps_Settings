@@ -15525,6 +15525,16 @@
     <string name="color_filter_state_on" translatable="false">On</string>
     <!-- Summary text indicating that the accessibility color filter feature is currently disabled (turned off). [CHAR_LIMIT=NONE] -->
     <string name="color_filter_state_off" translatable="false">Off</string>
+    <!-- Category title for the color picker section within accessibility color filter settings. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_picker_category_title" translatable="false">Color picker</string>
+    <!-- Title for the slider or preference that adjusts the intensity of the accessibility color filter. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_intensity_title" translatable="false">Intensity</string>
+    <!-- Subtitle for the color filter preference, explaining how it shifts screen hues to reduce light sensitivity, relieve eye strain, and improve contrast. [CHAR_LIMIT=NONE] -->
+    <string name="accessibility_display_color_filter_preference_subtitle" translatable="false">Color filter shifts all colors on your screen toward a target hue. This can reduce light sensitivity, relieve eye strain, and improve text contrast.</string>
+    <!-- Title for the informational 'About' section regarding the color filter feature. [CHAR_LIMIT=NONE] -->
+    <string name="accessibility_color_filter_about_title" translatable="false">About color filter</string>
+    <!-- Accessibility content description for the 'Learn more' link/footer related to the color filter settings. [CHAR_LIMIT=NONE] -->
+    <string name="accessibility_color_filter_footer_learn_more_content_description" translatable="false">Learn more about color filter</string>
     <!-- Representing daltonizer (color correction) feature is turned on -->
     <string name="daltonizer_state_on">On</string>
     <!-- Representing daltonizer (color correction) feature is turned off -->

@@ -25,6 +25,7 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
+import com.android.settingslib.metadata.preferencesapi.types.IntInRange
 
 // LINT.IfChange
 @ProvidePreferenceScreen(ColorFilterApiScreen.KEY)
@@ -62,11 +63,39 @@ class ColorFilterApiScreen :
                 }
             }
         }
+
+        preference(
+            key = KEY_COLOR_FILTER_INTENSITY,
+            purpose = R.string.accessibility_display_color_filter_intensity_level_purpose,
+            type =
+                IntInRange(
+                    min = ColorFilterIntensitySliderPreference.INTENSITY_MIN,
+                    max = ColorFilterIntensitySliderPreference.INTENSITY_MAX,
+                ),
+        ) {
+            // TODO (b/540619736): Update sensitivity after Security approval during IC review.
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                execute {
+                    val context = apiContext.asSettings().context
+                    ColorFilterDataStore(context).getInt(ColorFilterDataStore.KEY_INTENSITY)
+                        ?: ColorFilterIntensitySliderPreference.INTENSITY_MIN
+                }
+            }
+            set {
+                permissions(android.Manifest.permission.WRITE_SECURE_SETTINGS)
+                execute { value ->
+                    val context = apiContext.asSettings().context
+                    ColorFilterDataStore(context).setInt(ColorFilterDataStore.KEY_INTENSITY, value)
+                }
+            }
+        }
     }
 
     companion object {
         const val KEY = "api_color_filter_settings"
         const val KEY_COLOR_FILTER_ENABLED = "color_filter_enabled"
+        const val KEY_COLOR_FILTER_INTENSITY = "color_filter_intensity"
     }
 }
 // LINT.ThenChange(ColorFilterFragment.kt)

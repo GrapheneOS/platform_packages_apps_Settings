@@ -2303,6 +2303,24 @@
       }
     },
     {
+      "screenKey": "api_color_filter_settings",
+      "prefKey": "color_filter_intensity",
+      "type": "IntInRange:20:100:1",
+      "purpose": "Intensity level",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "api_color_mode_settings",
       "prefKey": "prf_color_mode_selector",
       "type": "GeneratedType:color_mode_options_purpose",
@@ -5073,7 +5091,7 @@
       "type": "AnyBoolean",
       "purpose": "Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "DeepLinkOnly",
       "get": {
         "permissions": [],
         "preconditions": [

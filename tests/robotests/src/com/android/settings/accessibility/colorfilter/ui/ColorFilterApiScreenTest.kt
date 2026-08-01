@@ -101,4 +101,36 @@ class ColorFilterApiScreenTest {
             tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_ENABLED, true)
         }
     }
+
+    @Test
+    fun intensityPreference_verifyMetadata() {
+        val intensityPref =
+            preferenceScreenCreator.preferences.firstOrNull {
+                it.key == ColorFilterApiScreen.KEY_COLOR_FILTER_INTENSITY
+            }
+
+        assertThat(intensityPref).isNotNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
+    fun setIntensity_flagOn_updatesDataStore() {
+        val testIntensity = ColorFilterDataStore.DEFAULT_INTENSITY + 10
+        tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_INTENSITY, testIntensity)
+
+        val retrievedIntensity = tester.get<Int>(ColorFilterApiScreen.KEY_COLOR_FILTER_INTENSITY)
+
+        assertThat(retrievedIntensity).isEqualTo(testIntensity)
+        assertThat(ColorFilterDataStore(appContext).getInt(ColorFilterDataStore.KEY_INTENSITY))
+            .isEqualTo(testIntensity)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
+    fun setIntensity_flagOff_throwsFailedFlagCheckException() {
+        assertThrows(FailedFlagCheckException::class.java) {
+            val testIntensity = ColorFilterDataStore.DEFAULT_INTENSITY + 10
+            tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_INTENSITY, testIntensity)
+        }
+    }
 }
