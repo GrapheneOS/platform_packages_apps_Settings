@@ -2142,6 +2142,7 @@
       "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
@@ -2164,12 +2165,43 @@
       "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
       },
       "set": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_billing_preference_catalyst",
+      "prefKey": "prf_data_warning_bytes",
+      "type": "AnyString",
+      "purpose": "The data warning value in bytes. The valid range can be a positive long integer or -1 (meaning the Data warning function is turned off).",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "SubscriptionId_ActiveOnly",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
@@ -2191,38 +2223,18 @@
       "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
       },
       "set": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
       }
-    },
-    {
-      "screenKey": "api_billing_preference_catalyst",
-      "prefKey": "prf_data_warning_limit_data",
-      "type": "AnyString",
-      "purpose": "Summary of the current data warning limit.",
-      "parameters": [
-        {
-          "name": "android.provider.extra.SUB_ID",
-          "type": "SubscriptionId_ActiveOnly",
-          "purpose": "The subscription ID",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [
-          "android.permission.READ_PHONE_STATE"
-        ],
-        "preconditions": []
-      },
-      "set": null
     },
     {
       "screenKey": "api_bluetooth_switchbar_screen",
