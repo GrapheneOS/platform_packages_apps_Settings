@@ -24,10 +24,7 @@ import androidx.annotation.NonNull;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
-import com.android.settings.search.BaseSearchIndexProvider;
-import com.android.settingslib.search.SearchIndexable;
 
-@SearchIndexable
 public class TouchpadAndMouseSettings extends DashboardFragment {
 
     private static final String TAG = TouchpadAndMouseSettings.class.getSimpleName();
@@ -59,12 +56,4 @@ public class TouchpadAndMouseSettings extends DashboardFragment {
     protected int getPreferenceScreenResId() {
         return R.xml.touchpad_and_mouse_settings;
     }
-
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.touchpad_and_mouse_settings) {
-                @Override
-                protected boolean isPageSearchEnabled(Context context) {
-                    return false;
-                }
-            };
 }
