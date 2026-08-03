@@ -108,72 +108,52 @@ class SupervisionPinRecoveryActivity : FragmentActivity() {
     }
 
     private fun startVerification() {
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            val supervisionManager = getSystemService(SupervisionManager::class.java)
-            val recoveryInfo = supervisionManager?.getSupervisionRecoveryInfo()
-
-            // If there is a recovery email set, default to the existing email recovery flow.
-            if (recoveryInfo != null) {
-                val verifiedEmailRecoveryIntent =
-                    SupervisionIntentProvider.getPinRecoveryIntent(
-                        this,
-                        SupervisionIntentProvider.PinRecoveryAction.VERIFY,
-                    )
-                if (verifiedEmailRecoveryIntent != null) {
-                    verifiedEmailRecoveryIntent.apply {
-                        putExtra(EXTRA_SUPERVISION_RECOVERY_INFO, recoveryInfo)
-                        verificationLauncher.launch(this)
-                    }
-                    return
-                }
-            }
-
-            // Get other approval methods
-            val binder = ServiceManager.getService(Context.SUPERVISION_SERVICE)
-            val iSupervisionManager = ISupervisionManager.Stub.asInterface(binder)
-            val approvalMethods =
-                iSupervisionManager.querySupervisionApprovalActivities(getUserId())
-
-            when (approvalMethods.size) {
-                0 -> {
-                    setResultCanceledAndFinish("No supervision recovery methods available.")
-                }
-                1 -> {
-                    // If there's only one supervision authentication method, go directly to that
-                    // method.
-                    val resolveInfo = approvalMethods[0]
-                    val activityInfo = resolveInfo.activityInfo
-                    val intent =
-                        Intent(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL).apply {
-                            component = ComponentName(activityInfo.packageName, activityInfo.name)
-                            putExtra(EXTRA_SUPERVISION_RECOVERY_INFO, recoveryInfo)
-                        }
-                    verificationLauncher.launch(intent)
-                }
-                else -> {
-                    // If there are multiple available supervision methods, show a picker UI.
-                    showApprovalMethodChooser(approvalMethods)
-                }
-            }
-        } else {
-            // Original logic when flag is off
-            val emailRecoveryIntent =
+        val supervisionManager = getSystemService(SupervisionManager::class.java)
+        val recoveryInfo = supervisionManager?.getSupervisionRecoveryInfo()
+        // If there is a recovery email set, default to the existing email recovery flow.
+        if (recoveryInfo != null) {
+            val verifiedEmailRecoveryIntent =
                 SupervisionIntentProvider.getPinRecoveryIntent(
                     this,
                     SupervisionIntentProvider.PinRecoveryAction.VERIFY,
                 )
-            if (emailRecoveryIntent != null) {
-                val supervisionManager = getSystemService(SupervisionManager::class.java)
-                val recoveryInfo = supervisionManager?.getSupervisionRecoveryInfo()
-
-                emailRecoveryIntent.apply {
+            if (verifiedEmailRecoveryIntent != null) {
+                verifiedEmailRecoveryIntent.apply {
                     putExtra(EXTRA_SUPERVISION_RECOVERY_INFO, recoveryInfo)
                     verificationLauncher.launch(this)
                 }
-            } else {
-                setResultCanceledAndFinish("No supervision recovery methods available.")
+                return
             }
         }
+
+        // Get other approval methods
+        val binder = ServiceManager.getService(Context.SUPERVISION_SERVICE)
+        val iSupervisionManager = ISupervisionManager.Stub.asInterface(binder)
+        val approvalMethods =
+            iSupervisionManager.querySupervisionApprovalActivities(getUserId())
+
+        when (approvalMethods.size) {
+            0 -> {
+                setResultCanceledAndFinish("No supervision recovery methods available.")
+            }
+            1 -> {
+                // If there's only one supervision authentication method, go directly to that
+                // method.
+                val resolveInfo = approvalMethods[0]
+                val activityInfo = resolveInfo.activityInfo
+                val intent =
+                    Intent(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL).apply {
+                        component = ComponentName(activityInfo.packageName, activityInfo.name)
+                        putExtra(EXTRA_SUPERVISION_RECOVERY_INFO, recoveryInfo)
+                    }
+                verificationLauncher.launch(intent)
+            }
+            else -> {
+                // If there are multiple available supervision methods, show a picker UI.
+                showApprovalMethodChooser(approvalMethods)
+            }
+        }
+
     }
 
     private fun showApprovalMethodChooser(approvalMethods: List<ResolveInfo>) {
@@ -346,9 +326,7 @@ class SupervisionPinRecoveryActivity : FragmentActivity() {
                     DevicePolicyManager.PASSWORD_QUALITY_NUMERIC,
                 )
                 putExtra(Intent.EXTRA_USER_ID, supervisingUserHandle()?.identifier)
-                if (Flags.enableSupervisionSettingsUiUpdates()) {
-                    putExtra(ChooseLockPassword.EXTRA_KEY_FOR_SUPERVISION_RESET, true)
-                }
+                putExtra(ChooseLockPassword.EXTRA_KEY_FOR_SUPERVISION_RESET, true)
             }
         setPinLauncher.launch(intent)
     }

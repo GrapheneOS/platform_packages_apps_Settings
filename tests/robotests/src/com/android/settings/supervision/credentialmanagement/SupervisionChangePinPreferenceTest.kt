@@ -18,7 +18,6 @@ package com.android.settings.supervision.credentialmanagement
 import android.app.Activity
 import android.app.KeyguardManager
 import android.app.admin.DevicePolicyManager
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.ContextWrapper
 import android.content.Intent
@@ -143,7 +142,6 @@ class SupervisionChangePinPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onPreferenceClick_setsSupervisionResetExtra() {
         val widget: Preference = preference.createAndBindWidget(context)
         mockLifeCycleContext.stub {

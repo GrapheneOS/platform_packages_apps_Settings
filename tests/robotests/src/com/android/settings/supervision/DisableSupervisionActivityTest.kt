@@ -19,7 +19,6 @@ import android.app.Activity
 import android.app.admin.DevicePolicyManager
 import android.app.role.RoleManager
 import android.app.supervision.SupervisionManager
-import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
@@ -228,29 +227,6 @@ class DisableSupervisionActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onCreate_multipleSupervisedUsers_disablesSupervisionAndKeepsData() {
-        mockRoleManager.stub {
-            on { getRoleHolders(RoleManager.ROLE_SUPERVISION) } doReturn listOf(CALLING_PACKAGE)
-        }
-        mockSupervisionManager.stub {
-            on { isSupervisionEnabledForUser(MAIN_USER_ID) } doReturn true
-            on { isSupervisionEnabledForUser(SECONDARY_USER_ID) } doReturn true
-            on { isSupervisionEnabledForUser(SUPERVISING_USER_ID) } doReturn false
-        }
-
-        mActivityController.create()
-
-        verify(mockSupervisionManager).setSupervisionEnabled(false)
-        verify(mockSupervisionManager, never()).setSupervisionRecoveryInfo(any())
-        verify(mockUserManager, never()).removeUserEvenWhenDisallowed(any<Int>())
-        verifyRemoveSupervisionRole(/* times= */ 1).firstValue.accept(true) // Role removal succeeds
-        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
-        assertThat(mActivity.isFinishing).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onCreate_enableSupervisionSettingsUiUpdates_multipleSupervisedUsers_disablesSupervisionAndKeepsData() {
         mockRoleManager.stub {
             on { getRoleHolders(RoleManager.ROLE_SUPERVISION) } doReturn listOf(CALLING_PACKAGE)

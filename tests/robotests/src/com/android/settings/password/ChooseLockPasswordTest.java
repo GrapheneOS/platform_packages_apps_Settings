@@ -197,7 +197,6 @@ public class ChooseLockPasswordTest {
     }
 
     @Test
-    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     public void intentBuilder_setForSupervisionReset_shouldAddExtra() {
         Intent intent = new IntentBuilder(application)
                 .setForSupervisionReset(true)

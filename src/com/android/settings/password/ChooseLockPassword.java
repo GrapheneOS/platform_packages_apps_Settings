@@ -506,8 +506,7 @@ public class ChooseLockPassword extends SettingsActivity {
                     if (profile.equals(ProfileType.Private)) {
                         return context.getString(numericHintForPrivateProfile);
                     } else if (profile.equals(ProfileType.Supervising)) {
-                        if (android.app.supervision.flags.Flags.enableSupervisionSettingsUiUpdates()
-                                && type == TYPE_SUPERVISION_RESET) {
+                        if (type == TYPE_SUPERVISION_RESET) {
                             return context.getString(numericHintForSupervisingProfileReset);
                         }
                         return context.getString(numericHintForSupervisingProfile);
@@ -567,14 +566,12 @@ public class ChooseLockPassword extends SettingsActivity {
             mForFace = intent.getBooleanExtra(ChooseLockSettingsHelper.EXTRA_KEY_FOR_FACE, false);
             mForBiometrics = intent.getBooleanExtra(
                     ChooseLockSettingsHelper.EXTRA_KEY_FOR_BIOMETRICS, false);
-            if (android.app.supervision.flags.Flags.enableSupervisionSettingsUiUpdates()) {
-                mForSupervisionReset = intent.getBooleanExtra(
-                        EXTRA_KEY_FOR_SUPERVISION_RESET, false);
-                if (savedInstanceState != null
-                        && savedInstanceState.containsKey(EXTRA_KEY_FOR_SUPERVISION_RESET)) {
-                    mForSupervisionReset =
-                            savedInstanceState.getBoolean(EXTRA_KEY_FOR_SUPERVISION_RESET);
-                }
+            mForSupervisionReset = intent.getBooleanExtra(
+                    EXTRA_KEY_FOR_SUPERVISION_RESET, false);
+            if (savedInstanceState != null
+                    && savedInstanceState.containsKey(EXTRA_KEY_FOR_SUPERVISION_RESET)) {
+                mForSupervisionReset =
+                        savedInstanceState.getBoolean(EXTRA_KEY_FOR_SUPERVISION_RESET);
             }
             mIsExpressiveStyle = intent.getBooleanExtra(
                     ChooseLockSettingsHelper.EXTRA_KEY_USE_EXPRESSIVE_STYLE, false);
@@ -812,8 +809,7 @@ public class ChooseLockPassword extends SettingsActivity {
         }
 
         protected int getStageType() {
-            if (android.app.supervision.flags.Flags.enableSupervisionSettingsUiUpdates()
-                    && mForSupervisionReset) {
+            if (mForSupervisionReset) {
                 return Stage.TYPE_SUPERVISION_RESET;
             } else if (mForFingerprint) {
                 return Stage.TYPE_FINGERPRINT;

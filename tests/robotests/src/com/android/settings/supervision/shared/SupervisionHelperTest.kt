@@ -20,7 +20,6 @@ import android.app.admin.DevicePolicyManager
 import android.app.role.RoleManager
 import android.app.supervision.ISupervisionManager
 import android.app.supervision.SupervisionManager
-import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
 import android.content.ContextWrapper
@@ -199,27 +198,6 @@ class SupervisionHelperTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun deleteSupervisionData_secondaryUserSupervised_keepsSupervisionData() {
-        mockUserManager.stub {
-            on { users } doReturn listOf(MAIN_USER, SECONDARY_USER, SUPERVISING_PROFILE)
-        }
-        mockSupervisionManager.stub {
-            on { isSupervisionEnabledForUser(MAIN_USER_ID) } doReturn true
-            on { isSupervisionEnabledForUser(SECONDARY_USER_ID) } doReturn true
-            on { isSupervisionEnabledForUser(SUPERVISING_USER_ID) } doReturn false
-        }
-
-        val result = context.deleteSupervisionData(disableSupervision = true)
-
-        assertThat(result).isFalse()
-        verify(mockSupervisionManager, never()).setSupervisionEnabled(any())
-        verify(mockSupervisionManager, never()).setSupervisionRecoveryInfo(any())
-        verify(mockUserManager, never()).removeUserEvenWhenDisallowed(any<Int>())
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun deleteSupervisionData_secondaryUserSupervised_deletesSupervisionData() {
         mockUserManager.stub {
             on { users } doReturn listOf(MAIN_USER, SECONDARY_USER, SUPERVISING_PROFILE)
@@ -240,7 +218,6 @@ class SupervisionHelperTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun deleteSupervisionData_doNotDisableSupervision() {
         mockUserManager.stub {
             on { users } doReturn listOf(MAIN_USER, SECONDARY_USER, SUPERVISING_PROFILE)

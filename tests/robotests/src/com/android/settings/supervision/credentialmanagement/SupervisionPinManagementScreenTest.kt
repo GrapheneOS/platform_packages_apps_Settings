@@ -119,14 +119,6 @@ class SupervisionPinManagementScreenTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun getTitle_withoutUiUpdates() {
-        assertThat(supervisionPinManagementScreen.title)
-            .isEqualTo(R.string.supervision_pin_management_preference_title)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun getTitle() {
         assertThat(supervisionPinManagementScreen.title)
             .isEqualTo(R.string.supervision_manage_pin_preference_title)
@@ -145,23 +137,6 @@ class SupervisionPinManagementScreenTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun getDescription_recoveryInfoMissing_addPinRecovery() {
-        whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
-
-        assertThat(supervisionPinManagementScreen.getSummary(context))
-            .isEqualTo(
-                context.getString(R.string.supervision_pin_management_preference_summary_add)
-            )
-        assertThat(supervisionPinManagementScreen.getIcon(context))
-            .isEqualTo(R.drawable.exclamation_icon)
-    }
-
-    @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
     fun getDescription_shouldShowPinRecoveryRemindersAndrecoveryInfoMissing_addPinRecovery() {
         whenever(mockISupervisionManager.hasValidRecoveryMethod(any())).thenReturn(false)
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
@@ -176,32 +151,6 @@ class SupervisionPinManagementScreenTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun getDescription_recoveryNotVerified_verifyPinRecovery() {
-        val recoveryInfo =
-            SupervisionRecoveryInfo(
-                /* accountName */ "email",
-                /* accountType */ "default",
-                /* state */ STATE_PENDING,
-                /* accountData */ null,
-            )
-        whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(recoveryInfo)
-
-        assertThat(supervisionPinManagementScreen.getSummary(context))
-            .isEqualTo(
-                context.getString(
-                    R.string.supervision_pin_management_preference_summary_verify_recovery
-                )
-            )
-        assertThat(supervisionPinManagementScreen.getIcon(context))
-            .isEqualTo(R.drawable.exclamation_icon)
-    }
-
-    @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
     fun getDescription_shouldShowPinRecoveryRemindersAndRecoveryNotVerified_verifyPinRecovery() {
         whenever(mockISupervisionManager.hasValidRecoveryMethod(any())).thenReturn(false)
         val recoveryInfo =
@@ -224,43 +173,9 @@ class SupervisionPinManagementScreenTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
     fun getDescription_shouldNotShowPinRecoveryReminders_noSummary() {
         whenever(mockISupervisionManager.hasValidRecoveryMethod(any())).thenReturn(true)
-
-        assertThat(supervisionPinManagementScreen.getSummary(context)).isNull()
-        assertThat(supervisionPinManagementScreen.getIcon(context))
-            .isEqualTo(R.drawable.ic_pin_outline)
-    }
-
-    @Test
-    @DisableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
-    fun getDescription_recoveryFlagDisabled_noSummary() {
-        whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
-
-        assertThat(supervisionPinManagementScreen.getSummary(context)).isNull()
-        assertThat(supervisionPinManagementScreen.getIcon(context))
-            .isEqualTo(R.drawable.ic_pin_outline)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun getDescription_recoverySetup_noSummary() {
-        val recoveryInfo =
-            SupervisionRecoveryInfo(
-                /* accountName */ "email",
-                /* accountType */ "default",
-                /* state */ STATE_VERIFIED,
-                /* accountData */ null,
-            )
-        whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(recoveryInfo)
 
         assertThat(supervisionPinManagementScreen.getSummary(context)).isNull()
         assertThat(supervisionPinManagementScreen.getIcon(context))

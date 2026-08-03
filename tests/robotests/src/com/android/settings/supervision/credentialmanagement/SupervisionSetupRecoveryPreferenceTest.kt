@@ -145,14 +145,12 @@ class SupervisionSetupRecoveryPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun getIcon_shouldDisplayPinRecoveryReminders_exclamationIconExists() {
         whenever(mockISupervisionManager.hasValidRecoveryMethod(any())).thenReturn(false)
         assertThat(preference.getIcon(context)).isEqualTo(R.drawable.exclamation_icon)
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun getIcon_shouldNotDisplayPinRecoveryReminders_exclamationIconDoesNotExist() {
         whenever(mockISupervisionManager.hasValidRecoveryMethod(any())).thenReturn(true)
         assertThat(preference.getIcon(context)).isEqualTo(0)

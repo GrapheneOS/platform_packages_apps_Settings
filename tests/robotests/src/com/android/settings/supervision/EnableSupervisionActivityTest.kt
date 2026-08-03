@@ -73,7 +73,6 @@ import org.robolectric.shadows.ShadowDialog
 
 @Config(shadows = [SettingsShadowResources::class])
 @RunWith(AndroidJUnit4::class)
-@EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
 class EnableSupervisionActivityTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 

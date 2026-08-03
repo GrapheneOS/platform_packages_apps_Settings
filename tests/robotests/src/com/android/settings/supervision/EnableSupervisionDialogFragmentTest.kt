@@ -16,7 +16,6 @@
 
 package com.android.settings.supervision
 
-import android.app.supervision.flags.Flags
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.os.Looper
@@ -44,7 +43,6 @@ class EnableSupervisionDialogFragmentTest {
     private val supervisionPackageName = "com.test.app"
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onCreateDialog_flagEnabled_showsUpdatedTitleAndWarning() {
         val controller: ActivityController<FragmentActivity> =
             Robolectric.buildActivity(FragmentActivity::class.java)

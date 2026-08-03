@@ -18,7 +18,6 @@ package com.android.settings.supervision.credentialmanagement
 import android.app.Activity
 import android.app.admin.DevicePolicyManager
 import android.app.settings.SettingsEnums.ACTION_SUPERVISION_CHANGE_PIN
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
 import android.util.Log
@@ -113,9 +112,7 @@ class SupervisionChangePinPreference :
                     DevicePolicyManager.PASSWORD_QUALITY_NUMERIC,
                 )
                 putExtra(Intent.EXTRA_USER_ID, supervisingUserHandle?.identifier)
-                if (Flags.enableSupervisionSettingsUiUpdates()) {
-                    putExtra(ChooseLockPassword.EXTRA_KEY_FOR_SUPERVISION_RESET, true)
-                }
+                putExtra(ChooseLockPassword.EXTRA_KEY_FOR_SUPERVISION_RESET, true)
             }
         changePinLauncher.launch(intent)
         return true

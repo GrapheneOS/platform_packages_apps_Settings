@@ -72,14 +72,7 @@ class SupervisionPinRecoveryPreference :
         if (!Flags.enableSupervisionPinRecoveryScreen()) {
             return false
         }
-
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            return context.canLaunchPinRecovery()
-        }
-
-        return context
-            .getSystemService(SupervisionManager::class.java)
-            ?.getSupervisionRecoveryInfo() != null
+        return context.canLaunchPinRecovery()
     }
 
     override fun onCreate(context: PreferenceLifecycleContext) {
@@ -106,19 +99,17 @@ class SupervisionPinRecoveryPreference :
                 )
                 .show()
         }
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            if (
-                result.resultCode == Activity.RESULT_CANCELED &&
-                    !lifeCycleContext.isSupervisingCredentialSet()
-            ) {
-                // Navigate back to the dashboard.
-                val activity =
-                    (lifeCycleContext.baseContext.getActivity()
-                        as? androidx.activity.ComponentActivity)
-                activity?.onBackPressedDispatcher?.onBackPressed()
-            }
-            lifeCycleContext.notifyPreferenceChange(KEY)
+        if (
+            result.resultCode == Activity.RESULT_CANCELED &&
+                !lifeCycleContext.isSupervisingCredentialSet()
+        ) {
+            // Navigate back to the dashboard.
+            val activity =
+                (lifeCycleContext.baseContext.getActivity()
+                    as? androidx.activity.ComponentActivity)
+            activity?.onBackPressedDispatcher?.onBackPressed()
         }
+        lifeCycleContext.notifyPreferenceChange(KEY)
     }
 
     override fun onPreferenceClick(preference: Preference): Boolean {
