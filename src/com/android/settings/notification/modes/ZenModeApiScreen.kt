@@ -71,12 +71,12 @@ class ZenModeApiScreen :
             get { execute { requireMode().isActive } }
 
             set {
-                preconditions(
+                precondition(
                     "To be activated, a mode must be enabled. Moreover, not all modes can be activated manually, but any active mode can be deactivated"
                 ) {
                     val mode = requireMode()
                     if (!mode.isEnabled) {
-                        return@preconditions Custom(
+                        return@precondition Custom(
                             "Mode '${mode.name}' is disabled",
                             stability = PreconditionStability.UNSTABLE,
                         )
@@ -84,15 +84,15 @@ class ZenModeApiScreen :
                     if (mode.isActive) {
                         // Even if the mode doesn't support manual activation, deactivating
                         // is always allowed.
-                        return@preconditions Allowed
+                        return@precondition Allowed
                     }
                     if (!mode.isManualInvocationAllowed) {
-                        return@preconditions Custom(
+                        return@precondition Custom(
                             "Mode '${mode.name}' doesn't allow manual activation",
                             stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
-                        return@preconditions Allowed
+                        return@precondition Allowed
                     }
                 }
 

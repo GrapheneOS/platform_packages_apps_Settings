@@ -54,7 +54,7 @@ class ZenModeNotifVisApiScreen :
             prepareScreenExtras { extras -> modeToExtras(extras) }
         }
 
-        preconditions(
+        precondition(
             "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
         ) {
             validateMode(

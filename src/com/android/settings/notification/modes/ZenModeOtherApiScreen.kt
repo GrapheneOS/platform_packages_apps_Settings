@@ -55,7 +55,7 @@ class ZenModeOtherApiScreen :
             prepareScreenExtras { extras -> modeToExtras(extras) }
         }
 
-        preconditions(
+        precondition(
             "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
         ) {
             validateMode(

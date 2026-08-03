@@ -54,7 +54,7 @@ class ZenModeCallsApiScreen :
             prepareScreenExtras { extras -> modeToExtras(extras) }
         }
 
-        preconditions(
+        precondition(
             "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
         ) {
             validateMode(
