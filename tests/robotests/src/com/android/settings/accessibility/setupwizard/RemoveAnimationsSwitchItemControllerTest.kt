@@ -75,14 +75,14 @@ class RemoveAnimationsSwitchItemControllerTest {
     @Before
     fun setUp() {
         SettingsShadowResources.overrideResource(
-            R.bool.config_enable_remove_animations_in_setup_wizard,
+            R.bool.config_allow_remove_animations_in_setup_wizard,
             true,
         )
         controller = RemoveAnimationsSwitchItemController(context, item)
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onStart_itemIsVisible() {
         controller.onStart()
 
@@ -90,7 +90,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun bindData_animationsEnabled_itemIsNotChecked() {
         RemoveAnimationsPreference.setAnimationEnabled(context, true)
 
@@ -100,7 +100,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun bindData_animationsDisabled_itemIsChecked() {
         RemoveAnimationsPreference.setAnimationEnabled(context, false)
 
@@ -110,7 +110,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun dataStoreChange_updatesItemIsChecked() {
         RemoveAnimationsPreference.setAnimationEnabled(context, true)
         controller.onStart()
@@ -123,7 +123,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onCheckedChange_checkedTrue_disablesAnimations() {
         RemoveAnimationsPreference.setAnimationEnabled(context, true)
         controller.bindData(item)
@@ -134,7 +134,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onCheckedChange_checkedFalse_enablesAnimations() {
         RemoveAnimationsPreference.setAnimationEnabled(context, false)
         controller.bindData(item)
@@ -145,10 +145,10 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun bindData_unavailable_itemIsNotVisible() {
         SettingsShadowResources.overrideResource(
-            R.bool.config_enable_remove_animations_in_setup_wizard,
+            R.bool.config_allow_remove_animations_in_setup_wizard,
             false,
         )
 
@@ -158,7 +158,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun bindData_nullAnimationScales_itemIsNotChecked() {
         val store = SettingsGlobalStore.get(context)
         for (key in animationKeys) {
@@ -171,7 +171,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onStop_afterOnStart_removesObservers() {
         RemoveAnimationsPreference.setAnimationEnabled(context, true)
         controller.onStart()
@@ -185,7 +185,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onStop_whenObserverIsNull_doesNotCrash() {
         controllerWithMockStore.onStop()
 
@@ -193,10 +193,10 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onStart_unavailable_doesNotRegisterObserver() {
         SettingsShadowResources.overrideResource(
-            R.bool.config_enable_remove_animations_in_setup_wizard,
+            R.bool.config_allow_remove_animations_in_setup_wizard,
             false,
         )
 
@@ -206,7 +206,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onStart_withMockStore_registersObserverWithCorrectKey() {
         controllerWithMockStore.onStart()
 
@@ -215,7 +215,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onStop_withMockStore_removesRegisteredObserver() {
         val captor = argumentCaptor<KeyedObserver<String>>()
         controllerWithMockStore.onStart()
@@ -224,11 +224,12 @@ class RemoveAnimationsSwitchItemControllerTest {
 
         controllerWithMockStore.onStop()
 
-        verify(mockDataStore).removeObserver(eq(RemoveAnimationsPreference.KEY), eq(capturedObserver))
+        verify(mockDataStore)
+            .removeObserver(eq(RemoveAnimationsPreference.KEY), eq(capturedObserver))
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun bindData_withMockStore_setsInitialSwitchStateFromDataStore() {
         mockDataStore.stub { on { getBoolean(eq(RemoveAnimationsPreference.KEY)) } doReturn true }
 
@@ -238,7 +239,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun dataStoreChange_withMockStore_triggersRebind() {
         val captor = argumentCaptor<KeyedObserver<String>>()
         controllerWithMockStore.onStart()
@@ -250,7 +251,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun switchToggle_withMockStore_updatesDataStore() {
         val listenerCaptor = argumentCaptor<SwitchItem.OnCheckedChangeListener>()
         controllerWithMockStore.bindData(mockSwitchItem)
@@ -263,7 +264,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onItemSelected_withMockStore_togglesSwitchState() {
         mockSwitchItem.stub { on { isChecked } doReturn false }
 
@@ -273,7 +274,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @DisableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun bindData_flagDisabled_itemIsNotVisible() {
         controller.bindData(item)
 
@@ -281,7 +282,7 @@ class RemoveAnimationsSwitchItemControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun xmlItem_hasExpectedTitleAndSummary() {
         val item =
             ItemInflater(context)

@@ -153,10 +153,10 @@ class AccessibilitySetupWizardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onViewCreated_removeAnimationsConfigEnabled_showsRemoveAnimationsItem() {
         SettingsShadowResources.overrideResource(
-            R.bool.config_enable_remove_animations_in_setup_wizard,
+            R.bool.config_allow_remove_animations_in_setup_wizard,
             true,
         )
 
@@ -171,10 +171,10 @@ class AccessibilitySetupWizardFragmentTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    @EnableFlags(Flags.FLAG_ALLOW_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
     fun onViewCreated_removeAnimationsConfigDisabled_hidesRemoveAnimationsItem() {
         SettingsShadowResources.overrideResource(
-            R.bool.config_enable_remove_animations_in_setup_wizard,
+            R.bool.config_allow_remove_animations_in_setup_wizard,
             false,
         )
 
