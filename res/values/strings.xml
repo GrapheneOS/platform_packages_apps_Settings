@@ -15045,6 +15045,8 @@
 
     <!-- Brightness category name in Display Settings [CHAR LIMIT=none] -->
     <string name="category_name_brightness">Brightness</string>
+    <!-- Brightness category name in Display Settings on desktop devices [CHAR LIMIT=none] -->
+    <string name="category_name_brightness_desktop">Internal display brightness</string>
     <!-- Lock screen category name in Display Settings [CHAR LIMIT=none] -->
     <string name="category_name_lock_display">Lock display</string>
     <!-- Appearance category name in Display Settings [CHAR LIMIT=none] -->

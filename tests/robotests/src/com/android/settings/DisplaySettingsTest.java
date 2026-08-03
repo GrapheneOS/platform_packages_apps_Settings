@@ -85,6 +85,33 @@ public class DisplaySettingsTest {
 
         Mockito.verify(mockCategory).setVisible(false);
     }
+
+    @Test
+    public void renameBrightnessCategory_desktopUiEnabled_renamesBrightnessCategory() {
+        android.os.SystemProperties.set("persist.sys.settings.enable_desktop_ui", "true");
+        final DisplaySettings fragment = new DisplaySettings();
+        final PreferenceScreen mockScreen = Mockito.mock(PreferenceScreen.class);
+        final PreferenceCategory mockCategory = Mockito.mock(PreferenceCategory.class);
+        Mockito.doReturn(mockCategory).when(mockScreen).findPreference("category_brightness");
+
+        fragment.renameBrightnessCategory(mockScreen);
+
+        Mockito.verify(mockCategory).setTitle(R.string.category_name_brightness_desktop);
+        android.os.SystemProperties.set("persist.sys.settings.enable_desktop_ui", "false");
+    }
+
+    @Test
+    public void renameBrightnessCategory_desktopUiDisabled_keepsDefaultBrightnessCategory() {
+        android.os.SystemProperties.set("persist.sys.settings.enable_desktop_ui", "false");
+        final DisplaySettings fragment = new DisplaySettings();
+        final PreferenceScreen mockScreen = Mockito.mock(PreferenceScreen.class);
+        final PreferenceCategory mockCategory = Mockito.mock(PreferenceCategory.class);
+        Mockito.doReturn(mockCategory).when(mockScreen).findPreference("category_brightness");
+
+        fragment.renameBrightnessCategory(mockScreen);
+
+        Mockito.verify(mockCategory, Mockito.never()).setTitle(Mockito.anyInt());
+        Mockito.verify(mockCategory, Mockito.never()).setTitle(Mockito.any(CharSequence.class));
+    }
 }
-// LINT.ThenChange(com.android.settings.display.DisplayScreenTest.kt,
-// com.android.settings.display.DisplayApiScreenTest.kt)
+// LINT.ThenChange(display/DisplayScreenTest.kt, display/DisplayApiScreenTest.kt)
