@@ -395,11 +395,13 @@
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "permissions": [],
-      "preconditions": []
+      "preconditions": [
+        "User restriction 'no_config_screen_timeout' must not be set."
+      ]
     },
     {
       "screenKey": "api_screensaver",
-      "purpose": "Allows users to manage the device's screensaver (Dream) settings, including when the screensaver is shown, what content is displayed, and low-light mode options.",
+      "purpose": "Allows users to manage the device's screen saver settings, including when the screen saver is shown, what content is displayed, and low-light mode options.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "permissions": [],
@@ -2142,6 +2144,7 @@
       "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
@@ -2164,12 +2167,43 @@
       "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
       },
       "set": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_billing_preference_catalyst",
+      "prefKey": "prf_data_warning_bytes",
+      "type": "AnyString",
+      "purpose": "The data warning value in bytes. The valid range can be a positive long integer or -1 (meaning the Data warning function is turned off).",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "SubscriptionId_ActiveOnly",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
@@ -2191,38 +2225,18 @@
       "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
       },
       "set": {
         "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
       }
-    },
-    {
-      "screenKey": "api_billing_preference_catalyst",
-      "prefKey": "prf_data_warning_limit_data",
-      "type": "AnyString",
-      "purpose": "Summary of the current data warning limit.",
-      "parameters": [
-        {
-          "name": "android.provider.extra.SUB_ID",
-          "type": "SubscriptionId_ActiveOnly",
-          "purpose": "The subscription ID",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [
-          "android.permission.READ_PHONE_STATE"
-        ],
-        "preconditions": []
-      },
-      "set": null
     },
     {
       "screenKey": "api_bluetooth_switchbar_screen",
@@ -3215,6 +3229,49 @@
       "set": null
     },
     {
+      "screenKey": "api_screen_timeout",
+      "prefKey": "prf_screen_timeout_selector",
+      "type": "CustomEnum:com.android.settings.display.ScreenTimeoutOption",
+      "purpose": "The current screen timeout duration",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "User restriction 'no_config_screen_timeout' must not be set."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SETTINGS"
+        ],
+        "preconditions": [
+          "The selected screen timeout must not exceed the maximum allowed screen timeout.",
+          "User restriction 'no_config_screen_timeout' must not be set."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_screensaver",
+      "prefKey": "prf_screen_saver_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the screen saver activates when the device is idle or docked.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support screen saver."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support screen saver."
+        ]
+      }
+    },
+    {
       "screenKey": "api_screensaver",
       "prefKey": "prf_screen_saver_low_light_mode_enabled",
       "type": "AnyBoolean",
@@ -3224,13 +3281,13 @@
       "get": {
         "permissions": [],
         "preconditions": [
-          "The device must support low light mode for screensaver."
+          "The device must support low light mode for screen saver."
         ]
       },
       "set": {
         "permissions": [],
         "preconditions": [
-          "The device must support low light mode for screensaver."
+          "The device must support low light mode for screen saver."
         ]
       }
     },
@@ -3238,19 +3295,19 @@
       "screenKey": "api_screensaver",
       "prefKey": "prf_screen_saver_when_to_start_selector",
       "type": "WhenToDream",
-      "purpose": "Controls when the screensaver (Dream) is activated, such as while charging, while docked, while upright and charging, or never.",
+      "purpose": "Controls when the screen saver is activated, such as while charging, while docked, while upright and charging, or never.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
-          "The device must support configuring when to start screensaver."
+          "The device must support configuring when to start screen saver."
         ]
       },
       "set": {
         "permissions": [],
         "preconditions": [
-          "The device must support configuring when to start screensaver."
+          "The device must support configuring when to start screen saver."
         ]
       }
     },

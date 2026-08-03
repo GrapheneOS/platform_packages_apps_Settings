@@ -168,9 +168,11 @@
     <string name="daltonizer_mode_selector_preconditions" translatable="false">Color correction must be on.</string>
     <string name="daltonizer_mode_selector_invalid_preference" translatable="false">Color correction is turned off.</string>
     <string name="auto_brightness_disallowed" translatable="false">Auto-brightness has disabled by device administrator.</string>
-    <string name="when_to_dream_preconditions" translatable="false">The device must support configuring when to start screensaver.</string>
-    <string name="when_to_dream_unavailable" translatable="false">The device does not support configuring when to start screensaver.</string>
-    <string name="low_light_mode_preconditions" translatable="false">The device must support low light mode for screensaver.</string>
+    <string name="when_to_dream_preconditions" translatable="false">The device must support configuring when to start screen saver.</string>
+    <string name="when_to_dream_unavailable" translatable="false">The device does not support configuring when to start screen saver.</string>
+    <string name="low_light_mode_preconditions" translatable="false">The device must support low light mode for screen saver.</string>
+    <string name="screen_saver_preconditions" translatable="false">The device must support screen saver.</string>
+    <string name="screen_saver_unsupported" translatable="false">Screen saver is not supported on this device.</string>
     <string name="use_nfc_preconditions" translatable="false">The device must have near field communication(NFC) capability.</string>
     <string name="use_nfc_unavailable" translatable="false">NFC is not available on this device.</string>
     <string name="require_device_unlock_for_nfc_preconditions" translatable="false">The device must support the require device unlock for NFC payments feature.</string>
@@ -206,6 +208,7 @@
     <string name="keyboard_repeat_keys_unsupported" translatable="false">Keyboard repeat keys are not supported without a physical keyboard.</string>
     <string name="android_os_verification_precondition" translatable="false">Requires OEM support for Android OS verification.</string>
     <string name="android_os_verification_unsupported" translatable="false">This device does not support Android OS verification.</string>
+    <string name="screen_timeout_value_precondition" translatable="false">The selected screen timeout must not exceed the maximum allowed screen timeout.</string>
     <string name="screen_pinning_screen_preconditions" translatable="false">Screen pinning must be supported by the device configuration.</string>
     <string name="screen_pinning_unsupported" translatable="false">Screen pinning is not supported on this device.</string>
     <string name="screen_pinning_use_screen_lock_preconditions" translatable="false">App pinning must be enabled.</string>

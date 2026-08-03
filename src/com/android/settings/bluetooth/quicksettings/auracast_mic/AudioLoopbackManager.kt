@@ -73,6 +73,9 @@ open class AudioLoopbackManager(private val context: Context) {
 
     @Volatile private var audioTrack: AudioTrack? = null
     private val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
+    private val audioManager: AudioManager? by lazy {
+        context.getSystemService(AudioManager::class.java)
+    }
     private var successfulStartTimeMillis: Long = 0L
     private var preferredRecordingDeviceId = 0
     private var preferredPlaybackDeviceId = 0
@@ -136,7 +139,6 @@ open class AudioLoopbackManager(private val context: Context) {
 
     private fun getDeviceInfo(deviceId: Int, direction: Int): AudioDeviceInfo? {
         if (deviceId == 0) return null // Auto
-        val audioManager = context.getSystemService(AudioManager::class.java)
         val devices = audioManager?.getDevices(direction) ?: return null
         for (info in devices) {
             if (info.id == deviceId) {
@@ -211,7 +213,6 @@ open class AudioLoopbackManager(private val context: Context) {
     fun routeToBroadcast() {
         Log.i(TAG, "routeToBroadcast")
         val audioTrack = this.audioTrack ?: return
-        val audioManager = context.getSystemService(AudioManager::class.java)
         val devices = audioManager?.getDevices(AudioManager.GET_DEVICES_OUTPUTS) ?: return
         for (device in devices) {
             Log.v(
@@ -329,7 +330,34 @@ open class AudioLoopbackManager(private val context: Context) {
                     val routedDevice = router.routedDevice
                     val routingTarget =
                         routedDevice?.let { "${it.productName}, Type: ${it.type}" } ?: "None"
-                    Log.v(TAG, "Routing Changed! Now routed to: [$routingTarget]")
+
+                    val currAudioMode = audioManager?.mode ?: AudioManager.MODE_NORMAL
+                    val isNormalAudioMode = currAudioMode == AudioManager.MODE_NORMAL
+                    Log.i(
+                        TAG,
+                        "Routing Changed! Now routed to: [$routingTarget], " +
+                            "currAudioMode: $currAudioMode, " +
+                            "isNormalAudioMode: $isNormalAudioMode, " +
+                            "AuracastMicService.isServiceRunning: " +
+                            "${AuracastMicService.isServiceRunning}",
+                    )
+
+                    val isBroadcastOutputExpected =
+                        isNormalAudioMode && AuracastMicService.isServiceRunning
+                    val isRoutedToOtherDevice =
+                        routedDevice != null &&
+                            routedDevice.type != AudioDeviceInfo.TYPE_BLE_BROADCAST
+
+                    if (isBroadcastOutputExpected && isRoutedToOtherDevice) {
+                        Log.w(
+                            TAG,
+                            "Broadcast output is expected " +
+                                "(MODE_NORMAL, AuracastMicService is running), " +
+                                "but AudioTrack is routed to type ${routedDevice.type}. " +
+                                "Re-routing to BLE Broadcast to restore broadcast audio output.",
+                        )
+                        routeToBroadcast()
+                    }
                 },
                 null,
             )
