@@ -1615,7 +1615,7 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{تتبقّى محاولة واحدة}zero{تتبقّى # محاولة}two{تتبقّى محاولتان}few{تتبقّى # محاولات}many{تتبقّى # محاولة}other{تتبقّى # محاولة}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى محاولة واحدة).}zero{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}two{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى محاولتان).}few{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولات).}many{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}other{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"‏يُرجى إدخال رقم التعريف الشخصي الجديد لشريحة SIM"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"‏يُرجى إعادة إدخال رقم التعريف الشخصي الجديد لشريحة SIM"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"‏رقم التعريف الشخصي لشريحة SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏يُرجى إدخال رقم التعريف الشخصي الحالي لشريحة SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏فتحة شريحة SIM الأولى"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏فتحة شريحة SIM الثانية"</string>
