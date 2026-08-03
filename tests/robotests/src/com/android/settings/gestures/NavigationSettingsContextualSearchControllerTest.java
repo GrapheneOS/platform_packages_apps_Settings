@@ -28,8 +28,11 @@ import android.content.Context;
 import android.content.pm.PackageManager;
 import android.provider.Settings;
 
+import androidx.preference.SwitchPreferenceCompat;
 import androidx.test.core.app.ApplicationProvider;
 
+import com.android.settings.R;
+import com.android.settings.testutils.shadow.ShadowDesktopSettingsUtils;
 import com.android.settings.testutils.shadow.ShadowDeviceConfig;
 
 import org.junit.Before;
@@ -39,7 +42,7 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = ShadowDeviceConfig.class)
+@Config(shadows = {ShadowDeviceConfig.class, ShadowDesktopSettingsUtils.class})
 public class NavigationSettingsContextualSearchControllerTest {
 
     private static final String KEY_PRESS_HOLD_FOR_SEARCH = "search_gesture_press_hold";
@@ -100,5 +103,28 @@ public class NavigationSettingsContextualSearchControllerTest {
         mController.onPreferenceChange(null, false);
         assertThat(Settings.Secure.getInt(mContext.getContentResolver(),
                 Settings.Secure.SEARCH_ALL_ENTRYPOINTS_ENABLED, -1)).isEqualTo(0);
+    }
+
+    @Test
+    public void getSummary_showTopLevelDeviceCategoryFalse_returnsDefaultSummary() {
+        ShadowDesktopSettingsUtils.setShouldShow(false);
+        assertThat(mController.getSummary())
+                .isEqualTo(mContext.getText(R.string.search_gesture_feature_summary));
+    }
+
+    @Test
+    public void getSummary_showTopLevelDeviceCategoryTrue_returnsDesktopSummary() {
+        ShadowDesktopSettingsUtils.setShouldShow(true);
+        assertThat(mController.getSummary())
+                .isEqualTo(mContext.getText(R.string.search_gesture_feature_summary_desktop));
+    }
+
+    @Test
+    public void updateState_updatesSummary() {
+        SwitchPreferenceCompat preference = new SwitchPreferenceCompat(mContext);
+        ShadowDesktopSettingsUtils.setShouldShow(true);
+        mController.updateState(preference);
+        assertThat(preference.getSummary())
+                .isEqualTo(mContext.getText(R.string.search_gesture_feature_summary_desktop));
     }
 }
