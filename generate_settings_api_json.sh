@@ -33,12 +33,12 @@ LOG_DIR=$(grep "Atest results and logs directory: " "$TEMP_LOG" | sed 's/.*Atest
 ISOLATED_LOG=$(ls $LOG_DIR/log/invocation_*/inv_*/SettingsRoboTests/isolated-java-logs_*.txt 2>/dev/null | head -n 1)
 
 if [ -n "$ISOLATED_LOG" ] && [ -f "$ISOLATED_LOG" ]; then
-    # Extract JSON payload using awk from the isolated log file
-    awk '/START_JSON_PAYLOAD/{flag=1;next}/END_JSON_PAYLOAD/{flag=0}flag' "$ISOLATED_LOG" > "$JSON_OUT"
+    # Extract JSON payload using sed from the isolated log file
+    sed -n '/START_JSON_PAYLOAD/,/END_JSON_PAYLOAD/{/START_JSON_PAYLOAD/d;/END_JSON_PAYLOAD/d;p;}' "$ISOLATED_LOG" > "$JSON_OUT"
 else
     echo "Warning: Isolated java log file not found, falling back to console log..."
     # Fallback to console log if isolated log is not found (e.g. if isolation is disabled)
-    awk '/START_JSON_PAYLOAD/{flag=1;next}/END_JSON_PAYLOAD/{flag=0}flag' "$TEMP_LOG" > "$JSON_OUT"
+    sed -n '/START_JSON_PAYLOAD/,/END_JSON_PAYLOAD/{/START_JSON_PAYLOAD/d;/END_JSON_PAYLOAD/d;p;}' "$TEMP_LOG" > "$JSON_OUT"
 fi
 
 if [ ! -s "$JSON_OUT" ]; then
