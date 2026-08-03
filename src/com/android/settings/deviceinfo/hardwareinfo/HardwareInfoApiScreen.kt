@@ -85,8 +85,8 @@ class HardwareInfoApiScreen :
     companion object {
         private const val TAG = "HardwareInfoApiScreen"
         const val KEY = "api_device_model"
-        const val SERIAL_NUMBER_KEY = "prf_serial_number_data"
-        const val MANUFACTURED_YEAR_KEY = "prf_manufactured_year_data"
+        const val SERIAL_NUMBER_KEY = "prf_serial_number"
+        const val MANUFACTURED_YEAR_KEY = "prf_manufactured_year"
     }
 }
 // LINT.ThenChange(HardwareInfoFragment.java)

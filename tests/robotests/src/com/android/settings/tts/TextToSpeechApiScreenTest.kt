@@ -57,13 +57,13 @@ class TextToSpeechApiScreenTest {
     fun speechRate_get_returnsDefaultValue() {
         val defaultValue = TextToSpeech.Engine.DEFAULT_RATE
         Settings.Secure.putInt(context.contentResolver, Settings.Secure.TTS_DEFAULT_RATE, defaultValue)
-        assertThat(tester.get<Int>("prf_tts_speech_rate_level")).isEqualTo(defaultValue)
+        assertThat(tester.get<Int>("prf_tts_speech_rate")).isEqualTo(defaultValue)
     }
 
     @Test
     fun speechRate_set_updatesValue() {
         val newValue = 200
-        tester.set("prf_tts_speech_rate_level", newValue)
+        tester.set("prf_tts_speech_rate", newValue)
         val updatedValue = Settings.Secure.getInt(context.contentResolver, Settings.Secure.TTS_DEFAULT_RATE, 0)
         assertThat(updatedValue).isEqualTo(newValue)
     }
@@ -72,13 +72,13 @@ class TextToSpeechApiScreenTest {
     fun pitch_get_returnsDefaultValue() {
         val defaultValue = TextToSpeech.Engine.DEFAULT_PITCH
         Settings.Secure.putInt(context.contentResolver, Settings.Secure.TTS_DEFAULT_PITCH, defaultValue)
-        assertThat(tester.get<Int>("prf_tts_pitch_rate_level")).isEqualTo(defaultValue)
+        assertThat(tester.get<Int>("prf_tts_pitch_rate")).isEqualTo(defaultValue)
     }
 
     @Test
     fun pitch_set_updatesValue() {
         val newValue = 200
-        tester.set("prf_tts_pitch_rate_level", newValue)
+        tester.set("prf_tts_pitch_rate", newValue)
         val updatedValue = Settings.Secure.getInt(context.contentResolver, Settings.Secure.TTS_DEFAULT_PITCH, 0)
         assertThat(updatedValue).isEqualTo(newValue)
     }

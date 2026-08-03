@@ -172,10 +172,10 @@ open class AppStorageSettingsScreenApi :
         const val KEY = "api_app_storage_settings"
         const val PARAM_PACKAGE = "package"
 
-        const val KEY_APP_SIZE = "prf_app_size_value"
-        const val KEY_DATA_SIZE = "prf_data_size_value"
-        const val KEY_CACHE_SIZE = "prf_cache_size_value"
-        const val KEY_TOTAL_SIZE = "prf_total_size_value"
+        const val KEY_APP_SIZE = "prf_app_size"
+        const val KEY_DATA_SIZE = "prf_data_size"
+        const val KEY_CACHE_SIZE = "prf_cache_size"
+        const val KEY_TOTAL_SIZE = "prf_total_size"
 
         private val delegate =
             PackageParameterizedScreenFactory(

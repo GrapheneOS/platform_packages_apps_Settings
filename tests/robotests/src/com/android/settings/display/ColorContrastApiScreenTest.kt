@@ -66,7 +66,7 @@ class ColorContrastApiScreenTest {
                         UiModeManager.ContrastUtils.fromContrastLevel(testContrast),
                     )
                 assertThat(
-                        tester.get<ContrastLevelApiWithRes>("prf_color_contrast_selector")
+                        tester.get<ContrastLevelApiWithRes>("prf_color_contrast_mode")
                     )
                     .isEqualTo(testContrast)
             }
@@ -81,7 +81,7 @@ class ColorContrastApiScreenTest {
                 ContrastLevelApiWithRes.DEFAULT,
             )
             .forEach { testContrast ->
-                tester.set("prf_color_contrast_selector", testContrast.asApiValue)
+                tester.set("prf_color_contrast_mode", testContrast.asApiValue)
                 val contrastFromSettings = SettingsSecureStore.get(context).getFloat(CONTRAST_LEVEL)
                 assertThat(contrastFromSettings).isNotNull()
                 assertThat(UiModeManager.ContrastUtils.toContrastLevel(contrastFromSettings!!))

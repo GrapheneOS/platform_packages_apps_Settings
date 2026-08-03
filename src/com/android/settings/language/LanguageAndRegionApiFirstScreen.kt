@@ -146,7 +146,7 @@ class LanguageAndRegionApiFirstScreen :
     companion object {
         const val TAG = "LanguageAndRegionApiFirstScreen"
         const val KEY = "api_language_and_region_settings"
-        const val KEY_PREFERENCE = "prf_default_system_language_selector"
+        const val KEY_PREFERENCE = "prf_default_system_language"
     }
 }
 // LINT.ThenChange(LanguageAndRegionSettings.java, LanguageAndRegionPreferenceController.java)

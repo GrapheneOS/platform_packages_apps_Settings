@@ -56,7 +56,7 @@ class OneHandedApiScreen :
         }
 
         preference(
-            key = "prf_gesture_one_handed_mode_enabled",
+            key = "prf_one_handed_mode_enabled",
             type = AnyBoolean,
             purpose = R.string.one_handed_pref_screen_main_switch_purpose,
             introducedVersion = API_CINNAMON_BUN,
@@ -69,7 +69,7 @@ class OneHandedApiScreen :
         }
 
         preference(
-            key = "prf_gesture_one_handed_shortcuts_enabled",
+            key = "prf_one_handed_mode_shortcuts_enabled",
             type = AnyBoolean,
             purpose = R.string.one_handed_pref_screen_shortcut_purpose,
             introducedVersion = API_CINNAMON_BUN,
@@ -97,7 +97,7 @@ class OneHandedApiScreen :
         }
 
         preference(
-            key = "prf_gesture_one_handed_mode_swipe_down_selector",
+            key = "prf_one_handed_mode_swipe_down",
             type = CustomEnum(SwipeDownState::class, "Swipe down behavior"),
             purpose = R.string.one_handed_pref_screen_swipe_down_purpose,
             introducedVersion = API_CINNAMON_BUN,

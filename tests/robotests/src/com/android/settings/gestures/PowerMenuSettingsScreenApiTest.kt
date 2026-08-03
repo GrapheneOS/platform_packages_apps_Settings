@@ -292,9 +292,9 @@ class PowerMenuSettingsScreenApiTest {
     }
 
     private companion object {
-        const val CATEGORY_PREFERENCE_KEY = "prf_power_button_long_press_selector"
+        const val CATEGORY_PREFERENCE_KEY = "prf_power_button_long_press"
         const val SENSITIVITY_PREFERENCE_KEY =
-            "prf_power_button_long_press_sensitivity_level"
+            "prf_power_button_long_press_sensitivity"
         const val DURATIONS_ARRAY_ID =
             com.android.internal.R.array.config_longPressOnPowerDurationSettings
         const val DURATION_SETTINGS_KEY = Settings.Global.POWER_BUTTON_LONG_PRESS_DURATION_MS

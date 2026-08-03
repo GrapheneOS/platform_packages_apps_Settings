@@ -55,7 +55,7 @@ class SystemNavigationGestureSettingsApiScreen :
     init {
         flag { Flags.catalystMigration26q3() }
         preference(
-            key = "prf_system_navigation_mode_selector",
+            key = "prf_system_navigation_mode",
             purpose = R.string.use_navigation_mode_purpose,
             type = CustomEnum(NavigationModeOption::class, R.string.use_navigation_mode_purpose),
             introducedVersion = API_CINNAMON_BUN,
