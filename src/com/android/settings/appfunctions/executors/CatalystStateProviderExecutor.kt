@@ -80,7 +80,8 @@ constructor(
     private val englishContext: Context,
     private val timeoutRunner: ScreenTimeoutRunner = AsyncScreenTimeoutRunner(),
 ) : DeviceStateExecutor {
-    private val perScreenConfigMap = config.screenConfigs.associateBy { it.screenKey }
+    private val perScreenConfigMap =
+        config.screenConfigs.filter { it.enabled }.associateBy { it.screenKey }
     private val screenKeyList = perScreenConfigMap.keys.toList()
     private val apiContext = PreferenceScreenRegistry.apiContextGenerator(context)
 
@@ -296,7 +297,7 @@ constructor(
             } else {
                 null
             }
-        } catch (e: Exception) {
+        } catch (e: Throwable) {
             Log.e(TAG, "error building $screenKey", e)
             return null
         }
