@@ -3618,11 +3618,15 @@
       "sensitivity": "DoNotExpose",
       "get": {
         "permissions": [],
-        "preconditions": []
+        "preconditions": [
+          "The associated device must have requested the proactive assistance trust type."
+        ]
       },
       "set": {
         "permissions": [],
-        "preconditions": []
+        "preconditions": [
+          "The associated device must have requested the proactive assistance trust type."
+        ]
       }
     },
     {
@@ -3641,11 +3645,15 @@
       "sensitivity": "DoNotExpose",
       "get": {
         "permissions": [],
-        "preconditions": []
+        "preconditions": [
+          "The associated device must have requested the screen automation trust type."
+        ]
       },
       "set": {
         "permissions": [],
-        "preconditions": []
+        "preconditions": [
+          "The associated device must have requested the screen automation trust type."
+        ]
       }
     },
     {

@@ -110,10 +110,19 @@ class AssociatedDeviceDetailsFragmentTest {
     fun detailsControllers_togglesUpdateStateAndCdm() {
         val associationId = 123
         val associationInfo =
-            AssociationInfoBuilder.newBuilder()
-                .setId(associationId)
-                .setDisplayName("Device")
-                .build()
+            AssociationInfo.Builder(
+                AssociationInfoBuilder.newBuilder()
+                    .setId(associationId)
+                    .setDisplayName("Device")
+                    .build()
+            )
+            .setRequestedTrustTypes(
+                intArrayOf(
+                    CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION,
+                    CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+                )
+            )
+            .build()
         shadowCdm.addAssociation(associationInfo)
 
         val args =

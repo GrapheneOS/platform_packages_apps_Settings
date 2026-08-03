@@ -227,4 +227,8 @@
     <string name="app_lock_settings_screen_precondition_unsupported_device" translatable="false">App Lock is not supported on watches, TVs, vehicles, or if disabled by the device manufacturer.</string>
     <string name="app_lock_settings_screen_precondition_unsupported_user" translatable="false">App Lock is only available for full users, and cannot be used with profile users (such as work profiles), supervised users, or fully managed enterprise users.</string>
     <string name="app_lock_settings_screen_precondition_unsupported" translatable="false">App Lock is not supported on this device or for this user profile.</string>
+    <string name="associated_device_screen_automation_preconditions" translatable="false">The associated device must have requested the screen automation trust type.</string>
+    <string name="associated_device_screen_automation_unsupported" translatable="false">Screen automation is not supported for this associated device.</string>
+    <string name="associated_device_proactive_assistance_preconditions" translatable="false">The associated device must have requested the proactive assistance trust type.</string>
+    <string name="associated_device_proactive_assistance_unsupported" translatable="false">Proactive assistance is not supported for this associated device.</string>
 </resources>

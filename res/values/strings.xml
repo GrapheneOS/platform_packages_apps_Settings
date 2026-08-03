@@ -9048,6 +9048,11 @@
     <!-- Summary for Connected devices settings, explaning a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode">Bluetooth, Android Auto</string>
 
+    <!-- String representing screen automation service [CHAR LIMIT=NONE] -->
+    <string name="automation">automation</string>
+    <!-- Format string for connecting automation suffix to the connection preferences summary [CHAR LIMIT=NONE] -->
+    <string name="connection_preferences_summary_with_automation">%1$s, %2$s</string>
+
     <!-- Title for setting tile leading to Device settings [CHAR LIMIT=40]-->
     <string name="device_dashboard_title">Device &amp; accessories</string>
     <!-- Summary for Device settings, explaining it contains Touchpad, Keyboard, Display, and Sound setting [CHAR LIMIT=NONE]-->
@@ -16623,7 +16628,7 @@
     <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] -->
     <string name="associated_device_title">Companion Devices</string>
     <!-- The summary of the associated devices in connection preference page [CHAR LIMIT=100] -->
-    <string name="associated_devices_summary">Manage devices that are associated with your device.</string>
+    <string name="associated_devices_summary">Control features like screen automation</string>
     <!-- Title of UI Automation [CHAR LIMIT=50] -->
     <string name="associated_device_screen_automation_title">Cross-device screen automation</string>
     <!-- Summary of UI Automation [CHAR LIMIT=60] -->

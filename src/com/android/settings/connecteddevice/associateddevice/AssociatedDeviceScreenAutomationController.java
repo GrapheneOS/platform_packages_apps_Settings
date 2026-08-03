@@ -18,6 +18,7 @@ package com.android.settings.connecteddevice.associateddevice;
 
 import android.companion.AssociationInfo;
 import android.companion.CompanionDeviceManager;
+import android.companion.Flags;
 import android.content.Context;
 
 import androidx.annotation.NonNull;
@@ -89,7 +90,13 @@ public class AssociatedDeviceScreenAutomationController extends TogglePreference
 
     @Override
     public int getAvailabilityStatus() {
-        return mAssociationInfo != null ? AVAILABLE : DISABLED_FOR_USER;
+        if (!Flags.trustPairing()) {
+            return DISABLED_FOR_USER;
+        }
+        return AssociatedDeviceUtil.hasRequestedTrustType(
+                mAssociationInfo, CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION)
+                ? AVAILABLE
+                : CONDITIONALLY_UNAVAILABLE;
     }
 
     @Override

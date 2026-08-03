@@ -19,8 +19,13 @@ import static com.android.settings.core.BasePreferenceController.AVAILABLE;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.when;
 
+import android.companion.AssociationInfo;
+import android.companion.CompanionDeviceManager;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
@@ -36,7 +41,12 @@ import com.android.settings.R;
 import com.android.settings.nfc.NfcPreferenceController;
 import com.android.settings.testutils.shadow.ShadowNfcAdapter;
 
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.MockitoAnnotations;
@@ -48,9 +58,15 @@ import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.ShadowPackageManager;
 import org.robolectric.util.ReflectionHelpers;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = ShadowNfcAdapter.class)
 public class AdvancedConnectedDeviceControllerTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final String KEY = "test_key";
     private static final String DRIVING_MODE_SETTINGS_ENABLED =
@@ -196,6 +212,89 @@ public class AdvancedConnectedDeviceControllerTest {
                 .getConnectedDevicesSummaryResourceId(mNfcController, false, true))
                 .isEqualTo(
                     R.string.connected_devices_dashboard_android_auto_no_nfc_no_driving_mode);
+    }
+
+    @Test
+    @EnableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+    public void getSummary_noScreenAutomationAssociation_returnsBaseSummaryOnly() {
+        AdvancedConnectedDeviceController controller =
+                new AdvancedConnectedDeviceController(mContext, KEY);
+        CompanionDeviceManager companionDeviceManager = mock(CompanionDeviceManager.class);
+        doReturn(companionDeviceManager).when(mContext).getSystemService(
+                CompanionDeviceManager.class);
+        when(companionDeviceManager.getAllAssociations()).thenReturn(null);
+
+        CharSequence summary = controller.getSummary();
+        assertThat(summary.toString()).isEqualTo("Bluetooth, NFC");
+    }
+
+    @Test
+    @EnableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+    public void getSummary_hasScreenAutomationAssociationButNotTrusted_returnsBaseSummaryOnly() {
+        AdvancedConnectedDeviceController controller =
+                new AdvancedConnectedDeviceController(mContext, KEY);
+        CompanionDeviceManager companionDeviceManager = mock(CompanionDeviceManager.class);
+        doReturn(companionDeviceManager).when(mContext).getSystemService(
+                CompanionDeviceManager.class);
+
+        AssociationInfo association = new AssociationInfo.Builder(1, 0, "com.android.settings")
+                .setDisplayName("Device")
+                .setTrustTypes(new int[]{})
+                .setRequestedTrustTypes(
+                        new int[]{CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION})
+                .build();
+        List<AssociationInfo> list = new ArrayList<>();
+        list.add(association);
+        when(companionDeviceManager.getAllAssociations()).thenReturn(list);
+
+        CharSequence summary = controller.getSummary();
+        assertThat(summary.toString()).isEqualTo("Bluetooth, NFC");
+    }
+
+    @Test
+    @EnableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+    public void getSummary_hasTrustedScreenAutomationAssociation_returnsSummaryWithAutomation() {
+        AdvancedConnectedDeviceController controller =
+                new AdvancedConnectedDeviceController(mContext, KEY);
+        CompanionDeviceManager companionDeviceManager = mock(CompanionDeviceManager.class);
+        doReturn(companionDeviceManager).when(mContext).getSystemService(
+                CompanionDeviceManager.class);
+
+        AssociationInfo association = new AssociationInfo.Builder(1, 0, "com.android.settings")
+                .setDisplayName("Device")
+                .setTrustTypes(new int[]{CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION})
+                .setRequestedTrustTypes(
+                        new int[]{CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION})
+                .build();
+        List<AssociationInfo> list = new ArrayList<>();
+        list.add(association);
+        when(companionDeviceManager.getAllAssociations()).thenReturn(list);
+
+        CharSequence summary = controller.getSummary();
+        assertThat(summary.toString()).isEqualTo("Bluetooth, NFC, automation");
+    }
+
+    @Test
+    @DisableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+    public void getSummary_hasTrustedScreenAutomationAssociationButFlagDisabled() {
+        AdvancedConnectedDeviceController controller =
+                new AdvancedConnectedDeviceController(mContext, KEY);
+        CompanionDeviceManager companionDeviceManager = mock(CompanionDeviceManager.class);
+        doReturn(companionDeviceManager).when(mContext).getSystemService(
+                CompanionDeviceManager.class);
+
+        AssociationInfo association = new AssociationInfo.Builder(1, 0, "com.android.settings")
+                .setDisplayName("Device")
+                .setTrustTypes(new int[]{CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION})
+                .setRequestedTrustTypes(
+                        new int[]{CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION})
+                .build();
+        List<AssociationInfo> list = new ArrayList<>();
+        list.add(association);
+        when(companionDeviceManager.getAllAssociations()).thenReturn(list);
+
+        CharSequence summary = controller.getSummary();
+        assertThat(summary.toString()).isEqualTo("Bluetooth, NFC");
     }
 
     private Intent buildAndroidAutoSettingsIntent() {
