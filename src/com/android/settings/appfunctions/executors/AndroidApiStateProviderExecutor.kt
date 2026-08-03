@@ -28,7 +28,6 @@ import com.android.settings.appfunctions.stateprovidersources.MobileDataUsageSta
 import com.android.settings.appfunctions.stateprovidersources.MobileNetworkStateSource
 import com.android.settings.appfunctions.stateprovidersources.NotificationsStateSource
 import com.android.settings.appfunctions.stateprovidersources.RecentAppsStateSource
-import com.android.settings.appfunctions.stateprovidersources.ScreenTimeoutStateSource
 import com.android.settings.appfunctions.stateprovidersources.SharedDeviceStateData
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.TimeoutCancellationException
@@ -55,7 +54,6 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
             MobileNetworkStateSource(),
             NotificationsStateSource(),
             RecentAppsStateSource(),
-            ScreenTimeoutStateSource(),
             AppsStateSource(),
         )
 
