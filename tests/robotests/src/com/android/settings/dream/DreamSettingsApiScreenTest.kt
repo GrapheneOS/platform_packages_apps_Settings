@@ -25,7 +25,9 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.android.settings.testutils.shadow.ShadowUserManager
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.DisabledForUserException
 import com.android.settings.testutils2.FailedFlagCheckException
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settingslib.dream.DreamBackend
@@ -41,7 +43,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.annotation.Config
 
-@Config(shadows = [SettingsShadowResources::class])
+@Config(shadows = [SettingsShadowResources::class, ShadowUserManager::class])
 @RunWith(RobolectricTestParameterInjector::class)
 class DreamSettingsApiScreenTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
@@ -51,6 +53,14 @@ class DreamSettingsApiScreenTest {
 
     @Before
     fun setUp() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.bool.config_dreamsSupported,
+            true,
+        )
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.bool.config_dreamsOnlyEnabledForDockUser,
+            false,
+        )
         SettingsShadowResources.overrideResource(
             com.android.internal.R.bool.config_dreamsShowWhenToDreamSetting,
             true,
@@ -383,5 +393,49 @@ class DreamSettingsApiScreenTest {
         val preference =
             screen.preferences.first { it.key == DreamSettingsApiScreen.PREF_KEY_LOW_LIGHT_MODE }
         assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.NO_SENSITIVITY)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun screenSaverEnabled_whenGet_returnsCorrectSecureSettingState() {
+        val backend = DreamBackend.getInstance(context)
+        backend.setEnabled(true)
+        assertThat(tester.get<Boolean>(DreamSettingsApiScreen.PREF_KEY_SCREEN_SAVER_ENABLED))
+            .isTrue()
+
+        backend.setEnabled(false)
+        assertThat(tester.get<Boolean>(DreamSettingsApiScreen.PREF_KEY_SCREEN_SAVER_ENABLED))
+            .isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun screenSaverEnabled_whenSet_updatesSecureSettingState() {
+        tester.set(DreamSettingsApiScreen.PREF_KEY_SCREEN_SAVER_ENABLED, true)
+        assertThat(DreamBackend.getInstance(context).isEnabled).isTrue()
+
+        tester.set(DreamSettingsApiScreen.PREF_KEY_SCREEN_SAVER_ENABLED, false)
+        assertThat(DreamBackend.getInstance(context).isEnabled).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun screenSaverEnabled_whenDreamsUnavailable_returnsDisabledForUserPrecondition() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.bool.config_dreamsSupported,
+            false,
+        )
+
+        assertFailsWith<DisabledForUserException> {
+            tester.get<Boolean>(DreamSettingsApiScreen.PREF_KEY_SCREEN_SAVER_ENABLED)
+        }
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun screenSaverEnabled_flagDisabled_throwsFailedFlagCheckException() {
+        assertFailsWith<FailedFlagCheckException> {
+            tester.get<Boolean>(DreamSettingsApiScreen.PREF_KEY_SCREEN_SAVER_ENABLED)
+        }
     }
 }

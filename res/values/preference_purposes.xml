@@ -435,10 +435,11 @@
     <string name="reset_dashboard_purpose" translatable="false">Allows users to reset various system settings and connections, remove eSIMs, delete the private space, or perform a full factory reset to erase all device data.</string>
     <string name="restrict_background_parent_entry_purpose" translatable="false">Allows the user to configure Data Saver, which reduces data usage by preventing some apps from sending or receiving data in the background.</string>
     <string name="saved_networks_purpose" translatable="false">Displays a list of Wi-Fi networks that the device has previously connected to and remembered, allowing users to view, manage, or forget them.</string>
-    <string name="screensaver_purpose" translatable="false">Allows users to manage the device\'s screensaver (Dream) settings, including when the screensaver is shown, what content is displayed, and low-light mode options.</string>
-    <string name="when_to_dream_purpose" translatable="false">Controls when the screensaver (Dream) is activated, such as while charging, while docked, while upright and charging, or never.</string>
+    <string name="screensaver_purpose" translatable="false">Allows users to manage the device\'s screen saver settings, including when the screen saver is shown, what content is displayed, and low-light mode options.</string>
+    <string name="when_to_dream_purpose" translatable="false">Controls when the screen saver is activated, such as while charging, while docked, while upright and charging, or never.</string>
     <string name="when_to_dream_description" translatable="false">Scheduling restrictions</string>
     <string name="low_light_mode_purpose" translatable="false">Low light mode dims the screen brightness and filters blue light to reduce eye strain in low-light environments.</string>
+    <string name="use_screen_saver_purpose" translatable="false">Controls whether the screen saver activates when the device is idle or docked.</string>
     <string name="use_data_saver_purpose" translatable="false">Whether or not Data Saver is enabled to reduce background data usage.</string>
     <string name="adaptive_sleep_purpose" translatable="false">Whether the screen should remain on while the user is looking at it</string>
     <string name="see_all_apps_purpose" translatable="false">Provides a complete list of all installed applications, enabling users to find and access management settings for specific apps.</string>

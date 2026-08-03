@@ -19,6 +19,7 @@ package com.android.settings.dream
 import android.content.Context
 import androidx.annotation.StringRes
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.flags.Flags
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.dream.DreamBackend
@@ -29,6 +30,7 @@ import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledForUser
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
@@ -156,12 +158,31 @@ class DreamSettingsApiScreen :
                 }
             }
         }
+
+        preference(
+            key = PREF_KEY_SCREEN_SAVER_ENABLED,
+            purpose = R.string.use_screen_saver_purpose,
+            type = AnyBoolean,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            precondition(R.string.screen_saver_preconditions) {
+                if (!Utils.areDreamsAvailableToCurrentUser(context)) {
+                    DisabledForUser(R.string.screen_saver_unsupported)
+                } else {
+                    Allowed
+                }
+            }
+            get { execute { DreamBackend.getInstance(context).isEnabled } }
+            set { execute { value -> DreamBackend.getInstance(context).isEnabled = value } }
+        }
     }
 
     companion object {
         const val KEY = "api_screensaver"
         const val PREF_KEY_WHEN_TO_DREAM = "prf_screen_saver_when_to_start_selector"
         const val PREF_KEY_LOW_LIGHT_MODE = "prf_screen_saver_low_light_mode_enabled"
+        const val PREF_KEY_SCREEN_SAVER_ENABLED = "prf_screen_saver_enabled"
     }
 }
 // LINT.ThenChange(DreamSettings.java)
