@@ -23,26 +23,43 @@ import android.content.Context
 import android.content.Intent
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
+import android.media.AudioRouting
+import android.media.AudioTrack
+import android.os.Handler
+import android.os.Looper
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.filters.SmallTest
 import com.android.settings.testutils.FakeFeatureFactory
 import com.google.common.truth.Truth.assertThat
+import org.junit.After
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.anyOrNull
+import org.mockito.kotlin.clearInvocations
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.spy
+import org.mockito.kotlin.stub
+import org.mockito.kotlin.timeout
 import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.Implementation
+import org.robolectric.annotation.Implements
+import org.robolectric.annotation.Resetter
+import org.robolectric.shadows.AudioDeviceInfoBuilder
+import org.robolectric.shadows.ShadowAudioTrack
+import org.robolectric.shadows.ShadowLooper
 
 @SmallTest
 @RunWith(RobolectricTestRunner::class)
+@Config(shadows = [SafeShadowAudioTrack::class])
 class AudioLoopbackManagerTest {
 
     private lateinit var manager: AudioLoopbackManager
@@ -283,5 +300,114 @@ class AudioLoopbackManagerTest {
 
         verify(featureFactory.metricsFeatureProvider)
             .action(any(), eq(SettingsEnums.ACTION_AURACAST_LIVE_MIC_SUCCESS), any<Int>())
+    }
+
+    @After
+    fun tearDown() {
+        AuracastMicService.isServiceRunning = false
+        manager.stop()
+    }
+
+    @Test
+    fun testOnRoutingChanged_inNormalModeWithNonBroadcastDevice_callsRouteToBroadcast() {
+        AuracastMicService.isServiceRunning = true
+
+        val bleBroadcastDevice =
+            AudioDeviceInfoBuilder.newBuilder().setType(AudioDeviceInfo.TYPE_BLE_BROADCAST).build()
+        val audioManager = mock<AudioManager>()
+        audioManager.stub {
+            on { mode } doReturn AudioManager.MODE_NORMAL
+            on { getDevices(AudioManager.GET_DEVICES_OUTPUTS) } doReturn arrayOf(bleBroadcastDevice)
+        }
+        doReturn(audioManager).whenever(context).getSystemService(Context.AUDIO_SERVICE)
+
+        manager.start()
+        verify(audioManager, timeout(2000)).getDevices(AudioManager.GET_DEVICES_OUTPUTS)
+        clearInvocations(audioManager)
+
+        val earpieceDevice =
+            AudioDeviceInfoBuilder.newBuilder()
+                .setType(AudioDeviceInfo.TYPE_BUILTIN_EARPIECE)
+                .build()
+        SafeShadowAudioTrack.setRoutedDeviceAndNotify(earpieceDevice)
+        ShadowLooper.idleMainLooper()
+
+        verify(audioManager).getDevices(AudioManager.GET_DEVICES_OUTPUTS)
+    }
+
+    @Test
+    fun testOnRoutingChanged_inCallMode_doesNotCallRouteToBroadcast() {
+        AuracastMicService.isServiceRunning = true
+
+        val audioManager = mock<AudioManager>()
+        audioManager.stub { on { mode } doReturn AudioManager.MODE_IN_CALL }
+        doReturn(audioManager).whenever(context).getSystemService(Context.AUDIO_SERVICE)
+
+        manager.start()
+        verify(audioManager, timeout(2000)).getDevices(AudioManager.GET_DEVICES_OUTPUTS)
+        clearInvocations(audioManager)
+
+        val earpieceDevice =
+            AudioDeviceInfoBuilder.newBuilder()
+                .setType(AudioDeviceInfo.TYPE_BUILTIN_EARPIECE)
+                .build()
+        SafeShadowAudioTrack.setRoutedDeviceAndNotify(earpieceDevice)
+        ShadowLooper.idleMainLooper()
+
+        verify(audioManager, never()).getDevices(AudioManager.GET_DEVICES_OUTPUTS)
+    }
+
+    @Test
+    fun testOnRoutingChanged_withBleBroadcastDevice_doesNotCallRouteToBroadcast() {
+        AuracastMicService.isServiceRunning = true
+
+        val audioManager = mock<AudioManager>()
+        audioManager.stub { on { mode } doReturn AudioManager.MODE_NORMAL }
+        doReturn(audioManager).whenever(context).getSystemService(Context.AUDIO_SERVICE)
+
+        manager.start()
+        verify(audioManager, timeout(2000)).getDevices(AudioManager.GET_DEVICES_OUTPUTS)
+        clearInvocations(audioManager)
+
+        val bleBroadcastDevice =
+            AudioDeviceInfoBuilder.newBuilder().setType(AudioDeviceInfo.TYPE_BLE_BROADCAST).build()
+        SafeShadowAudioTrack.setRoutedDeviceAndNotify(bleBroadcastDevice)
+        ShadowLooper.idleMainLooper()
+
+        verify(audioManager, never()).getDevices(AudioManager.GET_DEVICES_OUTPUTS)
+    }
+}
+
+@Implements(AudioTrack::class)
+class SafeShadowAudioTrack : ShadowAudioTrack() {
+    @Implementation
+    override fun addOnRoutingChangedListener(
+        listener: AudioRouting.OnRoutingChangedListener,
+        handler: Handler?,
+    ) {
+        val safeHandler = handler ?: Handler(Looper.getMainLooper())
+        listeners.add(Pair(listener, safeHandler))
+    }
+
+    companion object {
+        private val listeners =
+            java.util.concurrent.CopyOnWriteArrayList<
+                Pair<AudioRouting.OnRoutingChangedListener, Handler>
+            >()
+
+        @JvmStatic
+        fun setRoutedDeviceAndNotify(device: AudioDeviceInfo?) {
+            val fakeRouter = mock<AudioRouting>()
+            fakeRouter.stub { on { routedDevice } doReturn device }
+            for ((listener, handler) in listeners) {
+                handler.post { listener.onRoutingChanged(fakeRouter) }
+            }
+        }
+
+        @JvmStatic
+        @Resetter
+        fun clearListeners() {
+            listeners.clear()
+        }
     }
 }
