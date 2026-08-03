@@ -48,25 +48,10 @@ open class NetworkPolicyRepository(context: Context) {
     /** The default data limit level in bytes (5 GB). */
     val defaultLimitBytes: Long = 5 * 1024 * 1024 * 1024L
 
-    /**
-     * Gets the limit string for data warning using DataUsageFormatter.
-     *
-     * Following the legacy Java logic:
-     * - If warningBytes is not DISABLED: returns formatted data usage string.
-     * - If warningBytes is DISABLED: returns "".
-     */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
-    open suspend fun getDataWarningLimit(subId: Int): String {
-        val warningBytes = getPolicyWarningBytes(subId)
-        return if (warningBytes != NetworkPolicy.WARNING_DISABLED) {
-            dataUsageFormatter.formatDataUsage(warningBytes)
-        } else {
-            ""
-        }
-    }
-
     /** Checks if the data warning is enabled for the specific subscription ID. */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     open suspend fun isDataWarningEnabled(subId: Int): Boolean {
         if (!isValidSubscriptionId(subId)) return false
         val warningBytes = getPolicyWarningBytes(subId)
@@ -74,7 +59,9 @@ open class NetworkPolicyRepository(context: Context) {
     }
 
     /** Toggles the data warning status. When enabling, it sets the system default warning level. */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     open suspend fun setDataWarningEnabled(subId: Int, enabled: Boolean) {
         if (!isValidSubscriptionId(subId)) return
         val warningBytes = if (enabled) defaultWarningBytes else NetworkPolicy.WARNING_DISABLED
@@ -82,7 +69,9 @@ open class NetworkPolicyRepository(context: Context) {
     }
 
     /** Checks if the data limit is enabled for the specific subscription ID. */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     open suspend fun isDataLimitEnabled(subId: Int): Boolean {
         if (!isValidSubscriptionId(subId)) return false
         val limitBytes = getPolicyLimitBytes(subId)
@@ -90,7 +79,9 @@ open class NetworkPolicyRepository(context: Context) {
     }
 
     /** Toggles the data limit status. When disabling, it sets the limit to DISABLED. */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     open suspend fun setDataLimitEnabled(subId: Int, enabled: Boolean) {
         if (!isValidSubscriptionId(subId)) return
         // Logic for Data Limit: Usually set to DISABLED when off.
@@ -100,7 +91,9 @@ open class NetworkPolicyRepository(context: Context) {
     }
 
     /** Retrieves the network policy warning limit in bytes for the specific subscription ID. */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     open suspend fun getPolicyWarningBytes(subId: Int): Long =
         withContext(Dispatchers.IO) {
             if (!isValidSubscriptionId(subId)) return@withContext NetworkPolicy.WARNING_DISABLED
@@ -114,9 +107,13 @@ open class NetworkPolicyRepository(context: Context) {
         }
 
     /** Sets the network policy warning byte limit for the specific subscription ID. */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     open suspend fun setPolicyWarningBytes(subId: Int, warningBytes: Long) =
-        updatePolicy(subId) { it.warningBytes = warningBytes }
+        updatePolicy(subId) {
+            it.warningBytes = if (warningBytes < 0) NetworkPolicy.WARNING_DISABLED else warningBytes
+        }
 
     /**
      * Gets the limit string for data limit using DataUsageFormatter.
@@ -125,7 +122,9 @@ open class NetworkPolicyRepository(context: Context) {
      * - If limitBytes is not DISABLED: returns formatted data usage string.
      * - If limitBytes is DISABLED: returns "".
      */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     open suspend fun getDataLimitSummary(subId: Int): String {
         val limitBytes = getPolicyLimitBytes(subId)
         return if (limitBytes != NetworkPolicy.LIMIT_DISABLED) {
@@ -136,7 +135,9 @@ open class NetworkPolicyRepository(context: Context) {
     }
 
     /** Retrieves the network policy limit in bytes for the specific subscription ID. */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     private suspend fun getPolicyLimitBytes(subId: Int): Long =
         withContext(Dispatchers.IO) {
             if (!isValidSubscriptionId(subId)) return@withContext NetworkPolicy.LIMIT_DISABLED
@@ -147,7 +148,9 @@ open class NetworkPolicyRepository(context: Context) {
         }
 
     /** Sets the network policy limit byte limit for the specific subscription ID. */
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     private suspend fun setPolicyLimitBytes(subId: Int, limitBytes: Long) =
         updatePolicy(subId) { it.limitBytes = limitBytes }
 
@@ -157,7 +160,9 @@ open class NetworkPolicyRepository(context: Context) {
         }
     }
 
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     private suspend fun updatePolicy(subId: Int, action: (NetworkPolicy) -> Unit) =
         withContext(Dispatchers.IO) {
             if (!isValidSubscriptionId(subId)) return@withContext
@@ -195,7 +200,9 @@ open class NetworkPolicyRepository(context: Context) {
      * Retrieves the subscriber identifier (MCC+MNC/IMSI) associated with the given subscription ID.
      */
     @SuppressLint("HardwareIds")
-    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    @RequiresPermission(
+        allOf = [Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY]
+    )
     private fun getSubscriberId(subId: Int): String? {
         return try {
             telephonyManager?.createForSubscriptionId(subId)?.subscriberId

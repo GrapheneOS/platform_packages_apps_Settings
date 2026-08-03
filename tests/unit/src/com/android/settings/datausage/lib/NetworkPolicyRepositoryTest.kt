@@ -143,6 +143,22 @@ class NetworkPolicyRepositoryTest {
     }
 
     @Test
+    fun setPolicyWarningBytes_positiveValue_setsWarningBytes() = runTest {
+        repository.setPolicyWarningBytes(SUB_ID, DEFAULT_WARNING_BYTES)
+
+        verify(mockNetworkPolicyManager).networkPolicies = arrayOf(networkPolicy)
+        assertThat(networkPolicy.warningBytes).isEqualTo(DEFAULT_WARNING_BYTES)
+    }
+
+    @Test
+    fun setPolicyWarningBytes_negativeValue_setsWarningDisabled() = runTest {
+        repository.setPolicyWarningBytes(SUB_ID, -1L)
+
+        verify(mockNetworkPolicyManager).networkPolicies = arrayOf(networkPolicy)
+        assertThat(networkPolicy.warningBytes).isEqualTo(NetworkPolicy.WARNING_DISABLED)
+    }
+
+    @Test
     fun defaultWarningBytes_isLazyAndCached() {
         val firstValue = repository.defaultWarningBytes
         val secondValue = repository.defaultWarningBytes
@@ -150,26 +166,6 @@ class NetworkPolicyRepositoryTest {
         assertThat(firstValue).isEqualTo(DEFAULT_WARNING_BYTES)
         assertThat(secondValue).isEqualTo(firstValue)
         verify(resources).getInteger(DEFAULT_WARNING_MB_RES_ID)
-    }
-
-    @Test
-    fun getDataWarningLimit_warningEnabled_returnsWarningLimit() = runTest {
-        networkPolicy = createNetworkPolicy(DEFAULT_WARNING_BYTES)
-        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
-
-        val limit = repository.getDataWarningLimit(SUB_ID)
-
-        assertThat(limit).isEqualTo("2.00 GB")
-    }
-
-    @Test
-    fun getDataWarningLimit_warningDisabled_returnsEmptyString() = runTest {
-        networkPolicy = createNetworkPolicy(NetworkPolicy.WARNING_DISABLED)
-        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
-
-        val limit = repository.getDataWarningLimit(SUB_ID)
-
-        assertThat(limit).isEqualTo("")
     }
 
     @Test

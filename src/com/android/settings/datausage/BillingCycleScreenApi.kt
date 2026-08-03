@@ -88,7 +88,7 @@ class BillingCycleScreenApi :
             }
         }
 
-        preference(DATA_WARNING_LIMIT_KEY, R.string.data_warning_limit_purpose, AnyString) {
+        preference(DATA_WARNING_BYTES_KEY, R.string.data_warning_value_purpose, AnyString) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 permissions(SUBSCRIBER_ID_PERMISSIONS)
@@ -96,7 +96,19 @@ class BillingCycleScreenApi :
                     val subId =
                         keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
-                    repository.getDataWarningLimit(subId)
+                    repository.getPolicyWarningBytes(subId).toString()
+                }
+            }
+            set {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute { value ->
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.setPolicyWarningBytes(
+                        subId,
+                        value.toLongOrNull() ?: android.net.NetworkPolicy.WARNING_DISABLED,
+                    )
                 }
             }
         }
@@ -142,9 +154,10 @@ class BillingCycleScreenApi :
         const val KEY = "api_billing_preference_catalyst"
         const val PARAM_KEY = Settings.EXTRA_SUB_ID
         const val DATA_WARNING_SWITCH_KEY = "prf_data_warning_enabled"
-        const val DATA_WARNING_LIMIT_KEY = "prf_data_warning_limit_data"
+        const val DATA_WARNING_BYTES_KEY = "prf_data_warning_bytes"
         const val DATA_LIMIT_SWITCH_KEY = "prf_data_limit_enabled"
         const val DATA_LIMIT_SUMMARY_KEY = "prf_data_limit_data"
-        val SUBSCRIBER_ID_PERMISSIONS = allOf(Manifest.permission.READ_PHONE_STATE)
+        val SUBSCRIBER_ID_PERMISSIONS =
+            allOf(Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY)
     }
 }

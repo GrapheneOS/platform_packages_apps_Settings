@@ -24,6 +24,7 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_LIMIT_SUMMARY_KEY
 import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_LIMIT_SWITCH_KEY
 import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_WARNING_SWITCH_KEY
@@ -32,7 +33,6 @@ import com.android.settings.flags.Flags
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.Parameters
-import com.android.settings.api.SettingsApiContext
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
@@ -67,7 +67,8 @@ class BillingCycleScreenApiTest {
         }
 
         val billingCycleScreenApi = BillingCycleScreenApi()
-        val allParameters = billingCycleScreenApi.getAllPossibleParameters(context, settingsApiContext).first()
+        val allParameters =
+            billingCycleScreenApi.getAllPossibleParameters(context, settingsApiContext).first()
         billingCycleScreenApi.initializeParameters(allParameters)
         tester = ApiTester(billingCycleScreenApi)
     }
@@ -155,16 +156,27 @@ class BillingCycleScreenApiTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    fun getDataWarningLimit_returnLimit() = runTest {
+    fun getDataWarningBytes_returnBytes() = runTest {
         mockNetworkPolicyRepository.stub {
-            onBlocking { getDataWarningLimit(TEST_SUB_ID) } doReturn "2.00 GB"
+            onBlocking { getPolicyWarningBytes(TEST_SUB_ID) } doReturn 2000000000L
         }
         val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
         tester.initializeScreenParameters(parameters)
 
-        val result = tester.get<String>(BillingCycleScreenApi.DATA_WARNING_LIMIT_KEY, parameters)
+        val result = tester.get<String>(BillingCycleScreenApi.DATA_WARNING_BYTES_KEY, parameters)
 
-        assertThat(result).isEqualTo("2.00 GB")
+        assertThat(result).isEqualTo("2000000000")
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun setDataWarningBytes_setPolicyWarningBytes() = runTest {
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        tester.set(BillingCycleScreenApi.DATA_WARNING_BYTES_KEY, "3000000000", parameters)
+
+        verify(mockNetworkPolicyRepository).setPolicyWarningBytes(TEST_SUB_ID, 3000000000L)
     }
 
     @Test
