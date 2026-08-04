@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.colorfilter.ui
 
+import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.view.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
@@ -58,11 +59,40 @@ class ColorFilterApiScreen :
                 }
             }
             set {
-                permissions(android.Manifest.permission.WRITE_SECURE_SETTINGS)
+                permissions(WRITE_SECURE_SETTINGS)
                 execute { value ->
                     val context = apiContext.asSettings().context
                     ColorFilterDataStore(context)
                         .setBoolean(ColorFilterDataStore.KEY_ENABLED, value)
+                }
+            }
+        }
+
+        preference(
+            key = KEY_COLOR_FILTER_HUE,
+            purpose = R.string.accessibility_display_color_filter_hue_level_purpose,
+            type = IntInRange(min = MIN_HUE, max = MAX_HUE),
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            // TODO (b/540619736): Update sensitivity after Security approval during IC review.
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                execute {
+                    val context = apiContext.asSettings().context
+                    val dataStore = ColorFilterDataStore(context)
+                    dataStore.getInt(ColorFilterDataStore.KEY_HUE)
+                        ?: dataStore.getDefaultValue(
+                            ColorFilterDataStore.KEY_HUE,
+                            Int::class.javaObjectType,
+                        )
+                        ?: 0
+                }
+            }
+            set {
+                permissions(WRITE_SECURE_SETTINGS)
+                execute { value ->
+                    val context = apiContext.asSettings().context
+                    ColorFilterDataStore(context).setInt(ColorFilterDataStore.KEY_HUE, value)
                 }
             }
         }
@@ -87,7 +117,7 @@ class ColorFilterApiScreen :
                 }
             }
             set {
-                permissions(android.Manifest.permission.WRITE_SECURE_SETTINGS)
+                permissions(WRITE_SECURE_SETTINGS)
                 execute { value ->
                     val context = apiContext.asSettings().context
                     ColorFilterDataStore(context).setInt(ColorFilterDataStore.KEY_INTENSITY, value)
@@ -99,7 +129,11 @@ class ColorFilterApiScreen :
     companion object {
         const val KEY = "api_color_filter_settings"
         const val KEY_COLOR_FILTER_ENABLED = "color_filter_enabled"
+        const val KEY_COLOR_FILTER_HUE = "color_filter_hue"
         const val KEY_COLOR_FILTER_INTENSITY = "color_filter_intensity"
+
+        internal const val MIN_HUE = 0
+        internal const val MAX_HUE = 359
     }
 }
 // LINT.ThenChange(ColorFilterFragment.kt)

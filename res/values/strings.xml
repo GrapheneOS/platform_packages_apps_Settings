@@ -15540,6 +15540,32 @@
     <string name="color_filter_color_picker_category_title" translatable="false">Color picker</string>
     <!-- Title for the slider or preference that adjusts the intensity of the accessibility color filter. [CHAR_LIMIT=NONE] -->
     <string name="color_filter_intensity_title" translatable="false">Intensity</string>
+    <!-- Title for the slider or preference that adjusts the color hue of the accessibility color filter. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_hue_title" translatable="false">Hue</string>
+    <!-- Label for the blue color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_blue" translatable="false">Blue</string>
+    <!-- Label for the azure color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_azure" translatable="false">Azure</string>
+    <!-- Label for the cyan color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_cyan" translatable="false">Cyan</string>
+    <!-- Label for the spring green color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_spring_green" translatable="false">Spring green</string>
+    <!-- Label for the green color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_green" translatable="false">Green</string>
+    <!-- Label for the chartreuse green color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_chartreuse" translatable="false">Chartreuse green</string>
+    <!-- Label for the yellow color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_yellow" translatable="false">Yellow</string>
+    <!-- Label for the orange color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_orange" translatable="false">Orange</string>
+    <!-- Label for the red color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_red" translatable="false">Red</string>
+    <!-- Label for the rose color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_rose" translatable="false">Rose</string>
+    <!-- Label for the magenta color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_magenta" translatable="false">Magenta</string>
+    <!-- Label for the violet color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_violet" translatable="false">Violet</string>
     <!-- Subtitle for the color filter preference, explaining how it shifts screen hues to reduce light sensitivity, relieve eye strain, and improve contrast. [CHAR_LIMIT=NONE] -->
     <string name="accessibility_display_color_filter_preference_subtitle" translatable="false">Color filter shifts all colors on your screen toward a target hue. This can reduce light sensitivity, relieve eye strain, and improve text contrast.</string>
     <!-- Title for the informational 'About' section regarding the color filter feature. [CHAR_LIMIT=NONE] -->
