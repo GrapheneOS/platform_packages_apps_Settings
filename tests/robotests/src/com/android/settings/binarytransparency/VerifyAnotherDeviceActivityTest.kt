@@ -18,6 +18,7 @@ package com.android.settings.binarytransparency
 
 import android.content.Intent
 import android.net.Uri
+import android.text.Layout
 import android.text.Spanned
 import android.text.style.TtsSpan
 import androidx.test.core.app.ActivityScenario
@@ -31,6 +32,7 @@ import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.settings.R
 import com.android.settings.binarytransparency.VerifyAnotherDeviceActivity.Step
 import com.google.android.setupdesign.GlifLayout
+import com.google.android.setupdesign.template.HeaderMixin
 import com.google.android.setupdesign.view.BulletPointView
 import com.google.common.truth.Truth.assertThat
 import java.security.cert.X509Certificate
@@ -258,6 +260,86 @@ class VerifyAnotherDeviceActivityTest {
                 val fragment =
                     activity.supportFragmentManager.findFragmentById(android.R.id.content)
                 assertThat(fragment).isInstanceOf(VerifyAnotherDeviceStep3Fragment::class.java)
+            }
+        }
+    }
+
+    @Test
+    fun step1_disablesHeaderHyphenation() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                activity.showStep(Step.PRE_REQS)
+                ShadowLooper.idleMainLooper()
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                val glifLayout = fragment?.view?.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+                val headerMixin = glifLayout?.getMixin(HeaderMixin::class.java)
+                assertThat(headerMixin?.textView?.hyphenationFrequency)
+                    .isEqualTo(Layout.HYPHENATION_FREQUENCY_NONE)
+            }
+        }
+    }
+
+    @Test
+    fun step2_disablesHeaderHyphenation() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                activity.showStep(Step.SHOW_WEB_ADDRESS)
+                ShadowLooper.idleMainLooper()
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                val glifLayout = fragment?.view?.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+                val headerMixin = glifLayout?.getMixin(HeaderMixin::class.java)
+                assertThat(headerMixin?.textView?.hyphenationFrequency)
+                    .isEqualTo(Layout.HYPHENATION_FREQUENCY_NONE)
+            }
+        }
+    }
+
+    @Test
+    fun step3_disablesHeaderHyphenation() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                activity.showStep(Step.SCAN_QR_CODE)
+                ShadowLooper.idleMainLooper()
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                val glifLayout = fragment?.view?.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+                val headerMixin = glifLayout?.getMixin(HeaderMixin::class.java)
+                assertThat(headerMixin?.textView?.hyphenationFrequency)
+                    .isEqualTo(Layout.HYPHENATION_FREQUENCY_NONE)
+            }
+        }
+    }
+
+    @Test
+    fun step5_disablesHeaderHyphenation() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                activity.showStep(Step.RESULT)
+                ShadowLooper.idleMainLooper()
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                val glifLayout = fragment?.view?.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+                val headerMixin = glifLayout?.getMixin(HeaderMixin::class.java)
+                assertThat(headerMixin?.textView?.hyphenationFrequency)
+                    .isEqualTo(Layout.HYPHENATION_FREQUENCY_NONE)
+            }
+        }
+    }
+
+    @Test
+    fun scannedStep_disablesHeaderHyphenation() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                activity.showStep(Step.SCANNED_QR_CODE)
+                ShadowLooper.idleMainLooper()
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                val glifLayout = fragment?.view?.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+                val headerMixin = glifLayout?.getMixin(HeaderMixin::class.java)
+                assertThat(headerMixin?.textView?.hyphenationFrequency)
+                    .isEqualTo(Layout.HYPHENATION_FREQUENCY_NONE)
             }
         }
     }
