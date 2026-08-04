@@ -689,7 +689,8 @@ constructor(
     private fun fetchRecentsUsageMapFuture(): CompletableFuture<Map<String, Long>> {
         return CompletableFuture.supplyAsync(
             {
-                val recentAppStatsMixin = RecentAppStatsWithAppLockMixin(mContext, SHOW_APP_COUNT)
+                val recentAppStatsMixin =
+                    RecentAppStatsWithAppLockMixin(mContext, SHOW_APP_COUNT, applicationsState)
                 recentAppStatsMixin.loadDisplayableRecentApps(SHOW_APP_COUNT)
                 recentAppStatsMixin.recentApps.associate {
                     it.mUsageStats.packageName to it.mUsageStats.lastTimeUsed

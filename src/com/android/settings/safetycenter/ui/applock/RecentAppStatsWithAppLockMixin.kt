@@ -16,18 +16,26 @@
 
 package com.android.settings.safetycenter.ui.applock
 
+import android.app.Application
 import android.app.usage.UsageStats
 import android.content.Context
 import android.os.Build
 import android.util.Log
 import com.android.settings.applications.RecentAppStatsMixin
+import com.android.settingslib.applications.ApplicationsState
 
 /**
  * A helper class that loads recent app data, filtered and sorted specifically for the App Lock
  * settings page. It prioritizes apps that have App Lock enabled.
  */
-class RecentAppStatsWithAppLockMixin(context: Context, maximumApps: Int) :
-    RecentAppStatsMixin(context, maximumApps, /* excludeProfiles= */ true) {
+class RecentAppStatsWithAppLockMixin
+@JvmOverloads
+constructor(
+    context: Context,
+    maximumApps: Int,
+    applicationsState: ApplicationsState =
+        ApplicationsState.getInstance(context.applicationContext as Application),
+) : RecentAppStatsMixin(context, maximumApps, /* excludeProfiles= */ true, applicationsState) {
 
     /**
      * Returns a comparator that sorts recent apps by prioritizing App Lock enabled apps first, and
