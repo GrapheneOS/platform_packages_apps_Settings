@@ -163,6 +163,10 @@ public abstract class LocalePickerBaseListPreferenceController extends
             List<LocaleStore.LocaleInfo> listOptions,
             List<LocaleStore.LocaleInfo> listSuggested) {
         List<LocaleStore.LocaleInfo> searchItem = new ArrayList<>();
+        if (listOptions == null || listSuggested == null) {
+            return searchItem;
+        }
+
         for (LocaleStore.LocaleInfo option : listOptions) {
             for (LocaleStore.LocaleInfo suggested : listSuggested) {
                 if (suggested.toString().equals(option.toString())) {
@@ -178,6 +182,10 @@ public abstract class LocalePickerBaseListPreferenceController extends
             @Nullable CharSequence prefix,
             List<LocaleStore.LocaleInfo> listOptions,
             List<LocaleStore.LocaleInfo> listSuggested) {
+        if (listOptions == null || listSuggested == null) {
+            return new ArrayList<>();
+        }
+
         List<LocaleStore.LocaleInfo> searchItem = new ArrayList<>();
         if (prefix == null || prefix.isEmpty()) {
             return getSortedLocaleList(listSuggested);
