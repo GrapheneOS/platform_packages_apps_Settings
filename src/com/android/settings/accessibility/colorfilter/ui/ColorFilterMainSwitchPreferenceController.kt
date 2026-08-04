@@ -17,14 +17,40 @@
 package com.android.settings.accessibility.colorfilter.ui
 
 import android.content.Context
+import androidx.lifecycle.DefaultLifecycleObserver
+import androidx.lifecycle.LifecycleOwner
+import androidx.preference.Preference
+import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
 import com.android.settings.core.TogglePreferenceController
+import com.android.settingslib.datastore.HandlerExecutor
+import com.android.settingslib.datastore.KeyedObserver
 
 class ColorFilterMainSwitchPreferenceController(context: Context, key: String) :
-    TogglePreferenceController(context, key) {
+    TogglePreferenceController(context, key), DefaultLifecycleObserver, KeyedObserver<String> {
 
     private val dataStore = ColorFilterDataStore(context)
+    private var preference: Preference? = null
+
+    override fun displayPreference(screen: PreferenceScreen) {
+        super.displayPreference(screen)
+        preference = screen.findPreference(preferenceKey)
+    }
+
+    override fun onStart(owner: LifecycleOwner) {
+        dataStore.addObserver(preferenceKey, this, HandlerExecutor.main)
+    }
+
+    override fun onStop(owner: LifecycleOwner) {
+        dataStore.removeObserver(preferenceKey, this)
+    }
+
+    override fun onKeyChanged(key: String, reason: Int) {
+        if (key == preferenceKey) {
+            updateState(preference)
+        }
+    }
 
     override fun getAvailabilityStatus(): Int = AVAILABLE
 
