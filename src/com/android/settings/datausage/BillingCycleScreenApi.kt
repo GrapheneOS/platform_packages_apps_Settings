@@ -18,6 +18,7 @@ package com.android.settings.datausage
 
 import android.Manifest
 import android.annotation.SuppressLint
+import android.net.NetworkPolicy
 import android.provider.Settings
 import android.telephony.SubscriptionManager
 import com.android.settings.R
@@ -118,7 +119,7 @@ class BillingCycleScreenApi :
                             ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
                     repository.setPolicyWarningBytes(
                         subId,
-                        value.toLongOrNull() ?: android.net.NetworkPolicy.WARNING_DISABLED,
+                        value.toLongOrNull() ?: NetworkPolicy.WARNING_DISABLED,
                     )
                 }
             }
@@ -152,8 +153,8 @@ class BillingCycleScreenApi :
         }
 
         preference(
-            key = DATA_LIMIT_SUMMARY_KEY,
-            purpose = R.string.data_limit_summary_purpose,
+            key = DATA_LIMIT_BYTES_KEY,
+            purpose = R.string.data_limit_value_purpose,
             type = AnyString,
             introducedVersion = API_CINNAMON_BUN,
         ) {
@@ -164,7 +165,19 @@ class BillingCycleScreenApi :
                     val subId =
                         keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
-                    repository.getDataLimitSummary(subId)
+                    repository.getPolicyLimitBytes(subId).toString()
+                }
+            }
+            set {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute { value ->
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.setPolicyLimitBytes(
+                        subId,
+                        value.toLongOrNull() ?: NetworkPolicy.LIMIT_DISABLED,
+                    )
                 }
             }
         }
@@ -177,7 +190,7 @@ class BillingCycleScreenApi :
         const val DATA_WARNING_SWITCH_KEY = "prf_data_warning_enabled"
         const val DATA_WARNING_BYTES_KEY = "prf_data_warning_bytes"
         const val DATA_LIMIT_SWITCH_KEY = "prf_data_limit_enabled"
-        const val DATA_LIMIT_SUMMARY_KEY = "prf_data_limit_data"
+        const val DATA_LIMIT_BYTES_KEY = "prf_data_limit_bytes"
         val SUBSCRIBER_ID_PERMISSIONS =
             allOf(Manifest.permission.READ_PHONE_STATE, Manifest.permission.MANAGE_NETWORK_POLICY)
     }

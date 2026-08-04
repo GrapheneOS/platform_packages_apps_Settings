@@ -981,7 +981,7 @@
     <string name="data_warning_switch_purpose" translatable="false">Whether to enable mobile data usage warnings when approaching the set limit.</string>
     <string name="data_warning_value_purpose" translatable="false">The data warning value in bytes. The valid range can be a positive long integer or -1 (meaning the Data warning function is turned off).</string>
     <string name="data_limit_switch_purpose" translatable="false">Whether to enable mobile data usage limits.</string>
-    <string name="data_limit_summary_purpose" translatable="false">Summary of the current data limit.</string>
+    <string name="data_limit_value_purpose" translatable="false">The data limit value in bytes. The valid range can be a positive long integer or -1 (meaning the Data limit function is turned off).</string>
     <!-- Hearing device control screen start -->
     <string name="hearing_device_control_purpose" translatable="false">Allows users to directly adjust and control current active settings, such as switching preset programs, changing ambient volume or configuring the input microphone routing, for a specific connected hearing device.</string>
     <string name="hearing_device_bluetooth_address_purpose" translatable="false">The MAC address of the connected Bluetooth hearing device.</string>
