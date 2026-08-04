@@ -16,6 +16,7 @@
 
 package com.android.settings.datetime;
 
+import static android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES;
 import static android.os.UserManager.DISALLOW_CONFIG_DATE_TIME;
 import static com.google.common.truth.Truth.assertThat;
 
@@ -91,6 +92,36 @@ public class TimeZonePreferenceControllerTest extends PreferenceControllerTest {
         mController.updateState(mPreference);
 
         assertThat(mPreference.isEnabled()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    public void updateState_disabledBySupervisionOverridable_autoTimeZoneOff_shouldEnablePref() {
+        mPreference.setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) null);
+        doReturn(true).when(mPreference).isDisabledBySupervisionOverridable();
+
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* suggestManualAllowed= */true); // autoEnabled = false
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isEnabled()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    public void updateState_disabledBySupervisionOverridable_autoTimeZoneOn_shouldDisablePref() {
+        mPreference.setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) null);
+        doReturn(true).when(mPreference).isDisabledBySupervisionOverridable();
+
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* suggestManualAllowed= */false); // autoEnabled = true
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isEnabled()).isFalse();
     }
 
     @Test
