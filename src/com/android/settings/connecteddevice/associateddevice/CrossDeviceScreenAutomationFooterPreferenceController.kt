@@ -17,6 +17,9 @@
 package com.android.settings.connecteddevice.associateddevice
 
 import android.app.settings.SettingsEnums
+import android.companion.Flags
+import android.companion.AssociationInfo
+import android.companion.CompanionDeviceManager
 import android.content.Context
 import android.security.authenticationpolicy.AuthenticationPolicyManager
 import android.view.View
@@ -36,15 +39,28 @@ class CrossDeviceScreenAutomationFooterPreferenceController(
 
     private val authenticationPolicyManager: AuthenticationPolicyManager? =
         context.getSystemService(AuthenticationPolicyManager::class.java)
+    private var associationInfo: AssociationInfo? = null
+
+    fun init(associationInfo: AssociationInfo) {
+        this.associationInfo = associationInfo
+    }
 
     override fun getAvailabilityStatus(): Int {
-        return if (authenticationPolicyManager != null) AVAILABLE
-               else UNSUPPORTED_ON_DEVICE
+        if (!Flags.trustPairing()) {
+            return UNSUPPORTED_ON_DEVICE
+        }
+        if (authenticationPolicyManager == null) {
+            return UNSUPPORTED_ON_DEVICE
+        }
+        if (AssociatedDeviceUtil.hasRequestedTrustType(
+                associationInfo, CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION)) {
+            return AVAILABLE
+        }
+        return UNSUPPORTED_ON_DEVICE
     }
 
     override fun updateState(preference: Preference) {
         super.updateState(preference)
-        preference.order = 2
         preference.title = ""
         preference.title = getFooterText()
     }
@@ -54,8 +70,7 @@ class CrossDeviceScreenAutomationFooterPreferenceController(
             SubSettingLauncher(mContext)
                 .setDestination(
                     DeviceAccessSinceLastUnlockFragment::class.java.name)
-                // TODO(b/507024922): Placeholder until a specific enum is added
-                .setSourceMetricsCategory(SettingsEnums.PAGE_UNKNOWN)
+                .setSourceMetricsCategory(SettingsEnums.ASSOCIATED_DEVICE_DETAILS)
                 .launch()
         }
         val linkInfo = AnnotationSpan.LinkInfo(

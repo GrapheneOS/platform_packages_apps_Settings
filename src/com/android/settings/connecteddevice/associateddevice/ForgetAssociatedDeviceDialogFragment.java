@@ -63,7 +63,7 @@ public class ForgetAssociatedDeviceDialogFragment extends InstrumentedDialogFrag
 
     @Override
     public int getMetricsCategory() {
-        return SettingsEnums.PAGE_UNKNOWN;
+        return SettingsEnums.DIALOG_FORGET_ASSOCIATED_DEVICE;
     }
 
     @NonNull

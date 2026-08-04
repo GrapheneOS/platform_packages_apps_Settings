@@ -27,8 +27,10 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.flags.Flags as SettingsFlags
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.Parameters
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertFailsWith
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -295,16 +297,73 @@ class AssociatedDeviceDetailsApiFirstScreenTest {
             .isEqualTo(associationId)
     }
 
+    @Test
+    @EnableFlags(Flags.FLAG_TRUST_PAIRING, SettingsFlags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getTrustScreenAutomation_trustTypeNotRequested_throwsException() {
+        val associationId = 123
+        val associationInfo =
+            createAssociationInfo(
+                associationId,
+                requestedTrustTypes = intArrayOf(CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE),
+            )
+        shadowCdm.addAssociation(associationInfo)
+
+        val parameters =
+            Parameters(
+                AssociatedDeviceDetailsApiFirstScreen.PARAM_ASSOCIATION_ID to
+                    associationId.toString()
+            )
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<Boolean>(
+                AssociatedDeviceDetailsApiFirstScreen.KEY_TRUST_SCREEN_AUTOMATION,
+                parameters,
+            )
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_TRUST_PAIRING, SettingsFlags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getTrustProactiveAssistance_trustTypeNotRequested_throwsException() {
+        val associationId = 123
+        val associationInfo =
+            createAssociationInfo(
+                associationId,
+                requestedTrustTypes = intArrayOf(CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION),
+            )
+        shadowCdm.addAssociation(associationInfo)
+
+        val parameters =
+            Parameters(
+                AssociatedDeviceDetailsApiFirstScreen.PARAM_ASSOCIATION_ID to
+                    associationId.toString()
+            )
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<Boolean>(
+                AssociatedDeviceDetailsApiFirstScreen.KEY_TRUST_PROACTIVE_ASSISTANCE,
+                parameters,
+            )
+        }
+    }
+
     private fun createAssociationInfo(
         id: Int,
         displayName: String = "Device",
         trustTypes: IntArray = intArrayOf(),
+        requestedTrustTypes: IntArray = intArrayOf(
+            CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION,
+            CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+        ),
     ): AssociationInfo {
         val base =
             AssociationInfo.Builder(id, 0, "com.android.settings")
                 .setDisplayName(displayName)
                 .build()
-        return AssociationInfo.Builder(base).setTrustTypes(trustTypes).build()
+        return AssociationInfo.Builder(base)
+            .setTrustTypes(trustTypes)
+            .setRequestedTrustTypes(requestedTrustTypes)
+            .build()
     }
 
     @Implements(CompanionDeviceManager::class)

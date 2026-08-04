@@ -77,8 +77,7 @@ open class DeviceAccessSinceLastUnlockFragment : RadioButtonPickerFragment() {
     }
 
     override fun getMetricsCategory(): Int {
-        // TODO(b/507024922): Placeholder until a specific enum is added
-        return SettingsEnums.PAGE_UNKNOWN
+        return SettingsEnums.DEVICE_ACCESS_SINCE_LAST_UNLOCK
     }
 
     override fun addStaticPreferences(screen: PreferenceScreen) {

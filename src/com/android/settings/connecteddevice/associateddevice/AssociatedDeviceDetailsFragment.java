@@ -69,13 +69,13 @@ public class AssociatedDeviceDetailsFragment extends DashboardFragment {
         use(AssociatedDeviceDetailsHeaderController.class).init(association);
         use(AssociatedDeviceDetailsButtonsController.class).init(this, association);
         use(AssociatedDeviceScreenAutomationController.class).init(association);
+        use(CrossDeviceScreenAutomationFooterPreferenceController.class).init(association);
         use(AssociatedDeviceProactiveAssistanceController.class).init(association);
     }
 
     @Override
     public int getMetricsCategory() {
-        // TODO(b/507024922): Placeholder until a specific enum is added
-        return SettingsEnums.PAGE_UNKNOWN;
+        return SettingsEnums.ASSOCIATED_DEVICE_DETAILS;
     }
 
     @Override

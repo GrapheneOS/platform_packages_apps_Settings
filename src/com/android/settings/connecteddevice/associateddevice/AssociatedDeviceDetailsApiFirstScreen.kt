@@ -30,6 +30,8 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
+import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
@@ -70,6 +72,17 @@ class AssociatedDeviceDetailsApiFirstScreen :
             purpose = R.string.associated_device_screen_automation_purpose,
             introducedVersion = API_CINNAMON_BUN,
         ) {
+            precondition(R.string.associated_device_screen_automation_preconditions) {
+                val context = apiContext.asSettings().context
+                val associationId = parameters.getTyped<Int>(PARAM_ASSOCIATION_ID)
+                val association = if (associationId != null) getAssociation(context, associationId) else null
+                if (AssociatedDeviceUtil.hasRequestedTrustType(
+                        association, CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION)) {
+                    Allowed
+                } else {
+                    HardwareUnsupported(R.string.associated_device_screen_automation_unsupported)
+                }
+            }
             get {
                 execute {
                     val context = apiContext.asSettings().context
@@ -119,6 +132,17 @@ class AssociatedDeviceDetailsApiFirstScreen :
             purpose = R.string.associated_device_proactive_assistance_purpose,
             introducedVersion = API_CINNAMON_BUN,
         ) {
+            precondition(R.string.associated_device_proactive_assistance_preconditions) {
+                val context = apiContext.asSettings().context
+                val associationId = parameters.getTyped<Int>(PARAM_ASSOCIATION_ID)
+                val association = if (associationId != null) getAssociation(context, associationId) else null
+                if (AssociatedDeviceUtil.hasRequestedTrustType(
+                        association, CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE)) {
+                    Allowed
+                } else {
+                    HardwareUnsupported(R.string.associated_device_proactive_assistance_unsupported)
+                }
+            }
             get {
                 execute {
                     val context = apiContext.asSettings().context

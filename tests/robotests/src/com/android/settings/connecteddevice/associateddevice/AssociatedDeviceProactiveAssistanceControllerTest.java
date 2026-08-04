@@ -17,6 +17,7 @@
 package com.android.settings.connecteddevice.associateddevice;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 import static com.android.settings.core.BasePreferenceController.DISABLED_FOR_USER;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -65,15 +66,26 @@ public class AssociatedDeviceProactiveAssistanceControllerTest {
     }
 
     @Test
-    public void getAvailabilityStatus_nullAssociation_returnsDisabledForUser() {
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_FOR_USER);
+    public void getAvailabilityStatus_nullAssociation_returnsConditionallyUnavailable() {
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test
-    public void getAvailabilityStatus_nonNullAssociation_returnsAvailable() {
-        AssociationInfo associationInfo = createAssociationInfo(1, new int[0]);
+    public void getAvailabilityStatus_nonNullAssociation_hasRequestedTrustType_returnsAvailable() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[0], new int[]{
+                CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+        });
         mController.init(associationInfo);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_nonNullAssociation_noRequestedTrustType_returnsUnavailable() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[0], new int[]{
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION
+        });
+        mController.init(associationInfo);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test
@@ -142,9 +154,18 @@ public class AssociatedDeviceProactiveAssistanceControllerTest {
     }
 
     private AssociationInfo createAssociationInfo(int id, int[] trustTypes) {
+        return createAssociationInfo(id, trustTypes, new int[]{
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION,
+                CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+        });
+    }
+
+    private AssociationInfo createAssociationInfo(
+        int id, int[] trustTypes, int[] requestedTrustTypes) {
         return new AssociationInfo.Builder(id, 0, "com.android.settings")
                 .setDisplayName("Device")
                 .setTrustTypes(trustTypes)
+                .setRequestedTrustTypes(requestedTrustTypes)
                 .build();
     }
 }
