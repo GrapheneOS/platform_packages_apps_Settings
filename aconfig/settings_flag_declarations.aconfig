@@ -150,3 +150,10 @@ flag {
     description: "Feature flag to enable rendering the UI for the PCC audit logs screen in the Privacy Dashboard"
     bug: "507469257"
 }
+
+flag {
+    name: "enable_middleware_applists"
+    namespace: "android_settings"
+    description: "Feature flag for middleware UX updates in app lists and related screens"
+    bug: "482320727"
+}
