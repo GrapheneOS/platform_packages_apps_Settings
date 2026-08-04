@@ -20,6 +20,7 @@ import android.service.notification.ZenPolicy
 import android.service.notification.ZenPolicy.STATE_ALLOW
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -70,6 +71,7 @@ class ZenModeCallsApiScreen :
             key = PREF_KEY_ALLOWED_CALLS,
             purpose = R.string.zen_mode_allowed_calls_purpose,
             type = CustomEnum(CallerType::class, "Options for calls that can interrupt"),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -86,6 +88,7 @@ class ZenModeCallsApiScreen :
             key = PREF_KEY_REPEAT_CALLERS,
             purpose = R.string.zen_mode_repeat_callers_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

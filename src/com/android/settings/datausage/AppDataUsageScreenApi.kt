@@ -27,6 +27,7 @@ import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settings.widget.FooterPreferenceBinding
 import com.android.settings.widget.FooterPreferenceMetadata
 import com.android.settings.wifi.repository.DataUsageRepository
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
@@ -90,6 +91,7 @@ class AppDataUsageScreenApi :
             key = KEY_APP_BACKGROUND_DATA_SWITCH,
             purpose = R.string.app_background_data_switch_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
@@ -122,6 +124,7 @@ class AppDataUsageScreenApi :
             key = KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH,
             purpose = R.string.app_unrestricted_mobile_data_usage_switch_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             precondition(R.string.app_unrestricted_mobile_data_usage_switch_preconditions) {
@@ -149,9 +152,7 @@ class AppDataUsageScreenApi :
                 }
             }
             set {
-                precondition(
-                    R.string.app_unrestricted_mobile_data_usage_switch_purpose
-                ) {
+                precondition(R.string.app_unrestricted_mobile_data_usage_switch_purpose) {
                     val packageName = parameters.getRequired(KEY_APP_PACKAGE_NAME)
                     if (repository.isImmutableBackgroundAndDataSaver(packageName)) {
                         Custom(
@@ -190,9 +191,8 @@ class AppDataUsageScreenApi :
                         packageName,
                         PackageManager.GET_META_DATA,
                     )
-                val resId = appInfo?.metaData?.getInt(
-                    METADATA_IMMUTABLE_BACKGROUND_DATA_SAVER_STRING
-                ) ?: 0
+                val resId =
+                    appInfo?.metaData?.getInt(METADATA_IMMUTABLE_BACKGROUND_DATA_SAVER_STRING) ?: 0
                 if (resId != 0) {
                     val res = context.packageManager.getResourcesForApplication(packageName)
                     return res.getString(resId)
@@ -209,10 +209,7 @@ private class ExemptFooterPreference(
     private val repository: DataUsageRepository,
     private val screen: AppDataUsageScreenApi,
 ) :
-    ApiPreference<String, String>(
-        flagConfig = null,
-        appliesTo = USER(canManage = OWN_USER),
-    ),
+    ApiPreference<String, String>(flagConfig = null, appliesTo = USER(canManage = OWN_USER)),
     FooterPreferenceMetadata,
     FooterPreferenceBinding,
     PreferenceAvailabilityProvider,
@@ -234,11 +231,7 @@ private class ExemptFooterPreference(
     override val preconditions = emptyList<Precondition>()
 
     override val get =
-        GetConfig<String>(
-            permissions = null,
-            preconditions = emptyList(),
-            execute = { "" },
-        )
+        GetConfig<String>(permissions = null, preconditions = emptyList(), execute = { "" })
     override val set = null
 
     private fun getPackageName(): String? =
@@ -252,13 +245,10 @@ private class ExemptFooterPreference(
 
     override val availabilityDescription: String = "Immutable background and data saver footer"
 
-    override fun getAvailabilityStability(): PreconditionStability =
-        PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability(): PreconditionStability = PreconditionStability.UNSTABLE
 
     override fun getTitle(context: Context): CharSequence? {
         val packageName = getPackageName() ?: return null
         return AppDataUsageScreenApi.getAppProvidedString(context, packageName)
     }
 }
-
-

@@ -23,6 +23,7 @@ import com.android.settings.R
 import com.android.settings.connecteddevice.NfcAndPaymentFragment
 import com.android.settings.connecteddevice.NfcAndPaymentScreen
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -46,6 +47,7 @@ class NfcAndPaymentApiScreen :
             key = PREFERENCE_KEY_USE_NFC,
             type = AnyBoolean,
             purpose = R.string.use_nfc_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
             precondition(R.string.use_nfc_preconditions) {
@@ -80,6 +82,7 @@ class NfcAndPaymentApiScreen :
             key = PREFERENCE_KEY_SECURE_NFC,
             type = AnyBoolean,
             purpose = R.string.require_device_unlock_for_nfc_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
             precondition(R.string.require_device_unlock_for_nfc_preconditions) {

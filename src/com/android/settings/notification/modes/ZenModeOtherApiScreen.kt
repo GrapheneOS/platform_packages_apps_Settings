@@ -24,6 +24,7 @@ import android.service.notification.ZenPolicy.PRIORITY_CATEGORY_SYSTEM
 import android.service.notification.ZenPolicy.PriorityCategory
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
@@ -71,6 +72,7 @@ class ZenModeOtherApiScreen :
             key = PREF_KEY_ALARMS,
             purpose = R.string.zen_mode_category_alarm_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -82,6 +84,7 @@ class ZenModeOtherApiScreen :
             key = PREF_KEY_MEDIA,
             purpose = R.string.zen_mode_category_media_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -93,6 +96,7 @@ class ZenModeOtherApiScreen :
             key = PREF_KEY_SYSTEM,
             purpose = R.string.zen_mode_category_system_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -104,6 +108,7 @@ class ZenModeOtherApiScreen :
             key = PREF_KEY_REMINDERS,
             purpose = R.string.zen_mode_category_reminders_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -115,6 +120,7 @@ class ZenModeOtherApiScreen :
             key = PREF_KEY_EVENTS,
             purpose = R.string.zen_mode_category_events_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

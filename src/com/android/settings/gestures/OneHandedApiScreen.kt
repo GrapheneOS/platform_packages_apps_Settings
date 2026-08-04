@@ -17,6 +17,7 @@ package com.android.settings.gestures
 
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -29,24 +30,21 @@ import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 
 @ProvidePreferenceScreen(OneHandedApiScreen.KEY)
-class OneHandedApiScreen : PreferencesApiScreen(
-    key=KEY,
-    topLevelSettingsCategory= Category.SYSTEM,
-    fragment= OneHandedSettings::class,
-    purpose=R.string.one_handed_pref_screen_purpose
-) {
-    enum class SwipeDownState(
-        override val asApiValue: Int,
-        override val purpose: Int
-    ) : EnumApiWithRes<Int> {
+class OneHandedApiScreen :
+    PreferencesApiScreen(
+        key = KEY,
+        topLevelSettingsCategory = Category.SYSTEM,
+        fragment = OneHandedSettings::class,
+        purpose = R.string.one_handed_pref_screen_purpose,
+    ) {
+    enum class SwipeDownState(override val asApiValue: Int, override val purpose: Int) :
+        EnumApiWithRes<Int> {
         PULL_SCREEN_DOWN(0, R.string.one_handed_action_pull_down_screen_title),
         SHOW_NOTIFICATIONS(1, R.string.one_handed_action_show_notification_title),
     }
 
     init {
-        flag {
-            Flags.catalystMigration26q3()
-        }
+        flag { Flags.catalystMigration26q3() }
 
         precondition(R.string.one_handed_mode_preconditions) {
             if (OneHandedSettingsUtils.isSupportOneHandedMode()) {
@@ -60,17 +58,12 @@ class OneHandedApiScreen : PreferencesApiScreen(
             key = "prf_gesture_one_handed_mode_enabled",
             type = AnyBoolean,
             purpose = R.string.one_handed_pref_screen_main_switch_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            get {
-                execute {
-                    OneHandedSettingsUtils.isOneHandedModeEnabled(context)
-                }
-            }
+            get { execute { OneHandedSettingsUtils.isOneHandedModeEnabled(context) } }
             set {
-                execute { value ->
-                    OneHandedSettingsUtils.setOneHandedModeEnabled(context, value)
-                }
+                execute { value -> OneHandedSettingsUtils.setOneHandedModeEnabled(context, value) }
             }
         }
 
@@ -78,6 +71,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
             key = "prf_gesture_one_handed_shortcuts_enabled",
             type = AnyBoolean,
             purpose = R.string.one_handed_pref_screen_shortcut_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             precondition(R.string.one_handed_mode_preconditions) {
                 if (OneHandedSettingsUtils.isOneHandedModeEnabled(context)) {
@@ -92,11 +86,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
             }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            get {
-                execute {
-                    OneHandedSettingsUtils.getShortcutEnabled(context)
-                }
-            }
+            get { execute { OneHandedSettingsUtils.getShortcutEnabled(context) } }
             set {
                 execute { value ->
                     OneHandedSettingsUtils(context).setShortcutEnabled(context, value)
@@ -108,6 +98,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
             key = "prf_gesture_one_handed_mode_swipe_down_selector",
             type = CustomEnum(SwipeDownState::class, "Swipe down behavior"),
             purpose = R.string.one_handed_pref_screen_swipe_down_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             precondition(R.string.one_handed_mode_preconditions) {
                 if (OneHandedSettingsUtils.canEnableController(context)) {
@@ -142,8 +133,10 @@ class OneHandedApiScreen : PreferencesApiScreen(
             }
             set {
                 execute { value ->
-                    OneHandedSettingsUtils.setSwipeDownNotificationEnabled(context,
-                        (value == SwipeDownState.SHOW_NOTIFICATIONS))
+                    OneHandedSettingsUtils.setSwipeDownNotificationEnabled(
+                        context,
+                        (value == SwipeDownState.SHOW_NOTIFICATIONS),
+                    )
                 }
             }
         }

@@ -20,6 +20,7 @@ import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.hardware.input.InputSettings
 import com.android.settings.R
 import com.android.settings.flags.Flags as SettingsFlags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -57,6 +58,7 @@ class KeyboardRepeatKeysApiScreen :
             key = KEY_REPEAT_KEYS_MAIN_SWITCH,
             type = AnyBoolean,
             purpose = R.string.keyboard_repeat_keys_toggle_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { InputSettings.isRepeatKeysEnabled(context) } }
@@ -76,6 +78,7 @@ class KeyboardRepeatKeysApiScreen :
                         .size - 1,
                 ),
             purpose = R.string.keyboard_repeat_keys_timeout_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -106,6 +109,7 @@ class KeyboardRepeatKeysApiScreen :
                     KeyboardRepeatKeysDelayPreferenceController.REPEAT_KEY_DELAY_VALUE_LIST.size - 1,
                 ),
             purpose = R.string.keyboard_repeat_keys_delay_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {

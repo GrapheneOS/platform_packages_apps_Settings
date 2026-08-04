@@ -27,11 +27,12 @@ import android.provider.Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
-import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
@@ -47,9 +48,7 @@ class AutoBrightnessApiScreen :
         alreadyPartiallyMigrated = AutoBrightnessScreen::class,
     ) {
     init {
-        flag {
-            Flags.catalystMigration26q2()
-        }
+        flag { Flags.catalystMigration26q2() }
 
         precondition(R.string.auto_brightness_preconditions) {
             if (context.autoBrightnessAvailabilityStatus == AVAILABLE) {
@@ -63,6 +62,7 @@ class AutoBrightnessApiScreen :
             key = PREFERENCE_KEY,
             type = AnyBoolean,
             purpose = R.string.auto_brightness_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {

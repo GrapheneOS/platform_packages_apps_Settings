@@ -21,6 +21,7 @@ import android.os.UserManager
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -55,6 +56,7 @@ class DoubleTwistGestureApiFirstScreen :
             key = MAIN_SWITCH_KEY,
             purpose = R.string.gesture_double_twist_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

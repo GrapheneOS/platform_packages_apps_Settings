@@ -22,6 +22,7 @@ import android.service.quickaccesswallet.Flags.launchWalletOptionOnPowerDoubleTa
 import android.service.quickaccesswallet.QuickAccessWalletClient
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -72,6 +73,7 @@ class DoubleTapPowerApiFirstScreen :
                     PowerButtonLaunchApp::class,
                     R.string.gesture_double_power_tap_app_custom_enum_description,
                 ),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {

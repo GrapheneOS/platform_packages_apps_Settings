@@ -21,6 +21,7 @@ import android.net.wifi.WifiManager
 import android.os.UserManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -46,6 +47,7 @@ open class WifiScanningApiScreen :
             key = "wifi_scanning",
             purpose = R.string.wifi_scanning_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             precondition(R.string.wifi_scanning_hardware_unsupported) {
                 if (context.getResources().getBoolean(R.bool.config_show_location_scanning)) {

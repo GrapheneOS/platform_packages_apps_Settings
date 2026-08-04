@@ -21,6 +21,7 @@ import android.app.admin.DevicePolicyManager
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.Utils
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -46,6 +47,7 @@ class StatusBarSettingsNotificationApiScreen :
             key = "notification_icons_status",
             type = AnyInt,
             purpose = R.string.notification_icons_status_visibility_toggle_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.statusBarSettings() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

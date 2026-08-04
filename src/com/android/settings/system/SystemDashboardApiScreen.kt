@@ -19,6 +19,7 @@ import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -42,6 +43,7 @@ class SystemDashboardApiScreen :
             key = USE_SEARCH_GESTURE_PRESS_HOLD,
             type = AnyBoolean,
             purpose = R.string.search_gesture_press_hold_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

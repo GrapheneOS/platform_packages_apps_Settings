@@ -23,6 +23,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.safetycenter.MoreSecurityPrivacyFragment
 import com.android.settings.utils.ContentCaptureUtils
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -53,6 +54,7 @@ class MoreSecurityPrivacyScreenApi :
             key = "prf_privacy_media_controls_lockscreen_enabled",
             purpose = R.string.privacy_media_controls_lockscreen_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
@@ -81,6 +83,7 @@ class MoreSecurityPrivacyScreenApi :
             key = "prf_privacy_camera_extensions_fallback_enabled",
             purpose = R.string.privacy_camera_extensions_fallback_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
@@ -109,6 +112,7 @@ class MoreSecurityPrivacyScreenApi :
             key = "prf_content_capture_enabled",
             purpose = R.string.content_capture_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 

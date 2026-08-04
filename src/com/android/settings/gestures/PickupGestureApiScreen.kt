@@ -22,6 +22,7 @@ import android.os.UserHandle
 import android.provider.Settings.Secure
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -52,6 +53,7 @@ class PickupGestureApiScreen :
             key = MAIN_SWITCH_KEY,
             purpose = R.string.gesture_pick_up_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {

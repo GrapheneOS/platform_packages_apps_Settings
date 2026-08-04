@@ -18,6 +18,7 @@ package com.android.settings.network
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -39,6 +40,7 @@ class AdaptiveConnectivityApiScreen :
             key = PREF_KEY_WIFI,
             purpose = R.string.adaptive_connectivity_wifi_enabled_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
             get {
@@ -59,6 +61,7 @@ class AdaptiveConnectivityApiScreen :
             key = PREF_KEY_MOBILE,
             purpose = R.string.adaptive_connectivity_mobile_network_enabled_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {

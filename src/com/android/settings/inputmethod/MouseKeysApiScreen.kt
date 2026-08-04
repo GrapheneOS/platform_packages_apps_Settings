@@ -23,6 +23,7 @@ import com.android.internal.accessibility.AccessibilityShortcutController.MOUSE_
 import com.android.server.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.flags.Flags as SettingsFlags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -58,6 +59,7 @@ class MouseKeysApiScreen :
             key = KEY_MOUSE_KEYS_MAIN_SWITCH,
             type = AnyBoolean,
             purpose = R.string.mouse_keys_main_switch_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { InputSettings.isAccessibilityMouseKeysEnabled(context) } }
@@ -72,6 +74,7 @@ class MouseKeysApiScreen :
             key = KEY_MOUSE_KEYS_SHORTCUT_PREFERENCE,
             type = AnyBoolean,
             purpose = R.string.mouse_keys_shortcut_preference_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -111,6 +114,7 @@ class MouseKeysApiScreen :
             key = KEY_MOUSE_KEYS_ACCELERATION_SLIDER,
             type = IntInRange(0, 10),
             purpose = R.string.mouse_keys_acceleration_slider_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.enableMouseKeyEnhancement() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -142,6 +146,7 @@ class MouseKeysApiScreen :
             key = KEY_MOUSE_KEYS_MAX_SPEED_SLIDER,
             type = IntInRange(1, 10),
             purpose = R.string.mouse_keys_max_speed_slider_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.enableMouseKeyEnhancement() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -171,6 +176,7 @@ class MouseKeysApiScreen :
             key = KEY_MOUSE_KEYS_USE_PRIMARY_KEY_PREFERENCE,
             type = AnyBoolean,
             purpose = R.string.mouse_keys_use_primary_keys_preference_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.enableMouseKeyEnhancement() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

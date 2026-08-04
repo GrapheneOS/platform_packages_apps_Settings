@@ -22,6 +22,7 @@ import android.hardware.display.ColorDisplayManager
 import android.location.LocationManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -33,7 +34,6 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.InvalidPref
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
-import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 import com.android.settingslib.metadata.preferencesapi.types.PercentageInt
 import com.android.settingslib.metadata.preferencesapi.types.TimeOfDay
@@ -50,9 +50,7 @@ class NightDisplayApiScreen :
         alreadyPartiallyMigrated = NightDisplayScreen::class,
     ) {
     init {
-        flag {
-            Flags.catalystMigration26q2()
-        }
+        flag { Flags.catalystMigration26q2() }
 
         precondition(R.string.night_display_preconditions) {
             if (context.isNightDisplaySettingsAvailable) {
@@ -66,6 +64,7 @@ class NightDisplayApiScreen :
             key = NIGHT_DISPLAY_ACTIVATED_KEY,
             purpose = R.string.night_display_activated_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { context.colorDisplayManager.isNightDisplayActivated } }
@@ -82,6 +81,7 @@ class NightDisplayApiScreen :
             key = NIGHT_DISPLAY_TEMPERATURE_KEY,
             purpose = R.string.night_display_temperature_purpose,
             type = PercentageInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.night_display_temperature_preconditions) {
@@ -112,6 +112,7 @@ class NightDisplayApiScreen :
                     enumClass = NightDisplayAutoMode::class,
                     description = R.string.night_display_auto_mode_description_purpose,
                 ),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -144,6 +145,7 @@ class NightDisplayApiScreen :
             key = NIGHT_DISPLAY_CUSTOM_START_TIME_KEY,
             purpose = R.string.night_display_custom_start_time_purpose,
             type = TimeOfDay,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.night_display_custom_start_end_times_preconditions) {
@@ -172,6 +174,7 @@ class NightDisplayApiScreen :
             key = NIGHT_DISPLAY_CUSTOM_END_TIME_KEY,
             purpose = R.string.night_display_custom_end_time_purpose,
             type = TimeOfDay,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.night_display_custom_start_end_times_preconditions) {

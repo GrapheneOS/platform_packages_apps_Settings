@@ -28,6 +28,7 @@ import com.android.settings.appfunctions.executors.timeoutrunner.CoroutineScreen
 import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutResult
 import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutRunner
 import com.android.settings.testutils.appfunctions.CatalystConfigBuilder.buildConfig
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -790,6 +791,7 @@ class CatalystStateProviderExecutorTest {
                 key = "writable_pref",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
                 get { execute { "true" } }
@@ -812,6 +814,7 @@ class CatalystStateProviderExecutorTest {
                 key = "writable_pref",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
                 get { execute { "true" } }

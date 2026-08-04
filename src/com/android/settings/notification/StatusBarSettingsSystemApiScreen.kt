@@ -22,6 +22,7 @@ import android.app.admin.DevicePolicyManager
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.Utils
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -49,6 +50,7 @@ class StatusBarSettingsSystemApiScreen :
             key = "status_bar_agent_icon",
             type = AnyBoolean,
             purpose = R.string.status_bar_agent_task_toggle_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.statusBarAgentIcon() }
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
@@ -87,6 +89,7 @@ class StatusBarSettingsSystemApiScreen :
             key = "mute_icon",
             type = AnyBoolean,
             purpose = R.string.mute_icon_visibility_toggle_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.statusBarSettings() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -129,6 +132,7 @@ class StatusBarSettingsSystemApiScreen :
             key = "battery_percentage",
             type = AnyBoolean,
             purpose = R.string.battery_percentage_visibility_toggle_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.statusBarSettings() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

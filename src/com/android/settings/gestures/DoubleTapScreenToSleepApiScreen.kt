@@ -20,6 +20,7 @@ import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.provider.Settings.Secure
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -56,6 +57,7 @@ class DoubleTapScreenToSleepApiScreen :
             key = MAIN_SWITCH_KEY,
             purpose = R.string.gesture_double_tap_screen_to_sleep_switch_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

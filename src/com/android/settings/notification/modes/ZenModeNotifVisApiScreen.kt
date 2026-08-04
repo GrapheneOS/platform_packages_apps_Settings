@@ -23,6 +23,7 @@ import android.service.notification.ZenPolicy.VISUAL_EFFECT_PEEK
 import android.service.notification.ZenPolicy.VisualEffect
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
@@ -70,6 +71,7 @@ class ZenModeNotifVisApiScreen :
             key = PREF_KEY_TURN_ON_SCREEN,
             purpose = R.string.zen_mode_visual_effect_do_not_turn_on_screen,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -83,6 +85,7 @@ class ZenModeNotifVisApiScreen :
             key = PREF_KEY_WAKE_FOR_NOTIFICATIONS,
             purpose = R.string.zen_mode_visual_effect_do_not_wake,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -94,6 +97,7 @@ class ZenModeNotifVisApiScreen :
             key = PREF_KEY_SHOW_IN_LIST,
             purpose = R.string.zen_mode_visual_effect_hide_in_list,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -105,6 +109,7 @@ class ZenModeNotifVisApiScreen :
             key = PREF_KEY_POP_UP_NOTIFICATIONS,
             purpose = R.string.zen_mode_visual_effect_do_not_pop_up,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

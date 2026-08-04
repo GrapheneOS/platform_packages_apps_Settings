@@ -21,6 +21,7 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -42,9 +43,7 @@ class HdrBrightnessApiScreen :
         purpose = R.string.hdr_brightness_screen_purpose,
     ) {
     init {
-        flag {
-            Flags.catalystMigration26q2()
-        }
+        flag { Flags.catalystMigration26q2() }
 
         precondition(R.string.hdr_brightness_screen_preconditions) {
             if (HdrBrightnessUtils.getAvailabilityStatus(context) == AVAILABLE) {
@@ -58,6 +57,7 @@ class HdrBrightnessApiScreen :
             key = HDR_BRIGHTNESS_ENABLED_KEY,
             purpose = R.string.hdr_brightness_enabled_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { context.isHdrBrightnessEnabled() } }
@@ -85,6 +85,7 @@ class HdrBrightnessApiScreen :
             key = HDR_BRIGHTNESS_BOOST_LEVEL_KEY,
             purpose = R.string.hdr_brightness_boost_level_purpose,
             type = PercentageInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.hdr_brightness_boost_level_preconditions) {

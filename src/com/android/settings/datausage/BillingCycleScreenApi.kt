@@ -24,6 +24,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.datastore.Permissions.Companion.allOf
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -66,7 +67,12 @@ class BillingCycleScreenApi :
             }
         }
 
-        preference(DATA_WARNING_SWITCH_KEY, R.string.data_warning_switch_purpose, AnyBoolean) {
+        preference(
+            key = DATA_WARNING_SWITCH_KEY,
+            purpose = R.string.data_warning_switch_purpose,
+            type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 permissions(SUBSCRIBER_ID_PERMISSIONS)
@@ -88,7 +94,12 @@ class BillingCycleScreenApi :
             }
         }
 
-        preference(DATA_WARNING_BYTES_KEY, R.string.data_warning_value_purpose, AnyString) {
+        preference(
+            key = DATA_WARNING_BYTES_KEY,
+            purpose = R.string.data_warning_value_purpose,
+            type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 permissions(SUBSCRIBER_ID_PERMISSIONS)
@@ -113,7 +124,12 @@ class BillingCycleScreenApi :
             }
         }
 
-        preference(DATA_LIMIT_SWITCH_KEY, R.string.data_limit_switch_purpose, AnyBoolean) {
+        preference(
+            key = DATA_LIMIT_SWITCH_KEY,
+            purpose = R.string.data_limit_switch_purpose,
+            type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 permissions(SUBSCRIBER_ID_PERMISSIONS)
@@ -135,7 +151,12 @@ class BillingCycleScreenApi :
             }
         }
 
-        preference(DATA_LIMIT_SUMMARY_KEY, R.string.data_limit_summary_purpose, AnyString) {
+        preference(
+            key = DATA_LIMIT_SUMMARY_KEY,
+            purpose = R.string.data_limit_summary_purpose,
+            type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 permissions(SUBSCRIBER_ID_PERMISSIONS)

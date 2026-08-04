@@ -23,6 +23,7 @@ import android.view.Display
 import com.android.settings.DisplaySettings
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
@@ -44,9 +45,7 @@ class DisplayApiScreen :
         alreadyPartiallyMigrated = DisplayScreen::class,
     ) {
     init {
-        flag {
-            Flags.catalystMigration26q2()
-        }
+        flag { Flags.catalystMigration26q2() }
 
         // exclude this screen from api result since the adjust brightness preference (and more)
         // are in the display_settings_screen screen in the output. We can remove this tag when
@@ -65,6 +64,7 @@ class DisplayApiScreen :
             key = BRIGHTNESS_LEVEL_KEY,
             purpose = R.string.display_settings_api_screen_brightness_level_purpose,
             type = PercentageInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.brightness_level_preconditions) {

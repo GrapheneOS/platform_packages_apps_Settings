@@ -22,6 +22,7 @@ import android.provider.Settings
 import androidx.annotation.VisibleForTesting
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -45,6 +46,7 @@ class GestureNavigationSettingsApiScreen :
             key = "prf_swipe_corner_for_assistant_enabled",
             type = AnyBoolean,
             purpose = R.string.use_assistant_gesture_corner_swipe_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -68,6 +70,7 @@ class GestureNavigationSettingsApiScreen :
             key = "prf_gesture_left_back_sensitivity_level",
             type = IntInRange(min = 0, max = 2),
             purpose = R.string.use_gesture_left_back_sensitivity_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -96,6 +99,7 @@ class GestureNavigationSettingsApiScreen :
             key = "prf_gesture_right_back_sensitivity_level",
             type = IntInRange(min = 0, max = 2),
             purpose = R.string.use_gesture_right_back_sensitivity_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
