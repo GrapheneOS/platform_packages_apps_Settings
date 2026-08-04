@@ -17,6 +17,7 @@ import android.app.GrammaticalInflectionManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.localepicker.LocaleUtils.isTermsOfAddressAvailable
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -25,7 +26,6 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
-import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 
 // LINT.IfChange
@@ -64,9 +64,10 @@ class TermsOfAddressApiFirstScreen :
                         GeneratedValue(termOfAddress.indexOf(it).safe(), it.safe())
                     }
                 },
+            introducedVersion = API_CINNAMON_BUN,
         ) {
-            //TODO b/515703123 add sensitivity after review
-            //System > Languages & region > Choose how you're addressed
+            // TODO b/515703123 add sensitivity after review
+            // System > Languages & region > Choose how you're addressed
             get {
                 execute {
                     val grammaticalInflectionManager =

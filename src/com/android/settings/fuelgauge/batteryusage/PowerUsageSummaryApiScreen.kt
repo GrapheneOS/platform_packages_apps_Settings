@@ -25,6 +25,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.fuelgauge.BatteryInfo
 import com.android.settings.fuelgauge.BatteryUtils
 import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
@@ -70,6 +71,7 @@ class PowerUsageSummaryApiScreen :
             key = BATTERY_LEVEL_KEY,
             purpose = R.string.battery_level_purpose,
             type = PercentageInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -84,6 +86,7 @@ class PowerUsageSummaryApiScreen :
             key = BATTERY_STATUS_KEY,
             purpose = R.string.battery_status_purpose,
             type = CustomEnum(BatteryStatusType::class, R.string.battery_status_purpose),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -103,6 +106,7 @@ class PowerUsageSummaryApiScreen :
             key = PLUGGED_STATUS_KEY,
             purpose = R.string.plugged_status_purpose,
             type = CustomEnum(PluggedStatusType::class, R.string.plugged_status_purpose),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -130,6 +134,7 @@ class PowerUsageSummaryApiScreen :
             key = TIME_UNTIL_DONE_CHARGING_KEY,
             purpose = R.string.time_until_full_purpose,
             type = TimeDuration,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -175,6 +180,7 @@ class PowerUsageSummaryApiScreen :
             key = EXPECTED_REMAINING_TIME_KEY,
             purpose = R.string.expected_remaining_time_purpose,
             type = TimeDuration,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -223,8 +229,10 @@ class PowerUsageSummaryApiScreen :
         @VisibleForTesting const val BATTERY_LEVEL_KEY = "prf_battery_level_value"
         @VisibleForTesting const val BATTERY_STATUS_KEY = "prf_battery_status_value"
         @VisibleForTesting const val PLUGGED_STATUS_KEY = "prf_plugged_status_value"
-        @VisibleForTesting const val TIME_UNTIL_DONE_CHARGING_KEY = "prf_time_until_done_charging_value"
-        @VisibleForTesting const val EXPECTED_REMAINING_TIME_KEY = "prf_expected_remaining_time_value"
+        @VisibleForTesting
+        const val TIME_UNTIL_DONE_CHARGING_KEY = "prf_time_until_done_charging_value"
+        @VisibleForTesting
+        const val EXPECTED_REMAINING_TIME_KEY = "prf_expected_remaining_time_value"
 
         fun BatteryInfo.isDoneChargingUnderChargingOptimizationMode(context: Context): Boolean =
             !this.discharging &&

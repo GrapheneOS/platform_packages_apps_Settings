@@ -21,6 +21,7 @@ import android.provider.Settings
 import android.provider.Settings.Secure.NOTIFICATION_HISTORY_ENABLED
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -45,6 +46,7 @@ class NotificationHistoryApiScreen :
             key = PREF_KEY_HISTORY,
             purpose = R.string.notification_history_active_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 

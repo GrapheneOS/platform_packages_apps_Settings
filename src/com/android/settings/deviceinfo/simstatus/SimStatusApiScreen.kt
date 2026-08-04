@@ -28,6 +28,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.Utils
 import com.android.settingslib.datastore.Permissions
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -73,6 +74,7 @@ class SimStatusApiScreen :
             key = KEY_NETWORK_PROVIDER,
             purpose = R.string.sim_status_network_provider_purpose,
             type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -89,6 +91,7 @@ class SimStatusApiScreen :
             key = KEY_PHONE_NUMBER,
             purpose = R.string.sim_status_phone_number_purpose,
             type = PhoneNumber,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -112,6 +115,7 @@ class SimStatusApiScreen :
             key = KEY_MOBILE_NETWORK_STATE,
             purpose = R.string.sim_status_mobile_network_state_purpose,
             type = CustomEnum(SimDataState::class, R.string.sim_data_state_enum_description),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -135,6 +139,7 @@ class SimStatusApiScreen :
             KEY_SERVICE_STATE,
             R.string.sim_status_service_state_purpose,
             CustomEnum(SimServiceState::class, R.string.sim_status_service_state_purpose),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -151,6 +156,7 @@ class SimStatusApiScreen :
             KEY_SIGNAL_STRENGTH_DBM,
             R.string.sim_status_signal_strength_dbm_purpose,
             AnyInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -168,6 +174,7 @@ class SimStatusApiScreen :
             KEY_SIGNAL_STRENGTH_ASU,
             R.string.sim_status_signal_strength_asu_purpose,
             AnyInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -185,6 +192,7 @@ class SimStatusApiScreen :
             KEY_VOICE_NETWORK_TYPE,
             R.string.sim_status_voice_network_type_purpose,
             CustomEnum(SimNetworkType::class, R.string.sim_status_voice_network_type_purpose),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -201,6 +209,7 @@ class SimStatusApiScreen :
             KEY_DATA_NETWORK_TYPE,
             R.string.sim_status_data_network_type_purpose,
             CustomEnum(SimNetworkType::class, R.string.sim_status_data_network_type_purpose),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -213,7 +222,12 @@ class SimStatusApiScreen :
             }
         }
 
-        preference(KEY_ROAMING, R.string.sim_status_roaming_purpose, AnyBoolean) {
+        preference(
+            KEY_ROAMING,
+            R.string.sim_status_roaming_purpose,
+            AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
@@ -225,7 +239,12 @@ class SimStatusApiScreen :
             }
         }
 
-        preference(KEY_ICCID, R.string.sim_status_iccid_purpose, AnyString) {
+        preference(
+            KEY_ICCID,
+            R.string.sim_status_iccid_purpose,
+            AnyString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
             get {
                 execute {

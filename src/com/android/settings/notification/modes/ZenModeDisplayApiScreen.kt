@@ -19,6 +19,7 @@ package com.android.settings.notification.modes
 import android.service.notification.ZenDeviceEffects
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
@@ -63,6 +64,7 @@ class ZenModeDisplayApiScreen :
             key = PREF_KEY_GRAYSCALE,
             purpose = R.string.zen_mode_effect_grayscale_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -74,6 +76,7 @@ class ZenModeDisplayApiScreen :
             key = PREF_KEY_KEEP_SCREEN_DARK,
             purpose = R.string.zen_mode_effect_keep_screen_dark_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -85,6 +88,7 @@ class ZenModeDisplayApiScreen :
             key = PREF_KEY_DIM_WALLPAPER,
             purpose = R.string.zen_mode_effect_dim_wallpaper_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -96,6 +100,7 @@ class ZenModeDisplayApiScreen :
             key = PREF_KEY_DARK_THEME,
             purpose = R.string.zen_mode_effect_dark_theme_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

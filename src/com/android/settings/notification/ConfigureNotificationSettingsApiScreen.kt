@@ -20,6 +20,7 @@ import android.os.UserManager
 import android.provider.Settings.Secure
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -47,6 +48,7 @@ class ConfigureNotificationSettingsApiScreen :
             key = "prf_silent_icons_enabled",
             purpose = R.string.silent_icons_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { !android.app.Flags.statusBarSettings() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -70,6 +72,7 @@ class ConfigureNotificationSettingsApiScreen :
             key = "prf_show_snooze_options_enabled",
             purpose = R.string.show_snooze_options_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -95,6 +98,7 @@ class ConfigureNotificationSettingsApiScreen :
             key = "prf_notification_badging_enabled",
             purpose = R.string.notification_badging_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -129,6 +133,7 @@ class ConfigureNotificationSettingsApiScreen :
             key = "prf_notification_assistant_enabled",
             purpose = R.string.notification_assistant_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { !android.app.Flags.nmContextualDisplayLaunch() }
 

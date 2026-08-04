@@ -22,6 +22,7 @@ import android.view.InputDevice
 import android.view.inputmethod.InputMethodManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -92,6 +93,7 @@ class StylusUsiDetailsApiScreen :
             key = HANDWRITING_SWITCH_KEY,
             purpose = R.string.api_stylus_handwriting_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.stylus_handwriting_precondition) {
@@ -135,6 +137,7 @@ class StylusUsiDetailsApiScreen :
             key = IGNORE_BUTTON_KEY,
             purpose = R.string.api_stylus_ignore_button_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {

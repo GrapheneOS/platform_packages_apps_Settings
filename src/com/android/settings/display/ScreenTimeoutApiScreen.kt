@@ -27,6 +27,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.RestrictedLockUtilsInternal
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -56,6 +57,7 @@ class ScreenTimeoutApiScreen :
             purpose = R.string.current_screen_timeout_purpose,
             // TODO(b/541174412): figure out a support type in the infra.
             type = CustomEnum(ScreenTimeoutOption::class, R.string.current_screen_timeout_purpose),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

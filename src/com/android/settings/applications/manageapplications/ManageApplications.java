@@ -170,6 +170,7 @@ import com.android.settings.notification.app.AppNotificationSettings;
 import com.android.settings.spa.SpaActivity;
 import com.android.settings.spa.app.appinfo.AppInfoSettingsProvider;
 import com.android.settings.spa.app.appinfo.CloneAppInfoSettingsProvider;
+import com.android.settings.utils.HsuUtils;
 import com.android.settings.widget.LoadingViewController;
 import com.android.settings.wifi.AppStateChangeWifiStateBridge;
 import com.android.settings.wifi.ChangeWifiStateDetails;
@@ -1101,6 +1102,12 @@ public class ManageApplications extends InstrumentedFragment
         }
         if (mApplications.getApplicationCount() > applicationPosition) {
             ApplicationsState.AppEntry entry = mApplications.getAppEntry(applicationPosition);
+            if (android.multiuser.Flags.hsuAppManagement()
+                    && !HsuUtils.canControlHsuApp(getContext(), entry.info)) {
+                // Non-admin users are restricted from viewing or controlling HSU app details
+                // to prevent system-wide impact.
+                return;
+            }
             mCurrentPkgName = entry.info.packageName;
             mCurrentUid = entry.info.uid;
             startApplicationDetailsActivity();
@@ -1612,6 +1619,13 @@ public class ManageApplications extends InstrumentedFragment
                     filterObj = new CompoundFilter(filterObj,
                             ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER);
                 }
+                if (android.multiuser.Flags.hsuAppManagement()
+                        && UserManager.isHeadlessSystemUserMode()) {
+                    // In Headless System User Mode, hide HSU (user 0) apps by default unless
+                    // "Show System" is explicitly enabled from the options menu.
+                    filterObj = new CompoundFilter(filterObj,
+                            ApplicationsState.FILTER_NOT_HSU_USER);
+                }
             }
             if (mLastSortMode == R.id.sort_order_size) {
                 switch (mWhichSize) {
@@ -1872,8 +1886,7 @@ public class ManageApplications extends InstrumentedFragment
          */
         public boolean isEnabled(int position) {
             int itemViewType = getItemViewType(position);
-            if (itemViewType == VIEW_TYPE_EXTRA_VIEW || itemViewType == VIEW_TYPE_APP_HEADER
-                    || mManageApplications.mListType != LIST_TYPE_HIGH_POWER) {
+            if (itemViewType == VIEW_TYPE_EXTRA_VIEW || itemViewType == VIEW_TYPE_APP_HEADER) {
                 return true;
             }
 
@@ -1883,6 +1896,16 @@ public class ManageApplications extends InstrumentedFragment
                 return true;
             }
             ApplicationsState.AppEntry entry = mEntries.get(applicationPosition);
+            if (android.multiuser.Flags.hsuAppManagement()
+                    && !HsuUtils.canControlHsuApp(mContext, entry.info)) {
+                // In Headless System User Mode, HSU app entries are rendered as greyed out and
+                // unclickable for non-admin users to indicate restricted control privileges.
+                return false;
+            }
+
+            if (mManageApplications.mListType != LIST_TYPE_HIGH_POWER) {
+                return true;
+            }
 
             return !mBackend.isSysAllowlisted(entry.info.packageName)
                     && !mBackend.isDefaultActiveApp(entry.info.packageName, entry.info.uid);

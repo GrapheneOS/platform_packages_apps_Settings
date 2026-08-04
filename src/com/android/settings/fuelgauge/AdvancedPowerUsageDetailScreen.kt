@@ -17,7 +17,6 @@
 package com.android.settings.fuelgauge
 
 import android.os.Process
-import android.util.Log
 import com.android.settings.R
 import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
@@ -30,6 +29,7 @@ import com.android.settings.fuelgauge.BatteryOptimizeUtils.MODE_UNRESTRICTED
 import com.android.settings.fuelgauge.batteryusage.FuelGaugeInternalApi
 import com.android.settings.fuelgauge.batteryusage.asBattery
 import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
@@ -73,6 +73,7 @@ open class AdvancedPowerUsageDetailScreen :
             key = SWITCH_KEY,
             purpose = R.string.power_background_usage_toggle_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -110,19 +111,20 @@ open class AdvancedPowerUsageDetailScreen :
             key = "battery_usage_screen_time",
             purpose = R.string.battery_usage_screen_time_package_purpose,
             type = TimeDuration,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             // Annotating with most restrictive sensitivity as get is fine,
             // but set sensitivity is not yet reviewed
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
                 execute {
-                    //TODO(b/508098845): Handle display of default values better in device state response
-                    val batteryDiffData = apiContext
-                        .asBattery()
-                        .batteryDiffDataSinceLastFullCharge
-                        .get()
+                    // TODO(b/508098845): Handle display of default values better in device state
+                    // response
+                    val batteryDiffData =
+                        apiContext.asBattery().batteryDiffDataSinceLastFullCharge.get()
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry = batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
+                    val appEntry =
+                        batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
                     (TimeUnit.MILLISECONDS.toSeconds(appEntry?.mScreenOnTimeInMs ?: 0)).seconds
                 }
             }
@@ -132,19 +134,21 @@ open class AdvancedPowerUsageDetailScreen :
             key = "battery_usage_background_time",
             purpose = R.string.battery_usage_background_time_package_purpose,
             type = TimeDuration,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             // Annotating with most restrictive sensitivity as get is fine,
             // but set sensitivity is not yet reviewed
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
                 execute {
-                    val batteryDiffData = apiContext
-                        .asBattery()
-                        .batteryDiffDataSinceLastFullCharge
-                        .get()
+                    val batteryDiffData =
+                        apiContext.asBattery().batteryDiffDataSinceLastFullCharge.get()
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry = batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
-                    val total = (appEntry?.mBackgroundUsageTimeInMs ?: 0) + (appEntry?.mForegroundServiceUsageTimeInMs ?: 0)
+                    val appEntry =
+                        batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
+                    val total =
+                        (appEntry?.mBackgroundUsageTimeInMs ?: 0) +
+                            (appEntry?.mForegroundServiceUsageTimeInMs ?: 0)
                     (TimeUnit.MILLISECONDS.toSeconds(total)).seconds
                 }
             }
@@ -154,19 +158,20 @@ open class AdvancedPowerUsageDetailScreen :
             key = "battery_usage_percentage",
             purpose = R.string.battery_usage_percentage_package_purpose,
             type = PercentageInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             // Annotating with most restrictive sensitivity as get is fine,
             // but set sensitivity is not yet reviewed
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
                 execute {
-                    val batteryDiffData = apiContext
-                        .asBattery()
-                        .batteryDiffDataSinceLastFullCharge
-                        .get()
+                    val batteryDiffData =
+                        apiContext.asBattery().batteryDiffDataSinceLastFullCharge.get()
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry = batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
-                    val percentage = (appEntry?.percentage ?: 0.0) + (appEntry?.adjustPercentageOffset ?: 0.0)
+                    val appEntry =
+                        batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
+                    val percentage =
+                        (appEntry?.percentage ?: 0.0) + (appEntry?.adjustPercentageOffset ?: 0.0)
                     percentage.roundToInt()
                 }
             }

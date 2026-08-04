@@ -19,6 +19,7 @@ import android.Manifest.permission.WRITE_SETTINGS
 import com.android.internal.view.RotationPolicy
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -41,15 +42,12 @@ class SmartAutoRotateApiScreen :
             key = "prf_auto_rotate_enabled",
             purpose = R.string.auto_rotate_preference_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             flag { Flags.catalystMigration26q3() }
 
-            get {
-                execute {
-                    !RotationPolicy.isRotationLocked(context)
-                }
-            }
+            get { execute { !RotationPolicy.isRotationLocked(context) } }
             set {
                 permissions(WRITE_SETTINGS)
                 execute { value ->
@@ -63,4 +61,5 @@ class SmartAutoRotateApiScreen :
         const val KEY = "smart_auto_rotate_pref_screen"
     }
 }
-// LINT.ThenChange(SmartAutoRotatePreferenceFragment.java, SmartAutoRotatePreferenceController.java, SmartAutoRotateController.java)
+// LINT.ThenChange(SmartAutoRotatePreferenceFragment.java, SmartAutoRotatePreferenceController.java,
+// SmartAutoRotateController.java)

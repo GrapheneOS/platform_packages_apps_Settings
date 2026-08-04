@@ -29,6 +29,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.notification.BubbleHelper
 import com.android.settings.notification.BubbleNotificationSettingsApiScreen
 import com.android.settings.notification.NotificationBackend
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
@@ -75,6 +76,7 @@ class AppBubbleNotificationSettingsApiScreen :
                     enumClass = BubbleOption::class,
                     description = R.string.notification_bubbles_app_preference_description,
                 ),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition("The device must support Bubbles.") {

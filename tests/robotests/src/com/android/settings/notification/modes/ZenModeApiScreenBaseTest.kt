@@ -26,6 +26,7 @@ import com.android.settings.R
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.Parameters
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -213,6 +214,7 @@ class TestBaseScreen :
             key = "test_validation_enabled",
             purpose = R.string.preference_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             preconditions(0) { validateMode(setOf(ZenModeApiScreenBase.Validation.IS_ENABLED)) }
             get { execute { true } }
@@ -222,6 +224,7 @@ class TestBaseScreen :
             key = "test_validation_edit_policy",
             purpose = R.string.preference_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             preconditions(0) {
                 validateMode(setOf(ZenModeApiScreenBase.Validation.CAN_EDIT_POLICY))
@@ -233,6 +236,7 @@ class TestBaseScreen :
             key = "test_validation_filter",
             purpose = R.string.preference_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             preconditions(0) {
                 validateMode(setOf(ZenModeApiScreenBase.Validation.HAS_INTERRUPTION_FILTER))
@@ -244,6 +248,7 @@ class TestBaseScreen :
             key = "test_validation_all",
             purpose = R.string.preference_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             preconditions(0) {
                 validateMode(
@@ -261,6 +266,7 @@ class TestBaseScreen :
             key = "test_update_mode",
             purpose = R.string.preference_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             get { execute { true } }
             set { execute { value -> updateMode { /* do nothing */ } } }
@@ -270,6 +276,7 @@ class TestBaseScreen :
             key = "test_update_policy",
             purpose = R.string.preference_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             get { execute { true } }
             set {

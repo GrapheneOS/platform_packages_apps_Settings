@@ -31,6 +31,7 @@ import com.android.settings.flags.Flags
 import com.android.settingslib.RestrictedLockUtilsInternal
 import com.android.settingslib.datastore.Permissions.Companion.anyOf
 import com.android.settingslib.metadata.HERO_SET
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -39,9 +40,9 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 @ProvidePreferenceScreen(UserSettingsScreenApi.KEY)
@@ -71,6 +72,7 @@ class UserSettingsScreenApi :
             key = "prf_allow_user_switch_enabled",
             purpose = R.string.user_settings_main_switch_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
 
@@ -78,7 +80,8 @@ class UserSettingsScreenApi :
             // TODO(b/476520565): Tidy this section when the improved way of defining user
             //  restrictions is added.
             precondition(R.string.allow_change_user_switcher_precondition) {
-                if (context.resources.getBoolean(
+                if (
+                    context.resources.getBoolean(
                         com.android.internal.R.bool.config_allowChangeUserSwitcherEnabled
                     )
                 ) {
@@ -127,10 +130,16 @@ class UserSettingsScreenApi :
                         }
                     }
                     if (!userCaps.mIsMain) {
-                        Custom(R.string.user_settings_main_switch_non_main_user_restricted, stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                        Custom(
+                            R.string.user_settings_main_switch_non_main_user_restricted,
+                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                        )
                     } else if (userCaps.mDisallowSwitchUser) {
                         // This one should not ever happen once the flag is released
-                        Custom(R.string.user_settings_main_switch_config_unsupported, stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                        Custom(
+                            R.string.user_settings_main_switch_config_unsupported,
+                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                        )
                     } else {
                         Allowed
                     }
@@ -149,9 +158,10 @@ class UserSettingsScreenApi :
             key = "prf_edit_user_name_data",
             purpose = R.string.user_settings_name_edit_purpose,
             type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
-            //TODO b/515703123 add sensitivity after review
-            //System > Users > [edit guest name]
+            // TODO b/515703123 add sensitivity after review
+            // System > Users > [edit guest name]
             get {
                 permissions(anyOf(MANAGE_USERS, CREATE_USERS, QUERY_USERS, GET_ACCOUNTS_PRIVILEGED))
                 execute { context.getSystemService(UserManager::class.java).userName }
@@ -162,7 +172,10 @@ class UserSettingsScreenApi :
                 precondition(R.string.user_settings_edit_name_precondition) {
                     val userManager = context.getSystemService(UserManager::class.java)
                     if (userManager.isGuestUser || userManager.isProfile) {
-                        Custom(R.string.user_settings_edit_name_restricted, stability = PreconditionStability.UNSTABLE)
+                        Custom(
+                            R.string.user_settings_edit_name_restricted,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                     } else {
                         Allowed
                     }
@@ -177,12 +190,14 @@ class UserSettingsScreenApi :
             key = "prf_remove_guest_on_exit_enabled",
             purpose = R.string.user_settings_remove_guest_on_exit_pref_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
 
             precondition(R.string.guest_ephemeral_state_change_precondition) {
-                if (UserManager.isGuestUserAlwaysEphemeral() ||
-                    !UserManager.isGuestUserAllowEphemeralStateChange()
+                if (
+                    UserManager.isGuestUserAlwaysEphemeral() ||
+                        !UserManager.isGuestUserAllowEphemeralStateChange()
                 ) {
                     HardwareUnsupported(R.string.user_settings_remove_guest_on_exit_unavailable)
                 } else {
@@ -226,6 +241,7 @@ class UserSettingsScreenApi :
             key = "prf_guest_calling_enabled",
             purpose = R.string.user_settings_enable_guest_calling_pref_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
 
@@ -273,6 +289,7 @@ class UserSettingsScreenApi :
             key = "prf_add_users_when_locked_enabled",
             purpose = R.string.user_settings_add_users_when_locked_pref_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
@@ -285,7 +302,8 @@ class UserSettingsScreenApi :
                 }
             }
             precondition(R.string.user_switching_lockscreen_config_precondition) {
-                if (context.resources.getBoolean(
+                if (
+                    context.resources.getBoolean(
                         com.android.internal.R.bool.config_userSwitchingMustGoThroughLoginScreen
                     )
                 ) {

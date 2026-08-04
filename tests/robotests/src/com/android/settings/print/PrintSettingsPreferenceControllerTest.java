@@ -27,6 +27,7 @@ import static com.android.settings.print.PrintSettingPreferenceController.KEY_PR
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.atLeastOnce;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
@@ -46,6 +47,7 @@ import android.printservice.PrintServiceInfo;
 import androidx.lifecycle.LifecycleOwner;
 
 import com.android.settings.R;
+import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.testutils.shadow.ShadowDesktopSettingsUtils;
 import com.android.settings.testutils.shadow.ShadowThreadUtils;
 import com.android.settingslib.RestrictedPreference;
@@ -90,7 +92,7 @@ public class PrintSettingsPreferenceControllerTest {
         mContext = spy(RuntimeEnvironment.application);
         when(mContext.getSystemService(Context.USER_SERVICE)).thenReturn(mUserManager);
         mPreference = spy(new RestrictedPreference(mContext));
-        mController = new PrintSettingPreferenceController(mContext);
+        mController = new PrintSettingPreferenceController(mContext, KEY_PRINTING_SETTINGS);
         mLifecycleOwner = () -> mLifecycle;
         mLifecycle = new Lifecycle(mLifecycleOwner);
         ReflectionHelpers.setField(mController, "mPrintManager", mPrintManager);
@@ -272,5 +274,34 @@ public class PrintSettingsPreferenceControllerTest {
         ShadowDesktopSettingsUtils.setShouldMovePrint(false);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    public void init_validFragmentContext_initializesManagers() {
+        DashboardFragment fragment = mock(DashboardFragment.class);
+        when(fragment.getContext()).thenReturn(mContext);
+        when(mContext.getPackageManager()).thenReturn(mPackageManager);
+        PrintManager printManagerService = mock(PrintManager.class);
+        when(printManagerService.getGlobalPrintManagerForUser(anyInt())).thenReturn(mPrintManager);
+        when(mContext.getSystemService(Context.PRINT_SERVICE)).thenReturn(printManagerService);
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PRINTING)).thenReturn(true);
+
+        PrintSettingPreferenceController controller =
+                new PrintSettingPreferenceController(mContext, KEY_PRINTING_SETTINGS);
+        controller.init(fragment);
+
+        assertThat(controller.getAvailabilityStatus()).isNotEqualTo(UNSUPPORTED_ON_DEVICE);
+    }
+
+    @Test
+    public void init_nullFragmentContext_doesNotCrash() {
+        DashboardFragment fragment = mock(DashboardFragment.class);
+        when(fragment.getContext()).thenReturn(null);
+
+        PrintSettingPreferenceController controller =
+                new PrintSettingPreferenceController(mContext, KEY_PRINTING_SETTINGS);
+        controller.init(fragment);
+
+        assertThat(controller.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
     }
 }

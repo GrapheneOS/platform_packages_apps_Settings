@@ -22,6 +22,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.fuelgauge.BatteryUtils
 import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -63,6 +64,7 @@ class BatteryInfoApiScreen :
             key = MANUFACTURE_DATE_KEY,
             purpose = R.string.battery_info_manufacture_date_purpose,
             type = Date,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -90,6 +92,7 @@ class BatteryInfoApiScreen :
             key = FIRST_USE_DATE_KEY,
             purpose = R.string.battery_info_first_usage_date_purpose,
             type = Date,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -118,6 +121,7 @@ class BatteryInfoApiScreen :
             key = CYCLE_COUNT_KEY,
             purpose = R.string.battery_info_cycle_count_purpose,
             type = AnyInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

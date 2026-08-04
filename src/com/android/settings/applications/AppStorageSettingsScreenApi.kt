@@ -21,6 +21,7 @@ import android.os.UserHandle
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.applications.StorageStatsSource
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -65,6 +66,7 @@ open class AppStorageSettingsScreenApi :
             key = KEY_APP_SIZE,
             purpose = R.string.app_storage_app_size_purpose,
             type = AnyInt(unitOfMeasurement = "kilobytes"),
+            introducedVersion = API_CINNAMON_BUN,
             appliesTo = PreferenceTarget.USER(canManage = ManagementScope.PROFILE_GROUP),
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -81,6 +83,7 @@ open class AppStorageSettingsScreenApi :
             key = KEY_DATA_SIZE,
             purpose = R.string.app_storage_data_size_purpose,
             type = AnyInt(unitOfMeasurement = "kilobytes"),
+            introducedVersion = API_CINNAMON_BUN,
             appliesTo = PreferenceTarget.USER(canManage = ManagementScope.PROFILE_GROUP),
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -99,6 +102,7 @@ open class AppStorageSettingsScreenApi :
             key = KEY_CACHE_SIZE,
             purpose = R.string.app_storage_cache_size_purpose,
             type = AnyInt(unitOfMeasurement = "kilobytes"),
+            introducedVersion = API_CINNAMON_BUN,
             appliesTo = PreferenceTarget.USER(canManage = ManagementScope.PROFILE_GROUP),
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -115,6 +119,7 @@ open class AppStorageSettingsScreenApi :
             key = KEY_TOTAL_SIZE,
             purpose = R.string.app_storage_total_size_purpose,
             type = AnyInt(unitOfMeasurement = "kilobytes"),
+            introducedVersion = API_CINNAMON_BUN,
             appliesTo = PreferenceTarget.USER(canManage = ManagementScope.PROFILE_GROUP),
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

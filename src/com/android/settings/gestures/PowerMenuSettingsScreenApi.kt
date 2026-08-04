@@ -23,6 +23,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags.catalystMigration26q2
 import com.android.settings.gestures.LongPressPowerSensitivityPreferenceController.closestValueIndex
 import com.android.settingslib.datastore.SettingsGlobalStore
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -30,12 +31,11 @@ import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
 import com.android.settingslib.metadata.preferencesapi.preconditions.InvalidPreference
+import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
-import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
-import com.android.settingslib.metadata.preferencesapi.safe
 
 @ProvidePreferenceScreen(PowerMenuSettingsScreenApi.KEY)
 class PowerMenuSettingsScreenApi() :
@@ -58,10 +58,12 @@ class PowerMenuSettingsScreenApi() :
         preference(
             key = "prf_power_button_long_press_selector",
             purpose = R.string.long_press_power_category_purpose,
-            type = CustomEnum(
-                LongPressPowerActions::class,
-                R.string.long_press_power_actions_description
-            ),
+            type =
+                CustomEnum(
+                    LongPressPowerActions::class,
+                    R.string.long_press_power_actions_description,
+                ),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -102,6 +104,7 @@ class PowerMenuSettingsScreenApi() :
                         it.createSensitivityGeneratedValue(context)
                     }
                 },
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -113,7 +116,8 @@ class PowerMenuSettingsScreenApi() :
                         otherPreferenceScreenKey = KEY,
                         otherPreferenceKey = "gesture_power_menu_long_press_category",
                         otherPreferenceParams = null,
-                        reason = R.string.long_press_power_sensitivity_precondition_set_for_power_button,
+                        reason =
+                            R.string.long_press_power_sensitivity_precondition_set_for_power_button,
                     )
                 }
             }

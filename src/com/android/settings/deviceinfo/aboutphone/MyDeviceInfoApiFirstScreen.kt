@@ -23,7 +23,6 @@ import android.Manifest.permission.OVERRIDE_WIFI_CONFIG
 import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.os.Build
 import android.os.SystemClock
-import android.os.UserManager
 import android.provider.Settings.Global.DEVICE_NAME
 import com.android.settings.R
 import com.android.settings.Utils
@@ -32,6 +31,7 @@ import com.android.settings.wifi.tether.WifiDeviceNameTextValidator
 import com.android.settingslib.datastore.Permissions
 import com.android.settingslib.datastore.SettingsGlobalStore
 import com.android.settingslib.datastore.and
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.MUSTPASS
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -60,6 +60,7 @@ class MyDeviceInfoApiFirstScreen :
             key = DEVICE_NAME_KEY,
             purpose = R.string.device_name_purpose,
             type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
@@ -94,7 +95,10 @@ class MyDeviceInfoApiFirstScreen :
                 ) { value ->
                     val validator = WifiDeviceNameTextValidator()
                     if (!validator.isTextValid(value)) {
-                        Custom("New device name is invalid. ${validator.getErrorMessage(value)}", stability = PreconditionStability.UNSTABLE)
+                        Custom(
+                            "New device name is invalid. ${validator.getErrorMessage(value)}",
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                     } else {
                         Allowed
                     }
@@ -107,6 +111,7 @@ class MyDeviceInfoApiFirstScreen :
             key = BUILD_NUMBER_KEY,
             purpose = R.string.my_device_info_build_number_purpose,
             type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
 
@@ -117,6 +122,7 @@ class MyDeviceInfoApiFirstScreen :
             key = UPTIME_KEY,
             purpose = R.string.my_device_info_uptime_purpose,
             type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

@@ -27,9 +27,9 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
 import android.companion.AssociationInfo;
+import android.companion.virtual.VirtualDeviceManager;
 import android.content.Context;
 import android.content.SharedPreferences;
-import android.content.res.Resources;
 import android.util.ArrayMap;
 
 import androidx.preference.Preference;
@@ -97,13 +97,10 @@ public class VirtualDeviceListControllerTest {
 
     @Test
     public void getAvailabilityStatus_vdmDisabled() {
-        Resources resources = spy(mContext.getResources());
-        when(mContext.getResources()).thenReturn(resources);
-        when(resources.getBoolean(com.android.internal.R.bool.config_enableVirtualDeviceManager))
-                .thenReturn(false);
-
+        when(mContext.getSystemService(VirtualDeviceManager.class)).thenReturn(null);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
     }
+
     @Test
     public void getAvailabilityStatus_available() {
         mController.mVirtualDeviceUpdater = mock(VirtualDeviceUpdater.class);

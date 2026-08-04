@@ -23,6 +23,7 @@ import com.android.settings.Utils
 import com.android.settings.flags.Flags
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.dream.DreamBackend
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -106,6 +107,7 @@ class DreamSettingsApiScreen :
             key = PREF_KEY_WHEN_TO_DREAM,
             purpose = R.string.when_to_dream_purpose,
             type = WhenToDreamType,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.when_to_dream_preconditions) {
@@ -136,6 +138,7 @@ class DreamSettingsApiScreen :
             key = PREF_KEY_LOW_LIGHT_MODE,
             purpose = R.string.low_light_mode_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { android.os.Flags.lowLightDreamBehavior() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -163,6 +166,7 @@ class DreamSettingsApiScreen :
             key = PREF_KEY_SCREEN_SAVER_ENABLED,
             purpose = R.string.use_screen_saver_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.catalystMigration26q4() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

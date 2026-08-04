@@ -26,6 +26,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.RestrictedLockUtilsInternal
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -93,6 +94,7 @@ class MobileNetworkScreenApi :
             key = KEY_ROAMING_SWITCHING,
             purpose = R.string.mobile_network_data_roaming_switching_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
@@ -162,6 +164,7 @@ class MobileNetworkScreenApi :
             key = KEY_AUTO_DATA_SWITCHING,
             purpose = R.string.mobile_network_auto_data_switching_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

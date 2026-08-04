@@ -24,6 +24,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.network.AirplaneModePreference
 import com.android.settings.network.AirplaneModeSettingsScreen
 import com.android.settings.uwb.UwbPreferenceController
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -52,6 +53,7 @@ class AdvancedConnectedDeviceApiScreen :
             key = UWB_KEY,
             type = AnyBoolean,
             purpose = R.string.connection_preferences_uwb_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             precondition(R.string.uwb_policy_precondition) {
                 if (!isUwbUserRestricted(context)) {

@@ -31,6 +31,7 @@ import com.android.settings.fuelgauge.PowerBackgroundUsageDetail.LaunchSourceTyp
 import com.android.settings.fuelgauge.batteryusage.FuelGaugeInternalApi
 import com.android.settings.fuelgauge.batteryusage.asBattery
 import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
@@ -74,6 +75,7 @@ open class PowerBackgroundUsageDetailScreen :
             key = SWITCH_KEY,
             purpose = R.string.power_background_usage_toggle_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

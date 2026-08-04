@@ -22,6 +22,7 @@ import android.view.accessibility.AccessibilityManager
 import com.android.settings.R
 import com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -51,6 +52,7 @@ class ColorCorrectionApiFirstScreen :
                     DaltonizerMode::class,
                     R.string.daltonizer_mode_selector_customenum_description,
                 ),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.daltonizer_mode_selector_preconditions) {

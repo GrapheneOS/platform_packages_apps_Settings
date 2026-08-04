@@ -20,6 +20,7 @@ import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.app.ActivityManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -46,6 +47,7 @@ class BubbleNotificationSettingsApiScreen :
             key = PREFERENCE_KEY,
             purpose = R.string.notification_bubbles_preference_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition("The device must support Bubbles.") {

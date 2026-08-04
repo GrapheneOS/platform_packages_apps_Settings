@@ -38,7 +38,6 @@ import com.android.settings.wifi.repository.SavedNetworkRepository
 import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.service.SettingsPreferenceService
 import com.google.common.truth.Truth.assertThat
-import java.util.concurrent.CountDownLatch
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -53,6 +52,7 @@ import org.robolectric.annotation.Implements
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowLog
 import org.robolectric.shadows.ShadowServiceManager
+import java.util.concurrent.CountDownLatch
 
 @RunWith(RobolectricTestRunner::class)
 @Config(

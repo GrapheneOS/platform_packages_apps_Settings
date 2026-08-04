@@ -21,12 +21,12 @@ import android.provider.Settings.Secure.CONTRAST_LEVEL
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
-import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 
 // LINT.IfChange
@@ -49,6 +49,7 @@ class ColorContrastApiScreen :
                     R.string.contrast_level_enum_description,
                 ),
             purpose = R.string.color_contrast_selector_preference_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {

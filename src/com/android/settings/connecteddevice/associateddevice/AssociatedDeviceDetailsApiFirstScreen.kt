@@ -25,6 +25,7 @@ import com.android.settings.R
 import com.android.settings.api.asSettings
 import com.android.settings.flags.Flags as SettingsFlags
 import com.android.settingslib.datastore.ApiContext
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
@@ -67,6 +68,7 @@ class AssociatedDeviceDetailsApiFirstScreen :
             key = KEY_TRUST_SCREEN_AUTOMATION,
             type = AnyBoolean,
             purpose = R.string.associated_device_screen_automation_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             get {
                 execute {
@@ -115,6 +117,7 @@ class AssociatedDeviceDetailsApiFirstScreen :
             key = KEY_TRUST_PROACTIVE_ASSISTANCE,
             type = AnyBoolean,
             purpose = R.string.associated_device_proactive_assistance_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             get {
                 execute {

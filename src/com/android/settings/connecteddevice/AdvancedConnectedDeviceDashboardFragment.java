@@ -29,11 +29,8 @@ import com.android.settings.print.PrintSettingPreferenceController;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settings.uwb.UwbPreferenceController;
-import com.android.settingslib.core.AbstractPreferenceController;
-import com.android.settingslib.core.lifecycle.Lifecycle;
 import com.android.settingslib.search.SearchIndexable;
 
-import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
@@ -86,32 +83,13 @@ public class AdvancedConnectedDeviceDashboardFragment extends DashboardFragment 
             }
         }
         use(VirtualDeviceListController.class).setFragment(this);
-    }
-
-    @Override
-    protected List<AbstractPreferenceController> createPreferenceControllers(Context context) {
-        return buildControllers(context, getSettingsLifecycle());
+        use(PrintSettingPreferenceController.class).init(this);
     }
 
     @Override
     public void onResume() {
         super.onResume();
         forceUpdatePreferences();
-    }
-
-    private static List<AbstractPreferenceController> buildControllers(Context context,
-            Lifecycle lifecycle) {
-        final List<AbstractPreferenceController> controllers = new ArrayList<>();
-
-        final PrintSettingPreferenceController printerController =
-                new PrintSettingPreferenceController(context);
-
-        if (lifecycle != null) {
-            lifecycle.addObserver(printerController);
-        }
-        controllers.add(printerController);
-
-        return controllers;
     }
 
     /**
@@ -130,12 +108,6 @@ public class AdvancedConnectedDeviceDashboardFragment extends DashboardFragment 
                     final SearchIndexableResource sir = new SearchIndexableResource(context);
                     sir.xmlResId = R.xml.connected_devices_advanced;
                     return Arrays.asList(sir);
-                }
-
-                @Override
-                public List<AbstractPreferenceController> createPreferenceControllers(
-                        Context context) {
-                    return buildControllers(context, null /* lifecycle */);
                 }
             };
 }

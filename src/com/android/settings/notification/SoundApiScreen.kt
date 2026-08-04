@@ -33,6 +33,7 @@ import com.android.settingslib.bluetooth.LocalBluetoothManager
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
 import com.android.settingslib.media.LocalMediaManager
 import com.android.settingslib.media.PhoneMediaDevice
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -62,6 +63,7 @@ class SoundApiScreen :
             key = "prf_vibrate_icon_enabled",
             purpose = R.string.sound_always_show_vibration_icon_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -112,6 +114,7 @@ class SoundApiScreen :
             key = KEY_MEDIA_OUTPUT,
             purpose = R.string.media_output_purpose,
             type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.catalystMigration26q4() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

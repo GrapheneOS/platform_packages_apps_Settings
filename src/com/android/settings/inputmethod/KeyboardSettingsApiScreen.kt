@@ -19,6 +19,7 @@ package com.android.settings.inputmethod
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -40,9 +41,10 @@ class KeyboardSettingsApiScreen :
             key = "prf_ime_switcher_button_in_navbar_enabled",
             purpose = R.string.ime_switcher_button_in_navbar_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
 
-            //System > Keyboard > Show keyboard switch
+            // System > Keyboard > Show keyboard switch
             flag { android.view.inputmethod.Flags.imeSwitcherButtonInNavbarSetting() }
             get {
                 execute {

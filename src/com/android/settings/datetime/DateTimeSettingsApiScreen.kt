@@ -35,6 +35,7 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.datetime.timezone.model.TimeZoneData
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -86,6 +87,7 @@ class DateTimeSettingsApiScreen :
             key = AUTO_TIME_KEY,
             type = AnyBoolean,
             purpose = R.string.auto_date_time_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -112,7 +114,12 @@ class DateTimeSettingsApiScreen :
     }
 
     private fun buildManualDateTimePreferences() {
-        preference(key = DATE_KEY, type = Date, purpose = R.string.manual_date_purpose) {
+        preference(
+            key = DATE_KEY,
+            type = Date,
+            purpose = R.string.manual_date_purpose,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -174,7 +181,12 @@ class DateTimeSettingsApiScreen :
             }
         }
 
-        preference(key = TIME_KEY, type = TimeOfDay, purpose = R.string.manual_time_purpose) {
+        preference(
+            key = TIME_KEY,
+            type = TimeOfDay,
+            purpose = R.string.manual_time_purpose,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -245,6 +257,7 @@ class DateTimeSettingsApiScreen :
             key = AUTO_ZONE_KEY,
             type = AnyBoolean,
             purpose = R.string.auto_time_zone_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -290,6 +303,7 @@ class DateTimeSettingsApiScreen :
             key = USE_LOCATION_TIME_ZONE_KEY,
             type = AnyBoolean,
             purpose = R.string.use_location_time_zone_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -369,6 +383,7 @@ class DateTimeSettingsApiScreen :
                     cachedAvailableTimeZonesGeneratedValues
                 },
             purpose = R.string.time_zone_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -439,6 +454,7 @@ class DateTimeSettingsApiScreen :
                     )
                 },
             purpose = R.string.time_format_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -481,6 +497,7 @@ class DateTimeSettingsApiScreen :
             key = TIME_ZONE_CHANGE_NOTIFICATIONS_KEY,
             type = AnyBoolean,
             purpose = R.string.time_zone_change_notifications_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
@@ -555,6 +572,7 @@ class DateTimeSettingsApiScreen :
             key = TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
             type = AnyBoolean,
             purpose = R.string.time_zone_offset_change_notification_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
@@ -628,6 +646,7 @@ class DateTimeSettingsApiScreen :
             key = TIME_ZONE_OFFSET_INFO_KEY,
             type = Date,
             purpose = R.string.time_zone_offset_info_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -686,7 +705,8 @@ class DateTimeSettingsApiScreen :
         const val TIME_FORMAT_KEY = "prf_24_hour_data"
         const val USE_LOCATION_TIME_ZONE_KEY = "prf_location_time_zone_enabled"
         const val TIME_ZONE_CHANGE_NOTIFICATIONS_KEY = "prf_time_zone_change_notifications_enabled"
-        const val TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY = "prf_time_zone_offset_change_notification_enabled"
+        const val TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY =
+            "prf_time_zone_offset_change_notification_enabled"
         const val TIME_ZONE_OFFSET_INFO_KEY = "prf_time_zone_offset_change_data"
         private const val TIME_FORMAT_AUTOMATIC = "automatic"
         private const val TIME_FORMAT_12_HOUR = "12"

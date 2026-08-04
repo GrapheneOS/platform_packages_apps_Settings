@@ -19,6 +19,7 @@ import android.os.UserManager
 import com.android.settings.R
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settings.wifi.details.SavedNetwork
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -60,14 +61,11 @@ class SavedAccessPointsWifiApiScreen :
             key = PREFERENCE_KEY_SAVED_NETWORKS_LIST,
             purpose = R.string.saved_networks_purpose,
             type = ListType(SavedNetwork),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
 
-            get {
-                execute {
-                    repository.fetchSavedNetworksInfo()
-                }
-            }
+            get { execute { repository.fetchSavedNetworksInfo() } }
         }
     }
 

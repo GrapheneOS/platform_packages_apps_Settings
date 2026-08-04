@@ -39,9 +39,15 @@ object HsuUtils {
      */
     @JvmStatic
     fun isHsuApp(context: Context, app: ApplicationInfo): Boolean {
-        if (app.uid == Process.INVALID_UID) return false
+        return isHsuApp(context, app.uid)
+    }
+
+    /** Checks if the given UID belongs to a Headless System User (HSU) app. */
+    @JvmStatic
+    fun isHsuApp(context: Context, uid: Int): Boolean {
+        if (uid == Process.INVALID_UID) return false
         return UserManager.isHeadlessSystemUserMode() &&
-            UserHandle.getUserId(app.uid) == UserHandle.USER_SYSTEM
+            UserHandle.getUserId(uid) == UserHandle.USER_SYSTEM
     }
 
     /** Checks if the current user is an admin. */
