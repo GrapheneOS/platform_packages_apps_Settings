@@ -31,9 +31,11 @@ import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.Utils;
 import com.android.settings.connecteddevice.audiosharing.AudioSharingDevicePreferenceController;
+import com.android.settings.connecteddevice.virtual.VirtualDeviceListController;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.overlay.SurveyFeatureProvider;
+import com.android.settings.print.PrintSettingPreferenceController;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.slices.SlicePreferenceController;
 import com.android.settings.utils.DesktopSettingsUtils;
@@ -111,6 +113,10 @@ public class ConnectedDeviceDashboardFragment extends DashboardFragment {
                     .setSliceUri(Uri.parse(getString(R.string.config_nearby_devices_slice_uri)));
             use(DiscoverableFooterPreferenceController.class)
                     .setAlwaysDiscoverable(isAlwaysDiscoverable(callingAppPackageName, action));
+        }
+        else {
+            use(VirtualDeviceListController.class).setFragment(this);
+            use(PrintSettingPreferenceController.class).init(this);
         }
 
         logPageEntrypoint(context, callingAppPackageName, intent);

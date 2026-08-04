@@ -23,10 +23,8 @@ import android.provider.SearchIndexableResource
 import com.android.settings.R
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settings.print.PrintSettingPreferenceController
-import com.android.settings.print.PrintSettingPreferenceController.KEY_DEVICE_DASHBOARD_PRINT
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settings.utils.DesktopSettingsUtils
-import com.android.settingslib.core.AbstractPreferenceController
 import com.android.settingslib.search.SearchIndexable
 
 @SearchIndexable(forTarget = SearchIndexable.ALL)
@@ -34,20 +32,17 @@ class DeviceDashboardFragment : DashboardFragment() {
 
     override fun getMetricsCategory(): Int = SettingsEnums.SETTINGS_DEVICE_CATEGORY
 
+    override fun onAttach(context: Context) {
+        super.onAttach(context)
+        use(PrintSettingPreferenceController::class.java).init(this)
+    }
+
     override fun onCreate(icicle: Bundle?) {
         super.onCreate(icicle)
     }
 
     override fun getPreferenceScreenResId(): Int {
         return R.xml.device_dashboard_fragment
-    }
-
-    override fun createPreferenceControllers(context: Context): List<AbstractPreferenceController> {
-        val controllers = ArrayList<AbstractPreferenceController>()
-        val controller = PrintSettingPreferenceController(context, KEY_DEVICE_DASHBOARD_PRINT)
-        settingsLifecycle?.addObserver(controller)
-        controllers.add(controller)
-        return controllers
     }
 
     override fun getLogTag(): String {
@@ -75,16 +70,6 @@ class DeviceDashboardFragment : DashboardFragment() {
 
                 override fun isPageSearchEnabled(context: Context): Boolean {
                     return DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context)
-                }
-
-                override fun createPreferenceControllers(
-                    context: Context
-                ): List<AbstractPreferenceController> {
-                    val controllers = ArrayList<AbstractPreferenceController>()
-                    controllers.add(
-                        PrintSettingPreferenceController(context, KEY_DEVICE_DASHBOARD_PRINT)
-                    )
-                    return controllers
                 }
             }
     }

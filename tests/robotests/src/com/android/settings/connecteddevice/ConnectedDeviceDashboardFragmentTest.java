@@ -41,6 +41,7 @@ import com.android.settings.core.BasePreferenceController;
 import com.android.settings.core.PreferenceControllerListHelper;
 import com.android.settings.dashboard.DashboardFragmentRegistry;
 import com.android.settings.flags.Flags;
+import com.android.settings.print.PrintSettingPreferenceController;
 import com.android.settings.slices.SlicePreferenceController;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
@@ -234,6 +235,7 @@ public class ConnectedDeviceDashboardFragmentTest {
 
         assertThat(hasController(fragment, AvailableMediaDeviceGroupController.class)).isFalse();
         assertThat(hasController(fragment, ConnectedDeviceGroupController.class)).isFalse();
+        assertThat(hasController(fragment, PrintSettingPreferenceController.class)).isTrue();
     }
 
     private boolean hasController(ConnectedDeviceDashboardFragment fragment, Class<?> clazz) {
