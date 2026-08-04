@@ -86,7 +86,7 @@ class ManagedProfileApiScreen :
             introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
-            preconditions(R.string.contacts_search_preference_availability) {
+            precondition(R.string.contacts_search_preference_availability) {
                 val quietModeEnabler = ManagedProfileQuietModeEnabler(context, null)
                 if (quietModeEnabler.isAvailable) Allowed
                 else
