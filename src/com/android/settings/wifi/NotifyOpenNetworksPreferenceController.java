@@ -71,37 +71,41 @@ public class NotifyOpenNetworksPreferenceController extends TogglePreferenceCont
     @Override
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
+        mPreference = screen.findPreference(getPreferenceKey());
+        mSettingObserver = new SettingObserver(mPreference);
         if (WifiUtils.isWifiMultiuserEnabled()) {
-            mPreference = screen.findPreference(getPreferenceKey());
             refresh();
-        } else {
-            mSettingObserver = new SettingObserver(screen.findPreference(getPreferenceKey()));
         }
     }
 
     @Override
     public void onResume() {
-        if (WifiUtils.isWifiMultiuserEnabled()) {
-            // On resume, fetch setting value from WifiManager once instead of registering a
-            // listener on Settings.Global, since WifiManager is now the single source of value
-            // storage for this setting.
-            refresh();
-        } else if (mSettingObserver != null) {
+        if (mSettingObserver != null) {
             mSettingObserver.register(mContext.getContentResolver(), true /* register */);
+        }
+        if (WifiUtils.isWifiMultiuserEnabled()) {
+            refresh();
         }
     }
 
     private void refresh() {
+        refresh(false /* shouldNotifyChange */);
+    }
+
+    private void refresh(boolean shouldNotifyChange) {
         mHelper.loadValue(mWifiManager, mBackgroundExecutor, mUiExecutor, () -> {
             if (mPreference != null) {
                 updateState(mPreference);
+            }
+            if (shouldNotifyChange) {
+                mContext.getContentResolver().notifyChange(getSliceUri(), null);
             }
         });
     }
 
     @Override
     public void onPause() {
-        if (WifiUtils.isWifiMultiuserEnabled() && mSettingObserver != null) {
+        if (mSettingObserver != null) {
             mSettingObserver.register(mContext.getContentResolver(), false /* register */);
         }
     }
@@ -158,7 +162,14 @@ public class NotifyOpenNetworksPreferenceController extends TogglePreferenceCont
         public void onChange(boolean selfChange, Uri uri) {
             super.onChange(selfChange, uri);
             if (NETWORKS_AVAILABLE_URI.equals(uri)) {
-                updateState(mPreference);
+                if (WifiUtils.isWifiMultiuserEnabled()) {
+                    refresh(true /* shouldNotifyChange */);
+                } else {
+                    if (mPreference != null) {
+                        updateState(mPreference);
+                    }
+                    mContext.getContentResolver().notifyChange(getSliceUri(), null);
+                }
             }
         }
     }

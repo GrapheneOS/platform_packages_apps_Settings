@@ -23,11 +23,13 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.atLeastOnce;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
+import android.net.Uri;
 import android.net.wifi.WifiManager;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
@@ -49,6 +51,7 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.shadows.ShadowLooper;
 
 import java.util.function.Consumer;
 
@@ -117,9 +120,16 @@ public class NotifyOpenNetworksPreferenceControllerTest {
     public void testSetChecked_withMultiUserWifiSupport_shouldUpdateThroughWifiManager() {
         mController.setChecked(true);
         verify(mWifiManager).setOpenNetworkNotifierEnabled(true);
+        assertTrue(mController.isChecked());
 
         mController.setChecked(false);
         verify(mWifiManager).setOpenNetworkNotifierEnabled(false);
+        assertFalse(mController.isChecked());
+    }
+
+    @Test
+    public void isSliceable_shouldReturnTrue() {
+        assertThat(mController.isSliceable()).isTrue();
     }
 
     @Test
@@ -145,6 +155,24 @@ public class NotifyOpenNetworksPreferenceControllerTest {
     public void testOnResume_withMultiUserWifiSupport_shouldFetchThroughWifiManager() {
         mController.onResume();
         verify(mWifiManager).isOpenNetworkNotifierEnabled(any(), any());
+    }
+
+    @Test
+    @SuppressWarnings({"deprecation", "removal"})
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER)
+    public void testSettingObserverOnChange_withMultiUserWifiSupport_shouldRefreshAndNotifySlice() {
+        mController.displayPreference(mPreferenceScreen);
+        Uri uri = Settings.Global.getUriFor(WIFI_NETWORKS_AVAILABLE_NOTIFICATION_ON);
+        mController.new SettingObserver(mPreference).onChange(true, uri);
+
+        ArgumentCaptor<Consumer> resultCallbackCaptor = ArgumentCaptor.forClass(Consumer.class);
+        verify(mWifiManager, atLeastOnce()).isOpenNetworkNotifierEnabled(any(),
+                resultCallbackCaptor.capture());
+        Consumer<Boolean> resultCallback = resultCallbackCaptor.getValue();
+        resultCallback.accept(true);
+        ShadowLooper.shadowMainLooper().idle();
+
+        assertTrue(mController.isChecked());
     }
 
     @Test

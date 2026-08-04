@@ -98,7 +98,10 @@ public class OpenNetworkNotifierHelper {
      */
     public void setEnabled(WifiManager wifiManager, Executor bgExecutor, boolean enabled) {
         if (WifiUtils.isWifiMultiuserEnabled()) {
-            bgExecutor.execute(() -> wifiManager.setOpenNetworkNotifierEnabled(enabled));
+            bgExecutor.execute(() -> {
+                wifiManager.setOpenNetworkNotifierEnabled(enabled);
+                mEnabled = enabled;
+            });
         } else {
             Settings.Global.putInt(mContext.getContentResolver(),
                     Settings.Global.WIFI_NETWORKS_AVAILABLE_NOTIFICATION_ON, enabled ? 1 : 0);
