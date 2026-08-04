@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"翌日に自動で ON にする"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Bluetooth を OFF にしても、翌日に再び ON にします"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"付近の接続可能なデバイス"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"右耳をペア設定"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"左耳をペア設定"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"もう一方の耳をペア設定"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"メッセージへのアクセスのリクエスト"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"他のデバイスには「<xliff:g id="DEVICE_NAME">^1</xliff:g>」として表示されます"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"他のデバイスに接続するには Bluetooth を ON にしてください。"</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"保存済みのデバイスをすべて表示するには、Bluetooth をオンにしてください"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"デバイス"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"新しいデバイスとペア設定"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth A2DP ハードウェア オフロードを無効化"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"再起動"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"キャンセル"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio モード"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"LE Audio の切替をデバイスの詳細に表示"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Bluetooth LE Audio の許可リストを回避"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"LE Audio の周辺機器が許可リストの基準を満たしていない場合でも、デフォルトで LE Audio を使用します。"</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"プライバシー"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"仕事用プロファイル"</string>
     <string name="private_space_title" msgid="1752064212078238723">"プライベート スペース"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"別個のスペースを使用すると、デバイスを共有している場合でもアプリを非表示にできます"</string>
     <string name="private_space_description" msgid="4059594203775816136">"非表示またはロックできる個別のスペースにプライベート アプリを保持できます"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"プライベート スペースの作成には、管理者の許可とプロファイル作成枠の空きが必要です"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"管理者がプライベート スペースの作成を無効にしています"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"パターン"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"パスワード"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"デバイスのロック解除をすべて削除しますか？"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"画面ロックを解除しますか？"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"画面ロックを解除すると、デバイスを紛失したり盗まれたりした場合に、データが保護されません。\n\n盗難保護、ウォレット、タッチ決済など、認証を必要とする機能やアプリが正しく動作しなくなる可能性があります。"</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"画面ロックを解除すると、顔認証がオフになります。デバイスを紛失したり盗まれたりした場合、データは保護されません。\n\n盗難保護、ウォレット、タッチ決済など、認証を必要とする機能やアプリが正しく動作しなくなる可能性があります。"</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"画面ロックを解除すると、指紋認証がオフになります。デバイスを紛失したり盗まれたりした場合、データは保護されません。\n\n盗難保護、ウォレット、タッチ決済など、認証を必要とする機能やアプリが正しく動作しなくなる可能性があります。"</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"画面ロックを解除すると、顔認証と指紋認証がオフになります。デバイスを紛失したり盗まれたりした場合、データは保護されません。\n\n盗難保護、ウォレット、タッチ決済など、認証を必要とする機能やアプリが正しく動作しなくなる可能性があります。"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"プロファイル保護を削除しますか？"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"画面ロックがないと、デバイス保護機能は利用できません。"</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"画面ロックがないと、デバイス保護機能は利用できません。<xliff:g id="EMPTY_LINE">
@@ -2505,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"フィードバックをお寄せください"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"拡大にどの程度満足していますか？"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"アンケートに回答"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"フィードバックをお寄せください"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"色補正にどの程度満足されていますか？"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"アンケートに回答"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"管理者により管理されています"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ダウンロードしたアプリ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"試験運用機能"</string>
@@ -2526,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetooth HCI スヌープログ フィルタリング（MAP）"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"フィルタリング モードを設定します（変更を反映するには Bluetooth を無効にしてから有効にします）。"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"このオプションを変更するには Bluetooth HCI スヌープログ モードを [有効（フィルタ済み）] に設定します"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"主に視覚障害者を対象としたスクリーンリーダー ツールです"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"画面上の項目をタップすると、読み上げます"</string>
@@ -3279,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"ネットワークの種類、暗号化、通知の管理"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"これらの設定により、古いネットワークや暗号化されていないネットワークから通話、メッセージ、データを保護し、データの盗難や監視を防ぐことができます。"</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"モバイル ネットワーク セキュリティ"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"通知"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"通知とセキュリティ"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"ネットワークに関する通知"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"暗号化されていないネットワークに接続された場合や、一意のデバイス ID または SIM ID がネットワークにより記録された場合に通知します"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"ネットワークの世代"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"ネットワークの世代"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ネットワークの制限を有効にすると、安全性の低い 2G ネットワークは使用されません。一部の地域では接続が制限される場合があります。緊急通報では 2G が常に許可されますが、国際ローミング時は通話がつながらないことがあります。"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ネットワークの制限"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM のセキュリティのタイムライン"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"SIM のセキュリティ イベントの詳細なリストを表示します"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> のセキュリティ情報"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"この SIM を介した現在の接続の暗号化方式についての概要です。特定のネットワーク世代を使用した接続が一度も確立されていない場合、暗号は表示されない可能性があります。"</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G 暗号化"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G 暗号化"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G 暗号化"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G 暗号化"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"通話と SMS（CS）"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"データ（PS）"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"通話の開始（SIP）"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"通話データ（RTP）"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"緊急通報の発信（SIP）"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"緊急通報データ（RTP）"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"データ認証（NAS）"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"データ転送（AS）"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"暗号: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\n認証: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"なし"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM のセキュリティのタイムライン"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"以下は、セルラーモデムが検出したすべてのセキュリティ イベントです。複数の SIM カードをインストールして有効にしている場合は、SIM カードごとにイベントをフィルタできます。"</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"すべての SIM カード"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"不明な識別番号を記録しました"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI を記録しました"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI を記録しました"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI を記録しました"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"暗号化されたネットワークに接続しました"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"接続先のネットワークが暗号化されていません"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"ダウングレード攻撃"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G へのダウングレード攻撃"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G へのダウングレード攻撃"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G へのダウングレード攻撃"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"監禁攻撃"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS 攻撃"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"偽基地局"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"ジャミング攻撃"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"位置情報追跡攻撃"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"未認証の SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"未認証の緊急メッセージ"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"は検出されなくなりました。"</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"が検出されました。"</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"が検出され、ブロックされました。"</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"が検出され、軽減されました。"</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"一致する結果はありません"</string>
+    <string name="today" msgid="4745902324209127449">"今日"</string>
+    <string name="yesterday" msgid="1333394122332676491">"昨日"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"暗号化"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"ネットワークの世代"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"挿入した SIM カードごとに、3G、4G、5G 対応のネットワークにのみ接続するように設定できます。旧式の安全でない 2G ネットワークには接続できなくなります。この設定により、2G ネットワークしか利用できない場合に接続が制限されることがあります。緊急の場合は 2G が使用されることがあります。"</string>
@@ -3749,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi-Fi、アクセス ポイント"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"接続設定"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth、ペア設定"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"キャスト、印刷、共有、複数デバイス間サービス"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth、運転モード、NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth、運転モード"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth、NFC"</string>
@@ -3757,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth、Android Auto、運転モード"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth、Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"デバイスとアクセサリー"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"タッチパッド、キーボード、ディスプレイ、サウンド、印刷"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"明るさ、色、ダークモード、ロック画面、テキスト"</string>
@@ -4693,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"アプリでの情報へのアクセスや操作をこのエージェントに許可します"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"エージェント アクセス"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"このアプリで情報にアクセスし、操作できるエージェント"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"削除"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"データのログの許可"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Private Compute Core から送信されるデータをログに記録し、確認します。\n\n "<annotation id="url">"Private Compute Core の詳細"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"制限付き"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"3 日間または 100 MB を上限としてデータの一部が記録されます"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"詳細"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"12 時間または 100 MB を上限として元データがすべて記録されます"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"ログのダウンロード"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"ログのダウンロード"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"ログのダウンロード"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"要約ログ"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"要約を見る"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"先回りアシストのログ"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"ダウンロード"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"ログをダウンロードしています…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"ログをダウンロードしました"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"ログをダウンロードできませんでした"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"ログをコピーできませんでした"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"ログを読み込めませんでした"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"ログのメタデータを読み込めませんでした"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"ログのステータスを更新できませんでした"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"ログを消去できませんでした"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"ログがありません"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"詳細なログに切り替えますか？"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"詳細なログを指定すると、元データがすべて収集されます（機密情報も含まれる可能性があります）"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"切り替える"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"データのログを OFF にしますか？"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"ログを OFF にすると、現在のログは削除されます。"</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"OFF にする"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"クエリの要約"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"不明"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"俳優"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"エントリの種類"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"機能"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"タイムスタンプ"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"トリガー"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"外向きパッケージ"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"外向きクエリ"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"回答"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC ゲートウェイ ネットワーク"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"先回りアシスト"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"設定解除"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"ログは最大 100 MB で、上限に達すると古い順に上書きされます。\n\n最終エントリ: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nサイズ: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ログエントリは記録されていません"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"タップして復帰"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"画面をダブルタップするとデバイスが復帰します"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"リンクを開く"</string>
@@ -4927,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"アシスタント, LLM"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"アシスタントの音声の管理を許可する"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"このデバイスのアシスタントの音声を管理することをこのアプリに許可します。"</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"連絡先の管理"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"連絡先, ユーザー, アドレス帳"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"すべての連絡先の管理へのアクセスを許可する"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"このアプリに対し、このデバイスまたは接続されているストレージ ボリューム内のすべての連絡先の読み取り、変更、削除を許可します。このアプリは、他のアプリから提供されるあなたの連絡先や知り合いに関する情報にもアクセスする可能性があります。許可すると、このアプリはいつでも連絡先にアクセスできるようになります。"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"全ファイルの管理権を付与"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"このアプリに対して、デバイス内または接続されているストレージ ボリューム内のファイルすべての参照、変更、削除を許可します。許可されている場合、アプリがユーザーの事前の承認なしにファイルにアクセスすることもあります。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"すべてのファイルにアクセス可能"</string>
@@ -5000,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"システム設定の変更の許可"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"この権限により、アプリはシステム設定を変更できます。"</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"この提供元のアプリを許可"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"このアプリに他のアプリのインストールを許可します"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"常に許可"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"毎回確認"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"通話中はこれらの設定を変更できません。"</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"この提供元によるアプリのインストールを許可すると、デバイスやデータが危険にさらされる恐れがあります。"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"2回ひねる動作でカメラアプリを開く"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"手首を2回ひねる動作でカメラアプリを開きます"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"表示サイズ"</string>
@@ -5045,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"デバイスを保護するため、高度な保護機能では、このような保護されていないネットワークへの自動接続は推奨されません。"</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"戻る"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"このままオンにする"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"高度な保護機能の詳細"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"OFF にする"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"ON にする"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"表示"</string>
@@ -5213,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"プレミアム SMS で料金が発生した場合は、携帯通信会社の請求に加算されます。アプリで権限を有効にすると、そのアプリを使用してプレミアム SMS を送信できるようになります。"</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"プレミアム SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"OFF"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"ペア設定して接続"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name}、他 {count,plural, =1{1 台のデバイス}other{# 台のデバイス}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> に接続しました"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> が接続されました"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> の接続が切断されました"</string>
@@ -6111,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> を削除しますか？"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"削除"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"接続を管理するアプリ"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"仮想デバイス"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"超広帯域無線（UWB）"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"UWB を搭載した付近のデバイスの相対位置を特定するのに役立ちます"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"UWB を使用するには機内モードを OFF にしてください"</string>
@@ -6458,6 +6472,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ブロック中（<xliff:g id="COUNT">%1$d</xliff:g>）"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"制限あり（<xliff:g id="COUNT">%1$d</xliff:g>）"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"すべてのアプリ"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# 分}other{# 分}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# 時間}other{# 時間}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6468,6 +6486,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"時間制限なし"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"制限時間の設定（HH:MM）"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# 時間。上または下にスワイプして時間の値を調整します}other{# 時間。上または下にスワイプして時間の値を調整します}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# 分。上または下にスワイプして分の値を調整します}other{# 分。上または下にスワイプして分の値を調整します}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"アプリの詳細"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"これらのアプリの設定に対する変更は、このデバイスにのみ適用されます"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"システムアプリは常に利用可能で、利用時間の上限を設定したりブロックしたりすることはできません"</string>
@@ -6701,37 +6721,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth は OFF です"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"画像を選択できませんでした"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> アプリは <xliff:g id="DEVICE_NAME">%2$s</xliff:g> を管理できなくなります"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"コンパニオン デバイス"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"お使いのデバイスに関連付けられているデバイスを管理します。"</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"クロスデバイスのスクリーン オートメーション"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"状況に応じた AI による自動化を許可します"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"先回りアシスト"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"パーソナライズ用コンテキスト データを同期します"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"デバイス"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"クロスデバイスのスクリーン オートメーション"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"スマートフォンのロックが解除されている場合にアクセスを許可する"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 分"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 分"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 分"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 分"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d 分前"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"セキュリティ保護のため、このデバイスはクロスデバイスのスクリーン オートメーション リクエストのみを受け入れます。これによりデバイスは、アクティブに使用されていないときでも、保護された状態に保たれます。"</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"生体認証のない車両、テレビ、その他のデバイスに適用されます"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"クロスデバイスのスクリーン オートメーションを使用すると、デバイスがロックされている状態でもタスクを完了できます。\n一部のテレビや車両など、生体認証機能がないデバイスでは、デバイスのロック解除を必須に設定できます。セキュリティ保護のため、"<annotation id="link">"制限時間の変更"</annotation>"はいつでも可能です。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ブロードキャスト ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"音声ストリーム"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"タップして LE Audio イヤホンで Auracast を聴くことができます"</string>
@@ -6749,9 +6756,19 @@
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"音声ストリームが追加されました"</string>
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"音声ストリームが停止しました"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音声ストリームが終了しました"</string>
-    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"プロアクティブ アシスト"</string>
-    <string name="personal_context_settings_summary" msgid="2245630093843987548">"プロアクティブ アシストは、画面上のコンテンツ、通知、選択したアプリの情報を使用して、適切なタイミングで提案を表示します。"</string>
-    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"プロアクティブ アシストを使用する"</string>
-    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"デバイスがプロアクティブ アシストに対応している必要があります"</string>
-    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"このデバイスではプロアクティブ アシストはご利用いただけません"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"先回りアシスト"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"先回りアシストは、画面上のコンテンツ、通知、選択したアプリの情報を使用して、適切なタイミングで提案を表示します。"</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"先回りアシストを使用する機能について"</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"先回りアシストを使用する"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"デバイスが先回りアシストに対応している必要があります"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"このデバイスでは先回りアシストはご利用いただけません"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"接続済みのアプリ"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"先回りアシストが提案に使用できるアプリを選択します"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"先回りアシストが使用できるアプリ"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"ストアの詳細"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"このアプリストアは Android に登録されています"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"ストア情報"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"ストアの利用規約、ポリシー、サポート"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"このアプリストアは Android に登録されており、デバイスにアプリをインストールして管理できます。アプリのレビュー、ダウンロード、更新はデベロッパーが管理します。"</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"詳細"</string>
 </resources>

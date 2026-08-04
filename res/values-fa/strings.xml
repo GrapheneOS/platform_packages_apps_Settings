@@ -20,7 +20,7 @@
     <string name="no" msgid="5541738710521607130">"نه"</string>
     <string name="create" msgid="986997212165228751">"ایجاد کردن"</string>
     <string name="allow" msgid="3763244945363657722">"اجازه دادن"</string>
-    <string name="deny" msgid="7326117222944479942">"اجازه ندادن"</string>
+    <string name="deny" msgid="7326117222944479942">"رد کردن"</string>
     <string name="edit" msgid="8128799559456697510">"ویرایش"</string>
     <string name="confirmation_turn_on" msgid="2979094011928347665">"روشن کردن"</string>
     <string name="device_info_default" msgid="1406619232867343310">"ناشناس"</string>
@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"بلوتوث"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"فردا به‌طور خودکار روشن شود"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"اگر بلوتوث را خاموش کنید، روز بعد دوباره روشن می‌شود"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"دستگاه دردسترس در این اطراف"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"جفت کردن گوش راست"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"جفت کردن گوش چپ"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"جفت کردن گوش دیگر"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"درخواست دسترسی به پیام"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"به‌عنوان «<xliff:g id="DEVICE_NAME">^1</xliff:g>» برای دستگاه‌های دیگر قابل مشاهده است"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"برای اتصال به سایر دستگاه‌ها، بلوتوث را روشن کنید."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"برای دیدن همه دستگاه‌های ذخیره‌شده، بلوتوث را روشن کنید"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"دستگاه‌های شما"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"جفت کردن دستگاه جدید"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"‏غیرفعال کردن انتقال بار سخت‌افزار بلوتوث A2DP"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"بازراه‌اندازی"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"لغو"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"حالت «صدای بلوتوث کم‌مصرف»"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"نمایش تنظیم «صدای کم‌مصرف» در جزئیات دستگاه"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"کنار گذاشتن فهرست «صدای بلوتوث کم‌مصرف» مجاز"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"استفاده از «صدای کم‌مصرف» به‌طور پیش‌فرض حتی درصورتی‌که دستگاه جانبی مجهز به «صدای کم‌مصرف» ازلحاظ مطابقت با معیارهای «فهرست مجازها» تأیید نشده باشد"</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"حریم خصوصی"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"نمایه کاری"</string>
     <string name="private_space_title" msgid="1752064212078238723">"فضای خصوصی"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"فضای جداگانه‌ای برای پنهان کردن برنامه‌ها، حتی هنگام استفاده مشترک از دستگاه، ایجاد کنید"</string>
     <string name="private_space_description" msgid="4059594203775816136">"برنامه‌های خصوصی را در فضای جداگانه‌ای نگه دارید که قابلیت پنهان کردن یا قفل کردن داشته باشد"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"سرپرست باید اجازه ایجاد «فضای خصوصی» را بدهد و حد ایجاد نمایه نباید تمام شده باشد"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"سرپرست ایجاد «فضای خصوصی» را غیرفعال کرده است"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"الگو"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"پین"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"گذرواژه"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"همه روش‌های باز کردن قفل دستگاه برداشته شود؟"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"قفل صفحه برداشته شود؟"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"اگر قفل صفحه را بردارید، درصورت گم شدن یا دزدیده شدن دستگاه، از داده‌هایتان محافظت نخواهد شد.\n\nویژگی‌ها و برنامه‌هایی که به اصالت‌سنجی نیاز دارند، مثل «محافظت دربرابر سرقت»، کیف پول، یا «پرداخت بدون تماس»، ممکن است درست کار نکنند."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"اگر قفل صفحه را بردارید، «قفل‌گشایی با چهره» خاموش خواهد شد. اگر دستگاهتان گم یا دزدیده شود، داده‌هایتان محافظت نخواهند شد.\n\nویژگی‌ها و برنامه‌هایی که به اصالت‌سنجی نیاز دارند، مثل «محافظت دربرابر سرقت»، کیف پول، یا «پرداخت بدون تماس»، ممکن است درست کار نکنند."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"اگر قفل صفحه را بردارید، «قفل‌گشایی با اثر انگشت» خاموش خواهد شد. اگر دستگاهتان گم یا دزدیده شود، داده‌هایتان محافظت نخواهند شد.\n\nویژگی‌ها و برنامه‌هایی که به اصالت‌سنجی نیاز دارند، مثل «محافظت دربرابر سرقت»، کیف پول، یا «پرداخت بدون تماس»، ممکن است درست کار نکنند."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"اگر قفل صفحه را بردارید، «قفل‌گشایی با چهره» و «قفل‌گشایی با اثر انگشت» خاموش خواهند شد. اگر دستگاهتان گم یا دزدیده شود، داده‌هایتان محافظت نخواهند شد.\n\nویژگی‌ها و برنامه‌هایی که به اصالت‌سنجی نیاز دارند، مثل «محافظت دربرابر سرقت»، کیف پول، یا «پرداخت بدون تماس»، ممکن است درست کار نکنند."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"محافظت از نمایه غیرفعال شود؟"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"ویژگی‌های محافظت از دستگاه بدون قفل صفحه کار نخواهد کرد."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"ویژگی‌های محافظت از دستگاه بدون قفل صفحه کار نمی‌کند.<xliff:g id="EMPTY_LINE">
@@ -996,7 +999,7 @@
     <string name="external_display_resolution_title" msgid="124681567143280861">"وضوح"</string>
     <string name="external_display_connection_preference" msgid="3337612335495542718">"رفتار پیش‌فرض اتصال"</string>
     <string name="external_display_connection_preference_desktop" msgid="1132935527002697518">"استفاده به‌عنوان نمایشگر مستقل"</string>
-    <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"قرینه‌سازی نمایشگر داخلی"</string>
+    <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"آینه‌سازی نمایشگر داخلی"</string>
     <string name="external_display_connection_preference_show_dialog" msgid="6797743658612540027">"نشان دادن کادر گفتگوی اتصال"</string>
     <string name="hdr_preference_title" msgid="1297374795868644828">"‏استفاده از HDR"</string>
     <string name="hdr_preference_summary" msgid="2557507660147446325">"امکان طیف وسیع‌تری از رنگ‌ها و نقاط روشن‌تر را فراهم می‌کند"</string>
@@ -1023,7 +1026,7 @@
     <string name="external_display_topology_hint" msgid="885396727047321347">"برای تغییر دادن ترتیب نمایشگرها، نگه دارید و بکشید"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"برای نشان دادن پیکان‌های پیمایش، تک‌ضرب بزنید"</string>
     <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"برای تغییر دادن ترتیب نمایشگرها، روی پیکان‌ها تک‌ضرب بزنید"</string>
-    <string name="external_display_mirroring_title" msgid="2688288527687724603">"قرینه‌سازی نمایشگر داخلی"</string>
+    <string name="external_display_mirroring_title" msgid="2688288527687724603">"آینه‌سازی نمایشگر داخلی"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"از تنظیمات جدید استفاده شود؟"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"اگر نمایشگر طبق انتظار کار نمی‌کند، می‌توانید به تنظیمات قبلی برگردید"</string>
     <string name="external_display_resolution_change_dialog_confirm" msgid="8451683005995976984">"استفاده از تنظیمات"</string>
@@ -1039,7 +1042,7 @@
     <string name="down_arrow_expand" msgid="405887839835187596">"گستردن تنظیمات"</string>
     <string name="up_arrow_collapse" msgid="8578456707115424738">"جمع کردن تنظیمات"</string>
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
-    <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"قرینه‌سازی"</string>
+    <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"آینه‌سازی"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"فعال کردن نمایش بی‌سیم"</string>
     <string name="wifi_display_no_devices_found" msgid="7904877793677102805">"هیچ دستگاهی در اطراف پیدا نشد."</string>
     <string name="wifi_display_status_connecting" msgid="530880182560077334">"در حال اتصال"</string>
@@ -1222,7 +1225,7 @@
     <string name="wifi_no_user_cert_warning" msgid="8466376918835248956">"به گواهینامه نیاز است."</string>
     <string name="wifi_scan_always_turnon_message" msgid="2165909441512029921">"‏برای بهبود دقت موقعیت مکانی و مقاصد دیگر، <xliff:g id="APP_NAME">%1$s</xliff:g> می‌خواهد اسکن کردن شبکه را فعال کند، حتی هنگامی که Wi-Fi خاموش است.\n\nاین مورد را برای همه برنامه‌هایی که می‌خواهند اسکن کنند مجاز می‌کنید؟"</string>
     <string name="wifi_scan_always_turn_on_message_unknown" msgid="4903345360745717385">"‏برای بهبود دقت موقعیت مکانی و مقاصد دیگر، برنامه‌ای ناشناس می‌خواهد اسکن کردن شبکه را فعال کند، حتی هنگامی‌که Wi-Fi خاموش است.\n\nاین مورد برای همه برنامه‌هایی که می‌خواهند اسکن کنند مجاز شود؟"</string>
-    <string name="wifi_scan_always_confirm_deny" msgid="6997087934558839256">"مجاز نبودن"</string>
+    <string name="wifi_scan_always_confirm_deny" msgid="6997087934558839256">"رد کردن"</string>
     <string name="wifi_field_required" msgid="6312381745503042588">"*ضروری"</string>
     <string name="edit_wifi_network_non_owner_message" msgid="4387650403845968672">"برای ایجاد تغییرات، با مالک شبکه یا سرپرست دستگاه تماس بگیرید."</string>
     <string name="no_internet_access_text" msgid="3611993143350310936">"این شبکه به اینترنت دسترسی ندارد. به شبکه متصل بماند؟"</string>
@@ -2505,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"هم‌رسانی بازخورد"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"چقدر از درشت‌نمایی راضی هستید؟"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"شرکت در نظرسنجی"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"هم‌رسانی کردن بازخورد"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"چقدر از «تصحیح رنگ» راضی هستید؟"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"شرکت در نظرسنجی"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"توسط سرپرست سیستم کنترل می‌شود"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"برنامه‌های بارگیری‌شده"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"آزمایشی"</string>
@@ -2526,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"‏MAP (نمایه دسترسی به پیام) برای فیلتر کردن گزارش تجسس Bluetooth HCI"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"حالت فیلتر را تنظیم کنید. (برای اعمال تغییرات، بلوتوث را غیرفعال و فعال کنید)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"‏برای تغییر این گزینه، حالت گزارش تجسس Bluetooth HCI را روی «فعال فیلترشده» تنظیم کنید"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"صفحه‌خوان در وهله اول برای افراد نابینا و کم‌بینا در نظر گرفته شده است"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"روی موردی در صفحه‌نمایش تک‌ضرب بزنید تا بلند خوانده شود"</string>
@@ -2961,7 +2965,7 @@
     <string name="capabilities_list_title" msgid="1225853611983394386">"<xliff:g id="SERVICE">%1$s</xliff:g> باید:"</string>
     <string name="touch_filtered_warning" msgid="4225815157460318241">"چون برنامه‌ای در حال ایجاد تداخل در درخواست اجازه است، «تنظیمات» نمی‌تواند پاسخ شما را تأیید کند."</string>
     <string name="accessibility_dialog_button_allow" msgid="8274918676473216697">"اجازه دادن"</string>
-    <string name="accessibility_dialog_button_deny" msgid="2037249860078259284">"مجاز نبودن"</string>
+    <string name="accessibility_dialog_button_deny" msgid="2037249860078259284">"رد کردن"</string>
     <string name="accessibility_dialog_button_stop" msgid="7584815613743292151">"خاموش کردن"</string>
     <string name="accessibility_dialog_button_cancel" msgid="8625997437316659966">"روشن ماندن"</string>
     <string name="disable_service_title" msgid="8178020230162342801">"‫«<xliff:g id="SERVICE">%1$s</xliff:g>» خاموش شود؟"</string>
@@ -3281,12 +3285,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"نوع شبکه، رمزگذاری، کنترل‌های اعلان"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"این تنظیمات از تماس‌ها، پیام‌ها، و داده‌های شما دربرابر شبکه‌های قدیمی یا رمزگذاری‌نشده‌ای که ممکن است شما را درمعرض نظارت یا سرقت داده قرار دهند محافظت می‌کند."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"امنیت شبکه تلفن همراه"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"اعلان‌ها"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"اعلان‌ها و امنیت"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"اعلان‌های شبکه"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"وقتی دستگاهتان به شبکه رمزگذاری‌نشده متصل شود، یا وقتی شبکه‌ای شناسه یکتای دستگاه یا سیم‌کارتتان را ضبط کند، اعلان دریافت می‌کنید"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"نسل شبکه"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"نسل شبکه"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"«حفاظ شبکه نسل دوم» از اتصال به شبکه‌های نسل دوم که امنیت کمتری دارند جلوگیری می‌کند. این ویژگی ممکن است اتصال‌پذیری را در برخی جا‌ها محدود کند. شبکه نسل دوم همیشه برای تماس‌های اضطراری اجازه دارد، اما اگر از فراگردی بین‌المللی استفاده می‌کنید، ممکن است تماس‌ها وصل نشود."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"حفاظ شبکه نسل دوم"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"‏سیم‌کارت %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"خط زمان امنیت سیم‌کارت"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"فهرست دقیق رویدادهای امنیتی سیم‌کارت‌هایتان را ببینید"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"اطلاعات امنیتی <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"این نمای کلی رمزهای رمزگذاری برای اتصال کنونی ازطریق این سیم‌کارت است. اگر اتصالی بااستفاده از نسل شبکه خاصی هرگز برقرار نشده باشد، ممکن است رمز وجود نداشته باشد."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"‏رمزگذاری 2G"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"‏رمزگذاری 3G"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"‏رمزگذاری 4G"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"‏رمزگذاری 5G"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"‏تماس و پیامک (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"‏داده (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"‏شروع تماس (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"‏داده‌های تماس (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"‏شروع تماس اضطراری (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"‏داده‌های تماس اضطراری (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"‏اصالت‌سنجی داده‌ها (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"‏انتقال داده (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"رمز: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nدرستی‌سنجی: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"موجود نیست"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"خط زمان امنیت سیم‌کارت"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"همه رویدادهای امنیتی که مودم تلفن همراهتان شناسایی کرده است در زیر آمده است. اگر چندین سیم‌کارت را نصب و فعال کرده‌اید، می‌توانید رویدادها را براساس سیم‌کارت فیلتر کنید."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"همه سیم‌کارت‌ها"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"ضبط ناشناس"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"‏‫IMSI ضبط‌شده"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"‏‫IMEI ضبط‌شده"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"‏‫SUCI ضبط‌شده"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"به شبکه رمزگذاری‌شده متصل هستید"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"به شبکه رمزگذاری‌نشده متصل هستید"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"حمله تنزل"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"‏حمله تنزل به 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"‏حمله تنزل به 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"‏حمله تنزل به 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"حمله حبس"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"حمله انکار سرویس"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"یک ایستگاه پایه جعلی"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"حمله پارازیت"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"حمله ردیابی مکان"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"پیامک اصالت‌سنجی‌نشده"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"پیام اضطراری اصالت‌سنجی‌نشده"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"دیگر شناسایی نمی‌شود."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"شناسایی شده است."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"شناسایی و مسدود شده است."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"شناسایی و کاهش داده شده است."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"‏‫%1$s‏ %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"نتیجه‌ای پیدا نشد"</string>
+    <string name="today" msgid="4745902324209127449">"امروز"</string>
+    <string name="yesterday" msgid="1333394122332676491">"دیروز"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"رمزگذاری"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"شبکه‌های تولیدشده"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"می‌توانید هریک از سیم‌کارت‌های نصب‌شده را به‌گونه‌ای پیکربندی کنید که فقط به شبکه‌های پشتیبانی‌کننده از نسل سوم، چهارم، و پنجم متصل شوند. سیم‌کارت به شبکه‌های قدیمی‌تر و ناامن نسل دوم متصل نخواهد شد. درصورتی‌که فقط شبکه نسل دوم دردسترس باشد، این تنظیم ممکن است اتصال‌پذیری را محدود کند. در شرایط اضطراری، ممکن است از شبکه نسل دوم استفاده شود."</string>
@@ -3751,6 +3803,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"‏Wi-Fi، نقطه اتصال"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"دستگاه‌های متصل‌شده"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"بلوتوث، جفت‌سازی"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"پخش محتوا، چاپ، هم‌رسانی، خدمات بین‌دستگاهی"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"‏بلوتوث، حالت رانندگی، NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"بلوتوث، حالت رانندگی"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"‏بلوتوث، NFC"</string>
@@ -3759,6 +3812,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"‏بلوتوث، Android Auto، حالت رانندگی"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"‏بلوتوث، Android Auto،‏ NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"‏بلوتوث، Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"دستگاه و لوازم جانبی"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"صفحه لمسی، صفحه‌کلید، نمایشگر، صدا، چاپ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"روشنایی، رنگ، زمینه تیره، صفحه قفل، نوشتار"</string>
@@ -3897,7 +3954,7 @@
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"‏نمایشگر محیطی همیشه روشن، AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"‏nfc، برچسب، خوانش‌گر"</string>
     <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"صفحه‌کلید، فناوری لمسی، لرزش، تایپ، بازخورد"</string>
-    <string name="keywords_external_display_settings" msgid="4717990369488386495">"نمایشگر خارجی، نمایشگر متصل، نمایشگر گسترده، نمایشگر دوم، نمایشگر داخلی، مرتب کردن نمایشگرها، قرینه‌سازی، اندازه نمایش، چرخش، وضوح، نرخ بازآوری"</string>
+    <string name="keywords_external_display_settings" msgid="4717990369488386495">"نمایشگر خارجی، نمایشگر متصل، نمایشگر گسترده، نمایشگر دوم، نمایشگر داخلی، مرتب کردن نمایشگرها، آینه‌سازی، اندازه نمایش، چرخش، وضوح، نرخ بازآوری"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"هشتک، هشتک نوشتار، مکان‌نمای نوشتار، مکان‌نما، چشمک زدن، فاصله چشمک زدن، نرخ چشمک زدن، پویانمایی، کاهش پویانمایی، برداشتن پویانمایی"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"میزان صدا و لرزش"</string>
     <string name="media_volume_option_title" msgid="5966569685119475630">"میزان صدای رسانه"</string>
@@ -4695,98 +4752,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"به این عامل اجازه دهید به اطلاعات دسترسی پیدا کند یا در برنامه‌ها اقداماتی انجام دهد."</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"دست‌یابی عامل"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"عامل‌هایی که می‌توانند به اطلاعات این برنامه دست بیابند یا اقداماتی انجام دهند."</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"هسته رایانش خصوصی"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"حذف"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"اجازه دادن به «گزارش‌گیری داده»"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"داده‌های خروجی از «هسته رایانش خصوصی» ثبت و بررسی می‌شوند. \n\n "<annotation id="url">"درباره «هسته رایانش خصوصی» بیشتر بدانید"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"محدود"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"زیرمجموعه داده‌ها را تا ۳ روز یا ۱۰۰ مگابایت ثبت می‌کند"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"با جزئیات"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"داده‌های خام جامع را تا ۱۲ ساعت یا ۱۰۰ مگابایت ثبت می‌کند"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"بارگیری کردن گزارش‌ها"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"بارگیری کردن گزارش‌ها"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"بارگیری کردن گزارش‌ها"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"گزارش‌های خلاصه"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"دیدن خلاصه"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"گزارش‌های «دستیاری پیش‌کنشی»"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"بارگیری"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"درحال بارگیری گزارش‌ها…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"گزارش‌ها بارگیری شدند"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"گزارش‌ها بارگیری نشدند"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"گزارش‌ها کپی نشدند"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"گزارش‌ها بار نشدند"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"فراداده گزارش بار نشد"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"وضعیت گزارش‌گیری به‌روز نشد"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"گزارش‌ها پاک نشدند"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"گزارشی دردسترس نیست"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"به «گزارش‌گیری با جزئیات» عوض می‌کنید؟"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"«گزارش‌گیری با جزئیات» داده‌های خام جامعی را که ممکن است شامل اطلاعات حساس باشند ضبط می‌کند"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"تعویض"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"«گزارش‌گیری داده» خاموش شود؟"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"اگر «گزارش‌گیری» را خاموش کنید، گزارش‌های فعلی‌تان حذف خواهند شد."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"خاموش کردن"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"خلاصه پُرسمان"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"نامشخص"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"عامل"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"نوع ورودی"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"ویژگی"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"مُهر زمان"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"ره‌انداز"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"بسته خروجی"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"پُرسمان خارج‌شده"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"پاسخ"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"شبکه دروازه «رایانش هوشواره خصوصی»"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"دستیاری پیش‌کنشی"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"تنظیم‌نشده"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"‏حداکثر اندازه کل فایل گزارش‌ها ۱۰۰ مگابایت است و پس‌از آن، گزارش‌های جدیدتر جایگزین گزارش‌های قدیمی‌تر خواهند شد\n\nآخرین ورودی: ‎<xliff:g id="DATE_TIME">%1$s</xliff:g>\nاندازه فایل: ‎<xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"هیچ ورودی گزارشی ثبت نشده است"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"‫۰ بایت"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"ضربه برای بیدار شدن"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"برای بیدار کردن دستگاه روی قسمتی از صفحه دوبار تک‌ضرب بزنید"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"باز کردن پیوندها"</string>
@@ -4929,14 +4940,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"دستیار، مدل زبانی بزرگ"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"اجازه دادن به مدیریت صدای دستیار"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"به این برنامه اجازه داده می‌شود صدای دستیار را در این دستگاه مدیریت کند."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"مدیریت کردن مخاطبین"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"مخاطبین، افراد، دفترچه تلفن"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"اجازه دسترسی دادن برای مدیریت همه مخاطبین"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"به این برنامه اجازه می‌دهد همه مخاطبین موجود در این دستگاه، ازجمله فضاهای ذخیره‌سازی متصل‌شده، را بخواند، تغییر دهد، و حذف کند. این برنامه همچنین ممکن است به اطلاعات مربوط به افراد متصل‌شده شما که از سایر برنامه‌ها ارائه شده است دست یابد. درصورت اعطای این اجازه، این برنامه ممکن است در هر زمانی به مخاطبین دسترسی داشته باشد."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"دسترسی دادن برای مدیریت همه فایل‌ها"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"به این برنامه اجازه می‌دهد همه فایل‌های موجود در این دستگاه یا فضاهای ذخیره‌سازی متصل‌شده به آن را بخواند، تغییر دهد، و حذف کند. اگر این مجوز به برنامه داده شود، ممکن است بدون اطلاع صریح شما به فایل‌ها دسترسی یابد."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"می‌توانند به همه فایل‌ها دسترسی داشته باشند"</string>
@@ -5002,6 +5009,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"اجازه دادن به برنامه برای تغییر تنظیمات سیستم"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"این مجوز به برنامه امکان می‌دهد تنظیمات سیستم را تغییر دهد."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"اجازه دادن از این منبع"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"به این برنامه اجازه داده می‌شود برنامه‌های دیگر را نصب کند"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"همیشه اجازه دادن"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"هربار پرسیدن"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"این تنظیمات را نمی‌توان درطول تماس فعال تغییر داد."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"اگر این منبع را برای نصب برنامه مجاز کنید، ممکن است دستگاه و داده‌هایتان درمعرض خطر قرار بگیرند."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"دو بار بچرخانید تا دوربین باز شود"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"با دو بار چرخاندن مچتان، برنامه دوربین را باز کنید"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"اندازه نمایش"</string>
@@ -5047,8 +5059,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"برای ایمن نگه داشتن دستگاه، «محافظت پیشرفته» توصیه می‌کند به‌طور خودکار به این شبکه‌های ناامن متصل نشوید."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"برگشتن"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"درهرصورت روشن شدن"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"درباره «محافظت پیشرفته» بیشتر بدانید"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"خاموش کردن"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"روشن کردن"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"نمایش"</string>
@@ -5215,6 +5226,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"ممکن است استفاده از «پیامک ممتاز» برای شما هزینه داشته باشد و مبلغ صورت‌حساب‌های شرکت مخابراتی‌تان را افزایش دهد. اگر مجوز را برای برنامه‌ای فعال کنید، می‌توانید با استفاده از آن برنامه پیامک ممتاز ارسال کنید."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"پیامک ویژه"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"خاموش"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"برای برقراری اتصال، جفت کنید"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"‫{device_name}، و {count,plural, =1{۱ دستگاه دیگر}one{# دستگاه دیگر}other{# دستگاه دیگر}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"به <xliff:g id="ID_1">%1$s</xliff:g> متصل شد"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"‏<xliff:g id="DEVICE_NAME">%1$s</xliff:g> متصل شده است"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"اتصال <xliff:g id="DEVICE_NAME">%1$s</xliff:g> قطع شده است"</string>
@@ -6113,6 +6126,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g> فراموش شود؟"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"فراموش کردن"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"اتصال تحت مدیریت:"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"دستگاه‌های مجازی"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"‏«فراپهن‌باند» (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"به شناسایی موقعیت نسبی دستگاه‌های اطراف دارای «فراپهن‌باند» کمک می‌کند"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"برای استفاده از «فراپهن‌باند»، «حالت هواپیما» را خاموش کنید"</string>
@@ -6459,6 +6473,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"مسدودشده (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"دارای حد (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"همه برنامه‌ها"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{‫# دقیقه}one{‫# دقیقه}other{‫# دقیقه}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{‫# ساعت}one{‫# ساعت}other{‫# ساعت}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"‫<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6469,6 +6487,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"بدون محدودیت زمانی"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"تنظیم حد زمانی (ساعت:دقیقه)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}one{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}other{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}one{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}other{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"جزئیات برنامه"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"تغییرات ایجادشده در این تنظیمات برنامه فقط برای این دستگاه اعمال می‌شوند"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"برنامه‌های سیستم همیشه دردسترس هستند و نمی‌توانند حد زمانی داشته باشند یا مسدود شوند"</string>
@@ -6702,37 +6722,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"بلوتوث خاموش"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"انتخاب کردن تصویر ناموفق بود"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"برنامه <xliff:g id="APP_NAME">%1$s</xliff:g> دیگر <xliff:g id="DEVICE_NAME">%2$s</xliff:g> را مدیریت نخواهد کرد"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"دستگاه‌های همپا"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"دستگاه‌های منسوب به دستگاهتان را مدیریت کنید."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"خودکارسازی صفحه بین‌دستگاهی"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"اجازه دادن به خودکارسازی هوشواره‌ای متناسب با بافتار"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"دستیاری پیش‌کنشی"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"همگام‌سازی داده‌های بافت برای سرویس‌های شخصی‌سازی‌شده"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"دستگاه‌های شما"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"خودکارسازی صفحه بین‌دستگاهی"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"اگر قفل تلفن باز بود، اجازه دسترسی داده شود"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"‫۵ دقیقه"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"‏۱۰ دقیقه"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"‫۳۰ دقیقه"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"‫۶۰ دقیقه"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"‏‫%1$d دقیقه قبل"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"برای حفظ امنیت شما، این دستگاه فقط درخواست‌های «خودکارسازی صفحه بین‌دستگاهی» را می‌پذیرد. این کار تضمین می‌کند که دستگاهتان وقتی که درحال استفاده فعال نیست محافظت‌شده باقی بماند."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"برای خودروها، تلویزیون‌ها، و سایر دستگاه‌های فاقد اصالت‌سنجی زیست‌سنجشی اعمال می‌شود"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"«خودکارسازی صفحه بین‌دستگاهی» به شما کمک می‌کند تکالیفتان را در دستگاهتان، حتی زمانی که قفل است، انجام دهید.\nبرای دستگاه‌های فاقد اصالت‌سنجی زیست‌سنجشی، مثل برخی‌از تلویزیون‌ها و خودروها، می‌توانید باز کردن قفل دستگاه را الزامی کنید. برای امنیت خودتان، می‌توانید "<annotation id="link">"حد زمانی را همیشه تغییر دهید"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"شناسه همه‌فرستی: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"جاری‌سازی صوتی"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"‏برای گوش دادن به Auracast در هدفون‌های توگوشی LE Audio، تک‌ضرب بزنید"</string>
@@ -6752,7 +6759,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"جاری‌سازی صوتی به‌پایان رسید"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"دستیاری پیش‌کنشی"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"«دستیاری پیش‌کنشی» از محتوای روی صفحه‌نمایش، اعلان‌ها، و اطلاعات برنامه‌هایی که انتخاب می‌کنید استفاده می‌کند تا بتواند در زمان مناسب به شما پیشنهاد نشان دهد."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"درباره ویژگی‌هایی که از «دستیاری پیش‌کنشی» استفاده می‌کنند بیشتر بدانید"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"استفاده از «دستیاری پیش‌کنشی»"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"دستگاه باید از «دستیاری پیش‌کنشی» پشتیبانی کند"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"«دستیاری پیش‌کنشی» در این دستگاه دردسترس نیست"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"برنامه‌های متصل‌شده"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"انتخاب کنید «دستیاری پیش‌کنشی» از کدام برنامه‌ها برای پیشنهاد دادن می‌تواند استفاده کند"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"برنامه‌های قابل‌استفاده توسط «دستیاری پیش‌کنشی»"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"جزئیات فروشگاه"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"‏این فروشگاه برنامه‌ها با Android ثبت شده است"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"اطلاعات فروشگاه"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"شرایط خدمات، خط‌مشی‌ها، و پشتیبانی فروشگاه"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"‏این فروشگاه برنامه‌ها با Android ثبت شده است و می‌تواند برنامه‌ها را در دستگاهتان نصب و مدیریت کند. هرگونه بازبینی، بارگیری، و به‌روزرسانی برنامه توسط توسعه‌دهنده مدیریت می‌شود."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"بیشتر بدانید"</string>
 </resources>

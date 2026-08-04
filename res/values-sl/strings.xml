@@ -171,6 +171,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Zaženi znova"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Prekliči"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Način Bluetooth LE zvok"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Pokaži preklopnik za LE zvok v podrobnostih o napravi"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Zaobidenje seznama dovoljenih za funkcijo Bluetooth LE zvok"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Privzeta uporaba funkcije LE zvok, tudi če dodatna oprema LE zvok ni potrjena, da izpolnjuje merila za uvrstitev na seznam dovoljenih."</string>
@@ -671,8 +673,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Zasebnost"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Delovni profil"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Zasebni prostor"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Ustvarite ločen prostor, da skrijete aplikacije, tudi ko napravo delite z drugimi"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Zasebne aplikacije ohranite v ločenem prostoru, ki ga lahko skrijete ali zaklenete."</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Skrbnik mora dovoliti ustvarjanje zasebnih prostorov in omejitev ustvarjanja profilov ne sme biti dosežena"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Skrbnik je onemogočil ustvarjanje zasebnih prostorov"</string>
@@ -842,7 +843,16 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Vzorec"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"Koda PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Geslo"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Želite odstraniti vse vrste odklepanja naprave?"</string>
+    <!-- no translation found for unlock_disable_frp_warning_title (3046246176796242924) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_screen_lock (7298291567480397045) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_face (7647540083442037801) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_fingerprint (5488612664896646879) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (2323894579488547221) -->
+    <skip />
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Želite odstraniti zaščito profila?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Funkcije za zaščito naprave ne bodo delovale brez zaklepanja zaslona."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Funkcije za zaščito naprave ne bodo delovale brez zaklepanja zaslona.<xliff:g id="EMPTY_LINE">
@@ -2505,12 +2515,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Pošljite povratne informacije"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Kako zadovoljni ste s povečavo?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Izpolnite anketo"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Pošljite povratne informacije"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Kako zadovoljni ste s popravljanjem barv?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Izpolnite anketo"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Nadzira skrbnik"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Prenesene aplikacije"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Poskusno"</string>
@@ -2526,6 +2533,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtriranje dnevnika za zajem Bluetooth HCI – MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Nastavitev načina filtriranja (Za uveljavitev sprememb onemogočite in znova omogočite Bluetooth.)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Za spremembo te možnosti nastavite način zapisovanja dnevnika za zajem Bluetooth HCI na »Omogočeno filtrirano«."</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Bralnik zaslona predvsem za slepe in slabovidne"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Če želite slišati vsebino elementov na zaslonu, se jih dotaknite."</string>
@@ -3279,12 +3290,110 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Vrsta omrežja, šifriranje, kontrolniki obvestil"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Te nastavitve pomagajo pri zaščiti klicev, sporočil in podatkov iz zastarelih ali nešifriranih omrežij, ki bi vaše podatke lahko izpostavila kraji ali nadzoru."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Varnost mobilnega omrežja"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Obvestila"</string>
+    <!-- no translation found for cellular_security_notifications (5788068169040491186) -->
+    <skip />
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Obvestila glede omrežja"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Prejmite obvestilo, ko se naprava poveže z nešifriranim omrežjem ali ko omrežje zabeleži enolični ID naprave ali kartice SIM"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Generacija omrežja"</string>
+    <!-- no translation found for cellular_security_2G_network_generation_header (4567150840947599522) -->
+    <skip />
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Zaščita omrežja 2G se izogiba omrežjem 2G, ki so manj varna. To lahko omeji povezljivost na nekaterih mestih. Povezava 2G je vedno dovoljena za klice v sili, vendar se klici morda ne bodo vzpostavili, če gostujete v tujini."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Zaščita omrežja 2G"</string>
+    <!-- no translation found for cellular_security_information_item_summary (8413962576606891572) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_title (8594965787760153833) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_summary (4509390039150928988) -->
+    <skip />
+    <!-- no translation found for security_timeline_event_time_sim_name (6475530387969028537) -->
+    <skip />
+    <!-- no translation found for cellular_security_information_title (2597573792789527526) -->
+    <skip />
+    <!-- no translation found for cellular_security_information_summary (7479436427999943285) -->
+    <skip />
+    <!-- no translation found for cellular_2g_encryption_title (2033965801156695973) -->
+    <skip />
+    <!-- no translation found for cellular_3g_encryption_title (2756530714732644261) -->
+    <skip />
+    <!-- no translation found for cellular_4g_encryption_title (8013893044420881557) -->
+    <skip />
+    <!-- no translation found for cellular_5g_encryption_title (8594212560093019339) -->
+    <skip />
+    <!-- no translation found for call_sms_encryption_title (7256542653650698571) -->
+    <skip />
+    <!-- no translation found for data_encryption_title (4266397614929675619) -->
+    <skip />
+    <!-- no translation found for call_initiation_encryption_title (7526724816571961508) -->
+    <skip />
+    <!-- no translation found for call_data_encryption_title (3706805816419381138) -->
+    <skip />
+    <!-- no translation found for emergency_call_initiation_encryption_title (1780569654336811782) -->
+    <skip />
+    <!-- no translation found for emergency_call_data_encryption_title (2035288226756445953) -->
+    <skip />
+    <!-- no translation found for data_authentication_encryption_title (207829004187122085) -->
+    <skip />
+    <!-- no translation found for data_transfer_encryption_title (2336551072624947713) -->
+    <skip />
+    <!-- no translation found for cellular_encryption_verification_summary (4916390237933984470) -->
+    <skip />
+    <!-- no translation found for encryption_algorithm_not_available (3925880660694926592) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_title (5329076488708840820) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (6667274870984773178) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (1362321308603984055) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (7553950117635925538) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (4158634197517812940) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (8903798935235320383) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (7505840276844055859) -->
+    <skip />
+    <!-- no translation found for cellular_security_encrypted_network (2116622097201651417) -->
+    <skip />
+    <!-- no translation found for cellular_security_unencrypted_network (4283240969663664762) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade (8981604947754622656) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (829102031110233672) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (8741583069110774571) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (6747570627089698136) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (8478800203499675673) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (6568431129662290601) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (9081603564931217475) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (7943366674738765966) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (6591775999121344004) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (5809789504619334822) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (2875379948001563034) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (6778672729273291459) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (5344225416995270079) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (416068750320364494) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_mitigated (1432891364950443293) -->
+    <skip />
+    <!-- no translation found for network_security_alert_format (3230879994172589137) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_no_results_found (3030275710309504505) -->
+    <skip />
+    <!-- no translation found for today (4745902324209127449) -->
+    <skip />
+    <!-- no translation found for yesterday (1333394122332676491) -->
+    <skip />
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Šifriranje"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Generacije omrežij"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Vsako nameščeno kartico SIM lahko konfigurirate, da se poveže samo v omrežja, ki podpirajo 3G, 4G in 5G. Kartica SIM se ne bo povezala v starejša omrežja 2G, ki niso varna. Ta nastavitev lahko omeji vašo povezljivost, ko je na voljo samo omrežje 2G. Omrežje 2G se lahko uporabi v nujnih primerih."</string>
@@ -3749,6 +3858,8 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi-Fi, dostopna točka"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Povezane naprave"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, seznanjanje"</string>
+    <!-- no translation found for connected_devices_dashboard_desktop_summary (1469743321159687426) -->
+    <skip />
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, način vožnje, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, način vožnje"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3757,6 +3868,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, način vožnje"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Naprava in dodatna oprema"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Sledilna ploščica, tipkovnica, zaslon, zvok, tiskanje"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Svetlost, barva, temna tema, zaklenjen zaslon, besedilo"</string>
@@ -4693,98 +4808,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Temu agentu dovolite dostop do informacij ali izvajanje dejanj v aplikacijah"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Dostop agenta"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agenti, ki lahko dostopajo do informacij ali izvajajo dejanja v tej aplikaciji"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Zasebno računsko jedro"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Izbriši"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Dovoli beleženje podatkov"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Beleženje in pregled podatkov, ki zapuščajo zasebno računsko jedro. \n\n "<annotation id="url">"Preberite več o zasebnem računskem jedru"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Omejeno"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Beleži podnabor podatkov za največ 3 dni ali 100 MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Podrobno"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Beleži izčrpne neobdelane podatke za največ 12 ur ali 100 MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Prenos dnevnikov"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Prenos dnevnikov"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Prenos dnevnikov"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Dnevniki povzetkov"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Ogled povzetka"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Dnevniki proaktivne pomoči"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Prenesi"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Prenašanje dnevnikov …"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Dnevniki so preneseni"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Prenos dnevnikov ni uspel"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Kopiranje dnevnikov ni uspelo"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Nalaganje dnevnikov ni uspelo"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Nalaganje metapodatkov dnevnika ni uspelo"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Posodabljanje stanja beleženja ni uspelo"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Čiščenje dnevnikov ni uspelo"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Ni dnevnikov"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Želite preklopiti na podrobno beleženje?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Podrobno beleženje zajame izčrpne neobdelane podatke, ki morda vključujejo občutljive podatke"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Preklopi"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Želite izklopiti beleženje podatkov?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Če izklopite beleženje, bodo trenutni dnevniki izbrisani."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Izklopi"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Povzetek poizvedbe"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Neznano"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Akter"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Vrsta vnosa"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Funkcija"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Časovna oznaka"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Sprožilec"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Izhodni paket"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Izhodna poizvedba"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Odgovor"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"Omrežje prehoda PCC"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proaktivna pomoč"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Ni nastavljeno"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Največja skupna velikost datotek dnevnikov je 100 MB, nato novejši dnevniki zamenjajo starejše\n\nZadnji vnos: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nVelikost datoteke: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Ni zabeleženih dnevniških vnosov"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Dot. za prekl. iz stan. pripr."</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Za preklop naprave iz stanja pripravljenosti se dvakrat dotaknite kjer koli na zaslonu"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Odpiranje povezav"</string>
@@ -4927,14 +4996,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"pomočnik, velik jezikovni model"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Dovoli upravljanje zvoka pomočnika"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Tej aplikaciji dovolite upravljanje zvoka pomočnika v tej napravi."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Upravljanje stikov"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"stiki, osebe, imenik"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Dovoli dostop za upravljanje vseh stikov"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Tej aplikaciji dovolite, da bere, spreminja in briše vse stike v tej napravi, vključno s povezanimi nosilci za shranjevanje. Ta aplikacija morda dostopa tudi do podatkov o vaših povezanih osebah, ki so bili posredovani iz aplikacij. Če dovolite to možnost, lahko ta aplikacija kadar koli dostopa do stikov."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Dovoli dostop za upravljanje vseh datotek"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Tej aplikaciji dovolite, da bere, spreminja in briše vse datoteke v tej napravi ali drugih povezanih nosilcih za shranjevanje. Če daste to dovoljenje, bo aplikacija morda dostopala do datotek brez vaše vednosti."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Lahko dostopa do vseh datotek"</string>
@@ -5000,6 +5065,16 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Dovoli spreminjanje sistemskih nastavitev"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"To dovoljenje aplikaciji dovoljuje spreminjanje sistemskih nastavitev."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Dovoli aplikacije iz tega vira"</string>
+    <!-- no translation found for install_other_apps_summary (6008229173681761523) -->
+    <skip />
+    <!-- no translation found for external_source_always_allow (8295755876016144844) -->
+    <skip />
+    <!-- no translation found for external_source_ask_every_time (3903100749829747758) -->
+    <skip />
+    <!-- no translation found for in_call_restricted_summary (714598201326562213) -->
+    <skip />
+    <!-- no translation found for install_apps_from_unknown_sources_warning (8425189713089905714) -->
+    <skip />
     <string name="camera_gesture_title" msgid="5559439253128696180">"Dvakratno sukanje za fotoaparat"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Odprite aplikacijo za fotografiranje, tako da dvakrat zasukate zapestje"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Velikost prikaza"</string>
@@ -5045,8 +5120,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Če želite ohraniti napravo varno, dodatna zaščita odsvetuje samodejno povezovanje s takšnimi nezaščitenimi omrežji."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Nazaj"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Vseeno vklopi"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Več o dodatni zaščiti"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Izklopi"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Vklopi"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Prikaz"</string>
@@ -5213,6 +5287,10 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Plačljiva sporočila SMS vam lahko povzročijo stroške in povečajo račun za mobilno telefonijo. Če za aplikacijo omogočite dovoljenje, boste lahko s tisto aplikacijo pošiljali plačljiva sporočila SMS."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Plačljiva sporočila SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Izklopljeno"</string>
+    <!-- no translation found for bluetooth_pair_to_connect (8996443442578117734) -->
+    <skip />
+    <!-- no translation found for top_level_bluetooth_device_summary_multiple (1431973726419335778) -->
+    <skip />
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Povezan z: <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Naprava <xliff:g id="DEVICE_NAME">%1$s</xliff:g> je povezana"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Naprava <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ni povezana"</string>
@@ -6113,6 +6191,8 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Naj bo naprava <xliff:g id="DEVICE_NAME">%1$s</xliff:g> pozabljena?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Pozabi"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Povezavo upravlja"</string>
+    <!-- no translation found for virtual_device_list_title (5409452081935694327) -->
+    <skip />
     <string name="uwb_settings_title" msgid="8578498712312002231">"Izjemno širok pas (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Pomaga določiti relativni položaj naprav v bližini, ki imajo UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Če želite uporabljati UWB, izklopite način za letalo."</string>
@@ -6459,6 +6539,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokirano (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Z omejitvami (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Vse aplikacije"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}one{# min}two{# min}few{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}one{# h}two{# h}few{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6469,6 +6553,10 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Brez časovne omejitve"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Nastavitev časovne omejitve (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_time_picker_hours_content_description (1000278892601902559) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_content_description (2404060487138633030) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Podrobnosti o aplikaciji"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Spremembe teh nastavitev aplikacij veljajo samo za to napravo"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Sistemske aplikacije so vedno na voljo in zanje ni mogoče nastaviti časovnih omejitev ali jih blokirati"</string>
@@ -6704,7 +6792,8 @@
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikacija <xliff:g id="APP_NAME">%1$s</xliff:g> ne bo več upravljala naprave <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <!-- no translation found for associated_device_title (705288637627531284) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Upravljanje naprav, ki so povezane z vašo napravo."</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
+    <skip />
     <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
     <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Dovoli avtomatizacijo z UI glede na kontekst"</string>
@@ -6752,7 +6841,27 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Pretočno predvajanje zvoka je končano"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktivna pomoč"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proaktivna pomoč uporablja vsebino na zaslonu, obvestila in podatke iz izbranih aplikacij, da vam lahko prikaže predloge ob pravem trenutku."</string>
+    <!-- no translation found for personal_context_settings_learn_more (2220394985177163989) -->
+    <skip />
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Uporaba proaktivne pomoči"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Naprava mora podpirati proaktivno pomoč"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktivna pomoč ni na voljo v tej napravi"</string>
+    <!-- no translation found for personal_context_app_inclusion_title (6989971709658915140) -->
+    <skip />
+    <!-- no translation found for personal_context_app_inclusion_summary (4752064406886906643) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (2608806861948503807) -->
+    <skip />
+    <!-- no translation found for ras_store_details_title (6596931503438352871) -->
+    <skip />
+    <!-- no translation found for ras_store_details_summary (8900736891546561159) -->
+    <skip />
+    <!-- no translation found for ras_store_info_title (739588340286900622) -->
+    <skip />
+    <!-- no translation found for ras_store_info_summary (8665548671297148059) -->
+    <skip />
+    <!-- no translation found for ras_store_description_text (2322267269546801065) -->
+    <skip />
+    <!-- no translation found for ras_store_learn_more_text (5385508514493941614) -->
+    <skip />
 </resources>

@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"藍牙"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"明天自動開啟"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"如果關閉藍牙，隔天會再次開啟"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"附近的可用裝置"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"配對右耳的裝置"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"配對左耳的裝置"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"配對另一耳的裝置"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"訊息存取權要求"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"向其他裝置顯示為「<xliff:g id="DEVICE_NAME">^1</xliff:g>」"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"開啟藍牙以連線到其他裝置。"</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"開啟藍牙即可查看所有已儲存的裝置"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"你的裝置"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"配對新裝置"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"停用藍牙 A2DP 硬體卸載"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"重新啟動"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"取消"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"藍牙 LE Audio 模式"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"在「裝置詳細資料」中顯示 LE Audio 切換鈕"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"略過藍牙 LE Audio 許可清單"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"即使 LE Audio 周邊裝置未經過驗證，尚未確認符合許可清單的條件，系統仍會預設使用 LE Audio。"</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"隱私權"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"工作資料夾"</string>
     <string name="private_space_title" msgid="1752064212078238723">"私人空間"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"建立獨立空間，即使共用裝置也能隱藏應用程式"</string>
     <string name="private_space_description" msgid="4059594203775816136">"將私人應用程式隱藏或鎖定於獨立的空間"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"建立私人空間須經管理員許可，且設定檔數量未達上限"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"管理員已停用建立私人空間的功能"</string>
@@ -834,7 +833,7 @@
     <string name="face_unlock_set_unlock_pattern" msgid="4206669838203096608">"圖案 • 人臉解鎖"</string>
     <string name="face_unlock_set_unlock_pin" msgid="9034912683791069602">"PIN 碼 • 人臉解鎖"</string>
     <string name="face_unlock_set_unlock_password" msgid="5874950853246424756">"密碼 • 人臉解鎖"</string>
-    <string name="biometrics_unlock_skip_biometrics" msgid="7399882488272450182">"不設定指紋與人臉解鎖並繼續操作"</string>
+    <string name="biometrics_unlock_skip_biometrics" msgid="7399882488272450182">"略過指紋與人臉解鎖並繼續"</string>
     <string name="unlock_set_unlock_mode_off" msgid="4632139864722236359">"無"</string>
     <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"新增 PIN 碼、圖案、密碼或滑動解鎖"</string>
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"新增 PIN 碼、密碼或滑動解鎖"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"圖案"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN 碼"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"密碼"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"要移除所有類型的裝置解鎖方法嗎？"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"要移除螢幕鎖定嗎？"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"如果移除螢幕鎖定，裝置遺失或遭竊時，你的資料將無法受到保護。\n\n需要驗證的功能和應用程式 (例如失竊防護、錢包或感應支付) 可能無法正常運作。"</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"如果移除螢幕鎖定，人臉解鎖功能就會關閉。裝置遺失或遭竊時，你的資料將無法受到保護。\n\n需要驗證的功能和應用程式 (例如失竊防護、錢包或感應支付) 可能無法正常運作。"</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"如果移除螢幕鎖定，指紋解鎖功能就會關閉。裝置遺失或遭竊時，你的資料將無法受到保護。\n\n需要驗證的功能和應用程式 (例如失竊防護、錢包或感應支付) 可能無法正常運作。"</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"如果移除螢幕鎖定，人臉解鎖和指紋解鎖功能就會關閉。裝置遺失或遭竊時，你的資料將無法受到保護。\n\n需要驗證的功能和應用程式 (例如失竊防護、錢包或感應支付) 可能無法正常運作。"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"要移除設定檔保護功能嗎？"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"如果移除你的螢幕鎖定，裝置保護功能將無法運作。"</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"如果你刪除螢幕鎖定，裝置保護功能將無法運作。<xliff:g id="EMPTY_LINE">
@@ -883,7 +886,7 @@
     <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{至少要有 # 個半形字元}other{至少要有 # 個半形字元}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{如果只使用數字，密碼至少要有 1 個數字}other{如果只使用數字，密碼至少要有 # 個數字}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{PIN 碼至少要有 # 位數}other{PIN 碼至少要有 # 位數}}"</string>
-    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{PIN 碼至少要有 # 位數，但建議使用 {minAutoConfirmLen} 位數 PIN 碼更安全}other{PIN 碼至少要有 # 位數，但建議使用 {minAutoConfirmLen} 位數 PIN 碼更安全}}"</string>
+    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{PIN 碼至少要有 # 位數，但使用 {minAutoConfirmLen} 位數更安全}other{PIN 碼至少要有 # 位數，但使用 {minAutoConfirmLen} 位數更安全}}"</string>
     <string name="lockpassword_password_too_long" msgid="1940345313260498308">"{count,plural, =1{必須少於 # 個半形字元}other{必須少於 # 個半形字元}}"</string>
     <string name="lockpassword_pin_too_long" msgid="1678212054564388576">"{count,plural, =1{必須少於 # 位數}other{必須少於 # 位數}}"</string>
     <string name="lockpassword_pin_recently_used" msgid="6650277060998923465">"裝置管理員不允許使用最近用過的 PIN"</string>
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM 卡防護"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM 卡鎖定"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM 卡防護"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"為保護 SIM 卡安全，你可以設定在 SIM 卡從這部裝置取出後，必須輸入 PIN 碼才能解鎖"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"無法從這部裝置移除 eSIM"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"如果使用 PIN 碼保護 SIM 卡，在重新啟動裝置、恢復原廠設定，或是移除 SIM 卡時，卡片就會鎖定。根據預設，裝置會在解鎖時自動解鎖 SIM 卡。\n\n你也可以選擇手動解鎖 SIM 卡，也就是輸入 PIN 碼。eSIM 亦支援手動保護功能。\n\n即使 SIM 卡已鎖定，仍可撥打緊急電話。"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"鎖定 SIM 卡"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"無法取得 PIN 碼"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"「<xliff:g id="CARRIER_NAME">%1$s</xliff:g>」的 SIM 卡 PIN 碼"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN 碼：<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\n請勿提供給任何人。"</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"不必輸入 PIN 碼即可使用 SIM 卡"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"解鎖裝置即可解鎖 SIM 卡"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"輸入 PIN 碼即可解鎖 SIM 卡"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"必須設定螢幕鎖定才能啟用自動 SIM 卡防護功能，目前只能使用手動防護"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"輸入 PIN 碼即可啟用 SIM 卡防護功能"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"輸入目前的 SIM 卡 PIN 碼即可繼續操作"</string>
@@ -2000,7 +1999,7 @@
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"驗證密碼"</string>
     <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"驗證你的身分"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"你必須輸入另一部裝置的解鎖圖案，才能安全轉移 Google 帳戶、設定等內容。請放心，系統會將解鎖圖案加密。"</string>
-    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"你必須輸入另一部裝置的 PIN 碼，才能安全轉移 Google 帳戶、設定等內容。請放心，系統會將 PIN 碼加密。"</string>
+    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"輸入另一部裝置的 PIN 碼，才能安全轉移 Google 帳戶、設定等內容。請放心，PIN 碼會加密。"</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"你必須輸入另一部裝置的密碼，才能安全轉移 Google 帳戶、設定等內容。請放心，系統會將密碼加密。"</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"使用相同解鎖圖案解鎖這部裝置"</string>
     <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"使用相同 PIN 碼解鎖這部裝置"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"提供意見"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"你對放大功能的滿意度為何？"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"參加問卷調查"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"提供意見"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"你對色彩校正功能的滿意度為何？"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"參加問卷調查"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"由管理員控管"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"下載的應用程式"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"實驗性"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"藍牙 HCI 窺探記錄篩選 MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"設定篩選模式 (請停用或啟用藍牙，讓變更生效)。"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"如要變更這個選項，請將藍牙 HCI 窺探記錄模式設為啟用篩選"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"這是一種螢幕閱讀器，主要適用於失明和低視能人士"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"輕觸畫面上的項目即可聽取項目內容"</string>
@@ -3283,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"網路類型、加密、通知控制選項"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"這些設定可以保護你的通話、訊息和資料，避免有心人士利用過時或未加密網路，竊取或監控你的資料。"</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"行動網路安全性"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"通知"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"通知與安全性"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"網路通知"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"發生下列情況時接收通知：裝置連上未加密網路，或是網路記錄你的裝置專屬 ID/SIM 卡 ID"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"網路世代"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"各代網路"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"避免使用 2G 網路 (安全性較低)，可能會導致在某些地點無法連線。你隨時都能透過 2G 撥打緊急電話，但在國外漫遊時可能無法接通。"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G 網路安全防護"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM 卡 %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM 卡安全防護時間軸"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"查看 SIM 卡安全性事件的詳細清單"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> 安全性資訊"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"這是透過這張 SIM 卡連線時，目前所用加密法的總覽。如果從未建立使用特定網路世代的連線，可能不會顯示加密法。"</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G 加密"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G 加密"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G 加密"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G 加密"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"通話和簡訊 (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"資料 (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"發起通話 (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"通話資料 (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"發起緊急電話 (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"緊急電話資料 (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"資料驗證 (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"資料移轉 (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"加密：<xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\n驗證：<xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"不適用"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM 卡安全防護時間軸"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"以下是行動數據機偵測到的所有安全性事件。如果安裝並啟用了多張 SIM 卡，可以依 SIM 卡篩選事件。"</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"所有 SIM 卡"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"已記錄不明 ID"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"已記錄 IMSI"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"已記錄 IMEI"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"已記錄 SUCI"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"已連上加密網路"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"連接上未加密網路"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"降級攻擊"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"降級至 2G 攻擊"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"降級至 3G 攻擊"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"降級至 4G 攻擊"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"監禁攻擊"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS 攻擊"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"假冒的基地台"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"干擾攻擊"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"位置追蹤攻擊"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"未經驗證的簡訊"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"未經驗證的緊急訊息"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"已無法偵測到。"</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"已偵測到。"</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"已偵測到並封鎖。"</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"已偵測到並加以緩解。"</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"找不到任何結果"</string>
+    <string name="today" msgid="4745902324209127449">"今天"</string>
+    <string name="yesterday" msgid="1333394122332676491">"昨天"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"加密"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"各代網路"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"你可以將每一張已經安裝的 SIM 卡設為只連線至支援 3G、4G 和 5G 的網路，以免 SIM 卡連上不安全的舊式 2G 網路。如果只有 2G 網路可用，這項設定可能會限制連線，但發生緊急情況時，你仍可使用 2G 網路。"</string>
@@ -3593,12 +3641,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"插入座架後切換成管理員使用者"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"使用者已遭刪除"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"你要刪除自己嗎？"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"要刪除使用者嗎？"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"移除這個設定檔？"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"要移除工作資料夾嗎？"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"所有應用程式和資料都會永久刪除"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"如果繼續執行，資料夾中的所有應用程式和資料會全數刪除。"</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"如果繼續操作，系統將刪除這個資料夾中的所有應用程式和資料，包括工作用 eSIM。"</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"所有應用程式和資料都會遭到刪除。"</string>
@@ -3755,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi、熱點"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"已連結的裝置"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"藍牙、配對"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"投放、列印、分享、跨裝置服務"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"藍牙，行車模式，NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"藍牙，行車模式"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"藍牙、NFC"</string>
@@ -3763,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"藍牙、Android Auto、行車模式"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"藍牙、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"藍牙、Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"裝置與配件"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"觸控板、鍵盤、螢幕、音效、列印"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"亮度、顏色、深色主題、螢幕鎖定、文字"</string>
@@ -3978,7 +4029,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"自訂"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"立即開啟"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"關閉"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"允許「<xliff:g id="MODE">%1$s</xliff:g>」模式"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"允許「<xliff:g id="MODE">%1$s</xliff:g>」"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"找不到模式"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"降低干擾"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"封鎖干擾"</string>
@@ -4699,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"允許這個代理在應用程式中存取資訊或執行操作"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"代理存取權"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"代理可以在這個應用程式中存取資訊或執行操作"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"刪除"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"允許資料記錄"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"記錄及查看從 Private Compute Core 傳出的資料。\n\n"<annotation id="url">"進一步瞭解 Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"有限"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"可記錄最多 3 天或 100 MB 的特定資料"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"詳細"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"可記錄最多 12 小時或 100 MB 的完整原始資料"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"下載記錄"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"下載記錄"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"下載記錄"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"摘要記錄"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"查看摘要"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"「主動協助」記錄"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"下載"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"正在下載記錄…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"已下載記錄"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"無法下載記錄"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"無法複製記錄"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"無法載入記錄"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"無法載入記錄中繼資料"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"無法更新記錄狀態"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"無法清除記錄"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"沒有記錄"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"要切換為詳細記錄嗎？"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"詳細記錄功能會擷取完整原始資料，其中可能包含敏感資訊"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"切換"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"要關閉資料記錄功能嗎？"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"如果關閉記錄功能，系統會刪除現有的記錄。"</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"關閉"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"查詢摘要"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"不明"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"執行者"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"項目類型"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"功能"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"時間戳記"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"觸發條件"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"輸出套件"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"輸出的查詢"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"回應"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC 閘道網路"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"主動協助"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"未設定"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"記錄檔的總大小上限為 100 MB，超過後新記錄會取代舊記錄\n\n上次記錄時間：<xliff:g id="DATE_TIME">%1$s</xliff:g>\n檔案大小：<xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"尚無記錄項目"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"輕觸即可喚醒"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"在螢幕上任一處輕觸兩下即可喚醒裝置"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"開啟連結"</string>
@@ -4933,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"助理, LLM"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"允許管理助理音訊"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"允許這個應用程式管理這部裝置的助理音訊。"</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"管理聯絡人"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"聯絡人,使用者,通訊錄"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"允許存取及管理所有聯絡人"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"允許這個應用程式讀取、修改及刪除這部裝置上的所有聯絡人資料，包括已連結的儲存空間磁碟區。這個應用程式也可能存取其他應用程式提供的聯絡人資訊。如果授予權限，這個應用程式隨時可以存取聯絡人。"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"授予管理所有檔案的權限"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"授權給這個應用程式，允許讀取、修改及刪除這部裝置或任何已連結儲存空間的所有檔案。應用程式獲得授權後，可能會在你不知情的情況下存取檔案。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以存取所有檔案"</string>
@@ -5006,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"允許修改系統設定"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"這項權限允許應用程式修改系統設定。"</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"允許這個來源的應用程式"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"允許這個應用程式安裝其他應用程式"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"一律允許"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"每次都詢問"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"通話期間無法變更這些設定。"</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"允許這個來源安裝應用程式可能會讓裝置和資料面臨風險。"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"扭兩下即可開啟相機"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"扭動手腕兩次即可開啟「相機」應用程式"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"顯示大小"</string>
@@ -5051,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"為確保裝置安全，建議不要將進階保護功能自動連線至這類不安全的網路。"</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"返回"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"仍要開啟"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"進一步瞭解進階保護計畫"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"關閉"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"開啟"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"顯示"</string>
@@ -5219,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"「付費簡訊」需要額外計費，相關費用會併入你的電信費帳單。如果你為某個應用程式啟用權限，即可利用該應用程式傳送付費簡訊。"</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"付費簡訊"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"關閉"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"配對即可連線"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name}和{count,plural, =1{另外 1 部裝置}other{另外# 部裝置}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"已連線到「<xliff:g id="ID_1">%1$s</xliff:g>」"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"已連上「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」連線中斷"</string>
@@ -5971,7 +5978,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"解鎖裝置後才能使用「快速設定」"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"為防止他人擅自變更，你必須解鎖裝置，才能使用 Wi-Fi、藍牙、行動數據和飛航模式。"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"為防止他人擅自變更，你必須解鎖裝置，才能使用 Wi-Fi、藍牙、行動數據和飛航模式"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"在通話期間傳送訊息給他人"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6117,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"要清除「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」嗎？"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"清除"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"連線管理應用程式："</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"虛擬裝置"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"超寬頻 (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"協助判斷附近 UWB 裝置的相對位置"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"請關閉飛航模式，以便使用 UWB"</string>
@@ -6169,8 +6177,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"其他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"智慧手錶"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"選取裝置類型"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"連到多部裝置時，選取裝置類型有助於正確傳送音訊"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"網路下載頻率限制"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"設定網路頻寬輸入頻率限制，這項設定會套用到提供網際網路連線的所有網路。"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"設定網路下載頻率限制"</string>
@@ -6464,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"已封鎖 (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"設有使用限制 (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"所有應用程式"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# 分鐘}other{# 分鐘}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# 小時}other{# 小時}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6474,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"沒有時間限制"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"設定時間限制 (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# 小時，向上或向下滑動即可調整小時值}other{# 小時，向上或向下滑動即可調整小時值}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# 分鐘，向上或向下滑動即可調整分鐘值}other{# 分鐘，向上或向下滑動即可調整分鐘數值}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"應用程式詳細資料"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"這些應用程式設定變更僅適用於這部裝置"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"系統應用程式一律可用，無法設定時間限制或封鎖"</string>
@@ -6646,8 +6659,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"為確保安全，只有你可以透過指紋解鎖、人臉解鎖或圖案存取鎖定的應用程式"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"為確保安全，只有你可以透過指紋解鎖、人臉解鎖或密碼存取鎖定的應用程式"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"為確保安全，只有你可以透過生物辨識或螢幕鎖定憑證存取鎖定的應用程式"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;關於應用程式鎖定&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;通知內容不會顯示&lt;/li&gt;\n&lt;li&gt;系統會移除小工具和捷徑&lt;/li&gt;\n&lt;li&gt;即使應用程式已鎖定，獲准存取的 AI 代理程式與服務仍可存取其資料&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"進一步瞭解應用程式鎖定"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"如果與人共用裝置，你也可以另外鎖定，隱藏敏感應用程式"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"如何隱藏敏感應用程式"</string>
@@ -6708,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"藍牙已關閉"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"無法選取圖片"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」應用程式將不再管理「<xliff:g id="DEVICE_NAME">%2$s</xliff:g>」"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"配對裝置"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"管理與這部裝置相關聯的裝置。"</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"跨裝置螢幕自動化"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"允許使用脈絡感知 AI 自動化功能"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"主動協助"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"同步脈絡資料，享受個人化服務"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"你的裝置"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"跨裝置螢幕自動化"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"手機解鎖時允許存取"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 分鐘"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 分鐘"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 分鐘"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 分鐘"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d 分鐘前"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"為確保安全，這部裝置只接受跨裝置螢幕自動化要求。這樣一來，裝置在閒置時也能受到保護。"</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"適用於車輛、電視和其他不支援生物辨識驗證的裝置"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"跨裝置螢幕自動化功能可協助你在裝置上完成工作，即使裝置已鎖定也沒問題。\n如果裝置沒有生物特徵驗證功能 (例如某些電視和車輛)，你可以設定為手機解鎖時才允許存取。為確保安全，你隨時可以"<annotation id="link">"變更時間限制"</annotation>"。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"廣播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"音訊串流"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"輕觸即可透過 LE Audio 耳機聆聽 Auracast"</string>
@@ -6758,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音訊串流已結束"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"主動協助"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"主動協助功能會使用畫面內容、通知和所選應用程式的資訊，適時提供建議。"</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"進一步瞭解使用「主動協助」的功能"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"使用主動協助功能"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"裝置必須支援主動協助功能"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"這部裝置不支援主動協助功能"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"連結的應用程式"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"選擇「主動協助」可用哪些應用程式提供建議"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"「主動協助」可使用的應用程式"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"商店詳細資料"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"這個應用程式商店已向 Android 註冊"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"商店資訊"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"商店條款、政策和支援服務"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"這個應用程式商店已向 Android 註冊，可在裝置上安裝及管理應用程式。應用程式評論、下載和更新均由開發人員負責管理。"</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"瞭解詳情"</string>
 </resources>

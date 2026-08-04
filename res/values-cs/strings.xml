@@ -171,6 +171,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Restartovat"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Zrušit"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Režim Bluetooth LE Audio"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Zobrazit přepínač LE Audio v Podrobnostech o zařízení"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Obcházet seznam povolených pro Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Ve výchozím nastavení použít LE Audio i v případě, že u periferního zařízení LE Audio nebylo ověřeno splnění kritérií na seznamu povolených."</string>
@@ -671,8 +673,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Ochrana soukromí"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Pracovní profil"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Soukromý prostor"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Vytvořte samostatný prostor ke skrytí aplikací i při sdílení zařízení"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Soukromé aplikace můžete uchovávat v odděleném prostoru, který lze skrýt nebo zamknout."</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Vytvoření soukromého prostoru musí povolit administrátor a nesmí být vyčerpán limit pro vytváření profilů"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Vytvoření soukromého prostoru je zakázáno administrátorem"</string>
@@ -842,7 +843,16 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Gesto"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Heslo"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Odebrat všechny typy odemknutí zařízení?"</string>
+    <!-- no translation found for unlock_disable_frp_warning_title (3046246176796242924) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_screen_lock (7298291567480397045) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_face (7647540083442037801) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_fingerprint (5488612664896646879) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (2323894579488547221) -->
+    <skip />
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Odstranit ochranu profilu?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Bez zámku obrazovky nebudou funkce ochrany zařízení fungovat."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Bez zámku obrazovky nebudou fungovat funkce ochrany zařízení.<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1564,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"Ochrana SIM karty"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Zámek SIM karty"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Ochrana SIM karty"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"SIM kartu můžete ochránit tím, že k jejímu odemknutí po vyjmutí z tohoto zařízení budete vyžadovat PIN"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM z tohoto zařízení nelze odebrat"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Když SIM kartu zabezpečíte kódem PIN, zamkne se, když zařízení restartujete, resetujete do továrního nastavení nebo z něj kartu vyjmete. Ve výchozím nastavení zařízení SIM kartu automaticky odemkne, když odemknete zařízení.\n\nSIM kartu můžete odemknout také ručně zadáním kódu PIN. Pro eSIM karty je k dispozici také manuální ochrana.\n\nTísňová volání jsou k dispozici, i když je SIM karta zamknutá."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Zamykat SIM kartu"</string>
@@ -1592,12 +1601,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN se nepodařilo získat"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN SIM karty <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nTento PIN s nikým nesdílejte."</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"K použití SIM karty není vyžadován PIN"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Odemkněte zařízení, aby bylo možné odemknout SIM kartu"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"K odemknutí SIM karty zadejte PIN"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automatická ochrana SIM karty vyžaduje zámek obrazovky, teď je k dispozici pouze manuální"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Pokud chcete zapnout zámek SIM karty, zadejte PIN"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Abyste mohli pokračovat, zadejte stávající PIN SIM karty"</string>
@@ -2509,12 +2515,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Podělte se o svůj názor"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Jak vám vyhovuje zvětšení?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Vyplnit průzkum"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Podělte se o svůj názor"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Jak vám vyhovuje korekce barev?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Vyplnit průzkum"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Spravováno administrátorem"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Stažené aplikace"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimentální"</string>
@@ -2530,6 +2533,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtrování protokolu MAP Bluetooth HCI"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Nastavte režim filtrování. (Změny se projeví po deaktivaci a opětovné aktivaci Bluetooth)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Pokud tuto možnost chcete změnit, nastavte režim protokolu Bluetooth HCI na Povolit filtrované"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Čtečka obrazovky určená primárně pro nevidomé a slabozraké"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Klepněte na položky na obrazovce, které si chcete nechat nahlas přečíst"</string>
@@ -3283,12 +3290,110 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Typ sítě, šifrování, ovládání oznámení"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Tato nastavení vám pomáhají chránit hovory, zprávy a data ze zastaralých nebo nezašifrovaných sítí, které by mohly umožnit odcizení nebo sledování vašich dat."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Zabezpečení mobilních sítí"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Oznámení"</string>
+    <!-- no translation found for cellular_security_notifications (5788068169040491186) -->
+    <skip />
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Oznámení o sítích"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Zasílat oznámení, když se zařízení připojí k nezašifrované síti nebo když síť zaznamená jedinečný identifikátor zařízení nebo SIM karty."</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Generace sítě"</string>
+    <!-- no translation found for cellular_security_2G_network_generation_header (4567150840947599522) -->
+    <skip />
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Ochrana před riziky sítí 2G se vyhýbá 2G sítím, které jsou méně bezpečné. V důsledku toho nemusí být připojení na některých místech dostupné. Pro tísňová volání jsou sítě 2G vždy povoleny, ale pokud používáte mezinárodní roaming, hovory se nemusí spojit."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Ochrana před riziky sítí 2G"</string>
+    <!-- no translation found for cellular_security_information_item_summary (8413962576606891572) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_title (8594965787760153833) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_summary (4509390039150928988) -->
+    <skip />
+    <!-- no translation found for security_timeline_event_time_sim_name (6475530387969028537) -->
+    <skip />
+    <!-- no translation found for cellular_security_information_title (2597573792789527526) -->
+    <skip />
+    <!-- no translation found for cellular_security_information_summary (7479436427999943285) -->
+    <skip />
+    <!-- no translation found for cellular_2g_encryption_title (2033965801156695973) -->
+    <skip />
+    <!-- no translation found for cellular_3g_encryption_title (2756530714732644261) -->
+    <skip />
+    <!-- no translation found for cellular_4g_encryption_title (8013893044420881557) -->
+    <skip />
+    <!-- no translation found for cellular_5g_encryption_title (8594212560093019339) -->
+    <skip />
+    <!-- no translation found for call_sms_encryption_title (7256542653650698571) -->
+    <skip />
+    <!-- no translation found for data_encryption_title (4266397614929675619) -->
+    <skip />
+    <!-- no translation found for call_initiation_encryption_title (7526724816571961508) -->
+    <skip />
+    <!-- no translation found for call_data_encryption_title (3706805816419381138) -->
+    <skip />
+    <!-- no translation found for emergency_call_initiation_encryption_title (1780569654336811782) -->
+    <skip />
+    <!-- no translation found for emergency_call_data_encryption_title (2035288226756445953) -->
+    <skip />
+    <!-- no translation found for data_authentication_encryption_title (207829004187122085) -->
+    <skip />
+    <!-- no translation found for data_transfer_encryption_title (2336551072624947713) -->
+    <skip />
+    <!-- no translation found for cellular_encryption_verification_summary (4916390237933984470) -->
+    <skip />
+    <!-- no translation found for encryption_algorithm_not_available (3925880660694926592) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_title (5329076488708840820) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (6667274870984773178) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (1362321308603984055) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (7553950117635925538) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (4158634197517812940) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (8903798935235320383) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (7505840276844055859) -->
+    <skip />
+    <!-- no translation found for cellular_security_encrypted_network (2116622097201651417) -->
+    <skip />
+    <!-- no translation found for cellular_security_unencrypted_network (4283240969663664762) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade (8981604947754622656) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (829102031110233672) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (8741583069110774571) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (6747570627089698136) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (8478800203499675673) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (6568431129662290601) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (9081603564931217475) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (7943366674738765966) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (6591775999121344004) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (5809789504619334822) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (2875379948001563034) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (6778672729273291459) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (5344225416995270079) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (416068750320364494) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_mitigated (1432891364950443293) -->
+    <skip />
+    <!-- no translation found for network_security_alert_format (3230879994172589137) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_no_results_found (3030275710309504505) -->
+    <skip />
+    <!-- no translation found for today (4745902324209127449) -->
+    <skip />
+    <!-- no translation found for yesterday (1333394122332676491) -->
+    <skip />
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Šifrování"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Generace sítí"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Každou nainstalovanou SIM kartu můžete nakonfigurovat, aby se připojovala pouze k sítím, které podporují 3G, 4G a 5G. Ke starším, nezabezpečeným sítím 2G, se SIM karta připojovat nebude. Toto nastavení může omezit možnost připojení v situacích, kdy bude k dispozici pouze síť 2G. V případě naléhavé události může být síť 2G použita."</string>
@@ -3593,12 +3698,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"V doku přepnout na administrátora"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Uživatel byl smazán"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Chcete se smazat?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"Smazat uživatele?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Odstranit tento profil?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Odstranit pracovní profil?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Všechny aplikace a data budou trvale smazány"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Pokud budete pokračovat, veškeré aplikace a data v tomto profilu budou vymazána."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Pokud budete pokračovat, veškeré aplikace a data v tomto profilu budou vymazány (včetně pracovních eSIM karet)."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Budou smazány všechny aplikace a data."</string>
@@ -3755,6 +3858,8 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Připojená zařízení"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, párování"</string>
+    <!-- no translation found for connected_devices_dashboard_desktop_summary (1469743321159687426) -->
+    <skip />
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, režim jízdy autem, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, režim jízdy autem"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3763,6 +3868,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, režim jízdy autem"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Zařízení a příslušenství"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, klávesnice, displej, zvuk, tisk"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Jas, barva, tmavý motiv, obrazovka uzamčení, text"</string>
@@ -4699,98 +4808,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Povolit tomuto agentovi přistupovat v aplikacích k informacím nebo v nich provádět akce"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Přístup agenta"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agenti, kteří mají v této aplikaci přístup k informacím nebo v ní můžou provádět akce"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Smazat"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Povolit protokolování dat"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Zaznamenávejte a kontrolujte data, která opouštějí Private Compute Core. \n\n "<annotation id="url">"Další informace o Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Omezeno"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Zaznamenává podmnožinu dat po dobu až 3 dnů nebo do 100 MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detailní"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Protokoly vyčerpávajících nezpracovaných dat až po dobu 12 hodin nebo do velikosti 100 MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Stáhnout protokoly"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Stáhnout protokoly"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Stáhnout protokoly"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Souhrnné protokoly"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Zobrazit souhrn"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Protokoly proaktivní pomoci"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Stáhnout"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Stahování protokolů…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Protokoly byly staženy"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Protokoly se nepodařilo stáhnout"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Protokoly se nepodařilo zkopírovat"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Protokoly se nepodařilo načíst"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Metadata protokolu se nepodařilo načíst"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Stav protokolování se nepodařilo aktualizovat"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Protokoly se nepodařilo vymazat"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Nejsou k dispozici žádné protokoly"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Přepnout na podrobné protokolování?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Podrobné protokolování zaznamenává vyčerpávající nezpracovaná data, která můžou zahrnovat citlivé údaje"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Přepnout"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Vypnout protokolování dat?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Pokud protokolování vypnete, aktuální protokoly se smažou."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Vypnout"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Shrnutí dotazu"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Neznámé"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Původce"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Typ záznamu"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Funkce"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Časové razítko"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Spuštěč"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Balíček Egress"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Dotaz odeslaný do databáze"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Odpověď"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"Síť brány PCC"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proaktivní pomoc"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Nenastaveno"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Protokoly mají maximální celkovou velikost souboru 100 MB. Novější protokoly nahradí starší\n\nPoslední záznam: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nVelikost souboru: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Nebyly zaznamenány žádné záznamy protokolu"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Probudit klepnutím"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Dvojitým klepnutím kamkoli na obrazovku zařízení probudíte"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Otevírání odkazů"</string>
@@ -4933,14 +4996,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asistent, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Povolit správu zvuku asistenta"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Povolit této aplikaci spravovat zvuk asistenta na tomto zařízení."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Správa kontaktů"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"kontakty, lidé, adresář"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Povolit přístup ke správě všech kontaktů"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Povolte aplikaci číst, upravovat a mazat všechny kontakty na tomto zařízení včetně připojených úložišť. Tato aplikace může mít přístup i k informacím o vašich připojených lidech, které byly poskytnuty z aplikací. Pokud bude uděleno, aplikace bude mít přístup ke kontaktům kdykoli."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Povolit přístup ke správě všech souborů"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Když tuto možnost povolíte, aplikace bude moct načítat, upravovat a mazat soubory v tomto zařízení a v připojených úložištích. Aplikace bude mít přístup k souborům i bez vašeho vědomí."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mají přístup ke všem souborům"</string>
@@ -5006,6 +5065,16 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Povolit úpravy nastavení systému"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Toto oprávnění umožňuje aplikaci měnit nastavení systému."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Povolit z tohoto zdroje"</string>
+    <!-- no translation found for install_other_apps_summary (6008229173681761523) -->
+    <skip />
+    <!-- no translation found for external_source_always_allow (8295755876016144844) -->
+    <skip />
+    <!-- no translation found for external_source_ask_every_time (3903100749829747758) -->
+    <skip />
+    <!-- no translation found for in_call_restricted_summary (714598201326562213) -->
+    <skip />
+    <!-- no translation found for install_apps_from_unknown_sources_warning (8425189713089905714) -->
+    <skip />
     <string name="camera_gesture_title" msgid="5559439253128696180">"Otevření Fotoaparátu otočením zápěstí"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Umožňuje otevřít aplikaci Fotoaparát dvojitým otočením zápěstí."</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Velikost prvků"</string>
@@ -5051,8 +5120,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Automatické připojování k takovým nezabezpečeným sítím pokročilá ochrana kvůli zabezpečení zařízení nedoporučuje"</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Zpět"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Přesto zapnout"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Další informace o pokročilé ochraně"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Vypnout"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Zapnout"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Zobrazit"</string>
@@ -5219,6 +5287,10 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Prémiové SMS mohou být zpoplatněny a jejich cena se přičte k fakturaci operátora. Pokud aplikaci udělíte příslušné oprávnění, budete pomocí této aplikace moci odesílat prémiové SMS."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Prémiové SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Vypnuto"</string>
+    <!-- no translation found for bluetooth_pair_to_connect (8996443442578117734) -->
+    <skip />
+    <!-- no translation found for top_level_bluetooth_device_summary_multiple (1431973726419335778) -->
+    <skip />
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Připojeno k zařízení <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Zařízení <xliff:g id="DEVICE_NAME">%1$s</xliff:g> je připojené"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Zařízení <xliff:g id="DEVICE_NAME">%1$s</xliff:g> je odpojené"</string>
@@ -6119,6 +6191,8 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Zapomenout úložiště <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Zapomenout"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Připojení spravuje"</string>
+    <!-- no translation found for virtual_device_list_title (5409452081935694327) -->
+    <skip />
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultra-WideBand (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Pomáhá zjistit relativní pozici okolních zařízení, která podporují UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Pokud chcete používat technologii UWB, vypněte režim Letadlo"</string>
@@ -6171,8 +6245,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Jiné"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Hodinky"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Výběr typu zařízení"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Výběr typu zařízení pomáhá směrovat zvuk, když je připojeno několik zařízení"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limit rychlosti stahování v síti"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Možnost nakonfigurovat limit rychlosti připojení k síti u příchozích přenosů, který bude platit pro všechny sítě poskytující připojení k internetu."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurace limitu rychlosti stahování v síti"</string>
@@ -6466,6 +6539,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Zablokované (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"S limitem (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Všechny aplikace"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}few{# min}many{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}few{# h}many{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6476,6 +6553,10 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Bez časového limitu"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Nastavit časový limit (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_time_picker_hours_content_description (1000278892601902559) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_content_description (2404060487138633030) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Podrobnosti o aplikaci"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Změny těchto nastavení aplikace se projeví jen na tomto zařízení"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Systémové aplikace jsou vždy dostupné a nelze jim nastavit časové limity ani je zablokovat"</string>
@@ -6648,8 +6729,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Z bezpečnostních důvodů máte k zamknuté aplikaci přístup jen vy pomocí odemknutí otiskem prstu, odemknutí obličejem nebo gesta"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Z bezpečnostních důvodů máte k zamknuté aplikaci přístup jen vy pomocí odemknutí otiskem prstu, odemknutí obličejem nebo hesla"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Z bezpečnostních důvodů máte k zamknuté aplikaci přístup jen vy pomocí biometrických údajů nebo zámku obrazovky"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;O zámku aplikací&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Obsah oznámení bude skrytý&lt;/li&gt;\n&lt;li&gt;Widgety a zkratky budou odstraněny&lt;/li&gt;\n&lt;li&gt;AI agenti a služby, kteří mají přístup k uzamčeným aplikacím, budou mít k jejich datům stále přístup&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Další informace o zámku aplikací"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Pokud zařízení sdílíte, můžete citlivé aplikace skrýt před zobrazením pomocí samostatného zámku"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Jak skrýt citlivé aplikace"</string>
@@ -6712,7 +6792,8 @@
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikace <xliff:g id="APP_NAME">%1$s</xliff:g> už nebude spravovat zařízení <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <!-- no translation found for associated_device_title (705288637627531284) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Spravujte zařízení, která jsou s vaším zařízením spárována."</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
+    <skip />
     <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
     <skip />
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Povolit automatizaci AI s ohledem na kontext"</string>
@@ -6760,7 +6841,27 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Zvukový stream skončil"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktivní pomoc"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proaktivní pomoc využívá obsah na obrazovce, oznámení a informace z aplikací podle vašeho výběru k zobrazování návrhů ve správnou chvíli."</string>
+    <!-- no translation found for personal_context_settings_learn_more (2220394985177163989) -->
+    <skip />
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Používat proaktivní pomoc"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Zařízení musí podporovat proaktivní pomoc"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktivní pomoc není na tomto zařízení k dispozici"</string>
+    <!-- no translation found for personal_context_app_inclusion_title (6989971709658915140) -->
+    <skip />
+    <!-- no translation found for personal_context_app_inclusion_summary (4752064406886906643) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (2608806861948503807) -->
+    <skip />
+    <!-- no translation found for ras_store_details_title (6596931503438352871) -->
+    <skip />
+    <!-- no translation found for ras_store_details_summary (8900736891546561159) -->
+    <skip />
+    <!-- no translation found for ras_store_info_title (739588340286900622) -->
+    <skip />
+    <!-- no translation found for ras_store_info_summary (8665548671297148059) -->
+    <skip />
+    <!-- no translation found for ras_store_description_text (2322267269546801065) -->
+    <skip />
+    <!-- no translation found for ras_store_learn_more_text (5385508514493941614) -->
+    <skip />
 </resources>

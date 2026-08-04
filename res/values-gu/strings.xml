@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"બ્લૂટૂથ"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"આવતીકાલે ઑટોમૅટિક રીતે ચાલુ કરો"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"જો તમે બ્લૂટૂથ બંધ કરો છો, તો તે બીજે દિવસે ફરી ચાલુ થાય છે"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"નજીકમાં ઉપલબ્ધ ડિવાઇસ"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"જમણા કાનને જોડો"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"ડાબા કાનને જોડો"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"તમારા બીજા કાનનું જોડો"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"મેસેજના ઍક્સેસની વિનંતી"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"તે અન્ય ડિવાઇસને \'<xliff:g id="DEVICE_NAME">^1</xliff:g>\' તરીકે દેખાય છે"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"અન્ય ડિવાઇસ સાથે કનેક્ટ કરવા માટે બ્લૂટૂથ ચાલુ કરો."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"સાચવેલા બધા ડિવાઇસ જોવા માટે બ્લૂટૂથ ચાલુ કરો"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"તમારા ડિવાઇસ"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"નવું ડિવાઇસ જોડો"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"બ્લૂટૂથ A2DP હાર્ડવેર ઑફલોડને બંધ કરો"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"ફરી શરૂ કરો"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"રદ કરો"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"બ્લૂટૂથ LE ઑડિયો મોડ"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"ડિવાઇસની વિગતોમાં LE ઑડિયો ટૉગલ બતાવો"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"બ્લૂટૂથ LE ઑડિયો માટેની વ્હાઇટલિસ્ટને બાયપાસ કરો"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"વ્હાઇટલિસ્ટના માપદંડનું પાલન કરવા માટે LE ઑડિયો પેરિફેરલની ચકાસણી કરવામાં આવી ન હોય, તો પણ ડિફૉલ્ટ તરીકે LE ઑડિયોનો ઉપયોગ કરો."</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"પ્રાઇવસી"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"ઑફિસની પ્રોફાઇલ"</string>
     <string name="private_space_title" msgid="1752064212078238723">"ખાનગી સ્પેસ"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"ડિવાઇસ શેર કરતી વખતે પણ ઍપ છુપાવવા માટે અલગ સ્પેસ બનાવો"</string>
     <string name="private_space_description" msgid="4059594203775816136">"ખાનગી ઍપ કોઈ એવી અલગ સ્પેસમાં રાખો જે તમે છુપાવી કે લૉક કરી શકો"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"ખાનગી સ્પેસ બનાવવા માટે ઍડમિનિસ્ટ્રેટરની મંજૂરી હોવી જરૂરી છે અને પ્રોફાઇલ બનાવવાની મર્યાદા પૂરી થયેલી ન હોવી જોઈએ"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"ઍડમિનિસ્ટ્રેટર દ્વારા ખાનગી સ્પેસ બનાવવાની સુવિધા બંધ કરવામાં આવી છે"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"પૅટર્ન"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"પિન"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"પાસવર્ડ"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"શું બધા પ્રકારના ડિવાઇસ અનલૉક કાઢી નાખીએ?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"સ્ક્રીન લૉક કાઢી નાખીએ?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"જો તમે તમારું સ્ક્રીન લૉક કાઢી નાખશો, તો જો તમારું ડિવાઇસ ખોવાઈ જાય કે ચોરાઈ જાય, તો તમારો ડેટા સુરક્ષિત રહેશે નહીં.\n\nચોરી સામે સંરક્ષણ, તમારું વૉલેટ અથવા સંપર્ક રહિત ચુકવણી જેવી પ્રમાણીકરણની આવશ્યકતા ધરાવતી સુવિધાઓ અને ઍપ કદાચ યોગ્ય રીતે કામ ન પણ કરે."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"જો તમે તમારું સ્ક્રીન લૉક કાઢી નાખશો, તો ફેસ અનલૉકની સુવિધા બંધ થઈ જશે. જો તમારું ડિવાઇસ ખોવાઈ જાય કે ચોરાઈ જાય, તો તમારો ડેટા સુરક્ષિત રહેશે નહીં.\n\nચોરી સામે સંરક્ષણ, તમારું વૉલેટ અથવા સંપર્ક રહિત ચુકવણી જેવી પ્રમાણીકરણની આવશ્યકતા ધરાવતી સુવિધાઓ અને ઍપ કદાચ યોગ્ય રીતે કામ ન પણ કરે."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"જો તમે તમારું સ્ક્રીન લૉક કાઢી નાખશો, તો ફિંગરપ્રિન્ટ અનલૉકની સુવિધા બંધ થઈ જશે. જો તમારું ડિવાઇસ ખોવાઈ જાય કે ચોરાઈ જાય, તો તમારો ડેટા સુરક્ષિત રહેશે નહીં.\n\nચોરી સામે સંરક્ષણ, તમારું વૉલેટ અથવા સંપર્ક રહિત ચુકવણી જેવી પ્રમાણીકરણની આવશ્યકતા ધરાવતી સુવિધાઓ અને ઍપ કદાચ યોગ્ય રીતે કામ ન પણ કરે."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"જો તમે તમારું સ્ક્રીન લૉક કાઢી નાખશો, તો ફેસ અને ફિંગરપ્રિન્ટ અનલૉકની સુવિધા બંધ થઈ જશે. જો તમારું ડિવાઇસ ખોવાઈ જાય કે ચોરાઈ જાય, તો તમારો ડેટા સુરક્ષિત રહેશે નહીં.\n\nચોરી સામે સંરક્ષણ, તમારું વૉલેટ અથવા સંપર્ક રહિત ચુકવણી જેવી પ્રમાણીકરણની આવશ્યકતા ધરાવતી સુવિધાઓ અને ઍપ કદાચ યોગ્ય રીતે કામ ન પણ કરે."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"પ્રોફાઇલ સુરક્ષા દૂર કરીએ?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"તમારા સ્ક્રીન લૉક વગર ઉપકરણ સુરક્ષા સુવિધાઓ કામ કરશે નહીં."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"ડિવાઇસની સુરક્ષાની સુવિધાઓ તમારા સ્ક્રીન લૉક વિના કામ કરશે નહીં.<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"સિમ કાર્ડનું સંરક્ષણ"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"સિમ કાર્ડ લૉક"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"સિમ કાર્ડનું સંરક્ષણ"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"જ્યારે તમારા સિમ કાર્ડને આ ડિવાઇસમાંથી કાઢી નાખવામાં આવે, ત્યારે તેને અનલૉક કરવા માટે પિન જરૂરી બનાવીને તમે તેને સુરક્ષિત કરી શકો છો"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"આ ડિવાઇસમાંથી ઇ-સિમ કાઢી નાખી શકાતું નથી"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"જ્યારે તમે તમારા સિમ કાર્ડને પિન વડે સુરક્ષિત કરો છો, ત્યારે ડિવાઇસ ફરી શરૂ કરવાથી, ફેક્ટરી રીસેટ કરવાથી અથવા સિમ કાર્ડ કાઢી નાખવાથી તે લૉક થઈ જશે. ડિફૉલ્ટ તરીકે, જ્યારે તમે તમારું ડિવાઇસ અનલૉક કરો, ત્યારે તમારું ડિવાઇસ ઑટોમૅટિક રીતે તમારું સિમ કાર્ડ અનલૉક કરશે.\n\nતમે પિન દાખલ કરીને તમારા સિમ કાર્ડને મેન્યુઅલી અનલૉક કરવાનું પણ પસંદ કરી શકો છો. ઇ-સિમ માટે મેન્યુઅલ સંરક્ષણ પણ ઉપલબ્ધ છે.\n\nજો તમારું સિમ કાર્ડ લૉક કરેલું હોય, તો પણ ઇમર્જન્સી કૉલિંગ ઉપલબ્ધ છે."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"સિમ કાર્ડને લૉક કરો"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"પિન મેળવવામાં નિષ્ફળ રહ્યાં"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> સિમ કાર્ડનો પિન"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"પિન: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nઆ પિન કોઈની સાથે શેર કરશો નહીં."</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"સિમ કાર્ડનો ઉપયોગ કરવા માટે પિન જરૂરી નથી"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"સિમ કાર્ડ અનલૉક કરવા માટે ડિવાઇસ અનલૉક કરો"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"સિમ કાર્ડ અનલૉક કરવા માટે પિન દાખલ કરો"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"સિમ કાર્ડના ઑટોમૅટિક સંરક્ષણ માટે લૉકસ્ક્રીન જરૂરી છે, હાલમાં માત્ર મેન્યુઅલ સંરક્ષણ ઉપલબ્ધ છે"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"સિમ કાર્ડનું સંરક્ષણ ચાલુ કરવા પિન દાખલ કરો"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ચાલુ રાખવા માટે તમારા વર્તમાન સિમ કાર્ડનો પિન દાખલ કરો"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"તમારો પ્રતિસાદ શેર કરો"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"મોટું કરવાની સુવિધાથી તમે કેટલા સંતુષ્ટ છો?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"સર્વેક્ષણમાં ભાગ લો"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"તમારો પ્રતિસાદ શેર કરો"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"તમે રંગ સુધારણાથી કેટલા સંતુષ્ટ છો?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"સર્વેક્ષણમાં ભાગ લો"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"ઍડમિન દ્વારા નિયંત્રિત"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ડાઉનલોડ કરેલી ઍપ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"પ્રાયોગિક"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"બ્લૂટૂથ HCI સ્નૂપ લૉગને ફિલ્ટર કરનાર MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"ફિલ્ટર મોડ સેટ કરો. (ફેરફારો લાગુ કરવા માટે બ્લૂટૂથ બંધ કરો અને ચાલુ કરો)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"આ વિકલ્પ બદલવા માટે, બ્લૂટૂથ HCI સ્નૂપ લૉગ મોડને ચાલુ કરેલો અને ફિલ્ટર કરેલો પર સેટ કરો"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"ટૉકબૅક"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"સ્ક્રીન રીડર મુખ્યત્વે અંધત્વ અને ઓછી દૃષ્ટિવાળા લોકો માટે છે"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"તમારી સ્ક્રીન પરની આઇટમ મોટેથી વાંચીને સાંભળવા માટે તેના પર ટૅપ કરો"</string>
@@ -3283,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"નેટવર્કનો પ્રકાર, એન્ક્રિપ્શન, નોટિફિકેશનના નિયંત્રણો"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"આ સેટિંગ તમારા કૉલ, મેસેજ અને ડેટાને જૂના કે એન્ક્રિપ્ટ ન કરેલા એવા નેટવર્કથી સુરક્ષિત રાખવામાં મદદ કરે છે, જે ડેટાની ચોરી અથવા નિરીક્ષણ માટે તમારો ડેટા જાહેર કરી શકે છે."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"મોબાઇલ નેટવર્ક સુરક્ષા"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"નોટિફિકેશન"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"નોટિફિકેશન અને સુરક્ષા"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"નેટવર્ક સંબંધિત નોટિફિકેશન"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"જ્યારે તમારું ડિવાઇસ એન્ક્રિપ્ટ નહીં થયેલા નેટવર્ક સાથે કનેક્ટ થાય અથવા જ્યારે કોઈ નેટવર્ક તમારા વિશિષ્ટ ડિવાઇસ અથવા સિમ કાર્ડ IDને રેકોર્ડ કરે ત્યારે નોટિફિકેશન મેળવો"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"નેટવર્ક જનરેશન"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"નેટવર્ક જનરેશન"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G નેટવર્ક સુરક્ષા ઓછા સુરક્ષિત હોય તેવા 2G નેટવર્કને ટાળે છે. આનાથી કેટલીક જગ્યાએ કનેક્ટિવિટી મર્યાદિત થઈ શકે છે. ઇમર્જન્સી કૉલ માટે 2Gની હંમેશાં માટે મંજૂરી આપી છે, પરંતુ જો તમે આંતરરાષ્ટ્રીય રોમિંગમાં હો, તો કૉલ કનેક્ટ ન પણ થઈ શકે."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G નેટવર્ક સુરક્ષા"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"સિમ કાર્ડ %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"સિમ કાર્ડની સુરક્ષા સંબંધિત ટાઇમલાઇન"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"તમારા સિમ કાર્ડ માટે સુરક્ષા ઇવેન્ટની વિગતવાર સૂચિ જુઓ"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>ની સુરક્ષા સંબંધિત માહિતી"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"આ સિમ કાર્ડ પરના વર્તમાન કનેક્શન માટે એન્ક્રિપ્શન સાઇફરનો ઓવરવ્યૂ છે. જો અમુક ચોક્કસ નેટવર્ક જનરેશનનો ઉપયોગ કરીને કનેક્શન ક્યારેય સ્થાપિત કરવામાં આવ્યું ન હોય, તો સાઇફર ખૂટતા હોઈ શકે છે."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G એન્ક્રિપ્શન"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G એન્ક્રિપ્શન"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G એન્ક્રિપ્શન"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G એન્ક્રિપ્શન"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"કૉલ અને SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"ડેટા (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"કૉલ શરૂ કરવો (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"કૉલનો ડેટા (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"ઇમર્જન્સી કૉલ શરૂ કરવો (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"ઇમર્જન્સી કૉલનો ડેટા (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"ડેટાનું પ્રમાણીકરણ (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"ડેટા ટ્રાન્સફર (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"સાઇફર: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nચકાસણી: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"સિમ કાર્ડની સુરક્ષા સંબંધિત ટાઇમલાઇન"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"તમારા સેલ્યુલર મૉડેમ દ્વારા ભાળ મેળવવામાં આવેલી બધી સુરક્ષા ઇવેન્ટ નીચે છે. જો તમારી પાસે એકથી વધુ સિમ કાર્ડ ઇન્સ્ટૉલ કરેલા અને સક્રિય હોય, તો તમે સિમ કાર્ડ મુજબ ઇવેન્ટને ફિલ્ટર કરી શકો છો."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"બધા સિમ કાર્ડ"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"અજાણ્યા ઓળખકર્તા રેકોર્ડ કરવામાં આવ્યા"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI રેકોર્ડ કરવામાં આવી"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI રેકોર્ડ કરવામાં આવી"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI રેકોર્ડ કરવામાં આવ્યા"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"એન્ક્રિપ્ટેડ નેટવર્ક સાથે કનેક્ટેડ છે"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"એન્ક્રિપ્ટ કર્યા ન હોય તેવા નેટવર્ક સાથે કનેકટેડ છે"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"અટૅક ડાઉનગ્રેડ કરો"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G અટૅક પર ડાઉનગ્રેડ કરો"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G અટૅક પર ડાઉનગ્રેડ કરો"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G અટૅક પર ડાઉનગ્રેડ કરો"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"બંધક બનાવતો અટૅક"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS અટૅક"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"નકલી બેઝ સ્ટેશન"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"જામિંગ અટૅક"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"લોકેશન ટ્રૅકિંગ અટૅક"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"બિન-પ્રમાણિત SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"બિન-પ્રમાણિત ઇમર્જન્સી મેસેજ"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"હવે ભાળ મળતી નથી."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"ભાળ મળી છે."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"ભાળ મળી છે અને તેને બ્લૉક કર્યું છે."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"ભાળ મળી છે અને તેનું જોખમ ઘટાડ્યું છે."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"કોઈ પરિણામ મળ્યું નથી"</string>
+    <string name="today" msgid="4745902324209127449">"આજે"</string>
+    <string name="yesterday" msgid="1333394122332676491">"ગઈકાલે"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"એન્ક્રિપ્શન"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"નેટવર્ક જનરેશન"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"ઇન્સ્ટૉલ કરેલું દરેક સિમ કાર્ડ માત્ર 3G, 4G અને 5Gને સપોર્ટ કરતા નેટવર્ક સાથે જ કનેક્ટ થાય એ રીતે તમે તેને કન્ફિગ્યુર કરી શકો છો. સિમ કાર્ડ જૂના, અસલામત 2G નેટવર્ક સાથે કનેક્ટ થશે નહીં. જ્યારે માત્ર 2G નેટવર્ક જ ઉપલબ્ધ હોય, ત્યારે આ સેટિંગના કારણે તમારી કનેક્ટિવિટી મર્યાદિત થઈ જાય એમ બને. ઇમર્જન્સીના કિસ્સામાં 2Gનો ઉપયોગ થઈ શકે છે."</string>
@@ -3593,12 +3641,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"ડૉક કર્યુ હોય ત્યારે ઍડમિન વપરાશકર્તા પર સ્વિચ કરો"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"વપરાશકર્તાને ડિલીટ કરવામાં આવ્યા"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"તમને પોતાને કાઢી નાખીએ?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"વપરાશકર્તાને ડિલીટ કરીએ?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"આ પ્રોફાઇલ દૂર કરીએ?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"ઑફિસની પ્રોફાઇલ કાઢી નાખીએ?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"તમામ ઍપ અને ડેટા કાયમ માટે ડિલીટ કરવામાં આવશે"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"જો તમે આગળ વધો છો, તો આ પ્રોફાઇલમાંની તમામ ઍપ અને ડેટા ડિલીટ કરવામાં આવશે."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"જો તમે આગળ વધશો, તો ઑફિસના ઇ-સિમ સહિત આ પ્રોફાઇલમાંની બધી ઍપ અને ડેટા ડિલીટ થઈ જશે."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"તમામ ઍપ અને ડેટા ડિલીટ કરવામાં આવશે."</string>
@@ -3755,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"વાઇ-ફાઇ, હૉટસ્પૉટ"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"કનેક્ટ કરેલા ડિવાઇસ"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"બ્લૂટૂથ, જોડાણ બનાવવું"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"કાસ્ટ કરવાની, પ્રિન્ટ કરવાની, શેર કરવાની, ક્રૉસ-ડિવાઇસ સેવાઓ"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"બ્લૂટૂથ, ડ્રાઇવિંગ મોડ, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"બ્લૂટૂથ, ડ્રાઇવિંગ મોડ"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"બ્લૂટૂથ, NFC"</string>
@@ -3763,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"બ્લૂટૂથ, Android Auto, ડ્રાઇવિંગ મોડ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"બ્લૂટૂથ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"બ્લૂટૂથ, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"ડિવાઇસ અને ઍક્સેસરી"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"ટચપૅડ, કીબોર્ડ, ડિસ્પ્લે, સાઉન્ડ, પ્રિન્ટ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"બ્રાઇટનેસ, રંગ, ડાર્ક થીમ, લૉક સ્ક્રીન, ટેક્સ્ટ"</string>
@@ -4699,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"આ એજન્ટને માહિતીનો ઍક્સેસ કરવાની અથવા ઍપમાં પગલાં લેવાની મંજૂરી આપો"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"એજન્ટ ઍક્સેસ"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"માહિતી ઍક્સેસ કરી શકે અથવા આ ઍપમાં પગલાં લઈ શકે તેવા એજન્ટ"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"ડિલીટ કરો"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"ડેટા લૉગિંગને મંજૂરી આપો"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Private Compute Coreમાંથી બહાર જઈ રહેલા ડેટાને લૉગ કરો અને તેનો રિવ્યૂ કરો. \n\n "<annotation id="url">"Private Compute Core વિશે વધુ જાણો"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"મર્યાદિત"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"3 દિવસ કે 100MB સુધીના ડેટાના લૉગ સબસેટ"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"વિગતવાર"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"12 કલાક અથવા 100MB સુધીનો સંપૂર્ણ પ્રક્રિયા કર્યા વિનાનો ડેટા લૉગ કરે છે"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"લૉગ ડાઉનલોડ કરો"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"લૉગ ડાઉનલોડ કરો"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"લૉગ ડાઉનલોડ કરો"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"સારાંશ લૉગ"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"સારાંશ જુઓ"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"પ્રોઍક્ટિવ આસિસ્ટન્સ લૉગ"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"ડાઉનલોડ કરો"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"લૉગ ડાઉનલોડ થઈ રહ્યાં છે…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"લૉગ ડાઉનલોડ કર્યા"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"લૉગ ડાઉનલોડ કરવામાં નિષ્ફળ રહ્યાં"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"લૉગ કૉપિ કરવામાં નિષ્ફળ રહ્યાં"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"લૉગ લોડ કરવામાં નિષ્ફળ રહ્યાં"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"લૉગ મેટાડેટા લોડ કરવામાં નિષ્ફળ રહ્યાં"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"લૉગિંગનું સ્ટેટસ અપડેટ કરવામાં નિષ્ફળ રહ્યાં"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"લૉગ સાફ કરવામાં નિષ્ફળ રહ્યાં"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"કોઈ લૉગ ઉપલબ્ધ નથી"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"વિગતવાર લૉગિંગ પર સ્વિચ કરીએ?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"વિગતવાર લૉગિંગમાં સંપૂર્ણ પ્રક્રિયા કર્યા વિનાનો ડેટા કૅપ્ચર કરવામાં આવે છે, જેમાં સંવેદનશીલ માહિતી હોઈ શકે છે"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"સ્વિચ કરો"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"ડેટા લૉગિંગ બંધ કરીએ?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"જો તમે લૉગિંગ બંધ કરશો, તો તમારા વર્તમાન લૉગ ડિલીટ કરવામાં આવશે."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"બંધ કરો"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"ક્વેરીનો સારાંશ"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"અજાણ"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"અભિનેતા"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"એન્ટ્રીનો પ્રકાર"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"સુવિધા"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"ટાઇમસ્ટેમ્પ"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"ટ્રિગર"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"ઇન્ગ્રેસ પૅકેજ"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"ઇન્ગ્રેસ ક્વેરી"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"જવાબ"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway Network"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"પ્રોઍક્ટિવ આસિસ્ટન્સ"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"અનસેટ કરો"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"લૉગનું મહત્તમ કુલ ફાઇલનું કદ 100MB છે, ત્યારબાદ નવા લૉગ જૂના લૉગનું સ્થાન લેશે\n\nછેલ્લી એન્ટ્રી: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nફાઇલનું કદ: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"કોઈ લૉગ એન્ટ્રી રેકોર્ડ કરવામાં આવી નથી"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 બાઇટ"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"સક્રિય કરવા ટેપ કરો"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ઉપકરણને સક્રિય કરવા માટે સ્ક્રીન પર ગમે ત્યાં બે વાર ટેપ કરો"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"લિંક ખોલવી"</string>
@@ -4933,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"આસિસ્ટન્ટ, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"આસિસ્ટન્ટના ઑડિયોને મેનેજ કરવાની મંજૂરી આપો"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"આ ઍપને આ ડિવાઇસ પર આસિસ્ટન્ટના ઑડિયોને મેનેજ કરવાની મંજૂરી આપો."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"સંપર્કોને મેનેજ કરો"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"સંપર્કો, લોકો, ઍડ્રેસ બુક"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"બધા સંપર્કો મેનેજ કરવા માટે ઍક્સેસની મંજૂરી આપો"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"આ ઍપને કનેક્ટેડ સ્ટોરેજ વૉલ્યૂમ સહિત આ ડિવાઇસ પરના બધા સંપર્કો વાંચવા, ફેરફાર કરવા અને ડિલીટ કરવાની મંજૂરી આપો. આ ઍપ કનેક્ટેડ લોકો વિશેની માહિતી પણ ઍક્સેસ કરી શકે છે, જે ઍપ દ્વારા પ્રદાન કરવામાં આવી છે. જો મંજૂરી આપવામાં આવે, તો આ ઍપ કોઈપણ સમયે સંપર્કોને ઍક્સેસ કરી શકે છે."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"બધી ફાઇલોને મેનેજ કરવા ઍક્સેસની મંજૂરી આપો"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"આ ઍપને આ ડિવાઇસ અથવા કોઈપણ કનેક્ટેડ સ્ટોરેજ વૉલ્યૂમ પરની બધી ફાઇલો વાંચવા, ફેરફાર કરવા અને ડિલીટ કરવાની મંજૂરી આપો. જો મંજૂરી આપવામાં આવે, તો ઍપ તમને જાણ કર્યા વિના ફાઇલોને ઍક્સેસ કરી શકે છે."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"બધી ફાઇલો ઍક્સેસ કરી શકે છે"</string>
@@ -5006,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"સિસ્ટમ સેટિંગમાં ફેરફાર કરવાની મંજૂરી આપો"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"આ પરવાનગી ઍપને સિસ્ટમ સેટિંગમાં ફેરફાર કરવાની મંજૂરી આપે છે."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"આ સૉર્સ તરફથી હોય તો મંજૂરી આપો"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"આ ઍપને અન્ય ઍપ ઇન્સ્ટૉલ કરવાની મંજૂરી આપો"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"હંમેશાં મંજૂરી આપો"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"દર વખતે પૂછો"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"સક્રિય કૉલ દરમિયાન આ સેટિંગ બદલી શકાતા નથી."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"આ સૉર્સને ઍપ ઇન્સ્ટૉલ કરવાની મંજૂરી આપવાથી તમારું ડિવાઇસ અને તેનો ડેટા જોખમમાં મૂકાઈ શકે છે."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"કૅમેરા માટે બે વાર મરડો"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"તમારા કાંડાને બે વાર મરડીને કૅમેરા ઍપ્લિકેશન ખોલો"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"ડિસ્પ્લે સાઇઝ"</string>
@@ -5051,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"તમારા ડિવાઇસને સુરક્ષિત રાખવા માટે, અદ્યતન સુરક્ષા આવા અસુરક્ષિત નેટવર્ક સાથે ઑટોમૅટિક રીતે કનેક્ટ ન થવાનો સુઝાવ આપે છે."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"પાછળ"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"તેમ છતાં ચાલુ કરો"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"અદ્યતન સુરક્ષા વિશે વધુ જાણો"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"બંધ કરો"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"ચાલુ કરો"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"બતાવો"</string>
@@ -5219,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"તમને પ્રીમિયમ SMS નો શુલ્ક લાગી શકે છે અને તમારા કૅરિઅર બિલ્સમાં ઉમેરવામાં આવશે. જો તમે કોઇ ઍપ્લિકેશન માટે પરવાનગી સક્ષમ કરો, તો તમે તે ઍપ્લિકેશનનો ઉપયોગ કરીને પ્રીમિયમ SMS મોકલવા માટે સમર્થ હશો."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"પ્રીમિયમ SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"બંધ"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"કનેક્ટ કરવા માટે જોડાણ કરો"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} અને {count,plural, =1{અન્ય 1 ડિવાઇસ}one{અન્ય # ડિવાઇસ}other{અન્ય # ડિવાઇસ}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> સાથે કનેક્ટ કરેલું છે"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> કનેક્ટેડ છે"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ડિસ્કનેક્ટેડ છે"</string>
@@ -6117,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>ને ભૂલી જઈએ?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"ભૂલી જાઓ"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"કનેક્શન મેનેજ કરનાર"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"વર્ચ્યુઅલ ડિવાઇસ"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"અલ્ટ્રા-વાઇડબૅન્ડ (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"UWB ધરાવતા નજીકના ડિવાઇસનું સંબંધિત અંતર ઓળખવામાં મદદ કરે છે"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"UWBનો ઉપયોગ કરવા માટે એરપ્લેન મોડ બંધ કરો"</string>
@@ -6169,8 +6177,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"અન્ય"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"વૉચ"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ડિવાઇસનો પ્રકાર પસંદ કરો"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"જ્યારે એકથી વધુ ડિવાઇસ કનેક્ટેડ હોય, ત્યારે ડિવાઇસનો પ્રકાર પસંદ કરવાથી ઑડિયોને યોગ્ય રીતે મોકલવામાં મદદ મળે છે"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"નેટવર્કની ડાઉનલોડ કરવાના દરની મર્યાદા"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ઇન્ટરનેટ કનેક્ટિવિટી પ્રદાન કરતા બધા નેટવર્ક પર લાગુ થતી નેટવર્ક બૅન્ડવિડ્થના પ્રવેશવાના દરની મર્યાદા ગોઠવો."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"નેટવર્કના ડાઉનલોડ કરવાના દરની મર્યાદા ગોઠવો"</string>
@@ -6465,6 +6472,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"બ્લૉક કરેલી (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"મર્યાદાઓવાળી (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"બધી ઍપ"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# મિનિટ}one{# મિનિટ}other{# મિનિટ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# કલાક}one{# કલાક}other{# કલાક}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6475,6 +6486,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"કોઈ સમય મર્યાદા નથી"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"સમય મર્યાદા સેટ કરો (કલાક:મિનિટ)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{કલાકના મૂલ્યની ગોઠવણી કરવા માટે, # કલાક ઉપર અથવા નીચેની તરફ સ્વાઇપ કરો}one{કલાકના મૂલ્યની ગોઠવણી કરવા માટે, # કલાક ઉપર અથવા નીચેની તરફ સ્વાઇપ કરો}other{કલાકના મૂલ્યની ગોઠવણી કરવા માટે, # કલાક ઉપર અથવા નીચેની તરફ સ્વાઇપ કરો}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{મિનિટના મૂલ્યની ગોઠવણી કરવા માટે, # મિનિટ ઉપર અથવા નીચેની તરફ સ્વાઇપ કરો}one{મિનિટના મૂલ્યની ગોઠવણી કરવા માટે, # મિનિટ ઉપર અથવા નીચેની તરફ સ્વાઇપ કરો}other{મિનિટના મૂલ્યની ગોઠવણી કરવા માટે, # મિનિટ ઉપર અથવા નીચેની તરફ સ્વાઇપ કરો}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ઍપની વિગતો"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"આ ઍપ સેટિંગમાંના ફેરફારો ફક્ત આ ડિવાઇસ પર જ લાગુ થાય છે"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"સિસ્ટમ ઍપ હંમેશાં ઉપલબ્ધ હોય છે અને તેના પર સમય મર્યાદાઓ લાગુ કરી શકાતી નથી અથવા તેને બ્લૉક કરી શકાતી નથી"</string>
@@ -6647,8 +6660,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"તમારી સુરક્ષા માટે, માત્ર તમે જ ફિંગરપ્રિન્ટ અનલૉક, ફેસ અનલૉક અથવા તમારી પૅટર્ન વડે લૉક કરેલી ઍપને ઍક્સેસ કરી શકો છો"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"તમારી સુરક્ષા માટે, માત્ર તમે જ ફિંગરપ્રિન્ટ અનલૉક, ફેસ અનલૉક અથવા તમારા પાસવર્ડ વડે લૉક કરેલી ઍપને ઍક્સેસ કરી શકો છો"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"તમારી સુરક્ષા માટે, માત્ર તમે જ તમારા બાયોમેટ્રિક્સ અથવા સ્ક્રીન લૉક વડે લૉક કરેલી ઍપને ઍક્સેસ કરી શકો છો"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;ઍપ લૉક વિશે&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;નોટિફિકેશનનું કન્ટેન્ટ છુપાવવામાં આવશે&lt;/li&gt;\n&lt;li&gt;વિજેટ અને શૉર્ટકટ કાઢી નાખવામાં આવશે&lt;/li&gt;\n&lt;li&gt;તમે લૉક કરેલી ઍપને ઍક્સેસ કરવાની મંજૂરી આપેલી હોય તેવા AI એજન્ટ અને સેવાઓ હજી પણ તેઓનો ડેટા ઍક્સેસ કરી શકશે&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"ઍપ લૉક વિશે વધુ જાણો"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"જો તમે ડિવાઇસ શેર કરી રહ્યાં હો, તો તમે તમારી સંવેદનશીલ ઍપને અલગ લૉક વડે અન્ય લોકોથી છુપાવી પણ શકો છો"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"સંવેદનશીલ ઍપ છુપાવવાની રીત"</string>
@@ -6709,37 +6721,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"બ્લૂટૂથ બંધ છે"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"છબી પસંદ કરવામાં નિષ્ફળ રહ્યાં"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ઍપ્લિકેશન હવેથી <xliff:g id="DEVICE_NAME">%2$s</xliff:g>ને મેનેજ કરશે નહીં"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"કમ્પેનિયન ડિવાઇસ"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"તમારા ડિવાઇસ સાથે સંકળાયેલા ડિવાઇસ મેનેજ કરો."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ક્રૉસ-ડિવાઇસ સ્ક્રીન ઑટોમેશન"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"સંદર્ભની જાણકારી ધરાવતા AI ઑટોમેશનની મંજૂરી આપો"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"પ્રોઍક્ટિવ આસિસ્ટન્સ"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"મનગમતી બનાવેલી સેવાઓ માટે સંદર્ભ ડેટા સિંક કરો"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"તમારા ડિવાઇસ"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"ક્રૉસ-ડિવાઇસ સ્ક્રીન ઑટોમેશન"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"જો ફોન અનલૉક કરેલો હોય, તો ઍક્સેસની મંજૂરી આપો"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 મિનિટ"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 મિનિટ"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 મિનિટ"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 મિનિટ"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d મિનિટ પહેલાં"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"તમારી સુરક્ષા માટે, આ ડિવાઇસ માત્ર ક્રૉસ-ડિવાઇસ સ્ક્રીન ઑટોમેશનની વિનંતીઓ સ્વીકારે છે. આ ખાતરી કરે છે કે જ્યારે તમારું ડિવાઇસ સક્રિય ઉપયોગમાં ન હોય ત્યારે તે સુરક્ષિત રહે."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"બાયોમેટ્રિક ઑથન્ટિકેશન વિનાના વાહનો, ટીવી અને અન્ય ડિવાઇસ પર લાગુ થાય છે"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"ક્રૉસ-ડિવાઇસ સ્ક્રીન ઑટોમેશન તમારું ડિવાઇસ લૉક કરેલું હોય ત્યારે પણ તેના પર ટાસ્ક પૂર્ણ કરવામાં તમારી મદદ કરે છે.\nબાયોમેટ્રિક ઑથન્ટિકેશન વિનાના ડિવાઇસ, જેમ કે કેટલાક ટીવી અને વાહનો માટે, તમારે તમારું ડિવાઇસ અનલૉક કરવું જરૂરી હોઈ શકે છે. તમારી સુરક્ષા માટે, તમે કોઈપણ સમયે "<annotation id="link">"સમય મર્યાદા બદલી"</annotation>" શકો છો."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"બ્રોડકાસ્ટ ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"ઑડિયો સ્ટ્રીમ"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ઑડિયો ઇયરબડ પર Auracast સાંભળવા માટે ટૅપ કરો"</string>
@@ -6759,7 +6758,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ઑડિયો સ્ટ્રીમ સમાપ્ત થયું"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"પ્રોઍક્ટિવ આસિસ્ટન્સ"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"પ્રોઍક્ટિવ આસિસ્ટન્સ તમને યોગ્ય સમયે સૂચનો બતાવવા માટે તમારી સ્ક્રીન પર શું છે તેનો, તમારા નોટિફિકેશનનો અને તમે પસંદ કરેલી ઍપમાંની માહિતીનો ઉપયોગ કરે છે."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"પ્રોઍક્ટિવ આસિસ્ટન્સનો ઉપયોગ કરતી સુવિધાઓ વિશે વધુ જાણો"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"પ્રોઍક્ટિવ આસિસ્ટન્સનો ઉપયોગ કરો"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"ડિવાઇસ પ્રોઍક્ટિવ આસિસ્ટન્સને સપોર્ટ કરતું હોવું આવશ્યક છે"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"પ્રોઍક્ટિવ આસિસ્ટન્સ આ ડિવાઇસ પર ઉપલબ્ધ નથી"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"કનેક્ટ થયેલી ઍપ"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"સૂચનો માટે પ્રોઍક્ટિવ આસિસ્ટન્સ કઈ ઍપનો ઉપયોગ કરી શકે તે પસંદ કરો"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"પ્રોઍક્ટિવ આસિસ્ટન્સનો ઉપયોગ કરી શકતી ઍપ"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"સ્ટોરની વિગતો"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"આ ઍપ સ્ટોર Android સાથે રજિસ્ટર થયેલો છે"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"સ્ટોરની માહિતી"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"સ્ટોરની શરતો, પૉલિસીઓ અને સપોર્ટ"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"આ ઍપ સ્ટોર Android સાથે રજિસ્ટર થયેલો છે અને તે તમારા ડિવાઇસ પર ઍપ ઇન્સ્ટૉલ કરી શકે છે અને મેનેજ કરી શકે છે. ઍપના કોઈપણ રિવ્યૂ, ડાઉનલોડ અને અપડેટ ડેવલપર દ્વારા મેનેજ કરવામાં આવે છે."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"વધુ જાણો"</string>
 </resources>

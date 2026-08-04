@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Automatically turn on tomorrow"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"If you turn off Bluetooth, it turns on again the next day"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Available device nearby"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Pair right ear"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Pair left ear"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Pair your other ear"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Message access request"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Visible as \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\" to other devices"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Turn on Bluetooth to connect to other devices."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Turn on Bluetooth to see all saved devices"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Your devices"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Pair new device"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Disable Bluetooth A2DP hardware offload"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Restart"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Cancel"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio mode"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Show LE audio toggle in Device Details"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Bypass Bluetooth LE Audio Allowlist"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Use LE Audio by default even if LE Audio peripheral hasn\'t been verified to meet Allowlist criteria."</string>
@@ -841,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Pattern"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Password"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Remove all types of device unlock?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Remove screen lock?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"If you remove your screen lock, your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"If you remove your screen lock, Face Unlock will be turned off. Your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"If you remove your screen lock, Fingerprint Unlock will be turned off. Your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Remove profile protection?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Device protection features will not work without your screen lock."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Device protection features will not work without your screen lock.<xliff:g id="EMPTY_LINE">
@@ -2522,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetooth HCI snoop log filtering MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Set filtering mode. (Disable and enable Bluetooth for the changes to take effect)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Set Bluetooth HCI snoop log mode to Enabled Filtered to change this option"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Screen reader primarily for people with blindness and low vision"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tap items on your screen to hear them read aloud"</string>
@@ -2600,7 +2608,7 @@
     <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;To zoom in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Use shortcut to start magnification&lt;br/&gt; {1,number,integer}. Tap the screen&lt;br/&gt; {2,number,integer}. Drag two fingers to move around screen&lt;br/&gt; {3,number,integer}. Pinch with two fingers to adjust zoom&lt;br/&gt; {4,number,integer}. Use shortcut to stop magnification&lt;br/&gt;&lt;br/&gt; &lt;b&gt;To zoom in temporarily:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Make sure your magnification type is set to full screen&lt;br/&gt; {1,number,integer}. Use shortcut to start magnification&lt;br/&gt; {2,number,integer}. Touch and hold anywhere on the screen&lt;br/&gt; {3,number,integer}. Drag finger to move around screen&lt;br/&gt; {4,number,integer}. Lift finger to stop magnification"</string>
     <string name="accessibility_screen_magnification_keyboard_summary" msgid="5376202602229533488">"&lt;b&gt;To zoom in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Use shortcut or press &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M to start magnification&lt;br/&gt; {1,number,integer}. Press &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + arrow keys to move around screen&lt;br/&gt; {2,number,integer}. Press &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; and \"+\" or \"-\" to adjust zoom&lt;br/&gt; {3,number,integer}. Use shortcut or &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M to stop magnification"</string>
     <string name="accessibility_screen_magnification_keyboard_touch_summary" msgid="7623681880843239997">"&lt;b&gt;Keyboard&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Use shortcut or press &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M to start magnification&lt;br/&gt; {1,number,integer}. Press &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + arrow keys to move around screen&lt;br/&gt; {2,number,integer}. Press &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; and \"+\" or \"-\" to adjust zoom&lt;br/&gt; {3,number,integer}. Use shortcut or &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M to stop magnification&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Touchscreen&lt;/b&gt;&lt;br/&gt; To zoom in:&lt;br/&gt; {0,number,integer}. Use shortcut to start magnification&lt;br/&gt; {1,number,integer}. Tap the screen&lt;br/&gt; {2,number,integer}. Drag two fingers to move around screen&lt;br/&gt; {3,number,integer}. Pinch with two fingers to adjust zoom&lt;br/&gt; {4,number,integer}. Use shortcut to stop magnification&lt;br/&gt;&lt;br/&gt; To zoom in temporarily:&lt;br/&gt; {0,number,integer}. Make sure your magnification type is set to full screen&lt;br/&gt; {1,number,integer}. Use shortcut to start magnification&lt;br/&gt; {2,number,integer}. Touch &amp; hold anywhere on the screen&lt;br/&gt; {3,number,integer}. Drag finger to move around screen&lt;br/&gt; {4,number,integer}. Lift finger to stop magnification"</string>
-    <string name="accessibility_screen_magnification_summary_one_finger_panning_off" msgid="1779959623535122324">"&lt;b&gt;To zoom in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Use shortcut to start magnification&lt;br/&gt; {1,number,integer}. Tap the screen&lt;br/&gt; {2,number,integer}. Drag 2 fingers to move around the screen&lt;br/&gt; {3,number,integer}. Pinch with 2 fingers to adjust zoom&lt;br/&gt; {4,number,integer}. Use shortcut to stop magnification&lt;br/&gt;&lt;br/&gt; You can also zoom in temporarily and more."</string>
+    <string name="accessibility_screen_magnification_summary_one_finger_panning_off" msgid="1779959623535122324">"&lt;b&gt;To zoom in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Use shortcut to start magnification&lt;br/&gt; {1,number,integer}. Tap the screen&lt;br/&gt; {2,number,integer}. Drag two fingers to move around the screen&lt;br/&gt; {3,number,integer}. Pinch with two fingers to adjust zoom&lt;br/&gt; {4,number,integer}. Use shortcut to stop magnification&lt;br/&gt;&lt;br/&gt; You can also zoom in temporarily and more."</string>
     <string name="accessibility_screen_magnification_summary_one_finger_panning_on" msgid="7323930759240678965">"&lt;b&gt;To zoom in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Use shortcut to start magnification&lt;br/&gt; {1,number,integer}. Tap the screen&lt;br/&gt; {2,number,integer}. Drag one or two fingers to move around the screen&lt;br/&gt; {3,number,integer}. Pinch with two fingers to adjust zoom&lt;br/&gt; {4,number,integer}. Use shortcut to stop magnification&lt;br/&gt;&lt;br/&gt; You can also zoom in temporarily and more."</string>
     <string name="accessibility_screen_magnification_navbar_summary" msgid="807985499898802296">"When magnification is turned on, you can zoom in on your screen.\n\n"<b>"To zoom"</b>", start magnification, then tap the screen anywhere.\n"<ul><li>"Drag two or more fingers to scroll"</li>\n<li>"Pinch two or more fingers to adjust the zoom"</li></ul>\n\n<b>"To zoom temporarily"</b>", start magnification, then touch and hold the screen anywhere.\n"<ul><li>"Drag to move around the screen"</li>\n<li>"Lift finger to zoom out"</li></ul>\n\n"You can\'t zoom in on the keyboard or navigation bar."</string>
     <string name="accessibility_tutorial_pager" msgid="8461939455728454061">"Page <xliff:g id="CURRENT_PAGE">%1$d</xliff:g> of <xliff:g id="NUM_PAGES">%2$d</xliff:g>"</string>
@@ -2646,7 +2654,7 @@
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"volume keys"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Press and hold both volume keys"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Triple tap"</string>
-    <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Quickly tap the screen 3 times. This may slow down your device."</string>
+    <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Quickly tap the screen three times. This may slow down your device."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"triple tap"</string>
     <string name="accessibility_shortcut_edit_dialog_title_keyboard" msgid="6563958384189884131">"Keyboard shortcut"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_keyboard" msgid="8755352177645189254">"Press <xliff:g id="ID_1">%1$s</xliff:g> + <xliff:g id="ID_2">%2$s</xliff:g> + <xliff:g id="ID_3">%3$s</xliff:g> to use <xliff:g id="ID_4">%4$s</xliff:g>"</string>
@@ -3275,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Network type, encryption, notification controls"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"These settings help protect your calls, messages, and data from outdated or unencrypted networks that could expose you to data theft or surveillance."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobile network security"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Notifications"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Notifications and security"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Network notifications"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Get notified when your device connects to an unencrypted network, or when a network records your unique device or SIM ID"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Network generation"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Network generations"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G network protection avoids 2G networks, which are less secure. This may limit connectivity in some places. 2G is always allowed for emergency calls, but calls may not connect if you\'re roaming internationally."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G network protection"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM security timeline"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"See detailed list of security events for your SIMs"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> security information"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"This is overview of encryption ciphers for the current connection over this SIM. If a connection using certain network generation was never established, ciphers may be missing."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G encryption"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G encryption"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G encryption"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G encryption"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Call and SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Data (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Call initiation (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Call data (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Emergency call initiation (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Emergency call data (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Data authentication (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Data transfer (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cipher: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerification: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM security timeline"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Below are all security events that your cellular modem has detected. You can filter events by SIM card, if you have multiple SIM cards installed and active."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"All SIM cards"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Unknown Recorded"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI Recorded"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI Recorded"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI Recorded"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Connected to encrypted network"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connected to unencrypted network"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Downgrade attack"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Downgrade to 2G attack"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Downgrade to 3G attack"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Downgrade to 4G attack"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Imprisonment attack"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS attack"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"A fake base station"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Jamming attack"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Location tracking attack"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Unauthenticated SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Unauthenticated emergency message"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"is no longer detected."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"has been detected."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"has been detected and blocked."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"has been detected and mitigated."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"No results found"</string>
+    <string name="today" msgid="4745902324209127449">"Today"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Yesterday"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Encryption"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Network generations"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"You can configure each installed SIM card to only connect to networks that support 3G, 4G, and 5G. The SIM will not connect to older, insecure 2G networks. This setting may limit your connectivity in case the only available network is 2G. In case of an emergency, 2G may be used."</string>
@@ -3745,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Connected devices"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, pairing"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Cast, print, sharing, cross-device services"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, driving mode, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, driving mode"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3753,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, driving mode"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Device &amp; accessories"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, keyboard, display, sound, print"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brightness, color, dark theme, lock screen, text"</string>
@@ -4946,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Allow modifying system settings"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"This permission allows an app to modify system settings."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Allow from this source"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Allow this app to install other apps"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Always allow"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Ask every time"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"These settings cannot be changed during an active call."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Allowing this source to install apps may put your device and data at risk."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Double twist for camera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Open the camera app by twisting your wrist twice"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Display size"</string>
@@ -5158,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Premium SMS may cost you money and will add up to your carrier bills. If you enable permission for an app, you will be able to send premium SMS using that app."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Off"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Pair to connect"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name}, and {count,plural, =1{1 other device}other{# other devices}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Connected to <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> is connected"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> is disconnected"</string>
@@ -6056,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Forget <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Forget"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Connection managed by"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Virtual devices"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultra-Wideband (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Helps identify the relative position of nearby devices that have UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Turn off Airplane mode to use UWB"</string>
@@ -6402,6 +6471,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blocked (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"With limits (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"All apps"</string>
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"No blocked apps"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"No apps with time limits"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# hr}other{# hr}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6412,6 +6483,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"No time limit"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Set time limit (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# hour swipe up or swipe down to adjust the hours value}other{# hours swipe up or swipe down to adjust the hours value}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minute swipe up or swipe down to adjust the minutes value}other{# minutes swipe up or swipe down to adjust the minutes value}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App details"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Changes to these app settings apply only to this device"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"System apps are always available &amp; cannot have time limits or be blocked"</string>
@@ -6645,37 +6718,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth off"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Failed to select image"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Application <xliff:g id="APP_NAME">%1$s</xliff:g> will no longer manage <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Companion Devices"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Manage devices that are associated with your device."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device screen automation"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Allow context aware AI automation"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive Assistance"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sync context data for personalized services"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Your devices"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Cross device screen automation"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Allow access if phone was unlocked"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minutes"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minutes"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minutes"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minutes"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d minute ago"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"For your security, this device only accepts cross-device screen automation requests. This ensures that your device remains protected when not in active use."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Applies to vehicles, TVs, and other devices without biometric authentication"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Cross-device screen automation helps you complete tasks on your device even when it\'s locked.\nFor devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can "<annotation id="link">"change the time limit"</annotation>" anytime."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Audio Stream"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tap to listen to Auracast on LE Audio earbuds"</string>
@@ -6695,7 +6755,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audio stream ended"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive Assistance"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proactive Assistance uses what\'s on your screen, your notifications, and info from apps you choose to show you suggestions at the right moment."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Learn more about features that use Proactive Assistance"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Use Proactive Assistance"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"The device must support Proactive Assistance"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proactive Assistance is not available on this device"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Connected apps"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Choose which apps Proactive Assistance can use for suggestions"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Apps that Proactive Assistance can use"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Store details"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"This app store is registered with Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Store information"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Store terms, policies &amp; support"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"This app store is registered with Android and can install and manage apps on your device. Any app reviews, downloads and updates are managed by the developer."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Learn more"</string>
 </resources>
