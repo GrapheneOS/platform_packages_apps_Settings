@@ -210,6 +210,7 @@ class BluetoothDevelopmentSettingsFragment :
                 SnoopLogPreferenceController(context, fragment),
                 SnoopLogSocketPreferenceController(context),
                 StackLogPreferenceController(context),
+                ForceServiceDiscoveryController(context),
                 DefaultLaunchPreferenceController(context, "snoop_logger_filters_dashboard"),
                 DeviceNoNamePreferenceController(context),
                 AvrcpVersionPreferenceController(context),

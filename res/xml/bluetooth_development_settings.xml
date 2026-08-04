@@ -157,4 +157,16 @@
 
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="bluetooth_advanced_category"
+        android:title="@string/bluetooth_advanced_category"
+        android:order="150">
+
+        <SwitchPreferenceCompat
+            android:key="bt_force_service_discovery"
+            android:title="@string/bt_force_service_discovery_title"
+            android:summary="@string/bt_force_service_discovery_summary" />
+
+    </PreferenceCategory>
+
 </PreferenceScreen>
