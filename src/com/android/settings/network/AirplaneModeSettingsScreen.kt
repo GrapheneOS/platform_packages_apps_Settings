@@ -19,7 +19,6 @@ package com.android.settings.network
 import android.app.settings.SettingsEnums.AIRPLANE_MODE_SETTINGS
 import android.content.Context
 import androidx.annotation.StringRes
-import com.android.server.connectivity.Flags
 import com.android.settings.R
 import com.android.settings.Settings.AirplaneModeSettingsActivity
 import com.android.settings.Settings.NetworkDashboardActivity
@@ -63,7 +62,7 @@ open class AirplaneModeSettingsScreen(context: Context) :
     override val purpose: Int
         get() = R.string.airplane_mode_settings_purpose
 
-    override fun isFlagEnabled(context: Context) = Flags.syncAirplaneModeWithWatches()
+    override fun isFlagEnabled(context: Context) = isSyncAirplaneModeWithWatchesEnabled()
 
     override fun isAvailable(context: Context) =
         context.isAirplaneModeEligible() && context.hasPairedWatchForAirplaneModeSync()
