@@ -34,6 +34,7 @@ import com.android.settings.core.TogglePreferenceController;
 import com.android.settings.widget.SettingsMainSwitchPreference;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedLockUtilsInternal;
+import com.android.settingslib.utils.ThreadUtils;
 
 import java.util.Objects;
 
@@ -59,8 +60,10 @@ public class MultiUserMainSwitchPreferenceController extends TogglePreferenceCon
     @Override
     public boolean setChecked(boolean isChecked) {
         Log.d(TAG, "Setting ALLOW_USER_SWITCH to " + isChecked);
-        return Settings.Global.putInt(mContext.getContentResolver(),
-                Settings.Global.USER_SWITCHER_ENABLED, isChecked ? 1 : 0);
+        ThreadUtils.postOnBackgroundThread(() ->
+                Settings.Global.putInt(mContext.getContentResolver(),
+                        Settings.Global.USER_SWITCHER_ENABLED, isChecked ? 1 : 0));
+        return true;
     }
 
     @Override
