@@ -22,6 +22,7 @@ import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.settings.R
 import com.android.settings.accessibility.shared.data.ToggleFeatureDataStore
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceSummaryProvider
@@ -45,13 +46,13 @@ class ColorCorrectionMainSwitchPreference(context: Context) :
         val baseStorage =
             ToggleFeatureDataStore(
                 AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME,
-                SettingsSecureStore.get(context).apply { setDefaultValue(KEY, false) },
+                SettingsSecureStore.get(context).apply { setDefaultValue(STORAGE_KEY, false) },
             )
         object : KeyValueStore by baseStorage {
             override fun <T : Any> getValue(key: String, valueType: Class<T>): T? {
                 if (
                     isPeeking &&
-                        key == KEY &&
+                        key == STORAGE_KEY &&
                         (valueType == Boolean::class.javaObjectType ||
                             valueType == Boolean::class.java)
                 ) {
@@ -62,13 +63,16 @@ class ColorCorrectionMainSwitchPreference(context: Context) :
             }
 
             override fun getBoolean(key: String): Boolean? {
-                if (isPeeking && key == KEY) {
+                if (isPeeking && key == STORAGE_KEY) {
                     return true
                 }
                 return baseStorage.getBoolean(key)
             }
-        }
+        }.withKeyMapping(KEY, STORAGE_KEY)
     }
+
+    override val storageKey
+        get() = STORAGE_KEY
 
     override fun storage(context: Context) = storage
 
@@ -93,6 +97,7 @@ class ColorCorrectionMainSwitchPreference(context: Context) :
     }
 
     companion object {
-        const val KEY = Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED
+        const val KEY = "prf_color_correction_enabled"
+        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED
     }
 }

@@ -77,6 +77,12 @@ class CursorFollowingPreferenceTest {
     @Test
     fun key() {
         assertThat(preference.key)
+            .isEqualTo("prf_magnification_cursor_mode")
+    }
+
+    @Test
+    fun storageKey() {
+        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CURSOR_FOLLOWING_MODE)
     }
 

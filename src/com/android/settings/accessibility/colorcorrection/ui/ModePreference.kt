@@ -93,7 +93,7 @@ sealed class ModePreference(private val storage: KeyValueStore) :
         if (Flags.improveColorCorrectionNonDesktop()) {
             return true
         }
-        return SettingsSecureStore.get(context).getBoolean(ColorCorrectionMainSwitchPreference.KEY)
+        return SettingsSecureStore.get(context).getBoolean(ColorCorrectionMainSwitchPreference.STORAGE_KEY)
             ?: false
     }
 
@@ -103,7 +103,7 @@ sealed class ModePreference(private val storage: KeyValueStore) :
                 .apply {
                     SettingsSecureStore.get(context)
                         .addObserver(
-                            ColorCorrectionMainSwitchPreference.KEY,
+                            ColorCorrectionMainSwitchPreference.STORAGE_KEY,
                             this,
                             HandlerExecutor.main,
                         )
@@ -113,7 +113,7 @@ sealed class ModePreference(private val storage: KeyValueStore) :
     override fun onDestroy(context: PreferenceLifecycleContext) {
         mainSettingObserver?.run {
             SettingsSecureStore.get(context)
-                .removeObserver(ColorCorrectionMainSwitchPreference.KEY, this)
+                .removeObserver(ColorCorrectionMainSwitchPreference.STORAGE_KEY, this)
         }
     }
 
@@ -121,7 +121,7 @@ sealed class ModePreference(private val storage: KeyValueStore) :
         emiter.isChecked = true
         if (Flags.improveColorCorrectionNonDesktop()) {
             SettingsSecureStore.get(emiter.context)
-                .setBoolean(ColorCorrectionMainSwitchPreference.KEY, true)
+                .setBoolean(ColorCorrectionMainSwitchPreference.STORAGE_KEY, true)
         }
     }
 }
@@ -155,7 +155,7 @@ class DeuteranomalyModePreference(storage: KeyValueStore) : ModePreference(stora
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        private const val KEY = "daltonizer_mode_deuteranomaly"
+        const val KEY = "daltonizer_mode_deuteranomaly"
     }
 }
 
@@ -186,7 +186,7 @@ class ProtanomalyModePreference(storage: KeyValueStore) : ModePreference(storage
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        private const val KEY = "daltonizer_mode_protanomaly"
+        const val KEY = "daltonizer_mode_protanomaly"
     }
 }
 
@@ -248,6 +248,6 @@ class GrayscaleModePreference(storage: KeyValueStore) : ModePreference(storage) 
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        private const val KEY = "daltonizer_mode_grayscale"
+        const val KEY = "daltonizer_mode_grayscale"
     }
 }

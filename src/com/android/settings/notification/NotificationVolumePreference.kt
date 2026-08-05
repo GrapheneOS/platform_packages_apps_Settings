@@ -211,7 +211,7 @@ class NotificationVolumePreference(private val audioHelper: AudioHelper) :
     }
 
     companion object {
-        const val KEY = "notification_volume"
+        const val KEY = "prf_notification_volume"
     }
 }
 // LINT.ThenChange(NotificationVolumePreferenceController.java)

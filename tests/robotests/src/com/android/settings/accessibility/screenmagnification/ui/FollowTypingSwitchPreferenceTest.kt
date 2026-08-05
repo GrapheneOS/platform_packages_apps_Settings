@@ -49,6 +49,12 @@ class FollowTypingSwitchPreferenceTest {
     @Test
     fun key() {
         assertThat(preference.key)
+            .isEqualTo("prf_magnification_follow_typing_enabled")
+    }
+
+    @Test
+    fun storageKey() {
+        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_FOLLOW_TYPING_ENABLED)
     }
 
