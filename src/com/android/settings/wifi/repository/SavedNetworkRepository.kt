@@ -266,7 +266,7 @@ constructor(
 
     /** Internal helper to find a WifiEntry by lookupKey. */
     private fun findWifiEntry(lookupKey: String): WifiEntry? {
-        val currentSnapshot = getCurrentModel()
+        val currentSnapshot = _wifiEntries.replayCache.firstOrNull() ?: getCurrentModel()
         val allEntries = currentSnapshot.savedEntries + currentSnapshot.subscriptionEntries
         return allEntries.find { SavedNetworkInfo(it.title, it.key).lookupKey == lookupKey }
     }
