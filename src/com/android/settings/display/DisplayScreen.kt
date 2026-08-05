@@ -126,4 +126,4 @@ open class DisplayScreen :
         const val KEY = "display_settings_screen"
     }
 }
-// LINT.ThenChange(com.android.settings.DisplaySettings.java, DisplayApiScreen.kt)
+// LINT.ThenChange(../DisplaySettings.java, DisplayApiScreen.kt)

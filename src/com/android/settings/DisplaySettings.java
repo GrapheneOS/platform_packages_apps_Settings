@@ -71,6 +71,19 @@ public class DisplaySettings extends DashboardFragment {
     @Override
     public void onCreate(Bundle icicle) {
         super.onCreate(icicle);
+        renameBrightnessCategory(getPreferenceScreen());
+    }
+
+    @VisibleForTesting
+    void renameBrightnessCategory(PreferenceScreen screen) {
+        if (screen != null) {
+            final PreferenceCategory brightnessCategory =
+                screen.findPreference("category_brightness");
+            if (brightnessCategory != null && android.os.SystemProperties.getBoolean(
+                    "persist.sys.settings.enable_desktop_ui", false)) {
+                brightnessCategory.setTitle(R.string.category_name_brightness_desktop);
+            }
+        }
     }
 
     @Override
@@ -153,5 +166,4 @@ public class DisplaySettings extends DashboardFragment {
         return DisplayScreen.KEY;
     }
 }
-// LINT.ThenChange(com.android.settings.display.DisplayScreen.kt,
-// com.android.settings.display.DisplayApiScreen.kt)
+// LINT.ThenChange(display/DisplayScreen.kt, display/DisplayApiScreen.kt)
