@@ -1323,6 +1323,44 @@ class AppLockFragmentTest {
         scenario.close()
     }
 
+    @Test
+    fun launch_deviceSecure_appListLoadsLater_hidesLoadingSpinner() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), /* secure= */ true)
+
+        val mockApplicationsState = mock(ApplicationsState::class.java)
+        val mockSession = mock(ApplicationsState.Session::class.java)
+        whenever(mockApplicationsState.newSession(any(), any())).thenReturn(mockSession)
+        ReflectionHelpers.setStaticField(
+            ApplicationsState::class.java,
+            /* fieldName= */ "sInstance",
+            mockApplicationsState,
+        )
+
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, /* value= */ true) }
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            val loadingContainer = fragment.view?.findViewById<View>(R.id.loading_container)
+            val recyclerView = fragment.view?.findViewById<View>(R.id.recycler_view)
+
+            assertThat(loadingContainer?.visibility).isEqualTo(View.VISIBLE)
+            assertThat(recyclerView?.visibility).isEqualTo(View.INVISIBLE)
+
+            val controller = fragment.use(AppLockMainAppListPreferenceController::class.java)
+            assertNotNull(controller)
+            controller.listener?.onAppListLoaded()
+            ShadowLooper.idleMainLooper()
+
+            assertThat(loadingContainer?.visibility).isEqualTo(View.INVISIBLE)
+            assertThat(recyclerView?.visibility).isEqualTo(View.VISIBLE)
+        }
+        scenario.close()
+    }
+
     private fun AppLockFragment.findBanner(): BannerMessagePreference? {
         return preferenceScreen.findPreference(AppLockFragment.KEY_APP_LOCK_BANNER)
     }
