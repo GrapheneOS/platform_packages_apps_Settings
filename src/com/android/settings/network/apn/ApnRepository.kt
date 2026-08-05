@@ -123,11 +123,12 @@ fun Context.convertOptions2Protocol(protocolIndex: Int): String =
 
 fun updateApnDataToDatabase(
     newApn: Boolean,
-    values: ContentValues,
+    lazyValues: () -> ContentValues,
     context: Context,
     uriInit: Uri
 ) {
     ThreadUtils.postOnBackgroundThread {
+        val values = lazyValues()
         if (newApn) {
             Log.d(TAG, "Adding an new APN to the database $uriInit $values")
             val newUri = context.contentResolver.insert(uriInit, values)

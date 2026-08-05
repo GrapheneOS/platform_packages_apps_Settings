@@ -159,7 +159,7 @@ fun validateAndSaveApnData(
         Log.d(TAG, "[validateAndSaveApnData] newApnData.networkType: ${newApnData.networkType}")
         updateApnDataToDatabase(
             newApnData.newApn,
-            newApnData.getContentValues(context),
+            { newApnData.getContentValues(context) },
             context,
             uriInit
         )
