@@ -70,7 +70,8 @@ public class AddGuestFromSignInPreferenceController extends TogglePreferenceCont
         // users is disabled.
         return !mUserManager.hasUserRestrictionForUser(
                         UserManager.DISALLOW_ADD_GUEST, UserHandle.SYSTEM)
-                && getUsersWithAddUserRestriction().isEmpty();
+                && RestrictionUtils.getUsersWithRestriction(mContext, UserManager.DISALLOW_ADD_USER)
+                        .isEmpty();
     }
 
     @Override
@@ -90,7 +91,8 @@ public class AddGuestFromSignInPreferenceController extends TogglePreferenceCont
 
         restrictedSwitchPreference.setEnabled(true);
 
-        List<UserInfo> usersWithAddUserRestriction = getUsersWithAddUserRestriction();
+        List<UserInfo> usersWithAddUserRestriction =
+                RestrictionUtils.getUsersWithRestriction(mContext, UserManager.DISALLOW_ADD_USER);
         if (usersWithAddUserRestriction.isEmpty()) {
             return;
         }
@@ -111,24 +113,4 @@ public class AddGuestFromSignInPreferenceController extends TogglePreferenceCont
     public int getSliceHighlightMenuRes() {
         return R.string.menu_key_system;
     }
-
-    /**
-     * Returns the list of users (system user or secondary users) that have the DISALLOW_ADD_USER
-     * restriction.
-     */
-    private List<UserInfo> getUsersWithAddUserRestriction() {
-        return mUserManager.getAliveUsers().stream()
-                .filter(
-                        user ->
-                                user.id == UserHandle.USER_SYSTEM
-                                        || (android.os.Flags.loginAddUserEnforcement()
-                                                && UserManager.USER_TYPE_FULL_SECONDARY.equals(
-                                                        user.userType)))
-                .filter(
-                        user ->
-                                mUserManager.hasUserRestriction(
-                                        UserManager.DISALLOW_ADD_USER, user.getUserHandle()))
-                .toList();
-    }
-
 }

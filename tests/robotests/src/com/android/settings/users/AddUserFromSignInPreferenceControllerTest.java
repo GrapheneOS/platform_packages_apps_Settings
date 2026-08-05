@@ -146,6 +146,9 @@ public class AddUserFromSignInPreferenceControllerTest {
 
     @Test
     public void updateState_preferenceSetUncheckedWithUserRestriction() {
+        android.content.pm.UserInfo systemUser =
+                new android.content.pm.UserInfo(UserHandle.USER_SYSTEM, "system", 0);
+        mUserManager.addAliveUser(systemUser);
         mUserManager.setUserRestriction(UserHandle.SYSTEM, UserManager.DISALLOW_ADD_USER, true);
         final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
 
@@ -159,6 +162,7 @@ public class AddUserFromSignInPreferenceControllerTest {
     @EnableFlags(FLAG_LOGIN_ADD_USER_ENFORCEMENT)
     public void updateState_preferenceSetDisabledAndUncheckedWithSecondaryUserRestriction() {
         android.content.pm.UserInfo user = new android.content.pm.UserInfo(10, "secondary", 0);
+        user.userType = UserManager.USER_TYPE_FULL_SECONDARY;
         mUserManager.addAliveUser(user);
         mUserManager.setUserRestriction(user.getUserHandle(), UserManager.DISALLOW_ADD_USER, true);
         final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
@@ -175,6 +179,7 @@ public class AddUserFromSignInPreferenceControllerTest {
     @EnableFlags(FLAG_LOGIN_ADD_USER_ENFORCEMENT)
     public void updateState_preferenceSetEnabledWithNoOtherUserRestriction() {
         android.content.pm.UserInfo user = new android.content.pm.UserInfo(10, "secondary", 0);
+        user.userType = UserManager.USER_TYPE_FULL_SECONDARY;
         mUserManager.addAliveUser(user);
         final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
 

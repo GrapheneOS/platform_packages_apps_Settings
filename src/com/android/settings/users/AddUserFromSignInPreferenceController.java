@@ -18,6 +18,7 @@ package com.android.settings.users;
 import static com.android.settings.flags.Flags.showAddUsersFromSigninToggle;
 
 import android.content.Context;
+import android.content.pm.UserInfo;
 import android.os.UserHandle;
 import android.os.UserManager;
 
@@ -46,21 +47,27 @@ public class AddUserFromSignInPreferenceController extends TogglePreferenceContr
         final RestrictedSwitchPreference restrictedSwitchPreference =
                 (RestrictedSwitchPreference) preference;
 
-        if (android.os.Flags.loginAddUserEnforcement()) {
-            restrictedSwitchPreference.setEnabled(true);
-            for (android.content.pm.UserInfo user : mUserManager.getAliveUsers()) {
-                if (UserManager.USER_TYPE_FULL_SECONDARY.equals(user.userType)
-                        && hasAddUserRestriction(user.getUserHandle())) {
-                    // Disable the toggle when any of the secondary users has DISALLOW_ADD_USER
-                    // restriction.
-                    restrictedSwitchPreference.checkRestrictionAndSetDisabled(
-                            UserManager.DISALLOW_ADD_USER, user.id);
-                    if (restrictedSwitchPreference.isDisabledByAdmin()) {
-                        return;
-                    }
-                    restrictedSwitchPreference.setEnabled(false);
-                }
+        restrictedSwitchPreference.setEnabled(true);
+
+        boolean isAnySecondaryUserRestricted = false;
+        for (UserInfo user :
+                RestrictionUtils.getUsersWithRestriction(mContext, UserManager.DISALLOW_ADD_USER)) {
+            // Disable the toggle if system user or any secondary users have DISALLOW_ADD_USER
+            // restriction set by an admin.
+            restrictedSwitchPreference.checkRestrictionAndSetDisabled(
+                    UserManager.DISALLOW_ADD_USER, user.id);
+            if (restrictedSwitchPreference.isDisabledByAdmin()) {
+                return;
             }
+            if (user.id != UserHandle.USER_SYSTEM) {
+                isAnySecondaryUserRestricted = true;
+            }
+        }
+
+        // When the restriction is not set by an admin, disable the toggle only if applied to a
+        // secondary user.
+        if (isAnySecondaryUserRestricted) {
+            restrictedSwitchPreference.setEnabled(false);
         }
     }
 
@@ -81,9 +88,8 @@ public class AddUserFromSignInPreferenceController extends TogglePreferenceContr
 
     @Override
     public boolean isChecked() {
-        return !hasAddUserRestriction(UserHandle.SYSTEM)
-                && (!android.os.Flags.loginAddUserEnforcement()
-                        || !hasAddUserRestrictionOnAnySecondaryUser());
+        return RestrictionUtils.getUsersWithRestriction(mContext, UserManager.DISALLOW_ADD_USER)
+                .isEmpty();
     }
 
     @Override
@@ -96,17 +102,5 @@ public class AddUserFromSignInPreferenceController extends TogglePreferenceContr
     @Override
     public int getSliceHighlightMenuRes() {
         return R.string.menu_key_system;
-    }
-
-    /** Checks if any secondary user has the DISALLOW_ADD_USER restriction. */
-    private boolean hasAddUserRestrictionOnAnySecondaryUser() {
-        return mUserManager.getAliveUsers().stream()
-                .filter(user -> UserManager.USER_TYPE_FULL_SECONDARY.equals(user.userType))
-                .anyMatch(user -> hasAddUserRestriction(user.getUserHandle()));
-    }
-
-    /** Checks the DISALLOW_ADD_USER restriction for a specific user. */
-    private boolean hasAddUserRestriction(UserHandle user) {
-        return mUserManager.hasUserRestriction(UserManager.DISALLOW_ADD_USER, user);
     }
 }
