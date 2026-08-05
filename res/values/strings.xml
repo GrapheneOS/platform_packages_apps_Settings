@@ -5216,7 +5216,7 @@
     <!-- Summary for the 'keyboard apps' preference sub-screen. [CHAR LIMIT=NONE] -->
     <string name="keyboard_apps_category_summary">Language and app settings for <xliff:g id="keyboard_apps_list">%1$s</xliff:g></string>
     <!-- Keywords for the 'keyboard apps' preference sub-screen. [CHAR LIMIT=35] -->
-    <string name="keywords_keyboard_apps">Gboard</string>
+    <string name="keywords_keyboard_apps">input methods, keyboard apps, keyboard languages, keyboard layouts</string>
     <!-- Title for the 'available keyboard apps' preference sub-screen. [CHAR LIMIT=35] -->
     <string name="available_keyboard_apps_category">Available keyboard apps</string>
     <!-- Title for the 'keyboard options' preference category. [CHAR LIMIT=35] -->
