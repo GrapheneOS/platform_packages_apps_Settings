@@ -115,22 +115,6 @@ class SetupSupervisionActivity : FragmentActivity() {
                 savedInstanceState.getBoolean(KEY_IS_ENABLING_SUPERVISION, false)
         }
 
-        if (!Flags.enableSupervisionSettingsUiUpdates()) {
-            if (isSupervisingCredentialSet()) {
-                setResult(RESULT_CANCELED)
-                finish()
-                return
-            }
-
-            if (savedInstanceState == null) {
-                // Set up loading screen before enabling supervision
-                setTheme(R.style.Theme_Settings)
-                setContentView(R.layout.supervision_dashboard_loading_screen)
-                enableSupervision()
-            }
-            return
-        }
-
         val supervisionManager = getSystemService(SupervisionManager::class.java)
         val platformCredentialExists = isSupervisingCredentialSet()
 
@@ -243,11 +227,6 @@ class SetupSupervisionActivity : FragmentActivity() {
                     it.setHomeAsUpIndicator(EXPRESSIVE_BACK_ICON)
                 }
             }
-        }
-
-        if (!Flags.enableSupervisionSettingsUiUpdates() && isSupervisingCredentialSet()) {
-            setResult(RESULT_OK)
-            finish()
         }
     }
 
@@ -406,19 +385,17 @@ class SetupSupervisionActivity : FragmentActivity() {
         // Enable device supervision
         val supervisionManager = getSystemService(SupervisionManager::class.java)
         supervisionManager?.setSupervisionEnabled(true)
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            FeatureFactory.featureFactory.metricsFeatureProvider.action(
-                this,
-                ACTION_SUPERVISION_ENABLE_SUPERVISION,
-            )
-            FeatureFactory.featureFactory.metricsFeatureProvider.action(
-                this,
-                ACTION_SUPERVISION_PIN_SET_UP,
-            )
-        }
+        FeatureFactory.featureFactory.metricsFeatureProvider.action(
+            this,
+            ACTION_SUPERVISION_ENABLE_SUPERVISION,
+        )
+        FeatureFactory.featureFactory.metricsFeatureProvider.action(
+            this,
+            ACTION_SUPERVISION_PIN_SET_UP,
+        )
 
         // Start PIN recovery setup if a recovery method does not already exist.
-        if (!Flags.enableSupervisionSettingsUiUpdates() || !canLaunchPinRecovery()) {
+        if (!canLaunchPinRecovery()) {
             startSetupRecoveryFlow()
         } else {
             setResult(RESULT_OK)

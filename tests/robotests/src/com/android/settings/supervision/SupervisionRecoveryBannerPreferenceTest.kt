@@ -22,7 +22,6 @@ import android.app.supervision.SupervisionManager
 import android.app.supervision.SupervisionRecoveryInfo
 import android.app.supervision.SupervisionRecoveryInfo.STATE_PENDING
 import android.app.supervision.SupervisionRecoveryInfo.STATE_VERIFIED
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.ContextWrapper
 import android.content.Intent
@@ -114,7 +113,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun noRecoveryInfo_showsAddFlowText() {
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
         preference.createAndBindWidget<BannerMessagePreference>(context).also { banner ->
@@ -132,7 +130,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun recoveryPending_showsVerifyFlowText() {
         setSupervisionRecoveryInfo(STATE_PENDING)
         setHasValidRecoveryMethod(false)
@@ -148,7 +145,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun recoveryVerified_isNotAvailable() {
         setSupervisionRecoveryInfo(STATE_VERIFIED)
         setHasValidRecoveryMethod(true)
@@ -157,33 +153,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagDisabled_recoveryMissing_isNotAvailable() {
-        whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
-
-        assertThat(preference.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagDisabled_recoveryPending_isNotAvailable() {
-        setSupervisionRecoveryInfo(STATE_PENDING)
-        setHasValidRecoveryMethod(false)
-
-        assertThat(preference.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagDisabled_recoveryVerified_isNotAvailable() {
-        setSupervisionRecoveryInfo(STATE_VERIFIED)
-        setHasValidRecoveryMethod(true)
-
-        assertThat(preference.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun isAvailable_recoveryMissing_noAlternativeApprovalMethods_returnsTrue() {
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
 
@@ -191,7 +160,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun isAvailable_recoveryPending_noAlternativeApprovalMethods_returnsTrue() {
         setSupervisionRecoveryInfo(STATE_PENDING)
         setHasValidRecoveryMethod(false)
@@ -200,7 +168,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun isAvailable_supervisingCredentialNotSet_returnsFalse() {
         whenever(mockUserManager.users).thenReturn(emptyList())
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
@@ -208,7 +175,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun isAvailable_previouslyDismissed_returnsFalse() {
         sharedPrefs.edit().putBoolean(KEY_BANNER_DISMISSED, true).commit()
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
@@ -216,7 +182,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun isAvailable_noDismissalRecord_returnsTrue() {
         sharedPrefs.edit().remove(KEY_BANNER_DISMISSED).commit()
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
@@ -224,7 +189,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun dismissButton_persistsDismissedStateAndHidesBanner() {
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
         val banner = preference.createAndBindWidget<BannerMessagePreference>(context)
@@ -242,7 +206,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun dismissButton_notifiesPreferenceChange() {
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
         val banner = preference.createAndBindWidget<BannerMessagePreference>(context)
@@ -257,7 +220,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun bind_noRecoveryInfo_setsAddFlowUIAndLaunchesAction() {
         whenever(mockSupervisionManager.getSupervisionRecoveryInfo()).thenReturn(null)
         val widget: Preference = preference.createAndBindWidget(context)
@@ -271,7 +233,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun bind_recoveryPending_setsVerifyFlowUIAndLaunchesAction() {
         setSupervisionRecoveryInfo(STATE_PENDING)
         setHasValidRecoveryMethod(false)
@@ -286,7 +247,6 @@ class SupervisionRecoveryBannerPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun recoveryBannerBecomesVisible_recyclerViewScrollsToTop() {
         val app = ApplicationProvider.getApplicationContext<Application>()
         shadowOf(app).setSystemService(Context.USER_SERVICE, mockUserManager)

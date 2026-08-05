@@ -30,13 +30,11 @@ import com.android.settings.supervision.ipc.SupportedApp
 import com.android.settingslib.HelpUtils
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.datastore.SettingsStore
-import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.preferenceHierarchy
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.supervision.SupervisionLog.TAG
 import com.android.settingslib.utils.StringUtil
@@ -51,8 +49,7 @@ abstract class SupervisionWebContentFilterSupportedAppsScreen :
     PreferenceScreenMixin,
     PreferenceLifecycleProvider,
     PreferenceTitleProvider,
-    PreferenceBinding,
-    PreferenceAvailabilityProvider {
+    PreferenceBinding {
     protected var supportedApps: List<SupportedApp> = emptyList()
     private var supervisionClient: SupervisionMessengerClient? = null
     private var settingsStore: SettingsStore? = null
@@ -74,13 +71,6 @@ abstract class SupervisionWebContentFilterSupportedAppsScreen :
     abstract val settingsKey: String
 
     override fun isEnabled(context: Context): Boolean = isFilterEnabled()
-
-    override val availabilityDescription =
-        "The device must support the new supervision settings UI."
-
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
-
-    override fun isAvailable(context: Context) = Flags.enableSupervisionSettingsUiUpdates()
 
     override val indexable
         get() = true
@@ -192,9 +182,8 @@ abstract class SupervisionWebContentFilterSupportedAppsScreen :
                     .let {
                         addPreference(it)
                         if (
-                            Flags.enableSupervisionSettingsUiUpdates() &&
-                                (supportedApp.learnMoreLink != null) &&
-                                fragmentInstance is CatalystFragment
+                            (supportedApp.learnMoreLink != null) &&
+                            fragmentInstance is CatalystFragment
                         ) {
                             fragmentInstance.attachFooter(
                                 it.key,

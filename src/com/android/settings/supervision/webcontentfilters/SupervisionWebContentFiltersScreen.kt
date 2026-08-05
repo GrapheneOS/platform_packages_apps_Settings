@@ -18,7 +18,6 @@ package com.android.settings.supervision.webcontentfilters
 import android.Manifest.permission.MANAGE_USERS
 import android.app.settings.SettingsEnums
 import android.app.supervision.SupervisionManager
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.pm.PackageManager.NameNotFoundException
 import android.util.Log
@@ -100,9 +99,6 @@ open class SupervisionWebContentFiltersScreen : PreferenceScreenMixin, Preferenc
     override fun onCreate(context: PreferenceLifecycleContext) {
         if (isContainer(context)) {
             supervisionClient = getSupervisionClient(context)
-            if (!Flags.enableSupervisionSettingsUiUpdates()) {
-                addSupportedApps(context)
-            }
         }
     }
 
@@ -126,9 +122,7 @@ open class SupervisionWebContentFiltersScreen : PreferenceScreenMixin, Preferenc
                 {
                     val dataStore = SupervisionSafeSitesDataStore(context)
                     +SupervisionSafeSitesSwitchPreference(dataStore)
-                    if (Flags.enableSupervisionSettingsUiUpdates()) {
-                        +SupervisionWebContentFiltersBrowserSupportedAppsScreen.KEY
-                    }
+                    +SupervisionWebContentFiltersBrowserSupportedAppsScreen.KEY
                 }
             +NonIndexablePreferenceCategory(
                 SEARCH_FILTERS_GROUP,
@@ -138,9 +132,7 @@ open class SupervisionWebContentFiltersScreen : PreferenceScreenMixin, Preferenc
                 {
                     val dataStore = SupervisionSafeSearchDataStore(context)
                     +SupervisionSafeSearchSwitchPreference(dataStore)
-                    if (Flags.enableSupervisionSettingsUiUpdates()) {
-                        +SupervisionWebContentFiltersSearchSupportedAppsScreen.KEY
-                    }
+                    +SupervisionWebContentFiltersSearchSupportedAppsScreen.KEY
                 }
             +SupervisionWebContentFiltersFooterPreference()
         }

@@ -92,11 +92,7 @@ open class SupervisionDashboardScreen :
             private fun refreshPreferences() {
                 lifeCycleContext?.notifyPreferenceChange(KEY)
                 lifeCycleContext?.notifyPreferenceChange(SupervisionPinManagementScreen.KEY)
-                if (Flags.enableSupervisionSettingsUiUpdates()) {
-                    lifeCycleContext?.notifyPreferenceChange(SupervisionSetUpPinPreference.KEY)
-                } else {
-                    lifeCycleContext?.notifyPreferenceChange(SupervisionMainSwitchPreference.KEY)
-                }
+                lifeCycleContext?.notifyPreferenceChange(SupervisionSetUpPinPreference.KEY)
             }
         }
 
@@ -115,20 +111,17 @@ open class SupervisionDashboardScreen :
             this.lifeCycleContext = context
             supervisionManager = context.getSystemService(SupervisionManager::class.java)
             roleManager = context.getSystemService(RoleManager::class.java)!!
-            if (!Flags.enableSupervisionSettingsUiUpdates()) {
-                supervisionManager?.registerSupervisionListener(supervisionListener)
-            }
         }
     }
 
     override fun onStart(context: PreferenceLifecycleContext) {
-        if (Flags.enableSupervisionSettingsUiUpdates() && isContainer(context)) {
+        if (isContainer(context)) {
             supervisionManager?.registerSupervisionListener(supervisionListener)
         }
     }
 
     override fun onResume(context: PreferenceLifecycleContext) {
-        if (Flags.enableSupervisionSettingsUiUpdates() && isContainer(context)) {
+        if (isContainer(context)) {
             if (Flags.enableSupervisionPackageUsageApis()) {
                 lifeCycleContext?.notifyPreferenceChange(SupervisionManageAllAppsScreen.KEY)
             }
@@ -149,13 +142,13 @@ open class SupervisionDashboardScreen :
     }
 
     override fun onStop(context: PreferenceLifecycleContext) {
-        if (Flags.enableSupervisionSettingsUiUpdates() && isContainer(context)) {
+        if (isContainer(context)) {
             supervisionManager?.unregisterSupervisionListener(supervisionListener)
         }
     }
 
     override fun onPause(context: PreferenceLifecycleContext) {
-        if (Flags.enableSupervisionSettingsUiUpdates() && isContainer(context)) {
+        if (isContainer(context)) {
             roleManager.removeOnRoleHoldersChangedListenerAsUser(this, UserHandle.ALL)
             this.isSupervisionAppListBuilt = false
         }
@@ -200,9 +193,7 @@ open class SupervisionDashboardScreen :
     override fun onDestroy(context: PreferenceLifecycleContext) {
         if (isContainer(context)) {
             supervisionClient?.close()
-            if (!Flags.enableSupervisionSettingsUiUpdates()) {
-                supervisionManager?.unregisterSupervisionListener(supervisionListener)
-            }
+
             this.supervisionClient = null
             this.lifeCycleContext = null
             this.supervisionManager = null
@@ -214,99 +205,70 @@ open class SupervisionDashboardScreen :
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             val supervisionClient = getSupervisionClient(context)
-            if (Flags.enableSupervisionSettingsUiUpdates()) {
-                +SupervisionRecoveryBannerPreference() order -250
-                if (Flags.enableSupervisionPackageUsageApis()) {
-                    +AutoHidingPreferenceCategory(
-                        AVAILABLE_PARENT_SUPERVISION_APPS_GROUP,
-                        R.string.available_parent_supervision_apps_group_purpose,
-                        R.string.supervision_parent_apps_title,
-                    ) order -150 +=
-                        {
-                            +SupervisionParentAppPreference(
-                                preferenceDataProvider = supervisionClient,
-                                isSupervisorAccountProvider = supervisionClient,
-                            ) order -150
-                        }
-                }
-                +NonIndexablePreferenceCategory(
-                    SUPERVISION_DYNAMIC_GROUP_1,
-                    R.string.supervision_features_group_1_purpose,
-                    R.string.device_supervision_features_title,
-                ) order -100 +=
+            +SupervisionRecoveryBannerPreference() order -250
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                +AutoHidingPreferenceCategory(
+                    AVAILABLE_PARENT_SUPERVISION_APPS_GROUP,
+                    R.string.available_parent_supervision_apps_group_purpose,
+                    R.string.supervision_parent_apps_title,
+                ) order -150 +=
                     {
-                        if (
-                            Flags.enableSupervisionPackageUsageApis() &&
-                                Flags.enableSupervisionSettingsSessionUpdates()
-                        ) {
-                            +SupervisionManageAllAppsScreen.KEY order 2
-                        }
-                    }
-                +UntitledPreferenceCategoryMetadata(
-                    SUPERVISION_DYNAMIC_GROUP_2,
-                    R.string.supervision_dynamic_group_2,
-                ) order 10 +=
-                    {
-                        +SupervisionAppStoreFiltersScreen.KEY order -100
-                        +SupervisionWebContentFiltersScreen.KEY order -50
-                    }
-            } else {
-                +SupervisionMainSwitchPreference(context, supervisionClient) order -200
-                +UntitledPreferenceCategoryMetadata(
-                    key = SUPERVISION_DYNAMIC_GROUP_1,
-                    purpose = R.string.supervision_features_group_1_purpose,
-                ) order -100 +=
-                    {
-                        +SupervisionWebContentFiltersScreen.KEY order 100
+                        +SupervisionParentAppPreference(
+                            preferenceDataProvider = supervisionClient,
+                            isSupervisorAccountProvider = supervisionClient,
+                        ) order -150
                     }
             }
+            +NonIndexablePreferenceCategory(
+                SUPERVISION_DYNAMIC_GROUP_1,
+                R.string.supervision_features_group_1_purpose,
+                R.string.device_supervision_features_title,
+            ) order -100 +=
+                {
+                    if (
+                        Flags.enableSupervisionPackageUsageApis() &&
+                            Flags.enableSupervisionSettingsSessionUpdates()
+                    ) {
+                        +SupervisionManageAllAppsScreen.KEY order 2
+                    }
+                }
+            +UntitledPreferenceCategoryMetadata(
+                SUPERVISION_DYNAMIC_GROUP_2,
+                R.string.supervision_dynamic_group_2,
+            ) order 10 +=
+                {
+                    +SupervisionAppStoreFiltersScreen.KEY order -100
+                    +SupervisionWebContentFiltersScreen.KEY order -50
+                }
+
             +UntitledPreferenceCategoryMetadata(
                 key = "pin_management_group",
                 purpose = R.string.pin_management_group_purpose,
             ) order 100 +=
                 {
-                    if (Flags.enableSupervisionSettingsUiUpdates()) {
-                        +SupervisionSetUpPinPreference() order 5
-                    }
+                    +SupervisionSetUpPinPreference() order 5
                     +SupervisionPinManagementScreen.KEY order 10
                 }
-            if (Flags.enableSupervisionSettingsUiUpdates()) {
-                +NonIndexablePreferenceCategory(
-                    ACTIVE_SUPERVISION_APPS_GROUP,
-                    R.string.active_supervision_apps_group_purpose,
-                    R.string.supervision_apps_managing_this_device_title,
-                ) order 200
-                +AutoHidingPreferenceCategory(
-                    AVAILABLE_SUPERVISION_APPS_GROUP,
-                    R.string.available_supervision_apps_group_purpose,
-                    R.string.supervision_available_apps_title,
-                ) order 300 +=
-                    {
-                        +SupervisionPromoFooterPreference(
-                            preferenceDataProvider = supervisionClient,
-                            isSupervisorAccountProvider = supervisionClient,
-                        ) order 30
-                    }
-                +SupervisionAocFooterPreference(
-                    preferenceDataProvider = supervisionClient,
-                    isSupervisorAccountProvider = supervisionClient,
-                ) order 400
-            } else {
-                +UntitledPreferenceCategoryMetadata(
-                    key = "footer_group",
-                    purpose = R.string.footer_group_purpose,
-                ) order 300 +=
-                    {
-                        +SupervisionPromoFooterPreference(
-                            preferenceDataProvider = supervisionClient,
-                            isSupervisorAccountProvider = supervisionClient,
-                        ) order 30
-                        +SupervisionAocFooterPreference(
-                            preferenceDataProvider = supervisionClient,
-                            isSupervisorAccountProvider = supervisionClient,
-                        ) order 40
-                    }
-            }
+            +NonIndexablePreferenceCategory(
+                ACTIVE_SUPERVISION_APPS_GROUP,
+                R.string.active_supervision_apps_group_purpose,
+                R.string.supervision_apps_managing_this_device_title,
+            ) order 200
+            +AutoHidingPreferenceCategory(
+                AVAILABLE_SUPERVISION_APPS_GROUP,
+                R.string.available_supervision_apps_group_purpose,
+                R.string.supervision_available_apps_title,
+            ) order 300 +=
+                {
+                    +SupervisionPromoFooterPreference(
+                        preferenceDataProvider = supervisionClient,
+                        isSupervisorAccountProvider = supervisionClient,
+                    ) order 30
+                }
+            +SupervisionAocFooterPreference(
+                preferenceDataProvider = supervisionClient,
+                isSupervisorAccountProvider = supervisionClient,
+            ) order 400
         }
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =

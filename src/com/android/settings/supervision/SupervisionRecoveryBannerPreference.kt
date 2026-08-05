@@ -17,7 +17,6 @@ package com.android.settings.supervision
 
 import android.app.supervision.SupervisionManager
 import android.app.supervision.SupervisionRecoveryInfo
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
@@ -64,9 +63,6 @@ class SupervisionRecoveryBannerPreference :
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean {
-        if (!Flags.enableSupervisionSettingsUiUpdates()) {
-            return false
-        }
         ensurePrefsInitialized(context)
         if (!context.isSupervisingCredentialSet()) {
             return false

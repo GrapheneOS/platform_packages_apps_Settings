@@ -40,7 +40,7 @@ class SupervisionSupportedAppPreference(
     private var lifecycleContext: PreferenceLifecycleContext? = null
 
     override val key: String
-        get() = if (Flags.enableSupervisionSettingsUiUpdates()) preferenceKey ?: KEY else KEY
+        get() = preferenceKey ?: KEY
 
     override val purpose: Int
         get() = R.string.web_content_filters_supported_app_purpose
@@ -51,10 +51,7 @@ class SupervisionSupportedAppPreference(
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun onCreate(context: PreferenceLifecycleContext) {
-        if (
-            Flags.enableSupportedAppsRetrievalUpdates() &&
-                Flags.enableSupervisionSettingsUiUpdates()
-        ) {
+        if (Flags.enableSupportedAppsRetrievalUpdates()) {
             this.lifecycleContext = context
             attachFooter(learnMoreLink)
         }
@@ -62,10 +59,7 @@ class SupervisionSupportedAppPreference(
 
     override fun createWidget(context: Context) =
         NonClickablePreference(context, /* attrs= */ null).apply {
-            if (
-                !Flags.enableSupportedAppsRetrievalUpdates() ||
-                    !Flags.enableSupervisionSettingsUiUpdates()
-            ) {
+            if (!Flags.enableSupportedAppsRetrievalUpdates()) {
                 val packageManager = context.packageManager
 
                 val applicationInfo =
@@ -74,9 +68,7 @@ class SupervisionSupportedAppPreference(
 
                 title = titleString
                 summary = summaryString
-                if (Flags.enableSupervisionSettingsUiUpdates()) {
-                    key = preferenceKey ?: KEY
-                }
+                key = preferenceKey ?: KEY
                 setIcon(icon)
             }
         }
@@ -85,8 +77,7 @@ class SupervisionSupportedAppPreference(
         super.bind(preference, metadata)
         if (
             Flags.enableSupportedAppsRetrievalUpdates() &&
-                Flags.enableSupervisionSettingsUiUpdates() &&
-                (preference is NonClickablePreference)
+            (preference is NonClickablePreference)
         ) {
             val packageManager = preference.context.packageManager
 

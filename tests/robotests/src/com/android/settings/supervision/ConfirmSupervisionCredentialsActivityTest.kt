@@ -280,17 +280,6 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onCreate_noSupervisingCredential_flagDisabled_startSetupActivity() {
-        setupDefaultMocks(isDeviceSecure = false)
-        mActivityController.setup()
-
-        assertThat(mActivity.isFinishing).isFalse()
-        assertThat(shadowActivity.nextStartedActivity.component?.className)
-            .isEqualTo(SetupSupervisionActivity::class.java.name)
-    }
-
-    @Test
     fun onCreate_noSupervisingCredential_noApprovalMethods_finish() {
         setupDefaultMocks(isDeviceSecure = false)
         mActivityController.setup()
@@ -300,22 +289,6 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onCreate_noSupervisingCredential_noApprovalMethods_startsSetup() {
-        setupDefaultMocks(isDeviceSecure = false)
-        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
-            .thenReturn(emptyList())
-
-        mActivityController.setup()
-
-        assertThat(mActivity.isFinishing).isFalse()
-        val nextActivity = shadowActivity.nextStartedActivity
-        assertThat(nextActivity.component?.className)
-            .isEqualTo(SetupSupervisionActivity::class.java.name)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     fun onCreate_legacyAuthController_noSupervisingCredential_oneApprovalMethod_launchesMethodAndHandlesResult() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -396,10 +369,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
     fun onCreate_noSupervisingCredential_oneApprovalMethod_launchesMethodAndHandlesResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -432,7 +402,6 @@ class ConfirmSupervisionCredentialsActivityTest {
 
     @Test
     @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
         Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
     )
@@ -467,7 +436,6 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     fun onCreate_legacyAuthController_noSupervisingCredential_oneApprovalMethod_handlingFailureResult() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -490,7 +458,6 @@ class ConfirmSupervisionCredentialsActivityTest {
 
     @Test
     @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
         Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
     )
@@ -522,10 +489,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
     fun onCreate_noSupervisingCredential_oneApprovalMethod_handlingFailureResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -554,7 +518,6 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @DisableFlags(
         Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
@@ -617,10 +580,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
     fun onCreate_noSupervisingCredential_multipleApprovalMethods_showsChooserAndHandlesResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -683,10 +643,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
-    )
+    @EnableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     fun onCreate_noSupervisingCredential_legacySession_multipleApprovalMethods_showsChooserAndHandlesResultCodeAndData() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -734,7 +691,6 @@ class ConfirmSupervisionCredentialsActivityTest {
 
     @Test
     @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
     )
@@ -786,7 +742,6 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     fun onCreate_legacyAuthController_noSupervisingCredential_multipleApprovalMethods_handlingFailureResult() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -816,10 +771,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
     fun onCreate_noSupervisingCredential_multipleApprovalMethods_handlingFailureResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -861,7 +813,6 @@ class ConfirmSupervisionCredentialsActivityTest {
 
     @Test
     @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
         Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
     )
@@ -905,23 +856,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onCreate_onStartSetupActivity_onDestroy_notStopProfile() {
-        setupDefaultMocks(isDeviceSecure = false)
-        mActivityController.setup()
-
-        assertThat(mActivity.isFinishing).isFalse()
-        assertThat(shadowActivity.nextStartedActivity.component?.className)
-            .isEqualTo(SetupSupervisionActivity::class.java.name)
-        assertThat(mActivity.mProfileStarted).isFalse()
-
-        mActivity.onDestroy()
-        verify(mockActivityManager, never()).stopProfile(any())
-    }
-
-    @Test
     @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_ALLOW_RESTRICTED_APPROVAL_METHODS,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
     )
@@ -961,7 +896,6 @@ class ConfirmSupervisionCredentialsActivityTest {
 
     @Test
     @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_ALLOW_RESTRICTED_APPROVAL_METHODS,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
     )
@@ -1170,39 +1104,6 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun getBiometricPrompt_recoveryEmailExist_showForgotPinButton_flagDisabled() {
-        setupDefaultMocks()
-        val recoveryInfo = SupervisionRecoveryInfo("email", "default", STATE_PENDING, null)
-        whenever(mockSupervisionManager.supervisionRecoveryInfo).thenReturn(recoveryInfo)
-        mActivityController.setup()
-
-        val biometricPrompt = mActivity.getBiometricPrompt()
-
-        assertThat(biometricPrompt.title)
-            .isEqualTo(mActivity.getString(R.string.supervision_pin_verification_title))
-        assertThat(biometricPrompt.isConfirmationRequired).isTrue()
-        assertThat(biometricPrompt.allowedAuthenticators)
-            .isEqualTo(BiometricManager.Authenticators.DEVICE_CREDENTIAL)
-
-        val fallbackOptions = biometricPrompt.getFallbackOptions()
-        assertThat(fallbackOptions).isNotNull()
-        assertThat(fallbackOptions).hasSize(1)
-
-        val forgotPinOption = fallbackOptions.find {
-            it.getText().toString() ==
-                mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
-        }
-        assertThat(forgotPinOption).isNotNull()
-        assertThat(forgotPinOption!!.getIconType()).isEqualTo(BiometricManager.ICON_TYPE_ACCOUNT)
-
-        mActivity.onForgotPinFallbackClicked()
-        verify(metricsRule.metricsFeatureProvider)
-            .action(mActivity, SettingsEnums.ACTION_SUPERVISION_FORGOT_PIN_DURING_PIN_INVOCATION)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun getBiometricPrompt_recoveryEmailExist_showForgotPinButton_flagEnabled() {
         setupDefaultMocks()
         setCanLaunchPinRecovery(true)
@@ -1233,24 +1134,6 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun getBiometricPrompt_recoveryInfoEmpty_noForgotPinButton_flagDisabled() {
-        setupDefaultMocks()
-        whenever(mockSupervisionManager.supervisionRecoveryInfo).thenReturn(null)
-        mActivityController.setup()
-
-        val biometricPrompt = mActivity.getBiometricPrompt()
-
-        assertThat(biometricPrompt.title)
-            .isEqualTo(mActivity.getString(R.string.supervision_pin_verification_title))
-        assertThat(biometricPrompt.isConfirmationRequired).isTrue()
-        assertThat(biometricPrompt.allowedAuthenticators)
-            .isEqualTo(BiometricManager.Authenticators.DEVICE_CREDENTIAL)
-        assertThat(biometricPrompt.getFallbackOptions()).isEmpty()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun getBiometricPrompt_recoveryInfoEmpty_noForgotPinButton_flagEnabled() {
         setupDefaultMocks()
         setCanLaunchPinRecovery(false)
@@ -1267,7 +1150,6 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
     fun getBiometricPrompt_withApprovalMethods_showsFallbackOptions() {
         setupDefaultMocks()
@@ -1328,10 +1210,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
-    )
+    @EnableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
     fun getBiometricPrompt_withApprovalMethods_showsFallbackOptionsAndForwardResultData() {
         setupDefaultMocks()
         val activityInfo1 =
@@ -1398,29 +1277,6 @@ class ConfirmSupervisionCredentialsActivityTest {
         val biometricPrompt = mActivity.getBiometricPrompt()
 
         val fallbackOptions = biometricPrompt.getFallbackOptions()
-        assertThat(fallbackOptions).isEmpty()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun getBiometricPrompt_flagDisabled_withApprovalMethods_showsNoFallbackOptions() {
-        setupDefaultMocks()
-        val activityInfo1 =
-            ActivityInfo().apply {
-                packageName = "pkg"
-                name = "Activity1"
-            }
-        val resolveInfo1 =
-            ResolveInfo().apply {
-                activityInfo = activityInfo1
-                nonLocalizedLabel = "Method 1"
-            }
-        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
-            .thenReturn(listOf(resolveInfo1))
-        mActivityController.setup()
-        val biometricPrompt = mActivity.getBiometricPrompt()
-        val fallbackOptions = biometricPrompt.getFallbackOptions()
-
         assertThat(fallbackOptions).isEmpty()
     }
 
@@ -1565,20 +1421,6 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(SupervisionAuthController.getInstance(context).isSessionActive(mActivity.taskId))
             .isTrue()
         assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onCreate_noSupervisingUser_flagDisabled_triggersErrorHandler() {
-        // Arrange: Return empty list so supervisingUserHandle() returns null
-        mockUserManager.stub { on { users } doReturn emptyList() }
-
-        // Act
-        mActivityController.setup()
-
-        // Assert: Activity finishes with RESULT_CANCELED
-        assertThat(mActivity.isFinishing).isTrue()
-        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
     }
 
     @Test

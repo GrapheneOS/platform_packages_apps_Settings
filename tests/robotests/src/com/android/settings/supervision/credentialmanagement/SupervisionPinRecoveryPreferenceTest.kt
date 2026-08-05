@@ -140,15 +140,6 @@ class SupervisionPinRecoveryPreferenceTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagDisabled_SettingsUiUpdates_recoveryNotExist_notAvailable() {
-        whenever(mockSupervisionManager.supervisionRecoveryInfo).thenReturn(null)
-
-        assertThat(preference.isAvailable(mContext)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun flagEnabled_SettingsUiUpdates_recoveryNotExist_notAvailable() {
         setCanLaunchPinRecovery(false)
 
@@ -156,38 +147,6 @@ class SupervisionPinRecoveryPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun pinRecoveryScreenEnabled_uiUpdatesDisabled_recoveryInfoExist_isAvailable() {
-        val recoveryInfo =
-            SupervisionRecoveryInfo(
-                /* accountName */ "email",
-                /* accountType */ "default",
-                /* state */ STATE_PENDING,
-                /* accountData */ null,
-            )
-        whenever(mockSupervisionManager.supervisionRecoveryInfo).thenReturn(recoveryInfo)
-
-        assertThat(preference.isAvailable(mContext)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagDisabled_SettingsUiUpdates_recoveryInfoExist_isAvailable() {
-        val recoveryInfo =
-            SupervisionRecoveryInfo(
-                /* accountName */ "email",
-                /* accountType */ "default",
-                /* state */ STATE_PENDING,
-                /* accountData */ null,
-            )
-        whenever(mockSupervisionManager.supervisionRecoveryInfo).thenReturn(recoveryInfo)
-
-        assertThat(preference.isAvailable(mContext)).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun flagEnabled_SettingsUiUpdates_recoveryInfoExist_isAvailable() {
         val recoveryInfo =
             SupervisionRecoveryInfo(
@@ -202,38 +161,6 @@ class SupervisionPinRecoveryPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun pinRecoveryScreenEnabled_uiUpdatesDisabled_recoveryVerified_isAvailable() {
-        val recoveryInfo =
-            SupervisionRecoveryInfo(
-                /* accountName */ "email",
-                /* accountType */ "default",
-                /* state */ STATE_VERIFIED,
-                /* accountData */ null,
-            )
-        whenever(mockSupervisionManager.supervisionRecoveryInfo).thenReturn(recoveryInfo)
-
-        assertThat(preference.isAvailable(mContext)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagDisabled_SettingsUiUpdates_recoveryVerified_isAvailable() {
-        val recoveryInfo =
-            SupervisionRecoveryInfo(
-                /* accountName */ "email",
-                /* accountType */ "default",
-                /* state */ STATE_VERIFIED,
-                /* accountData */ null,
-            )
-        whenever(mockSupervisionManager.supervisionRecoveryInfo).thenReturn(recoveryInfo)
-
-        assertThat(preference.isAvailable(mContext)).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun flagEnabled_SettingsUiUpdates_recoveryVerified_isAvailable() {
         val recoveryInfo =
             SupervisionRecoveryInfo(
@@ -290,7 +217,6 @@ class SupervisionPinRecoveryPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onRecoveryFlowComplete_uiUpdatesFlagEnabled_notifiesPreferenceChange() {
         // This test verifies that when the UI updates flag is enabled, a preference change
         // notification is sent after the recovery flow completes.
@@ -303,21 +229,6 @@ class SupervisionPinRecoveryPreferenceTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onRecoveryFlowComplete_uiUpdatesFlagDisabled_doesNotNotifyPreferenceChange() {
-        // This test verifies that when the UI updates flag is disabled, no preference change
-        // notification is sent after the recovery flow completes.
-
-        // Trigger the completion callback.
-        preference.onRecoveryFlowComplete(ActivityResult(Activity.RESULT_OK, null))
-
-        // Verify that notifyPreferenceChange is never called.
-        verify(mockLifeCycleContext, never())
-            .notifyPreferenceChange(SupervisionPinRecoveryPreference.KEY)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onRecoveryFlowComplete_flowCanceledAndPinNotDeleted_backPressedIsNotCalled() {
         setHasSupervisingCredential(true)
         preference.onRecoveryFlowComplete(ActivityResult(Activity.RESULT_CANCELED, null))
@@ -325,7 +236,6 @@ class SupervisionPinRecoveryPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onRecoveryFlowComplete_flowCanceledAndPinDeleted_backPressedIsCalled() {
         setHasSupervisingCredential(false)
         preference.onRecoveryFlowComplete(ActivityResult(Activity.RESULT_CANCELED, null))

@@ -16,7 +16,6 @@
 package com.android.settings.supervision
 
 import android.app.supervision.SupervisionManager
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
 import android.text.SpannableString
@@ -56,10 +55,6 @@ class SupervisionDashboardFragment : CatalystFragment() {
     public override fun onResume() {
         super.onResume()
 
-        if (!Flags.enableSupervisionSettingsUiUpdates()) {
-            return
-        }
-
         // Fetch fresh preference data.
         val supervisionClient = getSupervisionClient(requireContext())
         lifecycleScope.launch {
@@ -86,10 +81,6 @@ class SupervisionDashboardFragment : CatalystFragment() {
     @VisibleForTesting(otherwise = VisibleForTesting.PROTECTED)
     public override fun refreshDashboardTiles(tag: String) {
         super.refreshDashboardTiles(tag)
-
-        if (!Flags.enableSupervisionSettingsUiUpdates()) {
-            return
-        }
 
         // Refresh dynamic preference overrides.
         // Doing this here ensures that the values do not get overridden if there is

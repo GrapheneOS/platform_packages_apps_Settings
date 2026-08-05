@@ -64,10 +64,7 @@ class SupervisionPinManagementScreen :
         get() = ACTION_SUPERVISION_MANAGE_PIN
 
     override val title: Int
-        get() =
-            if (Flags.enableSupervisionSettingsUiUpdates())
-                R.string.supervision_manage_pin_preference_title
-            else R.string.supervision_pin_management_preference_title
+        get() = R.string.supervision_manage_pin_preference_title
 
     override val screenTitle: Int
         get() = R.string.supervision_pin_management_screen_title
@@ -104,8 +101,7 @@ class SupervisionPinManagementScreen :
     override fun getSummary(context: Context): CharSequence? {
         if (
             !Flags.enableSupervisionPinRecoveryScreen() ||
-                (Flags.enableSupervisionSettingsUiUpdates() &&
-                    !context.shouldDisplayPinRecoveryReminders())
+            !context.shouldDisplayPinRecoveryReminders()
         ) {
             return null
         }
@@ -126,21 +122,8 @@ class SupervisionPinManagementScreen :
 
     // TODO(b/409837094): get icon with dynamic color.
     override fun getIcon(context: Context): Int {
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            return if (context.shouldDisplayPinRecoveryReminders()) R.drawable.exclamation_icon
-            else R.drawable.ic_pin_outline
-        }
-        if (Flags.enableSupervisionPinRecoveryScreen()) {
-            val recoveryInfo =
-                context
-                    .getSystemService(SupervisionManager::class.java)
-                    ?.getSupervisionRecoveryInfo()
-            if (recoveryInfo == null || recoveryInfo.state == STATE_PENDING) {
-                // if recovery is not fully setup.
-                return R.drawable.exclamation_icon
-            }
-        }
-        return R.drawable.ic_pin_outline
+        return if (context.shouldDisplayPinRecoveryReminders()) R.drawable.exclamation_icon
+        else R.drawable.ic_pin_outline
     }
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =

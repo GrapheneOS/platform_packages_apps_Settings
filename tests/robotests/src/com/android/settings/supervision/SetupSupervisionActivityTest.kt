@@ -277,19 +277,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onCreate_withoutUiUpdates_existingSupervisingLock_canceled() {
-        shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
-
-        ActivityScenario.launchActivityForResult(SetupSupervisionActivity::class.java).use {
-            scenario ->
-            assertThat(scenario.state).isEqualTo(Lifecycle.State.DESTROYED)
-            assertThat(scenario.result.resultCode).isEqualTo(RESULT_CANCELED)
-        }
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onCreate_existingSupervisedUserAndExistingSupervisingLock_canceled() {
         mockSupervisionManager.stub { on { isSupervisionEnabled } doReturn true }
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
@@ -302,7 +289,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onCreate_existingSupervisingLock_startsConfirmCredentialsActivity() {
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
 
@@ -316,7 +302,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onConfirmCredentialsResult_ok_setsResultOkAndEnablesSupervision() {
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
 
@@ -338,7 +323,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onConfirmCredentialsResult_ok_logsMetrics() {
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
 
@@ -361,7 +345,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onConfirmCredentialsResult_canceled_setsResultCanceled() {
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
 
@@ -383,24 +366,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onResume_withoutUiUpdates_existingSupervisingLock_finishes() {
-        shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
-
-        ActivityScenario.launchActivityForResult(SetupSupervisionActivity::class.java).use {
-            scenario ->
-            scenario.moveToState(Lifecycle.State.STARTED)
-
-            shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
-            scenario.moveToState(Lifecycle.State.RESUMED)
-
-            scenario.onActivity { activity -> assertThat(activity.isFinishing).isTrue() }
-            assertThat(scenario.result.resultCode).isEqualTo(RESULT_OK)
-        }
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onResume_existingSupervisingLock_doesNotFinish() {
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
 
@@ -416,10 +381,7 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
     fun onSetLockResult_startsRecoveryActivity() = runTest {
         whenever(mockISupervisionManager.canLaunchPinRecovery(any())).thenReturn(false)
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
@@ -444,10 +406,7 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
     fun onSetLockResult_logsMetrics() = runTest {
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
 
@@ -513,10 +472,7 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
     fun canLaunchPinRecovery_onPinRecoveryResultOk_finishesOk() = runTest {
         whenever(mockISupervisionManager.canLaunchPinRecovery(any())).thenReturn(false)
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
@@ -555,10 +511,7 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
     fun canLaunchPinRecovery_onPinRecoveryResultCancelled_finishesOkWithLog() = runTest {
         whenever(mockISupervisionManager.canLaunchPinRecovery(any())).thenReturn(false)
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
@@ -597,10 +550,7 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN,
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PIN_RECOVERY_SCREEN)
     fun canNotLaunchPinRecovery_finishesWithoutStartingPinRecovery() = runTest {
         whenever(mockISupervisionManager.canLaunchPinRecovery(any())).thenReturn(true)
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
@@ -648,7 +598,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onCreate_multipleProfilesExist_showsErrorDialog() {
         mockUserManager.stub {
             on { userProfiles } doReturn
@@ -680,7 +629,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onIntroductionScreen_nextButton_enablesSupervision() = runTest {
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
         mockUserManager.stub {
@@ -707,7 +655,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onIntroductionScreen_cancelButton_finishesActivity() {
         shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, false)
         mockUserManager.stub { on { users } doReturn emptyList() }
@@ -732,7 +679,6 @@ class SetupSupervisionActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onCreate_onScreenRotation_keepsPinIntroductionUi() {
         mockUserManager.stub { on { users } doReturn emptyList() }
         ActivityScenario.launch(SetupSupervisionActivity::class.java).use { scenario ->

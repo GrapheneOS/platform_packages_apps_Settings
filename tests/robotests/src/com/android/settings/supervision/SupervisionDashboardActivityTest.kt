@@ -131,36 +131,6 @@ class SupervisionDashboardActivityTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun supervisionRoleHolderExists_redirectIntentResolved_redirect() = runTest {
-        mockRoleManager.stub {
-            on { getRoleHolders(any()) } doReturn listOf(TEST_SUPERVISION_PACKAGE)
-        }
-        setUpRedirectActivityComponent(DEFAULT_SUPERVISION_PACKAGE, INTERSTITIAL_REDIRECT_ACTION)
-
-        val activityScenario = ActivityScenario.launch(SupervisionDashboardActivity::class.java)
-        activityScenario.onActivity { activity ->
-            assertThat(shadowOf(activity).nextStartedActivity.action)
-                .isEqualTo(INTERSTITIAL_REDIRECT_ACTION)
-            assertThat(activity.isFinishing).isTrue()
-        }
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun supervisionPackageIsProfileOwner_redirectIntentResolved_redirect() = runTest {
-        shadowDpm.setProfileOwner(ComponentName.unflattenFromString(DEFAULT_SUPERVISION_COMPONENT))
-        setUpRedirectActivityComponent(DEFAULT_SUPERVISION_PACKAGE, INTERSTITIAL_REDIRECT_ACTION)
-
-        val activityScenario = ActivityScenario.launch(SupervisionDashboardActivity::class.java)
-        activityScenario.onActivity { activity ->
-            assertThat(shadowOf(activity).nextStartedActivity.action)
-                .isEqualTo(INTERSTITIAL_REDIRECT_ACTION)
-            assertThat(activity.isFinishing).isTrue()
-        }
-    }
-
-    @Test
     fun supervisionRoleHolderExists_redirectIntentNotResolved_doNotRedirect() = runTest {
         mockRoleManager.stub {
             on { getRoleHolders(any()) } doReturn listOf(TEST_SUPERVISION_PACKAGE)

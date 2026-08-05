@@ -91,10 +91,7 @@ class SupervisionSetupRecoveryPreference :
 
     @DrawableRes
     override fun getIcon(context: Context): Int {
-        if (
-            Flags.enableSupervisionSettingsUiUpdates() &&
-                !context.shouldDisplayPinRecoveryReminders()
-        ) {
+        if (!context.shouldDisplayPinRecoveryReminders()) {
             return 0
         }
         return R.drawable.exclamation_icon
