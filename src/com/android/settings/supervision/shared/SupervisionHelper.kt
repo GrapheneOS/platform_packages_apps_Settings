@@ -20,7 +20,6 @@ import android.app.admin.DevicePolicyManager
 import android.app.role.RoleManager
 import android.app.supervision.ISupervisionManager
 import android.app.supervision.SupervisionManager
-import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
@@ -133,14 +132,6 @@ fun Context.deleteSupervisionData(disableSupervision: Boolean): Boolean {
     val supervisionManager = getSystemService(SupervisionManager::class.java)
     if (userManager == null || supervisionManager == null) {
         Log.e(TAG, "Can't delete supervision data; system services cannot be found.")
-        return false
-    }
-
-    if (
-        !Flags.enableSupervisionSettingsUiUpdates() &&
-            areAnyUsersExceptCurrentSupervised(supervisionManager, userManager)
-    ) {
-        Log.e(TAG, "Can't delete supervision data; one or more users on the device are supervised.")
         return false
     }
 

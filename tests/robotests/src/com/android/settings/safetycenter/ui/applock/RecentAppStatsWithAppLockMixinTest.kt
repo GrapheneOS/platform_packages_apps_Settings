@@ -40,9 +40,11 @@ import org.mockito.ArgumentMatchers.any
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.ArgumentMatchers.anyLong
 import org.mockito.Mock
-import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.spy
 import org.mockito.MockitoAnnotations
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.stub
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
@@ -166,6 +168,47 @@ class RecentAppStatsWithAppLockMixinTest {
         assertThat(result[0].mUsageStats.packageName).isEqualTo("pkg.B")
         assertThat(result[1].mUsageStats.packageName).isEqualTo("pkg.A")
         assertThat(result[2].mUsageStats.packageName).isEqualTo("pkg.C")
+    }
+
+    /**
+     * Verifies that initializing [RecentAppStatsWithAppLockMixin] with an explicitly injected
+     * [ApplicationsState] uses that instance instead of relying on the singleton.
+     */
+    @Test
+    fun loadDisplayableRecentApps_withInjectedApplicationsState_usesInjectedInstance() {
+        // Arrange: Create a mock ApplicationsState and inject it into
+        // RecentAppStatsWithAppLockMixin
+        val mockApplicationsState = mock<ApplicationsState>()
+        val mixinWithInjectedState =
+            RecentAppStatsWithAppLockMixin(
+                mContext,
+                maximumApps = 3,
+                applicationsState = mockApplicationsState,
+            )
+
+        val packageName = "pkg.injected"
+        val appInfo =
+            ApplicationInfo().apply {
+                this.packageName = packageName
+                this.uid = UserHandle.getUid(UserHandle.myUserId(), 12345)
+                this.isAppLockSupported = true
+                this.isAppLockEnabled = false
+            }
+        val appEntry = ApplicationsState.AppEntry(mContext, appInfo, 1)
+
+        mockApplicationsState.stub {
+            on { getEntry(packageName, UserHandle.myUserId()) } doReturn appEntry
+        }
+
+        addUsageStats(packageName, System.currentTimeMillis())
+
+        // Act: Load recent displayable apps
+        mixinWithInjectedState.loadDisplayableRecentApps(3)
+
+        // Assert: Verify recentApps contains the app loaded via the injected ApplicationsState mock
+        assertThat(mixinWithInjectedState.recentApps).hasSize(1)
+        assertThat(mixinWithInjectedState.recentApps[0].mUsageStats.packageName)
+            .isEqualTo(packageName)
     }
 
     private fun setupMockApp(packageName: String, isSupported: Boolean, isEnabled: Boolean) {

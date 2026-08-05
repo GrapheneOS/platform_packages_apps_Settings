@@ -86,10 +86,6 @@ class SupervisionDeletePinPreference() :
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun getTitle(context: Context): CharSequence {
-        if (!Flags.enableSupervisionSettingsUiUpdates()) {
-            return context.getString(R.string.supervision_delete_pin_preference_title)
-        }
-
         if (context.supervisionRoleHolders.isEmpty()) {
             val turnOffControlsLabel =
                 context.getString(R.string.supervision_delete_pin_turn_off_controls_button_label)
@@ -149,26 +145,6 @@ class SupervisionDeletePinPreference() :
                 .setTitle(R.string.supervision_delete_pin_error_header)
                 .setMessage(R.string.supervision_delete_pin_error_message)
                 .setPositiveButton(R.string.okay, null)
-            showDialog(builder)
-            return
-        }
-
-        if (!Flags.enableSupervisionSettingsUiUpdates()) {
-            if (context.areAnyUsersExceptCurrentSupervised(supervisionManager, userManager)) {
-                builder
-                    .setTitle(R.string.supervision_delete_pin_supervision_enabled_header)
-                    .setMessage(R.string.supervision_delete_pin_supervision_enabled_message)
-                    .setPositiveButton(R.string.okay, null)
-                    .setNegativeButton(R.string.learn_more, { _, _ -> onLearnMore() })
-            } else {
-                builder
-                    .setTitle(R.string.supervision_delete_pin_confirm_header)
-                    .setMessage(R.string.supervision_delete_pin_confirm_message)
-                    .setPositiveButton(R.string.supervision_delete_button_label) { _, _ ->
-                        onConfirmDeleteClick()
-                    }
-                    .setNegativeButton(R.string.cancel, null)
-            }
             showDialog(builder)
             return
         }
@@ -306,14 +282,6 @@ class SupervisionDeletePinPreference() :
 
     fun onPinConfirmed(resultCode: Int) {
         if (resultCode == Activity.RESULT_OK) {
-            if (!Flags.enableSupervisionSettingsUiUpdates()) {
-                deleteSupervisionData(
-                    lifeCycleContext,
-                    disableSupervision = true,
-                    ACTION_SUPERVISION_DELETE_PIN,
-                )
-                return
-            }
 
             val roleHolders = lifeCycleContext.supervisionRoleHolders
             val supervisionManager =
@@ -366,10 +334,7 @@ class SupervisionDeletePinPreference() :
         logAction: Int,
     ) {
         if (lifeCycleContext.deleteSupervisionData(disableSupervision)) {
-            if (Flags.enableSupervisionSettingsUiUpdates()) {
-                clearBannerDismissalState(lifecycleContext)
-            }
-
+            clearBannerDismissalState(lifecycleContext)
             showDeletePinSuccessToast(lifeCycleContext)
             lifeCycleContext.notifyPreferenceChange(KEY)
             logAction(lifeCycleContext, logAction)

@@ -19,7 +19,6 @@ import android.app.Application
 import android.app.role.RoleManager
 import android.app.role.RoleManager.ROLE_SYSTEM_SUPERVISION
 import android.app.settings.SettingsEnums
-import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
@@ -116,28 +115,13 @@ class SupervisionWebContentFiltersBrowserSupportedAppsScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagEnabled() {
-        assertThat(browserSupportedAppsScreen.isAvailable(context)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagDisabled() {
-        assertThat(browserSupportedAppsScreen.isAvailable(context)).isFalse()
-    }
-
-    @Test
     fun getMetricsCategory() {
         assertThat(browserSupportedAppsScreen.getMetricsCategory())
             .isEqualTo(SettingsEnums.SUPERVISION_WEB_CONTENT_FILTERS_BROWSER_SUPPORTED_APPS)
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        LibFlags.FLAG_IS_EXPRESSIVE_DESIGN_ENABLED,
-    )
+    @EnableFlags(LibFlags.FLAG_IS_EXPRESSIVE_DESIGN_ENABLED)
     fun supportedAppsPreferences() {
         browserSupportedAppsScreen.launchFragmentScenario().onFragment { fragment ->
             InstrumentationRegistry.getInstrumentation().waitForIdleSync()
@@ -168,7 +152,6 @@ class SupervisionWebContentFiltersBrowserSupportedAppsScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun footerPreference() {
         browserSupportedAppsScreen.launchFragmentScenario().onFragment { fragment ->
             val footerPreference: FooterPreference =

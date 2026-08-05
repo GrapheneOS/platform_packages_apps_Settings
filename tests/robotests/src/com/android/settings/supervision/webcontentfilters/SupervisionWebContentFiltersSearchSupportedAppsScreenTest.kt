@@ -19,7 +19,6 @@ import android.app.Application
 import android.app.role.RoleManager
 import android.app.role.RoleManager.ROLE_SYSTEM_SUPERVISION
 import android.app.settings.SettingsEnums
-import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
@@ -96,26 +95,12 @@ class SupervisionWebContentFiltersSearchSupportedAppsScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagEnabled() {
-        assertThat(searchSupportedAppsScreen.isAvailable(context)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun flagDisabled() {
-        assertThat(searchSupportedAppsScreen.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun getMetricsCategory() {
         assertThat(searchSupportedAppsScreen.getMetricsCategory())
             .isEqualTo(SettingsEnums.SUPERVISION_WEB_CONTENT_FILTERS_SEARCH_SUPPORTED_APPS)
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun footerPreference() {
         searchSupportedAppsScreen.launchFragmentScenario().onFragment { fragment ->
             val footerPreference: FooterPreference =

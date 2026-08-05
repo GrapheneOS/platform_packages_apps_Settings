@@ -224,7 +224,6 @@ class SupervisionPromoFooterPreferenceTest {
         }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onResume_notifyParentOnVisibilityChange() = testScope.runTest {
         val promoPreference =
             SupervisionPromoFooterPreference(

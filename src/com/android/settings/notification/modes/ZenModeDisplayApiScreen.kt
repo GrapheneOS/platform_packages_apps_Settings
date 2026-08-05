@@ -51,7 +51,7 @@ class ZenModeDisplayApiScreen :
             prepareScreenExtras { extras -> modeToExtras(extras) }
         }
 
-        preconditions("In order to edit its display settings, the mode must be enabled") {
+        precondition("In order to edit its display settings, the mode must be enabled") {
             validateMode(
                 setOf(
                     ZenModeApiScreenBase.Validation.IS_ENABLED,

@@ -17,6 +17,7 @@
 package com.android.settings.connecteddevice.associateddevice;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 import static com.android.settings.core.BasePreferenceController.DISABLED_FOR_USER;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -30,6 +31,7 @@ import static org.mockito.Mockito.verify;
 import android.companion.AssociationInfo;
 import android.companion.CompanionDeviceManager;
 import android.content.Context;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
@@ -44,7 +46,6 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
-@EnableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
 public class AssociatedDeviceScreenAutomationControllerTest {
 
     @Rule
@@ -65,15 +66,35 @@ public class AssociatedDeviceScreenAutomationControllerTest {
     }
 
     @Test
-    public void getAvailabilityStatus_nullAssociation_returnsDisabledForUser() {
+    @EnableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+    public void getAvailabilityStatus_nullAssociation_returnsConditionallyUnavailable() {
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    @DisableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+    public void getAvailabilityStatus_flagDisabled_returnsDisabledForUser() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_FOR_USER);
     }
 
     @Test
-    public void getAvailabilityStatus_nonNullAssociation_returnsAvailable() {
-        AssociationInfo associationInfo = createAssociationInfo(1, new int[0]);
+    @EnableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+    public void getAvailabilityStatus_nonNullAssociation_hasRequestedTrustType_returnsAvailable() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[0], new int[]{
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION
+        });
         mController.init(associationInfo);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    @EnableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+    public void getAvailabilityStatus_nonNullAssociation_noRequestedTrustType_returnsUnavailable() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[0], new int[]{
+                CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+        });
+        mController.init(associationInfo);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test
@@ -142,9 +163,18 @@ public class AssociatedDeviceScreenAutomationControllerTest {
     }
 
     private AssociationInfo createAssociationInfo(int id, int[] trustTypes) {
+        return createAssociationInfo(id, trustTypes, new int[]{
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION,
+                CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+        });
+    }
+
+    private AssociationInfo createAssociationInfo(
+        int id,int[] trustTypes, int[] requestedTrustTypes) {
         return new AssociationInfo.Builder(id, 0, "com.android.settings")
                 .setDisplayName("Device")
                 .setTrustTypes(trustTypes)
+                .setRequestedTrustTypes(requestedTrustTypes)
                 .build();
     }
 }

@@ -262,35 +262,6 @@ class SupervisionWebContentFiltersScreenTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun supportedApps() {
-        supervisionWebContentFiltersScreen.launchFragmentScenario().onFragment { fragment ->
-            val summaryString =
-                StringUtil.getIcuPluralsString(
-                    context,
-                    4,
-                    R.string.supervision_web_content_filters_switch_summary,
-                )
-            InstrumentationRegistry.getInstrumentation().waitForIdleSync()
-            val safeSitesSwitch: SwitchPreferenceCompat =
-                fragment.findPreference(SupervisionSafeSitesSwitchPreference.Companion.KEY)!!
-
-            assertThat(safeSitesSwitch.summaryOn).isEqualTo(summaryString)
-            assertThat(safeSitesSwitch.summaryOff).isEqualTo(summaryString)
-
-            val broswerFilterGroup: PreferenceGroup =
-                fragment.findPreference("browser_filters_group")!!
-            assertThat(broswerFilterGroup.preferenceCount).isEqualTo(5)
-
-            val supportedApp: Preference = broswerFilterGroup.getPreference(1)
-
-            assertThat(supportedApp.title).isEqualTo("Supported app")
-            assertThat(supportedApp.summary).isEqualTo("App summary")
-        }
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @DisableFlags(Flags.FLAG_UPDATE_WEB_CONTENT_FILTERS_SUPPORTED_APPS_TITLE)
     fun browserSupportedAppsEntryTitle() {
         supervisionWebContentFiltersScreen.launchFragmentScenario().onFragment { fragment ->
@@ -311,10 +282,7 @@ class SupervisionWebContentFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        Flags.FLAG_UPDATE_WEB_CONTENT_FILTERS_SUPPORTED_APPS_TITLE,
-    )
+    @EnableFlags( Flags.FLAG_UPDATE_WEB_CONTENT_FILTERS_SUPPORTED_APPS_TITLE)
     fun browserSupportedAppsEntryTitle_updatesEnabled() {
         supervisionWebContentFiltersScreen.launchFragmentScenario().onFragment { fragment ->
             val title =
@@ -334,7 +302,6 @@ class SupervisionWebContentFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun filterDisabled_browserSupportedAppsEntryDisabledWithGreyedOutIcon() {
         supervisionWebContentFiltersScreen.launchFragmentScenario().onFragment { fragment ->
             InstrumentationRegistry.getInstrumentation().waitForIdleSync()
@@ -377,7 +344,6 @@ class SupervisionWebContentFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun filterEnabled_browserSupportedAppsEntryEnabledWithColoredIcon() {
         supervisionWebContentFiltersScreen.launchFragmentScenario().onFragment { fragment ->
             InstrumentationRegistry.getInstrumentation().waitForIdleSync()
@@ -437,7 +403,6 @@ class SupervisionWebContentFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @DisableFlags(Flags.FLAG_UPDATE_WEB_CONTENT_FILTERS_SUPPORTED_APPS_TITLE)
     fun searchSupportedAppsEntryTitle() {
         supervisionWebContentFiltersScreen.launchFragmentScenario().onFragment { fragment ->
@@ -458,10 +423,7 @@ class SupervisionWebContentFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
-        Flags.FLAG_UPDATE_WEB_CONTENT_FILTERS_SUPPORTED_APPS_TITLE,
-    )
+    @EnableFlags(Flags.FLAG_UPDATE_WEB_CONTENT_FILTERS_SUPPORTED_APPS_TITLE)
     fun searchSupportedAppsEntryTitle_updatesEnabled() {
         supervisionWebContentFiltersScreen.launchFragmentScenario().onFragment { fragment ->
             val title =

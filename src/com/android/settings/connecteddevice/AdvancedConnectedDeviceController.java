@@ -17,15 +17,22 @@ package com.android.settings.connecteddevice;
 
 import static com.android.settingslib.drawer.TileUtils.IA_SETTINGS_ACTION;
 
+import android.companion.AssociationInfo;
+import android.companion.CompanionDeviceManager;
+import android.companion.Flags;
 import android.content.Context;
 import android.content.Intent;
 import android.provider.Settings;
 
+import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
+import com.android.settings.connecteddevice.associateddevice.AssociatedDeviceUtil;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.nfc.NfcPreferenceController;
+
+import java.util.List;
 
 /**
  * Controller that used to show which component is available
@@ -48,7 +55,23 @@ public class AdvancedConnectedDeviceController extends BasePreferenceController 
 
     @Override
     public CharSequence getSummary() {
-        return mContext.getText(getConnectedDevicesSummaryResourceId(mContext));
+        return getSummary(mContext);
+    }
+
+    /**
+     * Get Connected Devices summary text with screen automation suffix formatting if applicable.
+     */
+    @NonNull
+    public static CharSequence getSummary(@NonNull Context context) {
+        final int resId = getConnectedDevicesSummaryResourceId(context);
+        final CharSequence summary = context.getText(resId);
+        if (hasTrustedScreenAutomationAssociation(context)) {
+            return context.getString(
+                R.string.connection_preferences_summary_with_automation,
+                summary,
+                context.getString(R.string.automation));
+        }
+        return summary;
     }
 
     /**
@@ -124,6 +147,42 @@ public class AdvancedConnectedDeviceController extends BasePreferenceController 
         }
 
         return resId;
+    }
+
+    private static boolean hasTrustedScreenAutomationAssociation(Context context) {
+        if (!Flags.trustPairing()) {
+            return false;
+        }
+        final CompanionDeviceManager companionDeviceManager =
+                context.getSystemService(CompanionDeviceManager.class);
+        if (companionDeviceManager == null) {
+            return false;
+        }
+        final List<AssociationInfo> associations = companionDeviceManager.getAllAssociations();
+        if (associations == null) {
+            return false;
+        }
+        for (AssociationInfo association : associations) {
+            if (AssociatedDeviceUtil.hasRequestedTrustType(
+                    association, CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION)
+                    && isTrustTypeEnabled(association,
+                    CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static boolean isTrustTypeEnabled(AssociationInfo association, int targetType) {
+        final int[] trustTypes = association.getTrustTypes();
+        if (trustTypes != null) {
+            for (final int t : trustTypes) {
+                if (t == targetType) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 }
 // LINT.ThenChange(AdvancedConnectedDeviceScreen.kt,

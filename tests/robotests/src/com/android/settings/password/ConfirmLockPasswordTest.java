@@ -49,6 +49,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.UserHandle;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.service.remotelockscreenvalidation.IRemoteLockscreenValidationCallback;
 import android.service.remotelockscreenvalidation.RemoteLockscreenValidationClient;
 import android.text.InputType;
@@ -62,6 +64,7 @@ import androidx.test.core.app.ApplicationProvider;
 import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.R;
 import com.android.settings.SetupRedactionInterstitial;
+import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
@@ -74,6 +77,7 @@ import com.google.android.setupcompat.partnerconfig.PartnerConfigHelper;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Ignore;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.ArgumentCaptor;
@@ -99,6 +103,9 @@ import java.time.Duration;
         SettingsShadowResources.class
 })
 public class ConfirmLockPasswordTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Mock
     CredentialCheckResultTracker mCredentialCheckResultTracker;
@@ -215,6 +222,162 @@ public class ConfirmLockPasswordTest {
         ImeAwareTextInputEditText editText = activity.findViewById(R.id.password_entry);
         assertThat(editText.getInputType()).isEqualTo(
                 InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_VARIATION_PASSWORD);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_FOOTER_BUTTONS_ON_PASSWORD_CONFIRM)
+    public void secondaryButton_remoteValidation_emptyEntry_showsForgotPinAndCancels()
+            throws Exception {
+        TestUtils.setGlifExpressiveInPartnerConfigHelper();
+        SettingsShadowResources.overrideResource(
+                R.bool.config_show_footer_buttons_on_password_confirmation_screen, true);
+        ConfirmDeviceCredentialBaseActivity activity =
+                buildConfirmDeviceCredentialBaseActivity(
+                        ConfirmLockPassword.class,
+                        createRemoteLockscreenValidationIntent(
+                                KeyguardManager.PIN, VALID_REMAINING_ATTEMPTS));
+        ConfirmLockPasswordFragment fragment =
+                (ConfirmLockPasswordFragment) getConfirmDeviceCredentialBaseFragment(activity);
+
+        assertThat(fragment.mFooterBarMixin).isNotNull();
+        com.google.android.setupcompat.template.FooterButton secondaryButton =
+                fragment.mFooterBarMixin.getSecondaryButton();
+        assertThat(secondaryButton).isNotNull();
+        assertThat(secondaryButton.getText().toString())
+                .isEqualTo(mContext.getString(R.string.lockpassword_forgot_pin));
+
+        secondaryButton.onClick(null);
+        assertThat(activity.isFinishing()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_FOOTER_BUTTONS_ON_PASSWORD_CONFIRM)
+    public void secondaryButton_remoteValidation_withEntry_showsClearAndClearsText()
+            throws Exception {
+        TestUtils.setGlifExpressiveInPartnerConfigHelper();
+        SettingsShadowResources.overrideResource(
+                R.bool.config_show_footer_buttons_on_password_confirmation_screen, true);
+        ConfirmDeviceCredentialBaseActivity activity =
+                buildConfirmDeviceCredentialBaseActivity(
+                        ConfirmLockPassword.class,
+                        createRemoteLockscreenValidationIntent(
+                                KeyguardManager.PIN, VALID_REMAINING_ATTEMPTS));
+        ConfirmLockPasswordFragment fragment =
+                (ConfirmLockPasswordFragment) getConfirmDeviceCredentialBaseFragment(activity);
+
+        ImeAwareTextInputEditText editText = activity.findViewById(R.id.password_entry);
+        editText.setText("1234");
+
+        com.google.android.setupcompat.template.FooterButton secondaryButton =
+                fragment.mFooterBarMixin.getSecondaryButton();
+        assertThat(secondaryButton.getText().toString())
+                .isEqualTo(mContext.getString(R.string.lockpassword_clear_label));
+
+        secondaryButton.onClick(null);
+        assertThat(editText.getText().toString()).isEmpty();
+        assertThat(secondaryButton.getText().toString())
+                .isEqualTo(mContext.getString(R.string.lockpassword_forgot_pin));
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_FOOTER_BUTTONS_ON_PASSWORD_CONFIRM)
+    public void secondaryButton_remoteValidation_withAlternateButton_showsAlternateText()
+            throws Exception {
+        TestUtils.setGlifExpressiveInPartnerConfigHelper();
+        SettingsShadowResources.overrideResource(
+                R.bool.config_show_footer_buttons_on_password_confirmation_screen, true);
+        Intent intent = createRemoteLockscreenValidationIntent(
+                KeyguardManager.PIN, VALID_REMAINING_ATTEMPTS);
+        intent.putExtra(KeyguardManager.EXTRA_ALTERNATE_BUTTON_LABEL, "Use Google Account");
+        ConfirmDeviceCredentialBaseActivity activity =
+                buildConfirmDeviceCredentialBaseActivity(ConfirmLockPassword.class, intent);
+        ConfirmLockPasswordFragment fragment =
+                (ConfirmLockPasswordFragment) getConfirmDeviceCredentialBaseFragment(activity);
+
+        com.google.android.setupcompat.template.FooterButton secondaryButton =
+                fragment.mFooterBarMixin.getSecondaryButton();
+        assertThat(secondaryButton).isNotNull();
+        assertThat(secondaryButton.getText().toString()).isEqualTo("Use Google Account");
+
+        secondaryButton.onClick(null);
+        assertThat(activity.isFinishing()).isTrue();
+        assertThat(Shadows.shadowOf(activity).getResultCode())
+                .isEqualTo(KeyguardManager.RESULT_ALTERNATE);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_FOOTER_BUTTONS_ON_PASSWORD_CONFIRM)
+    public void secondaryButton_normalFlow_withShowCancelButton_showsCancel()
+            throws Exception {
+        TestUtils.setGlifExpressiveInPartnerConfigHelper();
+        SettingsShadowResources.overrideResource(
+                R.bool.config_show_footer_buttons_on_password_confirmation_screen, true);
+        Intent intent = new Intent();
+        intent.putExtra(ConfirmDeviceCredentialBaseFragment.SHOW_CANCEL_BUTTON, true);
+        ConfirmDeviceCredentialBaseActivity activity =
+                buildConfirmDeviceCredentialBaseActivity(ConfirmLockPassword.class, intent);
+        ConfirmLockPasswordFragment fragment =
+                (ConfirmLockPasswordFragment) getConfirmDeviceCredentialBaseFragment(activity);
+
+        com.google.android.setupcompat.template.FooterButton secondaryButton =
+                fragment.mFooterBarMixin.getSecondaryButton();
+        assertThat(secondaryButton).isNotNull();
+        assertThat(secondaryButton.getVisibility()).isEqualTo(View.VISIBLE);
+        assertThat(secondaryButton.getText().toString())
+                .isEqualTo(mContext.getString(R.string.cancel));
+
+        secondaryButton.onClick(null);
+        assertThat(activity.isFinishing()).isTrue();
+        assertThat(Shadows.shadowOf(activity).getResultCode())
+                .isEqualTo(android.app.Activity.RESULT_CANCELED);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_FOOTER_BUTTONS_ON_PASSWORD_CONFIRM)
+    public void secondaryButton_normalFlow_withAlternateButton_showsAlternateText()
+            throws Exception {
+        TestUtils.setGlifExpressiveInPartnerConfigHelper();
+        SettingsShadowResources.overrideResource(
+                R.bool.config_show_footer_buttons_on_password_confirmation_screen, true);
+        Intent intent = new Intent();
+        intent.putExtra(ConfirmDeviceCredentialBaseFragment.SHOW_CANCEL_BUTTON, true);
+        intent.putExtra(KeyguardManager.EXTRA_ALTERNATE_BUTTON_LABEL, "Custom Option");
+        intent.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_ALLOW_ANY_USER, true);
+        intent.putExtra(Intent.EXTRA_USER_ID, LockPatternUtils.USER_FRP);
+        ConfirmDeviceCredentialBaseActivity activity =
+                buildConfirmDeviceCredentialBaseActivity(
+                        ConfirmLockPassword.InternalActivity.class, intent);
+        ConfirmLockPasswordFragment fragment =
+                (ConfirmLockPasswordFragment) getConfirmDeviceCredentialBaseFragment(activity);
+
+        com.google.android.setupcompat.template.FooterButton secondaryButton =
+                fragment.mFooterBarMixin.getSecondaryButton();
+        assertThat(secondaryButton).isNotNull();
+        assertThat(secondaryButton.getText().toString()).isEqualTo("Custom Option");
+
+        secondaryButton.onClick(null);
+        assertThat(activity.isFinishing()).isTrue();
+        assertThat(Shadows.shadowOf(activity).getResultCode())
+                .isEqualTo(KeyguardManager.RESULT_ALTERNATE);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_FOOTER_BUTTONS_ON_PASSWORD_CONFIRM)
+    public void secondaryButton_normalFlow_withoutShowCancelButton_hidesButton()
+            throws Exception {
+        TestUtils.setGlifExpressiveInPartnerConfigHelper();
+        SettingsShadowResources.overrideResource(
+                R.bool.config_show_footer_buttons_on_password_confirmation_screen, true);
+        Intent intent = new Intent();
+        ConfirmDeviceCredentialBaseActivity activity =
+                buildConfirmDeviceCredentialBaseActivity(ConfirmLockPassword.class, intent);
+        ConfirmLockPasswordFragment fragment =
+                (ConfirmLockPasswordFragment) getConfirmDeviceCredentialBaseFragment(activity);
+
+        com.google.android.setupcompat.template.FooterButton secondaryButton =
+                fragment.mFooterBarMixin.getSecondaryButton();
+        assertThat(secondaryButton).isNotNull();
+        assertThat(secondaryButton.getVisibility()).isEqualTo(View.GONE);
     }
 
     @Test

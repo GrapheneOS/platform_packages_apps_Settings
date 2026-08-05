@@ -27,12 +27,12 @@ import com.android.settings.accessibility.MagnificationCapabilities.Magnificatio
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.FULLSCREEN
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.accessibility.extensions.isWindowMagnificationSupported
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceIndexableProvider
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
@@ -40,6 +40,7 @@ import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 class AlwaysOnSwitchPreference :
     SwitchPreference(
@@ -52,8 +53,10 @@ class AlwaysOnSwitchPreference :
     PreferenceIndexableProvider,
     PreferenceLifecycleProvider,
     KeyedObserver<String?> {
-
     private lateinit var lifecycleContext: PreferenceLifecycleContext
+
+    override val storageKey
+        get() = STORAGE_KEY
 
     override fun storage(context: Context): KeyValueStore = context.dataStore
 
@@ -151,13 +154,15 @@ class AlwaysOnSwitchPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_ALWAYS_ON_ENABLED
+        const val KEY = "prf_magnification_always_on_enabled"
+        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_ALWAYS_ON_ENABLED
+
         private val Context.dataStore: KeyValueStore
             get() =
                 SettingsSecureStore.get(this).apply {
                     // Enabled by default, see
                     // MagnificationConstants.ALWAYS_ON_SETTINGS_PREFERENCE_DEFAULT_ENABLED
-                    setDefaultValue(KEY, true)
-                }
+                    setDefaultValue(STORAGE_KEY, true)
+                }.withKeyMapping(KEY, STORAGE_KEY)
     }
 }

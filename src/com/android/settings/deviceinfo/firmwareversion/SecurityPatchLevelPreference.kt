@@ -42,7 +42,7 @@ class SecurityPatchLevelPreference :
     private var currentPatch: String? = null
 
     override val key: String
-        get() = "security_key"
+        get() = "prf_security_patch"
 
     override val purpose: Int
         get() = R.string.security_key_purpose

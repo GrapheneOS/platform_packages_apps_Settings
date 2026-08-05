@@ -21,13 +21,14 @@ import android.provider.Settings.System.LOCKSCREEN_SOUNDS_ENABLED
 import com.android.settings.R
 import com.android.settings.contract.KEY_SCREEN_LOCKING_SOUND
 import com.android.settings.metrics.PreferenceActionMetricsProvider
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 class ScreenLockSoundPreference :
@@ -40,6 +41,12 @@ class ScreenLockSoundPreference :
     PreferenceAvailabilityProvider {
     override val preferenceActionMetrics: Int
         get() = ACTION_SCREEN_LOCKING_SOUND
+
+    override val storageKey: String
+        get() = STORAGE_KEY
+
+    override val bindingKey: String
+        get() = STORAGE_KEY
 
     override fun tags(context: Context) = arrayOf(KEY_SCREEN_LOCKING_SOUND)
 
@@ -66,10 +73,14 @@ class ScreenLockSoundPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = LOCKSCREEN_SOUNDS_ENABLED
+        const val KEY = "prf_lockscreen_sounds_enabled"
+        const val STORAGE_KEY = LOCKSCREEN_SOUNDS_ENABLED
 
         private val Context.dataStore: KeyValueStore
-            get() = SettingsSystemStore.get(this).apply { setDefaultValue(KEY, true) }
+            get() =
+                SettingsSystemStore.get(this)
+                    .apply { setDefaultValue(STORAGE_KEY, true) }
+                    .withKeyMapping(KEY, STORAGE_KEY)
     }
 }
 // LINT.ThenChange(ScreenLockSoundPreferenceController.java)

@@ -89,14 +89,12 @@ class SupervisionSupportedAppPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun getKey() {
         val preference = getPreference(preferenceKey)
         assertThat(preference.key).isEqualTo(preferenceKey)
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun getDefaultKey() {
         val preference = getPreference()
         assertThat(preference.key).isEqualTo(SupervisionSupportedAppPreference.KEY)

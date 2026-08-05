@@ -25,7 +25,7 @@ import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.api.SettingsApiContext
-import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_LIMIT_SUMMARY_KEY
+import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_LIMIT_BYTES_KEY
 import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_LIMIT_SWITCH_KEY
 import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_WARNING_SWITCH_KEY
 import com.android.settings.datausage.lib.NetworkPolicyRepository
@@ -231,16 +231,27 @@ class BillingCycleScreenApiTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    fun getDataLimitSummary_returnSummary() = runTest {
+    fun getDataLimitBytes_returnBytes() = runTest {
         mockNetworkPolicyRepository.stub {
-            onBlocking { getDataLimitSummary(TEST_SUB_ID) } doReturn "5.00 GB"
+            onBlocking { getPolicyLimitBytes(TEST_SUB_ID) } doReturn 5000000000L
         }
         val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
         tester.initializeScreenParameters(parameters)
 
-        val result = tester.get<String>(DATA_LIMIT_SUMMARY_KEY, parameters)
+        val result = tester.get<String>(DATA_LIMIT_BYTES_KEY, parameters)
 
-        assertThat(result).isEqualTo("5.00 GB")
+        assertThat(result).isEqualTo("5000000000")
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun setDataLimitBytes_setPolicyLimitBytes() = runTest {
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        tester.set(DATA_LIMIT_BYTES_KEY, "6000000000", parameters)
+
+        verify(mockNetworkPolicyRepository).setPolicyLimitBytes(TEST_SUB_ID, 6000000000L)
     }
 
     companion object {

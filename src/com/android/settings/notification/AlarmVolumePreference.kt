@@ -136,7 +136,7 @@ class AlarmVolumePreference(private val audioHelper: AudioHelper) :
     }
 
     companion object {
-        const val KEY = "alarm_volume"
+        const val KEY = "prf_alarm_volume"
     }
 }
 // LINT.ThenChange(AlarmVolumePreferenceController.java)

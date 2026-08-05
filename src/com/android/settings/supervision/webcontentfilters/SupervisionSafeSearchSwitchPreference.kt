@@ -18,7 +18,6 @@ package com.android.settings.supervision.webcontentfilters
 import android.app.Activity
 import android.app.settings.SettingsEnums.ACTION_SUPERVISION_SEARCH_FILTER_OFF
 import android.app.settings.SettingsEnums.ACTION_SUPERVISION_SEARCH_FILTER_ON
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
 import android.util.Log
@@ -74,14 +73,12 @@ class SupervisionSafeSearchSwitchPreference(private val dataStore: SupervisionSa
         lifeCycleContext = context
         supervisionCredentialLauncher =
             context.registerForActivityResult(StartActivityForResult(), ::onConfirmCredentials)
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            searchSupportedAppsPreference =
-                context.findPreference<
-                    SupervisionWebContentFiltersSupportedAppsEntryPointPreference
-                >(
-                    SupervisionWebContentFiltersSearchSupportedAppsScreen.KEY
-                )
-        }
+        searchSupportedAppsPreference =
+            context.findPreference<
+                SupervisionWebContentFiltersSupportedAppsEntryPointPreference
+            >(
+                SupervisionWebContentFiltersSearchSupportedAppsScreen.KEY
+            )
     }
 
     override fun onPreferenceChange(preference: Preference, newValue: Any?): Boolean {
@@ -106,9 +103,7 @@ class SupervisionSafeSearchSwitchPreference(private val dataStore: SupervisionSa
             val preference = lifeCycleContext.requirePreference<SwitchPreferenceCompat>(key)
             val isChecked = preference.isChecked
             preference.isChecked = !isChecked
-            if (Flags.enableSupervisionSettingsUiUpdates()) {
-                searchSupportedAppsPreference?.isEnabled = preference.isChecked
-            }
+            searchSupportedAppsPreference?.isEnabled = preference.isChecked
             logMetrics(preference)
             Log.i(TAG, "Search filter has changed.")
         }

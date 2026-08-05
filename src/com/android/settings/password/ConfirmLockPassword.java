@@ -27,6 +27,7 @@ import static com.android.settings.biometrics.GatekeeperPasswordProvider.contain
 import static com.android.settings.biometrics.GatekeeperPasswordProvider.getGatekeeperPasswordHandle;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE;
 
+import android.app.Activity;
 import android.app.KeyguardManager;
 import android.app.RemoteLockscreenValidationResult;
 import android.app.admin.DevicePolicyManager;
@@ -46,6 +47,7 @@ import android.os.UserManager;
 import android.text.Editable;
 import android.text.InputType;
 import android.text.TextUtils;
+import android.text.TextWatcher;
 import android.util.Log;
 import android.view.KeyEvent;
 import android.view.LayoutInflater;
@@ -314,26 +316,40 @@ public class ConfirmLockPassword extends ConfirmDeviceCredentialBaseActivity {
         @Override
         public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {
             super.onViewCreated(view, savedInstanceState);
+            final Activity activity = getActivity();
 
             if (mIsExpressiveStyle && showFooterButtonsOnPasswordConfirm()
                     && getResources().getBoolean(
                         R.bool.config_show_footer_buttons_on_password_confirmation_screen)) {
                 mFooterBarMixin = mGlifLayout.getMixin(FooterBarMixin.class);
                 mFooterBarMixin.setSecondaryButton(
-                    new FooterButton.Builder(getActivity())
+                    new FooterButton.Builder(activity)
                         .setText(R.string.lockpassword_clear_label)
                         .setListener(this::onClearButtonClick)
                         .setButtonType(FooterButton.ButtonType.CANCEL)
                         .setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Secondary)
                         .build());
                 mFooterBarMixin.setPrimaryButton(
-                    new FooterButton.Builder(getActivity())
+                    new FooterButton.Builder(activity)
                         .setText(R.string.lockpassword_confirm_label)
                         .setListener(this::onConfirmButtonClick)
                         .setButtonType(FooterButton.ButtonType.NEXT)
                         .setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Primary)
                         .build());
             }
+
+            mPasswordEntry.addTextChangedListener(new TextWatcher() {
+                @Override
+                public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
+
+                @Override
+                public void onTextChanged(CharSequence s, int start, int before, int count) {
+                    updateSecondaryButton();
+                }
+
+                @Override
+                public void afterTextChanged(Editable s) {}
+            });
 
             if (mRemoteValidation) {
                 if (mCheckBox != null) {
@@ -342,18 +358,8 @@ public class ConfirmLockPassword extends ConfirmDeviceCredentialBaseActivity {
                             : mCheckBoxLabel);
                 }
                 if (TextUtils.isEmpty(mAlternateButtonText)) {
-                    int forgotLockPasswordResId =
-                            mIsAlpha
-                                    ? R.string.lockpassword_forgot_password
-                                    : R.string.lockpassword_forgot_pin;
-                    if (mExpressiveTheme
-                            && mFooterBarMixin != null
-                            && mFooterBarMixin.getSecondaryButton() != null) {
-                        mFooterBarMixin
-                                .getSecondaryButton()
-                                .setText(getActivity(), forgotLockPasswordResId);
-
-                    } else if (mCancelButton != null) {
+                    int forgotLockPasswordResId = getForgotLockPasswordResId();
+                    if (!mExpressiveTheme && mCancelButton != null) {
                         mCancelButton.setText(forgotLockPasswordResId);
                     }
                 }
@@ -361,7 +367,7 @@ public class ConfirmLockPassword extends ConfirmDeviceCredentialBaseActivity {
             }
 
             final boolean shouldShowFocusRingsInSuw =
-                    SetupWizardUtilKt.shouldShowFocusRingsInSuw(getActivity())
+                    SetupWizardUtilKt.shouldShowFocusRingsInSuw(activity)
                     ||
                     (com.android.settings.accessibility.Flags.enableInsetFocusRingsInSuwReadOnly()
                     && getResources().getBoolean(
@@ -379,10 +385,62 @@ public class ConfirmLockPassword extends ConfirmDeviceCredentialBaseActivity {
             }
 
             if (mForgotButton != null) {
-                mForgotButton.setText(mIsAlpha
-                        ? R.string.lockpassword_forgot_password
-                        : R.string.lockpassword_forgot_pin);
+                mForgotButton.setText(getForgotLockPasswordResId());
             }
+
+            updateSecondaryButton();
+        }
+
+        private int getForgotLockPasswordResId() {
+            return mIsAlpha
+                    ? R.string.lockpassword_forgot_password
+                    : R.string.lockpassword_forgot_pin;
+        }
+
+        private void updateSecondaryButton() {
+            if (mFooterBarMixin == null || mFooterBarMixin.getSecondaryButton() == null) {
+                return;
+            }
+            final Activity activity = getActivity();
+            if (activity == null) {
+                return;
+            }
+            FooterButton secondaryButton = mFooterBarMixin.getSecondaryButton();
+
+            if (!TextUtils.isEmpty(mPasswordEntry.getText())) {
+                secondaryButton.setText(activity, R.string.lockpassword_clear_label);
+                secondaryButton.setOnClickListener(this::onClearButtonClick);
+                secondaryButton.setVisibility(View.VISIBLE);
+                return;
+            }
+
+            boolean hasAlternateButton =
+                    (mFrp || mRemoteValidation || mRepairMode)
+                            && !TextUtils.isEmpty(mAlternateButtonText);
+            if (hasAlternateButton) {
+                secondaryButton.setText(mAlternateButtonText);
+                secondaryButton.setOnClickListener(this::onAlternateButtonClick);
+                secondaryButton.setVisibility(View.VISIBLE);
+                return;
+            }
+
+            if (mRemoteValidation) {
+                secondaryButton.setText(activity, getForgotLockPasswordResId());
+                secondaryButton.setOnClickListener(this::onForgotLockPasswordClick);
+                secondaryButton.setVisibility(View.VISIBLE);
+                return;
+            }
+
+            boolean showCancelButton =
+                    activity.getIntent().getBooleanExtra(SHOW_CANCEL_BUTTON, false);
+            if (showCancelButton) {
+                secondaryButton.setText(activity, R.string.cancel);
+                secondaryButton.setOnClickListener(this::onCancelButtonClick);
+                secondaryButton.setVisibility(View.VISIBLE);
+                return;
+            }
+
+            secondaryButton.setVisibility(View.GONE);
         }
 
         private void onConfirmButtonClick(View view) {
@@ -391,6 +449,26 @@ public class ConfirmLockPassword extends ConfirmDeviceCredentialBaseActivity {
 
         private void onClearButtonClick(View view) {
             mPasswordEntry.setText(null);
+        }
+
+        private void onAlternateButtonClick(View view) {
+            final Activity activity = getActivity();
+            if (activity != null) {
+                activity.setResult(KeyguardManager.RESULT_ALTERNATE);
+                activity.finish();
+            }
+        }
+
+        private void onCancelButtonClick(View view) {
+            final Activity activity = getActivity();
+            if (activity != null) {
+                activity.setResult(RESULT_CANCELED);
+                activity.finish();
+            }
+        }
+
+        private void onForgotLockPasswordClick(View view) {
+            onRemoteLockscreenValidationFailure("Forgot lockscreen credential button pressed.");
         }
 
         @Override

@@ -43,17 +43,6 @@ class SupervisionDashboardActivity :
     override fun onResume() {
         super.onResume()
 
-        if (!Flags.enableSupervisionSettingsUiUpdates() && shouldRedirectToSupervisionApp()) {
-            val redirectIntent = getSupervisionAppIntent()
-            // We don't expect the intent to be null, but if it happens, we just skip the redirect.
-            if (redirectIntent != null) {
-                startActivity(redirectIntent)
-                finish()
-                return
-            }
-            Log.w(TAG, "Should redirect to supervision app but no intent available.")
-        }
-
         // If the supervision package doesn't have the necessary components, the dashboard can't be
         // directly loaded.
         if (!hasNecessarySupervisionComponent(matchAll = true)) {

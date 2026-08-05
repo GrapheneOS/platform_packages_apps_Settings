@@ -46,7 +46,7 @@ class MouseKeysApiScreen :
     init {
         flag { SettingsFlags.catalystMigration26q3() }
 
-        preconditions(R.string.mouse_keys_precondition) {
+        precondition(R.string.mouse_keys_precondition) {
             if (PhysicalKeyboardFragment.getHardKeyboards(context).isNotEmpty()) {
                 Allowed
             } else {

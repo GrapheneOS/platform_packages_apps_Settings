@@ -87,13 +87,11 @@ class EnableSupervisionActivity : FragmentActivity() {
             return
         }
 
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            supervisionManager = getSystemService(SupervisionManager::class.java)
-            if (supervisionManager == null) {
-                setResult(RESULT_CANCELED)
-                finish()
-                return
-            }
+        supervisionManager = getSystemService(SupervisionManager::class.java)
+        if (supervisionManager == null) {
+            setResult(RESULT_CANCELED)
+            finish()
+            return
         }
 
         val packageName = callingPackage
@@ -168,46 +166,28 @@ class EnableSupervisionActivity : FragmentActivity() {
     }
 
     private suspend fun enableSupervision(packageName: String): SupervisionEnablementResult {
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            // Conditionally launch SetupSupervisionActivity if the calling package does not have
-            // alternative approval methods and there is no PIN set up yet.
-            if (
-                !hasAlternativeApproval(packageName) &&
-                    !supervisionManager.hasSupervisionCredentials()
-            ) {
-                val setupPinIntent = Intent(this, SetupSupervisionActivity::class.java)
-                setupPinLauncher.launch(setupPinIntent)
-                return SupervisionEnablementResult.PIN_SETUP_LAUNCHED
-            }
-
-            if (!grantSupervisionRole(packageName)) {
-                Log.w(
-                    TAG,
-                    "Failed to grant supervision role for $packageName. Cannot enable supervision.",
-                )
-                return SupervisionEnablementResult.FAILURE
-            }
-
-            supervisionManager.setSupervisionEnabled(true)
-            return SupervisionEnablementResult.SUCCESS
-        } else {
-            // Keep the old logic for flags.enableSupervisionSettingsUiUpdates() == false
-            if (!grantSupervisionRole(packageName)) {
-                Log.w(
-                    TAG,
-                    "Failed to grant supervision role for $packageName. Cannot enable supervision.",
-                )
-                return SupervisionEnablementResult.FAILURE
-            }
-            val supervisionManager = getSystemService(SupervisionManager::class.java)
-            if (supervisionManager == null) {
-                Log.w(TAG, "SupervisionManager is null or not accessible on this device.")
-                return SupervisionEnablementResult.FAILURE
-            }
-
-            supervisionManager.setSupervisionEnabled(true)
-            return SupervisionEnablementResult.SUCCESS
+        // Conditionally launch SetupSupervisionActivity if the calling package does not have
+        // alternative approval methods and there is no PIN set up yet.
+        if (
+            !hasAlternativeApproval(packageName) &&
+                !supervisionManager.hasSupervisionCredentials()
+        ) {
+            val setupPinIntent = Intent(this, SetupSupervisionActivity::class.java)
+            setupPinLauncher.launch(setupPinIntent)
+            return SupervisionEnablementResult.PIN_SETUP_LAUNCHED
         }
+
+        if (!grantSupervisionRole(packageName)) {
+            Log.w(
+                TAG,
+                "Failed to grant supervision role for $packageName. Cannot enable supervision.",
+            )
+            return SupervisionEnablementResult.FAILURE
+        }
+
+        supervisionManager.setSupervisionEnabled(true)
+        return SupervisionEnablementResult.SUCCESS
+
     }
 
     private fun hasAlternativeApproval(packageName: String): Boolean {

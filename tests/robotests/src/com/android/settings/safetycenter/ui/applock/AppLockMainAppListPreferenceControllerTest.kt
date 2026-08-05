@@ -34,7 +34,7 @@ import android.os.UserManager
 import androidx.activity.result.ActivityResultLauncher
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.Lifecycle
-import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceScreen
@@ -51,7 +51,9 @@ import com.android.settingslib.spa.framework.util.KEY_DESTINATION
 import com.android.settingslib.widget.ZeroStatePreference
 import com.google.common.truth.Truth.assertThat
 import java.util.concurrent.Executor
+import kotlin.OptIn
 import kotlin.test.assertNotNull
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -98,6 +100,7 @@ class AppLockMainAppListPreferenceControllerTest {
     private lateinit var mShadowKeyguardManager: ShadowKeyguardManager
     private lateinit var mContext: Context
     private lateinit var mController: AppLockMainAppListPreferenceController
+    private val mLifecycleOwner = TestLifecycleOwner()
     private val mMainExecutor = Executor { runnable -> runnable.run() }
     private lateinit var mSessionCallbacks: ApplicationsState.Callbacks
     private lateinit var mCloseable: AutoCloseable
@@ -201,7 +204,7 @@ class AppLockMainAppListPreferenceControllerTest {
                 mMainExecutor,
             )
         mController.displayPreference(mPreferenceScreen)
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
 
         // Clear invocations from setUp lifecycle (displayPreference registration)
         clearInvocations(mCategory, mSeeAllPref)
@@ -243,7 +246,7 @@ class AppLockMainAppListPreferenceControllerTest {
             )
         controller.displayPreference(mPreferenceScreen)
 
-        controller.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+        controller.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
 
         verify(mSpyPackageManager, never()).registerPackageMonitorCallback(any(), anyInt())
         verify(mAppState, never()).newSession(any(), any())
@@ -262,14 +265,14 @@ class AppLockMainAppListPreferenceControllerTest {
     fun onResume_withoutPause_doesNotTriggerRebuild() {
         clearInvocations(mSession)
 
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_RESUME)
 
         verify(mSession, never()).rebuild(any(), any(), anyBoolean())
     }
 
     @Test
     fun onResume_afterPause_triggersRebuild() {
-        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        val lifecycleOwner = mLifecycleOwner
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
         clearInvocations(mSession)
 
@@ -280,7 +283,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onResume_afterPause_deviceBecomesInsecure_hidesUi() {
-        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        val lifecycleOwner = mLifecycleOwner
 
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
 
@@ -301,7 +304,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onResume_afterPause_deviceBecomesSecure_registersMonitorAndSession() {
-        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        val lifecycleOwner = mLifecycleOwner
 
         mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
         clearInvocations(mSpyPackageManager)
@@ -757,7 +760,7 @@ class AppLockMainAppListPreferenceControllerTest {
         // Clear invocations from ON_START in setUp
         clearInvocations(mSession)
 
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         verify(mSpyPackageManager).unregisterPackageMonitorCallback(any())
         verify(mSession, never()).onDestroy()
@@ -765,7 +768,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onStart_afterStop_registersMonitorAndReusesSession() {
-        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        val lifecycleOwner = mLifecycleOwner
         // 1. Go to stopped
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
@@ -782,7 +785,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onResume_afterStop_triggersRebuild() {
-        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        val lifecycleOwner = mLifecycleOwner
         // 1. Go to stopped, then start
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
@@ -797,7 +800,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onStart_deviceBecomesInsecureWhileStopped_destroysSession() {
-        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        val lifecycleOwner = mLifecycleOwner
         // 1. Go to stopped
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
@@ -816,7 +819,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onStart_deviceBecomesSecureWhileStopped_initializesSession() {
-        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        val lifecycleOwner = mLifecycleOwner
         // Start Insecure
         mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
         val controller =
@@ -899,7 +902,10 @@ class AppLockMainAppListPreferenceControllerTest {
         val firstPrefInstance = capturedPrefs1[0]
 
         // 2. Trigger ON_DESTROY
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_DESTROY)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_DESTROY)
+
+        // Restart the controller to re-initialize scope and session
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
 
         // 3. Load A again. It should create a new instance because cache was cleared.
         val capturedPrefs2 = captureAddedPreferences()
@@ -1335,15 +1341,15 @@ class AppLockMainAppListPreferenceControllerTest {
 
         // Clear displayedApps cache by simulating leaving the page.
         doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         // Set the restored package order (pre-rotation order: A, B, C, D).
         mController.initialPackageOrder = listOf(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
 
         // Trigger rebuild.
         capturedPrefs.clear()
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_RESUME)
         mSessionCallbacks.onLoadEntriesCompleted()
         ShadowLooper.idleMainLooper()
 
@@ -1359,15 +1365,15 @@ class AppLockMainAppListPreferenceControllerTest {
 
         // Clear displayedApps cache by simulating leaving the page.
         doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         // Set restored package order to an unknown package name.
         mController.initialPackageOrder = listOf("unknown.pkg")
 
         // Trigger rebuild.
         capturedPrefs.clear()
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_RESUME)
         mSessionCallbacks.onLoadEntriesCompleted()
         ShadowLooper.idleMainLooper()
 
@@ -1403,15 +1409,15 @@ class AppLockMainAppListPreferenceControllerTest {
 
         // Simulate leaving page (ON_STOP clears displayedApps cache, appPreferences remains).
         doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         // Simulate system state changing while away.
         val appA = assertNotNull(mAllMockApps.find { it.info.packageName == TEST_PKG_A })
         appA.info.isAppLockEnabled = true
 
         // Return to page.
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_RESUME)
         mSessionCallbacks.onLoadEntriesCompleted()
         ShadowLooper.idleMainLooper()
 
@@ -1444,11 +1450,11 @@ class AppLockMainAppListPreferenceControllerTest {
 
         // Simulate leaving page (ON_STOP clears displayedApps cache, appPreferences remains).
         doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         // Return to page (system state unchanged).
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_RESUME)
         mSessionCallbacks.onLoadEntriesCompleted()
         ShadowLooper.idleMainLooper()
 
@@ -1503,11 +1509,12 @@ class AppLockMainAppListPreferenceControllerTest {
         appD.info.isAppLockEnabled = true
 
         // Simulate leaving the page, which clears the displayed apps cache.
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         // Simulate re-entering the page to restart the session and trigger a rebuild.
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_RESUME)
 
         // Rebuild the list with the updated App Lock state.
         capturedPrefs.clear()
@@ -1529,7 +1536,7 @@ class AppLockMainAppListPreferenceControllerTest {
         doReturn(true).whenever(mContext as FragmentActivity).isChangingConfigurations
 
         // Trigger ON_STOP
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         // Verify getDisplayedPackageOrder still returns the cached order.
         assertThat(mController.getDisplayedPackageOrder())
@@ -1551,9 +1558,8 @@ class AppLockMainAppListPreferenceControllerTest {
         wrappedController.displayPreference(mPreferenceScreen)
 
         // Initialize wrappedController lifecycle to capture session callbacks and load entries.
-        val lifecycleOwner = mock(LifecycleOwner::class.java)
-        wrappedController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
-        wrappedController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_RESUME)
+        wrappedController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
+        wrappedController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_RESUME)
 
         val capturedPrefs = setupMockAppsABCDForSortingTest()
 
@@ -1561,7 +1567,7 @@ class AppLockMainAppListPreferenceControllerTest {
         doReturn(true).whenever(mContext as FragmentActivity).isChangingConfigurations
 
         // Trigger ON_STOP
-        wrappedController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
+        wrappedController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         // Verify getDisplayedPackageOrder still returns the cached order.
         assertThat(wrappedController.getDisplayedPackageOrder())
@@ -1575,7 +1581,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
         doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
 
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         assertThat(mController.getDisplayedPackageOrder()).isEmpty()
     }
@@ -1588,7 +1594,7 @@ class AppLockMainAppListPreferenceControllerTest {
         assertThat(mController.isLoaded).isTrue()
 
         doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
-        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
 
         assertThat(mController.isLoaded).isFalse()
     }
@@ -1733,6 +1739,203 @@ class AppLockMainAppListPreferenceControllerTest {
             true
         }
         return capturedPrefs
+    }
+
+    @Test
+    fun onStart_deviceSecure_fetchesRecentsUsageStats() {
+        val controller =
+            AppLockMainAppListPreferenceController(
+                mContext,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+                mAppState,
+                mMainExecutor,
+            )
+        controller.displayPreference(mPreferenceScreen)
+        clearInvocations(mUsageStatsManager)
+
+        controller.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
+
+        verify(mUsageStatsManager).queryUsageStats(anyInt(), anyLong(), anyLong())
+    }
+
+    @Test
+    fun refreshUi_afterStop_rebuildsSessionDirectlyWithoutDeferred() {
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_RESUME)
+        mController.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_STOP)
+        clearInvocations(mSession)
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        verify(mSession).rebuild(any(), any(), anyBoolean())
+    }
+
+    @Test
+    fun reloadRecentsUsageStats_onCancellationException_cancelsCoroutineAndDoesNotRebuild() {
+        whenever(mUsageStatsManager.queryUsageStats(anyInt(), anyLong(), anyLong()))
+            .thenThrow(kotlinx.coroutines.CancellationException("Simulated cancellation"))
+
+        mController.reloadRecentsUsageStats()
+
+        clearInvocations(mSession)
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        verify(mSession, never()).rebuild(any(), any(), anyBoolean())
+    }
+
+    @Test
+    fun reloadRecentsUsageStats_beforeStart_throwsIllegalStateException() {
+        val controller =
+            AppLockMainAppListPreferenceController(
+                mContext,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+                mAppState,
+                mMainExecutor,
+            )
+
+        org.junit.Assert.assertThrows(IllegalStateException::class.java) {
+            controller.reloadRecentsUsageStats()
+        }
+    }
+
+    @Test
+    fun reloadRecentsUsageStats_onException_fallsBackToEmptyMapAndAlphabeticalSorting() {
+        setupMockApp("pkg.B", isSupported = true, isEnabled = false)
+        setupMockApp("pkg.A", isSupported = true, isEnabled = false)
+
+        whenever(mUsageStatsManager.queryUsageStats(anyInt(), anyLong(), anyLong()))
+            .thenThrow(RuntimeException("Simulated usage stats failure"))
+
+        mController.reloadRecentsUsageStats()
+
+        val capturedPrefs = captureAddedPreferences()
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs.size).isEqualTo(2)
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.A")
+        assertThat(capturedPrefs[1].title).isEqualTo("pkg.B")
+    }
+
+    @Test
+    fun onStart_deviceSecure_initializesCoroutineScopeAndDeferredTask() {
+        val controller =
+            AppLockMainAppListPreferenceController(
+                mContext,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+                mAppState,
+                mMainExecutor,
+            )
+        controller.displayPreference(mPreferenceScreen)
+
+        assertThat(controller.coroutineScope).isNull()
+        assertThat(controller.recentsUsageMapDeferred).isNull()
+
+        controller.onStateChanged(mLifecycleOwner, Lifecycle.Event.ON_START)
+
+        assertThat(controller.coroutineScope).isNotNull()
+        assertThat(controller.recentsUsageMapDeferred).isNotNull()
+    }
+
+    @Test
+    fun reloadRecentsUsageStats_cancelsPreviousDeferredTask() {
+        val firstDeferred = kotlinx.coroutines.CompletableDeferred<Map<String, Long>>()
+        mController.recentsUsageMapDeferred = firstDeferred
+        assertThat(firstDeferred.isCancelled).isFalse()
+
+        mController.reloadRecentsUsageStats()
+
+        assertThat(firstDeferred.isCancelled).isTrue()
+    }
+
+    @OptIn(ExperimentalCoroutinesApi::class)
+    @Test
+    fun fetchRecentsUsageMapDeferred_onException_returnsEmptyMap() {
+        whenever(mUsageStatsManager.queryUsageStats(anyInt(), anyLong(), anyLong()))
+            .thenThrow(RuntimeException("Simulated usage stats failure"))
+
+        mController.reloadRecentsUsageStats()
+        val deferred = assertNotNull(mController.recentsUsageMapDeferred)
+
+        ShadowLooper.idleMainLooper()
+
+        assertThat(deferred.isCompleted).isTrue()
+        assertThat(deferred.getCompleted()).isEmpty()
+    }
+
+    @OptIn(ExperimentalCoroutinesApi::class)
+    @Test
+    fun fetchRecentsUsageMapDeferred_onCancellationException_rethrowsCancellationException() {
+        whenever(mUsageStatsManager.queryUsageStats(anyInt(), anyLong(), anyLong()))
+            .thenThrow(kotlinx.coroutines.CancellationException("Simulated cancellation"))
+
+        mController.reloadRecentsUsageStats()
+        val deferred = assertNotNull(mController.recentsUsageMapDeferred)
+
+        ShadowLooper.idleMainLooper()
+
+        assertThat(deferred.isCancelled).isTrue()
+        org.junit.Assert.assertThrows(kotlinx.coroutines.CancellationException::class.java) {
+            deferred.getCompleted()
+        }
+    }
+
+    @Test
+    fun appLockAppComparator_compare_sortsByRecencyCorrectly() {
+        val comparator = AppLockMainAppListPreferenceController.AppLockAppComparator()
+        comparator.recentsUsageMap = mapOf("pkg.A" to 2000L, "pkg.B" to 1000L)
+
+        val appA =
+            mock(ApplicationsState.AppEntry::class.java).apply {
+                info =
+                    ApplicationInfo().apply {
+                        packageName = "pkg.A"
+                        isAppLockEnabled = false
+                    }
+                label = "pkg.A"
+            }
+        val appB =
+            mock(ApplicationsState.AppEntry::class.java).apply {
+                info =
+                    ApplicationInfo().apply {
+                        packageName = "pkg.B"
+                        isAppLockEnabled = false
+                    }
+                label = "pkg.B"
+            }
+
+        assertThat(comparator.compare(appA, appB)).isLessThan(0)
+        assertThat(comparator.compare(appB, appA)).isGreaterThan(0)
+    }
+
+    @Test
+    fun appLockAppComparator_compare_sortsLockedAppsFirst() {
+        val comparator = AppLockMainAppListPreferenceController.AppLockAppComparator()
+
+        val appA =
+            mock(ApplicationsState.AppEntry::class.java).apply {
+                info =
+                    ApplicationInfo().apply {
+                        packageName = "pkg.A"
+                        isAppLockEnabled = true
+                    }
+                label = "pkg.A"
+            }
+        val appB =
+            mock(ApplicationsState.AppEntry::class.java).apply {
+                info =
+                    ApplicationInfo().apply {
+                        packageName = "pkg.B"
+                        isAppLockEnabled = false
+                    }
+                label = "pkg.B"
+            }
+
+        assertThat(comparator.compare(appA, appB)).isLessThan(0)
+        assertThat(comparator.compare(appB, appA)).isGreaterThan(0)
     }
 
     companion object {

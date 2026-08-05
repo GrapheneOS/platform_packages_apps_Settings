@@ -25,7 +25,6 @@ import android.app.supervision.SupervisionRecoveryInfo
 import android.app.supervision.SupervisionRecoveryInfo.EXTRA_SUPERVISION_RECOVERY_INFO
 import android.app.supervision.SupervisionRecoveryInfo.STATE_PENDING
 import android.app.supervision.SupervisionRecoveryInfo.STATE_VERIFIED
-import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
@@ -255,7 +254,6 @@ class SupervisionPinRecoveryActivityTest {
         }
     }
 
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @Test
     fun onCreate_recoveryAction_noApprovalMethods_pending_startsEmailRecovery() {
         mockSupervisionManager.stub {
@@ -276,7 +274,6 @@ class SupervisionPinRecoveryActivityTest {
         }
     }
 
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @Test
     fun onCreate_recoveryAction_noApprovalMethods_verified_startsEmailRecovery() {
         mockSupervisionManager.stub {
@@ -297,7 +294,6 @@ class SupervisionPinRecoveryActivityTest {
         }
     }
 
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @Test
     fun onCreate_recoveryAction_noEmail_oneApprovalMethod_startsApprovalActivity() {
         shadowPackageManager.removeActivity(
@@ -324,7 +320,6 @@ class SupervisionPinRecoveryActivityTest {
         }
     }
 
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     @Test
     fun onCreate_recoveryAction_noEmail_multipleApprovalMethods_showsChooser() {
         shadowPackageManager.removeActivity(
@@ -756,7 +751,6 @@ class SupervisionPinRecoveryActivityTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onVerification_recoveryAction_successfulResult_setsSupervisionResetExtra() {
         mockSupervisionManager.stub {
             on { getSupervisionRecoveryInfo() } doReturn EXPECTED_SUPERVISION_RECOVERY_INFO

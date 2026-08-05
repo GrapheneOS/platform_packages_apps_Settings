@@ -339,6 +339,8 @@
 
     <!-- Setting toggle title for switch Bluetooth LE Audio mode. [CHAR LIMIT=40] -->
     <string name="bluetooth_leaudio_mode">Bluetooth LE Audio mode</string>
+    <!-- Category title for Bluetooth Advanced options. [CHAR LIMIT=40] -->
+    <string name="bluetooth_advanced_category">Advanced</string>
     <!-- Setting toggle title for enabling Bluetooth LE Audio toggle in Device Details. [CHAR LIMIT=40] -->
     <string name="bluetooth_show_leaudio_device_details">Show LE audio toggle in Device Details</string>
 
@@ -5214,7 +5216,7 @@
     <!-- Summary for the 'keyboard apps' preference sub-screen. [CHAR LIMIT=NONE] -->
     <string name="keyboard_apps_category_summary">Language and app settings for <xliff:g id="keyboard_apps_list">%1$s</xliff:g></string>
     <!-- Keywords for the 'keyboard apps' preference sub-screen. [CHAR LIMIT=35] -->
-    <string name="keywords_keyboard_apps">Gboard</string>
+    <string name="keywords_keyboard_apps">input methods, keyboard apps, keyboard languages, keyboard layouts</string>
     <!-- Title for the 'available keyboard apps' preference sub-screen. [CHAR LIMIT=35] -->
     <string name="available_keyboard_apps_category">Available keyboard apps</string>
     <!-- Title for the 'keyboard options' preference category. [CHAR LIMIT=35] -->
@@ -5884,6 +5886,10 @@
     <string name="bt_hci_snoop_log_filter_summary">Set filtering mode. (Disable and enable Bluetooth for the changes to take effect)</string>
     <!-- Summary for the snoop logger profile filters while disabled [CHAR LIMIT=100] -->
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary">Set Bluetooth HCI snoop log mode to Enabled Filtered to change this option</string>
+    <!-- Title for the force service discovery [CHAR LIMIT=100] -->
+    <string name="bt_force_service_discovery_title">Force service discovery</string>
+    <!-- Summary for the force service discovery [CHAR LIMIT=100] -->
+    <string name="bt_force_service_discovery_summary">Capture the GATT database in over-the-air logs</string>
     <!-- Title for the Talkback Accessibility Service. Displayed on the Accessibility Settings screen in Setup Wizard. [CHAR_LIMIT=25] -->
     <string name="talkback_title">Talkback</string>
     <!-- Summary for the Talkback Accessibility Service. Lets the user know that Talkback is a screenreader and that it is usually most helpful to blind and low vision users and whether the service is on. [CHAR_LIMIT=none] -->
@@ -9047,6 +9053,11 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary">Bluetooth, Android Auto, NFC</string>
     <!-- Summary for Connected devices settings, explaning a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode">Bluetooth, Android Auto</string>
+
+    <!-- String representing screen automation service [CHAR LIMIT=NONE] -->
+    <string name="automation">automation</string>
+    <!-- Format string for connecting automation suffix to the connection preferences summary [CHAR LIMIT=NONE] -->
+    <string name="connection_preferences_summary_with_automation">%1$s, %2$s</string>
 
     <!-- Title for setting tile leading to Device settings [CHAR LIMIT=40]-->
     <string name="device_dashboard_title">Device &amp; accessories</string>
@@ -16641,7 +16652,7 @@
     <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] -->
     <string name="associated_device_title">Companion Devices</string>
     <!-- The summary of the associated devices in connection preference page [CHAR LIMIT=100] -->
-    <string name="associated_devices_summary">Manage devices that are associated with your device.</string>
+    <string name="associated_devices_summary">Control features like screen automation</string>
     <!-- Title of UI Automation [CHAR LIMIT=50] -->
     <string name="associated_device_screen_automation_title">Cross-device screen automation</string>
     <!-- Summary of UI Automation [CHAR LIMIT=60] -->

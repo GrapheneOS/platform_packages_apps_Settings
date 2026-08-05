@@ -16,6 +16,7 @@
 
 package com.android.settings.connecteddevice.associateddevice;
 
+import android.companion.AssociationInfo;
 import android.companion.AssociationRequest;
 import android.content.pm.PackageItemInfo;
 import android.content.pm.PackageManager;
@@ -119,5 +120,24 @@ public final class AssociatedDeviceUtil {
             }
         }
         return newTypes;
+    }
+
+    /**
+     * Checks if the association's requested trust types contains the target trust type.
+     */
+    public static boolean hasRequestedTrustType(
+            @Nullable AssociationInfo associationInfo, int targetType) {
+        if (associationInfo == null) {
+            return false;
+        }
+        int[] requestedTypes = associationInfo.getRequestedTrustTypes();
+        if (requestedTypes != null) {
+            for (int t : requestedTypes) {
+                if (t == targetType) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 }

@@ -29,7 +29,7 @@ import androidx.annotation.NonNull;
 
 public class HdrBrightnessUtils {
     public static final String PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER =
-            "ro.settings.hide_hdr_brightness_slider";
+            "persist.sys.settings.hide_hdr_brightness_slider";
 
     public static boolean isHdrBrightnessSliderHidden() {
         return SystemProperties.getBoolean(PROPERTY_HIDE_HDR_BRIGHTNESS_SLIDER, false);

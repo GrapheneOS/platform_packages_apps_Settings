@@ -114,9 +114,7 @@ class SupervisionPromoFooterPreference(
             } else {
                 hasValidData
             }
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            updateParentVisibility(lifeCycleContext)
-        }
+        updateParentVisibility(lifeCycleContext)
     }
 
     override fun onCreate(context: PreferenceLifecycleContext) {

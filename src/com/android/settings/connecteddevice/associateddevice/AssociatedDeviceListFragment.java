@@ -47,8 +47,7 @@ public class AssociatedDeviceListFragment extends DashboardFragment {
 
     @Override
     public int getMetricsCategory() {
-        // TODO(b/507024922): Placeholder until a specific enum is added
-        return SettingsEnums.PAGE_UNKNOWN;
+        return SettingsEnums.ASSOCIATED_DEVICE_LIST;
     }
 
     @Override

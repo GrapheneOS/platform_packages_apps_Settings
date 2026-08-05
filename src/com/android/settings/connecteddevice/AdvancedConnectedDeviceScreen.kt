@@ -64,9 +64,7 @@ open class AdvancedConnectedDeviceScreen : PreferenceScreenMixin, PreferenceSumm
         preferenceHierarchy(context) {}
 
     override fun getSummary(context: Context): CharSequence? =
-        context.getText(
-            AdvancedConnectedDeviceController.getConnectedDevicesSummaryResourceId(context)
-        )
+        AdvancedConnectedDeviceController.getSummary(context)
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
         makeLaunchIntent(context, AdvancedConnectedDeviceActivity::class.java, metadata?.key)

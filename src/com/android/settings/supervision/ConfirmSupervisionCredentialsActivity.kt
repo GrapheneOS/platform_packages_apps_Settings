@@ -217,12 +217,6 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
 
         val supervisingUser = supervisingUserHandle()
         val isSupervisingCredentialSet = isSupervisingCredentialSet(supervisingUser)
-        if (!Flags.enableSupervisionSettingsUiUpdates()) {
-            if (supervisingUser == null) {
-                errorHandler("No supervising user exists, cannot verify credentials.")
-                return
-            }
-        }
         if (isSupervisingCredentialSet) {
             mSupervisingUser = supervisingUser!!
             val intentFilter = IntentFilter().apply { addAction(Intent.ACTION_USER_STOPPED) }
@@ -230,18 +224,14 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             mUserStateChangeReceiverRegistered = true
         }
 
+        val binder = ServiceManager.getService("supervision")
+        val supervisionManager = ISupervisionManager.Stub.asInterface(binder)
+        val allMethods = supervisionManager.querySupervisionApprovalActivities(userId)
         mApprovalMethods =
-            if (Flags.enableSupervisionSettingsUiUpdates()) {
-                val binder = ServiceManager.getService("supervision")
-                val supervisionManager = ISupervisionManager.Stub.asInterface(binder)
-                val allMethods = supervisionManager.querySupervisionApprovalActivities(userId)
-                if (Flags.allowRestrictedApprovalMethods() && restrictToCaller) {
-                    allMethods.filter { it.activityInfo.packageName == callingPackage }
-                } else {
-                    allMethods
-                }
+            if (Flags.allowRestrictedApprovalMethods() && restrictToCaller) {
+                allMethods.filter { it.activityInfo.packageName == callingPackage }
             } else {
-                emptyList()
+                allMethods
             }
 
         if (savedInstanceState != null) {
@@ -264,13 +254,6 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             }
         } else {
             if (!isSupervisingCredentialSet) {
-                // --- SUPERVISION CREDENTIAL NOT SET ---
-                if (!Flags.enableSupervisionSettingsUiUpdates()) {
-                    // Redirects to the setup supervision flow when credential is not set.
-                    val setupIntent = Intent(this, SetupSupervisionActivity::class.java)
-                    getResultLauncher.launch(setupIntent)
-                    return
-                }
                 val isSessionActive =
                     if (Flags.enableSupervisionSettingsSessionUpdates())
                         SupervisionSessionController.getInstance(this)
@@ -424,48 +407,37 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             .setLogoDescription(getString(R.string.supervision_settings_title))
 
         // Add fallback for each other available approval method
-        if (Flags.enableSupervisionSettingsUiUpdates()) {
-            val packageManager = applicationContext.packageManager
-            val approvalMethodsSortedWithLabels =
-                mApprovalMethods
-                    .map { it to it.loadLabel(packageManager).toString() }
-                    .sortedBy { it.second }
+        val packageManager = applicationContext.packageManager
+        val approvalMethodsSortedWithLabels =
+            mApprovalMethods
+                .map { it to it.loadLabel(packageManager).toString() }
+                .sortedBy { it.second }
 
-            for ((resolveInfo, label) in approvalMethodsSortedWithLabels) {
-                val activityInfo = resolveInfo.activityInfo
-                val componentName = ComponentName(activityInfo.packageName, activityInfo.name)
+        for ((resolveInfo, label) in approvalMethodsSortedWithLabels) {
+            val activityInfo = resolveInfo.activityInfo
+            val componentName = ComponentName(activityInfo.packageName, activityInfo.name)
 
-                val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
-                    onApprovalMethodsClicked(componentName)
-                }
-                // TODO(b/454404010): Use icon from resolveInfo once the arbitrary icon is
-                // supported.
-                builder.addFallbackOption(
-                    label,
-                    BiometricManager.ICON_TYPE_SUPERVISED,
-                    ContextCompat.getMainExecutor(this),
-                    listener,
-                )
+            val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
+                onApprovalMethodsClicked(componentName)
             }
+            // TODO(b/454404010): Use icon from resolveInfo once the arbitrary icon is
+            // supported.
+            builder.addFallbackOption(
+                label,
+                BiometricManager.ICON_TYPE_SUPERVISED,
+                ContextCompat.getMainExecutor(this),
+                listener,
+            )
         }
 
-        val supportSupervisionRecovery =
-            if (Flags.enableSupervisionSettingsUiUpdates()) {
-                this.canLaunchPinRecovery()
-            } else {
-                getSystemService(SupervisionManager::class.java)?.getSupervisionRecoveryInfo() !=
-                    null
-            }
-
-        if (supportSupervisionRecovery) {
+        if (this.canLaunchPinRecovery()) {
             val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
                 onForgotPinFallbackClicked()
             }
 
             builder.addFallbackOption(
                 getString(R.string.supervision_auth_prompt_forgot_pin_button_label),
-                if (Flags.enableSupervisionSettingsUiUpdates()) BiometricManager.ICON_TYPE_RESET
-                else BiometricManager.ICON_TYPE_ACCOUNT,
+                BiometricManager.ICON_TYPE_RESET,
                 ContextCompat.getMainExecutor(this),
                 listener,
             )

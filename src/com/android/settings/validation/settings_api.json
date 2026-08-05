@@ -2130,9 +2130,9 @@
     },
     {
       "screenKey": "api_billing_preference_catalyst",
-      "prefKey": "prf_data_limit_data",
+      "prefKey": "prf_data_limit_bytes",
       "type": "AnyString",
-      "purpose": "Summary of the current data limit.",
+      "purpose": "The data limit value in bytes. The valid range can be a positive long integer or -1 (meaning the Data limit function is turned off).",
       "parameters": [
         {
           "name": "android.provider.extra.SUB_ID",
@@ -2149,7 +2149,13 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_NETWORK_POLICY",
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      }
     },
     {
       "screenKey": "api_billing_preference_catalyst",
@@ -3711,11 +3717,15 @@
       "sensitivity": "DoNotExpose",
       "get": {
         "permissions": [],
-        "preconditions": []
+        "preconditions": [
+          "The associated device must have requested the proactive assistance trust type."
+        ]
       },
       "set": {
         "permissions": [],
-        "preconditions": []
+        "preconditions": [
+          "The associated device must have requested the proactive assistance trust type."
+        ]
       }
     },
     {
@@ -3734,11 +3744,15 @@
       "sensitivity": "DoNotExpose",
       "get": {
         "permissions": [],
-        "preconditions": []
+        "preconditions": [
+          "The associated device must have requested the screen automation trust type."
+        ]
       },
       "set": {
         "permissions": [],
-        "preconditions": []
+        "preconditions": [
+          "The associated device must have requested the screen automation trust type."
+        ]
       }
     },
     {

@@ -218,23 +218,40 @@ class NetworkPolicyRepositoryTest {
     }
 
     @Test
-    fun getDataLimitSummary_limitBytesPositive_returnsLimitSummary() = runTest {
-        networkPolicy = createNetworkPolicy(limitBytes = DEFAULT_LIMIT_BYTES)
-        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+    fun getPolicyLimitBytes_noPolicyFound_returnsLimitDisabled() = runTest {
+        mockNetworkPolicyManager.stub {
+            on { networkPolicies } doReturn emptyArray<NetworkPolicy>()
+        }
 
-        val limit = repository.getDataLimitSummary(SUB_ID)
+        val limitBytes = repository.getPolicyLimitBytes(SUB_ID)
 
-        assertThat(limit).isEqualTo("5.00 GB")
+        assertThat(limitBytes).isEqualTo(NetworkPolicy.LIMIT_DISABLED)
     }
 
     @Test
-    fun getDataLimitSummary_limitDisabled_returnsEmptyString() = runTest {
-        networkPolicy = createNetworkPolicy(limitBytes = NetworkPolicy.LIMIT_DISABLED)
+    fun getPolicyLimitBytes_validPolicy_returnsLimitBytes() = runTest {
+        networkPolicy = createNetworkPolicy(limitBytes = DEFAULT_LIMIT_BYTES)
         mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
 
-        val limit = repository.getDataLimitSummary(SUB_ID)
+        val limitBytes = repository.getPolicyLimitBytes(SUB_ID)
 
-        assertThat(limit).isEqualTo("")
+        assertThat(limitBytes).isEqualTo(DEFAULT_LIMIT_BYTES)
+    }
+
+    @Test
+    fun setPolicyLimitBytes_positiveValue_setsLimitBytes() = runTest {
+        repository.setPolicyLimitBytes(SUB_ID, DEFAULT_LIMIT_BYTES)
+
+        verify(mockNetworkPolicyManager).networkPolicies = arrayOf(networkPolicy)
+        assertThat(networkPolicy.limitBytes).isEqualTo(DEFAULT_LIMIT_BYTES)
+    }
+
+    @Test
+    fun setPolicyLimitBytes_negativeValue_setsLimitDisabled() = runTest {
+        repository.setPolicyLimitBytes(SUB_ID, -1L)
+
+        verify(mockNetworkPolicyManager).networkPolicies = arrayOf(networkPolicy)
+        assertThat(networkPolicy.limitBytes).isEqualTo(NetworkPolicy.LIMIT_DISABLED)
     }
 
     companion object {

@@ -38,6 +38,7 @@ import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
 import com.android.settings.accessibility.ColorCorrectionSurveyButtonPreference
 import com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment
 import com.android.settings.accessibility.colorcorrection.data.ColorCorrectionModeDataStore
+import com.android.settings.accessibility.shared.ui.BaseSurveyButtonPreference
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settingslib.R as SettingsLibR
 import com.android.settingslib.datastore.SettingsSecureStore
@@ -284,7 +285,7 @@ class ColorCorrectionScreenTest {
         // Should NOT contain the new correction type category wrapper
         assertThat(hierarchy.find("correction_type_category")).isNull()
         // Should contain survey button preference
-        assertThat(hierarchy.find(ColorCorrectionSurveyButtonPreference.KEY)).isNotNull()
+        assertThat(hierarchy.find(BaseSurveyButtonPreference.PREFERENCE_KEY)).isNotNull()
     }
 
     @Test
@@ -305,7 +306,7 @@ class ColorCorrectionScreenTest {
         assertThat(hierarchy.find("correction_type_category")).isNotNull()
         assertThat(hierarchy.find("general_categories")).isNotNull()
         // Should contain survey button preference
-        assertThat(hierarchy.find(ColorCorrectionSurveyButtonPreference.KEY)).isNotNull()
+        assertThat(hierarchy.find(BaseSurveyButtonPreference.PREFERENCE_KEY)).isNotNull()
     }
 
     @Test
@@ -415,7 +416,7 @@ class ColorCorrectionScreenTest {
 
         // Change the setting
         SettingsSecureStore.get(appContext)
-            .setBoolean(ColorCorrectionMainSwitchPreference.KEY, true)
+            .setBoolean(ColorCorrectionMainSwitchPreference.STORAGE_KEY, true)
         ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
 
         // Should trigger the preference change notification
@@ -441,7 +442,7 @@ class ColorCorrectionScreenTest {
 
         // Change the setting
         SettingsSecureStore.get(appContext)
-            .setBoolean(ColorCorrectionMainSwitchPreference.KEY, true)
+            .setBoolean(ColorCorrectionMainSwitchPreference.STORAGE_KEY, true)
         ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
 
         // Verify that the preference change notification was NOT sent
@@ -579,7 +580,7 @@ class ColorCorrectionScreenTest {
             )
         val slider =
             checkNotNull(
-                hierarchy.find(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
+                hierarchy.find(IntensityPreference.KEY)
                     as? IntensityPreference
             )
         assertThat(mainSwitch.isPeeking).isTrue()
@@ -613,7 +614,7 @@ class ColorCorrectionScreenTest {
             )
         val slider =
             checkNotNull(
-                hierarchy.find(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
+                hierarchy.find(IntensityPreference.KEY)
                     as? IntensityPreference
             )
         assertThat(mainSwitch.isPeeking).isFalse()
@@ -648,7 +649,7 @@ class ColorCorrectionScreenTest {
             )
         val slider =
             checkNotNull(
-                hierarchy.find(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
+                hierarchy.find(IntensityPreference.KEY)
                     as? IntensityPreference
             )
         assertThat(mainSwitch.isPeeking).isFalse()
@@ -684,7 +685,7 @@ class ColorCorrectionScreenTest {
             )
         val slider =
             checkNotNull(
-                hierarchy.find(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
+                hierarchy.find(IntensityPreference.KEY)
                     as? IntensityPreference
             )
         assertThat(mainSwitch.isPeeking).isFalse()

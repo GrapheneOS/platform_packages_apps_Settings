@@ -18,14 +18,18 @@ package com.android.settings.users;
 
 import android.content.Context;
 import android.content.RestrictionEntry;
+import android.content.pm.UserInfo;
 import android.content.res.Resources;
 import android.os.Bundle;
 import android.os.UserHandle;
 import android.os.UserManager;
 
+import androidx.annotation.NonNull;
+
 import com.android.settings.R;
 
 import java.util.ArrayList;
+import java.util.List;
 
 public class RestrictionUtils {
 
@@ -80,5 +84,28 @@ public class RestrictionUtils {
         for (RestrictionEntry entry : entries) {
             um.setUserRestriction(entry.getKey(), !entry.getSelectedState(), user);
         }
+    }
+
+    /**
+     * Returns the list of users (system user or secondary users) that have the specified user
+     * restriction.
+     *
+     * @param context Context instance.
+     * @param restriction User restriction key from {@link UserManager}.
+     * @return List of {@link UserInfo} objects that have the restriction.
+     */
+    @NonNull
+    public static List<UserInfo> getUsersWithRestriction(
+            @NonNull Context context, @NonNull String restriction) {
+        UserManager um = context.getSystemService(UserManager.class);
+        return um.getAliveUsers().stream()
+                .filter(
+                        user ->
+                                user.id == UserHandle.USER_SYSTEM
+                                        || (android.os.Flags.loginAddUserEnforcement()
+                                                && UserManager.USER_TYPE_FULL_SECONDARY.equals(
+                                                        user.userType)))
+                .filter(user -> um.hasUserRestriction(restriction, user.getUserHandle()))
+                .toList();
     }
 }
