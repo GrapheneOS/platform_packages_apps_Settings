@@ -78,4 +78,15 @@
         android:title="@string/print_settings_accessories"
         settings:keywords="@string/keywords_printing_accessories"
         settings:controller="com.android.settings.print.PrintSettingPreferenceController" />
+
+    <PreferenceCategory
+        android:key="firmware_updates_category"
+        android:title="@string/firmware_updates_title"
+        settings:controller="com.android.settings.device.AvailableUpdatesPreferenceController">
+        <Preference
+            android:key="available_updates"
+            android:title="@string/available_updates_title"
+            android:icon="@drawable/ic_history"
+            settings:controller="com.android.settings.device.AvailableUpdatesPreferenceController" />
+    </PreferenceCategory>
 </PreferenceScreen>
