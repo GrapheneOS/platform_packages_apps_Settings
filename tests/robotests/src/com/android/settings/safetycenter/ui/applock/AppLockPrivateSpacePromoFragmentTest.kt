@@ -17,6 +17,11 @@
 package com.android.settings.safetycenter.ui.applock
 
 import android.app.Application
+import android.view.View
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_COLLAPSE
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_DISMISS
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_EXPAND
 import androidx.fragment.app.testing.launchFragment
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.espresso.Espresso.onView
@@ -36,6 +41,7 @@ import com.android.settings.R
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowUtils
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertNotNull
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -155,6 +161,39 @@ class AppLockPrivateSpacePromoFragmentTest {
 
         // Reset checkActivities to default (false)
         shadowOf(application).checkActivities(false)
+    }
+
+    @Test
+    fun launchFragment_suppressesContainerAccessibilityActions() {
+        runTest { fragment ->
+            val dialog = fragment.dialog
+            assertNotNull(dialog)
+
+            val bottomSheet =
+                dialog.findViewById<View>(com.google.android.material.R.id.design_bottom_sheet)
+            assertNotNull(bottomSheet)
+
+            assertThat(bottomSheet.importantForAccessibility)
+                .isEqualTo(View.IMPORTANT_FOR_ACCESSIBILITY_NO)
+            assertThat(bottomSheet.isFocusable).isFalse()
+            assertThat(bottomSheet.isClickable).isFalse()
+
+            val info = AccessibilityNodeInfoCompat.obtain()
+            try {
+                bottomSheet.onInitializeAccessibilityNodeInfo(info.unwrap())
+
+                val hasActionDismiss = info.actionList.any { it.id == ACTION_DISMISS.id }
+                assertThat(hasActionDismiss).isFalse()
+
+                val hasActionExpand = info.actionList.any { it.id == ACTION_EXPAND.id }
+                assertThat(hasActionExpand).isFalse()
+
+                val hasActionCollapse = info.actionList.any { it.id == ACTION_COLLAPSE.id }
+                assertThat(hasActionCollapse).isFalse()
+            } finally {
+                info.recycle()
+            }
+        }
     }
 
     @Test

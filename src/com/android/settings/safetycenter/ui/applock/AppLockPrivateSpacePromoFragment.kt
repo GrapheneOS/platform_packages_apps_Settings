@@ -28,6 +28,12 @@ import android.view.WindowManager
 import android.widget.Button
 import android.widget.TextView
 import android.widget.Toast
+import androidx.core.view.AccessibilityDelegateCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_COLLAPSE
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_DISMISS
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_EXPAND
 import com.android.settings.R
 import com.google.android.material.bottomsheet.BottomSheetBehavior
 import com.google.android.material.bottomsheet.BottomSheetDialog
@@ -86,6 +92,35 @@ class AppLockPrivateSpacePromoFragment : BottomSheetDialogFragment() {
 
             behavior.peekHeight = desiredHeight
             behavior.maxHeight = desiredHeight
+
+            // BottomSheetBehavior automatically attaches custom accessibility actions (such as
+            // ACTION_DISMISS) to the bottom sheet container. Voice Access treats any node with
+            // custom accessibility actions as an interactive target and overlays a redundant voice
+            // badge on the container. We suppress those actions and mark the container as not
+            // important for accessibility.
+            bottomSheet.importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
+            bottomSheet.isFocusable = false
+            bottomSheet.isClickable = false
+            ViewCompat.setAccessibilityDelegate(
+                bottomSheet,
+                object : AccessibilityDelegateCompat() {
+                    override fun onInitializeAccessibilityNodeInfo(
+                        host: View,
+                        info: AccessibilityNodeInfoCompat,
+                    ) {
+                        // We must remove all possible accessibility actions from the View's tags
+                        // here rather than from the AccessibilityNodeInfoCompat because
+                        // BottomSheetBehavior injects its actions via ViewCompat tags, which are
+                        // appended to the node info after this method returns.
+                        ViewCompat.removeAccessibilityAction(host, ACTION_DISMISS.id)
+                        ViewCompat.removeAccessibilityAction(host, ACTION_EXPAND.id)
+                        ViewCompat.removeAccessibilityAction(host, ACTION_COLLAPSE.id)
+                        super.onInitializeAccessibilityNodeInfo(host, info)
+                        info.isFocusable = false
+                        info.isClickable = false
+                    }
+                },
+            )
         }
     }
 
