@@ -35,6 +35,7 @@ class MediaVibrationIntensitySwitchPreference(
     VibrationIntensitySwitchPreference(
         context = context,
         key = key,
+        bindingKey = "toggle_media_vibration_intensity",
         purpose = purpose,
         settingsProviderKey = MEDIA_VIBRATION_INTENSITY,
         mainSwitchPreferenceKey = mainSwitchPreferenceKey,

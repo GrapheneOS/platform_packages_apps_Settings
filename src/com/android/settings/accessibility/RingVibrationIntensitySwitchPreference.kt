@@ -33,6 +33,7 @@ class RingVibrationIntensitySwitchPreference(
     VibrationIntensitySwitchPreference(
         context = context,
         key = key,
+        bindingKey = "toggle_ring_vibration_intensity",
         purpose = purpose,
         settingsProviderKey = RING_VIBRATION_INTENSITY,
         mainSwitchPreferenceKey = mainSwitchPreferenceKey,

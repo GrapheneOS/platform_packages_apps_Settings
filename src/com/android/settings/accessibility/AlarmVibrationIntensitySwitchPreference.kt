@@ -33,6 +33,7 @@ class AlarmVibrationIntensitySwitchPreference(
     VibrationIntensitySwitchPreference(
         context = context,
         key = key,
+        bindingKey = "toggle_alarm_vibration_intensity",
         purpose = purpose,
         settingsProviderKey = ALARM_VIBRATION_INTENSITY,
         mainSwitchPreferenceKey = mainSwitchPreferenceKey,

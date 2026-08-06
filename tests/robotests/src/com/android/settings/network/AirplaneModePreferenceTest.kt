@@ -120,14 +120,14 @@ class AirplaneModePreferenceTest {
 
     @Test
     fun noValueInDataStore() {
-        assertThat(airplaneModeDataStore.contains(AirplaneModePreference.KEY)).isFalse()
-        assertThat(airplaneModeDataStore.getBoolean(AirplaneModePreference.KEY))
+        assertThat(airplaneModeDataStore.contains(AirplaneModePreference.STORAGE_KEY)).isFalse()
+        assertThat(airplaneModeDataStore.getBoolean(AirplaneModePreference.STORAGE_KEY))
             .isEqualTo(AirplaneModePreference.DEFAULT_VALUE)
     }
 
     @Test
     fun toggleOn_performClick_isCheckedReturnFalse() {
-        airplaneModeDataStore.setBoolean(AirplaneModePreference.KEY, true)
+        airplaneModeDataStore.setBoolean(AirplaneModePreference.STORAGE_KEY, true)
 
         val preference = getSwitchPreference().apply { performClick() }
 
@@ -138,7 +138,7 @@ class AirplaneModePreferenceTest {
 
     @Test
     fun toggleOff_performClick_isCheckedReturnTrue() {
-        airplaneModeDataStore.setBoolean(AirplaneModePreference.KEY, false)
+        airplaneModeDataStore.setBoolean(AirplaneModePreference.STORAGE_KEY, false)
 
         val preference = getSwitchPreference().apply { performClick() }
 
@@ -179,7 +179,7 @@ class AirplaneModePreferenceTest {
         val telephonyManager = mock<TelephonyManager> { on { emergencyCallbackMode } doReturn true }
         val mockContext =
             mock<PreferenceLifecycleContext> {
-                on { requirePreference<Preference>(AirplaneModePreference.KEY) } doReturn
+                on { findPreference<Preference>(AirplaneModePreference.BINDING_KEY) } doReturn
                     mockPreference
                 on { getSystemService(TelephonyManager::class.java) } doReturn telephonyManager
             }
@@ -204,7 +204,7 @@ class AirplaneModePreferenceTest {
         val mockPreference = mock<Preference>()
         val mockContext =
             mock<PreferenceLifecycleContext> {
-                on { requirePreference<Preference>(AirplaneModePreference.KEY) } doReturn
+                on { findPreference<Preference>(AirplaneModePreference.BINDING_KEY) } doReturn
                     mockPreference
             }
 
@@ -222,7 +222,7 @@ class AirplaneModePreferenceTest {
         val mockPreference = mock<Preference>()
         val mockContext =
             mock<PreferenceLifecycleContext> {
-                on { requirePreference<Preference>(AirplaneModePreference.KEY) } doReturn
+                on { findPreference<Preference>(AirplaneModePreference.BINDING_KEY) } doReturn
                     mockPreference
             }
 
@@ -232,7 +232,7 @@ class AirplaneModePreferenceTest {
         val result = onPreferenceChangeListener.lastValue.onPreferenceChange(mockPreference, true)
 
         assertThat(result).isTrue()
-        verify(mockContext).requirePreference<Preference>(AirplaneModePreference.KEY)
+        verify(mockContext).findPreference<Preference>(AirplaneModePreference.BINDING_KEY)
         verify(mockContext).getSystemService(TelephonyManager::class.java)
         verifyNoMoreInteractions(mockContext)
     }
@@ -254,7 +254,7 @@ class AirplaneModePreferenceTest {
             )
 
         assertThat(result).isTrue()
-        verify(mockKeyValueStore).setBoolean(AirplaneModePreference.KEY, true)
+        verify(mockKeyValueStore).setBoolean(AirplaneModePreference.STORAGE_KEY, true)
     }
 
     @Test
@@ -275,7 +275,7 @@ class AirplaneModePreferenceTest {
 
     @Test
     fun setValue_shouldSendBroadcast() {
-        airplaneModeDataStore.setBoolean(AirplaneModePreference.KEY, true)
+        airplaneModeDataStore.setBoolean(AirplaneModePreference.STORAGE_KEY, true)
 
         val intents = shadowOf(context as ContextWrapper).getBroadcastIntentsForUser(UserHandle.ALL)
         assertThat(intents).hasSize(1)

@@ -35,7 +35,7 @@ open class VibrationToggleSettingsStore(
     private val defaultValue: Boolean = false,
     private val keyValueStoreDelegate: KeyValueStore = SettingsSystemStore.get(context),
     private val dependencyStore: VibrationIntensitySettingsStore? = null,
-) : AbstractKeyedDataObservable<String>(), KeyedObserver<String>, KeyValueStore {
+) : AbstractKeyedDataObservable<String>(), KeyedObserver<String?>, KeyValueStore {
 
     fun isPreferenceEnabled(): Boolean {
         if (
@@ -82,13 +82,21 @@ open class VibrationToggleSettingsStore(
     override fun onFirstObserverAdded() {
         // observe the underlying storage key
         keyValueStoreDelegate.addObserver(settingsProviderKey, this, HandlerExecutor.main)
+        if (settingsProviderKey != VIBRATE_ON) {
+            keyValueStoreDelegate.addObserver(VIBRATE_ON, this, HandlerExecutor.main)
+        }
+        dependencyStore?.addObserver(this, HandlerExecutor.main)
     }
 
     override fun onLastObserverRemoved() {
         keyValueStoreDelegate.removeObserver(settingsProviderKey, this)
+        if (settingsProviderKey != VIBRATE_ON) {
+            keyValueStoreDelegate.removeObserver(VIBRATE_ON, this)
+        }
+        dependencyStore?.removeObserver(this)
     }
 
-    override fun onKeyChanged(key: String, reason: Int) {
+    override fun onKeyChanged(key: String?, reason: Int) {
         // forward data change to preference hierarchy key
         notifyChange(preferenceKey, reason)
     }

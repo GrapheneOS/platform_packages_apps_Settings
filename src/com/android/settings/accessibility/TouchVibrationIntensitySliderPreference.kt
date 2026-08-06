@@ -27,18 +27,25 @@ class TouchVibrationIntensitySliderPreference(context: Context) :
     VibrationIntensitySliderPreference(
         context = context,
         key = KEY,
+        storageKey = STORAGE_KEY,
         purpose = R.string.haptic_feedback_intensity_purpose,
         vibrationUsage = VibrationAttributes.USAGE_TOUCH,
         title = R.string.accessibility_touch_vibration_title,
     ) {
+    override val storageKey: String
+        get() = STORAGE_KEY
+
     override val keywords: Int
         get() = R.string.keywords_touch_vibration
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.NO_SENSITIVITY
 
+    override fun dependencies(context: Context) = arrayOf("prf_vibration_enabled")
+
     companion object {
-        const val KEY = Settings.System.HAPTIC_FEEDBACK_INTENSITY
+        const val KEY = "prf_haptic_feedback_intensity"
+        const val STORAGE_KEY = Settings.System.HAPTIC_FEEDBACK_INTENSITY
     }
 }
 // LINT.ThenChange(HapticFeedbackIntensityPreferenceController.java)
