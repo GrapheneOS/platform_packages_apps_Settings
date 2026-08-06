@@ -45,12 +45,14 @@ import com.android.settings.appfunctions.executors.CatalystStateMetadataV2Provid
 import com.android.settings.appfunctions.executors.CatalystStateProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateSetterExecutor
 import com.android.settings.appfunctions.executors.CatalystStateSetterV2Executor
+import com.android.settings.appfunctions.executors.CatalystV2StateProviderExecutor
 import com.android.settings.appfunctions.executors.DeviceStateExecutor
 import com.android.settings.flags.Flags
 import com.android.settings.metrics.AppFunctionMetricsLogger
 import com.android.settings.metrics.toMetricsId
 import com.android.settings.utils.getLocale
 import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
+import com.android.settingslib.utils.applications.AppUtils
 import java.util.Locale
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -91,11 +93,21 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
 
     open val deviceStateProviderExecutors: List<DeviceStateExecutor> by lazy {
         listOf(
-            CatalystStateProviderExecutor(
-                getSettingsCatalystConfig(),
-                applicationContext,
-                englishContext,
-            ),
+            if(Flags.catalystSchema26q4() && (
+                        !AppUtils.isDebuggable() || AppUtils.isDebuggable() && Settings.Global.getInt(
+                            englishContext.contentResolver,
+                            "com.android.settings.USE_CATALYST_V2_DS",
+                            1,
+                        ) == 1
+                    ) ) {
+                CatalystV2StateProviderExecutor(englishContext)
+            } else {
+                CatalystStateProviderExecutor(
+                    getSettingsCatalystConfig(),
+                    applicationContext,
+                    englishContext,
+                )
+            },
             AndroidApiStateProviderExecutor(englishContext),
         )
     }
