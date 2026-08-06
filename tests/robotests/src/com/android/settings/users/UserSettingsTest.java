@@ -87,6 +87,7 @@ import androidx.window.embedding.EmbeddingRule;
 import androidx.window.embedding.SplitPairRule;
 
 import com.android.settings.R;
+import com.android.settings.core.BasePreferenceController;
 import com.android.settings.SettingsActivity;
 import com.android.settings.SubSettings;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
@@ -199,14 +200,23 @@ public class UserSettingsTest {
         mUserCapabilities.mUserSwitcherEnabled = true;
 
         mFragment = spy(new UserSettings());
+        AddUserWhenLockedPreferenceController mockAddUserWhenLocked =
+                mock(AddUserWhenLockedPreferenceController.class);
+        when(mockAddUserWhenLocked.getPreferenceKey())
+                .thenReturn("user_settings_add_users_when_locked");
         ReflectionHelpers.setField(mFragment, "mAddUserWhenLockedPreferenceController",
-                mock(AddUserWhenLockedPreferenceController.class));
+                mockAddUserWhenLocked);
         ReflectionHelpers.setField(mFragment, "mAddUserFromSignInPreferenceController",
                 mock(AddUserFromSignInPreferenceController.class));
         ReflectionHelpers.setField(mFragment, "mAddGuestFromSignInPreferenceController",
                 mock(AddGuestFromSignInPreferenceController.class));
         ReflectionHelpers.setField(mFragment, "mGuestTelephonyPreferenceController",
                 mock(GuestTelephonyPreferenceController.class));
+        TimeoutToDockUserPreferenceController mockTimeoutToDock =
+                mock(TimeoutToDockUserPreferenceController.class);
+        when(mockTimeoutToDock.getPreferenceKey()).thenReturn("timeout_to_dock_user_preference");
+        ReflectionHelpers.setField(mFragment, "mTimeoutToDockUserPreferenceController",
+                mockTimeoutToDock);
         ReflectionHelpers.setField(mFragment, "mMultiUserTopIntroPreferenceController",
                 mock(MultiUserTopIntroPreferenceController.class));
         ReflectionHelpers.setField(mFragment, "mUserManager", mUserManager);
@@ -252,6 +262,7 @@ public class UserSettingsTest {
         mFragment.mGuestUserCategory = mock(PreferenceCategory.class);
         mFragment.mGuestCategory = mock(PreferenceCategory.class);
         mFragment.mAddUserSettingsCategory = mock(PreferenceCategory.class);
+        mFragment.mUserSettingsCategory = mock(PreferenceCategory.class);
         mFragment.mGuestResetPreference = mock(Preference.class);
         mFragment.mGuestExitPreference = mock(Preference.class);
     }
@@ -1742,6 +1753,7 @@ public class UserSettingsTest {
         doReturn(mockGroup).when(mFragment).findPreference(eq("guest_category"));
         doReturn(mockGroup).when(mFragment).findPreference(eq("guest_user_category"));
         doReturn(mockGroup).when(mFragment).findPreference(eq("add_user_settings_category"));
+        doReturn(mockGroup).when(mFragment).findPreference(eq("user_settings_category"));
 
         doReturn(mockPref).when(mockScreen).findPreference(anyString());
         doReturn(mockMainSwitch).when(mockScreen).findPreference(eq("multiple_users_main_switch"));
@@ -1792,5 +1804,47 @@ public class UserSettingsTest {
                 any(),
                 any()
         );
+    }
+
+    @Test
+    public void updateUserSettingsCategory_childAvailable_shouldBeVisible() {
+        AddUserWhenLockedPreferenceController mockAddUserWhenLocked =
+                mock(AddUserWhenLockedPreferenceController.class);
+        when(mockAddUserWhenLocked.getAvailabilityStatus())
+                .thenReturn(BasePreferenceController.AVAILABLE);
+        ReflectionHelpers.setField(mFragment, "mAddUserWhenLockedPreferenceController",
+                mockAddUserWhenLocked);
+
+        TimeoutToDockUserPreferenceController mockTimeoutToDock =
+                mock(TimeoutToDockUserPreferenceController.class);
+        when(mockTimeoutToDock.getAvailabilityStatus())
+                .thenReturn(BasePreferenceController.UNSUPPORTED_ON_DEVICE);
+        ReflectionHelpers.setField(mFragment, "mTimeoutToDockUserPreferenceController",
+                mockTimeoutToDock);
+
+        mFragment.updateUserList();
+
+        verify(mFragment.mUserSettingsCategory).setVisible(true);
+    }
+
+    @Test
+    public void updateUserSettingsCategory_childUnavailable_shouldBeHidden() {
+        AddUserWhenLockedPreferenceController mockAddUserWhenLocked =
+                mock(AddUserWhenLockedPreferenceController.class);
+        when(mockAddUserWhenLocked.getAvailabilityStatus())
+                .thenReturn(BasePreferenceController.UNSUPPORTED_ON_DEVICE);
+        ReflectionHelpers.setField(mFragment, "mAddUserWhenLockedPreferenceController",
+                mockAddUserWhenLocked);
+
+        TimeoutToDockUserPreferenceController mockTimeoutToDock =
+                mock(TimeoutToDockUserPreferenceController.class);
+        when(mockTimeoutToDock.getAvailabilityStatus())
+                .thenReturn(BasePreferenceController.UNSUPPORTED_ON_DEVICE);
+        ReflectionHelpers.setField(mFragment, "mTimeoutToDockUserPreferenceController",
+                mockTimeoutToDock);
+
+        mFragment.updateUserList();
+
+        verify(mFragment.mUserSettingsCategory).setVisible(false);
     }
 }
