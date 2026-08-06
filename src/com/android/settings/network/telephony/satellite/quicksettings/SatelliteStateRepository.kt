@@ -36,12 +36,16 @@ import androidx.annotation.VisibleForTesting
 import java.util.concurrent.Executors
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.stateIn
 
 /**
@@ -72,36 +76,61 @@ constructor(
         val isActive: Boolean = false,
     )
 
-    private val carrierRoamingNtnStateFlow = callbackFlow {
-        val callback =
-            object : TelephonyCallback(), TelephonyCallback.CarrierRoamingNtnListener {
-                // Local state to track partial updates
-                var state = CarrierRoamingNtnState()
-
-                override fun onCarrierRoamingNtnEligibleStateChanged(eligible: Boolean) {
-                    Log.i(TAG, "onCarrierRoamingNtnEligibleStateChanged: $eligible")
-                    state = state.copy(isEligible = eligible)
-                    trySend(state)
-                }
-
-                override fun onCarrierRoamingNtnModeChanged(active: Boolean) {
-                    Log.i(TAG, "onCarrierRoamingNtnModeChanged: $active")
-                    state = state.copy(isActive = active)
-                    trySend(state)
-                }
+    open val activeSubIdFlow: StateFlow<Int> =
+        callbackFlow {
+                val sm = context.getSystemService(SubscriptionManager::class.java)
+                val listener =
+                    object : SubscriptionManager.OnSubscriptionsChangedListener() {
+                        override fun onSubscriptionsChanged() {
+                            trySend(SubscriptionManager.getActiveDataSubscriptionId())
+                        }
+                    }
+                sm?.addOnSubscriptionsChangedListener(context.mainExecutor, listener)
+                trySend(SubscriptionManager.getActiveDataSubscriptionId())
+                awaitClose { sm?.removeOnSubscriptionsChangedListener(listener) }
             }
+            .stateIn(
+                scope,
+                SharingStarted.WhileSubscribed(),
+                SubscriptionManager.getActiveDataSubscriptionId(),
+            )
 
-        // no initial state needs to be emited.
-        // registerTelephonyCallback always callsback immediately with current state as per
-        // documentation of the API
+    @OptIn(ExperimentalCoroutinesApi::class)
+    private val carrierRoamingNtnStateFlow: Flow<CarrierRoamingNtnState> =
+        activeSubIdFlow.flatMapLatest { subId ->
+            if (SatelliteUtils.isCarrierRoamingNtnSupported(subId)) {
+                callbackFlow {
+                    val callback =
+                        object : TelephonyCallback(), TelephonyCallback.CarrierRoamingNtnListener {
+                            // Local state to track partial updates
+                            var state = CarrierRoamingNtnState()
 
-        Log.i(TAG, "registerTelephonyCallback for carrierRoamingNtnStateFlow")
-        telephonyManager?.registerTelephonyCallback(callbackExecutor, callback)
-        awaitClose {
-            Log.i(TAG, "unregisterTelephonyCallback for carrierRoamingNtnStateFlow")
-            runCatching { telephonyManager?.unregisterTelephonyCallback(callback) }
+                            override fun onCarrierRoamingNtnEligibleStateChanged(
+                                eligible: Boolean
+                            ) {
+                                Log.i(TAG, "onCarrierRoamingNtnEligibleStateChanged: $eligible")
+                                state = state.copy(isEligible = eligible)
+                                trySend(state)
+                            }
+
+                            override fun onCarrierRoamingNtnModeChanged(active: Boolean) {
+                                Log.i(TAG, "onCarrierRoamingNtnModeChanged: $active")
+                                state = state.copy(isActive = active)
+                                trySend(state)
+                            }
+                        }
+
+                    Log.i(TAG, "registerTelephonyCallback for carrierRoamingNtnStateFlow")
+                    telephonyManager?.registerTelephonyCallback(callbackExecutor, callback)
+                    awaitClose {
+                        Log.i(TAG, "unregisterTelephonyCallback for carrierRoamingNtnStateFlow")
+                        runCatching { telephonyManager?.unregisterTelephonyCallback(callback) }
+                    }
+                }
+            } else {
+                flowOf(CarrierRoamingNtnState())
+            }
         }
-    }
 
     private val isCellularAvailableFlow = callbackFlow {
         var isAvailable = checkInitialCellularAvailability()
@@ -164,7 +193,10 @@ constructor(
                 }
 
                 try {
-                    Log.i(TAG, "registerForSatelliteDisallowedReasonsChanged for satelliteDisallowedReasons flow")
+                    Log.i(
+                        TAG,
+                        "registerForSatelliteDisallowedReasonsChanged for satelliteDisallowedReasons flow",
+                    )
                     satelliteManager?.registerForSatelliteDisallowedReasonsChanged(
                         callbackExecutor,
                         callback,
@@ -243,25 +275,6 @@ constructor(
     open val isTerrestrialConnected: StateFlow<Boolean> =
         combine(isCellularAvailableFlow, isInternetConnectedFlow) { cell, wifi -> cell || wifi }
             .stateIn(scope, SharingStarted.WhileSubscribed(), false)
-
-    open val activeSubIdFlow: StateFlow<Int> =
-        callbackFlow {
-                val sm = context.getSystemService(SubscriptionManager::class.java)
-                val listener =
-                    object : SubscriptionManager.OnSubscriptionsChangedListener() {
-                        override fun onSubscriptionsChanged() {
-                            trySend(SubscriptionManager.getActiveDataSubscriptionId())
-                        }
-                    }
-                sm?.addOnSubscriptionsChangedListener(context.mainExecutor, listener)
-                trySend(SubscriptionManager.getActiveDataSubscriptionId())
-                awaitClose { sm?.removeOnSubscriptionsChangedListener(listener) }
-            }
-            .stateIn(
-                scope,
-                SharingStarted.WhileSubscribed(),
-                SubscriptionManager.getActiveDataSubscriptionId(),
-            )
 
     /**
      * A flow that groups the current state of satellite modem signals.
@@ -387,7 +400,10 @@ constructor(
     private fun checkInitialCellularAvailability(): Boolean {
         return try {
             val state = telephonyManager?.serviceState
-            Log.i(TAG, "checkInitialCellularAvailability: serviceState is ${if (state == null) "null" else "not null"}")
+            Log.i(
+                TAG,
+                "checkInitialCellularAvailability: serviceState is ${if (state == null) "null" else "not null"}",
+            )
             Log.i(TAG, "checkInitialCellularAvailability: serviceState=$state")
             if (state == null) return false
             state.state == ServiceState.STATE_IN_SERVICE && !state.isUsingNonTerrestrialNetwork
@@ -401,7 +417,10 @@ constructor(
     private fun checkInitialInternetAvailability(): Boolean {
         return try {
             val activeNetwork = connectivityManager?.activeNetwork
-            Log.i(TAG, "checkInitialInternetAvailability: activeNetwork is ${if (activeNetwork == null) "null" else "not null"}")
+            Log.i(
+                TAG,
+                "checkInitialInternetAvailability: activeNetwork is ${if (activeNetwork == null) "null" else "not null"}",
+            )
             if (activeNetwork == null) return false
             val caps = connectivityManager.getNetworkCapabilities(activeNetwork)
             Log.i(TAG, "checkInitialInternetAvailability: networkCapabilities=$caps")
