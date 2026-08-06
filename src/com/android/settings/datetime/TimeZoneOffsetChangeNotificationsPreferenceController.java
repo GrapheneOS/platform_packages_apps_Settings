@@ -26,7 +26,6 @@ import android.app.time.TimeZoneCapabilities;
 import android.app.time.TimeZoneCapabilitiesAndConfig;
 import android.app.time.TimeZoneConfiguration;
 import android.content.Context;
-import android.provider.Settings;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -36,7 +35,6 @@ import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
-import com.android.settings.datetime.NotificationsPreferenceCategoryController;
 import com.android.settingslib.core.lifecycle.LifecycleObserver;
 import com.android.settingslib.core.lifecycle.events.OnStart;
 import com.android.settingslib.core.lifecycle.events.OnStop;
@@ -116,13 +114,8 @@ public class TimeZoneOffsetChangeNotificationsPreferenceController
         super.updateState(preference);
     }
 
-    @Override
-    public int getAvailabilityStatus() {
-        if (!android.timezone.flags.Flags.enableTimeZoneOffsetChangeBroadcast()
-                && !android.timezone.flags.Flags.timeZoneOffsetChangeNotifications()) {
-            return UNSUPPORTED_ON_DEVICE;
-        }
-
+  @Override
+  public int getAvailabilityStatus() {
         TimeZoneCapabilities timeZoneCapabilities =
                 getTimeZoneCapabilitiesAndConfig(/* forceRefresh= */ false).getCapabilities();
         int capability =

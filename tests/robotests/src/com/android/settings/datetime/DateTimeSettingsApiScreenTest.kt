@@ -114,7 +114,9 @@ class DateTimeSettingsApiScreenTest {
             }
         val customTester = ApiTester(DateTimeSettingsApiScreen(), customContext)
 
-        assertThrows(IllegalStateException::class.java) { customTester.get<Boolean>("prf_auto_time_enabled") }
+        assertThrows(IllegalStateException::class.java) {
+            customTester.get<Boolean>("prf_auto_time_enabled")
+        }
     }
 
     @Test
@@ -140,7 +142,10 @@ class DateTimeSettingsApiScreenTest {
         Shadow.extract<ShadowContextImpl>((context as Application).baseContext)
             .setSystemService(Context.TIME_MANAGER_SERVICE, spyTimeManager)
 
-        val e = assertThrows(IllegalStateException::class.java) { tester.set("prf_auto_time_enabled", false) }
+        val e =
+            assertThrows(IllegalStateException::class.java) {
+                tester.set("prf_auto_time_enabled", false)
+            }
         assertThat(e.message)
             .contains(context.getString(R.string.failed_to_update_time_configuration))
     }
@@ -183,7 +188,10 @@ class DateTimeSettingsApiScreenTest {
 
         setMockTimeAndZone("2026-03-22T00:00:00Z")
 
-        val e = assertThrows(IllegalStateException::class.java) { tester.set("prf_date_data", "2026-03-23") }
+        val e =
+            assertThrows(IllegalStateException::class.java) {
+                tester.set("prf_date_data", "2026-03-23")
+            }
         assertThat(e.message).contains(context.getString(R.string.failed_to_set_date))
     }
 
@@ -258,7 +266,8 @@ class DateTimeSettingsApiScreenTest {
 
         setMockTimeAndZone("2026-03-23T12:00:00Z")
 
-        val e = assertThrows(IllegalStateException::class.java) { tester.set("prf_time_data", "13:37") }
+        val e =
+            assertThrows(IllegalStateException::class.java) { tester.set("prf_time_data", "13:37") }
         assertThat(e.message).contains(context.getString(R.string.failed_to_set_time))
     }
 
@@ -297,7 +306,10 @@ class DateTimeSettingsApiScreenTest {
             TimeConfiguration.Builder().setAutoDetectionEnabled(true).build()
         )
 
-        val e = assertThrows(InvalidPreferenceException::class.java) { tester.set("prf_time_data", "13:37") }
+        val e =
+            assertThrows(InvalidPreferenceException::class.java) {
+                tester.set("prf_time_data", "13:37")
+            }
         assertThat(e)
             .hasMessageThat()
             .contains(context.getString(R.string.manual_time_auto_time_enabled_error))
@@ -850,7 +862,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS)
     fun timeZoneOffsetChangeNotification_get_returnsValue() {
         timeManager.updateTimeZoneConfiguration(
             TimeZoneConfiguration.Builder()
@@ -869,7 +880,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS)
     fun timeZoneOffsetChangeNotification_set_updatesConfiguration() {
         timeManager.updateTimeZoneConfiguration(
             TimeZoneConfiguration.Builder()
@@ -892,7 +902,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS)
     fun timeZoneOffsetChangeNotification_get_notSupported_throwsException() {
         timeManager.updateTimeZoneConfiguration(
             TimeZoneConfiguration.Builder().setAutoDetectionEnabled(true).build()
@@ -915,7 +924,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS)
     fun timeZoneOffsetChangeNotification_get_notAllowed_throwsException() {
         timeManager.updateTimeZoneConfiguration(
             TimeZoneConfiguration.Builder().setAutoDetectionEnabled(true).build()
@@ -938,7 +946,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS)
     fun timeZoneOffsetChangeNotification_set_notSupported_throwsException() {
         shadowTimeManager.setTimeZoneCapabilityState(
             CONFIGURE_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS_ENABLED_CAPABILITY,
@@ -961,7 +968,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS)
     fun timeZoneOffsetChangeNotification_set_notAllowed_throwsException() {
         shadowTimeManager.setTimeZoneCapabilityState(
             CONFIGURE_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS_ENABLED_CAPABILITY,
@@ -984,18 +990,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @DisableFlags(
-        android.timezone.flags.Flags.FLAG_ENABLE_TIME_ZONE_OFFSET_CHANGE_BROADCAST,
-        android.timezone.flags.Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS,
-    )
-    fun timeZoneOffsetChangeNotification_get_flagDisabled_throwsException() {
-        assertThrows(InvalidPreferenceException::class.java) {
-            tester.get<Boolean>("prf_time_zone_offset_change_notification_enabled")
-        }
-    }
-
-    @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_ENABLE_TIME_ZONE_OFFSET_CHANGE_BROADCAST)
     fun timeZoneOffsetInfo_get_returnsValue() {
         val originalTimeZone = java.util.TimeZone.getDefault()
         try {
@@ -1008,7 +1002,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_ENABLE_TIME_ZONE_OFFSET_CHANGE_BROADCAST)
     fun timeZoneOffsetInfo_get_noNextChange_throwsInvalidPreferenceException() {
         val originalTimeZone = java.util.TimeZone.getDefault()
         try {
@@ -1022,7 +1015,6 @@ class DateTimeSettingsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(android.timezone.flags.Flags.FLAG_ENABLE_TIME_ZONE_OFFSET_CHANGE_BROADCAST)
     fun timeZoneOffsetInfo_get_notificationNotSupported_returnsValue() {
         shadowTimeManager.setTimeZoneCapabilityState(
             CONFIGURE_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS_ENABLED_CAPABILITY,
@@ -1031,17 +1023,6 @@ class DateTimeSettingsApiScreenTest {
 
         val value = tester.get<String>("prf_time_zone_offset_change_data")
         assertThat(value).isNotNull()
-    }
-
-    @Test
-    @DisableFlags(
-        android.timezone.flags.Flags.FLAG_ENABLE_TIME_ZONE_OFFSET_CHANGE_BROADCAST,
-        android.timezone.flags.Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS,
-    )
-    fun timeZoneOffsetInfo_get_flagsDisabled_throwsException() {
-        assertThrows(InvalidPreferenceException::class.java) {
-            tester.get<String>("prf_time_zone_offset_change_data")
-        }
     }
 
     private fun assertTimeFormatUpdate(

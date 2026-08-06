@@ -25,7 +25,6 @@ import android.app.time.TimeManager;
 import android.app.time.TimeZoneCapabilities;
 import android.app.time.TimeZoneCapabilitiesAndConfig;
 import android.content.Context;
-import android.content.res.Resources;
 import android.icu.text.DateFormat;
 import android.icu.text.DisplayContext;
 import android.icu.text.SimpleDateFormat;
@@ -44,8 +43,6 @@ import com.android.settingslib.core.lifecycle.events.OnStop;
 import java.time.Instant;
 import java.time.zone.ZoneOffsetTransition;
 import java.time.zone.ZoneRules;
-import java.util.Date;
-import java.util.Locale;
 import java.util.TimeZone;
 import java.util.concurrent.Executor;
 
@@ -66,11 +63,6 @@ public class TimeZoneOffsetInfoPreferenceController extends BasePreferenceContro
 
     @Override
     public int getAvailabilityStatus() {
-        if (!android.timezone.flags.Flags.enableTimeZoneOffsetChangeBroadcast()
-                && !android.timezone.flags.Flags.timeZoneOffsetChangeNotifications()) {
-            return UNSUPPORTED_ON_DEVICE;
-        }
-
         TimeZoneCapabilities timeZoneCapabilities =
                 getTimeZoneCapabilitiesAndConfig(/* forceRefresh= */ false).getCapabilities();
         int capability =
@@ -104,6 +96,7 @@ public class TimeZoneOffsetInfoPreferenceController extends BasePreferenceContro
     }
 
 
+    @Nullable
     private ZoneOffsetTransition findNextDstTransition(TimeZone timeZone) {
         ZoneRules zoneRules = timeZone.toZoneId().getRules();
 

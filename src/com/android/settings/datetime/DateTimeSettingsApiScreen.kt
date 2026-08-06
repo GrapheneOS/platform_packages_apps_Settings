@@ -578,10 +578,11 @@ class DateTimeSettingsApiScreen :
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
 
             precondition(R.string.time_zone_offset_change_notification_precondition) {
-                if (
-                    !android.timezone.flags.Flags.enableTimeZoneOffsetChangeBroadcast() &&
-                        !android.timezone.flags.Flags.timeZoneOffsetChangeNotifications()
-                ) {
+                val timeManager = getTimeManager(context)
+                val capability =
+                    timeManager.timeZoneCapabilitiesAndConfig.capabilities
+                        .configureTimeZoneOffsetChangeNotificationsEnabledCapability
+                if (capability == CAPABILITY_NOT_SUPPORTED) {
                     InvalidPreference(
                         KEY,
                         TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
@@ -589,32 +590,16 @@ class DateTimeSettingsApiScreen :
                             R.string.time_zone_offset_change_notification_not_supported_precondition
                         ),
                     )
+                } else if (capability == CAPABILITY_NOT_ALLOWED) {
+                    InvalidPreference(
+                        KEY,
+                        TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
+                        apiContext.getString(
+                            R.string.time_zone_offset_change_notification_not_allowed_precondition
+                        ),
+                    )
                 } else {
-                    val timeManager = getTimeManager(context)
-                    val capability =
-                        timeManager.timeZoneCapabilitiesAndConfig.capabilities
-                            .configureTimeZoneOffsetChangeNotificationsEnabledCapability
-                    if (capability == CAPABILITY_NOT_SUPPORTED) {
-                        InvalidPreference(
-                            KEY,
-                            TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
-                            apiContext.getString(
-                                R.string
-                                    .time_zone_offset_change_notification_not_supported_precondition
-                            ),
-                        )
-                    } else if (capability == CAPABILITY_NOT_ALLOWED) {
-                        InvalidPreference(
-                            KEY,
-                            TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
-                            apiContext.getString(
-                                R.string
-                                    .time_zone_offset_change_notification_not_allowed_precondition
-                            ),
-                        )
-                    } else {
-                        Allowed
-                    }
+                    Allowed
                 }
             }
 
@@ -651,33 +636,19 @@ class DateTimeSettingsApiScreen :
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 precondition(R.string.time_zone_offset_change_notification_precondition) {
-                    if (
-                        !android.timezone.flags.Flags.enableTimeZoneOffsetChangeBroadcast() &&
-                            !android.timezone.flags.Flags.timeZoneOffsetChangeNotifications()
-                    ) {
+                    val timeZone = java.util.TimeZone.getDefault()
+                    val zoneRules = timeZone.toZoneId().rules
+                    val nextDstTransition = zoneRules.nextTransition(java.time.Instant.now())
+                    if (nextDstTransition == null) {
                         InvalidPreference(
                             KEY,
                             TIME_ZONE_OFFSET_INFO_KEY,
                             apiContext.getString(
-                                R.string
-                                    .time_zone_offset_change_notification_not_supported_precondition
+                                R.string.time_zone_offset_info_no_next_transition_purpose
                             ),
                         )
                     } else {
-                        val timeZone = java.util.TimeZone.getDefault()
-                        val zoneRules = timeZone.toZoneId().rules
-                        val nextDstTransition = zoneRules.nextTransition(java.time.Instant.now())
-                        if (nextDstTransition == null) {
-                            InvalidPreference(
-                                KEY,
-                                TIME_ZONE_OFFSET_INFO_KEY,
-                                apiContext.getString(
-                                    R.string.time_zone_offset_info_no_next_transition_purpose
-                                ),
-                            )
-                        } else {
-                            Allowed
-                        }
+                        Allowed
                     }
                 }
                 execute {

@@ -16,9 +16,6 @@
 
 package com.android.settings.datetime;
 
-import static android.app.time.Capabilities.CAPABILITY_NOT_ALLOWED;
-import static android.app.time.Capabilities.CAPABILITY_POSSESSED;
-
 import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
@@ -26,9 +23,6 @@ import static org.mockito.Mockito.when;
 import android.app.time.TimeManager;
 import android.app.time.TimeZoneCapabilitiesAndConfig;
 import android.content.Context;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
-import android.timezone.flags.Flags;
 
 import com.android.settings.R;
 
@@ -46,13 +40,7 @@ import org.robolectric.RuntimeEnvironment;
 import java.util.TimeZone;
 
 @RunWith(RobolectricTestRunner.class)
-@EnableFlags({
-    Flags.FLAG_ENABLE_TIME_ZONE_OFFSET_CHANGE_BROADCAST,
-    Flags.FLAG_TIME_ZONE_OFFSET_CHANGE_NOTIFICATIONS
-})
 public class TimeZoneOffsetInfoPreferenceControllerTest {
-
-    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Rule
     public final MockitoRule mMockitoRule = MockitoJUnit.rule();
