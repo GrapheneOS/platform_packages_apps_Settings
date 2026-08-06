@@ -9436,6 +9436,9 @@
     <!-- Setting title for controlling how caption text display in real time [CHAR LIMIT=40]-->
     <string name="live_caption_title">Live Caption</string>
 
+    <!-- Template for Live Caption status and title. [CHAR LIMIT=NONE] -->
+    <string name="live_caption_status_template">%1$s, %2$s</string>
+
     <!-- Setting summary for controlling how caption text display in real time [CHAR LIMIT=NONE]-->
     <string name="live_caption_summary">Get captions for calls, videos, and other media</string>
 
