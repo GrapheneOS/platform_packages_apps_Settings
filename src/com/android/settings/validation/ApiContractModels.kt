@@ -16,6 +16,8 @@
 
 package com.android.settings.validation
 
+import kotlinx.serialization.EncodeDefault
+import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.Serializable
 
 /** Data structures directly representing the static settings_api.json contract. */
@@ -35,6 +37,7 @@ data class ApiScreenContract(
     val preconditions: List<String>,
 )
 
+@OptIn(ExperimentalSerializationApi::class)
 @Serializable
 data class ApiPreferenceContract(
     val screenKey: String,
@@ -45,13 +48,11 @@ data class ApiPreferenceContract(
     val sensitivity: String,
     val get: ApiAccessContract?,
     val set: ApiAccessContract?,
+    @EncodeDefault(EncodeDefault.Mode.NEVER) val introducedVersion: String? = null,
 )
 
 @Serializable
-data class ApiAccessContract(
-    val permissions: List<String>,
-    val preconditions: List<String>,
-)
+data class ApiAccessContract(val permissions: List<String>, val preconditions: List<String>)
 
 @Serializable
 data class ApiParamContract(
