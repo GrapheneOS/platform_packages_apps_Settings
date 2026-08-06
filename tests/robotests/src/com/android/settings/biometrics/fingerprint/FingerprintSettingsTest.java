@@ -26,6 +26,7 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.Mockito.doAnswer;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
@@ -42,6 +43,7 @@ import android.os.UserHandle;
 import android.os.UserManager;
 
 import androidx.fragment.app.Fragment;
+import androidx.lifecycle.Lifecycle;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
@@ -308,6 +310,54 @@ public class FingerprintSettingsTest {
 
                 assertThat(bundle.getLong(KEY_GK_PW_HANDLE)).isEqualTo(mExpectedGkPw);
             });
+        }
+    }
+
+    @Test
+    public void updatePreferences_lockoutResetFlagTrue_delaysFingerprintRetry() {
+        Fingerprint fingerprint = mock(Fingerprint.class);
+        when(fingerprint.getName()).thenReturn("Fingerprint 1");
+        when(mFingerprintManager.getEnrolledFingerprints(anyInt())).thenReturn(
+                List.of(fingerprint));
+
+        long[] authTime = new long[1];
+        doAnswer(invocation -> {
+            authTime[0] = android.os.SystemClock.uptimeMillis();
+            return null;
+        }).when(mFingerprintManager).authenticate(any(), any(), any(), any(), anyInt());
+
+        try (ActivityScenario<FingerprintSettings> scenario = ActivityScenario.launch(
+                FingerprintSettings.class)) {
+            final FingerprintSettings.FingerprintSettingsFragment[] fragmentHolder =
+                    new FingerprintSettings.FingerprintSettingsFragment[1];
+
+            scenario.onActivity(activity -> {
+                for (Fragment f : activity.getSupportFragmentManager().getFragments()) {
+                    if (f instanceof FingerprintSettings.FingerprintSettingsFragment) {
+                        fragmentHolder[0] = (FingerprintSettings.FingerprintSettingsFragment) f;
+                        break;
+                    }
+                }
+                assertThat(fragmentHolder[0]).isNotNull();
+            });
+
+            scenario.moveToState(Lifecycle.State.STARTED);
+
+            Intent data = new Intent();
+            data.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, mExpectedGkPw);
+            fragmentHolder[0].onActivityResult(CHOOSE_LOCK_GENERIC_REQUEST, RESULT_OK, data);
+
+            authTime[0] = 0;
+
+            long timeBeforeResume = android.os.SystemClock.uptimeMillis();
+
+            scenario.moveToState(Lifecycle.State.RESUMED);
+
+            verify(mFingerprintManager).authenticate(any(), any(), any(), any(), anyInt());
+
+            long delay = authTime[0] - timeBeforeResume;
+            assertThat(delay).isAtLeast(100);
+            assertThat(delay).isLessThan(150);
         }
     }
 }
