@@ -28,8 +28,8 @@ import com.google.common.collect.ImmutableList;
 
 public class KeyboardRepeatKeysTimeOutPreferenceController extends SliderPreferenceController {
     @VisibleForTesting
-    static final ImmutableList<Integer> REPEAT_KEY_TIMEOUT_VALUE_LIST = ImmutableList.of(2000, 1500,
-            1000, 400, 300, 200, 150);
+    static final ImmutableList<Integer> REPEAT_KEY_TIMEOUT_VALUE_LIST = ImmutableList.of(150, 200,
+            300, 400, 1000, 1500, 2000);
 
     public KeyboardRepeatKeysTimeOutPreferenceController(
             @NonNull Context context,
