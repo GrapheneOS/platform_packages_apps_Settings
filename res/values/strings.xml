@@ -16645,6 +16645,10 @@
     <string name="auracast_mic_bt_off_subtitle">Bluetooth off</string>
     <!-- Error message shown when adding an image to the Voicecast setup fails [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_add_image_error">Failed to select image</string>
+    <!-- Title for auracast mic notification [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_notification_title">You\'re broadcasting your voice</string>
+    <!-- Content text for auracast mic notification [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_notification_content">Listeners can hear audio captured by your phone mic but not your calls</string>
 
     <!-- Associated Device start -->
     <!-- Dialog message for confirming that a user wishes to forget an associated device. -->

@@ -55,6 +55,7 @@ import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
 import com.android.settings.bluetooth.Utils;
+import com.android.settings.bluetooth.quicksettings.auracast_mic.AuracastMicService;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
@@ -212,6 +213,55 @@ public class AudioSharingReceiverTest {
         verify(mNm).notify(eq(R.drawable.ic_bt_le_audio_sharing), any(Notification.class));
         verify(mFeatureFactory.metricsFeatureProvider)
                 .action(mContext, SettingsEnums.ACTION_SHOW_AUDIO_SHARING_NOTIFICATION);
+    }
+
+    @Test
+    @EnableFlags({
+        Flags.FLAG_ENABLE_LE_AUDIO_SHARING,
+        com.android.settings.flags.Flags.FLAG_ADD_AURACAST_MIC_QS_TILE
+    })
+    public void
+            broadcastReceiver_receiveAudioSharingStateOn_auracastMicRunning_showMicNotification() {
+        AuracastMicService.Companion.setServiceRunning(true);
+        try {
+            Intent intent = new Intent(ACTION_LE_AUDIO_SHARING_STATE_CHANGE);
+            intent.setPackage(mContext.getPackageName());
+            intent.putExtra(EXTRA_LE_AUDIO_SHARING_STATE, BROADCAST_STATE_ON);
+            AudioSharingReceiver audioSharingReceiver = getAudioSharingReceiver(intent);
+            audioSharingReceiver.onReceive(mContext, intent);
+
+            ArgumentCaptor<Notification> captor = ArgumentCaptor.forClass(Notification.class);
+            verify(mNm).notify(eq(R.drawable.ic_bt_le_audio_sharing), captor.capture());
+            Notification notification = captor.getValue();
+            assertThat(
+                            notification
+                                    .extras
+                                    .getCharSequence(Notification.EXTRA_TITLE)
+                                    .toString())
+                    .isEqualTo(
+                            mContext.getString(
+                                    com.android.settings.R.string
+                                            .auracast_mic_notification_title));
+            assertThat(
+                            notification
+                                    .extras
+                                    .getCharSequence(Notification.EXTRA_TEXT)
+                                    .toString())
+                    .isEqualTo(
+                            mContext.getString(
+                                    com.android.settings.R.string
+                                            .auracast_mic_notification_content));
+            assertThat(notification.getSmallIcon().getResId())
+                    .isEqualTo(com.android.settings.R.drawable.ic_voice_selection);
+            assertThat(notification.actions[0].title.toString())
+                    .isEqualTo(
+                            mContext.getString(
+                                    com.android.settings.R.string.auracast_mic_end_btn));
+            verify(mFeatureFactory.metricsFeatureProvider)
+                    .action(mContext, SettingsEnums.ACTION_SHOW_AUDIO_SHARING_NOTIFICATION);
+        } finally {
+            AuracastMicService.Companion.setServiceRunning(false);
+        }
     }
 
     @Test

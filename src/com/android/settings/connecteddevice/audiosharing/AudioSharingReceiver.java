@@ -43,6 +43,8 @@ import androidx.core.app.NotificationCompat;
 
 import com.android.settings.R;
 import com.android.settings.bluetooth.Utils;
+import com.android.settings.bluetooth.quicksettings.auracast_mic.AuracastMicService;
+import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcast;
@@ -268,12 +270,16 @@ public class AudioSharingReceiver extends BroadcastReceiver {
                         R.string.audio_sharing_settings_button_label,
                         settingsIntent,
                         PendingIntent.FLAG_IMMUTABLE);
+        boolean isAuracastMic =
+                Flags.addAuracastMicQsTile()
+                        && AuracastMicService.Companion.isServiceRunning();
+        String stopLabel =
+                context.getString(
+                        isAuracastMic
+                                ? R.string.auracast_mic_end_btn
+                                : R.string.audio_sharing_stop_button_label);
         NotificationCompat.Action stopAction =
-                new NotificationCompat.Action.Builder(
-                                0,
-                                context.getString(R.string.audio_sharing_stop_button_label),
-                                stopPendingIntent)
-                        .build();
+                new NotificationCompat.Action.Builder(0, stopLabel, stopPendingIntent).build();
         NotificationCompat.Action settingsAction =
                 new NotificationCompat.Action.Builder(
                                 0,
@@ -284,14 +290,26 @@ public class AudioSharingReceiver extends BroadcastReceiver {
         extras.putString(
                 Notification.EXTRA_SUBSTITUTE_APP_NAME,
                 context.getString(R.string.audio_sharing_title));
+        String title =
+                context.getString(
+                        isAuracastMic
+                                ? R.string.auracast_mic_notification_title
+                                : R.string.audio_sharing_notification_title);
+        String content =
+                context.getString(
+                        isAuracastMic
+                                ? R.string.auracast_mic_notification_content
+                                : R.string.audio_sharing_notification_content);
+        int smallIcon =
+                isAuracastMic
+                        ? R.drawable.ic_voice_selection
+                        : com.android.settingslib.R.drawable.ic_bt_le_audio_sharing;
         NotificationCompat.Builder builder =
                 new NotificationCompat.Builder(context, CHANNEL_ID)
-                        .setSmallIcon(com.android.settingslib.R.drawable.ic_bt_le_audio_sharing)
+                        .setSmallIcon(smallIcon)
                         .setLocalOnly(true)
-                        .setContentTitle(
-                                context.getString(R.string.audio_sharing_notification_title))
-                        .setContentText(
-                                context.getString(R.string.audio_sharing_notification_content))
+                        .setContentTitle(title)
+                        .setContentText(content)
                         .setOngoing(true)
                         .setSilent(true)
                         .setColor(
