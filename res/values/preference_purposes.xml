@@ -156,6 +156,7 @@
     <string name="color_filter_preference_purpose" translatable="false">Allows users to configure color filter settings</string>
     <string name="color_filter_preference_html_description_purpose" translatable="false">Explanation of accessibility display color filter settings feature</string>
     <string name="color_filter_main_switch_purpose" translatable="false">Whether color filter is enabled or disabled</string>
+    <string name="accessibility_display_color_filter_hue_level_purpose" translatable="false">Hue level</string>
     <string name="accessibility_display_color_filter_intensity_level_purpose" translatable="false">Intensity level</string>
     <string name="daltonizer_mode_selector_purpose" translatable="false">Allows users to set color correction mode, selecting from Deuteranomaly, Protanomaly, Tritanomaly, or Grayscale</string>
     <string name="daltonizer_mode_selector_customenum_description" translatable="false">Options for color correction mode</string>
