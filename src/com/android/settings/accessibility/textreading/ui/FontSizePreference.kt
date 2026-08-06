@@ -261,6 +261,6 @@ internal class FontSizePreference(
     }
 
     companion object {
-        const val KEY = "font_size"
+        const val KEY = "prf_font_size"
     }
 }

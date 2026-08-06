@@ -103,6 +103,38 @@ class ColorFilterApiScreenTest {
     }
 
     @Test
+    fun huePreference_verifyMetadata() {
+        val huePref =
+            preferenceScreenCreator.preferences.firstOrNull {
+                it.key == ColorFilterApiScreen.KEY_COLOR_FILTER_HUE
+            }
+
+        assertThat(huePref).isNotNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
+    fun setHue_flagOn_updatesDataStore() {
+        val testHue = 240
+        tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_HUE, testHue)
+
+        val retrievedHue = tester.get<Int>(ColorFilterApiScreen.KEY_COLOR_FILTER_HUE)
+
+        assertThat(retrievedHue).isEqualTo(testHue)
+        assertThat(ColorFilterDataStore(appContext).getInt(ColorFilterDataStore.KEY_HUE))
+            .isEqualTo(testHue)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
+    fun setHue_flagOff_throwsFailedFlagCheckException() {
+        assertThrows(FailedFlagCheckException::class.java) {
+            val testHue = 240
+            tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_HUE, testHue)
+        }
+    }
+
+    @Test
     fun intensityPreference_verifyMetadata() {
         val intensityPref =
             preferenceScreenCreator.preferences.firstOrNull {

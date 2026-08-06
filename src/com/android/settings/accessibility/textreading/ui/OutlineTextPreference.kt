@@ -21,6 +21,7 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.accessibility.TextReadingPreferenceFragment.EntryPoint
 import com.android.settings.accessibility.textreading.data.OutlineTextDataStore
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.HERO_SET
@@ -43,6 +44,9 @@ class OutlineTextPreference(
         summary = R.string.accessibility_toggle_maximize_text_contrast_preference_summary,
     ),
     SwitchPreferenceBinding {
+
+    override val storageKey: String
+        get() = STORAGE_KEY
 
     override fun tags(context: Context): Array<String> {
         if (isUiOnly) {
@@ -70,9 +74,10 @@ class OutlineTextPreference(
     override fun getWritePermit(context: Context, callingPid: Int, callingUid: Int) =
         ReadWritePermit.ALLOW
 
-    override fun storage(context: Context): KeyValueStore = storage
+    override fun storage(context: Context): KeyValueStore = storage.withKeyMapping(KEY, STORAGE_KEY)
 
     companion object {
-        const val KEY = Settings.Secure.ACCESSIBILITY_HIGH_TEXT_CONTRAST_ENABLED
+        const val KEY = "prf_high_text_contrast_enabled"
+        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_HIGH_TEXT_CONTRAST_ENABLED
     }
 }

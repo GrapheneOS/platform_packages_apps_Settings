@@ -24,8 +24,8 @@ import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType
 import com.android.internal.accessibility.util.ShortcutUtils
-import com.android.server.accessibility.Flags
 import com.android.settings.R
+import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.accessibility.shared.utils.getAccessibilityFeatureName
 import com.android.settings.accessibility.shortcuts.ShortcutOptionPreference as ShortcutOptionWidget
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
@@ -97,7 +97,7 @@ class KeyboardShortcutPreference(context: Context, targets: Set<String>) :
 
     override fun isAvailable(context: Context): Boolean {
         if (
-            !Flags.enableKeyGestureShortcutSettings() ||
+            !AccessibilityUtil.isKeyGestureShortcutSettingsEnabled() ||
                 targets.size != 1 ||
                 !isKeyboardShortcutAvailable(context)
         ) {

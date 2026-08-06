@@ -1119,6 +1119,22 @@
         <item>0x8000ff</item>
     </integer-array>
 
+    <!-- Names for display color filter modes for accessibility -->
+    <string-array name="color_filter_mode_names">
+        <item>@string/color_filter_color_blue</item>
+        <item>@string/color_filter_color_azure</item>
+        <item>@string/color_filter_color_cyan</item>
+        <item>@string/color_filter_color_spring_green</item>
+        <item>@string/color_filter_color_green</item>
+        <item>@string/color_filter_color_chartreuse</item>
+        <item>@string/color_filter_color_yellow</item>
+        <item>@string/color_filter_color_orange</item>
+        <item>@string/color_filter_color_red</item>
+        <item>@string/color_filter_color_rose</item>
+        <item>@string/color_filter_color_magenta</item>
+        <item>@string/color_filter_color_violet</item>
+    </string-array>
+
     <!-- Array of color for sim color for multi-sim in light mode -->
     <integer-array name="sim_color_light">
         <item>@color/SIM_color_cyan</item>

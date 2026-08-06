@@ -17,10 +17,6 @@ package com.android.settings.accessibility
 
 import android.app.settings.SettingsEnums
 import android.content.Context
-import android.provider.Settings.System.APPLY_RAMPING_RINGER
-import android.provider.Settings.System.KEYBOARD_VIBRATION_ENABLED
-import android.provider.Settings.System.RING_VIBRATION_INTENSITY
-import android.provider.Settings.System.VIBRATE_ON
 import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.Settings.VibrationIntensitySettingsActivity
@@ -32,7 +28,6 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import kotlinx.coroutines.CoroutineScope
-import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 
 /** Accessibility settings for vibration intensities. */
@@ -76,14 +71,14 @@ open class VibrationIntensityScreen : PreferenceScreenMixin, PreferenceAvailabil
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
-            +VibrationMainSwitchPreference(VIBRATE_ON, purpose = R.string.vibrate_on_purpose)
+            +VibrationMainSwitchPreference("prf_vibration_enabled", purpose = R.string.vibrate_on_purpose)
             +CallVibrationPreferenceCategory() += {
                 +RingVibrationIntensitySliderPreference(context)
                 +RampingRingerVibrationSwitchPreference(
                     context,
-                    key = APPLY_RAMPING_RINGER,
+                    key = "prf_ramping_ringer_enabled",
                     purpose = R.string.apply_ramping_ringer_purpose,
-                    ringPreferenceKey = RING_VIBRATION_INTENSITY,
+                    ringPreferenceKey = "prf_ring_vibration_intensity",
                 )
             }
             +NotificationAlarmVibrationPreferenceCategory() += {
@@ -95,8 +90,9 @@ open class VibrationIntensityScreen : PreferenceScreenMixin, PreferenceAvailabil
                 +MediaVibrationIntensitySliderPreference(context)
                 +KeyboardVibrationSwitchPreference(
                     context,
-                    KEYBOARD_VIBRATION_ENABLED,
+                    "prf_keyboard_vibration_enabled",
                     R.string.keyboard_vibration_enabled_purpose,
+                    "prf_vibration_enabled",
                 )
                 +KeyboardVibrationIntensitySliderPreference(context)
             }

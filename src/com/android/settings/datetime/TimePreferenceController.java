@@ -16,6 +16,7 @@
 
 package com.android.settings.datetime;
 
+import static android.app.supervision.flags.Flags.enableSupervisionSettingsSessionUpdates;
 import static android.app.time.Capabilities.CAPABILITY_POSSESSED;
 
 import android.app.TimePickerDialog;
@@ -25,6 +26,7 @@ import android.app.time.TimeManager;
 import android.app.timedetector.ManualTimeSuggestion;
 import android.app.timedetector.TimeDetector;
 import android.content.Context;
+import android.os.UserManager;
 import android.text.TextUtils;
 import android.text.format.DateFormat;
 import android.util.Log;
@@ -72,9 +74,23 @@ public class TimePreferenceController extends BasePreferenceController
             DateTimePolicyHelper.checkAutoTimePolicyAndSetDisabledIfRequired(mContext, preference);
         }
 
-        if (preference instanceof RestrictedPreference
-                && ((RestrictedPreference) preference).isDisabledByAdmin()) {
-            return;
+        if (preference instanceof RestrictedPreference) {
+            RestrictedPreference restrictedPref = (RestrictedPreference) preference;
+            if (restrictedPref.isDisabledByAdmin()) {
+                return;
+            }
+            restrictedPref.checkRestrictionAndSetDisabled(UserManager.DISALLOW_CONFIG_DATE_TIME);
+            // TODO(b/540303885): Move this check to
+            // DateTimePolicyHelper.checkAutoTimePolicyAndSetDisabledIfRequired function when
+            // policyStreamliningAutoTime flag is enabled and
+            // enableSupervisionSettingsSessionUpdates flag is ready for clean-up.
+            if (enableSupervisionSettingsSessionUpdates()
+                    && restrictedPref.isDisabledBySupervisionOverridable()) {
+                boolean isAutoTimeOn = mTimeManager.getTimeCapabilitiesAndConfig()
+                        .getConfiguration().isAutoDetectionEnabled();
+                preference.setEnabled(!isAutoTimeOn);
+                return;
+            }
         }
         preference.setEnabled(isEnabled());
     }

@@ -48,7 +48,12 @@ class BoldTextPreferenceTest {
     @Test
     fun getKey_matchSettingKey() {
         // pref key must match setting key to automatically observe the setting change
-        assertThat(boldTextPreference.key).isEqualTo(Settings.Secure.FONT_WEIGHT_ADJUSTMENT)
+        assertThat(boldTextPreference.key).isEqualTo("prf_bold_text_enabled")
+    }
+
+    @Test
+    fun getStorageKey_matchStorageKey() {
+        assertThat(boldTextPreference.storageKey).isEqualTo(Settings.Secure.FONT_WEIGHT_ADJUSTMENT)
     }
 
     @Test

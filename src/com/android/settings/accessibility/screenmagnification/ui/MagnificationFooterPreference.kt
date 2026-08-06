@@ -23,8 +23,8 @@ import android.icu.text.MessageFormat
 import android.os.Handler
 import android.os.Looper
 import android.text.Html
-import com.android.server.accessibility.Flags
 import com.android.settings.R
+import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.accessibility.Flags as SettingsFlag
 import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceBinding
 import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceMetadata
@@ -121,7 +121,7 @@ class MagnificationFooterPreference(override val helpResource: Int) :
     }
 
     private fun getTouchOnlySummary(context: Context): String {
-        if (Flags.enableMagnificationOneFingerPanningGesture()) {
+        if (AccessibilityUtil.isMagnificationOneFingerPanningGestureEnabled()) {
             val isOneFingerPanningOn =
                 OneFingerPanningSwitchPreference.isOneFingerPanningEnabled(context)
             return MessageFormat.format(

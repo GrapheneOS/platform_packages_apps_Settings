@@ -15056,6 +15056,8 @@
 
     <!-- Brightness category name in Display Settings [CHAR LIMIT=none] -->
     <string name="category_name_brightness">Brightness</string>
+    <!-- Brightness category name in Display Settings on desktop devices [CHAR LIMIT=none] -->
+    <string name="category_name_brightness_desktop">Internal display brightness</string>
     <!-- Lock screen category name in Display Settings [CHAR LIMIT=none] -->
     <string name="category_name_lock_display">Lock display</string>
     <!-- Appearance category name in Display Settings [CHAR LIMIT=none] -->
@@ -15540,6 +15542,32 @@
     <string name="color_filter_color_picker_category_title" translatable="false">Color picker</string>
     <!-- Title for the slider or preference that adjusts the intensity of the accessibility color filter. [CHAR_LIMIT=NONE] -->
     <string name="color_filter_intensity_title" translatable="false">Intensity</string>
+    <!-- Title for the slider or preference that adjusts the color hue of the accessibility color filter. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_hue_title" translatable="false">Hue</string>
+    <!-- Label for the blue color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_blue" translatable="false">Blue</string>
+    <!-- Label for the azure color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_azure" translatable="false">Azure</string>
+    <!-- Label for the cyan color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_cyan" translatable="false">Cyan</string>
+    <!-- Label for the spring green color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_spring_green" translatable="false">Spring green</string>
+    <!-- Label for the green color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_green" translatable="false">Green</string>
+    <!-- Label for the chartreuse green color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_chartreuse" translatable="false">Chartreuse green</string>
+    <!-- Label for the yellow color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_yellow" translatable="false">Yellow</string>
+    <!-- Label for the orange color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_orange" translatable="false">Orange</string>
+    <!-- Label for the red color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_red" translatable="false">Red</string>
+    <!-- Label for the rose color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_rose" translatable="false">Rose</string>
+    <!-- Label for the magenta color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_magenta" translatable="false">Magenta</string>
+    <!-- Label for the violet color option in the color filter hue selector. [CHAR_LIMIT=NONE] -->
+    <string name="color_filter_color_violet" translatable="false">Violet</string>
     <!-- Subtitle for the color filter preference, explaining how it shifts screen hues to reduce light sensitivity, relieve eye strain, and improve contrast. [CHAR_LIMIT=NONE] -->
     <string name="accessibility_display_color_filter_preference_subtitle" translatable="false">Color filter shifts all colors on your screen toward a target hue. This can reduce light sensitivity, relieve eye strain, and improve text contrast.</string>
     <!-- Title for the informational 'About' section regarding the color filter feature. [CHAR_LIMIT=NONE] -->
@@ -16609,41 +16637,41 @@
 
     <!-- Auracast mic tile service -->
     <!-- Title for the Quick Settings tile and setup screen for broadcasting voice via Auracast [CHAR LIMIT=30] -->
-    <string name="auracast_mic_title">Voicecast</string>
-    <!-- Label for the button to add a custom image for the Voicecast broadcast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_title">voice broadcast</string>
+    <!-- Label for the button to add a custom image for the voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_add_image_label">Add image</string>
-    <!-- Title for the setting to make the Voicecast broadcast private, requiring a password [CHAR LIMIT=30] -->
+    <!-- Title for the setting to make the voice broadcast private, requiring a password [CHAR LIMIT=30] -->
     <string name="auracast_mic_private_channel">Private channel</string>
-    <!-- Summary for the setting to make the Voicecast broadcast private [CHAR LIMIT=NONE] -->
+    <!-- Summary for the setting to make the voice broadcast private [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_private_channel_summary">Turning this on will require users to enter a password</string>
-    <!-- Label for the text field to enter a custom name for the Voicecast broadcast [CHAR LIMIT=30] -->
+    <!-- Label for the text field to enter a custom name for the voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_broadcast_name_label">Broadcast Name</string>
     <!-- Default name for a Voicecast broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_default_broadcast_name">Voicecast</string>
-    <!-- Label for the text field to enter a password for a private Voicecast broadcast [CHAR LIMIT=30] -->
+    <!-- Label for the text field to enter a password for a private voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_password_label">Password</string>
     <string name="auracast_mic_default_password" translatable="false">1234</string>
-    <!-- Name for the device's built-in microphone when used as an input source for Voicecast [CHAR LIMIT=30] -->
+    <!-- Name for the device's built-in microphone when used as an input source for voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_default_built_in_mic_name">Device Mic</string>
-    <!-- Name for a wired microphone when used as an input source for Voicecast [CHAR LIMIT=30] -->
+    <!-- Name for a wired microphone when used as an input source for voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_default_wired_mic_name">Wired Mic</string>
     <!-- Text shown in the media player to indicate that the device is currently broadcasting [CHAR LIMIT=30] -->
-    <string name="auracast_mic_umo_artist">Broadcasting</string>
-    <!-- Error message shown when an invalid password is provided for a Voicecast broadcast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_umo_artist">voice broadcast</string>
+    <!-- Error message shown when an invalid password is provided for a voice broadcast [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_password_error">Your password must contain 4&#8211;16 characters and use only letters, numbers and symbols</string>
-    <!-- Label for the button to start the Voicecast broadcast [CHAR LIMIT=20] -->
-    <string name="auracast_mic_start_btn">Start</string>
-    <!-- Label for the button to end the current Voicecast broadcast [CHAR LIMIT=20] -->
-    <string name="auracast_mic_end_btn">End</string>
-    <!-- Label for the button to mute the microphone during a Voicecast broadcast [CHAR LIMIT=20] -->
+    <!-- Label for the button to start the voice broadcast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_start_btn">Start broadcast</string>
+    <!-- Label for the button to end the current voice broadcast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_end_btn">Stop broadcast</string>
+    <!-- Label for the button to mute the microphone during a voice broadcast [CHAR LIMIT=20] -->
     <string name="auracast_mic_mute_btn">Mute</string>
-    <!-- Label for the button to unmute the microphone during a Voicecast broadcast [CHAR LIMIT=30] -->
+    <!-- Label for the button to unmute the microphone during a voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_unmute_btn">Unmute</string>
     <!-- Description for the button that toggles password visibility [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_show_password">Show password</string>
-    <!-- Subtitle for the Voicecast Quick Settings tile when Bluetooth is turned off [CHAR LIMIT=30] -->
+    <!-- Subtitle for the voice broadcast Quick Settings tile when Bluetooth is turned off [CHAR LIMIT=30] -->
     <string name="auracast_mic_bt_off_subtitle">Bluetooth off</string>
-    <!-- Error message shown when adding an image to the Voicecast setup fails [CHAR LIMIT=NONE] -->
+    <!-- Error message shown when adding an image to the voice broadcast setup fails [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_add_image_error">Failed to select image</string>
 
     <!-- Associated Device start -->

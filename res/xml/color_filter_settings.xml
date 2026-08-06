@@ -30,6 +30,12 @@
         android:key="color_filter_category"
         android:title="@string/color_filter_color_picker_category_title">
 
+        <com.android.settings.accessibility.colorfilter.ui.ColorFilterHueSliderPreference
+            android:key="color_filter_hue"
+            android:title="@string/color_filter_hue_title"
+            android:layout="@layout/color_filter_color_spectrum_preference_slider"
+            settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterHuePreferenceController"/>
+
         <com.android.settings.accessibility.colorfilter.ui.ColorFilterIntensitySliderPreference
             android:key="color_filter_intensity"
             android:title="@string/color_filter_intensity_title"

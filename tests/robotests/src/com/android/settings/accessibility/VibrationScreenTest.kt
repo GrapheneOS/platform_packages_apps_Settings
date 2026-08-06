@@ -34,6 +34,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.testutils.shadow.ShadowAudioManager
 import com.android.settingslib.datastore.SettingsSystemStore
+import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.widget.MainSwitchPreference
 import com.google.common.truth.Truth.assertThat
 import com.google.common.truth.Truth.assertWithMessage
@@ -74,6 +75,18 @@ class VibrationScreenTest {
     @Before
     fun setUp() {
         setRingerMode(AudioManager.RINGER_MODE_NORMAL)
+        vibratorMock = mock { on { hasVibrator() } doReturn true }
+        resourcesSpy.stub {
+            on { getInteger(R.integer.config_vibration_supported_intensity_levels) } doReturn 1
+            on {
+                getBoolean(com.android.internal.R.bool.config_keyboardVibrationSettingsSupported)
+            } doReturn true
+            on {
+                getBoolean(
+                    com.android.internal.R.bool.config_keyboardVibrationSettingsIntensitySupported
+                )
+            } doReturn true
+        }
     }
 
     @Test
@@ -119,7 +132,11 @@ class VibrationScreenTest {
             val intensitySwitches =
                 intensityKeys.keys
                     .stream()
-                    .map { key -> fragment.findPreference<SwitchPreferenceCompat>(key)!! }
+                    .map { key ->
+                        val pref = fragment.findPreference<SwitchPreferenceCompat>(key)
+                        assertWithMessage("Preference for key $key").that(pref).isNotNull()
+                        pref!!
+                    }
                     .toList()
             val rampingRingerSwitch: SwitchPreferenceCompat =
                 fragment.findPreference("toggle_apply_ramping_ringer")!!
@@ -176,7 +193,11 @@ class VibrationScreenTest {
             val allIntensitySwitches =
                 intensityKeys.keys
                     .stream()
-                    .map { key -> fragment.findPreference<SwitchPreferenceCompat>(key)!! }
+                    .map { key ->
+                        val pref = fragment.findPreference<SwitchPreferenceCompat>(key)
+                        assertWithMessage("Preference for key $key").that(pref).isNotNull()
+                        pref!!
+                    }
                     .toList()
             val independentIntensitySwitches =
                 allIntensitySwitches
@@ -311,7 +332,11 @@ class VibrationScreenTest {
             child ->
             if (child.metadata is VibrationIntensitySwitchPreference) {
                 val switch = child.metadata as VibrationIntensitySwitchPreference
-                switches.put(switch.key, switch.settingsProviderKey)
+                val isAvailable =
+                    (switch as? PreferenceAvailabilityProvider)?.isAvailable(context) != false
+                if (isAvailable) {
+                    switches.put(switch.bindingKey, switch.settingsProviderKey)
+                }
             }
         }
         return switches

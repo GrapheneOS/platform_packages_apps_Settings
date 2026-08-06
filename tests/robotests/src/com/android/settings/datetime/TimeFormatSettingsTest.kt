@@ -16,28 +16,98 @@
 
 package com.android.settings.datetime
 
+import android.app.admin.PolicyEnforcementInfo
 import android.app.settings.SettingsEnums
-import com.android.settings.testutils.shadow.ShadowDashboardFragment
+import android.app.supervision.flags.Flags
+import android.os.UserHandle
+import android.os.UserManager
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import androidx.fragment.app.FragmentActivity
+import com.android.settings.testutils.DevicePolicyUtils.DPC_ADMIN
+import com.android.settings.testutils.DevicePolicyUtils.SUPERVISION_SYSTEM_ADMIN
+import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
+import com.android.settings.testutils.shadow.ShadowUserManager
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
-@Config(shadows = [ShadowDashboardFragment::class])
+@Config(
+    shadows = [
+        ShadowDevicePolicyManager::class,
+        ShadowUserManager::class,
+    ]
+)
 class TimeFormatSettingsTest {
 
+    @get:Rule
+    val setFlagsRule = SetFlagsRule()
+
     private lateinit var mFragment: TimeFormatSettings
+    private lateinit var mActivity: FragmentActivity
 
     @Before
     fun setUp() {
+        mActivity = Robolectric.buildActivity(FragmentActivity::class.java).create().get()
+        val shadowUserManager = ShadowUserManager.getShadow()
+        shadowUserManager.setUserRestriction(
+            UserHandle.of(UserHandle.myUserId()),
+            UserManager.DISALLOW_CONFIG_DATE_TIME,
+            true,
+        )
+
         mFragment = TimeFormatSettings()
+        mActivity.supportFragmentManager
+            .beginTransaction()
+            .add(mFragment, "test_tag")
+            .commitNow()
     }
 
     @Test
     fun getMetricsCategory_shouldReturnDateTimeTimeFormat() {
         assertThat(mFragment.getMetricsCategory()).isEqualTo(SettingsEnums.DATE_TIME_TIME_FORMAT)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun isUiRestrictedByOnlyAdmin_supervisionOnly_flagEnabled_returnsFalse() {
+        ShadowDevicePolicyManager.getShadow()
+            .setPolicyEnforcementInfoForUserRestriction(
+                UserManager.DISALLOW_CONFIG_DATE_TIME,
+                PolicyEnforcementInfo(listOf(SUPERVISION_SYSTEM_ADMIN)),
+            )
+
+        assertThat(mFragment.isUiRestrictedByOnlyAdmin()).isFalse()
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun isUiRestrictedByOnlyAdmin_supervisionOnly_flagDisabled_returnsTrue() {
+        ShadowDevicePolicyManager.getShadow()
+            .setPolicyEnforcementInfoForUserRestriction(
+                UserManager.DISALLOW_CONFIG_DATE_TIME,
+                PolicyEnforcementInfo(listOf(SUPERVISION_SYSTEM_ADMIN)),
+            )
+
+        assertThat(mFragment.isUiRestrictedByOnlyAdmin()).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun isUiRestrictedByOnlyAdmin_restrictionEnforcedByDpc_flagEnabled_returnsTrue() {
+        ShadowDevicePolicyManager.getShadow()
+            .setPolicyEnforcementInfoForUserRestriction(
+                UserManager.DISALLOW_CONFIG_DATE_TIME,
+                PolicyEnforcementInfo(listOf(DPC_ADMIN)),
+            )
+
+        assertThat(mFragment.isUiRestrictedByOnlyAdmin()).isTrue()
     }
 }

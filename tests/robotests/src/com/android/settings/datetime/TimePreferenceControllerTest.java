@@ -188,4 +188,28 @@ public class TimePreferenceControllerTest extends PreferenceControllerTest {
         verify(mPreferenceHelper, never()).checkRestrictionAndSetDisabled(
                 DISALLOW_CONFIG_DATE_TIME, UserHandle.myUserId());
     }
+
+    @Test
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    public void updateState_disabledBySupervisionOverridable_autoTimeEnabled_shouldDisablePref() {
+        when(mPreference.isDisabledBySupervisionOverridable()).thenReturn(true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(
+                createTimeCapabilitiesAndConfig(/* suggestManualAllowed= */ false));
+
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isEnabled()).isFalse();
+    }
+
+    @Test
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    public void updateState_disabledBySupervisionOverridable_autoTimeDisabled_shouldEnablePref() {
+        when(mPreference.isDisabledBySupervisionOverridable()).thenReturn(true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(
+                createTimeCapabilitiesAndConfig(/* suggestManualAllowed= */ true));
+
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isEnabled()).isTrue();
+    }
 }

@@ -2324,6 +2324,24 @@
     },
     {
       "screenKey": "api_color_filter_settings",
+      "prefKey": "color_filter_hue",
+      "type": "IntInRange:0:359:1",
+      "purpose": "Hue level",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_color_filter_settings",
       "prefKey": "color_filter_intensity",
       "type": "IntInRange:20:100:1",
       "purpose": "Intensity level",
@@ -2856,6 +2874,30 @@
       "set": {
         "permissions": [],
         "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_mobile_network_list",
+      "prefKey": "pri_key_primary_sim_calls",
+      "type": "GeneratedType:mobile_network_active_subscription_ids_description",
+      "purpose": "The preferred SIM card used for making phone calls",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device must have one active SIM to get a primary SIM calls information."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device must have multiple active SIMs to select a primary calls preference."
+        ]
       }
     },
     {

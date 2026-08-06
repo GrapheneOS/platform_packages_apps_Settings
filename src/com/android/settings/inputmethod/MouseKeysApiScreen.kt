@@ -20,8 +20,8 @@ import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.hardware.input.InputSettings
 import android.provider.Settings
 import com.android.internal.accessibility.AccessibilityShortcutController.MOUSE_KEYS_COMPONENT_NAME
-import com.android.server.accessibility.Flags
 import com.android.settings.R
+import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.flags.Flags as SettingsFlags
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
@@ -116,7 +116,7 @@ class MouseKeysApiScreen :
             purpose = R.string.mouse_keys_acceleration_slider_purpose,
             introducedVersion = API_CINNAMON_BUN,
         ) {
-            flag { Flags.enableMouseKeyEnhancement() }
+            flag { AccessibilityUtil.isMouseKeyEnhancementEnabled() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
@@ -148,7 +148,7 @@ class MouseKeysApiScreen :
             purpose = R.string.mouse_keys_max_speed_slider_purpose,
             introducedVersion = API_CINNAMON_BUN,
         ) {
-            flag { Flags.enableMouseKeyEnhancement() }
+            flag { AccessibilityUtil.isMouseKeyEnhancementEnabled() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
@@ -178,7 +178,7 @@ class MouseKeysApiScreen :
             purpose = R.string.mouse_keys_use_primary_keys_preference_purpose,
             introducedVersion = API_CINNAMON_BUN,
         ) {
-            flag { Flags.enableMouseKeyEnhancement() }
+            flag { AccessibilityUtil.isMouseKeyEnhancementEnabled() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { InputSettings.isPrimaryKeysForMouseKeysEnabled(context) } }
             set {

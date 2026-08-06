@@ -59,6 +59,12 @@ open class AirplaneModePreference :
     PreferenceLifecycleProvider,
     PreferenceRestrictionMixin {
 
+    override val storageKey: String
+        get() = STORAGE_KEY
+
+    override val bindingKey: String
+        get() = BINDING_KEY
+
     override val icon: Int
         @DrawableRes get() = R.drawable.ic_airplanemode_active
 
@@ -101,7 +107,7 @@ open class AirplaneModePreference :
     override fun storage(context: Context) = createDataStore(context)
 
     override fun onCreate(context: PreferenceLifecycleContext) {
-        context.requirePreference<Preference>(key).onPreferenceChangeListener =
+        context.findPreference<Preference>(BINDING_KEY)?.onPreferenceChangeListener =
             Preference.OnPreferenceChangeListener { _: Preference, _: Any ->
                 if (isInEcmMode(context)) {
                     showEcmDialog(context)
@@ -122,7 +128,7 @@ open class AirplaneModePreference :
         data: Intent?,
     ): Boolean {
         if (requestCode == REQUEST_CODE_EXIT_ECM && resultCode == Activity.RESULT_OK) {
-            context.getKeyValueStore(KEY)?.setBoolean(KEY, true)
+            context.getKeyValueStore(KEY)?.setBoolean(STORAGE_KEY, true)
         }
         return true
     }
@@ -151,7 +157,9 @@ open class AirplaneModePreference :
     }
 
     companion object {
-        const val KEY = Settings.Global.AIRPLANE_MODE_ON
+        const val KEY = "prf_airplane_mode_enabled"
+        const val BINDING_KEY = "airplane_mode_on"
+        const val STORAGE_KEY = Settings.Global.AIRPLANE_MODE_ON
         const val DEFAULT_VALUE = false
         const val REQUEST_CODE_EXIT_ECM = 1
 
@@ -161,21 +169,21 @@ open class AirplaneModePreference :
         private class AirplaneModeStorage(private val context: Context) : KeyValueStoreDelegate {
 
             private val settingsStore =
-                SettingsGlobalStore.get(context).apply { setDefaultValue(KEY, DEFAULT_VALUE) }
+                SettingsGlobalStore.get(context).apply { setDefaultValue(STORAGE_KEY, DEFAULT_VALUE) }
 
             override val keyValueStoreDelegate
                 get() = settingsStore
 
-            override fun contains(key: String): Boolean = settingsStore.contains(KEY)
+            override fun contains(key: String): Boolean = settingsStore.contains(STORAGE_KEY)
 
             override fun <T : Any> getValue(key: String, valueType: Class<T>) =
-                settingsStore.getValue(KEY, valueType)
+                settingsStore.getValue(STORAGE_KEY, valueType)
 
             override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {
-                settingsStore.setValue(KEY, valueType, value)
+                settingsStore.setValue(STORAGE_KEY, valueType, value)
 
                 val intent = Intent(Intent.ACTION_AIRPLANE_MODE_CHANGED)
-                intent.putExtra("state", getBoolean(KEY)!!)
+                intent.putExtra("state", getBoolean(STORAGE_KEY)!!)
                 context.sendBroadcastAsUser(intent, UserHandle.ALL)
             }
         }

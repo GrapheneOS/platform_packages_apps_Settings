@@ -138,5 +138,4 @@ class DisplayApiScreenTest {
         )
     }
 }
-// LINT.ThenChange(com.android.settings.DisplaySettingsTest.java, DisplayScreen.kt,
-// BrightnessLevelPreferenceControllerTest.java, BrightnessLevelPreferenceTest.kt)
+// LINT.ThenChange(../DisplaySettingsTest.java, DisplayScreenTest.kt, BrightnessLevelPreferenceControllerTest.java, BrightnessLevelPreferenceTest.kt)

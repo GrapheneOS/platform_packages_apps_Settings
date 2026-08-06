@@ -29,10 +29,18 @@ class StatusBarAgentIconPreferenceController(context: Context, key: String) :
         context.getSystemService(StatusBarManager::class.java)
 
     override fun isChecked(): Boolean {
+        val defaultValue =
+            if (
+                mContext.resources.getBoolean(
+                    com.android.internal.R.bool.config_isAgentTaskSettingEnabledDefault
+                )
+            )
+                1
+            else 0
         return Settings.Secure.getInt(
             mContext.contentResolver,
             Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
-            1,
+            defaultValue,
         ) == 1
     }
 

@@ -105,5 +105,4 @@ class DisplayApiScreen :
         const val BRIGHTNESS_LEVEL_KEY = "prf_brightness_level"
     }
 }
-// LINT.ThenChange(com.android.settings.DisplaySettings.java, DisplayScreen.kt,
-// BrightnessLevelPreference.kt, BrightnessLevelPreferenceController.java)
+// LINT.ThenChange(../DisplaySettings.java, DisplayScreen.kt, BrightnessLevelPreference.kt, BrightnessLevelPreferenceController.java)

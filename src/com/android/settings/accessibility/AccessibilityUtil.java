@@ -370,8 +370,62 @@ public final class AccessibilityUtil {
      * @return true if the keyboard shortcut setting is available for use, false otherwise.
      */
     public static boolean isKeyboardShortcutSettingAvailable() {
-        return com.android.server.accessibility.Flags.enableKeyGestureShortcutSettings()
+        return isKeyGestureShortcutSettingsEnabled()
                 && InputPeripheralsSettingsUtils.isHardKeyboard();
+    }
+
+    /** Safely checks if enableMouseKeyEnhancement flag is enabled. */
+    public static boolean isMouseKeyEnhancementEnabled() {
+        try {
+            return FlagsWrapper.enableMouseKeyEnhancement();
+        } catch (LinkageError e) {
+            return false;
+        }
+    }
+
+    /** Safely checks if enableMagnificationNewSettingsPage flag is enabled. */
+    public static boolean isMagnificationNewSettingsPageEnabled() {
+        try {
+            return FlagsWrapper.enableMagnificationNewSettingsPage();
+        } catch (LinkageError e) {
+            return false;
+        }
+    }
+
+    /** Safely checks if enableMagnificationOneFingerPanningGesture flag is enabled. */
+    public static boolean isMagnificationOneFingerPanningGestureEnabled() {
+        try {
+            return FlagsWrapper.enableMagnificationOneFingerPanningGesture();
+        } catch (LinkageError e) {
+            return false;
+        }
+    }
+
+    /** Safely checks if enableKeyGestureShortcutSettings flag is enabled. */
+    public static boolean isKeyGestureShortcutSettingsEnabled() {
+        try {
+            return FlagsWrapper.isKeyGestureShortcutSettingsEnabled();
+        } catch (LinkageError e) {
+            return false;
+        }
+    }
+
+    private static class FlagsWrapper {
+        static boolean enableMouseKeyEnhancement() {
+            return Flags.enableMouseKeyEnhancement();
+        }
+
+        static boolean enableMagnificationNewSettingsPage() {
+            return Flags.enableMagnificationNewSettingsPage();
+        }
+
+        static boolean enableMagnificationOneFingerPanningGesture() {
+            return Flags.enableMagnificationOneFingerPanningGesture();
+        }
+
+        static boolean isKeyGestureShortcutSettingsEnabled() {
+            return Flags.enableKeyGestureShortcutSettings();
+        }
     }
 
     /**

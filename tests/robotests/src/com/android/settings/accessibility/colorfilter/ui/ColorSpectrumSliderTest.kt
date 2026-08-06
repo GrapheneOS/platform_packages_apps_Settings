@@ -24,6 +24,7 @@ import android.view.ContextThemeWrapper
 import android.view.View
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.google.android.material.slider.TickVisibilityMode
 import com.google.common.truth.Truth.assertThat
 import java.util.Locale
 import org.junit.After
@@ -82,7 +83,7 @@ class ColorSpectrumSliderTest(private val layoutDirection: Int) {
 
     @Test
     fun init_configuresTransparentTrackAndTicks() {
-        assertThat(slider.isTickVisible).isFalse()
+        assertThat(slider.tickVisibilityMode).isEqualTo(TickVisibilityMode.TICK_VISIBILITY_HIDDEN)
         assertThat(slider.trackActiveTintList?.defaultColor).isEqualTo(Color.TRANSPARENT)
         assertThat(slider.trackInactiveTintList?.defaultColor).isEqualTo(Color.TRANSPARENT)
         assertThat(slider.tickTintList?.defaultColor).isEqualTo(Color.TRANSPARENT)

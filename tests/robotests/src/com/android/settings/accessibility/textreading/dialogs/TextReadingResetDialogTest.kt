@@ -159,8 +159,8 @@ class TextReadingResetDialogTest {
             DisplaySizePreference.KEY,
             displaySizeDataStore.displaySizeData.value.values.size - 1,
         )
-        boldTextDataStore.setBoolean(BoldTextPreference.KEY, true)
-        outlineTextDataStore.setBoolean(OutlineTextPreference.KEY, true)
+        boldTextDataStore.setBoolean(BoldTextPreference.STORAGE_KEY, true)
+        outlineTextDataStore.setBoolean(OutlineTextPreference.STORAGE_KEY, true)
 
         val alertDialog = launchDialog()
 
@@ -171,8 +171,8 @@ class TextReadingResetDialogTest {
             .isEqualTo(fontSizeDataStore.fontSizeData.value.values.size - 1)
         assertThat(displaySizeDataStore.getInt(DisplaySizePreference.KEY))
             .isEqualTo(displaySizeDataStore.displaySizeData.value.values.size - 1)
-        assertThat(boldTextDataStore.getBoolean(BoldTextPreference.KEY)).isTrue()
-        assertThat(outlineTextDataStore.getBoolean(OutlineTextPreference.KEY)).isTrue()
+        assertThat(boldTextDataStore.getBoolean(BoldTextPreference.STORAGE_KEY)).isTrue()
+        assertThat(outlineTextDataStore.getBoolean(OutlineTextPreference.STORAGE_KEY)).isTrue()
     }
 
     @Test

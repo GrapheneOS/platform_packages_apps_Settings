@@ -29,6 +29,7 @@ import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.accessibility.hearingdevices.data.HearingAidCompatibilityDataStore
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
@@ -64,8 +65,14 @@ class HearingAidCompatibilitySwitchPreference(private val context: Context) :
         fragmentManager = context.fragmentManager
     }
 
+    override val bindingKey: String
+        get() = STORAGE_KEY
+
+    override val storageKey: String
+        get() = STORAGE_KEY
+
     override fun storage(context: Context): KeyValueStore =
-        HearingAidCompatibilityDataStore(context)
+        HearingAidCompatibilityDataStore(context).withKeyMapping(KEY, STORAGE_KEY)
 
     override fun getReadPermissions(context: Context) = SettingsSystemStore.getReadPermissions()
 
@@ -123,7 +130,8 @@ class HearingAidCompatibilitySwitchPreference(private val context: Context) :
     }
 
     companion object {
-        const val KEY = Settings.System.HEARING_AID_COMPATIBILITY
+        const val KEY = "prf_hearing_aid_enabled"
+        const val STORAGE_KEY = Settings.System.HEARING_AID_COMPATIBILITY
     }
 
     class HacDisclaimerDialog : InstrumentedDialogFragment() {

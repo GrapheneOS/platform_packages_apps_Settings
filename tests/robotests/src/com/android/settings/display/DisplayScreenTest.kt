@@ -61,5 +61,5 @@ class DisplayScreenTest : SettingsCatalystTestCase() {
         // compared
     }
 }
-// LINT.ThenChange(com.android.settings.DisplaySettingsTest.java, DisplayApiScreenTest.kt)
+// LINT.ThenChange(../DisplaySettingsTest.java, DisplayApiScreenTest.kt)
 
