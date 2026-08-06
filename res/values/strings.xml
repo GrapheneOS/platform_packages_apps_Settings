@@ -11697,6 +11697,10 @@
     <string name="pcc_audit_log_no_entries">No log entries recorded</string>
     <!-- Label for zero bytes file size. [CHAR LIMIT=10] -->
     <string name="pcc_audit_log_zero_bytes">0 B</string>
+    <!-- Message shown when trying to view PCC audit log dashboard without a device passcode [CHAR LIMIT=NONE] -->
+    <string name="pcc_passcode_required_msg">Set a screen lock to enter</string>
+    <!-- Subtitle for BiometricPrompt passcode verification when opening PCC audit log dashboard [CHAR LIMIT=NONE] -->
+    <string name="pcc_passcode_verification_subtitle">Verify it\u2019s you</string>
 
     <!-- Label for tap to wake setting [CHAR LIMIT=30] -->
     <string name="tap_to_wake">Tap to wake</string>

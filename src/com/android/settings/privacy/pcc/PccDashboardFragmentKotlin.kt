@@ -16,11 +16,16 @@
 
 package com.android.settings.privacy.pcc
 
+import android.app.KeyguardManager
 import android.app.privatecompute.PccSandboxManager
 import android.app.settings.SettingsEnums
 import android.content.Context
+import android.hardware.biometrics.BiometricManager
+import android.hardware.biometrics.BiometricPrompt
 import android.os.Bundle
+import android.os.CancellationSignal
 import android.text.TextUtils
+import android.view.View
 import android.widget.Toast
 import androidx.annotation.VisibleForTesting
 import androidx.lifecycle.ViewModelProvider
@@ -42,6 +47,8 @@ class PccDashboardFragmentKotlin :
     @VisibleForTesting @JvmField var viewModelFactory: ViewModelProvider.Factory? = null
 
     private var dashboardViewModel: PccDashboardViewModel? = null
+    private var cancellationSignal: CancellationSignal? = null
+    private var isAuthed = false
 
     override fun getMetricsCategory(): Int = SettingsEnums.PCC_AUDIT_LOG_VIEWER
 
@@ -68,14 +75,86 @@ class PccDashboardFragmentKotlin :
         use(PccNoLogsPreferenceController::class.java).init(dashboardViewModel)
     }
 
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        if (!isAuthed) {
+            view.visibility = View.INVISIBLE
+        }
+    }
+
     override fun onStart() {
         super.onStart()
         requireActivity().setTitle(R.string.pcc_audit_log_dashboard_title)
+
+        val context = requireContext()
+        val keyguardManager = context.getSystemService(KeyguardManager::class.java)
+        val isDeviceSecure = keyguardManager?.isDeviceSecure(context.userId) ?: false
+
+        if (!isDeviceSecure) {
+            Toast.makeText(context, R.string.pcc_passcode_required_msg, Toast.LENGTH_LONG).show()
+            activity?.finish()
+            return
+        }
+
+        if (!isAuthed) {
+            view?.visibility = View.INVISIBLE
+            cancellationSignal?.cancel()
+            cancellationSignal = CancellationSignal()
+            val biometricPrompt =
+                BiometricPrompt.Builder(context)
+                    .setTitle(getString(R.string.pcc_audit_log_dashboard_title))
+                    .setSubtitle(getString(R.string.pcc_passcode_verification_subtitle))
+                    .setAllowedAuthenticators(
+                        BiometricManager.Authenticators.BIOMETRIC_STRONG or
+                            BiometricManager.Authenticators.DEVICE_CREDENTIAL
+                    )
+                    .build()
+
+            biometricPrompt.authenticate(
+                cancellationSignal!!,
+                context.mainExecutor,
+                object : BiometricPrompt.AuthenticationCallback() {
+                    override fun onAuthenticationSucceeded(
+                        result: BiometricPrompt.AuthenticationResult
+                    ) {
+                        super.onAuthenticationSucceeded(result)
+                        isAuthed = true
+                        view?.visibility = View.VISIBLE
+                    }
+
+                    override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
+                        if (errorCode != BiometricPrompt.BIOMETRIC_ERROR_CANCELED) {
+                            activity?.finish()
+                        }
+                    }
+                },
+            )
+        } else {
+            view?.visibility = View.VISIBLE
+        }
+    }
+
+    override fun onStop() {
+        super.onStop()
+        cancellationSignal?.cancel()
+        cancellationSignal = null
+        if (activity?.isChangingConfigurations != true) {
+            isAuthed = false
+            view?.visibility = View.INVISIBLE
+        }
     }
 
     override fun onCreate(icicle: Bundle?) {
         super.onCreate(icicle)
+        if (icicle != null) {
+            isAuthed = icicle.getBoolean(KEY_IS_AUTHED, false)
+        }
         observeStatusMessages()
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putBoolean(KEY_IS_AUTHED, isAuthed)
     }
 
     private fun observeStatusMessages() {
@@ -95,6 +174,7 @@ class PccDashboardFragmentKotlin :
 
     companion object {
         private const val TAG = "PccDashboardFragment"
+        private const val KEY_IS_AUTHED = "is_authed"
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER =

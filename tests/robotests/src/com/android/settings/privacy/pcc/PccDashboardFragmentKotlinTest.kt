@@ -16,6 +16,7 @@
 
 package com.android.settings.privacy.pcc
 
+import android.app.KeyguardManager
 import android.app.privatecompute.AuditLogDataEntry
 import android.app.privatecompute.AuditLogMetadata
 import android.app.privatecompute.PccAuditException
@@ -44,8 +45,10 @@ import org.mockito.kotlin.any
 import org.mockito.stubbing.Answer
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowLooper
+import org.robolectric.shadows.ShadowToast
 
 @RunWith(RobolectricTestRunner::class)
 @Config(shadows = [ShadowAlertDialogCompat::class])
@@ -65,6 +68,9 @@ class PccDashboardFragmentKotlinTest {
     fun setUp() {
         activity = Robolectric.buildActivity(FragmentActivity::class.java).setup().get()
         activity.setTheme(R.style.Theme_Settings)
+
+        val keyguardManager = activity.getSystemService(KeyguardManager::class.java)
+        shadowOf(keyguardManager).setIsDeviceSecure(true)
 
         sandboxManagerWrapper = mock(PccSandboxManagerWrapper::class.java)
         viewModel = mock(PccDashboardViewModelKotlinImpl::class.java)
@@ -162,6 +168,84 @@ class PccDashboardFragmentKotlinTest {
         fragment.onConfirm(OTHER_REQUEST_KEY)
 
         verify(viewModel, never()).setAuditModeStatus(anyInt())
+    }
+
+    @Test
+    fun whenDeviceNotSecure_shouldShowToastAndFinish() {
+        val unsecureActivity = Robolectric.buildActivity(FragmentActivity::class.java).setup().get()
+        unsecureActivity.setTheme(R.style.Theme_Settings)
+        val keyguardManager = unsecureActivity.getSystemService(KeyguardManager::class.java)
+        shadowOf(keyguardManager).setIsDeviceSecure(false)
+
+        val unsecureFragment = PccDashboardFragmentKotlin()
+        unsecureFragment.viewModelFactory =
+            object : ViewModelProvider.Factory {
+                @Suppress("UNCHECKED_CAST")
+                override fun <T : ViewModel> create(modelClass: Class<T>): T {
+                    return viewModel as T
+                }
+            }
+
+        unsecureActivity.supportFragmentManager
+            .beginTransaction()
+            .add(android.R.id.content, unsecureFragment)
+            .commitNow()
+
+        ShadowLooper.idleMainLooper()
+
+        val toastText = ShadowToast.getTextOfLatestToast()
+        assertThat(toastText)
+            .isEqualTo(unsecureActivity.getString(R.string.pcc_passcode_required_msg))
+        assertThat(unsecureActivity.isFinishing).isTrue()
+    }
+
+    @Test
+    fun onSaveInstanceState_savesAndRestoresIsAuthed() {
+        val testActivity = Robolectric.buildActivity(FragmentActivity::class.java).setup().get()
+        testActivity.setTheme(R.style.Theme_Settings)
+        val keyguardManager = testActivity.getSystemService(KeyguardManager::class.java)
+        shadowOf(keyguardManager).setIsDeviceSecure(true)
+
+        val firstFragment = PccDashboardFragmentKotlin()
+        firstFragment.viewModelFactory =
+            object : ViewModelProvider.Factory {
+                @Suppress("UNCHECKED_CAST")
+                override fun <T : ViewModel> create(modelClass: Class<T>): T {
+                    return viewModel as T
+                }
+            }
+
+        testActivity.supportFragmentManager
+            .beginTransaction()
+            .add(android.R.id.content, firstFragment)
+            .commitNow()
+
+        val field = PccDashboardFragmentKotlin::class.java.getDeclaredField("isAuthed")
+        field.isAccessible = true
+        field.set(firstFragment, true)
+
+        val state = testActivity.supportFragmentManager.saveFragmentInstanceState(firstFragment)
+        assertThat(state).isNotNull()
+
+        val recreatedFragment = PccDashboardFragmentKotlin()
+        recreatedFragment.viewModelFactory =
+            object : ViewModelProvider.Factory {
+                @Suppress("UNCHECKED_CAST")
+                override fun <T : ViewModel> create(modelClass: Class<T>): T {
+                    return viewModel as T
+                }
+            }
+        recreatedFragment.setInitialSavedState(state)
+
+        testActivity.supportFragmentManager
+            .beginTransaction()
+            .replace(android.R.id.content, recreatedFragment)
+            .commitNow()
+
+        ShadowLooper.idleMainLooper()
+
+        val restoredIsAuthed = field.get(recreatedFragment) as Boolean
+        assertThat(restoredIsAuthed).isTrue()
     }
 
     companion object {
