@@ -54,36 +54,37 @@ data class ApnData(
     val validEnabled: Boolean = false,
     val customizedConfig: CustomizedConfig = CustomizedConfig(),
 ) {
-    fun getContentValueMap(context: Context): Map<String, Any> = mapOf(
-        Telephony.Carriers.NAME to name,
-        Telephony.Carriers.APN to apn,
-        Telephony.Carriers.PROXY to proxy,
-        Telephony.Carriers.PORT to port,
-        Telephony.Carriers.USER to userName,
-        Telephony.Carriers.SERVER to server,
-        Telephony.Carriers.PASSWORD to passWord,
-        Telephony.Carriers.MMSC to mmsc,
-        Telephony.Carriers.MMSPROXY to mmsProxy,
-        Telephony.Carriers.MMSPORT to mmsPort,
-        Telephony.Carriers.AUTH_TYPE to authType,
-        Telephony.Carriers.PROTOCOL to context.convertOptions2Protocol(apnProtocol),
-        Telephony.Carriers.ROAMING_PROTOCOL to context.convertOptions2Protocol(apnRoaming),
-        Telephony.Carriers.TYPE to apnType,
-        Telephony.Carriers.NETWORK_TYPE_BITMASK to networkType,
-        // Copy network type into lingering network type.
-        Telephony.Carriers.LINGERING_NETWORK_TYPE_BITMASK to networkType,
-        Telephony.Carriers.CARRIER_ENABLED to carrierEnabled,
-        Telephony.Carriers.EDITED_STATUS to Telephony.Carriers.USER_EDITED,
-    )
+    fun getContentValueMap(context: Context): Map<String, Any> =
+        mapOf(
+            Telephony.Carriers.NAME to name,
+            Telephony.Carriers.APN to apn,
+            Telephony.Carriers.PROXY to proxy,
+            Telephony.Carriers.PORT to port,
+            Telephony.Carriers.USER to userName,
+            Telephony.Carriers.SERVER to server,
+            Telephony.Carriers.PASSWORD to passWord,
+            Telephony.Carriers.MMSC to mmsc,
+            Telephony.Carriers.MMSPROXY to mmsProxy,
+            Telephony.Carriers.MMSPORT to mmsPort,
+            Telephony.Carriers.AUTH_TYPE to authType,
+            Telephony.Carriers.PROTOCOL to context.convertOptions2Protocol(apnProtocol),
+            Telephony.Carriers.ROAMING_PROTOCOL to context.convertOptions2Protocol(apnRoaming),
+            Telephony.Carriers.TYPE to apnType,
+            Telephony.Carriers.NETWORK_TYPE_BITMASK to networkType,
+            // Copy network type into lingering network type.
+            Telephony.Carriers.LINGERING_NETWORK_TYPE_BITMASK to networkType,
+            Telephony.Carriers.CARRIER_ENABLED to carrierEnabled,
+            Telephony.Carriers.EDITED_STATUS to Telephony.Carriers.USER_EDITED,
+        )
 
-    fun getContentValues(context: Context) = ContentValues().apply {
-        if (newApn) context.getApnIdMap(subId).forEach(::putObject)
-        getContentValueMap(context).forEach(::putObject)
-    }
+    fun getContentValues(context: Context) =
+        ContentValues().apply {
+            if (newApn) context.getApnIdMap(subId).forEach(::putObject)
+            getContentValueMap(context).forEach(::putObject)
+        }
 
     fun isFieldEnabled(vararg fieldName: String): Boolean =
-        !customizedConfig.readOnlyApn &&
-            fieldName.all { it !in customizedConfig.readOnlyApnFields }
+        !customizedConfig.readOnlyApn && fieldName.all { it !in customizedConfig.readOnlyApnFields }
 }
 
 data class CustomizedConfig(
@@ -99,10 +100,10 @@ data class CustomizedConfig(
 
 /**
  * Initialize ApnData according to the arguments.
+ *
  * @param arguments The data passed in when the user calls PageProvider.
  * @param uriInit The decoded user incoming uri data in Page.
  * @param subId The subId obtained in arguments.
- *
  * @return Initialized CustomizedConfig information.
  */
 fun getApnDataInit(arguments: Bundle, context: Context, uriInit: Uri, subId: Int): ApnData? {
@@ -113,11 +114,12 @@ fun getApnDataInit(arguments: Bundle, context: Context, uriInit: Uri, subId: Int
         return null
     }
 
-    var apnDataInit = when (uriType) {
-        EDIT_URL -> getApnDataFromUri(uriInit, context)
-        INSERT_URL -> ApnData()
-        else -> return null
-    }
+    var apnDataInit =
+        when (uriType) {
+            EDIT_URL -> getApnDataFromUri(uriInit, context)
+            INSERT_URL -> ApnData()
+            else -> return null
+        }
 
     if (uriType == INSERT_URL) {
         apnDataInit = apnDataInit.copy(newApn = true)
@@ -130,9 +132,8 @@ fun getApnDataInit(arguments: Bundle, context: Context, uriInit: Uri, subId: Int
         apnDataInit.copy(customizedConfig = getCarrierCustomizedConfig(apnDataInit, configManager))
 
     if (apnDataInit.newApn) {
-        apnDataInit = apnDataInit.copy(
-            apnType = getPreSelectedApnType(apnDataInit.customizedConfig)
-        )
+        apnDataInit =
+            apnDataInit.copy(apnType = getPreSelectedApnType(apnDataInit.customizedConfig))
     }
 
     // TODO: mIsCarrierIdApn
@@ -140,8 +141,8 @@ fun getApnDataInit(arguments: Bundle, context: Context, uriInit: Uri, subId: Int
 }
 
 /**
- * Validates the apn data and save it to the database if it's valid.
- * A dialog with error message will be displayed if the APN data is invalid.
+ * Validates the apn data and save it to the database if it's valid. A dialog with error message
+ * will be displayed if the APN data is invalid.
  *
  * @return true if there is no error
  */
@@ -149,7 +150,7 @@ fun validateAndSaveApnData(
     apnDataInit: ApnData,
     newApnData: ApnData,
     context: Context,
-    uriInit: Uri
+    uriInit: Uri,
 ): String? {
     val errorMsg = validateApnData(newApnData, context)
     if (errorMsg != null) {
@@ -161,7 +162,7 @@ fun validateAndSaveApnData(
             newApnData.newApn,
             { newApnData.getContentValues(context) },
             context,
-            uriInit
+            uriInit,
         )
     }
     return null
@@ -187,53 +188,56 @@ fun validateApnData(apnData: ApnData, context: Context): String? {
 
 /**
  * Initialize CustomizedConfig information through subId.
- * @param subId subId information obtained from arguments.
  *
+ * @param subId subId information obtained from arguments.
  * @return Initialized CustomizedConfig information.
  */
 fun getCarrierCustomizedConfig(
     apnInit: ApnData,
-    configManager: CarrierConfigManager
+    configManager: CarrierConfigManager,
 ): CustomizedConfig {
     fun log(message: String) {
         Log.d(TAG, "getCarrierCustomizedConfig: $message")
     }
 
-    val b = configManager.getConfigForSubId(
-        apnInit.subId,
-        CarrierConfigManager.KEY_READ_ONLY_APN_TYPES_STRING_ARRAY,
-        CarrierConfigManager.KEY_READ_ONLY_APN_FIELDS_STRING_ARRAY,
-        CarrierConfigManager.KEY_APN_SETTINGS_DEFAULT_APN_TYPES_STRING_ARRAY,
-        CarrierConfigManager.Apn.KEY_SETTINGS_DEFAULT_PROTOCOL_STRING,
-        CarrierConfigManager.Apn.KEY_SETTINGS_DEFAULT_ROAMING_PROTOCOL_STRING,
-        CarrierConfigManager.KEY_ALLOW_ADDING_APNS_BOOL,
-        CarrierConfigManager.KEY_DISALLOW_ADDING_APN_STRING_ARRAY,
-    )
-    val customizedConfig = CustomizedConfig(
-        readOnlyApnTypes = b.getReadOnlyApnTypes(),
-        readOnlyApnFields = b.getStringArray(
-            CarrierConfigManager.KEY_READ_ONLY_APN_FIELDS_STRING_ARRAY
-        )?.toList() ?: emptyList(),
-        defaultApnTypes = b.getStringArray(
-            CarrierConfigManager.KEY_APN_SETTINGS_DEFAULT_APN_TYPES_STRING_ARRAY
-        )?.toList(),
-        defaultApnProtocol = b.getString(
-            CarrierConfigManager.Apn.KEY_SETTINGS_DEFAULT_PROTOCOL_STRING
-        ) ?: "",
-        defaultApnRoamingProtocol = b.getString(
-            CarrierConfigManager.Apn.KEY_SETTINGS_DEFAULT_ROAMING_PROTOCOL_STRING
-        ) ?: "",
-        isAddApnAllowed = b.getBoolean(CarrierConfigManager.KEY_ALLOW_ADDING_APNS_BOOL),
-        disallowedApnStrings = b.getStringArray(
-            CarrierConfigManager.KEY_DISALLOW_ADDING_APN_STRING_ARRAY
-        )?.toList(),
-    )
+    val b =
+        configManager.getConfigForSubId(
+            apnInit.subId,
+            CarrierConfigManager.KEY_READ_ONLY_APN_TYPES_STRING_ARRAY,
+            CarrierConfigManager.KEY_READ_ONLY_APN_FIELDS_STRING_ARRAY,
+            CarrierConfigManager.KEY_APN_SETTINGS_DEFAULT_APN_TYPES_STRING_ARRAY,
+            CarrierConfigManager.Apn.KEY_SETTINGS_DEFAULT_PROTOCOL_STRING,
+            CarrierConfigManager.Apn.KEY_SETTINGS_DEFAULT_ROAMING_PROTOCOL_STRING,
+            CarrierConfigManager.KEY_ALLOW_ADDING_APNS_BOOL,
+            CarrierConfigManager.KEY_DISALLOW_ADDING_APN_STRING_ARRAY,
+        )
+    val customizedConfig =
+        CustomizedConfig(
+            readOnlyApnTypes = b.getReadOnlyApnTypes(),
+            readOnlyApnFields =
+                b.getStringArray(CarrierConfigManager.KEY_READ_ONLY_APN_FIELDS_STRING_ARRAY)
+                    ?.toList() ?: emptyList(),
+            defaultApnTypes =
+                b.getStringArray(
+                        CarrierConfigManager.KEY_APN_SETTINGS_DEFAULT_APN_TYPES_STRING_ARRAY
+                    )
+                    ?.toList(),
+            defaultApnProtocol =
+                b.getString(CarrierConfigManager.Apn.KEY_SETTINGS_DEFAULT_PROTOCOL_STRING) ?: "",
+            defaultApnRoamingProtocol =
+                b.getString(CarrierConfigManager.Apn.KEY_SETTINGS_DEFAULT_ROAMING_PROTOCOL_STRING)
+                    ?: "",
+            isAddApnAllowed = b.getBoolean(CarrierConfigManager.KEY_ALLOW_ADDING_APNS_BOOL),
+            disallowedApnStrings =
+                b.getStringArray(CarrierConfigManager.KEY_DISALLOW_ADDING_APN_STRING_ARRAY)
+                    ?.toList(),
+        )
     if (customizedConfig.readOnlyApnTypes.isNotEmpty()) {
         log("read only APN type: " + customizedConfig.readOnlyApnTypes)
     }
-    customizedConfig.defaultApnTypes?.takeIf { it.isNotEmpty() }?.let {
-        log("default apn types: $it")
-    }
+    customizedConfig.defaultApnTypes
+        ?.takeIf { it.isNotEmpty() }
+        ?.let { log("default apn types: $it") }
     if (customizedConfig.defaultApnProtocol.isNotEmpty()) {
         log("default apn protocol: ${customizedConfig.defaultApnProtocol}")
     }
