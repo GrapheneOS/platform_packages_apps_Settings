@@ -18,8 +18,8 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.provider.Settings
-import com.android.server.accessibility.Flags
 import com.android.settings.R
+import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.ALL
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.FULLSCREEN
@@ -30,12 +30,12 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 class OneFingerPanningSwitchPreference :
     SwitchPreference(
@@ -90,12 +90,13 @@ class OneFingerPanningSwitchPreference :
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
-        return Flags.enableMagnificationOneFingerPanningGesture() &&
+        return AccessibilityUtil.isMagnificationOneFingerPanningGestureEnabled() &&
             !context.isInSetupWizard() &&
             context.isWindowMagnificationSupported()
     }
 
-    override fun getEnabledDescription(): String = "Screen magnification must be set to full screen or both."
+    override fun getEnabledDescription(): String =
+        "Screen magnification must be set to full screen or both."
 
     override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
