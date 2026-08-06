@@ -21,6 +21,7 @@ import android.app.Activity
 import android.app.Application
 import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
+import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -29,6 +30,7 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.v2.createComposeRule
@@ -44,6 +46,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.testutils.FakeFeatureFactory
+import com.android.settings.testutils.shadow.ShadowSecureSettings
 import com.google.common.truth.Truth.assertThat
 import java.io.ByteArrayInputStream
 import org.junit.After
@@ -56,10 +59,14 @@ import org.mockito.kotlin.eq
 import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.Implementation
+import org.robolectric.annotation.Implements
 
 @SmallTest
 @RunWith(RobolectricTestRunner::class)
 @EnableFlags(Flags.FLAG_ADD_AURACAST_MIC_QS_TILE)
+@Config(shadows = [ShadowThrowingSecureSettings::class])
 class QsSetupActivityTest {
 
     @get:Rule val mSetFlagsRule = SetFlagsRule()
@@ -83,6 +90,7 @@ class QsSetupActivityTest {
 
     @After
     fun tearDown() {
+        ShadowThrowingSecureSettings.throwSecurityException = false
         AuracastMicService.isServiceRunning = false
         shadowOf(ApplicationProvider.getApplicationContext<Application>())
             .grantPermissions(Manifest.permission.WRITE_SECURE_SETTINGS)
@@ -143,7 +151,6 @@ class QsSetupActivityTest {
                 QsSetupActivity::class.java,
             )
         ActivityScenario.launch<QsSetupActivity>(intent).use {
-            composeTestRule.onNodeWithTag("switchPrivate").performClick()
             val nameNode = composeTestRule.onNodeWithTag("layoutName")
             val codeNode = composeTestRule.onNodeWithTag("layoutCode")
             val startBtn = composeTestRule.onNodeWithTag("btnStart")
@@ -457,7 +464,6 @@ class QsSetupActivityTest {
                 QsSetupActivity::class.java,
             )
         ActivityScenario.launch<QsSetupActivity>(intent).use { scenario ->
-            composeTestRule.onNodeWithTag("switchPrivate").performClick()
             val nameNode = composeTestRule.onNodeWithTag("layoutName")
             val codeNode = composeTestRule.onNodeWithTag("layoutCode")
 
@@ -545,7 +551,79 @@ class QsSetupActivityTest {
         }
     }
 
+    @Test
+    fun testInitialState_whenCodeNeverSaved_defaultsToPrivateOn() {
+        val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
+        Settings.Secure.putString(resolver, "bluetooth_le_broadcast_code", null)
+
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use {
+            composeTestRule.onNodeWithTag("switchPrivate").assertIsOn()
+            composeTestRule.onNodeWithTag("layoutCode").assertExists()
+        }
+    }
+
+    @Test
+    fun testInitialState_whenCodeSavedAsEmpty_defaultsToPrivateOff() {
+        val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
+        Settings.Secure.putString(resolver, "bluetooth_le_broadcast_code", "")
+
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use {
+            val switchNode = composeTestRule.onNodeWithTag("switchPrivate")
+            val codeNode = composeTestRule.onNodeWithTag("layoutCode")
+
+            switchNode.assertIsOff()
+            codeNode.assertDoesNotExist()
+
+            switchNode.performClick()
+            switchNode.assertIsOn()
+            codeNode.assertExists()
+        }
+    }
+
+    @Test
+    fun testInitialState_whenSecureSettingsThrowsSecurityException_defaultsToPrivateOn() {
+        ShadowThrowingSecureSettings.throwSecurityException = true
+        val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
+        Settings.Secure.putString(resolver, "bluetooth_le_broadcast_code", "")
+
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use {
+            composeTestRule.onNodeWithTag("switchPrivate").assertIsOn()
+            composeTestRule.onNodeWithTag("layoutCode").assertExists()
+        }
+    }
+
     companion object {
         const val MOCK_DELAY_MS = 5100L
+    }
+}
+
+@Implements(Settings.Secure::class)
+class ShadowThrowingSecureSettings : ShadowSecureSettings() {
+    companion object {
+        var throwSecurityException = false
+
+        @Implementation(methodName = "getString")
+        @JvmStatic
+        fun getStringThrowing(resolver: ContentResolver?, name: String?): String? {
+            if (throwSecurityException && name == "bluetooth_le_broadcast_code") {
+                throw SecurityException("Mocked SecurityException for secure code")
+            }
+            return ShadowSecureSettings.getStringForUser(resolver, name, resolver?.userId ?: 0)
+        }
     }
 }
