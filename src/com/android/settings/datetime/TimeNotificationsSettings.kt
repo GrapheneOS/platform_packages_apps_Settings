@@ -17,11 +17,14 @@
 package com.android.settings.datetime
 
 import android.app.settings.SettingsEnums
+import android.app.supervision.flags.Flags
 import android.content.Context
 import android.os.UserManager
+import androidx.annotation.VisibleForTesting
 import com.android.settings.R
 import com.android.settings.dashboard.RestrictedDashboardFragment
 import com.android.settings.search.BaseSearchIndexProvider
+import com.android.settings.supervision.SupervisionBypassUtils
 import com.android.settingslib.search.SearchIndexable
 
 @SearchIndexable
@@ -38,6 +41,18 @@ class TimeNotificationsSettings :
 
     override fun getPreferenceScreenResId(): Int {
         return R.xml.time_notifications_prefs
+    }
+
+    @VisibleForTesting
+    public override fun isUiRestrictedByOnlyAdmin(): Boolean {
+        if (Flags.enableSupervisionSettingsSessionUpdates()
+            && context?.let {
+                SupervisionBypassUtils.isRestrictionOnlyEnforcedBySupervision(
+                    it, UserManager.DISALLOW_CONFIG_DATE_TIME)
+            } == true) {
+            return false
+        }
+        return super.isUiRestrictedByOnlyAdmin()
     }
 
     companion object {
