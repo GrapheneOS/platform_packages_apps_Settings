@@ -39,20 +39,19 @@ class RemoveAnimationsSwitchItemController(
     override fun bindData(item: SwitchItem) {
         item.isVisible = isAvailable()
         item.isChecked = removeAnimationsDataStore.getBoolean(key) ?: false
-        item.setOnCheckedChangeListener { _, isChecked ->
-            updateDataStore(isChecked)
-        }
+        item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
     override fun onStart() {
         super.onStart()
         if (!isAvailable()) return
-        val observer = KeyedObserver<String> { _, _ ->
-            val shouldBeChecked = removeAnimationsDataStore.getBoolean(key) ?: false
-            if (targetItem.isChecked != shouldBeChecked) {
-                targetItem.isChecked = shouldBeChecked
+        val observer =
+            KeyedObserver<String> { _, _ ->
+                val shouldBeChecked = removeAnimationsDataStore.getBoolean(key) ?: false
+                if (targetItem.isChecked != shouldBeChecked) {
+                    targetItem.isChecked = shouldBeChecked
+                }
             }
-        }
         removeAnimationsObserver = observer
         removeAnimationsDataStore.addObserver(key, observer, context.mainExecutor)
     }
@@ -69,8 +68,8 @@ class RemoveAnimationsSwitchItemController(
     }
 
     private fun isAvailable(): Boolean =
-        Flags.enableRemoveAnimationsInSetupWizard() &&
-            context.resources.getBoolean(R.bool.config_enable_remove_animations_in_setup_wizard)
+        Flags.allowRemoveAnimationsInSetupWizard() &&
+            context.resources.getBoolean(R.bool.config_allow_remove_animations_in_setup_wizard)
 
     private fun updateDataStore(value: Boolean) {
         if (removeAnimationsDataStore.getBoolean(key) == value) {
