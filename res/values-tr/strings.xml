@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Yarın otomatik olarak aç"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Bluetooth\'u kapatırsanız sonraki gün tekrar açılır"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Yakındaki kullanılabilir cihaz"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Sağ kulağı eşle"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Sol kulağı eşle"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Diğer kulağınızı eşleyin"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Mesaj erişim isteği"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Diğer cihazlar tarafından \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\" olarak görülür"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Diğer cihazlara bağlanmak için Bluetooth\'u açın."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Kayıtlı tüm cihazları görmek için Bluetooth\'u açın"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Cihazlarınız"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Yeni cihaz eşle"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth A2DP donanım yükünü devre dışı bırak"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Yeniden başlat"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"İptal"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio modu"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Cihaz Ayrıntıları\'nda LE Audio açma/kapatmayı göster"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Bluetooth LE Audio izin verilenler listesini atla"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"LE Audio çevre biriminin, izin verilenler listesi kriterlerini karşıladığı doğrulanmamış olsa bile varsayılan olarak LE Audio\'yu kullan"</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Gizlilik"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"İş profili"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Özel alan"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Cihazı başkasıyla ortak kullanırken bile uygulamaları gizlemek için ayrı bir alan oluşturun"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Özel uygulamaları, gizleyebileceğiniz veya kilitleyebileceğiniz ayrı bir alanda saklayın"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Özel alan oluşturmaya yönetici tarafından izin verilmeli ve profil oluşturma sınırı aşılmamış olmalıdır"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Özel alan oluşturma, yönetici tarafından devre dışı bırakıldı"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Desen"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Şifre"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Cihaz kilidini açma yöntemlerinin tamamı kaldırılsın mı?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Ekran kilidi kaldırılsın mı?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Ekran kilidinizi kaldırırsanız cihazınız kaybolur veya çalınırsa verileriniz korunmaz.\n\nHırsızlığa karşı koruma, cüzdanınız veya temassız ödeme gibi kimlik doğrulama gerektiren özellikler ve uygulamalar düzgün çalışmayabilir."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Ekran kilidinizi kaldırırsanız Yüz Tanıma Kilidi devre dışı bırakılır. Cihazınız kaybolur veya çalınırsa verileriniz korunmaz.\n\nHırsızlığa karşı koruma, cüzdanınız veya temassız ödeme gibi kimlik doğrulama gerektiren özellikler ve uygulamalar düzgün çalışmayabilir."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Ekran kilidinizi kaldırırsanız Parmak İzi Kilidi devre dışı bırakılır. Cihazınız kaybolur veya çalınırsa verileriniz korunmaz.\n\nHırsızlığa karşı koruma, cüzdanınız veya temassız ödeme gibi kimlik doğrulama gerektiren özellikler ve uygulamalar düzgün çalışmayabilir."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Ekran kilidinizi kaldırırsanız Yüz Tanıma ve Parmak İzi Kilidi devre dışı bırakılır. Cihazınız kaybolur veya çalınırsa verileriniz korunmaz.\n\nHırsızlığa karşı koruma, cüzdanınız veya temassız ödeme gibi kimlik doğrulama gerektiren özellikler ve uygulamalar düzgün çalışmayabilir."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Profil koruması kaldırılsın mı?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Cihaz koruma özellikleri ekran kilidi olmadan çalışmayacak."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Cihaz koruma özellikleri, ekran kilidiniz olmadan çalışmaz.<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM koruması"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM kilidi"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM koruması"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"SIM kart bu cihazdan çıkarıldığında kilidinin açılması için PIN girilmesini isteyerek SIM\'inizi koruyabilirsiniz"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM bu cihazdan kaldırılamaz"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"SIM kartınızı PIN ile koruduğunuzda cihazınızı yeniden başlatma, fabrika ayarlarına sıfırlama veya SIM\'i çıkarma gibi işlemleri gerçekleştirdiğinizde kart kilitlenir. Cihazınız, varsayılan olarak cihazınızın kilidini açtığınızda SIM\'inizin kilidini otomatik olarak açar.\n\nAyrıca, PIN girerek SIM kartınızın kilidini manuel olarak açmayı da seçebilirsiniz. eSIM\'ler için manuel koruma da kullanılabilir.\n\nSIM\'iniz kilitli olsa bile acil durum araması yapabilirsiniz."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM\'i kilitle"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN alınamadı"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM PIN\'i"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nBu PIN\'i kimseyle paylaşmayın."</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM\'i kullanmak için PIN gerekmez"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"SIM kilidini açmak için cihazın kilidini açın"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM kilidini açmak için PIN girin"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Otomatik SIM koruması için kilit ekranı gerekiyor. Şu anda yalnızca manuel koruma kullanılabilir"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM korumasını etkinleştirmek için PIN girin"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Devam etmek için mevcut SIM PIN\'inizi girin"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Görüşlerinizi paylaşın"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Büyütme özelliğinden ne kadar memnunsunuz?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Ankete katıl"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Görüşlerinizi paylaşın"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Renk düzeltme özelliğinden ne kadar memnunsunuz?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Ankete katıl"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Yönetici tarafından kontrol ediliyor"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"İndirilen uygulamalar"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Deneysel"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetooth HCI araştırma günlüğü MAP filtresi"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Filtreleme modunu ayarlayın. (Değişikliklerin geçerli olması için Bluetooth\'u kapatıp açın)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Bu seçeneği değiştirmek için Bluetooth HCI araştırma günlüğü modunu Etkin Filtrelenmiş\'e ayarlayın"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Özellikle görme engelliler ve gözleri az görenler için tasarlanmış bir ekran okuyucu"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Sesli okunması için ekranınızdaki öğelere dokunun"</string>
@@ -3284,12 +3284,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Ağ türü, şifreleme, bildirim kontrolleri"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Bu ayarlar; aramalarınızı, mesajlarınızı ve verilerinizi veri hırsızlığı ya da izleme riskine açık hale getirebilecek eski veya şifrelenmemiş ağlara karşı korumanıza yardımcı olur."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobil ağ güvenliği"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Bildirimler"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Bildirimler ve güvenlik"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Ağ bildirimleri"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Cihazınız şifrelenmemiş ağa bağlandığında veya bir ağ, benzersiz cihaz ya da SIM kimliğinizi kaydettiğinde bildirim alın"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Ağ oluşturma"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Ağ nesilleri"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ağ koruması, güvenliği düşük olan 2G ağlarını kullanmaz. Bu durum, bazı yerlerde bağlantıyı sınırlandırabilir. Acil durum aramaları için 2G\'ye her zaman izin verilir ancak uluslararası dolaşımdayken aramalar bağlanmayabilir."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ağ koruması"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM güvenliği zaman çizelgesi"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"SIM\'lerinizle ilgili güvenlik işlemlerinin ayrıntılı listesini görün"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> güvenlik bilgileri"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Bu, SIM üzerinden mevcut bağlantının şifreleme şifrelerine genel bir bakıştır. Belirli bir ağ nesli kullanılarak bağlantı kurulmadıysa şifreler eksik olabilir."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G şifreleme"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G şifreleme"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G şifreleme"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G şifreleme"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Arama ve SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Veriler (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Arama başlatma (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Arama verileri (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Acil durum araması başlatma (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Acil durum araması verileri (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Veri kimlik doğrulaması (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Veri aktarımı (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Şifre: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nDoğrulama: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Yok"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM güvenliği zaman çizelgesi"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Aşağıda, hücresel modeminizin algıladığı tüm güvenlik işlemleri gösterilmektedir. Birden fazla SIM kart takılı ve etkinse olayları SIM karta göre filtreleyebilirsiniz."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Tüm SIM kartlar"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Bilinmeyen Kaydedildi"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI Kaydedildi"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI Kaydedildi"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI Kaydedildi"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Şifrelenmiş ağa bağlanıldı"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Şifrelenmemiş ağa bağlanıldı"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Sürüm düşürme saldırısı"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G\'ye düşürme saldırısı"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G\'ye düşürme saldırısı"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G\'ye düşürme saldırısı"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Hapsetme saldırısı"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS saldırısı"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Sahte baz istasyonu"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Sinyal karıştırma saldırısı"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Konum izleme saldırısı"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Kimliği doğrulanmamış SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Kimliği doğrulanmamış acil durum mesajı"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"artık algılanmıyor."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"algılandı."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"algılandı ve engellendi."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"algılandı ve azaltıldı."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Sonuç bulunamadı"</string>
+    <string name="today" msgid="4745902324209127449">"Bugün"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Dün"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Şifreleme"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Ağ nesilleri"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Takılan her SIM kartı yalnızca 3G, 4G ve 5G\'yi destekleyen ağlara bağlanacak şekilde yapılandırabilirsiniz. SIM, eski ve güvenli olmayan 2G ağlara bağlanmaz. Bu ayar, kullanılabilen tek ağ türü 2G olursa bağlantınızı sınırlayabilir. Acil durumlarda 2G kullanılabilir."</string>
@@ -3594,12 +3642,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Yuvaya yerleştirildiğinde yönetici kullanıcıya geç"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Kullanıcı silindi"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Kendinizi silmek istiyor musunuz?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"Kullanıcı silinsin mi?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Bu profil kaldırılsın mı?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"İş profili kaldırılsın mı?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Tüm uygulamalar ve veriler kalıcı olarak silinecek"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Devam ederseniz bu profildeki tüm uygulamalar ve veriler silinecek."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Devam ederseniz iş eSIM\'leri de dahil olmak üzere bu profildeki tüm uygulamalar ve veriler silinir."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Tüm uygulamalar ve veriler silinecek."</string>
@@ -3756,6 +3802,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Kablosuz hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Bağlı cihazlar"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, eşleme"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Yayınlama, yazdırma, paylaşım, cihazlar arası servisler"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, sürüş modu, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, sürüş modu"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3764,6 +3811,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, sürüş modu"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Cihaz ve aksesuarlar"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Dokunmatik alan, klavye, ekran, ses, yazdırma"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Parlaklık, renk, koyu tema, kilit ekranı, metin"</string>
@@ -4700,98 +4751,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Bu ajanın uygulamalarda bilgilere erişmesine veya işlem yapmasına izin verin"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Ajan erişimi"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Bu uygulamada bilgilere erişebilen veya işlem yapabilen ajanlar"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Sil"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Veri kaydına izin ver"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Private Compute Core\'dan ayrılan verileri günlüğe kaydedip inceleyin. \n\n "<annotation id="url">"Private Compute Core hakkında daha fazla bilgi"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Sınırlı"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"3 gün veya 100 MB\'a kadar veri alt kümeleri günlüğe kaydedilir"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Ayrıntılı"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"12 saate veya 100 MB\'a kadar tüm ham veriler günlüğe kaydedilir"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Günlükleri indirin"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Günlükleri indirin"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Günlükleri indirin"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Özet günlükler"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Özeti göster"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Proaktif Yardım günlükleri"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"İndir"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Günlükler indiriliyor…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Günlükler indirildi"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Günlükler indirilemedi"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Günlükler kopyalanamadı"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Günlükler yüklenemedi"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Günlük meta verisi yüklenemedi"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Günlük kaydı durumu güncellenemedi"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Günlükler temizlenemedi"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Günlük yok"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Ayrıntılı günlük kaydına geçilsin mi?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Ayrıntılı günlük kaydı, hassas bilgiler içerebilecek kapsamlı ham verileri yakalar"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Geç"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Veri kaydı devre dışı bırakılsın mı?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Günlük kaydını devre dışı bırakırsanız mevcut günlükleriniz silinir."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Kapat"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Sorgu özeti"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Bilinmiyor"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"İşlemi Gerçekleştiren:"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Giriş Türü"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Özellik"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Zaman Damgası"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Tetikleyici"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Çıkış Paketi"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Çıkış Yapılan Sorgu"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Yanıt"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Ağ Geçidi Ağı"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proaktif Yardım"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Ayarlanmadı"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Günlüklerin toplam dosya boyutu en fazla 100 MB olabilir. Bu aşıldığında yeni günlükler eskilerin yerini alır.\n\nSon giriş: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nDosya boyutu: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Günlük girişleri kaydedilmedi"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Dokunarak uyandır"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Cihazı uyandırmak için ekranda herhangi bir yere iki kez dokunun"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Bağlantıları açma"</string>
@@ -4934,14 +4939,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asistan, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Asistan sesini yönetmeye izin ver"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Bu uygulamanın, bu cihazda asistan sesini yönetmesine izin verin."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Kişileri yönet"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"kişiler, insanlar, adres defteri"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Tüm kişileri yönetme erişimine izin ver"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Bu uygulamanın, bağlı depolama birimleri de dahil olmak üzere bu cihazdaki tüm kişileri okumasına, değiştirmesine ve silmesine izin verin. Bu uygulama, uygulamalardan sağlanan ve bağlantıda olduğunuz kişilerle ilgili bilgilere de erişebilir. İzin verilirse bu uygulama, kişilere istediği zaman erişebilir."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Tüm dosyaları yönetme erişimine izin ver"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Bu uygulamanın, bu cihazdaki veya cihaza bağlı depolama birimlerindeki tüm dosyaları okumasına, değiştirmesine ve silmesine izin verin. İzin verilirse uygulama size açıkça bildirmeden dosyalara erişebilir."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Tüm dosyalara erişebilir"</string>
@@ -5007,6 +5008,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Sistem ayarlarının değiştirilmesine izin ver"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Bu izin, bir uygulamanın sistem ayarlarını değiştirmesine olanak sağlar."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Bu kaynaktan izin ver"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Bu uygulamanın diğer uygulamaları yüklemesine izin ver"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Her zaman izin ver"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Her zaman sor"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Etkin bir arama sırasında bu ayarlar değiştirilemez."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Bu kaynağın uygulama yüklemesine izin vermek cihazınızı ve verilerinizi riske atabilir."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Kamera için iki kez bükün"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Bileğinizi iki kez bükerek kamera uygulamasını açın"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Görüntü boyutu"</string>
@@ -5052,8 +5058,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Gelişmiş Koruma, cihazınızın güvenliğini sağlamak için bu tür güvenli olmayan ağlara otomatik olarak bağlanmamanızı önerir."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Geri"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Yine de etkinleştir"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Gelişmiş Koruma hakkında daha fazla bilgi edinin"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Kapat"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Aç"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Göster"</string>
@@ -5220,6 +5225,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Premium SMS kullanımı, para ödemenizi gerektirebilir ve bu ücret operatör faturanıza eklenir. Bir uygulamaya bu izni verdiğinizde söz konusu uygulamayı kullanarak ücretli SMS gönderebilirsiniz."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Kapalı"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Bağlanmak için eşleyin"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} ve {count,plural, =1{1 cihaz daha}other{# cihaz daha}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> ile bağlı"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> bağlandı"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> bağlantısı kesildi"</string>
@@ -6118,6 +6125,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> unutulsun mu?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Unut"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Bağlantıyı yöneten:"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Sanal cihazlar"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultra Geniş Bant (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Ultra Geniş Bant özelliğine sahip yakındaki cihazların göreli konumunu belirlemeye yardımcı olur"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Ultra Geniş Bant\'ı kullanmak için uçak modunu kapatın"</string>
@@ -6170,8 +6178,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Diğer"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Kol saati"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Cihaz türünü seçin"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Cihaz türü seçmek, birden fazla cihaz bağlıyken sesin yönlendirilmesine yardımcı olur"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ağ indirme hızı sınırı"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"İnternet bağlantısı sağlayan tüm ağlarda geçerli ağ bant genişliği indirme hızı sınırını yapılandırın"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Ağ indirme hızı sınırını yapılandır"</string>
@@ -6465,6 +6472,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Engellenen (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Sınırlanan uygulamalar (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Tüm uygulamalar"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# dk.}other{# dk.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# sa.}other{# sa.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6475,6 +6486,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Süre sınırı yok"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Zaman sınırı ayarlayın (SS:DD)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# saat olarak ayarlamak için yukarı veya aşağı kaydırın}other{# saat olarak ayarlamak için yukarı veya aşağı kaydırın}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# dakika olarak ayarlamak için yukarı veya aşağı kaydırın}other{# dakika olarak ayarlamak için yukarı veya aşağı kaydırın}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Uygulama ayrıntıları"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Bu uygulama ayarlarında yapılan değişiklikler yalnızca bu cihazda geçerli olur"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Sistem uygulamaları her zaman kullanılabilir. Bu uygulamalar için süre sınırı ayarlanamaz veya uygulamalar engellenemez"</string>
@@ -6647,8 +6660,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Güvenliğiniz için kilitli bir uygulamaya Parmak İzi Kilidi, Yüz Tanıma Kilidi veya deseninizle yalnızca siz erişebilirsiniz."</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Güvenliğiniz için kilitli bir uygulamaya Parmak İzi Kilidi, Yüz Tanıma Kilidi veya şifrenizle yalnızca siz erişebilirsiniz."</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Güvenliğiniz için kilitli bir uygulamaya biyometrik verileriniz veya ekran kilidiyle yalnızca siz erişebilirsiniz."</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Uygulama kilidi hakkında&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Bildirim içeriği gizlenir&lt;/li&gt;\n&lt;li&gt;Widget\'lar ve kısayollar kaldırılır&lt;/li&gt;\n&lt;li&gt;Kilitli uygulamalara erişmesine izin verdiğiniz yapay zeka ajanları ve hizmetleri, bu uygulamaların verilerine erişmeye devam edebilir&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Uygulama kilidi hakkında daha fazla bilgi"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Bir cihazı başkasıyla ortak kulanıyorsanız hassas uygulamalarınızı ayrı bir kilitle gizlemek de isteyebilirsiniz"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Hassas uygulamalar nasıl gizlenir?"</string>
@@ -6709,37 +6721,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth kapalı"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Resim seçilemedi"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> uygulaması artık <xliff:g id="DEVICE_NAME">%2$s</xliff:g> cihazını yönetmeyecek"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Yardımcı Cihazlar"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Cihazınızla ilişkilendirilmiş cihazları yönetin."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cihazlar arası ekran otomasyonu"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Bağlama duyarlı yapay zeka ile otomasyona izin ver"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktif Yardım"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Kişiselleştirilmiş hizmetler için bağlam verilerini senkronize et"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Cihazlarınız"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Cihazlar arası ekran otomasyonu"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Telefonun kilidi açıldıysa erişime izin ver"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 dakika"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 dakika"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 dakika"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 dakika"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d dakika önce"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Güvenliğiniz için bu cihaz yalnızca cihazlar arası ekran otomasyonu isteklerini kabul eder. Bu sayede, cihazınız etkin olarak kullanılmadığında korunmaya devam eder."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Biyometrik kimlik doğrulama özelliği olmayan araçlar, TV\'ler ve diğer cihazlar için geçerlidir"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Cihazlar arası ekran otomasyonu, cihazınız kilitliyken bile cihazınızdaki görevleri tamamlamanıza yardımcı olur.\nBazı TV\'ler ve araçlar gibi biyometrik kimlik doğrulama özelliği olmayan cihazlarda, cihazınızın kilidinin açılmasını zorunlu kılabilirsiniz. Güvenliğiniz için istediğiniz zaman "<annotation id="link">"süre sınırını değiştirebilirsiniz"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Yayın kimliği: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Ses Yayını"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio kulaklıklarda Auracast\'i dinlemek için dokunun"</string>
@@ -6759,7 +6758,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Ses yayını sona erdi"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktif Yardım"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proaktif Yardım, size doğru zamanda öneri sunabilmek için ekranınızdaki içeriği, bildirimlerinizi ve seçtiğiniz uygulamalardan gelen bilgileri kullanır."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Proaktif Yardım\'ı kullanan özellikler hakkında daha fazla bilgi"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Proaktif Yardım\'ı kullan"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Cihaz, Proaktif Yardım\'ı desteklemelidir"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktif Yardım bu cihazda kullanılamıyor"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Bağlı uygulamalar"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Proaktif Yardım\'ın öneriler için hangi uygulamaları kullanabileceğini seçin"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Proaktif Yardım\'ın kullanabileceği uygulamalar"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Mağaza bilgileri"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Bu uygulama mağazası Android\'e kayıtlı"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Mağaza bilgileri"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Mağaza şartları, politikaları ve destek"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Bu uygulama mağazası Android\'e kayıtlı ve cihazınıza uygulama yükleyebilir ve cihazınızdaki uygulamaları yönetebilir Tüm uygulama yorumları, indirme ve güncelleme işlemleri geliştirici tarafından yönetilir."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Daha fazla bilgi"</string>
 </resources>

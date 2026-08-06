@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Aktivera automatiskt i morgon"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Om du stänger av Bluetooth aktiveras det igen nästa dag"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Tillgänglig enhet i närheten"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Parkoppla höger"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Parkoppla vänster"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Parkoppla andra örat"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Begäran om meddelandeåtkomst"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Synlig för andra enheter som <xliff:g id="DEVICE_NAME">^1</xliff:g>"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Aktivera Bluetooth för att ansluta till andra enheter."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Aktivera Bluetooth för att se alla sparade enheter"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Dina enheter"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Parkoppla en ny enhet"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Inaktivera hårdvaruavlastning för Bluetooth (A2DP)"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Starta om"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Avbryt"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio-läge"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Visa reglage för LE Audio i Enhetsinfo"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Hoppa över godkännandelistan för Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Använd LE Audio som standard även om LE Audio-kringutrustningen inte har bekräftats uppfylla kraven för godkännandelistan."</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Integritet"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Jobbprofil"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Privat utrymme"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Skapa ett separat utrymme för att dölja appar även när du delar en enhet"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Ha privata appar i ett separat utrymme som du kan dölja eller låsa"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Att skapa privata utrymmen måste tillåtas av administratören och gränsen för profilskapande får inte ha nåtts"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Att skapa privata utrymmen har inaktiverats av administratören"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Mönster"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"Pinkod"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Lösenord"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Vill du ta bort alla typer av enhetsupplåsning?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Vill du ta bort skärmlåset?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Om du tar bort skärmlåset skyddas inte din data om enheten tappas bort eller blir stulen.\n\nFunktioner och appar som kräver autentisering, som stöldskydd, plånboken eller kontaktlös betalning, kanske inte fungerar som de ska."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Om du tar bort skärmlåset inaktiveras ansiktslåset. Det innebär att din data inte skyddas om enheten tappas bort eller blir stulen.\n\nFunktioner och appar som kräver autentisering, till exempel stöldskydd, plånboken eller kontaktlös betalning, kanske inte fungerar som de ska."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Om du tar bort skärmlåset inaktiveras fingeravtryckslåset. Det innebär att din data inte skyddas om enheten tappas bort eller blir stulen.\n\nFunktioner och appar som kräver autentisering, till exempel stöldskydd, plånboken eller kontaktlös betalning, kanske inte fungerar som de ska."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Om du tar bort skärmlåset inaktiveras ansiktslås och fingeravtryckslås. Det innebär att din data inte skyddas om enheten tappas bort eller blir stulen.\n\nFunktioner och appar som kräver autentisering, till exempel stöldskydd, plånboken eller kontaktlös betalning, kanske inte fungerar som de ska."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Vill du ta bort profilens säkerhetsfunktioner?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Funktionerna för enhetsskydd fungerar inte utan skärmlåset."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Enhetens säkerhetsfunktioner fungerar inte utan ett skärmlås.<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM-kortsskydd"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lås"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM-kortsskydd"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Du kan skydda SIM-kortet genom att kräva en pinkod för att låsa upp det när det tas bort från enheten"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM-kortet kan inte tas bort från den här enheten"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"När du skyddar SIM-kortet med en pinkod låses det när du startar om enheten, återställer standardinställningarna eller tar ut SIM-kortet. Som standard låser enheten automatiskt upp SIM-kortet när du låser upp enheten.\n\nDu kan även välja att låsa upp SIM-kortet manuellt genom att ange en pinkod. Manuellt skydd är även tillgängligt för eSIM-kort.\n\nNödsamtal är tillgängliga även om SIM-kortet är låst."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lås SIM-kort"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Det gick inte att hämta pinkoden"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"Pinkod för SIM-kortet från <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"Pinkod: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nDela inte pinkoden med någon."</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Pinkod krävs inte för att använda SIM-kortet"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Lås upp enheten för att låsa upp SIM-kortet"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Ange pinkod för att låsa upp SIM-kortet"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Skärmlås krävs för automatiskt SIM-skydd. Endast manuellt skydd är tillgängligt nu"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Ange pinkod för att aktivera SIM-skydd"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Ange din aktuella pinkod för SIM-kortet för att fortsätta"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Dela din feedback"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Hur nöjd är du med förstoring?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Svara på enkäten"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Dela din feedback"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Hur nöjd är du med färgkorrigeringen?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Svara på enkäten"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Styrs av administratören"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Nedladdade appar"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimentella"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtrering av MAP för HCI snoop-logg för Bluetooth"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Ställ in filtreringsläge. (Inaktivera och aktivera Bluetooth för att ändringarna ska gälla)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Ändra genom att ställa in läget för HCI snoop-logg för Bluetooth på Filtrering har aktiverats"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Skärmläsaren är främst avsedd för blinda eller personer med nedsatt syn"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tryck på objekt på skärmen om du vill höra dem upplästa"</string>
@@ -3283,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Nätverkstyp, kryptering, aviseringsinställningar"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Dessa inställningar hjälper dig att skydda dina samtal, meddelanden och din data från föråldrade eller okrypterade nätverk som kan göra att du utsätts för datastöld eller övervakning."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobilnätverkssäkerhet"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Aviseringar"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Aviseringar och säkerhet"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Nätverksaviseringar"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Få en avisering när enheten ansluts till ett okrypterat nätverk eller när ett nätverk loggar ditt unika enhets- eller SIM-id."</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Nätverksgenerering"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Nätverksgenerationer"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-nätverksskyddet undviker 2G-nätverk, som är mindre säkra. Detta kan begränsa anslutningen på vissa platser. 2G är alltid tillåtet för nödsamtal, men samtal kanske inte kopplas om du använder roaming utomlands."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-nätverksskydd"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM-kort %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Tidslinje för SIM-kortssäkerhet"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Visa en detaljerad lista över säkerhetshändelser för dina SIM-kort"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Säkerhetsinformation för <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Detta är en översikt över krypteringschiffer för den aktuella anslutningen via det här SIM-kortet. Om en anslutning med en viss nätverksgenerering aldrig har upprättats kan krypteringsalgoritmer saknas."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-kryptering"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-kryptering"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-kryptering"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G-kryptering"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Samtal och sms (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Data (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Samtalsinitiering (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Samtalsdata (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Initiering av nödsamtal (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Nödsamtalsdata (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Dataautentisering (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Dataöverföring (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Chiffer: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerifiering: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Inte tillämpligt"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Tidslinje för SIM-kortssäkerhet"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Nedan visas alla säkerhetshändelser som mobilmodemet har identifierat. Du kan filtrera händelser efter SIM-kort om du har flera aktiva SIM-kort installerade."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Alla SIM-kort"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Okänd inspelning"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI-nummer har registrerats"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI-nummer har registrerats"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI har registrerats"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Ansluten till krypterat nätverk"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Ansluten till okrypterat nätverk"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Nedgraderingsattack"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Nedgradering till 2G-attack"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Nedgradering till 3G-attack"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Nedgradering till 4G-attack"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Blockeringsattack"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"Överbelastningsattack"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"En falsk basstation"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Störningsattack"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Attack med platsspårning"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Oautentiserat sms"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Oautentiserat nödmeddelande"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"hittas inte längre."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"har upptäckts."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"har identifierats och blockerats."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"har identifierats och åtgärdats."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Inga resultat hittades"</string>
+    <string name="today" msgid="4745902324209127449">"I dag"</string>
+    <string name="yesterday" msgid="1333394122332676491">"I går"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Kryptering"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Nätverksgenerationer"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Du kan konfigurera varje installerat SIM-kort så att det bara ansluter till nätverk som har stöd för 3G, 4G och 5G. SIM-kortet ansluter inte till äldre, osäkra 2G-nätverk. Den här inställning kan begränsa anslutningen om det enda tillgängliga nätverket är 2G. 2G kan användas i nödsituationer."</string>
@@ -3593,12 +3641,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Byt till administratörsanvändare vid dockning"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Användaren har tagits bort"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Vill du ta bort dig själv?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"Radera användaren?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Vill du ta bort profilen?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Ta bort jobbprofilen?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Alla appar och all data raderas permanent"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Alla appar och all data i profilen raderas om du fortsätter."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Om du fortsätter raderas alla appar och all data i profilen, inklusive eSIM-kort för jobbet."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Alla appar och all data raderas."</string>
@@ -3755,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wifi, surfzon"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Anslutna enheter"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth och parkoppling"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Casta, skriva ut, dela, tjänster på flera enheter"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, körläge, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, körläge"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3763,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, körläge"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Enhet och tillbehör"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Styrplatta, tangentbord, skärm, ljud, utskrift"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ljusstyrka, färg, mörkt tema, låsskärm, text"</string>
@@ -4699,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Tillåt att denna agent kan komma åt information eller vidta åtgärder i appar"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Agentåtkomst"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agenter som kan komma åt information eller vidta åtgärder i den här appen"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Radera"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Tillåt dataloggning"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Logga och granska data som lämnar Private Compute Core. \n\n "<annotation id="url">"Läs mer om Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Begränsat"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Loggar en delmängd data i upp till tre dagar eller 100 MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detaljerat"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Loggar uttömmande rådata i upp till 12 timmar eller 100 MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Ladda ned loggar"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Ladda ned loggar"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Ladda ned loggar"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Sammanfattningsloggar"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Se sammanfattning"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Loggar för proaktiv hjälp"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Ladda ned"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Loggar laddas ned …"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Loggarna har laddats ned"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Det gick inte att ladda ned loggarna"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Det gick inte att kopiera loggarna"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Det gick inte att läsa in loggar"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Det gick inte att läsa in loggarnas metadata"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Det gick inte att uppdatera loggarnas status"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Det gick inte att rensa loggarna"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Det finns inga tillgängliga loggar"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Vill du byta till detaljerad loggning?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Detaljerad loggning samlar in omfattande rådata som kan innehålla känsliga uppgifter"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Byt"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Vill du inaktivera dataloggning?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Om du inaktiverar loggning raderas dina aktuella loggar."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Inaktivera"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Sökfrågesammanfattning"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Okänt"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Aktör"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Indatatyp"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Funktion"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Tidsstämpel"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Utlösare"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Utgående paket"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Utgående sökfråga"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Svar"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway-nätverk"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proaktiv hjälp"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Inte angivet"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Loggar har en maximal total filstorlek på 100 MB. När den gränsen nås ersätts äldre loggar av nyare\n\nSenaste posten: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nFilstorlek: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Inga loggposter har registrerats"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Väck genom att trycka"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Väck enheten genom att trycka två gånger var som helst på skärmen"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Öppna länkar"</string>
@@ -4933,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistent, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Tillåt hantering av assistentljud"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Tillåt att den här appen hanterar assistentljud på den här enheten."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Hantera kontakter"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"kontakter, personer, adressbok"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Tillåt åtkomst för att hantera alla kontakter"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Tillåt att den här appen får läsa, redigera och radera alla kontakter på enheten, inklusive anslutna lagringsutrymmen. Den här appen kan även få åtkomst till information om personer du är kopplad till som har tillhandahållits från andra appar. Om du beviljar detta kan appen få åtkomst till kontakter när som helst."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Tillåt hanteringsåtkomst för alla filer"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Tillåt att den här appen får läsa, redigera och radera alla filer på enheten och eventuella anslutna lagringsutrymmen. Om du beviljar behörigheten kan appen komma åt filer utan att du informeras."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Har åtkomst till alla filer"</string>
@@ -5006,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Tillåt att systeminställningar ändras"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Med den här behörigheten kan appen ändra systeminställningarna."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Tillåt från den här källan"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Tillåt att den här appen installerar andra appar"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Tillåt alltid"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Fråga varje gång"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Det går inte att ändra dessa inställningar under ett pågående samtal."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Om du tillåter att den här källan installerar appar kan det utgöra en risk för din enhet och data."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Två handledsvridningar öppnar kameran"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Öppna kameran med två handledsvridningar"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Visningsstorlek"</string>
@@ -5051,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"För att skydda enheten rekommenderar Avancerat skydd att du inte ansluter automatiskt till sådana oskyddade nätverk."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Tillbaka"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Aktivera ändå"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Läs mer om Avancerat skydd"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Inaktivera"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Aktivera"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Visa"</string>
@@ -5219,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Det kan hända att premium-sms kostar pengar och läggs till på dina fakturor från operatören. Om du ger en app åtkomst kan du skicka premium-sms med den appen."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium-sms"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Av"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Parkoppla för att ansluta"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} och {count,plural, =1{1 annan enhet}other{# andra enheter}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Ansluten till <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> har anslutits"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> har kopplats från"</string>
@@ -6117,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Vill du glömma <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Glöm bort"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Anslutningen hanteras av"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Virtuella enheter"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultra Wideband (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Hjälper till att identifiera den relativa positionen för enheter i närheten som har UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Inaktivera flygplansläge för att använda UWB"</string>
@@ -6169,8 +6177,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Annan"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Klocka"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Välj enhetstyp"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Om du väljer en enhetstyp hjälper du till att dirigera ljud när flera enheter är anslutna"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Gräns för nedladdningshastighet i nätverket"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurera den inkommande bandbredden i nätverket som ska gälla för alla nätverk med internetanslutning."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurera gräns för nedladdningshastighet i nätverket"</string>
@@ -6464,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blockerade (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Med gränser (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Alla appar"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# tim}other{# tim}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6474,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Ingen tidsgräns"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Ställ in tidsgräns (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# timme, svep uppåt eller nedåt för att justera timvärdet}other{# timmar, svep uppåt eller nedåt för att justera timvärdet}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minut, svep uppåt eller nedåt för att justera minutvärdet}other{# minuter, svep uppåt eller nedåt för att justera minutvärdet}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Information om appen"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Ändringarna i de här appinställningarna gäller endast på den här enheten"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Systemappar är alltid tillgängliga och kan inte ha tidsgränser eller blockeras"</string>
@@ -6646,8 +6659,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Av säkerhetsskäl är du den enda som kan komma åt en låst app med fingeravtryckslås, ansiktslås eller ditt mönster"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Av säkerhetsskäl är du den enda som kan komma åt en låst app med fingeravtryckslås, ansiktslås eller ditt lösenord"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Av säkerhetsskäl är du den enda som kan komma åt en låst app med biometri eller skärmlås"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Om applås&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Aviseringsinnehåll döljs&lt;/li&gt;\n&lt;li&gt;Widgetar och genvägar tas bort&lt;/li&gt;\n&lt;li&gt;AI-agenter och tjänster som du har gett åtkomst till låsta appar kan fortfarande komma åt appens data&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Läs mer om applås"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Om du delar en enhet kan du även dölja känsliga appar med ett separat lås"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Så här döljer du känsliga appar"</string>
@@ -6708,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth är inaktiverat"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Det gick inte att välja bilden"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> hanterar inte längre <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Tillhörande enheter"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Hantera enheter som är kopplade till din enhet."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Skärmautomatisering för flera enheter"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Tillåt innehållsmedveten AI-automatisering"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiv hjälp"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synkronisera kontextdata för anpassade tjänster"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Dina enheter"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Skärmautomatisering för flera enheter"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Tillåt åtkomst om telefonen låstes upp"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuter"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuter"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuter"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuter"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"För %1$d minut sedan"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Av säkerhetsskäl accepterar den här enheten endast begäranden om skärmautomatisering för flera enheter. Detta säkerställer att enheten förblir skyddad när den inte används aktivt."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Gäller fordon, tv:ar och andra enheter utan biometrisk autentisering"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Med skärmautomatisering för flera enheter kan du slutföra uppgifter på enheten även när den är låst.\nFör enheter utan biometrisk autentisering, som vissa tv:ar och fordon, kan du kräva att enheten ska vara upplåst. Av säkerhetsskäl kan du när som helst "<annotation id="link">"ändra tidsgränsen"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Sändnings-id: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Ljudstream"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tryck för att lyssna på Auracast med LE Audio-hörsnäckor"</string>
@@ -6758,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Ljudstreamen har avslutats"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktiv hjälp"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proaktiv hjälp använder det som finns på skärmen, dina aviseringar och information från appar du väljer för att visa förslag vid rätt tillfälle."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Läs mer om funktioner som använder proaktiv hjälp"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Använd proaktiv hjälp"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Enheten måste ha stöd för proaktiv hjälp"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktiv hjälp är inte tillgänglig på den här enheten"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Anslutna appar"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Välj vilka appar proaktiv hjälp kan använda för förslag"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Appar som proaktiv hjälp kan använda"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Butiksinformation"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Den här appbutiken är registrerad hos Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Butiksinformation"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Villkor, policyer och support för butiken"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Den här appbutiken är registrerad hos Android och kan installera och hantera appar på enheten. Alla apprecensioner, nedladdningar och uppdateringar hanteras av utvecklaren."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Läs mer"</string>
 </resources>

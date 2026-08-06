@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Activa automàticament demà"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Si desactives el Bluetooth, es tornarà a activar l\'endemà"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Dispositiu disponible a prop"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Vincula la dreta"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Vincula l\'esquerra"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Vincula l\'altra orella"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Sol·licitud d\'accés al missatge"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Visible com a \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\" per a altres dispositius"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Activa el Bluetooth per connectar-te a altres dispositius."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Activa el Bluetooth per veure tots els dispositius desats"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Els teus dispositius"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Vincula un dispositiu nou"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Desactiva la baixada de maquinari Bluetooth A2DP"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Reinicia"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Cancel·la"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Mode Bluetooth LE Audio"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Botó d\'LE Audio a Detalls del dispositiu"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Omet la llista d\'accés permès de Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Utilitza LE Audio de manera predeterminada encara que no s\'hagi verificat si el perifèric d\'LE Audio compleix els criteris de la llista d\'accés permès"</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Privadesa"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Perfil de treball"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Espai privat"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Crea un espai separat per amagar aplicacions fins i tot quan comparteixis un dispositiu"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Mantén les aplicacions privades en un espai separat que puguis amagar o bloquejar"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"L\'administrador ha de permetre la creació d\'espais privats i no s\'ha d\'haver arribat al límit de creació de perfils"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"L\'administrador ha desactivat la creació d\'espais privats"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Patró"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Contrasenya"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Vols suprimir tots els tipus de desbloqueig del dispositiu?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Vols suprimir el bloqueig de pantalla?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Si suprimeixes el bloqueig de pantalla, les teves dades no estaran protegides si perds el dispositiu o te\'l roben.\n\nÉs possible que les funcions i les aplicacions que requereixen autenticació, com ara la protecció antirobatori, la cartera o els pagaments sense contacte, no funcionin correctament."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Si suprimeixes el bloqueig de pantalla, Desbloqueig facial es desactivarà. Les teves dades no estaran protegides si perds el dispositiu o te\'l roben.\n\nÉs possible que les funcions i les aplicacions que requereixen autenticació, com ara la protecció antirobatori, la cartera o els pagaments sense contacte, no funcionin correctament."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Si suprimeixes el bloqueig de pantalla, Desbloqueig amb empremta digital es desactivarà. Les teves dades no estaran protegides si perds el dispositiu o te\'l roben.\n\nÉs possible que les funcions i les aplicacions que requereixen autenticació, com ara la protecció antirobatori, la cartera o els pagaments sense contacte, no funcionin correctament."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Si suprimeixes el bloqueig de pantalla, Desbloqueig facial i Desbloqueig amb empremta digital es desactivaran. Les teves dades no estaran protegides si perds el dispositiu o te\'l roben.\n\nÉs possible que les funcions i les aplicacions que requereixen autenticació, com ara la protecció antirobatori, la cartera o els pagaments sense contacte, no funcionin correctament."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Vols suprimir la protecció del perfil?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Les funcions de protecció del dispositiu no funcionaran sense el teu bloqueig de pantalla."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Les funcions de protecció del dispositiu no funcionen sense un bloqueig de pantalla.<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"Protecció de la SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Bloqueig de SIM"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Protecció de la SIM"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Pots protegir la SIM requerint un PIN per desbloquejar-la quan es tregui d\'aquest dispositiu"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"L\'eSIM no es pot suprimir d\'aquest dispositiu"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Quan protegeixis la targeta SIM amb un PIN, es bloquejarà quan reiniciïs el dispositiu, en restableixis les dades de fàbrica o en treguis la targeta. De manera predeterminada, el dispositiu desbloquejarà automàticament la SIM quan el desbloquegis.\n\nTambé pots triar desbloquejar manualment la targeta SIM introduint un PIN. La protecció manual també està disponible per a les eSIM.\n\nLes trucades d\'emergència estan disponibles encara que la SIM estigui bloquejada."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloqueja la SIM"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"No s\'ha pogut obtenir el PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN de la SIM de <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nNo comparteixis aquest PIN amb ningú."</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"No cal el PIN per utilitzar la SIM"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Desbloqueja el dispositiu per desbloquejar la SIM"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Introdueix el PIN per desbloquejar la SIM"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Cal una pantalla de bloqueig per a la protecció automàtica de la SIM; ara només està disponible el mode manual."</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Introdueix el PIN per activar la protecció de la SIM"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Introdueix el PIN actual de la SIM per continuar"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Comparteix els teus suggeriments"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Quin és el teu grau de satisfacció amb l\'ampliació?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Fes l\'enquesta"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Comparteix els teus suggeriments"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Quin és el teu grau de satisfacció amb la correcció de color?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Fes l\'enquesta"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Controlat per l\'administrador"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Aplicacions baixades"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimental"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"MAP de filtratge del registre de Bluetooth HCI"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Defineix el filtratge. Desactiva i activa el Bluetooth perquè els canvis tinguin efecte."</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Estableix el mode del registre de Bluetooth HCI en Activat amb filtres per canviar aquesta opció"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Lector de pantalla destinat principalment a persones amb ceguesa i poca visió"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Toca els elements de la pantalla per sentir-los en veu alta"</string>
@@ -3285,12 +3285,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Tipus de xarxa, encriptació, controls de notificacions"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Aquesta configuració ajuda a protegir les trucades, els missatges i les dades de xarxes obsoletes o no encriptades que podrien exposar-te al robatori de dades o a la vigilància."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Seguretat de xarxes mòbils"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Notificacions"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Notificacions i seguretat"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notificacions de la xarxa"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Rep notificacions quan el dispositiu es connecti a una xarxa no encriptada o quan una xarxa registri l\'identificador únic del dispositiu o de la SIM"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Generació de xarxes"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Generacions de xarxes"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protecció de xarxes 2G evita les xarxes 2G, que són menys segures. Això pot limitar la connectivitat en alguns llocs. El 2G sempre es permet per a les trucades d\'emergència, però és possible que no es connectin si utilitzes la itinerància internacional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protecció de xarxes 2G"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Cronologia de seguretat de la SIM"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Consulta una llista detallada dels esdeveniments de seguretat de les teves SIM"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Informació de seguretat de <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Aquí tens un resum dels xifratges d\'encriptació de la connexió actual a través d\'aquesta SIM. Si mai no s\'ha establert una connexió amb una generació de xarxa determinada, és possible que faltin xifratges."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Encriptació 2G"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Encriptació 3G"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Encriptació 4G"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"Encriptació 5G"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Trucades i SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Dades (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Inici de les trucades (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Dades de les trucades (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Inici de les trucades d\'emergència (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Dades de les trucades d\'emergència (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Autenticació de dades (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transferència de dades (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Xifratge: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerificació: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Cronologia de seguretat de la SIM"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"A continuació es mostren tots els esdeveniments de seguretat que ha detectat el mòdem mòbil. Pots filtrar els esdeveniments per targeta SIM si tens diverses targetes SIM instal·lades i actives."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Totes les targetes SIM"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Desconegut registrat"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI registrat"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI registrat"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI registrat"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Connectat a una xarxa encriptada"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"T\'has connectat a una xarxa sense encriptació"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Atac de degradació"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Atac de degradació a 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Atac de degradació a 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Atac de degradació a 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Atac de retenció"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"Atac DoS"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Una estació base falsa"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Atac d\'interferència"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Atac de seguiment d\'ubicació"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"SMS no autenticat"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Missatge d\'emergència no autenticat"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"ja no es detecta."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"s\'ha detectat."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"s\'ha detectat i bloquejat."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"s\'ha detectat i mitigat."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"No s\'ha trobat cap resultat"</string>
+    <string name="today" msgid="4745902324209127449">"Avui"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Ahir"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Encriptació"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Generacions de xarxes"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Pots configurar cada targeta SIM instal·lada perquè es connecti només a xarxes que admetin 3G, 4G i 5G. La SIM no es connectarà a xarxes 2G antigues i no segures. Aquesta opció de configuració pot limitar la teva connectivitat en cas que l\'única xarxa disponible sigui 2G. En cas d\'emergència, es pot utilitzar 2G."</string>
@@ -3595,12 +3643,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Canvia a l\'administrador en acoblar-se a la base"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"S\'ha suprimit l\'usuari"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Et vols suprimir a tu mateix?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"Vols suprimir l\'usuari?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Vols suprimir el perfil?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Vols suprimir el perfil de treball?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Totes les aplicacions i les dades se suprimiran permanentment"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Si continues, se suprimiran totes les aplicacions i les dades d\'aquest perfil."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Si continues, se suprimiran totes les aplicacions i les dades d\'aquest perfil, incloses les eSIM de treball."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Se suprimiran totes les dades i aplicacions."</string>
@@ -3757,6 +3803,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, punt d\'accés Wi‑Fi"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Dispositius connectats"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, vinculació"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Enviar, imprimir, compartir, serveis multidispositiu"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, mode de conducció, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, mode de conducció"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3765,6 +3812,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto i mode de conducció"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto i NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth i Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Dispositius i accessoris"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Ratolí tàctil, teclat, pantalla, so, impressió"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brillantor, color, tema fosc, pantalla de bloqueig, text"</string>
@@ -4500,7 +4551,7 @@
     <string name="zen_mode_summary_always" msgid="722093064250082317">"Canvia al mode Interromp sempre"</string>
     <string name="zen_mode_rename_title" msgid="8146882272966214558">"Edita el mode"</string>
     <string name="zen_mode_new_custom_title" msgid="7513785385574267851">"Crea un mode"</string>
-    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"Mode personalitzat"</string>
+    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"Personalitzat"</string>
     <string name="zen_mode_edit_name_hint" msgid="4584652062167540536">"Nom del mode"</string>
     <string name="zen_mode_edit_name_empty_error" msgid="5788063278827188275">"El nom del mode no pot ser buit"</string>
     <string name="zen_mode_edit_choose_icon_title" msgid="6452801577128788362">"Tria una icona"</string>
@@ -4701,98 +4752,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Permet que aquest agent accedeixi a informació o actuï en aplicacions"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Accés d\'agent"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agents que poden accedir a informació i actuar per tu en aquesta aplicació"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Suprimeix"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Permet el registre de dades"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Registra i revisa les dades sortints de Private Compute Core. \n\n "<annotation id="url">"Més detalls sobre Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Limitat"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Registra un subconjunt de dades fins a un màxim de 3 dies o 100 MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detallat"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Registra dades sense tractar exhaustives fins a un màxim de 12 hores o 100 MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Baixa els registres"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Baixa els registres"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Baixa els registres"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Registres de resum"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Mostra el resum"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Registres d\'Assist. proactiva"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Baixa"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"S\'estan baixant els registres…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"S\'han baixat els registres"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"No s\'han pogut baixar els registres"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"No s\'han pogut copiar els registres"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Error en carregar els registres"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Error en carregar les metadades dels registres"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"No s\'ha pogut actualitzar l\'estat del registre"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"No s\'han pogut esborrar els registres"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"No hi ha cap registre disponible"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Vols canviar al registre detallat?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"El registre detallat captura dades sense tractar exhaustives que poden incloure informació sensible"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Canvia"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Vols desactivar el registre de dades?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Si desactives el registre, els registres actuals se suprimiran."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Desactiva"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Resum de la consulta"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Desconegut"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Actor"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Tipus d\'entrada"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Funció"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Marca de temps"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Activador"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Paquet de sortida"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Consulta de sortida"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Resposta"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway Network"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Assistència proactiva"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Sense definir"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Quan els registres superen els 100 MB, els més nous substitueixen els més antics.\n\nDarrera entrada: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nMida del fitxer: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"No s\'ha registrat cap entrada al registre"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Toca per activar"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Toca dos cops un punt de la pantalla per activar el dispositiu"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Obertura d\'enllaços"</string>
@@ -4935,14 +4940,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistent, mle"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Permet gestionar l\'àudio de l\'assistent"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Permet que aquesta aplicació gestioni l\'àudio de l\'Assistent en aquest dispositiu."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Gestiona els contactes"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"contactes, persones, llibreta d\'adreces"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Permet l\'accés per gestionar tots els contactes"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Permet que aquesta aplicació llegeixi, modifiqui i suprimeixi tots els contactes d\'aquest dispositiu, inclosos els volums d\'emmagatzematge connectats. És possible que aquesta aplicació també accedeixi a la informació sobre les persones amb qui estàs connectat que s\'hagi proporcionat des d\'altres aplicacions. Si es concedeix, aquesta aplicació podrà accedir als contactes en qualsevol moment."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Permet l\'accés per gestionar tots els fitxers"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permet que aquesta aplicació llegeixi, modifiqui i suprimeixi tots els fitxers d\'aquest dispositiu o de qualsevol volum d\'emmagatzematge connectat. L\'aplicació podrà accedir als fitxers sense el teu coneixement explícit."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pot accedir a tots els fitxers"</string>
@@ -5008,6 +5009,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Permet modificar la configuració del sistema"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Aquest permís permet que una aplicació modifiqui la configuració del sistema."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Permet des d\'aquesta font"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Permet que aquesta aplicació instal·li altres aplicacions"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Permet sempre"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Pregunta sempre"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Aquesta configuració no es pot canviar durant una trucada activa."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Si permets que aquesta font instal·li aplicacions, pot posar en perill el dispositiu i les teves dades."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Doble gir per obrir Càmera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Gira el canell dues vegades per obrir l\'aplicació Càmera"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Mida de visualització"</string>
@@ -5053,8 +5059,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Per mantenir la seguretat del dispositiu, la Protecció avançada recomana no connectar-se automàticament a aquestes xarxes no segures."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Enrere"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Activa igualment"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Més informació sobre la Protecció avançada"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Desactiva"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Activa"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Mostra"</string>
@@ -5221,6 +5226,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Els SMS prèmium et poden costar diners, i aquest import s\'afegirà a la facturació de l\'operador de telefonia mòbil. Si actives el permís en una aplicació, podràs enviar SMS prèmium utilitzant-la."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS prèmium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Desactivat"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Vincula per connectar"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} i {count,plural, =1{1 dispositiu més}other{# dispositius més}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"T\'has connectat a <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> està connectat"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> està desconnectat"</string>
@@ -6119,6 +6126,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Vols que s\'oblidi <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Oblida"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Connexió gestionada per"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Dispositius virtuals"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Banda ultraampla (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Ajuda a identificar la posició relativa dels dispositius propers que tenen banda ultraampla"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Desactiva el mode d\'avió per utilitzar la banda ultraampla"</string>
@@ -6171,8 +6179,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Altres"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Rellotge"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Selecciona el tipus de dispositiu"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Seleccionar un tipus de dispositiu ajuda a dirigir l\'àudio quan hi ha diversos dispositius connectats"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Límit de velocitat de baixada de la xarxa"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configura el límit de velocitat d\'entrada de l\'amplada de banda de la xarxa que s\'aplica a totes les xarxes que proporcionen connexió a Internet"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configura el límit de velocitat de baixada de la xarxa"</string>
@@ -6466,6 +6473,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloquejades (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Amb límits (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Totes les aplicacions"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6476,6 +6487,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Sense límit de temps"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Defineix un límit de temps (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# hora; llisca cap amunt o cap avall per ajustar el valor de les hores}other{# hores; llisca cap amunt o cap avall per ajustar el valor de les hores}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minut; llisca cap amunt o cap avall per ajustar el valor dels minuts}other{# minuts; llisca cap amunt o cap avall per ajustar el valor dels minuts}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detalls de l\'aplicació"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Els canvis fets en aquestes opcions de configuració de l\'aplicació només s\'apliquen a aquest dispositiu"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Les aplicacions del sistema estan sempre disponibles i no se\'ls poden aplicar límits de temps ni es poden bloquejar"</string>
@@ -6648,8 +6661,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Per a la teva seguretat, només tu pots accedir a una aplicació bloquejada amb Desbloqueig amb empremta digital, Desbloqueig facial o el teu patró"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Per a la teva seguretat, només tu pots accedir a una aplicació bloquejada amb Desbloqueig amb empremta digital, Desbloqueig facial o la teva contrasenya"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Per a la teva seguretat, només tu pots accedir a una aplicació bloquejada amb la teva biometria o el teu bloqueig de pantalla"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Sobre el bloqueig d\'aplicacions&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;El contingut de les notificacions s\'amagarà.&lt;/li&gt;\n&lt;li&gt;Els widgets i les dreceres se suprimiran.&lt;/li&gt;\n&lt;li&gt;Els agents i serveis d\'IA als quals hagis permès accedir a les aplicacions bloquejades podran continuar accedint a les seves dades.&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Més informació sobre el bloqueig d\'aplicacions"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Si comparteixes un dispositiu, també pots amagar les aplicacions sensibles de la vista amb un bloqueig independent"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Com es poden amagar les aplicacions sensibles"</string>
@@ -6710,37 +6722,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desactivat"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"No s\'ha pogut seleccionar la imatge"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"L\'aplicació <xliff:g id="APP_NAME">%1$s</xliff:g> deixarà de gestionar <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Dispositius complementaris"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Gestiona els dispositius associats al teu."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automatització de la pantalla multidispositiu"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Permet l\'automatització amb IA adaptada"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Assistència proactiva"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincronitza les dades contextuals per obtenir serveis personalitzats"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Els teus dispositius"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Automatització de la pantalla multidispositiu"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Permet l\'accés si el telèfon s\'ha desbloquejat"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuts"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuts"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuts"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuts"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"Fa %1$d minut"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Per a la teva seguretat, aquest dispositiu només accepta sol·licituds d\'automatització de pantalla multidispositiu. D\'aquesta manera, el dispositiu es manté protegit quan no l\'estàs utilitzant."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"S\'aplica a vehicles, televisors i altres dispositius sense autenticació biomètrica"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"L\'automatització de pantalla multidispositiu t\'ajuda a completar tasques al dispositiu fins i tot quan està bloquejat.\nEn el cas dels dispositius sense autenticació biomètrica, com ara alguns televisors i vehicles, pots requerir que el dispositiu estigui desbloquejat. Per a la teva seguretat, pots "<annotation id="link">"canviar el límit de temps"</annotation>" en qualsevol moment."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Identificador de l\'emissió: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Flux d\'àudio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Toca per escoltar Auracast amb auriculars LE Audio"</string>
@@ -6760,7 +6759,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"El flux d\'àudio ha finalitzat"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Assistència proactiva"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Assistència proactiva utilitza el que es mostra en pantalla, les notificacions i la informació de les aplicacions que triïs per mostrar-te suggeriments en el moment oportú."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Més informació sobre les funcions que utilitzen Assistència proactiva"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Utilitza Assistència proactiva"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"El dispositiu ha de ser compatible amb Assistència proactiva"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Assistència proactiva no està disponible en aquest dispositiu"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Aplicacions connectades"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Tria quines aplicacions pot utilitzar Assistència proactiva per fer suggeriments"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Aplicacions que pot utilitzar Assistència proactiva"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Detalls de la botiga"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Aquesta botiga d\'aplicacions està registrada a Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Informació de la botiga"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Condicions, polítiques i servei d\'assistència de la botiga"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Aquesta botiga d\'aplicacions està registrada a Android i pot instal·lar i gestionar aplicacions al dispositiu. El desenvolupador gestiona totes les ressenyes, baixades i actualitzacions de l\'aplicació"</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Més informació"</string>
 </resources>

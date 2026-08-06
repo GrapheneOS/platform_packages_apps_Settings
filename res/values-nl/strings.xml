@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Morgen automatisch aanzetten"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Als je bluetooth uitzet, gaat het de volgende dag weer aan"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Beschikbaar apparaat in de buurt"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Rechteroor koppelen"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Linkeroor koppelen"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Je andere oor koppelen"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Toegangsverzoek voor berichten"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Zichtbaar als <xliff:g id="DEVICE_NAME">^1</xliff:g> voor andere apparaten"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Zet bluetooth aan om verbinding met andere apparaten te maken."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Zet bluetooth aan om alle opgeslagen apparaten te vinden"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Je apparaten"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Nieuw apparaat koppelen"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Download van hardware voor Bluetooth A2DP uitzetten"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Opnieuw opstarten"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Annuleren"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio-modus"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Schakelaar voor LE Audio tonen in Apparaatgegevens"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Toelatingslijst voor Bluetooth LE Audio negeren"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Gebruik standaard LE Audio, ook als niet is geverifieerd of LE Audio-randapparatuur voldoet aan de criteria van de toelatingslijst"</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Privacy"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Werkprofiel"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Privégedeelte"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Maak een apart gedeelte om apps te verbergen, zelfs als je een apparaat deelt"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Houd privé-apps in een apart gedeelte dat je kunt verbergen of vergrendelen"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"De beheerder moet toestaan dat privégedeeltes worden gemaakt en de limiet voor het maken van profielen mag niet zijn bereikt"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Maken van privégedeelte is uitgezet door de beheerder"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Patroon"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"Pincode"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Wachtwoord"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Alle typen ontgrendeling verwijderen?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Schermvergrendeling verwijderen?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Als je je schermvergrendeling verwijdert, zijn je gegevens niet beschermd als je je apparaat kwijtraakt of het wordt gestolen.\n\nFuncties en apps waarvoor verificatie vereist is, zoals diefstalbeveiliging, je wallet of contactloos betalen, werken misschien niet goed."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Als je je schermvergrendeling verwijdert, wordt Ontgrendelen via gezichtsherkenning uitgezet. Je gegevens zijn dan niet beschermd als je je apparaat kwijtraakt of het wordt gestolen.\n\nFuncties en apps waarvoor verificatie vereist is, zoals diefstalbeveiliging, je wallet of contactloos betalen, werken misschien niet goed."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Als je de schermvergrendeling verwijdert, wordt Ontgrendelen met vingerafdruk uitgezet. Je gegevens zijn dan niet beschermd als je je apparaat kwijtraakt of het wordt gestolen.\n\nFuncties en apps waarvoor verificatie vereist is, zoals diefstalbeveiliging, je portemonnee of contactloos betalen, werken misschien niet goed."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Als je je schermvergrendeling verwijdert, worden Ontgrendelen via gezichtsherkenning en Ontgrendelen met vingerafdruk uitgezet. Je gegevens zijn dan niet beschermd als je je apparaat kwijtraakt of het wordt gestolen.\n\nFuncties en apps waarvoor verificatie vereist is, zoals diefstalbeveiliging, je wallet of contactloos betalen, werken misschien niet goed."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Profielbeveiliging verwijderen?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"De apparaatbeveiliging werkt niet zonder je schermvergendeling."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Functies voor apparaatbeveiliging werken niet zonder je schermvergrendeling.<xliff:g id="EMPTY_LINE">
@@ -2505,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Je feedback delen"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Hoe tevreden ben je over de vergroting?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Enquête invullen"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Je feedback delen"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Hoe tevreden ben je over de kleurcorrectie?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Enquête invullen"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Ingesteld door beheerder"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Gedownloade apps"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimenteel"</string>
@@ -2526,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"MAP-filter voor snoop-logbestand voor bluetooth-HCI"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Filtermodus instellen. (Zet bluetooth aan en uit om de wijzigingen door te voeren)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Zet de modus van het snoop-logbestand voor bluetooth-HCI op Gefilterd staat aan om deze optie te wijzigen"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Schermlezer voornamelijk voor blinden en slechtzienden"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tik op items op je scherm om ze hardop te laten voorlezen"</string>
@@ -3279,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Netwerktype, versleuteling, beheeropties voor meldingen"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Met deze instellingen kun je je gesprekken, berichten en gegevens beschermen tegen verouderde of niet-versleutelde netwerken die je misschien blootstellen aan gegevensdiefstal of toezicht."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Beveiliging mobiel netwerk"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Meldingen"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Meldingen en beveiliging"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Netwerkmeldingen"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Krijg een melding als je apparaat verbinding maakt met een niet-versleuteld netwerk, of als een netwerk je unieke apparaat- of simkaart-ID registreert"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Netwerk genereren"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Netwerkgeneraties"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-netwerkbeveiliging vermijdt 2G-netwerken, omdat deze minder goed beveiligd zijn. Dit kan de connectiviteit op sommige plekken beperken. 2G is altijd toegestaan voor noodoproepen, maar gesprekken maken misschien geen verbinding als je internationaal roamt."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-netwerkbeveiliging"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"Sim %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Tijdlijn van simbeveiliging"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Bekijk een gedetailleerde lijst met beveiligingsgebeurtenissen voor je sims"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Beveiligingsinformatie voor <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Dit is een overzicht van versleutelingscoderingen voor de huidige verbinding via deze sim. Als er nooit verbinding met een bepaalde netwerkgeneratie is gemaakt, ontbreken er misschien coderingen."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-versleuteling"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-versleuteling"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-versleuteling"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G-versleuteling"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Gesprekken en sms (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Gegevens (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Gesprek starten (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Gespreksgegevens (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Noodoproep starten (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Gegevens van noodoproep (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Gegevensverificatie (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Gegevensoverdracht (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Codering: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerificatie: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N.v.t."</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Tijdlijn van simbeveiliging"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Hieronder staan alle beveiligingsgebeurtenissen die je mobiele modem heeft waargenomen. Je kunt gebeurtenissen filteren op simkaart als je meerdere simkaarten hebt geïnstalleerd en geactiveerd."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Alle simkaarten"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Onbekende ID geregistreerd"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI geregistreerd"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI geregistreerd"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI geregistreerd"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Verbonden met versleuteld netwerk"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Verbonden met een niet-versleuteld netwerk"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Downgrade-aanval"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Downgrade-aanval (naar 2G)"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Downgrade-aanval (naar 3G)"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Downgrade-aanval (naar 4G)"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Gijzelingsaanval"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS-aanval"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Een nepbasisstation"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Jamming-aanval"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Aanval via locatietracking"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Ongeverifieerde sms"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Ongeverifieerd noodbericht"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"wordt niet meer gevonden."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"is gedetecteerd."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"is gedetecteerd en geblokkeerd."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"is gedetecteerd en beperkt."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Geen resultaten gevonden"</string>
+    <string name="today" msgid="4745902324209127449">"Vandaag"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Gisteren"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Versleuteling"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Netwerkgeneraties"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Je kunt elke geplaatste simkaart zo instellen dat deze alleen verbinding maakt met netwerken die 3G, 4G en 5G ondersteunen. De sim maakt geen verbinding met oudere, onveilige 2G-netwerken. Deze instelling kan je connectiviteit beperken als het enige beschikbare netwerk 2G is. In geval van nood kan 2G worden gebruikt."</string>
@@ -3749,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wifi, hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Verbonden apparaten"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, koppelen"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Casten, afdrukken, delen, cross-device-services"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, rijstand, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, rijstand"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3757,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, rijstand"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Apparaat en accessoires"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, toetsenbord, scherm, geluid, afdrukken"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Helderheid, kleur, donker thema, vergrendelscherm, tekst"</string>
@@ -3972,7 +4029,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Aangepast"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Nu aanzetten"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Uitzetten"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g>-modus toestaan"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> toestaan"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Modus niet gevonden"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Onderbrekingen beperken"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Onderbrekingen en afleidingen blokkeren"</string>
@@ -4693,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Sta toe dat deze agent toegang heeft tot informatie of acties kan uitvoeren in apps"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Toegang voor agent"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agents die toegang hebben tot informatie of acties kunnen uitvoeren in deze app"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Verwijderen"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Gegevensregistratie toestaan"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Log en check gegevens die Private Compute Core verlaten. \n\n "<annotation id="url">"Meer informatie over Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Beperkt"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Registreert een subset van gegevens voor maximaal 3 dagen of 100 MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Gedetailleerd"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Registreert uitgebreide onbewerkte gegevens voor maximaal 12 uur of 100 MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Logboeken downloaden"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Logboeken downloaden"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Logboeken downloaden"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Overzichtslogboeken"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Overzicht bekijken"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Logboeken van proactieve ondersteuning"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Downloaden"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Logboeken downloaden…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Logboeken gedownload"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Kan logboeken niet downloaden"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Kan logboeken niet kopiëren"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Kan logboeken niet laden"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Kan logboekmetadata niet laden"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Kan de status voor logboekregistratie niet updaten"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Kan logboeken niet wissen"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Geen logboeken beschikbaar"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Wisselen naar gedetailleerde logboekregistratie?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Gedetailleerde logboekregistratie legt uitgebreide onbewerkte gegevens vast die gevoelige informatie kunnen bevatten"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Wisselen"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Gegevensregistratie uitzetten?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Als je logboekregistratie uitzet, worden je huidige logboeken verwijderd."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Uitzetten"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Query-overzicht"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Onbekend"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Uitvoerder"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Type item"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Functie"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Tijdstempel"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Trigger"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Uitgaand pakket"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Uitgaande query"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Reactie"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway Network"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proactieve ondersteuning"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Niet ingesteld"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Logboeken hebben een maximale totale bestandsgrootte van 100 MB. Nieuwere logboeken vervangen oudere logboeken.\n\nLaatste item: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nBestandsgrootte: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Geen logboekitems geregistreerd"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tikken om te activeren"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Dubbeltikken op het scherm om het apparaat te activeren"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Links openen"</string>
@@ -4927,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistent, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Toestaan dat audio van de assistent wordt beheerd"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Sta deze app toe om audio van de assistent te beheren op dit apparaat."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Contacten beheren"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"contacten, personen, adresboek"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Toegang geven om alle contacten te beheren"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Sta toe dat deze app alle contacten op dit apparaat, inclusief gekoppelde opslagvolumes, kan lezen, aanpassen en verwijderen. Deze app kan ook toegang krijgen tot informatie over je contacten die door apps is verstrekt. Als je dit recht geeft, kan deze app op elk moment toegang tot contacten krijgen."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Toegang geven om alle bestanden te beheren"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sta toe dat deze app alle bestanden op dit apparaat of gekoppelde opslagvolumes kan lezen, aanpassen of verwijderen. Als je dit toestaat, kan de app zonder jouw medeweten toegang tot bestanden krijgen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mag toegang tot alle bestanden hebben"</string>
@@ -5000,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Aanpassen van systeeminstellingen toestaan"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Met dit recht kan een app de systeeminstellingen aanpassen."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Toestaan van deze bron"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Toestaan dat deze app andere apps installeert"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Altijd toestaan"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Altijd vragen"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Deze instellingen kunnen niet worden gewijzigd tijdens een actief gesprek."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Als je deze bron toestaat apps te installeren, kunnen je apparaat en gegevens risico lopen."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Twee keer draaien voor camera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Open de camera-app door je pols twee keer te draaien"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Weergavegrootte"</string>
@@ -5045,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Voor de beveiliging van je apparaat raadt Geavanceerde beveiliging je aan niet automatisch verbinding te maken met zulke niet-beveiligde netwerken."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Terug"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Toch aanzetten"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Meer informatie over Geavanceerde beveiliging"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Uitzetten"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Aanzetten"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Tonen"</string>
@@ -5213,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Premium sms\'jes kunnen je geld kosten en worden toegevoegd aan de facturen van je provider. Als je rechten aan een app verleent, kun je premium sms\'jes verzenden met die app."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium sms"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Uit"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Koppelen om verbinding te maken"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} en {count,plural, =1{1 ander apparaat}other{# andere apparaten}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Verbonden met <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> is verbonden"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Verbinding met <xliff:g id="DEVICE_NAME">%1$s</xliff:g> is verbroken"</string>
@@ -6111,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> vergeten?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Vergeten"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Verbinding beheerd door"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Virtuele apparaten"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultra-wideband (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Helpt de relatieve positie te bepalen van apparaten in de buurt die UWB hebben"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Zet de vliegtuigmodus uit om UWB te gebruiken"</string>
@@ -6457,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Geblokkeerd (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Met limieten (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Alle apps"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# u}other{# u}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6467,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Geen tijdslimiet"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Tijdslimiet instellen (UU:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# uur: swipe omhoog of omlaag om de uren aan te passen}other{# uur: swipe omhoog of omlaag om de uren aan te passen}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuut: swipe omhoog of omlaag om minuten aan te passen}other{# minuten: swipe omhoog of omlaag om de minuten aan te passen}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App-details"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Wijzigingen in deze app-instellingen zijn alleen van toepassing op dit apparaat"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Systeem-apps zijn altijd beschikbaar en kunnen geen tijdslimieten hebben of worden geblokkeerd"</string>
@@ -6700,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth uit"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Kan afbeelding niet selecteren"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"App <xliff:g id="APP_NAME">%1$s</xliff:g> beheert <xliff:g id="DEVICE_NAME">%2$s</xliff:g> niet meer"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Bijbehorende apparaten"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Beheer aan je apparaat gekoppelde apparaten."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device schermautomatisering"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Contextbewuste AI-automatisering toestaan"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactieve ondersteuning"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Context synchroniseren voor persoonlijke services"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Je apparaten"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Cross-device schermautomatisering"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Toegang geven als de telefoon is ontgrendeld"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuten"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuten"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuten"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuten"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d minuut geleden"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Voor je beveiliging accepteert dit apparaat alleen verzoeken voor cross-device schermautomatisering. Zo blijft je apparaat beschermd als je het niet actief gebruikt."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Dit geldt voor voertuigen, tv\'s en andere apparaten zonder biometrische authenticatie"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Met cross-device schermautomatisering kun je taken op je apparaat uitvoeren, zelfs als het is vergrendeld.\nVoor apparaten zonder biometrische authenticatie, zoals sommige tv\'s en voertuigen, kun je vereisen dat je apparaat ontgrendeld moet zijn. Voor je beveiliging kun je de "<annotation id="link">"tijdslimiet wijzigen"</annotation>" wanneer je maar wilt."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Uitzending-ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Audiostream"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tik om naar Auracast te luisteren op LE Audio-oordopjes"</string>
@@ -6750,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audiostream beëindigd"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactieve ondersteuning"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proactieve ondersteuning gebruikt wat er op je scherm staat, je meldingen en informatie van apps die je kiest om je op het juiste moment suggesties te tonen."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Meer informatie over functies die proactieve ondersteuning gebruiken"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Proactieve ondersteuning gebruiken"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Het apparaat moet Proactieve ondersteuning ondersteunen"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proactieve ondersteuning is niet beschikbaar op dit apparaat"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Gekoppelde apps"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Kies welke apps proactieve ondersteuning kan gebruiken voor suggesties"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Apps die proactieve ondersteuning kan gebruiken"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Appstoregegevens"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Deze appstore is geregistreerd bij Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Appstore-informatie"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Voorwaarden, beleid en support van de appstore"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Deze appstore is geregistreerd bij Android en kan apps installeren en beheren op je apparaat. App-reviews, downloads en updates worden beheerd door de ontwikkelaar."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Meer informatie"</string>
 </resources>

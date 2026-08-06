@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Aktifkan otomatis besok"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Jika dinonaktifkan, Bluetooth akan diaktifkan lagi pada hari berikutnya"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Perangkat yang tersedia di sekitar"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Sambungkan ke telinga kanan"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Sambungkan ke telinga kiri"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Sambungkan ke telinga satunya"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Permintaan akses pesan"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Terlihat sebagai “<xliff:g id="DEVICE_NAME">^1</xliff:g>” oleh perangkat lain"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Aktifkan Bluetooth untuk memulai koneksi dengan perangkat lain."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Aktifkan Bluetooth untuk melihat semua perangkat tersimpan"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Perangkat Anda"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Sambungkan perangkat baru"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Nonaktifkan offload hardware Bluetooth A2DP"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Mulai ulang"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Batal"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Mode Bluetooth LE Audio"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Tampilkan tombol LE Audio di Detail Perangkat"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Abaikan Daftar yang Diizinkan Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Gunakan LE Audio secara default meskipun periferal LE Audio belum diverifikasi untuk memenuhi kriteria Daftar yang diizinkan"</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Privasi"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Profil kerja"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Ruang privasi"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Buat ruang terpisah untuk menyembunyikan aplikasi, meskipun saat perangkat digunakan bersama orang lain"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Tempatkan aplikasi privasi di ruang terpisah yang dapat Anda sembunyikan atau kunci"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Pembuatan Ruang Privasi harus diizinkan oleh administrator dan batas pembuatan profil tidak boleh terlampaui"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Pembuatan Ruang Privasi dinonaktifkan oleh administrator"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Pola"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Sandi"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Hapus semua jenis pembuka kunci perangkat?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Hapus kunci layar?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Jika Anda menghapus kunci layar, data Anda tidak akan terlindungi jika perangkat hilang atau dicuri.\n\nFitur dan aplikasi yang memerlukan autentikasi, seperti perlindungan dari pencurian, dompet digital, atau pembayaran nirsentuh, mungkin tidak akan berfungsi dengan baik."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Jika Anda menghapus kunci layar, Buka dengan Wajah akan dinonaktifkan. Data Anda tidak akan terlindungi jika perangkat hilang atau dicuri.\n\nFitur dan aplikasi yang memerlukan autentikasi, seperti perlindungan dari pencurian, dompet digital, atau pembayaran nirsentuh, mungkin tidak akan berfungsi dengan baik."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Jika Anda menghapus kunci layar, Buka dengan Sidik Jari akan dinonaktifkan. Data Anda tidak akan terlindungi jika perangkat hilang atau dicuri.\n\nFitur dan aplikasi yang memerlukan autentikasi, seperti perlindungan dari pencurian, dompet digital, atau pembayaran nirsentuh, mungkin tidak akan berfungsi dengan baik."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Jika Anda menghapus kunci layar, Buka dengan Wajah dan Buka dengan Sidik Jari akan dinonaktifkan. Data Anda tidak akan terlindungi jika perangkat hilang atau dicuri.\n\nFitur dan aplikasi yang memerlukan autentikasi, seperti perlindungan dari pencurian, dompet digital, atau pembayaran nirsentuh, mungkin tidak akan berfungsi dengan baik."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Hapus perlindungan profil?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Fitur perlindungan perangkat tidak akan berfungsi tanpa kunci layar."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Fitur perlindungan perangkat tidak akan berfungsi tanpa kunci layar.<xliff:g id="EMPTY_LINE">
@@ -1594,7 +1597,7 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"PIN tidak diperlukan untuk menggunakan SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Buka kunci perangkat untuk membuka kunci SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Masukkan PIN untuk membuka kunci SIM"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Kunci layar diperlukan untuk perlindungan SIM otomatis, saat ini hanya tersedia perlindungan manual"</string>
+    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Kunci layar diperlukan untuk menggunakan perlindungan SIM otomatis, saat ini hanya perlindungan manual yang tersedia"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Masukkan PIN untuk mengaktifkan perlindungan SIM"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Masukkan PIN SIM saat ini untuk melanjutkan"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Masukkan PIN untuk menonaktifkan perlindungan SIM"</string>
@@ -2505,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Beri masukan"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Seberapa puaskah Anda dengan pembesaran?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Ikuti survei"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Beri masukan"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Seberapa puaskah Anda dengan koreksi warna?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Ikuti survei"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Dikontrol oleh admin"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Aplikasi yang didownload"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperimental"</string>
@@ -2526,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"MAP pemfilteran log snoop HCI Bluetooth"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Setel mode pemfilteran. (Nonaktifkan dan aktifkan Bluetooth untuk menerapkan perubahan)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Setel mode log snoop HCI Bluetooth ke Diaktifkan Difilter untuk mengubah opsi ini"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Pembaca layar khusus untuk orang yang mengalami kebutaan atau gangguan penglihatan"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Ketuk item di layar untuk mendengarkannya diucapkan"</string>
@@ -3279,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Jenis jaringan, enkripsi, kontrol notifikasi"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Setelan ini membantu melindungi panggilan, pesan, dan data Anda dari jaringan lama atau tidak terenkripsi yang dapat membuat Anda rentan terhadap pencurian atau pengintaian data."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Keamanan jaringan seluler"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Notifikasi"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Notifikasi dan keamanan"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notifikasi jaringan"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Dapatkan notifikasi ketika perangkat Anda terhubung ke jaringan yang tidak terenkripsi atau ketika jaringan merekam ID unik perangkat atau kartu SIM Anda"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Generasi jaringan"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Generasi jaringan"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Perlindungan dari jaringan 2G menghindari jaringan 2G yang kurang aman. Setelan ini mungkin membatasi konektivitas di beberapa tempat. Jaringan 2G selalu diizinkan untuk panggilan darurat, tetapi panggilan mungkin tidak terhubung saat Anda menggunakan jaringan roaming internasional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Perlindungan jaringan 2G"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Linimasa keamanan SIM"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Lihat daftar terperinci peristiwa keamanan untuk SIM Anda"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Informasi keamanan <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ini adalah ringkasan cipher enkripsi untuk koneksi saat ini melalui SIM ini. Jika koneksi menggunakan generasi jaringan tertentu belum pernah dibuat, cipher mungkin tidak muncul."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Enkripsi 2G"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Enkripsi 3G"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Enkripsi 4G"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"Enkripsi 5G"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Panggilan dan SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Data (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Inisiasi panggilan (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Data panggilan (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Inisiasi panggilan darurat (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Data panggilan darurat (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Autentikasi data (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transfer data (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cipher: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerifikasi: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"T/A"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Linimasa keamanan SIM"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Berikut adalah semua peristiwa keamanan yang telah dideteksi oleh modem seluler Anda. Anda dapat memfilter peristiwa berdasarkan kartu SIM jika ada beberapa kartu SIM yang terpasang dan aktif."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Semua kartu SIM"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Tidak Dikenal Dicatat"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI Dicatat"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI Dicatat"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI Dicatat"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Terhubung ke jaringan terenkripsi"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Terhubung ke jaringan yang tidak terenkripsi"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Serangan downgrade"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Serangan downgrade ke 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Serangan downgrade ke 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Serangan downgrade ke 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Serangan imprisonment"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"serangan DoS"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Stasiun pemancar palsu"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Serangan jamming"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Serangan pelacakan lokasi"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"SMS tidak terautentikasi"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Pesan darurat tidak terautentikasi"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"tidak lagi terdeteksi."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"telah terdeteksi."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"telah terdeteksi dan diblokir."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"telah terdeteksi dan dimitigasi."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Tidak ditemukan hasil"</string>
+    <string name="today" msgid="4745902324209127449">"Hari ini"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Kemarin"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Enkripsi"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Generasi jaringan"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Anda dapat mengonfigurasi setiap kartu SIM yang diinstal agar hanya terhubung ke jaringan yang mendukung 3G, 4G, dan 5G. SIM tidak akan terhubung ke jaringan 2G yang lebih lama dan yang tidak aman. Setelan ini dapat membatasi konektivitas Anda jika jaringan yang tersedia hanya 2G. Dalam keadaan darurat, 2G dapat digunakan."</string>
@@ -3749,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Perangkat terhubung"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, penyambungan"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Transmisi, cetak, berbagi, layanan lintas perangkat"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, mode mengemudi, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, mode mengemudi"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3757,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, mode mengemudi"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Perangkat &amp; aksesori"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, keyboard, layar, suara, cetak"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Kecerahan, warna, tema gelap, layar kunci, teks"</string>
@@ -4492,7 +4549,7 @@
     <string name="zen_mode_summary_always" msgid="722093064250082317">"Ubah ke mode selalu ganggu"</string>
     <string name="zen_mode_rename_title" msgid="8146882272966214558">"Edit mode"</string>
     <string name="zen_mode_new_custom_title" msgid="7513785385574267851">"Buat mode"</string>
-    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"Mode kustom"</string>
+    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"Kustom"</string>
     <string name="zen_mode_edit_name_hint" msgid="4584652062167540536">"Nama mode"</string>
     <string name="zen_mode_edit_name_empty_error" msgid="5788063278827188275">"Nama mode wajib diisi"</string>
     <string name="zen_mode_edit_choose_icon_title" msgid="6452801577128788362">"Pilih ikon"</string>
@@ -4693,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Izinkan agen ini mengakses info atau mengambil tindakan di aplikasi"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Akses agen"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agen yang dapat mengakses info atau mengambil tindakan di aplikasi ini"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Hapus"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Izinkan logging data"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Catat dan tinjau data yang keluar dari Private Compute Core. \n\n "<annotation id="url">"Pelajari lebih lanjut Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Terbatas"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Mencatat subset data hingga 3 hari atau 100 MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Terperinci"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Mencatat data mentah lengkap hingga 12 jam atau 100 MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Download log"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Download log"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Download log"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Log ringkasan"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Lihat ringkasan"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Log Bantuan Proaktif"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Download"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Mendownload log…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Log didownload"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Gagal mendownload log"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Gagal menyalin log"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Gagal memuat log"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Gagal memuat metadata log"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Gagal memperbarui status logging"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Gagal menghapus log"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Tidak ada log yang tersedia"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Beralih ke logging terperinci?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Logging terperinci mencatat data mentah menyeluruh yang mungkin berisi informasi sensitif"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Alihkan"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Nonaktifkan logging data?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Jika Anda menonaktifkan logging, log Anda saat ini akan dihapus."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Nonaktifkan"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Ringkasan kueri"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Tidak diketahui"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Pelaku"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Jenis Entri"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Fitur"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Stempel waktu"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Pemicu"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Paket Egress"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Kueri Egress"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Respons"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"Jaringan Gateway PCC"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Bantuan Proaktif"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Tidak disetel"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Ukuran total file log dibatasi 100 MB. Setelahnya, log baru akan menggantikan log lama\n\nEntri Terakhir: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nUkuran file: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Tidak ada entri log yang dicatat"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Ketuk untuk membangunkan"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Ketuk layar dua kali di mana saja untuk membangunkan perangkat"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Membuka link"</string>
@@ -4927,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asisten, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Izinkan pengelolaan audio asisten"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Izinkan aplikasi ini mengelola audio asisten di perangkat ini."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Kelola kontak"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"kontak, orang, buku alamat"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Izinkan akses untuk mengelola semua kontak"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Izinkan aplikasi ini membaca, mengubah, dan menghapus semua kontak di perangkat ini, termasuk volume penyimpanan yang terhubung. Aplikasi ini juga dapat mengakses informasi tentang orang-orang yang terhubung dengan Anda yang telah disediakan dari berbagai aplikasi. Jika diizinkan, aplikasi ini dapat mengakses kontak kapan saja."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Izinkan akses untuk mengelola semua file"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Mengizinkan aplikasi ini membaca, mengubah, dan menghapus semua file di perangkat ini atau media penyimpanan yang terpasang. Jika diizinkan, aplikasi dapat mengakses file tanpa sepengetahuan Anda."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Dapat mengakses semua file"</string>
@@ -5000,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Izinkan mengubah setelan sistem"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Izin ini memungkinkan aplikasi mengubah setelan sistem."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Izinkan dari sumber ini"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Izinkan aplikasi ini menginstal aplikasi lain"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Selalu izinkan"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Selalu tanya"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Setelan ini tidak dapat diubah selama panggilan aktif."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Mengizinkan sumber ini menginstal aplikasi dapat mengancam keamanan perangkat dan data Anda."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Putar dua kali untuk kamera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Membuka aplikasi kamera dengan memutar pergelangan tangan dua kali"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Ukuran tampilan"</string>
@@ -5045,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Untuk menjaga keamanan perangkat Anda, Perlindungan Lanjutan merekomendasikan agar tidak otomatis terhubung ke jaringan yang tidak aman tersebut."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Kembali"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Tetap aktifkan"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Pelajari lebih lanjut Perlindungan Lanjutan"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Nonaktifkan"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Aktifkan"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Lihat"</string>
@@ -5213,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"SMS Premium mungkin memerlukan biaya dan akan menambah tagihan operator. Jika izin aplikasi diaktifkan, Anda dapat mengirim SMS premium menggunakan aplikasi tersebut."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS Premium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Nonaktif"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Sambungkan untuk menghubungkan"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name}, dan {count,plural, =1{1 perangkat lainnya}other{# perangkat lainnya}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Terhubung ke <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> terhubung"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> berhenti dihubungkan"</string>
@@ -6111,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Lupakan <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Lupakan"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Koneksi dikelola oleh"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Perangkat virtual"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultra-Wideband (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Membantu mengidentifikasi posisi relatif perangkat di sekitar yang memiliki UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Nonaktifkan mode pesawat untuk menggunakan UWB"</string>
@@ -6457,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Diblokir (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Dengan batasan (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Semua aplikasi"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# mnt}other{# mnt}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# j}other{# j}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6467,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Tidak ada batas waktu"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Setel batas waktu (JJ:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# jam, geser ke atas atau ke bawah untuk menyesuaikan nilai jam}other{# jam, geser ke atas atau ke bawah untuk menyesuaikan nilai jam}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# menit, geser ke atas atau geser ke bawah untuk menyesuaikan nilai menit}other{# menit, geser ke atas atau ke bawah untuk menyesuaikan nilai menit}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detail aplikasi"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Perubahan pada setelan aplikasi ini hanya berlaku untuk perangkat ini"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Aplikasi sistem selalu tersedia &amp; tidak dapat memiliki batas waktu atau diblokir"</string>
@@ -6700,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth nonaktif"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Gagal memilih gambar"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikasi <xliff:g id="APP_NAME">%1$s</xliff:g> tidak akan lagi mengelola <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Perangkat Pendamping"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Kelola perangkat yang terkait dengan perangkat Anda."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Otomatisasi layar lintas perangkat"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Izinkan otomatisasi AI kontekstual"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Bantuan Proaktif"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sinkronkan data konteks untuk layanan yang dipersonalisasi"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Perangkat Anda"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Otomatisasi layar lintas perangkat"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Izinkan akses jika ponsel tidak terkunci"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 menit"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 menit"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 menit"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 menit"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d menit lalu"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Demi keamanan, perangkat ini hanya menerima permintaan otomatisasi layar lintas perangkat. Tindakan ini memastikan bahwa perangkat Anda tetap terlindungi saat tidak digunakan secara aktif."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Berlaku untuk kendaraan, TV, dan perangkat lain tanpa autentikasi biometrik"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Otomatisasi layar lintas perangkat membantu Anda menyelesaikan tugas di perangkat, meskipun saat terkunci.\nUntuk perangkat tanpa autentikasi biometrik seperti beberapa TV dan kendaraan, Anda dapat mengharuskan agar perangkat dibuka kuncinya. Demi keamanan, Anda dapat "<annotation id="link">"mengubah batas waktu"</annotation>" kapan saja."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID Siaran: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Streaming Audio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Ketuk untuk mendengarkan Auracast di earbud LE Audio"</string>
@@ -6750,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Streaming audio berakhir"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Bantuan Proaktif"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Bantuan Proaktif menggunakan konten yang ada di layar, notifikasi, dan info dari aplikasi yang Anda pilih untuk menampilkan saran pada saat yang tepat."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Pelajari lebih lanjut fitur yang menggunakan Bantuan Proaktif"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Gunakan Bantuan Proaktif"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Perangkat harus mendukung Bantuan Proaktif"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Bantuan Proaktif tidak tersedia di perangkat ini"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Aplikasi terhubung"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Pilih aplikasi yang dapat digunakan Bantuan Proaktif untuk memberikan saran"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Aplikasi untuk Bantuan Proaktif"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Detail app store"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"App store ini terdaftar di Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Informasi app store"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Persyaratan, kebijakan &amp; dukungan app store"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"App store ini terdaftar di Android serta dapat menginstal dan mengelola aplikasi di perangkat Anda. Semua ulasan, download, dan update aplikasi dikelola oleh developer."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Selengkapnya"</string>
 </resources>
