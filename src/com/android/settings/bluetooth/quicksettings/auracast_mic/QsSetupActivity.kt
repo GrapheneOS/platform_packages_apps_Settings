@@ -324,15 +324,13 @@ open class QsSetupActivity : ComponentActivity() {
             ?: getString(R.string.auracast_mic_default_broadcast_name)
     }
 
-    private fun getSecureCode(): String {
-        val secureCode =
-            try {
-                Settings.Secure.getString(contentResolver, SECURE_KEY_BROADCAST_CODE)
-            } catch (e: SecurityException) {
-                Log.w(TAG, "Failed to read secure broadcast code", e)
-                null
-            }
-        return secureCode ?: ""
+    private fun getSecureCode(): String? {
+        return try {
+            Settings.Secure.getString(contentResolver, SECURE_KEY_BROADCAST_CODE)
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Failed to read secure broadcast code", e)
+            null
+        }
     }
 
     private fun syncInitialData() {
@@ -517,16 +515,20 @@ fun QsSetupContent(
     isProcessing: Boolean,
     imageUri: Uri?,
     initialName: String,
-    initialCode: String,
+    initialCode: String?,
     onProcessingChange: (Boolean) -> Unit,
     onStartClicked: (String, String) -> Boolean,
     onMuteClicked: () -> Unit,
     onAddImageClicked: () -> Unit,
     onTimeoutReset: () -> Unit,
 ) {
+    val context = LocalContext.current
+    val isPrivateInitial = initialCode != ""
+    val codeInitial = initialCode ?: context.getString(R.string.auracast_mic_default_password)
+
     var name by rememberSaveable { mutableStateOf(initialName) }
-    var isPrivate by rememberSaveable { mutableStateOf(initialCode.isNotEmpty()) }
-    var code by rememberSaveable { mutableStateOf(initialCode) }
+    var isPrivate by rememberSaveable { mutableStateOf(isPrivateInitial) }
+    var code by rememberSaveable { mutableStateOf(codeInitial) }
     var showPassword by rememberSaveable { mutableStateOf(false) }
 
     // Validation
@@ -704,7 +706,7 @@ fun ImagePickerCard(
 
 @Composable
 fun SecuritySettingsSection(
-    initialCode: String,
+    initialCode: String?,
     name: String,
     code: String,
     isPrivate: Boolean,
@@ -728,7 +730,7 @@ fun SecuritySettingsSection(
                         onPrivateChange(checked)
                         if (checked && code.isEmpty()) {
                             onCodeChange(
-                                initialCode.takeIf { it.isNotEmpty() }
+                                initialCode?.takeIf { it.isNotEmpty() }
                                     ?: context.getString(R.string.auracast_mic_default_password)
                             )
                         } else if (!checked) {
