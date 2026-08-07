@@ -91,7 +91,7 @@ class PeakRefreshRateSwitchPreferenceTest {
     @Test
     fun performClick_switchOn_writesPositiveInfinity() {
         setupHighestRefreshRate(120f)
-        getStorage().setBoolean(PeakRefreshRateSwitchPreference.KEY, false)
+        getStorage().setBoolean(PeakRefreshRateSwitchPreference.STORAGE_KEY, false)
 
         val preferenceWidget = createWidget()
         assertThat(preferenceWidget.isChecked).isFalse()
@@ -100,14 +100,17 @@ class PeakRefreshRateSwitchPreferenceTest {
 
         assertThat(preferenceWidget.isChecked).isTrue()
         val value =
-            Settings.System.getFloat(context.contentResolver, PeakRefreshRateSwitchPreference.KEY)
+            Settings.System.getFloat(
+                context.contentResolver,
+                PeakRefreshRateSwitchPreference.STORAGE_KEY,
+            )
         assertThat(value).isPositiveInfinity()
     }
 
     @Test
     fun performClick_switchOff_writesDefaultRefreshRate() {
         setupHighestRefreshRate(120f)
-        getStorage().setBoolean(PeakRefreshRateSwitchPreference.KEY, true)
+        getStorage().setBoolean(PeakRefreshRateSwitchPreference.STORAGE_KEY, true)
 
         val preferenceWidget = createWidget()
         assertThat(preferenceWidget.isChecked).isTrue()
@@ -116,7 +119,10 @@ class PeakRefreshRateSwitchPreferenceTest {
 
         assertThat(preferenceWidget.isChecked).isFalse()
         val value =
-            Settings.System.getFloat(context.contentResolver, PeakRefreshRateSwitchPreference.KEY)
+            Settings.System.getFloat(
+                context.contentResolver,
+                PeakRefreshRateSwitchPreference.STORAGE_KEY,
+            )
         assertThat(value).isEqualTo(DEFAULT_REFRESH_RATE)
     }
 
@@ -125,7 +131,7 @@ class PeakRefreshRateSwitchPreferenceTest {
         setupHighestRefreshRate(120f)
         Settings.System.putString(
             context.contentResolver,
-            PeakRefreshRateSwitchPreference.KEY,
+            PeakRefreshRateSwitchPreference.STORAGE_KEY,
             null,
         )
 
@@ -143,7 +149,7 @@ class PeakRefreshRateSwitchPreferenceTest {
         setupHighestRefreshRate(120f)
         Settings.System.putString(
             context.contentResolver,
-            PeakRefreshRateSwitchPreference.KEY,
+            PeakRefreshRateSwitchPreference.STORAGE_KEY,
             null,
         )
 
@@ -161,7 +167,7 @@ class PeakRefreshRateSwitchPreferenceTest {
         setupHighestRefreshRate(120f)
         Settings.System.putString(
             context.contentResolver,
-            PeakRefreshRateSwitchPreference.KEY,
+            PeakRefreshRateSwitchPreference.STORAGE_KEY,
             null,
         )
 

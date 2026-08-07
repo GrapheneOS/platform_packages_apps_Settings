@@ -66,6 +66,6 @@ class DarkModeMainSwitchPreference(private val dataStore: DarkModeStorage, val i
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "dark_ui_activated"
+        const val KEY = "prf_dark_theme_enabled"
     }
 }

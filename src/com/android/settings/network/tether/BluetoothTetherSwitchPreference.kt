@@ -256,7 +256,7 @@ class BluetoothTetherSwitchPreference(
     }
 
     companion object {
-        const val KEY = "enable_bluetooth_tethering"
+        const val KEY = "prf_bluetooth_tethering_enabled"
     }
 }
 // LINT.ThenChange(TetherSettings.java)

@@ -370,11 +370,11 @@ class ToggleReduceBrightColorsPreferenceFragmentTest :
     companion object {
         private const val TOP_INTRO_PREF_KEY = "top_intro"
         private const val ILLUSTRATION_PREF_KEY = "animated_image"
-        private const val MAIN_SWITCH_PREF_KEY = "reduce_bright_colors_switch"
-        private const val INTENSITY_PREF_KEY = "reduce_bright_colors_level"
+        private const val MAIN_SWITCH_PREF_KEY = "prf_extra_dim_enabled"
+        private const val INTENSITY_PREF_KEY = "prf_extra_dim_level"
         private const val PERSISTS_AFTER_RESTORE_PERF_KEY =
-            "reduce_bright_colors_persist_across_reboots"
-        private const val SHORTCUT_PREF_KEY = "reduce_bright_colors_shortcut"
+            "prf_extra_dim_persist_across_reboots_enabled"
+        private const val SHORTCUT_PREF_KEY = "prf_extra_dim_shortcut_enabled"
         private const val FOOTER_PREF = "html_description"
         private val IMAGE_RES = R.raw.extra_dim_banner
         private val IMAGE_URI = "android.resource://com.android.settings/$IMAGE_RES".toUri()

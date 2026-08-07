@@ -119,6 +119,6 @@ class SupervisionSafeSearchSwitchPreference(private val dataStore: SupervisionSa
     }
 
     companion object {
-        const val KEY = "web_content_filters_search_filter"
+        const val KEY = "prf_web_content_filters_search_filter_enabled"
     }
 }
