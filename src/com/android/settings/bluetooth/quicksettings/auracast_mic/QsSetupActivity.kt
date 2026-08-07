@@ -320,8 +320,8 @@ open class QsSetupActivity : ComponentActivity() {
                 Log.w(TAG, "Failed to read secure broadcast name", e)
                 null
             }
-        return secureName?.takeIf { it.isNotEmpty() }
-            ?: getString(R.string.auracast_mic_default_broadcast_name)
+        return secureName?.takeIf { it.isNotBlank() }
+            ?: AuracastMicService.getDefaultBroadcastName(this)
     }
 
     private fun getSecureCode(): String? {
