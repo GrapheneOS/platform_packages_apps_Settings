@@ -615,9 +615,6 @@
 
     <!-- Auracast Mic Setup -->
     <dimen name="auracast_mic_setup_card_corner_radius">28dp</dimen>
-    <dimen name="auracast_mic_setup_image_corner_radius">16dp</dimen>
-    <dimen name="auracast_mic_setup_button_corner_radius">8dp</dimen>
-    <dimen name="auracast_mic_setup_umo_image_size">80dp</dimen>
     <dimen name="auracast_mic_setup_icon_size">24dp</dimen>
     <dimen name="auracast_mic_setup_title_text_size">22sp</dimen>
     <dimen name="auracast_mic_setup_subtitle_text_size">18sp</dimen>

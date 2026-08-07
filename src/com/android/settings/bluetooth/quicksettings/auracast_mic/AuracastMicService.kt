@@ -29,8 +29,6 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.content.pm.ServiceInfo
-import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.media.AudioDeviceCallback
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
@@ -39,11 +37,8 @@ import android.media.session.MediaSession
 import android.media.session.PlaybackState
 import android.os.Bundle
 import android.os.IBinder
-import android.provider.Settings
 import android.util.Log
 import androidx.annotation.VisibleForTesting
-import androidx.core.graphics.scale
-import androidx.core.net.toUri
 import com.android.settings.R
 import java.util.concurrent.Executors
 import kotlin.time.Duration.Companion.hours
@@ -396,70 +391,6 @@ open class AuracastMicService : Service() {
         )
     }
 
-    private fun getAlbumArtBitmap(): Bitmap? {
-        var bitmap: Bitmap? = null
-        val maxDim = 800
-        try {
-            val secureImageUri =
-                Settings.Secure.getString(contentResolver, "bluetooth_le_broadcast_image_uri")
-            if (!secureImageUri.isNullOrEmpty()) {
-                val uri = secureImageUri.toUri()
-                val options = BitmapFactory.Options()
-                options.inJustDecodeBounds = true
-                contentResolver.openInputStream(uri)?.use { inputStream ->
-                    BitmapFactory.decodeStream(inputStream, null, options)
-                }
-                var sampleSize = 1
-                while (
-                    options.outWidth / sampleSize > maxDim ||
-                        options.outHeight / sampleSize > maxDim
-                ) {
-                    sampleSize *= 2
-                }
-                options.inJustDecodeBounds = false
-                options.inSampleSize = sampleSize
-
-                if (Thread.currentThread().isInterrupted) return null
-
-                contentResolver.openInputStream(uri)?.use { inputStream ->
-                    bitmap = BitmapFactory.decodeStream(inputStream, null, options)
-                }
-            }
-        } catch (e: Exception) {
-            Log.w(TAG, "Failed to load secure image uri for UMO background", e)
-        }
-
-        if (Thread.currentThread().isInterrupted) return null
-
-        if (bitmap == null) {
-            try {
-                bitmap = BitmapFactory.decodeResource(resources, R.drawable.bg_umo_default)
-            } catch (e: Exception) {
-                Log.w(TAG, "Failed to load default ai image", e)
-            }
-        }
-
-        if (Thread.currentThread().isInterrupted) return null
-
-        bitmap?.let {
-            if (it.width > maxDim || it.height > maxDim) {
-                val scale = maxDim.toFloat() / kotlin.math.max(it.width, it.height)
-                val newWidth = (it.width * scale).toInt()
-                val newHeight = (it.height * scale).toInt()
-                try {
-                    val scaled = it.scale(newWidth, newHeight, true)
-                    if (scaled != it) {
-                        it.recycle()
-                    }
-                    bitmap = scaled
-                } catch (e: Exception) {
-                    Log.w(TAG, "Failed to scale bitmap", e)
-                }
-            }
-        }
-        return bitmap
-    }
-
     private fun updateMediaMetadata(broadcastName: String, micDeviceName: String) {
         val session = mediaSession ?: return
         val builder =
@@ -473,15 +404,6 @@ open class AuracastMicService : Service() {
                 .putLong(MediaMetadata.METADATA_KEY_DURATION, 24.hours.inWholeMilliseconds)
 
         session.setMetadata(builder.build())
-
-        serviceExecutor.execute {
-            val bitmap = getAlbumArtBitmap()
-            if (bitmap != null) {
-                builder.putBitmap(MediaMetadata.METADATA_KEY_ALBUM_ART, bitmap)
-                builder.putBitmap(MediaMetadata.METADATA_KEY_ART, bitmap)
-                session.setMetadata(builder.build())
-            }
-        }
     }
 
     private fun updatePlaybackState() {

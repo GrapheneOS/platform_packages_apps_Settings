@@ -17,14 +17,12 @@
 package com.android.settings.bluetooth.quicksettings.auracast_mic
 
 import android.Manifest
-import android.app.Activity
 import android.app.Application
 import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
-import android.net.Uri
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
@@ -48,7 +46,6 @@ import com.android.settings.flags.Flags
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.ShadowSecureSettings
 import com.google.common.truth.Truth.assertThat
-import java.io.ByteArrayInputStream
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
@@ -82,7 +79,6 @@ class QsSetupActivityTest {
             .grantPermissions(Manifest.permission.WRITE_SECURE_SETTINGS)
         try {
             val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
-            Settings.Secure.putString(resolver, "bluetooth_le_broadcast_image_uri", null)
             Settings.Secure.putString(resolver, "bluetooth_le_broadcast_name", null)
             Settings.Secure.putString(resolver, "bluetooth_le_broadcast_code", null)
         } catch (e: SecurityException) {}
@@ -96,7 +92,6 @@ class QsSetupActivityTest {
             .grantPermissions(Manifest.permission.WRITE_SECURE_SETTINGS)
         try {
             val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
-            Settings.Secure.putString(resolver, "bluetooth_le_broadcast_image_uri", null)
             Settings.Secure.putString(resolver, "bluetooth_le_broadcast_name", null)
             Settings.Secure.putString(resolver, "bluetooth_le_broadcast_code", null)
         } catch (e: SecurityException) {}
@@ -232,110 +227,6 @@ class QsSetupActivityTest {
             composeTestRule.onNodeWithTag("btnStart").assertTextEquals(endBtnText)
             composeTestRule.onNodeWithTag("btnStart").performClick()
             composeTestRule.waitForIdle()
-        }
-    }
-
-    @Test
-    fun testOnActivityResult_withImagePicker() {
-        val intent =
-            Intent(
-                ApplicationProvider.getApplicationContext<Context>(),
-                QsSetupActivity::class.java,
-            )
-        ActivityScenario.launch<QsSetupActivity>(intent).use { scenario ->
-            composeTestRule.onNodeWithTag("btnAddImage").performClick()
-            scenario.onActivity { activity ->
-                val imageUri =
-                    Uri.parse("android.resource://${activity.packageName}/drawable/empty_icon")
-                val resultData = Intent().apply { data = imageUri }
-
-                val shadowActivity = shadowOf(activity)
-                val requestIntent = shadowActivity.nextStartedActivityForResult?.intent ?: Intent()
-
-                shadowActivity.receiveResult(requestIntent, Activity.RESULT_OK, resultData)
-            }
-        }
-    }
-
-    @Test
-    fun testOnActivityResult_withImagePicker_permissionExceptionHandled() {
-        val intent =
-            Intent(
-                ApplicationProvider.getApplicationContext<Context>(),
-                QsSetupActivity::class.java,
-            )
-        ActivityScenario.launch<QsSetupActivity>(intent).use { scenario ->
-            composeTestRule.onNodeWithTag("btnAddImage").performClick()
-            scenario.onActivity { activity ->
-                // Using a generic content URI to trigger a potential SecurityException
-                // when takePersistableUriPermission is called.
-                val imageUri = Uri.parse("content://invalid/uri")
-                shadowOf(activity.contentResolver)
-                    .registerInputStream(imageUri, ByteArrayInputStream(ByteArray(0)))
-                val resultData = Intent().apply { data = imageUri }
-
-                val shadowActivity = shadowOf(activity)
-                val requestIntent = shadowActivity.nextStartedActivityForResult?.intent ?: Intent()
-
-                // This should catch the exception safely and not crash
-                shadowActivity.receiveResult(requestIntent, Activity.RESULT_OK, resultData)
-            }
-            composeTestRule.waitForIdle()
-            composeTestRule.onNodeWithTag("btnAddImage").assertExists()
-        }
-    }
-
-    @Test
-    fun testOnCreate_loadsInvalidImageUri_catchesExceptionSafely() {
-        shadowOf(ApplicationProvider.getApplicationContext<Application>())
-            .grantPermissions(Manifest.permission.WRITE_SECURE_SETTINGS)
-        val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
-        val imageUri = Uri.parse("content://invalid/uri")
-        shadowOf(resolver).registerInputStream(imageUri, ByteArrayInputStream(ByteArray(0)))
-        Settings.Secure.putString(resolver, "bluetooth_le_broadcast_image_uri", imageUri.toString())
-
-        val intent =
-            Intent(
-                ApplicationProvider.getApplicationContext<Context>(),
-                QsSetupActivity::class.java,
-            )
-        ActivityScenario.launch<QsSetupActivity>(intent).use {
-            composeTestRule.waitForIdle()
-            composeTestRule.onNodeWithTag("btnAddImage").assertExists()
-        }
-    }
-
-    @Test
-    fun testAddImageButton_whenServiceRunning_doesNothing() {
-        AuracastMicService.isServiceRunning = true
-        val intent =
-            Intent(
-                ApplicationProvider.getApplicationContext<Context>(),
-                QsSetupActivity::class.java,
-            )
-        ActivityScenario.launch<QsSetupActivity>(intent).use {
-            composeTestRule.onNodeWithTag("btnAddImage").assertIsNotEnabled()
-        }
-    }
-
-    @Test
-    fun testAddImageButton_whenServiceNotRunning_startsPicker() {
-        AuracastMicService.isServiceRunning = false
-        val intent =
-            Intent(
-                ApplicationProvider.getApplicationContext<Context>(),
-                QsSetupActivity::class.java,
-            )
-        ActivityScenario.launch<QsSetupActivity>(intent).use { scenario ->
-            composeTestRule.onNodeWithTag("btnAddImage").assertIsEnabled().performClick()
-
-            scenario.onActivity { activity ->
-                val shadowActivity = shadowOf(activity)
-                val requestIntent = shadowActivity.nextStartedActivityForResult?.intent
-                assertThat(requestIntent).isNotNull()
-                assertThat(requestIntent?.action).isEqualTo(Intent.ACTION_OPEN_DOCUMENT)
-                assertThat(requestIntent?.type).isEqualTo("image/*")
-            }
         }
     }
 
