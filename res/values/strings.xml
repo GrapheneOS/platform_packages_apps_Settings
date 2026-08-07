@@ -11627,6 +11627,8 @@
     <string name="pcc_audit_log_status_failed_msg">Failed to update logging status</string>
     <!-- Status message shown when clearing audit logs fails. [CHAR LIMIT=50] -->
     <string name="pcc_audit_log_clear_failed_msg">Failed to clear logs</string>
+    <!-- Status message shown when audit logs are successfully cleared/deleted. [CHAR LIMIT=50] -->
+    <string name="pcc_audit_log_cleared_msg">Logs deleted</string>
     <!-- Message displayed when there are no logs recorded. [CHAR LIMIT=60] -->
     <string name="pcc_audit_log_viewer_no_logs">No logs available</string>
     <!-- Title for confirmation dialog when selecting detailed logging scope. [CHAR LIMIT=50] -->

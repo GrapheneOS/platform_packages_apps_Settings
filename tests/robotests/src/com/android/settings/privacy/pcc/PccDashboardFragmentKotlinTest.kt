@@ -67,7 +67,7 @@ class PccDashboardFragmentKotlinTest {
         activity.setTheme(R.style.Theme_Settings)
 
         sandboxManagerWrapper = mock(PccSandboxManagerWrapper::class.java)
-        viewModel = mock(PccDashboardViewModelImpl::class.java)
+        viewModel = mock(PccDashboardViewModelKotlinImpl::class.java)
 
         whenever(viewModel.auditModeStatusLiveData).thenReturn(auditModeStatusLiveData)
         whenever(viewModel.auditLogsLiveData).thenReturn(auditLogsLiveData)

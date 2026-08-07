@@ -55,10 +55,11 @@ class PccDashboardFragmentKotlin :
         if (viewModelFactory == null) {
             val wrapper = PccSandboxManagerWrapper(context)
             viewModelFactory =
-                PccDashboardViewModelImpl.Factory(requireActivity().application, wrapper)
+                PccDashboardViewModelKotlinImpl.Factory(requireActivity().application, wrapper)
         }
         dashboardViewModel =
-            ViewModelProvider(this, viewModelFactory!!).get(PccDashboardViewModelImpl::class.java)
+            ViewModelProvider(this, viewModelFactory!!)
+                .get(PccDashboardViewModelKotlinImpl::class.java)
 
         use(PccLoggingTogglePreferenceController::class.java).init(dashboardViewModel, this)
         use(PccLoggingScopePreferenceController::class.java).init(dashboardViewModel)
