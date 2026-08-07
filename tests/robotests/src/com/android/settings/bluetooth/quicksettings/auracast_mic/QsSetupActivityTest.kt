@@ -119,6 +119,20 @@ class QsSetupActivityTest {
     }
 
     @Test
+    fun testInitialState_blankSecureName_usesDefaultBroadcastName() {
+        val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
+        Settings.Secure.putString(resolver, "bluetooth_le_broadcast_name", "   ")
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use {
+            composeTestRule.onNodeWithTag("btnStart").assertIsEnabled()
+        }
+    }
+
+    @Test
     fun testFormValidation_invalidName() {
         val intent =
             Intent(

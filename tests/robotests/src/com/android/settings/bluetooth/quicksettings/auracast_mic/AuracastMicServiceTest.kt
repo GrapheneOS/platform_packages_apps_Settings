@@ -24,6 +24,7 @@ import android.content.Context
 import android.content.Intent
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
+import android.os.Build
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
@@ -302,6 +303,93 @@ class AuracastMicServiceTest {
         val shadowService = shadowOf(actualService as Service)
         assertThat(shadowService.isStoppedBySelf).isTrue()
         assertThat(shadowService.isForegroundStopped).isTrue()
+    }
+
+    @Test
+    fun getDefaultBroadcastName_returnsNameWithFourDigitPostfix() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val name = AuracastMicService.getDefaultBroadcastName(context)
+        assertThat(name).contains("_")
+
+        val prefix = name.substringBeforeLast("_")
+        assertThat(prefix).isNotEmpty()
+
+        val postfixStr = name.substringAfterLast("_")
+        val postfix = postfixStr.toIntOrNull()
+        assertThat(postfix).isNotNull()
+        assertThat(postfix).isAtLeast(AuracastMicService.BROADCAST_NAME_POSTFIX_MIN)
+        assertThat(postfix).isAtMost(AuracastMicService.BROADCAST_NAME_POSTFIX_MAX)
+        assertThat(name.toByteArray(Charsets.UTF_8).size)
+            .isAtMost(AuracastMicService.BROADCAST_NAME_MAX_LENGTH)
+    }
+
+    @Test
+    fun getDefaultBroadcastName_whenSecurityExceptionThrown_fallsBackToBuildModel() {
+        val mockContext = mock<Context>()
+        val mockBluetoothManager = mock<BluetoothManager>()
+        val mockBluetoothAdapter = mock<BluetoothAdapter>()
+
+        doReturn(mockBluetoothManager)
+            .whenever(mockContext)
+            .getSystemService(BluetoothManager::class.java)
+        doReturn(mockBluetoothAdapter).whenever(mockBluetoothManager).adapter
+        doThrow(SecurityException("Mock permission denied")).whenever(mockBluetoothAdapter).name
+
+        val name = AuracastMicService.getDefaultBroadcastName(mockContext)
+        assertThat(name).contains("_")
+
+        val prefix = name.substringBeforeLast("_")
+        var expectedPrefix = Build.MODEL
+        val maxPrefixLength =
+            AuracastMicService.BROADCAST_NAME_MAX_LENGTH -
+                AuracastMicService.BROADCAST_NAME_POSTFIX_LENGTH
+        while (expectedPrefix.toByteArray(Charsets.UTF_8).size > maxPrefixLength) {
+            val lastCodePoint = expectedPrefix.codePointBefore(expectedPrefix.length)
+            expectedPrefix = expectedPrefix.dropLast(Character.charCount(lastCodePoint))
+        }
+        expectedPrefix = expectedPrefix.trimEnd()
+        assertThat(prefix).isEqualTo(expectedPrefix)
+
+        val postfix = name.substringAfterLast("_").toIntOrNull()
+        assertThat(postfix).isNotNull()
+        assertThat(postfix).isAtLeast(AuracastMicService.BROADCAST_NAME_POSTFIX_MIN)
+        assertThat(postfix).isAtMost(AuracastMicService.BROADCAST_NAME_POSTFIX_MAX)
+        assertThat(name.toByteArray(Charsets.UTF_8).size)
+            .isAtMost(AuracastMicService.BROADCAST_NAME_MAX_LENGTH)
+    }
+
+    @Test
+    fun getDefaultBroadcastName_returnsNameWithUTF8ByteLengthTruncation() {
+        val mockContext = mock<Context>()
+        val mockBluetoothManager = mock<BluetoothManager>()
+        val mockBluetoothAdapter = mock<BluetoothAdapter>()
+
+        // Musical symbol G clef, takes 4 bytes and uses a surrogate pair
+        val testLongName = "\uD834\uDD1E".repeat(15)
+        doReturn(mockBluetoothManager)
+            .whenever(mockContext)
+            .getSystemService(BluetoothManager::class.java)
+        doReturn(mockBluetoothAdapter).whenever(mockBluetoothManager).adapter
+        doReturn(testLongName).whenever(mockBluetoothAdapter).name
+
+        val name = AuracastMicService.getDefaultBroadcastName(mockContext)
+
+        val prefix = name.substringBeforeLast("_")
+
+        assertThat(prefix.toByteArray(Charsets.UTF_8).size)
+            .isAtMost(
+                AuracastMicService.BROADCAST_NAME_MAX_LENGTH -
+                    AuracastMicService.BROADCAST_NAME_POSTFIX_LENGTH
+            )
+
+        // Ensure the last character isn't an invalid isolated high surrogate
+        if (prefix.isNotEmpty()) {
+            val validEnding = !Character.isHighSurrogate(prefix.last())
+            assertThat(validEnding).isTrue()
+        }
+
+        assertThat(name.toByteArray(Charsets.UTF_8).size)
+            .isAtMost(AuracastMicService.BROADCAST_NAME_MAX_LENGTH)
     }
 
     companion object {

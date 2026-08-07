@@ -24,6 +24,7 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.Service
 import android.bluetooth.BluetoothAdapter
+import android.bluetooth.BluetoothManager
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -37,6 +38,7 @@ import android.media.AudioManager
 import android.media.MediaMetadata
 import android.media.session.MediaSession
 import android.media.session.PlaybackState
+import android.os.Build
 import android.os.Bundle
 import android.os.IBinder
 import android.provider.Settings
@@ -197,7 +199,7 @@ open class AuracastMicService : Service() {
         isServiceRunning = true
         val stateIntent = Intent(ACTION_SERVICE_STATE_CHANGED).apply { setPackage(packageName) }
         sendBroadcast(stateIntent)
-        lastBroadcastName = getString(R.string.auracast_mic_title)
+        lastBroadcastName = getDefaultBroadcastName(this)
         lastMicDeviceName = getString(R.string.auracast_mic_default_built_in_mic_name)
         mediaSession = MediaSession(this, "AuracastMicSession").apply { isActive = true }
         loopbackManager = AudioLoopbackManager(this)
@@ -308,8 +310,8 @@ open class AuracastMicService : Service() {
         if (intent.action == ACTION_START_BROADCAST) {
             // Handle incoming Broadcast start configuration
             val broadcastName =
-                intent.getStringExtra(EXTRA_BROADCAST_NAME)
-                    ?: getString(R.string.auracast_mic_default_broadcast_name)
+                intent.getStringExtra(EXTRA_BROADCAST_NAME)?.takeIf { it.isNotBlank() }
+                    ?: lastBroadcastName
             val broadcastCode = intent.getStringExtra(EXTRA_BROADCAST_CODE) ?: ""
             val micDeviceId = intent.getIntExtra(EXTRA_MIC_DEVICE_ID, 0)
             val micDeviceName =
@@ -639,5 +641,33 @@ open class AuracastMicService : Service() {
         val NOTIFICATION_ID = R.string.auracast_mic_title
 
         const val CUSTOM_ACTION_STOP = "action_stop"
+
+        const val BROADCAST_NAME_POSTFIX_MIN = 1000
+        const val BROADCAST_NAME_POSTFIX_MAX = 9999
+        const val BROADCAST_NAME_MAX_LENGTH = 32
+        const val BROADCAST_NAME_POSTFIX_LENGTH = 5
+
+        @SuppressLint("MissingPermission")
+        fun getDefaultBroadcastName(context: Context): String {
+            val phoneName =
+                try {
+                    context.getSystemService(BluetoothManager::class.java)?.adapter?.name?.takeIf {
+                        it.isNotBlank()
+                    }
+                } catch (e: SecurityException) {
+                    Log.w(TAG, "Missing permission to get Bluetooth name", e)
+                    null
+                } ?: Build.MODEL
+
+            val maxPrefixLength = BROADCAST_NAME_MAX_LENGTH - BROADCAST_NAME_POSTFIX_LENGTH
+            var prefix = phoneName
+            while (prefix.toByteArray(Charsets.UTF_8).size > maxPrefixLength) {
+                val lastCodePoint = prefix.codePointBefore(prefix.length)
+                prefix = prefix.dropLast(Character.charCount(lastCodePoint))
+            }
+            prefix = prefix.trimEnd()
+            val randomDigits = (BROADCAST_NAME_POSTFIX_MIN..BROADCAST_NAME_POSTFIX_MAX).random()
+            return "${prefix}_$randomDigits"
+        }
     }
 }
