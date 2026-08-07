@@ -31,6 +31,8 @@ import android.app.privatecompute.PccSandboxManager;
 import android.net.Uri;
 import android.os.OutcomeReceiver;
 
+import androidx.test.core.app.ApplicationProvider;
+
 import com.android.settings.R;
 
 import org.junit.After;
@@ -43,7 +45,6 @@ import org.mockito.Mock;
 import org.mockito.Mockito;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
-import org.robolectric.RuntimeEnvironment;
 import org.robolectric.shadows.ShadowLooper;
 
 import java.io.File;
@@ -75,7 +76,7 @@ public class PccDashboardViewModelTest {
     @Before
     public void setUp() {
         mCloseable = MockitoAnnotations.openMocks(this);
-        mApplication = RuntimeEnvironment.application;
+        mApplication = ApplicationProvider.getApplicationContext();
         doAnswer(
                         invocation -> {
                             Consumer<Integer> callback = invocation.getArgument(1);
@@ -85,8 +86,8 @@ public class PccDashboardViewModelTest {
                 .when(mSandboxManagerWrapper)
                 .getAuditModeStatus(any(), any());
         mViewModel =
-                new PccDashboardViewModel.Factory(mApplication, mSandboxManagerWrapper)
-                        .create(PccDashboardViewModel.class);
+                new PccDashboardViewModelImpl.Factory(mApplication, mSandboxManagerWrapper)
+                        .create(PccDashboardViewModelImpl.class);
         ShadowLooper.idleMainLooper();
     }
 
@@ -294,5 +295,29 @@ public class PccDashboardViewModelTest {
         assertThat(mViewModel.getStatusMessageLiveData().getValue()).isNotNull();
         mViewModel.clearStatusMessage();
         assertThat(mViewModel.getStatusMessageLiveData().getValue()).isNull();
+    }
+
+    @Test
+    public void viewModelCreation_shouldFetchAuditModeStatusAndRefreshMetadata() {
+        PccSandboxManagerWrapper localSandboxWrapper = Mockito.mock(PccSandboxManagerWrapper.class);
+
+        doAnswer(
+                invocation -> {
+                    Consumer<Integer> callback = invocation.getArgument(1);
+                    callback.accept(PccSandboxManager.STATUS_ALL);
+                    return null;
+                })
+                .when(localSandboxWrapper)
+                .getAuditModeStatus(any(), any());
+
+        PccDashboardViewModel localViewModel =
+                new PccDashboardViewModelImpl.Factory(mApplication, localSandboxWrapper)
+                        .create(PccDashboardViewModelImpl.class);
+        ShadowLooper.idleMainLooper();
+
+        verify(localSandboxWrapper).getAuditModeStatus(any(), any());
+        assertThat(localViewModel.getAuditModeStatus()).isEqualTo(PccSandboxManager.STATUS_ALL);
+        assertThat(localViewModel.isLoggingEnabled()).isTrue();
+        verify(localSandboxWrapper).getAuditLogMetadata(any(), any());
     }
 }

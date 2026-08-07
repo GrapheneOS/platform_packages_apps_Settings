@@ -70,11 +70,11 @@ public class AuditLogViewerFragment extends DashboardFragment {
                 mWrapper = new PccSandboxManagerWrapper(getContext());
             }
             mViewModelFactory =
-                    new PccDashboardViewModel.Factory(
+                    new PccDashboardViewModelImpl.Factory(
                             (Application) getContext().getApplicationContext(), mWrapper);
         }
         mViewModel =
-                new ViewModelProvider(this, mViewModelFactory).get(PccDashboardViewModel.class);
+                new ViewModelProvider(this, mViewModelFactory).get(PccDashboardViewModelImpl.class);
         mViewModel.getAuditLogsLiveData().observe(this, this::refreshLogs);
         mViewModel.refreshAuditLogs();
     }

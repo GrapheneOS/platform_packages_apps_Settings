@@ -135,10 +135,11 @@ public class PccDashboardFragment extends DashboardFragment {
         if (mViewModelFactory == null) {
             PccSandboxManagerWrapper wrapper = new PccSandboxManagerWrapper(getContext());
             mViewModelFactory =
-                    new PccDashboardViewModel.Factory(requireActivity().getApplication(), wrapper);
+                    new PccDashboardViewModelImpl.Factory(
+                            requireActivity().getApplication(), wrapper);
         }
         mDashboardViewModel =
-                new ViewModelProvider(this, mViewModelFactory).get(PccDashboardViewModel.class);
+                new ViewModelProvider(this, mViewModelFactory).get(PccDashboardViewModelImpl.class);
 
         setupPreferences();
         observeViewModel();
