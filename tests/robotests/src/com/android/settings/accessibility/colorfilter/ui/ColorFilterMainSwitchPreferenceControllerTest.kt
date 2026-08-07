@@ -18,18 +18,24 @@ package com.android.settings.accessibility.colorfilter.ui
 
 import android.content.Context
 import android.provider.Settings
+import androidx.lifecycle.LifecycleOwner
+import androidx.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.testutils.SettingsStoreRule
+import com.android.settingslib.widget.MainSwitchPreference
 import com.google.common.truth.Truth.assertThat
+import com.google.testing.junit.testparameterinjector.TestParameter
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.robolectric.RobolectricTestRunner
+import org.mockito.kotlin.mock
+import org.robolectric.RobolectricTestParameterInjector
+import org.robolectric.shadows.ShadowLooper
 
 /** Tests for [ColorFilterMainSwitchPreferenceController]. */
-@RunWith(RobolectricTestRunner::class)
+@RunWith(RobolectricTestParameterInjector::class)
 class ColorFilterMainSwitchPreferenceControllerTest {
     @get:Rule val settingStoreRule = SettingsStoreRule()
 
@@ -77,6 +83,50 @@ class ColorFilterMainSwitchPreferenceControllerTest {
         controller.setChecked(false)
 
         assertThat(getColorFilterStateInSetting()).isFalse()
+    }
+
+    @Test
+    fun updateState_updatesPreference(@TestParameter isEnabled: Boolean) {
+        setColorFilterStateInSetting(enable = isEnabled)
+        val preference = createAndDisplayPreference()
+
+        controller.updateState(preference)
+
+        assertThat(preference.isChecked).isEqualTo(isEnabled)
+    }
+
+    @Test
+    fun settingsChanged_updatesPreference(@TestParameter wasEnabled: Boolean) {
+        val isEnabled = !wasEnabled
+        setColorFilterStateInSetting(enable = wasEnabled)
+        val preference = createAndDisplayPreference()
+        controller.onStart(mock<LifecycleOwner>())
+
+        setColorFilterStateInSetting(enable = isEnabled)
+        ShadowLooper.idleMainLooper()
+
+        assertThat(preference.isChecked).isEqualTo(isEnabled)
+        controller.onStop(mock<LifecycleOwner>())
+    }
+
+    private fun createAndDisplayPreference(): MainSwitchPreference {
+        val preferenceManager = PreferenceManager(context)
+        val screen = preferenceManager.createPreferenceScreen(context)
+        val preference =
+            MainSwitchPreference(context).apply {
+                this.key = this@ColorFilterMainSwitchPreferenceControllerTest.key
+            }
+        screen.addPreference(preference)
+        controller.displayPreference(screen)
+        return preference
+    }
+
+    @Test
+    fun isChecked_featureOff_whenPeeking_returnsTrue() {
+        setColorFilterStateInSetting(enable = false)
+        controller.isPeeking = true
+
+        assertThat(controller.isChecked).isTrue()
     }
 
     private fun setColorFilterStateInSetting(enable: Boolean) {

@@ -17,22 +17,48 @@
 package com.android.settings.accessibility.colorfilter.ui
 
 import android.content.Context
+import androidx.lifecycle.DefaultLifecycleObserver
+import androidx.lifecycle.LifecycleOwner
+import androidx.preference.Preference
+import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
 import com.android.settings.core.TogglePreferenceController
+import com.android.settingslib.datastore.HandlerExecutor
+import com.android.settingslib.datastore.KeyedObserver
 
 class ColorFilterMainSwitchPreferenceController(context: Context, key: String) :
-    TogglePreferenceController(context, key) {
+    TogglePreferenceController(context, key), DefaultLifecycleObserver, KeyedObserver<String> {
 
     private val dataStore = ColorFilterDataStore(context)
+    private var preference: Preference? = null
+    var isPeeking = false
+
+    override fun displayPreference(screen: PreferenceScreen) {
+        super.displayPreference(screen)
+        preference = screen.findPreference(preferenceKey)
+    }
+
+    override fun onStart(owner: LifecycleOwner) {
+        dataStore.addObserver(preferenceKey, this, HandlerExecutor.main)
+    }
+
+    override fun onStop(owner: LifecycleOwner) {
+        dataStore.removeObserver(preferenceKey, this)
+    }
+
+    override fun onKeyChanged(key: String, reason: Int) {
+        if (key == preferenceKey) {
+            updateState(preference)
+        }
+    }
 
     override fun getAvailabilityStatus(): Int = AVAILABLE
 
     override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_accessibility
 
-    override fun isChecked(): Boolean {
-        return dataStore.getBoolean(preferenceKey) ?: false
-    }
+    override fun isChecked(): Boolean =
+        isPeeking || dataStore.getBoolean(preferenceKey) == true
 
     override fun setChecked(isChecked: Boolean): Boolean {
         dataStore.setBoolean(preferenceKey, isChecked)
