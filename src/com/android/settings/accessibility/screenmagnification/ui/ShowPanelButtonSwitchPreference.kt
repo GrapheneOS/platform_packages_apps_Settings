@@ -18,11 +18,11 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.provider.Settings
+import android.view.accessibility.Flags
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.internal.accessibility.common.ShortcutConstants
 import com.android.internal.accessibility.util.ShortcutUtils
 import com.android.settings.R
-import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.FULLSCREEN
 import com.android.settings.accessibility.extensions.isInSetupWizard
@@ -95,7 +95,7 @@ class ShowPanelButtonSwitchPreference :
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
-        return AccessibilityUtil.isMagnificationNewSettingsPageEnabled() &&
+        return Flags.enableMagnificationNewSettingsPage() &&
             !context.isInSetupWizard() &&
             context.isWindowMagnificationSupported()
     }
