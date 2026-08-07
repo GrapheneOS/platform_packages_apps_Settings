@@ -16,7 +16,6 @@
 
 package com.android.settings.appfunctions
 
-import com.android.server.connectivity.Flags as ConnectivityFlags
 import com.android.settings.IccLockApiScreen
 import com.android.settings.TrustedCredentialsScreenApi
 import com.android.settings.UserCredentialsScreenApi
@@ -176,7 +175,6 @@ import com.android.settings.inputmethod.NewKeyboardLayoutPickerApiScreen
 import com.android.settings.inputmethod.PhysicalKeyboardApiScreen
 import com.android.settings.inputmethod.SpellCheckerApiScreen
 import com.android.settings.inputmethod.UserDictionaryListApiScreen
-import com.android.settings.language.LanguageAndRegionApiFirstScreen
 import com.android.settings.language.LanguageAndRegionScreen
 import com.android.settings.localepicker.SystemLocalePickerApiFirstScreen
 import com.android.settings.localepicker.TermsOfAddressApiFirstScreen
@@ -197,6 +195,7 @@ import com.android.settings.network.NetworkProviderScreen
 import com.android.settings.network.apn.ApnEditScreenApi
 import com.android.settings.network.apn.ApnSettingsScreen
 import com.android.settings.network.ethernet.EthernetScreen
+import com.android.settings.network.isSyncAirplaneModeWithWatchesEnabled
 import com.android.settings.network.telephony.CellularSecurityScreenApi
 import com.android.settings.network.telephony.MobileNetworkScreen
 import com.android.settings.network.telephony.MobileNetworkScreenApi
@@ -261,6 +260,7 @@ import com.android.settings.sound.MediaControlsScreen
 import com.android.settings.spa.app.appcompat.UserAspectRatioAppApiScreen
 import com.android.settings.spa.app.appcompat.UserAspectRatioAppsApiScreen
 import com.android.settings.spa.app.battery.AppBatteryUsageListApiScreen
+import com.android.settings.spa.app.catalyst.AllAppListApiScreen
 import com.android.settings.spa.app.catalyst.AllAppsScreen
 import com.android.settings.spa.app.catalyst.AppInfoScreen
 import com.android.settings.spa.app.catalyst.AppInfoStorageScreen
@@ -372,7 +372,6 @@ private fun getCatalystScreenConfigs() =
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = LanguageAndRegionScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = LanguageAndRegionApiFirstScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = RegionPickerApiFirstScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ModuleLicensesScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = LegalSettingsScreen.KEY),
@@ -427,7 +426,7 @@ private fun getCatalystScreenConfigs() =
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
         ),
         PerScreenCatalystConfig(
-            enabled = ConnectivityFlags.syncAirplaneModeWithWatches(),
+            enabled = isSyncAirplaneModeWithWatchesEnabled(),
             screenKey = AirplaneModeSettingsScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
         ),
@@ -529,6 +528,11 @@ private fun getCatalystScreenConfigs() =
             enabled = true,
             screenKey = AppStorageAppListScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_STORAGE),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = AllAppListApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
         PerScreenCatalystConfig(
             enabled = true,

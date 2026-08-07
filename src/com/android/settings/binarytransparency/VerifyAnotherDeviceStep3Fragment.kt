@@ -24,6 +24,7 @@ import android.util.Size
 import android.view.LayoutInflater
 import android.view.TextureView
 import android.view.View
+import android.text.Layout
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.fragment.app.Fragment
@@ -33,6 +34,7 @@ import com.android.settingslib.qrcode.QrCamera
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
+import com.google.android.setupdesign.template.HeaderMixin
 
 /** Fragment for step 3 of verifying the device with another device. */
 class VerifyAnotherDeviceStep3Fragment :
@@ -54,6 +56,9 @@ class VerifyAnotherDeviceStep3Fragment :
         super.onViewCreated(view, savedInstanceState)
 
         val glifLayout = view.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+        val headerMixin = glifLayout.getMixin(HeaderMixin::class.java)
+        headerMixin?.textView?.hyphenationFrequency = Layout.HYPHENATION_FREQUENCY_NONE
+
         val mixin = glifLayout.getMixin(FooterBarMixin::class.java)
 
         mixin.secondaryButton =

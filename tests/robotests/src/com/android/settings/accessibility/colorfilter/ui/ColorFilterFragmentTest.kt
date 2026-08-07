@@ -23,12 +23,15 @@ import androidx.fragment.app.testing.FragmentScenario
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 /** Tests for [ColorFilterFragment]. */
 @RunWith(RobolectricTestRunner::class)
@@ -75,6 +78,95 @@ class ColorFilterFragmentTest {
         assertThat(TestFragment().testGetPreferenceScreenResId())
             .isEqualTo(R.xml.color_filter_settings)
     }
+
+    @Test
+    @Config(qualifiers = "w400dp-h800dp")
+    fun onStart_setsPinnedHeaderViewWithPreviewPager() {
+        val viewPager =
+            fragment?.view?.findViewById<androidx.viewpager.widget.ViewPager>(R.id.preview_pager)
+        assertThat(viewPager).isNotNull()
+    }
+
+    @Test
+    @Config(qualifiers = "w400dp-h800dp")
+    fun onStart_subPageNavigation_doesNotDuplicatePinnedHeader() {
+        var pinnedHeaderChildCount = 0
+        fragScenario?.onFragment { frag ->
+            val pinnedHeader = frag.view?.findViewById<android.view.ViewGroup>(R.id.pinned_header)
+            pinnedHeaderChildCount = pinnedHeader?.childCount ?: 0
+        }
+        assertThat(pinnedHeaderChildCount).isEqualTo(1)
+
+        // Navigation: onStop (moves to CREATED state)
+        fragScenario?.moveToState(Lifecycle.State.STARTED)
+        // Returns from sub-page: onStart (moves to RESUMED state)
+        fragScenario?.moveToState(Lifecycle.State.RESUMED)
+
+        fragScenario?.onFragment { frag ->
+            val pinnedHeader = frag.view?.findViewById<android.view.ViewGroup>(R.id.pinned_header)
+            pinnedHeaderChildCount = pinnedHeader?.childCount ?: 0
+        }
+
+        // Still 1, did not add another pinned header child
+        assertThat(pinnedHeaderChildCount).isEqualTo(1)
+    }
+
+    @Test
+    @Config(qualifiers = "w800dp-h400dp")
+    fun onStart_whenHeightIsLimited_usesInlinePreference() {
+        fragScenario?.onFragment { frag ->
+            val inlinePref =
+                frag.preferenceScreen.findPreference<androidx.preference.Preference>(
+                    "preview_preference"
+                )
+            assertThat(inlinePref).isNotNull()
+
+            val existingPager =
+                frag.view?.findViewById<androidx.viewpager.widget.ViewPager>(R.id.preview_pager)
+            assertThat(existingPager).isNull() // Pinned header should not be present
+        }
+    }
+
+    @Test
+    fun startsPeeking_disablesSettings() {
+        SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+
+        fragment?.setPeeking(context, true)
+
+        assertThat(isSettingEnabled()).isEqualTo(false)
+    }
+
+    @Test
+    fun startsPeeking_colorFilterOff_doesNotEnablePeeking() {
+        SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, false)
+
+        fragment?.setPeeking(context, true)
+
+        assertThat(isSettingEnabled()).isEqualTo(false)
+    }
+
+    @Test
+    fun endsPeeking_restoresSettings() {
+        SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+        fragment?.setPeeking(context, true)
+
+        fragment?.setPeeking(context, false)
+
+        assertThat(isSettingEnabled()).isEqualTo(true)
+    }
+
+    @Test
+    fun onStop_isPeeking_endsPeekingAndRestoresSettings() {
+        SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+        fragment?.setPeeking(context, true)
+
+        fragScenario?.moveToState(Lifecycle.State.CREATED)
+
+        assertThat(isSettingEnabled()).isEqualTo(true)
+    }
+
+    private fun isSettingEnabled(): Boolean? =
+        SettingsSecureStore.get(context).getBoolean(ColorFilterDataStore.KEY_ENABLED)
 
     private class TestFragment : ColorFilterFragment() {
         fun testGetPreferenceScreenResId(): Int = getPreferenceScreenResId()

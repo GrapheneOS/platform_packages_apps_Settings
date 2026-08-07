@@ -54,10 +54,15 @@
         settings:controller="com.android.settings.inputmethod.TouchpadThreeFingerTapPreferenceController"
         android:order="37"/>
 
-    <com.android.settings.widget.SeekBarPreference
+    <com.android.settingslib.widget.SliderPreference
         android:key="touchpad_pointer_speed"
         android:title="@string/trackpad_pointer_speed"
+        settings:seekBarIncrement="1"
         android:order="40"
+        settings:iconEnd="@drawable/ic_add_24dp"
+        settings:iconStart="@drawable/ic_remove_24dp"
+        settings:iconEndContentDescription="@string/trackpad_pointer_speed_make_faster_desc"
+        settings:iconStartContentDescription="@string/trackpad_pointer_speed_make_slower_desc"
         android:selectable="false"
         settings:controller="com.android.settings.inputmethod.TouchpadPointerSpeedPreferenceController"/>
 
@@ -90,10 +95,15 @@
         settings:controller="com.android.settings.inputmethod.MouseScrollingAccelerationPreferenceController"
         android:order="51"/>
 
-    <com.android.settings.widget.SeekBarPreference
+    <com.android.settingslib.widget.SliderPreference
         android:key="mouse_scrolling_speed"
         android:title="@string/mouse_scrolling_speed"
+        settings:seekBarIncrement="1"
         android:order="52"
+        settings:iconEnd="@drawable/ic_add_24dp"
+        settings:iconStart="@drawable/ic_remove_24dp"
+        settings:iconEndContentDescription="@string/mouse_scrolling_speed_make_faster_description"
+        settings:iconStartContentDescription="@string/mouse_scrolling_speed_make_slower_description"
         android:selectable="false"
         settings:controller="com.android.settings.inputmethod.MouseScrollingSpeedPreferenceController"/>
 

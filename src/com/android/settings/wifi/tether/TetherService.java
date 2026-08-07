@@ -211,7 +211,7 @@ public class TetherService extends Service {
                     + mCurrentTethers.get(mCurrentTypeIndex));
         }
         SharedPreferences prefs = getSharedPreferences(PREFS, MODE_PRIVATE);
-        prefs.edit().putString(KEY_TETHERS, tethersToString(mCurrentTethers)).commit();
+        prefs.edit().putString(KEY_TETHERS, tethersToString(mCurrentTethers)).apply();
 
         if (mExpectedProvisionResponseAction != null) {
             unregisterReceiver(mReceiver);

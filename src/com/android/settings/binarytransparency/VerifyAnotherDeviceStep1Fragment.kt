@@ -17,6 +17,7 @@
 package com.android.settings.binarytransparency
 
 import android.os.Bundle
+import android.text.Layout
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -26,6 +27,7 @@ import com.android.settings.binarytransparency.VerifyAnotherDeviceActivity.Step
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
+import com.google.android.setupdesign.template.HeaderMixin
 
 /** Fragment for step 1 of verifying the device with another device. */
 class VerifyAnotherDeviceStep1Fragment : Fragment() {
@@ -42,6 +44,9 @@ class VerifyAnotherDeviceStep1Fragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         val glifLayout = view.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+        val headerMixin = glifLayout.getMixin(HeaderMixin::class.java)
+        headerMixin?.textView?.hyphenationFrequency = Layout.HYPHENATION_FREQUENCY_NONE
+
         val mixin = glifLayout.getMixin(FooterBarMixin::class.java)
 
         mixin.primaryButton =

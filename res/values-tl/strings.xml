@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Awtomatikong i-on bukas"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Kung io-off ang Bluetooth, mag-o-on ito sa susunod na araw"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Available na device sa malapit"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Ipares ang kanan"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Ipares ang kaliwa"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Ipares ang kabila"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Kahilingan sa pag-access ng mensahe"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Nakikita bilang “<xliff:g id="DEVICE_NAME">^1</xliff:g>” sa iba pang device"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"I-on ang Bluetooth para kumonekta sa ibang device."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"I-on ang Bluetooth para makita ang lahat ng naka-save na device"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Ang iyong mga device"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Magpares ng bagong device"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"I-disable ang Bluetooth A2DP hardware offload"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"I-restart"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Kanselahin"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio mode"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Ipakita ang toggle ng LE audio sa Mga Detalye ng Device"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"I-bypass ang Allowlist ng Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Gamitin ang LE Audio bilang default kahit na hindi pa na-verify ang peripheral ng LE Audio para matugunan ang mga pamantayan sa Allowlist."</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Privacy"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Profile sa trabaho"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Pribadong space"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Gumawa ng hiwalay na space para mag-hide ng mga app kahit kapag nagshe-share ng device"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Ilagay ang mga pribadong app sa hiwalay na space na puwede mong itago o i-lock"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Dapat payagan ng administrator ang paggawa ng Pribadong Space at hindi dapat maubos ang limitasyon sa paggawa ng profile"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Na-disable ng administrator ang paggawa ng Pribadong Space"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Pattern"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Password"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Alisin ang lahat ng uri ng pag-unlock ng device?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Alisin ang screen lock?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Kung aalisin mo ang iyong screen lock, hindi mapoprotektahan ang data mo kung mawala o manakaw ang iyong device.\n\nPosibleng hindi gumana nang maayos ang mga feature at app na nagre-require ng pag-authenticate, tulad ng proteksyon sa pagnanakaw, wallet mo, o pagbabayad nang contactless."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Kung aalisin mo ang iyong screen lock, mao-off ang Pag-unlock Gamit ang Mukha. Hindi mapoprotektahan ang data mo kung mawala o manakaw ang iyong device.\n\nPosibleng hindi gumana nang maayos ang mga feature at app na nagre-require ng pag-authenticate, tulad ng proteksyon sa pagnanakaw, wallet mo, o pagbabayad nang contactless."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Kung aalisin mo ang iyong screen lock, mao-off ang Pag-unlock Gamit ang Fingerprint. Hindi mapoprotektahan ang data mo kung mawala o manakaw ang iyong device.\n\nPosibleng hindi gumana nang maayos ang mga feature at app na nagre-require ng pag-authenticate, tulad ng proteksyon sa pagnanakaw, wallet mo, o pagbabayad nang contactless."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Kung aalisin mo ang iyong screen lock, mao-off ang Pag-unlock Gamit ang Mukha at Fingerprint. Hindi mapoprotektahan ang data mo kung mawala o manakaw ang iyong device.\n\nPosibleng hindi gumana nang maayos ang mga feature at app na nagre-require ng pag-authenticate, tulad ng proteksyon sa pagnanakaw, wallet mo, o pagbabayad nang contactless."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Alisin ang proteksyon ng profile?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Hindi gagana ang mga feature sa pagprotekta sa device nang wala ang iyong screen lock."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Hindi gagana ang mga feature sa pagprotekta ng device nang wala ang iyong lock ng screen.<xliff:g id="EMPTY_LINE">
@@ -2505,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"I-share ang iyong feedback"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Gaano ka nasisiyahan sa pag-magnify?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Sagutan ang survey"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"I-share ang iyong feedback"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Gaano ka nasisiyahan sa pagtatama ng kulay?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Sagutan ang survey"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Kinokontrol ng admin"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Mga na-download na app"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Pang-eksperimento"</string>
@@ -2526,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Snoop log ng Bluetooth HCI na nagfi-filter ng MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Itakda ang filtering mode. (I-disable at i-enable ang Bluetooth para magkabisa ang mga pagbabago)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Itakda ang Bluetooth HCI snoop log mode sa Naka-enable ang Filter para baguhin ang opsyong ito"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Screen reader na pangunahing nakalaan para sa mga taong bulag at malabo ang paningin"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Mag-tap ng mga item sa iyong screen upang marinig ang mga ito na binabasa nang malakas"</string>
@@ -3279,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Network type, pag-encrypt, mga kontrol sa notification"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Nakakatulong ang mga setting na ito na protektahan ang iyong mga tawag, mensahe, at data mula sa mga luma o hindi naka-encrypt na network na puwedeng mag-expose sa iyo sa pagnanakaw ng data o pagsubaybay."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Seguridad ng mobile network"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Mga Notification"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Mga notification at seguridad"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Mga notification sa network"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Maabisuhan kapag kumonekta ang iyong device sa isang hindi naka-encrypt na network, o kapag na-record ng network ang iyong natatanging device o SIM ID"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Pagbuo ng network"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Mga generation ng network"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Iniiwasan ng proteksyon sa 2G network ang mga 2G network, na hindi gaanong secure. Posibleng malimitahan nito ang pagkakonekta sa ilang lugar. Palaging pinapayagan ang 2G para sa mga emergency na tawag, pero posibleng hindi kumonekta ang mga tawag kung naka-roaming ka sa ibang bansa."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Proteksyon sa 2G network"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Timeline ng seguridad ng SIM"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Tingnan ang detalyadong listahan ng mga event ng seguridad para sa iyong mga SIM"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Impormasyon sa seguridad ng <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ito ang pangkalahatang-ideya ng mga cipher ng pag-encrypt para sa kasalukuyang koneksyon sa SIM na ito. Kung hindi kailanman nakabuo ng koneksyon gamit ang isang partikular na generation ng network, posibleng may mga nawawalang cipher."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G na pag-encrypt"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G na pag-encrypt"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G na pag-encrypt"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G na pag-encrypt"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Tawag at SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Data (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Pagsisimula ng tawag (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Data ng tawag (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Pagsisimula ng emergency na tawag (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Data ng emergency na tawag (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Pag-authenticate ng data (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Paglilipat ng data (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cipher: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nPag-verify: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Timeline ng seguridad ng SIM"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Nasa ibaba ang lahat ng event tungkol sa seguridad na na-detect ng iyong cellular modem. Puwede mong i-filter ang mga event ayon sa SIM card, kung marami kang SIM card na naka-install at aktibo."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Lahat ng SIM card"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Hindi Alam na Na-record"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"Na-record ang IMSI"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"Na-record ang IMEI"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"Na-record ang SUCI"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Nakakonekta sa naka-encrypt na network"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Nakakonekta sa hindi naka-encrypt na network"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Ang downgrade attack"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Ang pag-downgrade sa 2G attack"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Ang pag-downgrade sa 3G attack"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Ang pag-downgrade sa 4G attack"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Ang imprisonment attack"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"Ang DOS attack"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Isang pekeng base station"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Ang jamming attack"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Ang attack sa pagsubaybay sa lokasyon"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Hindi na-authenticate na SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Hindi na-authenticate na mensaheng pang-emergency"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"ay hindi na nade-detect."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"ang na-detect."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"ang na-detect at na-block."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"ang na-detect at napigilan."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Walang nakitang resulta"</string>
+    <string name="today" msgid="4745902324209127449">"Ngayon"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Kahapon"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Pag-encrypt"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Mga generation ng network"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Puwede mong i-configure ang bawat naka-install na SIM card para kumonekta lang sa mga network na may suporta sa 3G, 4G, at 5G. Hindi kokonekta ang SIM sa mga mas luma at hindi secure na 2G network. Posibleng malimitahan ng setting na ito ang iyong pagkakonekta sakaling 2G lang ang available na network. Sakaling magkaroon ng emergency, puwedeng gamitin ang 2G."</string>
@@ -3749,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Mga nakakonektang device"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, pagpapares"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Pag-cast, pag-print, pag-share, mga cross-device na serbisyo"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, driving mode, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, driving mode"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3757,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, driving mode"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Device at mga accessory"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, keyboard, display, tunog, pag-print"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Liwanag, kulay, dark theme, lock screen, text"</string>
@@ -4693,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Payagan ang agent na ito na ma-access ang impormasyon o umaksyon sa mga app"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Access ng agent"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Mga agent na puwedeng mag-access ng impormasyon o umaksyon sa app na ito"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"I-delete"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Payagan ang pag-log ng data"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Mag-log at magsuri ng data na lumalabas sa Private Compute Core. \n\n "<annotation id="url">"Alamin ang Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Limitado"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Subset ng data ng mga log na hanggang 3 araw o 100MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detalyado"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Nagtatala ng kumpletong raw data nang hanggang 12 oras o 100MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Pag-download ng mga log"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Pag-download ng mga log"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Pag-download ng mga log"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Mga log ng buod"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Tingnan ang buod"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Mga log ng Proactive na Tulong"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"I-download"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Dina-download ang mga log…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Na-download ang mga log"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Hindi na-download ang mga log"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Hindi nakopya ang mga log"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Hindi na-load ang mga log"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Hindi na-load ang metadata ng log"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Hindi na-update ang status ng pag-log"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Hindi na-clear ang mga log"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Walang available na log"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Lumipat sa detalyadong pag-log?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Kina-capture ng detalyadong pag-log ang kumpletong raw data na posibleng may kasamang sensitibong impormasyon"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Lumipat"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"I-off ang pag-log ng data?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Kung io-off mo ang pag-log, made-delete ang iyong mga kasalukuyang log."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"I-off"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Buod ng query"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Hindi alam"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Actor"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Uri ng Entry"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Feature"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Timestamp"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Trigger"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Egress Package"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Egressed Query"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Sagot"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway Network"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proactive na Tulong"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"I-unset"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"100MB ang max total file size ng log, pagkatapos, papalitan ng mas bagong log ang luma\n\nHuling Entry: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nLaki ng file: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Walang naitalang entry sa log"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"I-tap upang paganahin"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Mag-double tap kahit saan sa screen upang paganahin ang device"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Pagbubukas ng mga link"</string>
@@ -4927,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistant, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Payagan ang pamamahala sa audio ng assistant"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Payagan ang app na ito na pamahalaan ang audio ng assistant sa device na ito."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Pamahalaan ang mga contact"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"mga contact, tao, address book"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Magbigay ng access para mapamahalaan ang lahat ng contact"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Payagan ang app na ito na basahin, baguhin, at i-delete ang lahat ng contact sa device na ito, kasama ang mga nauugnay na volume ng storage. Puwede ring i-access ng app na ito ang impormasyon tungkol sa iyong mga nakakonektang tao na ibinigay mula sa mga app. Kung ibibigay, puwedeng i-access ng app na ito ang mga contact anumang oras."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Payagan para mapamahalaan ang lahat ng file"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Payagan ang app na ito na basahin, baguhin, at i-delete ang lahat ng file sa device na ito o sa anumang nakakonektang storage volume. Kung pagbibigyan ito, puwedeng mag-access ng mga file ang app nang hindi mo nalalaman."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Makaka-access sa lahat ng file"</string>
@@ -5000,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Payagan ang pagbago sa mga setting ng system"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Nagbibigay-daan ang pahintulot na ito sa isang app na baguhin ang mga setting ng system."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Payagan mula sa source na ito"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Payagan ang app na ito na mag-install ng iba pang app"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Palaging payagan"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Tanungin palagi"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Hindi mababago ang mga setting na ito habang may aktibong tawag."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Posibleng mailagay sa panganib ang iyong device at data kapag pinayagan ang source na ito na mag-install ng mga app."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Dobleng pag-twist para sa camera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Buksan ang camera app sa pamamagitan ng pag-twist sa iyong kamay nang dalawang beses"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Laki ng display"</string>
@@ -5045,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Para mapanatiling secure ang iyong device, inirerekomenda ng Advanced na Proteksyon na huwag awtomatikong kumonekta sa mga naturang hindi secure na network."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Bumalik"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"I-on pa rin"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Matuto pa tungkol sa Advanced na Proteksyon"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"I-off"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"I-on"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Ipakita"</string>
@@ -5213,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Maaaring kailanganin mong magbayad para sa Premium SMS at isasama ito sa mga singilin ng iyong carrier. Kung ie-enable mo ang pahintulot para sa isang app, magagawa mong magpadala ng premium SMS gamit ang app na iyon."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium na SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Naka-off"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Ipares para kumonekta"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name}, at {count,plural, =1{1 pang device}one{# pang device}other{# pang device}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Nakakonekta sa <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Nakakonekta ang <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Nakadiskonekta ang <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6111,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Kalimutan ang <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Kalimutan"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Ang koneksyon ay pinapamahalaan ng"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Mga virtual na device"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultra-Wideband (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Nakakatulong sa pagtukoy ng relatibong posisyon ng mga kalapit na device na may UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"I-off ang airplane mode para magamit ang UWB"</string>
@@ -6457,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Naka-block (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"May mga limitasyon (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Lahat ng app"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# minuto}one{# minuto}other{# na minuto}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# oras}one{# oras}other{# na oras}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6467,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Walang limitasyon sa oras"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Magtakda ng limitasyon sa oras (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# oras mag-swipe pataas o mag-swipe pababa para i-adjust ang value ng mga oras}one{# oras mag-swipe pataas o mag-swipe pababa para i-adjust ang value ng mga oras}other{# na oras mag-swipe pataas o mag-swipe pababa para i-adjust ang value ng mga oras}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuto mag-swipe pataas o mag-swipe pababa para i-adjust ang value ng mga minuto}one{# minuto mag-swipe pataas o mag-swipe pababa para i-adjust ang value ng mga minuto}other{# na minuto mag-swipe pataas o mag-swipe pababa para i-adjust ang value ng mga minuto}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Mga detalye ng app"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Sa device na ito lang nalalapat ang mga pagbabago sa mga setting ng app na ito"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Palaging available ang mga system app at hindi puwedeng magkaroon ng mga limitasyon sa oras o ma-block ang mga ito"</string>
@@ -6700,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Naka-off ang Bluetooth"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Hindi napili ang larawan"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Hindi na pamamahalaan ng application na <xliff:g id="APP_NAME">%1$s</xliff:g> ang <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Mga Companion Device"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Pamahalaan ang mga device na nauugnay sa iyong device."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device na screen automation"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Payagan ang AI automation na aware sa konteksto"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive na Tulong"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"I-sync ang data ng konteksto para naka-personalize"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Ang iyong mga device"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Cross device na screen automation"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Payagan ang access kung na-unlock ang telepono"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuto"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuto"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuto"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuto"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d minuto ang nakalipas"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Para sa iyong seguridad, mga request lang sa cross-device na screen automation ang tinatanggap ng device na ito. Tinitiyak nitong mananatiling protektado ang iyong device kapag hindi aktibong ginagamit."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Nalalapat sa mga sasakyan, TV, at iba pang device na walang pag-authenticate gamit ang biometric"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Tinutulungan ka ng cross-device na screen automation na tapusin ang mga gawain sa iyong device kahit naka-lock ito.\nPara sa mga device na walang pag-authenticate gamit ang biometric tulad ng ilang TV at sasakyan, puwede mong i-require na naka-unlock ang iyong device. Para sa iyong seguridad, puwede mong "<annotation id="link">"baguhin ang limitasyon sa oras"</annotation>" anumang oras."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Audio Stream"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"I-tap para makinig sa Auracast sa mga LE Audio earbud"</string>
@@ -6750,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Natapos na ang audio stream"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive na Tulong"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Ginagamit ng Proactive na Tulong ang nasa screen mo, iyong mga notification, at impormasyon mula sa mga app na pinili mo para makapagpakita sa iyo ng mga suhestyon sa tamang pagkakataon."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Matuto pa tungkol sa mga feature na gumagamit ng Proactive na Tulong"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Gamitin ang Proactive na Tulong"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Sinusuportahan dapat ng device ang Proactive na Tulong"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Hindi available ang Proactive na Tulong sa device na ito"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Mga nakakonektang app"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Piliin kung aling mga app ang puwedeng gamitin ng Proactive na Tulong para sa mga suhestyon"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"App na magagamit ng Proactive na Tulong"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Mga detalye ng store"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Nakarehistro sa Android ang app store na ito"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Impormasyon ng store"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Mga tuntunin, patakaran, at suporta ng store"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Nakarehistro sa Android ang app store na ito at puwede itong mag-install at mamahala ng mga app sa iyong device. Pinapamahalaan ng developer ang anumang review, pag-download, at update sa app."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Matuto pa"</string>
 </resources>

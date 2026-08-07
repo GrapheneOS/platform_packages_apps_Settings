@@ -35,6 +35,7 @@ import com.android.settings.R
 import com.android.settings.Utils as SettingsUtils
 import com.android.settings.core.TogglePreferenceController
 import com.android.settings.password.PasswordUtils
+import com.android.settings.slices.SliceBackgroundWorker
 import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settingslib.widget.MainSwitchPreference
 
@@ -92,10 +93,19 @@ class TopLevelBluetoothMainSwitchPreferenceController(context: Context, preferen
 
     override fun setChecked(isChecked: Boolean): Boolean {
         val adapter = bluetoothAdapter ?: return false
+        when (adapter.state) {
+            BluetoothAdapter.STATE_TURNING_ON,
+            BluetoothAdapter.STATE_TURNING_OFF -> return false
+        }
         return if (isChecked) adapter.enable() else adapter.disable()
     }
 
     override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_bluetooth
+
+    override fun hasAsyncUpdate(): Boolean = true
+
+    override fun getBackgroundWorkerClass(): Class<out SliceBackgroundWorker<*>>? =
+        BluetoothSwitchSliceWorker::class.java
 
     @VisibleForTesting
     fun handleStateChanged(state: Int) {

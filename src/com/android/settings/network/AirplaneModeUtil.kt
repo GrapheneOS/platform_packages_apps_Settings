@@ -26,6 +26,15 @@ import android.os.UserHandle.USER_ALL
 import com.android.server.connectivity.Flags
 import com.android.settings.R
 
+/** Safely checks if syncAirplaneModeWithWatches flag is enabled. */
+fun isSyncAirplaneModeWithWatchesEnabled(): Boolean {
+    return try {
+        Flags.syncAirplaneModeWithWatches()
+    } catch (e: NoClassDefFoundError) {
+        false
+    }
+}
+
 /** Returns whether the airplane mode is eligible to be shown. */
 fun Context.isAirplaneModeEligible() =
     resources.getBoolean(R.bool.config_show_toggle_airplane) &&
@@ -33,7 +42,7 @@ fun Context.isAirplaneModeEligible() =
 
 /** Returns whether there is a paired watch for airplane mode sync. */
 fun Context.hasPairedWatchForAirplaneModeSync() =
-    Flags.syncAirplaneModeWithWatches() &&
+    isSyncAirplaneModeWithWatchesEnabled() &&
         android.companion.Flags.enableDataSync() &&
         getSystemService(CompanionDeviceManager::class.java).run {
             val selfSupported =

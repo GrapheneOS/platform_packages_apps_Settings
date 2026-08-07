@@ -17,16 +17,36 @@
 package com.android.settings.accessibility.colorfilter.ui
 
 import android.app.settings.SettingsEnums
+import android.content.Context
 import android.os.Bundle
 import android.view.View
+import androidx.preference.Preference
+import androidx.viewpager.widget.ViewPager
 import com.android.settings.R
+import com.android.settings.accessibility.colorcorrection.ui.ColorCorrectionPreviewHelper
+import com.android.settings.accessibility.colorcorrection.ui.ViewPagerPreviewPreference
+import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
+import com.android.settings.accessibility.shared.utils.PreviewPagerController
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settings.search.BaseSearchIndexProvider
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.search.SearchIndexable
+import java.lang.ref.WeakReference
 
 // LINT.IfChange
 @SearchIndexable
 open class ColorFilterFragment : DashboardFragment() {
+
+    private var controllerRef: WeakReference<PreviewPagerController>? = null
+    private var inlinePreviewPreference: ViewPagerPreviewPreference? = null
+    private var mainSwitchPreferenceController: ColorFilterMainSwitchPreferenceController? = null
+    private var enabledBeforePeeking = false
+    private var isPeeking = false
+
+    override fun onAttach(context: Context) {
+        super.onAttach(context)
+        mainSwitchPreferenceController = use(ColorFilterMainSwitchPreferenceController::class.java)
+    }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
@@ -34,6 +54,98 @@ open class ColorFilterFragment : DashboardFragment() {
         if (rootView != null) {
             rootView.accessibilityPaneTitle =
                 getString(R.string.accessibility_display_color_filter_preference_title)
+        }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        if (ColorCorrectionPreviewHelper.shouldUseStickyHeader(requireContext())) {
+            setupStickyHeader()
+        } else {
+            setupInlinePreview()
+        }
+    }
+
+    private fun setupStickyHeader() {
+        removeInlinePreview()
+        val fragmentView = view ?: return
+        val existingPager = fragmentView.findViewById<ViewPager>(R.id.preview_pager)
+        val controller = controllerRef?.get()
+
+        if (existingPager == null) {
+            val headerView = setPinnedHeaderView(R.layout.color_correction_preview)
+            setupPreviewController(headerView)
+        } else if (controller == null || controller.viewPager != existingPager) {
+            val headerView = (existingPager.parent as? View) ?: fragmentView
+            setupPreviewController(headerView)
+        } else {
+            controller.update()
+        }
+    }
+
+    private fun removePinnedHeaderView() {
+        val pinnedHeader = view?.findViewById<android.view.ViewGroup>(R.id.pinned_header)
+        pinnedHeader?.removeAllViews()
+    }
+
+    private fun setupInlinePreview() {
+        removePinnedHeaderView()
+        if (inlinePreviewPreference == null) {
+
+            inlinePreviewPreference =
+                ViewPagerPreviewPreference(requireContext()).apply {
+                    key = PREVIEW_PREF_KEY
+                    order = -1
+                    onPeekingChanged = { peeking -> setPeeking(requireContext(), peeking) }
+                }
+        }
+        val screen = preferenceScreen
+        if (screen.findPreference<Preference>(PREVIEW_PREF_KEY) == null) {
+            screen.addPreference(inlinePreviewPreference!!)
+        }
+    }
+
+    private fun removeInlinePreview() {
+        inlinePreviewPreference?.let { preferenceScreen.removePreference(it) }
+    }
+
+    private fun setupPreviewController(headerView: View) {
+        controllerRef?.get()?.destroy()
+        val controller =
+            ColorCorrectionPreviewHelper(requireContext()) { peeking ->
+                    setPeeking(requireContext(), peeking)
+                }
+                .setup(headerView)
+        controllerRef = WeakReference(controller)
+    }
+
+    override fun onStop() {
+        super.onStop()
+        setPeeking(requireContext(), false)
+    }
+
+    /** Sets the peek comparison state. */
+    fun setPeeking(context: Context, peeking: Boolean): Boolean {
+        if (peeking) {
+            val isEnabled =
+                SettingsSecureStore.get(context).getBoolean(ColorFilterDataStore.KEY_ENABLED) ==
+                    true
+            if (isEnabled) {
+                this.isPeeking = true
+                enabledBeforePeeking = true
+                SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, false)
+                mainSwitchPreferenceController?.isPeeking = true
+                return true
+            }
+            return false
+        } else {
+            this.isPeeking = false
+            if (enabledBeforePeeking) {
+                SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+                enabledBeforePeeking = false
+            }
+            mainSwitchPreferenceController?.isPeeking = false
+            return false
         }
     }
 
@@ -45,6 +157,7 @@ open class ColorFilterFragment : DashboardFragment() {
 
     companion object {
         private const val TAG = "ColorFilterFragment"
+        private const val PREVIEW_PREF_KEY = "preview_preference"
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER = BaseSearchIndexProvider(R.xml.color_filter_settings)

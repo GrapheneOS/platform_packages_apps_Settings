@@ -108,18 +108,23 @@
         android:singleLineTitle="false"
         android:order="65"/>
 
-    <com.android.settingslib.RestrictedSwitchPreference
-        android:key="user_settings_add_users_when_locked"
-        android:title="@string/user_add_on_lockscreen_menu"
-        android:singleLineTitle="false"
-        android:order="105"
-        settings:allowDividerAbove="true"/>
+    <PreferenceCategory
+        android:key="user_settings_category"
+        android:order="100">
 
-    <com.android.settingslib.RestrictedPreference
-        android:key="timeout_to_dock_user_preference"
-        android:title="@string/switch_to_dock_user_when_docked"
-        android:order="106"
-        android:fragment="com.android.settings.users.TimeoutToDockUserSettings"
-        settings:controller="com.android.settings.users.TimeoutToDockUserPreferenceController"/>
+        <com.android.settingslib.RestrictedSwitchPreference
+            android:key="user_settings_add_users_when_locked"
+            android:title="@string/user_add_on_lockscreen_menu"
+            android:singleLineTitle="false"
+            android:order="105"/>
+
+        <com.android.settingslib.RestrictedPreference
+            android:key="timeout_to_dock_user_preference"
+            android:title="@string/switch_to_dock_user_when_docked"
+            android:order="106"
+            android:fragment="com.android.settings.users.TimeoutToDockUserSettings"
+            settings:controller="com.android.settings.users.TimeoutToDockUserPreferenceController"/>
+
+    </PreferenceCategory>
 
 </PreferenceScreen>

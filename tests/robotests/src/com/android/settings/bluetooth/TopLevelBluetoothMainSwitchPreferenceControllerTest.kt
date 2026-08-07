@@ -39,6 +39,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
@@ -215,5 +216,29 @@ class TopLevelBluetoothMainSwitchPreferenceControllerTest {
 
         assertThat(controller.isAlwaysDiscoverable(SettingsUtils.SETTINGS_PACKAGE_NAME, ""))
             .isFalse()
+    }
+
+    @Test
+    fun hasAsyncUpdate_returnsTrue() {
+        assertThat(controller.hasAsyncUpdate()).isTrue()
+    }
+
+    @Test
+    fun getBackgroundWorkerClass_returnsBluetoothSwitchSliceWorker() {
+        assertThat(controller.backgroundWorkerClass)
+            .isEqualTo(BluetoothSwitchSliceWorker::class.java)
+    }
+
+    @Test
+    fun setChecked_whenTurningOnOrOff_returnsFalseAndDoesNotCallEnableOrDisable() {
+        mockAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_TURNING_ON }
+        var result = controller.setChecked(true)
+        assertThat(result).isFalse()
+        verify(mockAdapter, never()).enable()
+
+        mockAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_TURNING_OFF }
+        result = controller.setChecked(false)
+        assertThat(result).isFalse()
+        verify(mockAdapter, never()).disable()
     }
 }

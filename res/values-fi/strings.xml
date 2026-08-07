@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Laita automaattisesti päälle huomenna"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Jos laitat Bluetoothin pois päältä, se menee päälle huomenna"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Lähistöllä olevat laitteet"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Liitä oikea korva"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Liitä vasen korva"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Liitä toinen korva"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"MAP-pyyntö"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Muille laitteille näkyvä nimi: <xliff:g id="DEVICE_NAME">^1</xliff:g>"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Ota Bluetooth käyttöön saadaksesi yhteyden muihin laitteisiin."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Laita Bluetooth päälle, niin näet kaikki tallennetut laitteet"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Omat laitteet"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Muodosta uusi laitepari"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Poista käytöstä Bluetooth A2DP ‑laitteiston lähetys"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Käynnistä uudelleen"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Peru"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio ‑tila"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Näytä LE Audio ‑valitsin laitetiedoissa"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Ohita Bluetooth LE Audio ‑sallitut"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Käytä oletuksena LE Audiota, vaikka LE Audio ‑lisälaitteen ei olisi vahvistettu täyttävän sallitut-listan kriteerejä."</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Yksityisyys"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Työprofiili"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Yksityinen tila"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Luo erillinen tila, jotta voit piilottaa sovelluksia myös silloin, kun jaat laitteen"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Pidä yksityiset sovellukset erillisessä tilassa, jonka voit piilottaa tai lukita"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Järjestelmänvalvojan on sallittava yksityisen tilan luominen, eikä profiilien luomiskiintiö saa olla täynnä"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Järjestelmänvalvoja on poistanut yksityisen tilan luomisen käytöstä"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Kuvio"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN-koodi"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Salasana"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Poistetaanko kaikki laitteen lukituksen avaamisvaihtoehdot?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Poistetaanko näytön lukitus?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Jos poistat näytön lukituksen, dataasi ei suojata, jos laite katoaa tai varastetaan.\n\nTodennusta edellyttävät ominaisuudet ja sovellukset (esim. varkauksilta suojautuminen, lompakko tai lähimaksu) eivät välttämättä toimi oikein."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Jos poistat näytön lukituksen, kasvojentunnistusavaus laitetaan pois päältä. Dataasi ei suojata, jos laite katoaa tai varastetaan.\n\nTodennusta edellyttävät ominaisuudet ja sovellukset (esim. varkauksilta suojautuminen, lompakko tai lähimaksu) eivät välttämättä toimi oikein."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Jos poistat näytön lukituksen, sormenjälkiavaus laitetaan pois päältä. Dataasi ei suojata, jos laite katoaa tai varastetaan.\n\nTodennusta edellyttävät ominaisuudet ja sovellukset (esim. varkauksilta suojautuminen, lompakko tai lähimaksu) eivät välttämättä toimi oikein."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Jos poistat näytön lukituksen, kasvojentunnistus- ja sormenjälkiavaus poistetaan käytöstä. Dataasi ei suojata, jos laite katoaa tai varastetaan.\n\nTodennusta edellyttävät ominaisuudet ja sovellukset (esim. varkauksilta suojautuminen, lompakko tai lähimaksu) eivät välttämättä toimi oikein."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Poistetaanko profiilin suojaus?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Laitteen suojausominaisuudet eivät toimi ilman näytön lukitusta."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Laitteen suojausominaisuudet eivät toimi ilman näytön lukitusta.<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM-kortin suojaus"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lukitus"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM-kortin suojaus"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Voit suojata SIM-kortin edellyttämällä PIN-koodia sen lukituksen avaamiseen, kun kortti poistetaan tästä laitteesta"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM-korttia ei voi poistaa tältä laitteelta"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Kun suojaat SIM-kortin PIN-koodilla, se lukittuu, kun käynnistät laitteen uudelleen, palautat tehdasasetukset tai poistat SIM-kortin. Laite avaa SIM-kortin lukituksen oletuksena automaattisesti, kun avaat laitteen lukituksen.\n\nVoit myös avata SIM-kortin lukituksen manuaalisesti syöttämällä PIN-koodin. Manuaalinen suojaus on saatavilla myös eSIMeille.\n\nVoit soittaa hätäpuheluita, vaikka SIM-kortti olisi lukittu."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lukitse SIM-kortti"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN-koodin hakeminen ei onnistunut"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"SIM-kortin PIN-koodi (<xliff:g id="CARRIER_NAME">%1$s</xliff:g>)"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN-koodi: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nÄlä jaa PIN-koodia kenellekään."</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM-kortin käyttö ei edellytä PIN-koodia"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Avaa laitteen lukitus avataksesi SIM-kortin lukituksen"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Avaa SIM-kortin lukitus lisäämällä PIN-koodi"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automaattinen SIM-suojaus edellyttää lukitusnäyttöä, nyt saatavilla vain manuaalinen suojaus"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Laita SIM-kortin suojaus päälle lisäämällä PIN-koodi"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Jatka lisäämällä nykyisen SIM-kortin PIN-koodi"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Anna palautetta"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Kuinka tyytyväinen olet suurennukseen?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Vastaa kyselyyn"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Anna palautetta"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Kuinka tyytyväinen olet värinkorjaukseen?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Vastaa kyselyyn"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Järjestelmänvalvoja hallinnoi tätä asetusta"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Ladatut sovellukset"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Kokeellinen"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetoothin HCI-tarkkailulokin suodatus: MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Aseta suodatus. (Laita Bluetooth pois päältä ja uudelleen päälle, jotta muutokset tulevat voimaan.)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Valitse Bluetoothin HCI-tarkkailulokin tilaksi \"Enabled Filtered\", jotta voit muuttaa tätä"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Näytönlukuohjelma ensisijaisesti näkövammaisille ja heikkonäköisille"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Napauta kohteita näytöllä, niin ne luetaan ääneen"</string>
@@ -3283,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Verkon tyyppi, salaus, ilmoitusvalinnat"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Näiden asetusten avulla voit suojata puhelut, viestit ja datan vanhentuneilta tai salaamattomilta verkoilta, joiden kautta dataa saatetaan varastaa tai valvoa."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobiiliverkon turvallisuus"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Ilmoitukset"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Ilmoitukset ja tietoturva"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Verkon ilmoitukset"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Voit saada ilmoituksen, kun laite muodostaa yhteyden salaamattomaan verkkoon tai kun verkko tallentaa yksilöllisen laite- tai SIM-tunnuksen"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Verkkosukupolvi"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Verkkosukupolvet"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Suojaus 2G-verkoilta välttää vähemmän turvallisia 2G-verkkoja, mikä voi rajoittaa yhteyksiä joissakin paikoissa. 2G sallitaan aina hätäpuheluita varten, mutta puhelut eivät välttämättä yhdisty, jos käytät verkkovierailua ulkomailla."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Suojaus 2G-verkoilta"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM-kortin tietoturva aikajanalla"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Katso tarkka lista SIM-korttien tietoturvatapahtumista"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Turvallisuustiedot: <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Tämä on yhteenveto SIM-kortin nykyisen yhteyden salausmenetelmistä. Jos tietyn verkkosukupolven yhteyttä ei ole koskaan muodostettu, salaukset voivat puuttua."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-salaus"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-salaus"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-salaus"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G-salaus"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Puhelut ja tekstiviestit (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Data (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Puhelun aloitus (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Puheludata (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Hätäpuhelun aloitus (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Hätäpuheludata (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Datan todennus (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Datansiirto (todennuspalvelin)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Salaus: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nTodennus: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"–"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM-kortin tietoturva aikajanalla"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Alla on kaikki mobiiliverkon havaitsemat tietoturvatapahtumat. Voit suodattaa tapahtumia SIM-kortin mukaan, jos sinulla on useita SIM-kortteja asennettuna ja aktiivisena."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Kaikki SIM-kortit"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Tuntematon tallennettu"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI tallennettu"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI tallennettu"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI tallennettu"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Yhdistetty salattuun verkkoon"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Yhdistetty salaamattomaan verkkoon"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Alentamishyökkäys"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G-alentamishyökkäys"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G-alentamishyökkäys"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G-alentamishyökkäys"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Vangitsemishyökkäys"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"Palvelunestohyökkäys"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Valetukiasema"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Häirintähyökkäys"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Sijainninseurantahyökkäys"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Todentamaton tekstiviesti"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Todentamaton hätäviesti"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"ei ole enää havaittavissa."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"on havaittu."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"on havaittu ja estetty."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"on havaittu ja lievennetty."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Ei tuloksia"</string>
+    <string name="today" msgid="4745902324209127449">"Tänään"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Eilen"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Salaus"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Verkkosukupolvet"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Voit määrittää jokaisen asennetun SIM-kortin yhdistämään vain verkkoihin, jotka tukevat 3G‑, 4G‑ ja 5G-verkkoja. SIM-kortti ei yhdistä vanhoihin, turvattomiin 2G-verkkoihin. Tämä asetus voi rajoittaa yhteyksiä, jos ainoa saatavilla oleva verkko on 2G-verkko. 2G-verkkoa voidaan käyttää hätätapauksissa."</string>
@@ -3593,12 +3641,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Vaihda järjestelmänvalvojakäyttäjään telineessä"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Käyttäjä poistettu"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Haluatko poistaa itsesi?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"Poistetaanko käyttäjä?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Poistetaanko profiili?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Poistetaanko työprofiili?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Kaikki sovellukset ja data poistetaan pysyvästi"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Kaikki tämän profiilin sovellukset ja tiedot poistetaan, jos jatkat."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Kaikki tämän profiilin sovellukset ja data, myös työhön liittyvät eSIMit, poistetaan, jos jatkat."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Kaikki sovellukset ja tiedot poistetaan."</string>
@@ -3755,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi,-hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Yhdistetyt laitteet"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, laiteparin muodostus"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Striimaus, tulostus, jakaminen, yhteiset asetukset"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, ajotila, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, ajotila"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3763,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, ajotila"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Laite ja lisävarusteet"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Kosketuslevy, näppäimistö, näyttö, ääni, tulostus"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Kirkkaus, väri, tumma teema, lukitusnäyttö, teksti"</string>
@@ -4699,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Salli agentille pääsy tietoihin tai toimintojen tekeminen sovelluksissa"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Agentin pääsyoikeudet"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agentit, joilla on pääsy tietoihin ja jotka voivat tehdä toimintoja tässä sovelluksessa"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Poista"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Salli datan kirjaaminen"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Kirjaa ja tarkista data, joka poistuu Private Compute Coresta. \n\n "<annotation id="url">"Lue lisää Private Compute Coresta"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Rajoitettu"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Kirjaa enintään 100 MT raakadataa tai enintään kolmen tunnin ajalta"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Yksityiskohtainen"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Kirjaa enintään 100 MT kattavaa raakadataa tai enintään 12 tunnin ajalta"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Lataa lokit"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Lataa lokit"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Lataa lokit"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Yhteenvetolokit"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Näytä yhteenveto"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Proaktiivisen avustuksen lokit"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Lataa"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Ladataan lokeja…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Lokit ladattu"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Lokien lataaminen epäonnistui"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Lokien kopiointi epäonnistui"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Lokien lataaminen epäonnistui"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Lokimetadatan lataaminen epäonnistui"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Kirjaustilan päivittäminen epäonnistui"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Lokien tyhjentäminen epäonnistui"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Lokeja ei ole saatavilla"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Vaihdetaanko yksityiskohtaiseen kirjaamiseen?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Yksityiskohtainen kirjaaminen tallentaa kattavaa raakadataa, joka voi sisältää arkaluontoisia tietoja"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Vaihda"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Laitetaanko datan kirjaaminen pois päältä?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Jos laitat kirjaamisen pois päältä, nykyiset lokit poistetaan."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Laita pois päältä"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Kysely-yhteenveto"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Tuntematon"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Näyttelijä"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Merkintätyyppi"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Ominaisuus"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Aikaleima"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Käynnistin"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Lähtevä paketti"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Lähtevä kysely"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Vastaus"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC-yhdyskäytäväverkko"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proaktiivinen avustus"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Määrittämättä"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Lokien enimmäiskoko on 100 Mt, minkä jälkeen uudemmat lokit korvaavat vanhemmat\n\nViimeisin merkintä: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nTiedoston koko: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Ei tallennettuja lokimerkintöjä"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 b"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Herätä napauttamalla"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Herätä laite napauttamalla näyttöä kahdesti."</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Linkkien avautuminen"</string>
@@ -4933,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"avustaja, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Salli avustajan audion hallinta"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Salli sovelluksen ylläpitää Assistantin audiota tällä laitteella."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Ylläpidä yhteystietoja"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"yhteystiedot, ihmiset, osoitekirja"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Salli pääsy kaikkien yhteystietojen ylläpitoa varten"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Salli sovelluksen lukea, muokata ja poistaa kaikkia yhteystietoja tällä laitteella, mukaan lukien yhdistetyillä tallennuslaitteilla. Sovellus voi myös päästä yhteyshenkilöiden tietoihin, jotka on saatu eri sovelluksista. Jos lupa myönnetään, sovellus voi käyttää yhteystietoja milloin tahansa."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Salli pääsy tiedostojen ylläpitoa varten"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Salli sovelluksen lukea, muokata ja poistaa kaikkia tiedostoja tällä laitteella ja yhdistetyillä tallennuslaitteilla. Jos sallit tämän, sovelluksella on pääsy tiedostoihin ilman, että sinulle ilmoitetaan asiasta erikseen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Voi päästä kaikkiin tiedostoihin"</string>
@@ -5006,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Salli järjestelmäasetusten muokkaaminen"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Tämä käyttöoikeus sallii sovelluksen muokata järjestelmäasetuksia."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Salli tästä lähteestä"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Salli sovelluksen asentaa muita sovelluksia"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Salli aina"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Kysy aina"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Näitä asetuksia ei voi muuttaa aktiivisen puhelun aikana."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Jos sallit lähteen asentaa sovelluksia, laitteesi ja datasi voivat vaarantua."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Kaksoiskääntäminen kameraa varten"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Avaa kamerasovellus kääntämällä rannettasi kahdesti"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Näyttökoko"</string>
@@ -5051,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Laitteen suojaamiseksi Lisäsuojaus suosittelee, ettei automaattista yhdistämistä käytetä suojaamattomissa verkoissa."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Takaisin"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Laita silti päälle"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Lue lisää Lisäsuojauksesta"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Laita pois päältä"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Laita päälle"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Näytä"</string>
@@ -5219,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Premium-tekstiviestien käyttö saattaa olla maksullista, ja kulut lisätään operaattorisi laskuun. Jos annat sovellukselle käyttöoikeuden, voit lähettää premium-tekstiviestejä kyseisellä sovelluksella."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Maksullinen tekstiviesti"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Pois päältä"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Muodosta laitepari yhdistääksesi"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} ja {count,plural, =1{1 muu laite}other{# muuta laitetta}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Yhdistetty laitteeseen <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>: yhdistetty"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>: yhteys katkaistu"</string>
@@ -6117,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Unohdetaanko <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Unohda"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Yhteyden ylläpitäjä:"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Virtuaalilaitteet"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"UWB-taajuus"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Auttaa tunnistamaan lähistöllä olevien UWB-laitteiden suhteellisen sijainnin"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Laita lentokonetila pois päältä, jotta voit käyttää UWB:tä"</string>
@@ -6169,8 +6177,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Muu"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Kello"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Valitse laitetyyppi"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Laitetyypin valitseminen auttaa audion reitittämisessä, kun useita laitteita on yhdistetty"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Verkon latausnopeuden rajoitus"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Määritä verkon kaistanleveyden sisääntulonopeus, jota sovelletaan kaikkiin verkkoihin, jotka tarjoavat internetyhteyden"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Määritä verkon latausnopeuden rajoitus"</string>
@@ -6464,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Estetty (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Rajoituksia (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Kaikki sovellukset"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6474,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Ei aikarajoitusta"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Aseta aikaraja (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# tunti. Muuta tuntiarvoa pyyhkäisemällä ylös tai alas.}other{# tuntia. Muuta tuntiarvoa pyyhkäisemällä ylös tai alas.}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuutti. Muuta minuuttiarvoa pyyhkäisemällä ylös tai alas.}other{# minuuttia. Muuta minuuttiarvoa pyyhkäisemällä ylös tai alas.}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Sovelluksen tiedot"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Sovellusasetuksiin tehdyt muutokset koskevat vain tätä laitetta"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Järjestelmäsovellukset ovat aina käytettävissä, eikä niille voi asettaa aikarajoja tai niitä ei voi estää"</string>
@@ -6646,8 +6659,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Turvallisuussyistä vain sinä voit saada pääsyn lukittuun sovellukseen sormenjälkiavauksella, kasvojentunnistusavauksella tai kuviolla"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Turvallisuussyistä vain sinä voit saada pääsyn lukittuun sovellukseen sormenjälkiavauksella, kasvojentunnistusavauksella tai salasanalla"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Turvallisuussyistä vain sinä voit saada pääsyn lukittuun sovellukseen biometriikalla tai näytön lukituksella"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Tietoa sovelluslukituksesta&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Ilmoitusten sisältö piilotetaan&lt;/li&gt;\n&lt;li&gt;Widgetit ja pikakuvakkeet poistetaan&lt;/li&gt;\n&lt;li&gt;Tekoälyagentit ja ‑palvelut, joille olet antanut pääsyn lukittuihin sovelluksiin, voivat edelleen päästä niiden dataan&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Lue lisää sovelluslukituksesta"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Jos jaat laitteen jonkun kanssa, voit myös piilottaa arkaluontoiset sovellukset erillisellä lukituksella"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Arkaluontoisia tietoja sisältävien sovellusten piilottaminen"</string>
@@ -6708,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth pois päältä"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Kuvan valinta epäonnistui"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Sovellus <xliff:g id="APP_NAME">%1$s</xliff:g> ei enää hallinnoi tiliä <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Kumppanilaitteet"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Ylläpidä laitteeseen yhdistettyjä laitteita."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Laitteidenvälinen näytön automaatio"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Salli sisällön mukainen tekoälyautomaatio"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiivinen avustus"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synkronoi kontekstin personoiduille palveluille"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Omat laitteet"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Laitteidenvälinen näytön automaatio"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Salli pääsy, jos puhelimen lukitus on avattu"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuuttia"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuuttia"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuuttia"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuuttia"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%d minuutti sitten"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Turvallisuussyistä tämä laite hyväksyy vain laitteidenvälisiä näytön automaatiopyyntöjä. Näin varmistetaan, että laite pysyy suojattuna, kun sitä ei käytetä aktiivisesti."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Koskee ajoneuvoja, televisioita ja muita laitteita, joissa ei ole biometristä todennusta"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Laitteidenvälisen näytön automaation avulla voit tehdä asioita laitteella, vaikka se olisi lukittuna.\nJos laitteella ole biometristä todennusta (esim. jotkin televisiot ja ajoneuvot), voit edellyttää, että laite on lukitsematon. Turvallisuussyistä voit "<annotation id="link">"muuttaa aikarajaa"</annotation>" milloin tahansa."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Lähetystunnus: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Audiostriimi"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Napauta ja kuuntele Auracastia LE Audio ‑nappikuulokkeilla"</string>
@@ -6758,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audiostriimi päättyi"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktiivinen avustus"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proaktiivinen avustus käyttää näytön sisältöä, ilmoituksia ja valitsemiesi sovellusten tietoja antaakseen sinulle ehdotuksia oikealla hetkellä."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Lue lisää ominaisuuksista, jotka käyttävät proaktiivista avustusta"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Käytä proaktiivista avustusta"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Laitteen on tuettava proaktiivista avustusta"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktiivinen avustus ei ole käytettävissä tällä laitteella"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Yhdistetyt sovellukset"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Valitse, mitä sovelluksia proaktiivinen avustus voi käyttää ehdotuksiin"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Proaktiivinen avustus voi käyttää näitä"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Kaupan tiedot"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Tämä sovelluskauppa on rekisteröity Androidiin"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Kaupan tiedot"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Kaupan ehdot, käytännöt ja tuki"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Tämä sovelluskauppa on rekisteröity Androidiin, ja se voi asentaa ja hallinnoida sovelluksia laitteellasi. Kehittäjä vastaa kaikista sovellusten arvosteluista, latauksista ja päivityksistä."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Lue lisää"</string>
 </resources>

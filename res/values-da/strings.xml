@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Aktivér automatisk i morgen"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Hvis du deaktiverer Bluetooth, aktiveres det igen næste dag"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Tilgængelig enhed i nærheden"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Par højre øre"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Par venstre øre"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Par det andet høreapparat"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Anmodning om adgang til meddelelse"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Vises som \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\" på andre enheder"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Aktivér Bluetooth for at oprette forbindelse til andre enheder."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Aktivér Bluetooth for at se alle gemte enheder"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Dine enheder"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Par en ny enhed"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Deaktiver Bluetooth A2DP-hardwareaflastning"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Genstart"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Deaktiver"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Tilstanden Bluetooth LE-lyd"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Vis kontakten til LE-lyd i Enhedsoplysninger"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Omgå tilladelsesliste for Bluetooth LE-lyd"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Brug LE-lyd som standard, selvom det ikke er verificeret, at den eksterne LE-lydenhed opfylder kriterierne for tilladelseslisten."</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Privatliv"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Arbejdsprofil"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Privat område"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"Opret et separat område for at skjule apps, selv når du deler en enhed"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Gem private apps i et separat område, som du kan skjule eller låse"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Oprettelse af private områder skal være tilladt af administratoren, og grænsen for profiloprettelse må ikke være nået"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Oprettelse af private områder er deaktiveret af administratoren"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Mønster"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"Pinkode"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Adgangskode"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"Vil du fjerne alle typer enhedsoplåsning?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Vil du fjerne skærmlåsen?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Hvis du fjerner din skærmlås, er dine data ikke beskyttet, hvis du mister din enhed, eller den bliver stjålet.\n\nFunktioner og apps, der kræver godkendelse, f.eks. tyveribeskyttelse, din pung eller kontaktløs betaling, fungerer muligvis ikke korrekt."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Hvis du fjerner din skærmlås, deaktiveres Ansigtsoplåsning. Dine data beskyttes ikke, hvis du mister din enhed, eller den bliver stjålet.\n\nFunktioner og apps, der kræver godkendelse, f.eks. tyveribeskyttelse, din pung eller kontaktløs betaling, fungerer muligvis ikke korrekt."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Hvis du fjerner din skærmlås, deaktiveres Fingeroplåsning. Dine data beskyttes ikke, hvis du mister din enhed, eller den bliver stjålet.\n\nFunktioner og apps, der kræver godkendelse, f.eks. tyveribeskyttelse, din pung eller kontaktløs betaling, fungerer muligvis ikke korrekt."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Hvis du fjerner din skærmlås, deaktiveres Ansigts- og Fingeroplåsning. Dine data beskyttes ikke, hvis du mister din enhed, eller den bliver stjålet.\n\nFunktioner og apps, der kræver godkendelse, f.eks. tyveribeskyttelse, din pung eller kontaktløs betaling, fungerer muligvis ikke korrekt."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Vil du fjerne profilbeskyttelsen?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Funktionerne til enhedsbeskyttelse fungerer ikke uden din skærmlås."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Funktionerne til enhedsbeskyttelse fungerer ikke uden din skærmlås.<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM-beskyttelse"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lås"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM-beskyttelse"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Du kan beskytte dit SIM-kort ved at kræve en pinkode for at låse det op, når det fjernes fra denne enhed"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM kan ikke fjernes fra denne enhed"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Når du beskytter dit SIM-kort med en pinkode, låses det, når du genstarter, gendanner fabriksindstillingerne eller fjerner SIM-kortet. Din enhed låser som standard automatisk dit SIM-kort op, når du låser din enhed op.\n\nDu kan også vælge manuelt at låse dit SIM-kort op ved at indtaste en pinkode. Manuel beskyttelse er også tilgængelig for eSIM-kort.\n\nDer kan foretages nødopkald, selvom dit SIM-kort er låst."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lås SIM-kort"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Pinkoden kunne ikke hentes"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"Pinkode til SIM-kortet fra <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"Pinkode: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nDel ikke denne pinkode med nogen."</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"En pinkode er ikke påkrævet for at bruge SIM-kortet"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Lås enheden op for at låse SIM-kortet op"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Angiv pinkoden for at låse SIM-kortet op"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Låseskærm er påkrævet for automatisk SIM-beskyttelse. Manuel beskyttelse er den eneste tilgængelige mulighed lige nu"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Angiv pinkoden for at aktivere SIM-beskyttelse"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Angiv din aktuelle pinkode til SIM-kortet for at fortsætte"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Giv os feedback"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Hvor tilfreds er du med Forstørrelse?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Deltag i undersøgelsen"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"Giv os feedback"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"Hvor tilfreds er du med farvekorrigering?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"Deltag i undersøgelsen"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Styres af administratoren"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Apps, du har downloadet"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperimentel"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtrering af Bluetooth HCI snoop log MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Angiv filtreringstilstand (deaktiver og aktivér Bluetooth for at få ændringer til at træde i kraft)."</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Angiv tilstanden for Bluetooth HCI snoop log til Filtreret er aktiveret for at ændre denne mulighed"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Skærmlæser primært til blinde og svagtseende brugere"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tryk på elementer på din skærm for at få dem læst op"</string>
@@ -3283,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Netværkstype, kryptering, notifikationsstyring"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Disse indstillinger hjælper med at beskytte dine opkald, beskeder og data mod forældede eller ikke-krypterede netværk, der kan risikere at udsætte dig for datatyveri eller overvågning."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobilnetværkssikkerhed"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"Notifikationer"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Notifikationer og sikkerhed"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Netværksnotifikationer"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Få besked, når din enhed opretter forbindelse til et ikke-krypteret netværk, eller når et netværk registrerer dit unikke enheds- eller SIM-kort-id"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Netværksgenerering"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Netværksgenereringer"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-netværksbeskyttelse undgår 2G-netværk, da de er mindre sikre. Dette kan begrænse forbindelsesmuligheder på visse lokationer. 2G er altid tilladt til nødopkald, men opkald går muligvis ikke igennem, hvis du bruger international roaming."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-netværksbeskyttelse"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Tidslinje for SIM-sikkerhed"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Se en detaljeret liste over sikkerhedshændelser for dine SIM-kort"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-sikkerhedsoplysninger"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Dette er en oversigt over krypteringsalgoritmer for den aktuelle forbindelse via dette SIM. Hvis der aldrig er oprettet forbindelse ved hjælp af en bestemt netværksgenerering, mangler der muligvis krypteringsalgoritmer."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-kryptering"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-kryptering"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-kryptering"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G-kryptering"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Opkald og sms (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Data (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Opkaldsstart (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Opkaldsdata (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Nødopkaldsstart (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Data om nødopkald (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Datagodkendelse (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Dataoverførsel (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Krypteringsalgoritme: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerificering: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Ikke tilgængelig"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Tidslinje for SIM-sikkerhed"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Nedenfor kan du se alle de sikkerhedshændelser, som dit mobilmodem har registreret. Du kan filtrere hændelser efter SIM-kort, hvis du har flere SIM-kort installeret og aktiveret."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Alle SIM-kort"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Ukendt id er registreret"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI-nummer er registreret"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI-nummer er registreret"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI er registreret"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Der er oprettet forbindelse til det krypterede netværk"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Der er oprettet forbindelse til et ikke-krypteret netværk"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Nedgraderingsangreb"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Nedgradering til 2G-angreb"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Nedgradering til 3G-angreb"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Nedgradering til 4G-angreb"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Fængslingsangreb"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS-angreb"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"En falsk basestation"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Forstyrrelsesangreb"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Angreb med lokationssporing"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Ikke-godkendt sms"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Ikke-godkendt meddelelse til brug i nødsituation"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"registreres ikke længere."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"er blevet registreret."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"er blevet registreret og blokeret."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"er blevet registreret og afhjulpet."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Ingen resultater fundet"</string>
+    <string name="today" msgid="4745902324209127449">"I dag"</string>
+    <string name="yesterday" msgid="1333394122332676491">"I går"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Kryptering"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Netværksgenerationer"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Du kan konfigurere alle installerede SIM-kort til kun at oprette forbindelse til netværk, der understøtter 3G, 4G og 5G. SIM-kortet opretter ikke forbindelse til ældre og usikre 2G-netværk. Denne indstilling kan begrænse dine forbindelsesmuligheder, hvis det kun er et 2G-netværk, der er tilgængeligt. Skulle en nødsituation opstå, kan 2G bruges."</string>
@@ -3593,12 +3641,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Skift til administrator, når sat i dockingstation"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Brugeren blev slettet"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Vil du slette dig selv?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"Vil du slette brugeren?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Vil du fjerne profilen?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Fjern arbejdsprofilen?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Alle apps og data slettes permanent"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Alle apps og data i denne profil slettes, hvis du fortsætter."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Alle apps og data i denne profil, herunder arbejdsrelaterede eSIM-kort, slettes, hvis du fortsætter."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Alle apps og data slettes."</string>
@@ -3755,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi-Fi, hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Forbundne enheder"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, parring"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Cast, udskrivning, deling, tjenester til flere enheder"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, køretilstand, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, køretilstand"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3763,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, køretilstand"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"Enhed og tilbehør"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchplade, tastatur, skærm, lyd, udskrivning"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Lysstyrke, farve, Mørkt tema, låseskærm, tekst"</string>
@@ -4699,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Tillad, at denne agent tilgår oplysninger eller foretager handlinger i apps"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Adgang for agent"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agenter, der kan tilgå oplysninger eller foretage handlinger i denne app"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Slet"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Tillad datalogging"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Registrer og gennemgå data, der forlader Private Compute Core. \n\n "<annotation id="url">"Læs mere om Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Begrænset"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Registrerer en delmængde af data i op til 3 dage eller 100 MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detaljeret"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Registrerer udtømmende rådata i op til 12 timer eller 100 MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Download logs"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Download logs"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Download logs"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Oversigtslogs"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Se oversigt"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Logs for Proaktiv hjælp"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Download"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Logs downloades…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Loggerne er downloadet"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"Loggerne kunne ikke downloades"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"Logs kunne ikke kopieres"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"Logs kunne ikke indlæses"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Logmetadataene kunne ikke indlæses"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Statussen for logging kunne ikke opdateres"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Logs kunne ikke ryddes"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Der er ingen tilgængelige logs"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Vil du skifte til detaljeret logging?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Detaljeret logging registrerer udtømmende rådata, som kan omfatte følsomme oplysninger"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Skift"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Vil du deaktivere datalogging?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Hvis du deaktiverer logning, slettes dine aktuelle logs."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Deaktiver"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"Oversigt over forespørgsel"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Ukendt"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Aktør"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Posttype"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"Funktion"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"Tidsstempel"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"Trigger"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"Udgående pakke"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"Udgående forespørgsel"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"Svar"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC-gatewaynetværk"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proaktiv hjælp"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Ikke indstillet"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Logs har en maksimal samlet filstørrelse på 100 MB, hvorefter nyere logs erstatter ældre logs\n\nSeneste post: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nFilstørrelse: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Der er ikke registreret nogen logposter"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tryk for at vække"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Tryk to gange et vilkårligt sted på skærmen for at vække enheden"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Åbning af links"</string>
@@ -4933,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistent, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Tillad administration af assistentlyd"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Giv denne app tilladelse til at administrere assistentlyd på denne enhed."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Administrer kontakter"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"kontakter, personer, adressebog"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Giv adgang til at administrere alle kontakter"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Giv denne app tilladelse til at læse, ændre og slette alle kontakter på denne enhed, herunder tilsluttede lagerenheder. Denne app kan også tilgå oplysninger fra andre apps om dine tilknyttede personer. Hvis du giver denne tilladelse, kan appen tilgå kontakter når som helst."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Tillad admin­istrations­adgang til alle filer"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Giv denne app tilladelse til at læse, ændre og slette alle filer på denne enhed eller andre tilsluttede lagringsløsninger. Hvis du giver tilladelse til dette, kan appen få adgang til dine filer, uden du specifikt bliver gjort opmærksom på det."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Kan få adgang til alle filer"</string>
@@ -5006,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Tillad ændring af systemindstillinger"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Denne tilladelse giver en app lov til at ændre systemindstillinger."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Tillad fra denne kilde"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Tillad, at denne app installerer andre apps"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Tillad altid"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Spørg hver gang"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Disse indstillinger kan ikke ændres under et aktivt opkald."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Hvis du tillader, at denne kilde installerer apps, kan det udgøre en risiko for din enhed og dine data."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Drej to gange for at åbne kameraet"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Åbn kameraappen ved at dreje håndleddet to gange"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Skærmstørrelse"</string>
@@ -5051,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"For at beskytte din enhed anbefaler Avanceret beskyttelse, at du ikke automatisk opretter forbindelse til sådanne usikrede netværk."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"Tilbage"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"Aktivér alligevel"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"Få flere oplysninger om Avanceret beskyttelse"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"Slå fra"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"Aktivér"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"Vis"</string>
@@ -5219,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Overtakseret sms kan koste dig penge, som opkræves via din mobilregning. Hvis du aktiverer tilladelsen for en app, kan du sende overtakserede sms-beskeder ved hjælp af denne app."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"Overtakseret sms"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Deaktiveret"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Par for at oprette forbindelse"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} og {count,plural, =1{1 anden enhed}one{# anden enhed}other{# andre enheder}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Forbundet med <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Der er forbindelse til <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> har mistet forbindelsen"</string>
@@ -6117,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Vil du glemme <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Glem"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Forbindelsen administreres af"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Virtuelle enheder"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultrabredbånd (UWB, Ultra-Wideband)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Hjælper med at identificere den relative position af enheder i nærheden, som har UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Deaktiver flytilstand for at bruge UWB"</string>
@@ -6169,8 +6177,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Andet"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ur"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Vælg enhedstype"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Valg af en enhedstype hjælper med at dirigere lyden, når der er tilsluttet flere enheder"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Grænse for downloadhastighed på netværket"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurer grænsen for indgående båndbredde på netværket, som vil gælde for alle netværk, der leverer internetforbindelse."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurer grænsen for downloadhastighed på netværket"</string>
@@ -6464,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokeret (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Med grænser (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Alle apps"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min.}one{# min}other{# min.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# t.}one{# hr}other{# t.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> og <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6474,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Ingen tidsgrænse"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Angiv tidsgrænse (TT:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# time, stryg opad eller nedad for at justere timeantallet}one{# time stryg opad eller nedad for at justere timetallet}other{# timer stryg opad eller nedad for at justere timetallet}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minut, stryg opad eller nedad for at justere minutantallet}one{# minut, stryg opad eller nedad for at justere minutantallet}other{# minutter, stryg opad eller nedad for at justere minutantallet}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Appoplysninger"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Ændringer af disse appindstillinger gælder kun for denne enhed"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Systemapps er altid tilgængelige og kan ikke have tidsgrænser eller blokeres"</string>
@@ -6646,8 +6659,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Af sikkerhedshensyn er det kun dig, der kan få adgang til en låst app med Fingeroplåsning, Ansigtsoplåsning eller dit mønster"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Af sikkerhedshensyn er det kun dig, der kan få adgang til en låst app med Fingeroplåsning, Ansigtsoplåsning eller din adgangskode"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Af sikkerhedshensyn er det kun dig, der kan få adgang til en låst app med dine biometriske data eller din skærmlås"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Om applås&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Indholdet i notifikationer skjules&lt;/li&gt;\n&lt;li&gt;Widgets og genveje fjernes&lt;/li&gt;\n&lt;li&gt;AI-agenter og -tjenester, som du har givet adgang til låste apps, kan stadig tilgå deres appdata&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Få flere oplysninger om applås"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Hvis du deler en enhed, kan du også skjule dine følsomme apps med en separat lås"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Sådan skjuler du følsomme apps"</string>
@@ -6708,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth er slået fra"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Billedet kunne ikke vælges"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> administrerer ikke længere <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"Tilknyttede enheder"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"Administrer enheder, der er knyttet til din enhed."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Skærmautomatisering på tværs af enheder"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Tillad kontekstbevidst AI-automatisering"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiv hjælp"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synkroniser kontekstdata for personligt tilpassede tjenester"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Dine enheder"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Skærmautomatisering på tværs af enheder"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Tillad adgang, hvis telefonen er blevet låst op"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minutter"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minutter"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minutter"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minutter"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"For %1$d minut siden"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Af sikkerhedshensyn accepterer denne enhed kun anmodninger om skærmautomatisering på tværs af enheder. Dette sikrer, at din enhed forbliver beskyttet, når den ikke bruges aktivt."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Gælder for køretøjer, fjernsyn og andre enheder uden biometrisk godkendelse"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Skærmautomatisering på tværs af enheder hjælper dig med at udføre opgaver på din enhed, selv når den er låst.\nFor enheder uden biometrisk godkendelse, f.eks. visse fjernsyn og køretøjer, kan du kræve, at din enhed skal være låst op. Af hensyn til din sikkerhed kan du til enhver tid "<annotation id="link">"ændre tidsgrænsen"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Udsendelses-id: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Lydstream"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tryk for at lytte til Auracast på LE Audio-øretelefoner"</string>
@@ -6758,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Lydstream er afsluttet"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktiv hjælp"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proaktiv hjælp bruger indholdet på din skærm, dine notifikationer og oplysninger fra de apps, du vælger, til at vise dig forslag på det rette tidspunkt."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Få flere oplysninger om funktioner, der bruger Proaktiv hjælp"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Brug Proaktiv hjælp"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Enheden skal understøtte Proaktiv hjælp"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktiv hjælp er ikke tilgængelig på denne enhed"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Tilknyttede apps"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Vælg, hvilke apps Proaktiv hjælp kan bruge til forslag"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Apps, som Proaktiv hjælp kan bruge"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Butiksdetaljer"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Denne appbutik er registreret hos Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Butiksoplysninger"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Vilkår, politikker og support for butikken"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Denne appbutik er registreret hos Android og kan installere og administrere apps på din enhed. Alle appanmeldelser, -downloads og -opdateringer administreres af udvikleren."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Få flere oplysninger"</string>
 </resources>

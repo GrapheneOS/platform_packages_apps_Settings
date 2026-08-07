@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"ብሉቱዝ"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"ነገ በራስ-ሰር ያብሩ"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"ብሉቱዝ ካጠፉ በቀጣዩ ቀን እንደገና ይበራል"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"በአቅራቢያ የሚገኝ መሣሪያ"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"የቀኝ ጆሮን ያጣምሩ"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"የግራ ጆሮን ያጣምሩ"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"ሌላውን ጆሮዎን ያጣምሩ"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"የመልዕክት መዳረሻ ጥያቄ"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"ለሌሎች መሣሪያዎች እንደ «<xliff:g id="DEVICE_NAME">^1</xliff:g>» ሆኖ ይታያል"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"ወደ ሌላ መሣሪያዎች ለማገናኘት ብሉቱዝ ያብሩ"</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"ሁሉንም የተቀመጡ መሣሪያዎች ለማየት ብሉቱዝን ያብሩ"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"የእርስዎ መሣሪያዎች"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"አዲስ መሣሪያ ያጣምሩ"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"የብሉቱዝ A2DP ሃርድዌር ማራገፍን አሰናክል"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"ዳግም ጀምር"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"ይቅር"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"የብሉቱዝ LE ኦዲዮ ሁነታ"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"በመሣሪያ ዝርዝሮች ውስጥ LE ኦዲዮ መቀያየሪያን አሳይ"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"የብሉቱዝ LE ኦዲዮ የተፈቀዱ ዝርዝርን እለፍ"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"LE ኦዲዮ ተቀጥላ የተፈቀዱ ዝርዝር መስፈርቶችን እንደሚያሟላ ባይረጋገጥም እንኳን LE ኦዲዮን በነባሪ መጠቀም።"</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"ግላዊነት"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"የሥራ መገለጫ"</string>
     <string name="private_space_title" msgid="1752064212078238723">"የግል ቦታ"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"መሣሪያን በሚያጋሩበት ጊዜ እንኳን መተግበሪያዎችን ለመደበቅ የተለየ ቦታ ይፍጠሩ"</string>
     <string name="private_space_description" msgid="4059594203775816136">"የግል መተግበሪያዎችን መደበቅ ወይም መቆለፍ በሚችሉት የተለየ ቦታ ላይ ያቆዩ"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"የግል ቦታ ፈጠራ በአስተዳዳሪው መፈቀድ አለበት እና የመገለጫ ፈጠራ ገደብ ጥቅም ላይ መዋል የለበትም"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"የግል ቦታ ፈጠራ በአስተዳዳሪ ተሰናክሏል"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"ሥርዓተ ጥለት"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"ፒን"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"የይለፍ ቃል"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"ሁሉም ዓይነት የመሣሪያ መክፈቻ ይወገድ?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"ማያ ገጽ ቆላፊ ይወገድ?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"የማያ ገጽ መቆለፊያዎን ካስወገዱ መሣሪያዎ ከጠፋ ወይም ከተሰረቀ ውሂብዎ ጥበቃ አይደረግለትም።\n\nእንደ የስርቆት ጥበቃ፣ የኪስ ቦርሳዎ ወይም ንክኪ-አልባ መክፈያ ያሉ ማረጋገጫ የሚያስፈልጋቸው ባህሪያት እና መተግበሪያዎች በትክክል ላይሰሩ ይችላሉ።"</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"የማያ ገጽ መቆለፊያዎን ካስወገዱ የመልክ መክፈቻ ይጠፋል። መሣሪያዎ ከጠፋ ወይም ከተሰረቀ ውሂብዎ ጥበቃ አይደረግለትም።\n\nእንደ የስርቆት ጥበቃ፣ የኪስ ቦርሳዎ ወይም ንክኪ-አልባ መክፈያ ያሉ ማረጋገጫ የሚያስፈልጋቸው ባህሪያት እና መተግበሪያዎች በትክክል ላይሰሩ ይችላሉ።"</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"የማያ ገጽ መቆለፊያዎን ካስወገዱ የጣት አሻራ መክፈቻ ይጠፋል። መሣሪያዎ ከጠፋ ወይም ከተሰረቀ ውሂብዎ ጥበቃ አይደረግለትም።\n\nእንደ የስርቆት ጥበቃ፣ የኪስ ቦርሳዎ ወይም ንክኪ-አልባ መክፈያ ያሉ ማረጋገጫ የሚያስፈልጋቸው ባህሪያት እና መተግበሪያዎች በትክክል ላይሰሩ ይችላሉ።"</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"የማያ ገጽ መቆለፊያዎን ካስወገዱ የመልክ እና የጣት አሻራ መክፈቻ ይጠፋሉ። መሣሪያዎ ከጠፋ ወይም ከተሰረቀ ውሂብዎ ጥበቃ አይደረግለትም።\n\nእንደ የስርቆት ጥበቃ፣ የኪስ ቦርሳዎ ወይም ንክኪ-አልባ መክፈያ ያሉ ማረጋገጫ የሚያስፈልጋቸው ባህሪያት እና መተግበሪያዎች በትክክል ላይሠሩ ይችላሉ።"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"የመገለጫ ጥበቃ ይወገድ?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"የመሣሪያ ጥበቃ ባህሪዎች ያለ የእርስዎ ቁልፍ ገፅ አይሰሩም።"</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"የመሣሪያ ጥበቃ ባህሪዎች ያለ የእርስዎ የማያ ገፅ መቆለፊያ አይሰሩም።<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"የሲም ጥበቃ"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"የሲም መቆለፊያ"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"የሲም ጥበቃ"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"ሲምዎ ከዚህ መሣሪያ ሲወገድ ለመክፈት ፒን በመጠየቅ ጥበቃ ያድርጉለት"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"ኢሲም ከዚህ መሣሪያ መወገድ አይችልም"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"ለSIM ካርድዎ በፒን ጥበቃ ሲያድርጉ ዳግም ሲያስጀምሩ፣ የፋብሪካ ዳግም ሲያስጀምሩ ወይም ሲምን ሲያስወግዱ ይቆለፋል። በነባሪነት መሣሪያዎን ሲከፍቱ መሣሪያዎ በራስ-ሰር ሲምዎን ይከፍታል።\n\nእንዲሁም ፒን በማስገባት SIM ካርድዎን በእጅ ለመክፈት መምረጥ ይችላሉ። እንዲሁም በእጅ ጥበቃ ለኢሲሞች ይገኛል።\n\nሲምዎ ተቆልፎ ቢሆንም እንኳን የአደጋ ጥሪ ይገኛል።"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ሲም ቆልፍ"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"ፒን ማግኘት አልተሳካም"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> የሲም ፒን"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"ፒን፦ <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nይህን ፒን ለማንም አያጋሩ።"</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"ሲም ለመጠቀም ፒን አያስፈልግም"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"ሲም ለመክፈት መሣሪያን ይክፈቱ"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"ሲም ለመክፈት ፒን ያስገቡ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ለራስ-ሰር የሲም ጥበቃ የማያ ገጽ መቆለፊያ ያስፈልጋል፣ በእጅ የሚገኘው አሁን ብቻ ነው"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"የሲም ጥበቃን ለማብራት ፒን ያስገቡ"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ለመቀጠል የአሁኑን የሲም ፒንዎን ያስገቡ"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"ግብረመልስዎን ያጋሩ"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"በማጉላት ምን ያህል ረክተዋል?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"የዳሰሳ ጥናት ላይ ይሳተፉ"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"ግብረመልስዎን ያጋሩ"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"በቀለም ማስተካከያ ምን ያህል ረክተዋል?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"የዳሰሳ ጥናት ላይ ይሳተፉ"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"በአስተዳዳሪ ቁጥጥር የሚደረግበት"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"እንዲወረዱ የተደረጉ መተግበሪያዎች"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"የሙከራ"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"የብሉቱዝ HCI snoop ምዝግብ ማስታወሻ ማጣሪያ MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"የማጣሪያ ሁነታን ያቀናብሩ። (ለውጦቹ እንዲተገበሩ ብሉቱዝን ያሰናክሉ እና ያንቁ)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"ይህን አማራጭ ለመለወጥ የብሉቱዝ HCI snoop ምዝግብ ማስታወሻ ሁነታን ወደ ነቅቷል የተጣራ ያቀናብሩ"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"በዋነኝነት ማየት የተሳናቸው ወይም የማየት ችሎታቸው ዝቅተኛ ለሆኑ ሰዎች የሆነ የማያ ገጽ አንባቢ"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"በማያ ገጽዎ ላይ ያሉ ንጥሎች ጮክ ተብለው ሲነበቡ ለማዳመጥ መታ ያድርጓቸው"</string>
@@ -3283,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"የአውታረ መረብ ዓይነት፣ ምስጠራ፣ የማሳወቂያ መቆጣጠሪያዎች"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"እነዚህ ቅንብሮች የእርስዎን ጥሪዎች፣ መልዕክቶች እና ውሂብ እርስዎን ለውሂብ ስርቆት ወይም ክትትል ሊያጋልጡ ከሚችሉ ጊዜ ያለፈባቸው ወይም ካልተመሠጠሩ አውታረ መረቦች ለመጠበቅ ያግዛሉ።"</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"የተንቀሳቃሽ ስልክ አውታረ መረብ ደኅንነት"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"ማሳወቂያዎች"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"ማሳወቂያዎች እና ደኅንነት"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"የአውታረ መረብ ማሳወቂያዎች"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"መሣሪያዎ ካልተመሠጠረ አውታረ መረብ ጋር ሲገናኝ፣ ወይም አንድ አውታረ መረብ የእርስዎን ልዩ የመሣሪያ ወይም የሲም መታወቂያ ሲመዘግብ ማሳወቂያ ያግኙ"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"አውታረ መረብ ማመንጨት"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"የአውታረ መረብ ትውልዶች"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"የ2G አውታረ መረብ ጥበቃ ያነሰ አስተማማኝነት ያላቸውን 2G አውታረ መረቦችን ያስቀራል። ይህ በአንዳንድ ቦታዎች ውስጥ ግንኙነትን ሊገድብ ይችላል። 2G ሁልጊዜ ለአደጋ ጥሪዎች ይፈቀዳል፣ ነገር ግን በአለም አቀፍ ደረጃ በማዛወር ላይ ከሆኑ ጥሪዎች ላይገናኙ ይችላሉ።"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"የ2G አውታረ መረብ ጥበቃ"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"ሲም %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"የሲም የደኅንነት የጊዜ መስመር"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"ለሲምዎ የደኅንነት ክስተቶች ዝርዝርን ይመልከቱ"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> የደኅንነት መረጃ"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"ይህ በዚህ ሲም ላይ ላሉት የአሁን ግንኙነት የምስጠራ ማመስጠሪያዎች አጠቃላይ ዕይታ ነው። የተወሰነ የአውታረ መረብ ትውልድ የሚጠቀም ግንኙነት በጭራሽ ካልተመሰረተ፣ ምስጠራዎች ሊጎድሉ ይችላሉ።"</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G ምሥጠራ"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G ምሥጠራ"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G ምስጠራ"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G ምሥጠራ"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"ጥሪ እና ኤስኤምኤስ (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"ውሂብ (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"የጥሪ ማስጀመር (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"የጥሪ ውሂብ (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"የአደጋ ጥሪ ማስጀመር (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"የአደጋ ጥሪ ውሂብ (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"የውሂብ ማረጋገጫ (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"የውሂብ ዝውውር (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"የምስጠራ ቁልፍ፦ <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nማረጋገጫ፦ <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"የለም"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"የሲም የደኅንነት የጊዜ መስመር"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"ከዚህ በታች የእርስዎ የተንቀሳቃሽ ስልክ ሞደም ያገኛቸው ሁሉም የደኅንነት ክስተቶች አሉ። በርካታ የተጫኑ እና ገቢር የሆኑ ሲም ካርዶች ካሉዎት ክስተቶችን በSIM ካርድ ማጣራት ይችላሉ።"</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"ሁሉም ሲም ካርዶች"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"ያልታወቀ የተቀዳ"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI ተመዝግቧል"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI ተመዝግቧል"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI ተመዝግቧል"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"ከተመሠጠረ አውታረ መረብ ጋር ተገናኝተዋል"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"ካልተመሠጠረ አውታረ መረብ ጋር ተገናኝቷል"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"የጥቃት ሥሪት ዝቅ አድርግ"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"ወደ 2G ጥቃት ዝቅ አድርግ"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"ወደ 3ጂ ጥቃት ዝቅ አድርግ"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"ወደ 4G ጥቃት ዝቅ አድርግ"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"የእስራት ጥቃት"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS ጥቃት"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"የውሸት የመሠረት ጣቢያ"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"የማደናቀፍ ጥቃት"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"የአካባቢ መከታተያ ጥቃት"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"ያልተረጋገጠ ኤስኤምኤስ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"ያልተረጋገጠ የድንገተኛ አደጋ ጊዜ መልዕክት"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"ከእንግዲህ አይታወቅም።"</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"ተገኝቷል።"</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"ተገኝቷል እና ታግዷል።"</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"ተገኝቷል እና ተቀንሷል።"</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"ምንም ውጤቶች አልተገኙም"</string>
+    <string name="today" msgid="4745902324209127449">"ዛሬ"</string>
+    <string name="yesterday" msgid="1333394122332676491">"ትላንት"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"ምስጠራ"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"የአውታረ መረብ ትውልዶች"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"እያንዳንዱን የተጫነ ሲም ካርድ 3ጂ፣ 4ጂ እና 5ጂ ከሚደግፉ አውታረ መረቦች ጋር ብቻ እንዲገናኝ ማዋቀር ይችላሉ። ሲም ካርድ ደህንነታቸውን ካልጠበቁ የድሮ የ2ጂ አውታረ መረቦች ጋር አይገናኝም። ብቸኛው አውታረ መረብ 2ጂ ከሆነ ይህ ቅንብር የእርስዎን ግንኙነት ሊገድብ ይችላል። በአደጋ ጊዜ 2ጂ ጥቅም ላይ ሊውል ይችላል።"</string>
@@ -3593,12 +3641,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"በሚተከልበት ጊዜ ወደ የአስተዳዳሪ ተጠቃሚ ይቀይሩ"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"ተጠቃሚ ተሰርዟል።"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"እራስዎን ይሰርዙ?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"ተጠቃሚ ይሰረዝ?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"ይህ መገለጫ ይወገድ?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"የሥራ መገለጫ ይወገድ?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"ሁሉም መተግበሪያዎች እና ውሂብ በቋሚነት ይሰረዛሉ"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"ከቀጠሉ በዚህ መገለጫ ውስጥ ያሉት ሁሉም መተግበሪያዎች እና ውሂብ ይሰረዛሉ።"</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"ከቀጠሉ የሥራ ኢሲሞችን ጨምሮ በዚህ መገለጫ ውስጥ ያሉ ሁሉም መተግበሪያዎች እና ውሂብ ይሰረዛሉ።"</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"ሁሉም መተግበሪያዎች እና ውሂብ ይሰረዛሉ።"</string>
@@ -3755,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi፣ መገናኛ ነጥብ"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"የተገናኙ መሣሪያዎች"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"ብሉቱዝ፣ ማጣመር"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"cast፣ ማተም፣ ማጋራት፣ የመሣሪያ ተሻጋሪ አገልግሎቶች"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"ብሉቱዝ፣ የመንዳት ሁነታ፣ NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"ብሉቱዝ፣ የመንዳት ሁነታ"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"ብሉቱዝ፣ NFC"</string>
@@ -3763,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ብሉቱዝ፣ Android Auto፣ የመንዳት ሁነታ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ብሉቱዝ፣ Android Auto፣ NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ብሉቱዝ፣ Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"መሣሪያ እና መለዋወጫዎች"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"የመዳሰሻ ሰሌዳ፣ የቁልፍ ሰሌዳ፣ ማሳያ፣ ድምፅ፣ ማተም"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ብሩህነት፣ ቀለም፣ ጠቆር ያለ ገጽታ፣ ማያ ገጽ ቁልፍ፣ ጽሑፍ"</string>
@@ -4699,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"ይህ ወኪል መረጃ እንዲደርስ ወይም መተግበሪያዎች ውስጥ እርምጃ እንዲወስድ ይፍቀዱ"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"የወኪል መዳረሻ"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"በዚህ መተግበሪያ ላይ መረጃን መድረስ እና እርምጃዎችን መውሰድ የሚችሉ ወኪሎች"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"የግል ኮምፒውተር ኮር"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"ሰርዝ"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"የውሂብ ምዝግብ ማስታወሻን ፍቀድ"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"ከግል ኮምፒውተር ኮር እየወጣ ያለውን ውሂብ ይግቡ እና ይገምግሙ። \n\n "<annotation id="url">"ስለ የግል ኮምፒውተር ኮር የበለጠ ይወቁ"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"የተወሰነ"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"የውሂብ ምዝግብ ማስታወሻዎች እስከ 3 ቀናት ወይም 100ሜባ"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"በዝርዝር የተቀመጠ"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"እስከ 12 ሰዓታት ወይም 100ሜባ ድረስ ሁሉንም ጥሬ ውሂብ ይመዘግባል"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"ምዝግብ ማስታወሻዎችን አውርድ"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"ምዝግብ ማስታወሻዎችን አውርድ"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"ምዝግብ ማስታወሻዎችን አውርድ"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"የማጠቃለያ ምዝግብ ማስታወሻዎች"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"ማጠቃለያን አሳይ"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"የንቁ ረዳት ምዝግብ ማስታወሻዎች"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"አውርድ"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"ምዝግብ ማስታወሻዎችን በማውረድ ላይ…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"ምዝግብ ማስታወሻዎች ወርደዋል"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"ምዝግብ ማስታወሻዎችን ማውረድ አልተሳካም"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"ምዝግብ ማስታወሻዎችን መቅዳት አልተሳካም"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"ምዝግብ ማስታወሻዎችን መጫን አልተሳካም"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"የምዝግብ ማስታወሻ ቅድመ ውሂብን መጫን አልተሳካም"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"የመግቢያ ሁኔታን ማዘመን አልተሳካም"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"ምዝግብ ማስታወሻዎችን ማጽዳት አልተሳካም"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"ምንም ምዝግብ ማስታወሻዎች አይገኙም"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"ወደ ዝርዝር ምዝግብ ማስታወሻ ይቀየር?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"ዝርዝር ምዝግብ ማስታወሻ መያዝ ልዩ ጥንቃቄ የሚያስፈልገው መረጃን ሊያካትት የሚችል አድካሚ ጥሬ ውሂብን ይይዛል"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"ማብሪያ/ማጥፊያ"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"የውሂብ ምዝገባ ይጥፋ?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"መግባትን ካጠፉ የአሁኑ ምዝግብ ማስታወሻዎችዎ ይሰረዛሉ።"</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"አጥፋ"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"የጥያቄ ማጠቃለያ"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"ያልታወቀ"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"ተዋናይ"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"የግቤት ዓይነት"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"ባህሪ"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"የጊዜ ማህተም"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"ቀስቅስ"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"የመውጫ ጥቅል"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"የወጣ መጠይቅ"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"ምላሽ"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC ኣግባቢ ፍኖት አውታረ መረብ"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"ንቁ ረዳት"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"አታቀናብር"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"ምዝግብ ማስታወሻዎች ከፍተኛው ጠቅላላ የፋይል መጠን 100ሜባ አላቸው፣ ከዚያ በኋላ አዲስ ምዝግብ ማስታወሻዎች የቆዩትን ይተካሉ\n\nየመጨረሻ ግቤት፦ <xliff:g id="DATE_TIME">%1$s</xliff:g>\nየፋይል መጠን፦ <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ምንም የምዝግብ ማስታወሻ ግቤቶች አልተመዘገቡም"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 ባ"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"ለማንቃት መታ ያድርጉ"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"መሣሪያን ለማንቃት በማያ ገጹ ማንኛውም ቦታ ላይ ሁለቴ መታ ያድርጉ"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"አገናኞችን በመክፈት ላይ"</string>
@@ -4933,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"ረዳት፣ llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"የረዳት ኦዲዮን ማስተዳደርን ይፍቀዱ"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"ይህ መተግበሪያ በዚህ መሣሪያ ላይ የረዳት ኦዲዮን እንዲያስተዳድር ይፍቀዱለት።"</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"ዕውቂያዎችን ያስተዳድሩ"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"ዕውቂያዎች፣ ሰዎች፣ የአድራሻ መያዣ"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"ሁሉንም ዕውቂያዎች ለማስተዳደር መዳረሻ ይፍቀዱ"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"ይህ መተግበሪያ የተገናኙ የማከማቻ መጠኖችን ጨምሮ በዚህ መሣሪያ ላይ ያሉትን ሁሉንም ዕውቂያዎች እንዲያነብ፣ እንዲያሻሽል እና እንዲሰርዝ ይፍቀዱ። እንዲሁም ይህ መተግበሪያ ከመተግበሪያዎች የቀረበውን ስለተገናኙ ሰዎችዎ መረጃ ሊደርስ ይችላል። ከተፈቀደ፣ ይህ መተግበሪያ በማንኛውም ጊዜ እውቂያዎችን ሊደርስ ይችላል።"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"ሁሉንም ፋይሎች ለማስተዳደር መዳረሻ ፍቀድ"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ይህ መተግበሪያ በዚህ መሣሪያ ላይ ወይም በማናቸውም የተገናኙ የማከማቻ መጠኖች ላይ ሁሉንም ፋይሎች እንዲያነብ፣ እንዲያሻሽል እና እንዲሰርዝ ይፍቀዱ። ፈቃድ ከተሰጠ፣ መተግበሪያ ያለ የእርስዎ ግልፅ የሆነ ዕውቀት ፋይሎችን መድረስ ይችላል።"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ሁሉንም ፋይሎች መድረስ ይችላል"</string>
@@ -5006,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"የስርዓት ቅንብሮችን መቀየር ፍቀድ"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"ይህ ፈቃድ መተግበሪያው የስርዓት ቅንብሮችን ለመቀየር ያስችለዋል።"</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"ከዚህ ምንጭ ፍቀድ"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"ይህ መተግበሪያ ሌሎች መተግበሪያዎችን እንዲጭን ይፍቀዱ"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"ሁልጊዜ ፍቀድ"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"ሁልጊዜ ጠይቅ"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"እነዚህ ቅንብሮች በገቢር ጥሪ ወቅት ሊለወጡ አይችሉም።"</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"ይህ ምንጭ መተግበሪያዎችን እንዲጭን መፍቀድ የእርስዎን መሣሪያ እና ውሂብ አደጋ ላይ ሊጥል ይችላል።"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"ለካሜራ ሁለት ጊዜ ይጠምዝዙት"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"የእጅ አንጓዎን ሁለት ጊዜ በመጠምዘዝ የካሜራ መተግበሪያውን ይክፈቱ"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"የማሳያ መጠን"</string>
@@ -5051,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"የመሣሪያዎን ደኅንነት ለመጠበቅ የላቀ ጥበቃ ከእንደዚህ ዓይነት ደኅንነታቸው ያልተጠበቁ አውታረ መረቦች ጋር በራስ-ሰር እንዳይገናኝ ይመክራል።"</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"ተመለስ"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"ቢሆንም አብራ"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"ስለ የላቀ ጥበቃ የበለጠ ይረዱ"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"አጥፋ"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"አብራ"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"አሳይ"</string>
@@ -5219,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"ፕሪሚየም ኤስኤምኤስ ውድ ገንዘብ ሊያስወጣዎት ይችላል፣ እና በአገልግሎት አቅራቢ ክፍያዎ ላይ ሒሳብ ያስጨምርብዎታል። ለመተግበሪያ ፈቃድን ካነቁ ያንን መተግበሪያ በመጠቀም ፕሪሚየም ኤስኤምኤስ መላክ ይችላሉ።"</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"ፕሪሚየም ኤስኤምኤስ"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ጠፍቷል"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"ለመገናኘት ያጣምሩ"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} እና {count,plural, =1{1 ሌላ መሣሪያ}one{# ሌሎች መሣሪያዎች}other{# ሌሎች መሣሪያዎች}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"ከ<xliff:g id="ID_1">%1$s</xliff:g> ጋር ተገናኝቷል"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ተገናኝቷል"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ግንኙነቱ ተቋርጧል"</string>
@@ -6117,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ረሱ?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"እርሳ"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"በሚከተለው የሚተዳደር ግንኙነት"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"ምናባዊ መሣሪያዎች"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"ልዕለ-ሰፊ ባንድ (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"UWB ያላቸውን በአቅራቢያ ያሉ የመሣሪያዎች አንፃራዊ ቦታ አቀማመጥን ለመለየት ይረዳል"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"UWBን ለመጠቀም የአውሮፕላን ሁነታን ያጥፉ"</string>
@@ -6169,8 +6177,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ሌላ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"የእጅ ሰዓት"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"የመሣሪያ ዓይነት ምረጥ"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"የመሣሪያ ዓይነት መምረጥ በርካታ መሣሪያዎች ሲገናኙ ኦዲዮን ወደ ትክክለኛው መንገድ ለመምራት ያግዛል"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"የአውታረ መረብ የማውረድ ፍጥነት ገደብ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"የበይነመረብ ግንኙነትን በሚሰጡ ሁሉም አውታረ መረቦች ላይ የሚተገበረውን የአውታረ መረብ መተላለፊያ ይዘት ማስገቢያ ፍጥነት ገደብ ያዋቅሩ።"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"የአውታረ መረብ የማውረድ ፍጥነት ገደብን ያዋቅሩ"</string>
@@ -6464,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"የታገዱ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"ከገደቦች ጋር (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"ሁሉም መተግበሪያዎች"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# ደቂቃ}one{# ደቂቃ}other{# ደቂቃ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ሰዓት}one{# ሰዓ}other{# ሰዓ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g><xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6474,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"የጊዜ ገደብ የለም"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"የጊዜ ገደብ ያቀናብሩ (ሰሰ:ደደ)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{የሰዓታት እሴቱን ለማስተካከል # ሰዓት ወደ ላይ ወይም ወደ ታች ያንሸራትቱ}one{የሰዓታት እሴቱን ለማስተካከል # ሰዓት ወደ ላይ ወይም ወደ ታች ያንሸራትቱ}other{የሰዓታት እሴቱን ለማስተካከል # ሰዓታት ወደ ላይ ወይም ወደ ታች ያንሸራትቱ}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{የደቂቃዎች እሴቱን ለማስተካከል # ደቂቃ ወደ ላይ ወይም ወደ ታች ያንሸራትቱ}one{የደቂቃዎች እሴቱን ለማስተካከል # ደቂቃ ወደ ላይ ወይም ወደ ታች ያንሸራትቱ}other{የደቂቃዎች እሴቱን ለማስተካከል # ደቂቃዎች ወደ ላይ ወይም ወደ ታች ያንሸራትቱ}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"የመተግበሪያ ዝርዝሮች"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"በእነዚህ የመተግበሪያ ቅንብሮች ላይ የሚደረጉ ለውጦች የሚተገበሩት በዚህ መሣሪያ ላይ ብቻ ነው"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"የሥርዓት መተግበሪያዎች ሁልጊዜ ይገኛሉ እና የጊዜ ገደቦች ሊኖራቸው ወይም ሊታገዱ አይችሉም"</string>
@@ -6646,8 +6659,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"ለደኅንነትዎ ሲባል፣ የተቆለፈ መተግበሪያን በጣት አሻራ መክፈቻ፣ በመልክ መክፈቻ ወይም በሥርዓተ ጥለትዎ መድረስ የሚችሉት እርስዎ ብቻ ነዎት"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"ለደኅንነትዎ ሲባል፣ በጣት አሻራ መክፈቻ፣ በመልክ መክፈቻ ወይም በይለፍ ቃልዎ መቆለፊያ ያለው መተግበሪያን መድረስ የሚችሉት እርስዎ ብቻ ነዎት"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"ለደኅንነትዎ ሲባል፣ የተቆለፈ መተግበሪያን በእርስዎ ባዮሜትሪክስ ወይም ማያ ገጽ መቆለፊያ መድረስ የሚችሉት እርስዎ ብቻ ነዎት"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;ስለ የመተግበሪያ መቆለፊያ&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;የማሳወቂያ ይዘት ይደበቃል&lt;/li&gt;\n&lt;li&gt;መግብሮች እና አቋራጮች ይወገዳሉ&lt;/li&gt;\n&lt;li&gt;የተቆለፉ መተግበሪያዎችን እንዲደርሱ የፈቀዱላቸው የሰው ሠራሽ አስተውሎት ወኪሎች እና አገልግሎቶች አሁንም ውሂባቸውን መድረስ ይችላሉ&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"ስለ መተግበሪያ መቆለፊያ የበለጠ ይወቁ"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"መሣሪያ እያጋሩ ከሆነ ልዩ ጥንቃቄ የሚያስፈልጋቸው መተግበሪያዎችዎን በተለየ መቆለፊያ ከዕይታ መደበቅ ሊፈልጉ ይችላሉ"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"ልዩ ጥንቃቄ የሚያስፈልጋቸው መተግበሪያዎችን እንዴት መደበቅ እንደሚቻል"</string>
@@ -6708,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ብሉቱዝ ጠፍቷል"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"ምስልን መምረጥ አልተሳካም"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"መተግበሪያ <xliff:g id="APP_NAME">%1$s</xliff:g> ከእንግዲህ <xliff:g id="DEVICE_NAME">%2$s</xliff:g>ን አያስተዳድርም"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"ተጓዳኝ መሣሪያዎች"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"ከመሣሪያዎ ጋር የተጎዳኙ መሣሪያዎችን ያስተዳድሩ።"</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"የመሣሪያ ተሻጋሪ የማያ ገጽ አውቶሜሽን"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"አውድ-አዋቂ የሰው ሠራሽ አስተውሎት አውቶሜሽንን ይፍቀዱ"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"ንቁ ረዳት"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ግላዊ ለተደረጉ አገልግሎቶች የአውድ ውሂብን ያሥምሩ"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"የእርስዎ መሣሪያዎች"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"የመሣሪያ ተሻጋሪ የማያ ገጽ አውቶሜሽን"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"ስልክ ተከፍቶ ከነበረ መዳረሻ ይፍቀዱ"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 ደቂቃዎች"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 ደቂቃዎች"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 ደቂቃዎች"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 ደቂቃዎች"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"ከ%1$d ደቂቃ በፊት"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"ለደኅንነትዎ ሲባል ይህ መሣሪያ የሚቀበለው የመሣሪያ ተሻጋሪ የማያ ገጽ አውቶሜሽን ጥያቄዎችን ብቻ ነው። ይህ መሣሪያዎ በንቃት ጥቅም ላይ በማይውልበት ጊዜ ጥበቃ እንደተደረገለት ሆኖ እንዲቆይ ያረጋግጣል።"</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ባዮሜትሪክ ማረጋገጫ በሌላቸው ተሽከርካሪዎች፣ ቲቪዎች እና ሌሎች መሣሪያዎች ላይ ይተገበራል"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"የመሣሪያ ተሻጋሪ ማያ ገጽ አውቶሜሽን መሣሪያዎ ተቆልፎ ሳለ እንኳን በመሣሪያዎ ላይ ተግባሮችን እንዲያጠናቅቁ ያግዝዎታል።\nእንደ አንዳንድ ቲቪዎች እና ተሽከርካሪዎች ያለ ባዮሜትሪክ ማረጋገጫ ለሌላቸው መሣሪያዎች መሣሪያዎ እንዲከፈት መጠየቅ ይችላሉ። ለደኅንነትዎ ሲባል "<annotation id="link">"የጊዜ ገደቡን"</annotation>" በማንኛውም ጊዜ መለወጥ ይችላሉ።"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"የሥርጭት መታወቂያ፦ <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"ኦዲዮ ዥረት"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ኦዲዮ የጆሮ ማዳመጫዎች ላይ Auracastን ለማዳመጥ መታ ያድርጉ"</string>
@@ -6758,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"የኦዲዮ ዥረት አብቅቷል"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"ንቁ ረዳት"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"በትክክለኛው አፍታ ላይ ጥቆማዎችን ለእርስዎ ለማሳየት ንቁ ረዳት በማያ ገጽዎ ላይ ያለውን፣ ማሳወቂያዎችዎን እና ከመረጧቸው መተግበሪያዎች መረጃን ይጠቀማል።"</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"ንቁ እርዳታን ስለሚጠቀሙ ባህሪያት የበለጠ ይወቁ"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"ንቁ ረዳትን ይጠቀሙ"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"መሣሪያው ንቁ ረዳትን መደገፍ አለበት"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"ንቁ ረዳት በዚህ መሣሪያ ላይ አይገኝም"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"የተገናኙ መተግበሪያዎች"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"ንቁ ረዳት ለአስተያየት ጥቆማዎች የትኛዎቹን መተግበሪያዎች መጠቀም እንደሚችል ይምረጡ"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"ንቁ ረዳት መጠቀም የሚችላቸው መተግበሪያዎች"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"የመደብር ዝርዝሮች"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"ይህ የመተግበሪያ መደብር በAndroid ተመዝግቧል"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"የመደብር መረጃ"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"የመደብር ደንቦች፣ መመሪያዎች እና ድጋፍ"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"ይህ የመተግበሪያ መደብር በAndroid ተመዝግቧል እና በመሣሪያህ ላይ መተግበሪያዎችን መጫን እና ማስተዳደር ይችላል። ማናቸውም የመተግበሪያ ግምገማዎች፣ ውርዶች እና ዝማኔዎች በገንቢው ይተዳደራሉ።"</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"የበለጠ ለመረዳት"</string>
 </resources>

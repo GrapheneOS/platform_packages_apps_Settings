@@ -444,6 +444,9 @@
     <string name="use_data_saver_purpose" translatable="false">Whether or not Data Saver is enabled to reduce background data usage.</string>
     <string name="adaptive_sleep_purpose" translatable="false">Whether the screen should remain on while the user is looking at it</string>
     <string name="see_all_apps_purpose" translatable="false">Provides a complete list of all installed applications, enabling users to find and access management settings for specific apps.</string>
+    <string name="see_all_apps_package_names_purpose" translatable="false">Provides a list of package names for all installed applications.</string>
+    <string name="see_all_apps_app_names_purpose" translatable="false">Provides a list of package names and application names for all installed applications.</string>
+    <string name="see_all_apps_app_versions_purpose" translatable="false">Provides a list of package names and version names for all installed applications.</string>
     <string name="app_launch_screen_purpose" translatable="false">Allows the user to manage whether the app automatically intercepts and opens specific supported web links (URLs) directly, bypassing the web browser.</string>
     <string name="app_parameter_purpose" translatable="false">The package to configure.</string>
     <string name="app_launch_mode_selector_purpose" translatable="false">The app launch mode, either open in app or open in browser</string>

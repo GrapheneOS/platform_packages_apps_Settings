@@ -150,6 +150,7 @@ public class UserSettings extends SettingsPreferenceFragment
     private static final String KEY_GUEST_USER_CATEGORY = "guest_user_category";
     private static final String KEY_USER_SETTINGS_SCREEN = "user_settings_screen";
     private static final String KEY_USER_SWITCH_TOGGLE = "multiple_users_main_switch";
+    private static final String KEY_USER_SETTINGS_CATEGORY = "user_settings_category";
 
     private static final String SETTING_GUEST_HAS_LOGGED_IN = "systemui.guest_has_logged_in";
 
@@ -209,6 +210,9 @@ public class UserSettings extends SettingsPreferenceFragment
     @SuppressWarnings("NullAway")
     @VisibleForTesting
     PreferenceGroup mAddUserSettingsCategory;
+    @SuppressWarnings("NullAway")
+    @VisibleForTesting
+    PreferenceGroup mUserSettingsCategory;
     @VisibleForTesting
     Preference mGuestResetPreference;
     @VisibleForTesting
@@ -437,6 +441,7 @@ public class UserSettings extends SettingsPreferenceFragment
         mAddSupervisedUser.setOnPreferenceClickListener(this);
 
         mAddUserSettingsCategory = findPreference(KEY_ADD_USER_SETTINGS_CATEGORY);
+        mUserSettingsCategory = findPreference(KEY_USER_SETTINGS_CATEGORY);
 
         activity.registerReceiverAsUser(
                 mUserChangeReceiver, UserHandle.ALL, USER_REMOVED_INTENT_FILTER, null, mHandler,
@@ -480,6 +485,7 @@ public class UserSettings extends SettingsPreferenceFragment
         mRemoveGuestOnExitPreferenceController.updateState(screen.findPreference(
                 mRemoveGuestOnExitPreferenceController.getPreferenceKey()));
         mMainSwitchController.updateState();
+        updateUserSettingsCategory();
         if (mShouldUpdateUserList) {
             updateUI();
         }
@@ -1469,11 +1475,17 @@ public class UserSettings extends SettingsPreferenceFragment
         final Preference multiUserTopIntroPreference = getPreferenceScreen().findPreference(
                 mMultiUserTopIntroPreferenceController.getPreferenceKey());
         mMultiUserTopIntroPreferenceController.updateState(multiUserTopIntroPreference);
+
+        final Preference timeoutToDockUserPreference = getPreferenceScreen().findPreference(
+                mTimeoutToDockUserPreferenceController.getPreferenceKey());
+        mTimeoutToDockUserPreferenceController.updateState(timeoutToDockUserPreference);
+
         updateGuestPreferences();
         updateGuestCategory(context, users);
         updateAddUser(context);
         updateAddSupervisedUser(context);
         updateAddUserSettingsCategory();
+        updateUserSettingsCategory();
 
         for (UserPreference userPreference : userPreferences) {
             userPreference.setOrder(Preference.DEFAULT_ORDER);
@@ -1812,6 +1824,14 @@ public class UserSettings extends SettingsPreferenceFragment
 
     private void updateAddUserSettingsCategory() {
         mAddUserSettingsCategory.setVisible(mAddUserFromSignInPreferenceController.isAvailable());
+    }
+
+    private void updateUserSettingsCategory() {
+        if (mUserSettingsCategory != null) {
+            mUserSettingsCategory.setVisible(
+                    mAddUserWhenLockedPreferenceController.isAvailable()
+                            || mTimeoutToDockUserPreferenceController.isAvailable());
+        }
     }
 
     private Drawable centerAndTint(Drawable icon) {

@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"ເປີດໂດຍອັດຕະໂນມັດໃນມື້ອື່ນ"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"ຫາກທ່ານປິດ Bluetooth, ອຸປະກອນຈະເປີດອີກຄັ້ງໃນມື້ຕໍ່ໄປ"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"ອຸປະກອນໃກ້ຄຽງທີ່ຈັບຄູ່ໄດ້"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"ຈັບຄູ່ຫູຂວາ"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"ຈັບຄູ່ຫູຊ້າຍ"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"ຈັບຄູ່ຫູອີກຂ້າງຂອງທ່ານ"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"ຮ້ອງຂໍການເຂົ້າເຖິງຂໍ້ຄວາມ"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"ສະແດງເປັນ \'<xliff:g id="DEVICE_NAME">^1</xliff:g>\' ໃຫ້ອຸປະກອນອື່ນເຫັນ"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"ກະລຸນາເປີດໃຊ້ Bluetooth ເພື່ອເຊື່ອມຕໍ່ຫາອຸປະກອນອື່ນ."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"ເປີດ Bluetooth ເພື່ອເບິ່ງອຸປະກອນທີ່ບັນທຶກໄວ້ທັງໝົດ"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"ອຸປະກອນຂອງທ່ານ"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"ຈັບຄູ່ອຸປະກອນໃໝ່"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"ປິດການອອບໂຫຼດຮາດແວ Bluetooth A2DP"</string>
@@ -171,6 +169,8 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"ຣີສະຕາດ"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"ຍົກເລີກ"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"ໂໝດສຽງ Bluetooth LE"</string>
+    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
+    <skip />
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"ສະແດງການສະຫຼັບສຽງ LE ໃນລາຍລະອຽດອຸປະກອນ"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"ຂ້າມລາຍຊື່ອະນຸຍາດສຽງ Bluetooth LE"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"ໃຊ້ສຽງ LE ໂດຍຄ່າເລີ່ມຕົ້ນເຖິງວ່າອຸປະກອນຕໍ່ພ່ວງສຽງ LE ຈະບໍ່ໄດ້ຮັບການຢັ້ງຢືນວ່າເປັນໄປຕາມເກນລາຍຊື່ອະນຸຍາດກໍຕາມ."</string>
@@ -671,8 +671,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"ຄວາມເປັນສ່ວນຕົວ"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"ໂປຣໄຟລ໌ບ່ອນເຮັດວຽກ"</string>
     <string name="private_space_title" msgid="1752064212078238723">"ພື້ນທີ່ສ່ວນບຸກຄົນ"</string>
-    <!-- no translation found for private_space_summary (1889597096023175712) -->
-    <skip />
+    <string name="private_space_summary" msgid="1889597096023175712">"ສ້າງພື້ນທີ່ແຍກເພື່ອເຊື່ອງແອັບເຖິງແມ່ນວ່າຈະຢູ່ໃນລະຫວ່າງທີ່ແບ່ງປັນອຸປະກອນ"</string>
     <string name="private_space_description" msgid="4059594203775816136">"ຮັກສາແອັບສ່ວນຕົວໄວ້ໃນພື້ນທີ່ແຍກຕ່າງຫາກເຊິ່ງທ່ານສາມາດເຊື່ອງ ຫຼື ລັອກໄດ້"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"ຜູ້ເບິ່ງແຍງລະບົບຕ້ອງອະນຸຍາດໃຫ້ສ້າງພື້ນທີ່ສ່ວນບຸກຄົນ ແລະ ຕ້ອງບໍ່ເກີນຂີດຈຳກັດການສ້າງໂປຣໄຟລ໌"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"ຜູ້ເບິ່ງແຍງລະບົບປິດໃຊ້ການສ້າງພື້ນທີ່ສ່ວນບຸກຄົນແລ້ວ"</string>
@@ -842,7 +841,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"ຮູບແບບປົດລັອກ"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"ລະຫັດຜ່ານ"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"ລຶບການປົດລັອກອຸປະກອນທຸກປະເພດອອກບໍ?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"ລຶບການລັອກໜ້າຈໍອອກບໍ?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"ຫາກທ່ານລຶບການລັອກໜ້າຈໍຂອງທ່ານອອກ, ຂໍ້ມູນຂອງທ່ານຈະບໍ່ໄດ້ຮັບການປົກປ້ອງຫາກອຸປະກອນຂອງທ່ານສູນຫາຍ ຫຼື ຖືກລັກ.\n\nຄຸນສົມບັດ ແລະ ແອັບທີ່ຕ້ອງມີການພິສູດຢືນຢັນ ເຊັ່ນ: ການປົກປ້ອງຈາກການລັກ, ກະເປົາເງິນຂອງທ່ານ ຫຼື ການຈ່າຍເງິນແບບບໍ່ສຳຜັດ, ອາດເຮັດວຽກບໍ່ຖືກຕ້ອງ."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"ຫາກທ່ານລຶບການລັອກໜ້າຈໍຂອງທ່ານອອກ, ການປົດລັອກດ້ວຍໜ້າຈະປິດໃຊ້. ຂໍ້ມູນຂອງທ່ານຈະບໍ່ໄດ້ຮັບການປົກປ້ອງຫາກອຸປະກອນຂອງທ່ານສູນຫາຍ ຫຼື ຖືກລັກ.\n\nຄຸນສົມບັດ ແລະ ແອັບທີ່ຕ້ອງມີການພິສູດຢືນຢັນ ເຊັ່ນ: ການປົກປ້ອງຈາກການລັກ, ກະເປົາເງິນຂອງທ່ານ ຫຼື ການຈ່າຍເງິນແບບບໍ່ສຳຜັດ, ອາດເຮັດວຽກບໍ່ຖືກຕ້ອງ."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"ຫາກທ່ານລຶບການລັອກໜ້າຈໍຂອງທ່ານອອກ, ການປົດລັອກດ້ວຍລາຍນິ້ວມືຈະປິດໃຊ້. ຂໍ້ມູນຂອງທ່ານຈະບໍ່ໄດ້ຮັບການປົກປ້ອງຫາກອຸປະກອນຂອງທ່ານສູນຫາຍ ຫຼື ຖືກລັກ.\n\nຄຸນສົມບັດ ແລະ ແອັບທີ່ຕ້ອງມີການພິສູດຢືນຢັນ ເຊັ່ນ: ການປົກປ້ອງຈາກການລັກ, ກະເປົາເງິນຂອງທ່ານ ຫຼື ການຈ່າຍເງິນແບບບໍ່ສຳຜັດ, ອາດເຮັດວຽກບໍ່ຖືກຕ້ອງ."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"ຫາກທ່ານລຶບການລັອກໜ້າຈໍຂອງທ່ານອອກ, ການປົດລັອກດ້ວຍໜ້າ ແລະ ການປົດລັອກດ້ວຍລາຍນິ້ວມືຈະປິດໃຊ້. ຂໍ້ມູນຂອງທ່ານຈະບໍ່ໄດ້ຮັບການປົກປ້ອງຫາກອຸປະກອນຂອງທ່ານສູນຫາຍ ຫຼື ຖືກລັກ.\n\nຄຸນສົມບັດ ແລະ ແອັບທີ່ຕ້ອງມີການພິສູດຢືນຢັນ ເຊັ່ນ: ການປົກປ້ອງຈາກການລັກ, ກະເປົາເງິນຂອງທ່ານ ຫຼື ການຈ່າຍເງິນແບບບໍ່ສຳຜັດ, ອາດເຮັດວຽກບໍ່ຖືກຕ້ອງ."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"ເອົາການປົກປ້ອງໂປຣໄຟລ໌ອອກບໍ?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"ຄຸນສົມບັດການປົກປ້ອງອຸປະກອນຈະໃຊ້ງານບໍ່ໄດ້ໂດຍບໍ່ມີການລັອກໜ້າຈໍຂອງທ່ານ."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"ຄຸນສົມບັດການປົກປ້ອງອຸປະກອນຈະບໍ່ເຮັດວຽກຫາກບໍ່ມີການລັອກໜ້າຈໍຂອງທ່ານ.<xliff:g id="EMPTY_LINE">
@@ -1554,8 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"ການປົກປ້ອງຊິມ"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"ການລັອກຊິມ"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"ການປົກປ້ອງຊິມ"</string>
-    <!-- no translation found for sim_protection_page_header (8131451583870627303) -->
-    <skip />
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"ທ່ານສາມາດປົກປ້ອງຊິມຂອງທ່ານໄດ້ໂດຍກຳນົດໃຫ້ຕ້ອງໃຊ້ PIN ເພື່ອປົດລັອກເມື່ອເອົາອອກຈາກອຸປະກອນເຄື່ອງນີ້"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"ບໍ່ສາມາດລຶບ eSIM ອອກຈາກອຸປະກອນເຄື່ອງນີ້ໄດ້"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"ເມື່ອທ່ານປົກປ້ອງຊິມກາດຂອງທ່ານດ້ວຍ PIN, ລະບົບຈະລັອກເມື່ອທ່ານຣີສະຕາດ, ຣີເຊັດເປັນຄ່າຈາກໂຮງງານ ຫຼື ເອົາຊິມອອກ. ໂດຍຄ່າເລີ່ມຕົ້ນ, ອຸປະກອນຂອງທ່ານຈະປົດລັອກຊິມຂອງທ່ານໂດຍອັດຕະໂນມັດເມື່ອທ່ານປົດລັອກອຸປະກອນຂອງທ່ານ.\n\nທ່ານຍັງສາມາດເລືອກປົດລັອກຊິມກາດຂອງທ່ານດ້ວຍຕົນເອງໂດຍການລະບຸ PIN ໄດ້ນຳ. ນອກຈາກນີ້, ຍັງມີການປົກປ້ອງດ້ວຍຕົນເອງສຳລັບ eSIM ນຳ.\n\nການໂທສຸກເສີນຈະນຳໃຊ້ໄດ້ເຖິງແມ່ນວ່າຊິມຂອງທ່ານຈະລັອກຢູ່ກໍຕາມ."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ລັອກຊິມ"</string>
@@ -1592,12 +1594,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"ຮັບ PIN ບໍ່ສຳເລັດ"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> PIN ຂອງຊິມ"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nຢ່າແບ່ງປັນ PIN ນີ້ກັບໃຜ."</string>
-    <!-- no translation found for sim_choose_protection_mode_title (6184872905506263064) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_protected_by_platform (4479807827497267922) -->
-    <skip />
-    <!-- no translation found for sim_protection_mode_manually_managed (6774782359656371322) -->
-    <skip />
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"ບໍ່ຕ້ອງໃຊ້ PIN ເພື່ອໃຊ້ຊິມ"</string>
+    <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"ປົດລັອກອຸປະກອນເພື່ອປົດລັອກຊິມ"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"ລະບຸ PIN ເພື່ອປົດລັອກຊິມ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ການປົກປ້ອງຊິມອັດຕະໂນມັດຕ້ອງໃຊ້ໜ້າຈໍລັອກ, ຕອນນີ້ໃຊ້ໄດ້ສະເພາະການປົກປ້ອງດ້ວຍຕົນເອງເທົ່ານັ້ນ"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"ລະບຸ PIN ເພື່ອເປີດການປົກປ້ອງຊິມ"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ລະບຸ PIN ຊິມປັດຈຸບັນຂອງທ່ານເພື່ອດຳເນີນການຕໍ່"</string>
@@ -2509,12 +2508,9 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"ແບ່ງປັນຄຳຕິຊົມຂອງທ່ານ"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"ທ່ານພໍໃຈກັບການຂະຫຍາຍຫຼາຍໜ້ອຍເທົ່າໃດ?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"ເຮັດແບບສຳຫຼວດ"</string>
-    <!-- no translation found for color_correction_survey_notification_title (1878566465108517565) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_summary (1306484754875734022) -->
-    <skip />
-    <!-- no translation found for color_correction_survey_notification_action (2835745087849345496) -->
-    <skip />
+    <string name="color_correction_survey_notification_title" msgid="1878566465108517565">"ແບ່ງປັນຄຳຕິຊົມຂອງທ່ານ"</string>
+    <string name="color_correction_survey_notification_summary" msgid="1306484754875734022">"ທ່ານພໍໃຈກັບການແກ້ໄຂສີຫຼາຍໜ້ອຍປານໃດ?"</string>
+    <string name="color_correction_survey_notification_action" msgid="2835745087849345496">"ເຮັດແບບສຳຫຼວດ"</string>
     <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"ຄວບຄຸມໂດຍຜູ້ເບິ່ງແຍງລະບົບ"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ແອັບທີ່ດາວໂຫຼດແລ້ວ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ຍັງຢູ່ໃນການທົດລອງ"</string>
@@ -2530,6 +2526,10 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"ການກັ່ນຕອງບັນທຶກການສອດແນມຂໍ້ມູນ Bluetooth HCI MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"ຕັ້ງໂໝດການກັ່ນຕອງ. (ປິດການນຳໃຊ້ ແລະ ເປີດການນຳໃຊ້ Bluetooth ເພື່ອໃຫ້ການປ່ຽນແປງມີຜົນ)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"ຕັ້ງໂໝດບັນທຶກການສອດແນມຂໍ້ມູນ Bluetooth HCI ເປັນເປີດການນຳໃຊ້ ກັ່ນຕອງແລ້ວ ເພື່ອປ່ຽນຕົວເລືອກນີ້"</string>
+    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
+    <skip />
+    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
+    <skip />
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"ໂປຣແກຣມອ່ານໜ້າຈໍໂດຍຕົ້ນຕໍສຳລັບຄົນທີ່ຕາບອດ ແລະ ເບິ່ງເຫັນບໍ່ໄດ້ດີ"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"ແຕະລາຍການໃນໜ້າຈໍຂອງທ່ານເພື່ອຟັງອອກສຽງ"</string>
@@ -3283,12 +3283,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"ປະເພດເຄືອຂ່າຍ, ການເຂົ້າລະຫັດ, ການຄວບຄຸມການແຈ້ງເຕືອນ"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"ການຕັ້ງຄ່າເຫຼົ່ານີ້ຈະຊ່ວຍປົກປ້ອງການໂທ, ຂໍ້ຄວາມ ແລະ ຂໍ້ມູນຂອງທ່ານຈາກເຄືອຂ່າຍທີ່ຫຼ້າສະໄໝ ຫຼື ບໍ່ໄດ້ເຂົ້າລະຫັດເຊິ່ງສ່ຽງຕໍ່ການຖືກລັກຂໍ້ມູນ ຫຼື ຖືກສອດແນມ."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"ຄວາມປອດໄພເຄືອຂ່າຍມືຖື"</string>
-    <string name="cellular_security_notifications" msgid="4619728340612184944">"ການແຈ້ງເຕືອນ"</string>
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"ການແຈ້ງເຕືອນ ແລະ ຄວາມປອດໄພ"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"ການແຈ້ງເຕືອນເຄືອຂ່າຍ"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"ຮັບການແຈ້ງເຕືອນເມື່ອອຸປະກອນຂອງທ່ານເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ບໍ່ໄດ້ຖືກເຂົ້າລະຫັດ ຫຼື ເມື່ອເຄືອຂ່າຍບັນທຶກອຸປະກອນ ຫຼື ID ຊິມທີ່ບໍ່ຊ້ຳກັນຂອງທ່ານ"</string>
-    <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"ການສ້າງເຄືອຂ່າຍ"</string>
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"ຮຸ່ນເຄືອຂ່າຍ"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"ການປົກປ້ອງເຄືອຂ່າຍ 2G ຫຼີກເວັ້ນເຄືອຂ່າຍ 2G, ເຊິ່ງມີຄວາມປອດໄພໜ້ອຍ. ນີ້ອາດຈຳກັດການເຊື່ອມຕໍ່ໃນສະຖານທີ່ບາງແຫ່ງ. 2G ແມ່ນອະນຸຍາດທຸກເທື່ອ, ແຕ່ການໂທອາດຈະບໍ່ເຊື່ອມຕໍ່ຫາກທ່ານໂຣມມິງລະຫວ່າງປະເທດ."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"ການປົກປ້ອງເຄືອຂ່າຍ 2G"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"ຊິມ %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"ທາມລາຍຄວາມປອດໄພຂອງຊິມ"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"ເບິ່ງລາຍຊື່ເຫດການຄວາມປອດໄພໂດຍລະອຽດສຳລັບຊິມຂອງທ່ານ"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"ຂໍ້ມູນດ້ານຄວາມປອດໄພຂອງ <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"ນີ້ແມ່ນພາບຮວມການເຂົ້າລະຫັດສຳລັບການເຊື່ອມຕໍ່ປັດຈຸບັນຜ່ານຊິມນີ້. ຫາກບໍ່ເຄີຍມີການເຊື່ອມຕໍ່ໂດຍໃຊ້ເຄືອຂ່າຍບາງຮຸ່ນ, ອາດບໍ່ມີຂໍ້ມູນການເຂົ້າລະຫັດ."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"ການເຂົ້າລະຫັດ 2G"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"ການເຂົ້າລະຫັດ 3G"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"ການເຂົ້າລະຫັດ 4G"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"ການເຂົ້າລະຫັດ 5G"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"ການໂທ ແລະ SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"ຂໍ້ມູນ (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"ການເລີ່ມຕົ້ນການໂທ (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"ຂໍ້ມູນການໂທ (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"ການເລີ່ມຕົ້ນການໂທສຸກເສີນ (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"ຂໍ້ມູນການໂທສຸກເສີນ (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"ການພິສູດຢືນຢັນດ້ວຍຂໍ້ມູນ (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"ການໂອນຍ້າຍຂໍ້ມູນ (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"ການເຂົ້າລະຫັດ: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nການຢັ້ງຢືນ: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"ທາມລາຍຄວາມປອດໄພຂອງຊິມ"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"ລຸ່ມນີ້ແມ່ນເຫດການຄວາມປອດໄພທັງໝົດທີ່ໂມເດັມເຄືອຂ່າຍມືຖືຂອງທ່ານກວດພົບ. ທ່ານສາມາດກັ່ນຕອງເຫດການຕາມຊິມກາດໄດ້, ຫາກທ່ານຕິດຕັ້ງ ແລະ ເປີດນຳໃຊ້ຊິມກາດຫຼາຍອັນ."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"ຊິມກາດທັງໝົດ"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"ບັນທຶກຂໍ້ມູນທີ່ບໍ່ຮູ້ຈັກແລ້ວ"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"ບັນທຶກ IMSI ແລ້ວ"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"ບັນທຶກ IMEI ແລ້ວ"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"ບັນທຶກ SUCI ແລ້ວ"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ໄດ້ຖືກເຂົ້າລະຫັດແລ້ວ"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ບໍ່ໄດ້ຖືກເຂົ້າລະຫັດແລ້ວ"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"ການໂຈມຕີແບບດາວເກຣດ"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"ການໂຈມຕີແບບດາວເກຣດເປັນ 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"ການໂຈມຕີແບບດາວເກຣດເປັນ 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"ການໂຈມຕີແບບດາວເກຣດເປັນ 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"ການໂຈມຕີແບບກັກສັນຍານ"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"ການໂຈມຕີ DOS"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"ສະຖານີຖານປອມ"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"ການໂຈມຕີແບບລົບກວນສັນຍານ"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"ການໂຈມຕີແບບຕິດຕາມສະຖານທີ່"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"SMS ທີ່ບໍ່ໄດ້ຮັບການພິສູດຢືນຢັນ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"ຂໍ້ຄວາມສຸກເສີນທີ່ບໍ່ໄດ້ຮັບການພິສູດຢືນຢັນ"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"ກວດບໍ່ພົບອີກຕໍ່ໄປ."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"ກວດພົບແລ້ວ."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"ກວດພົບ ແລະ ບລັອກແລ້ວ."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"ກວດພົບ ແລະ ຈັດການແລ້ວ."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"ບໍ່ພົບຜົນການຊອກຫາ"</string>
+    <string name="today" msgid="4745902324209127449">"ມື້ນີ້"</string>
+    <string name="yesterday" msgid="1333394122332676491">"ມື້ວານ"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"ການເຂົ້າລະຫັດ"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"ຮຸ່ນຂອງເຄືອຂ່າຍ"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"ທ່ານສາມາດຕັ້ງຄ່າແຕ່ລະຊິມກາດທີ່ຕິດຕັ້ງໄວ້ເພື່ອເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ຮອງຮັບ 3G, 4G ແລະ 5G ເທົ່ານັ້ນ. ຊິມຈະບໍ່ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍ 2G ທີ່ເກົ່າກວ່າ ແລະ ບໍ່ປອດໄພ. ການຕັ້ງຄ່ານີ້ອາດຈະຈໍາກັດການເຊື່ອມຕໍ່ຂອງທ່ານໃນກໍລະນີທີ່ໃຊ້ໄດ້ພຽງເຄືອຂ່າຍ 2G. ໃນກໍລະນີສຸກເສີນ, 2G ອາດຖືກນຳໃຊ້."</string>
@@ -3593,12 +3641,10 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"ປ່ຽນໄປເປັນຜູ້ໃຊ້ທີ່ເບິ່ງແຍງລະບົບເມື່ອວາງໃສ່ແທ່ນສາກ"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"ລຶບຜູ້ໃຊ້ແລ້ວ"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"ລຶບໂຕທ່ານເອງ?"</string>
-    <!-- no translation found for user_confirm_remove_title (2451438397598327243) -->
-    <skip />
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"ລຶບຜູ້ໃຊ້ບໍ?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"ລຶບ​ໂປຣ​ໄຟລ໌​ນີ້​ບໍ?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"ລຶບ​ໂປຣ​ໄຟລ໌​ບ່ອນ​ເຮັດ​ວຽກບໍ?"</string>
-    <!-- no translation found for user_confirm_remove_message (5736520363045559017) -->
-    <skip />
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"ແອັບ ແລະ ຂໍ້ມູນທັງໝົດຈະຖືກລຶບຢ່າງຖາວອນ"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"ແອັບ ແລະ ຂໍ້ມູນທັງໝົດໃນໂປຣໄຟລ໌ນີ້ຈະຖືກລຶບຖ້າທ່ານສືບຕໍ່."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"ແອັບ ແລະ ຂໍ້ມູນທັງໝົດໃນໂປຣໄຟລ໌ນີ້, ຮວມທັງ eSIM ບ່ອນເຮັດວຽກ, ຈະຖືກລຶບຫາກທ່ານດຳເນີນການຕໍ່."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"​ແອັບ ​ແລະ ​ຂໍ້​ມູນ​ທັງ​ໝົດ​ຈະ​ຖືກ​ລຶບ​ອອກ."</string>
@@ -3755,6 +3801,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, ຮັອດສະປອດ"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"ອຸປະກອນທີ່ເຊື່ອມຕໍ່ແລ້ວ"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, ການຈັບຄູ່"</string>
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"ສົ່ງສັນຍານ, ພິມ, ແບ່ງປັນ, ບໍລິການຂ້າມອຸປະກອນ"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, ໂໝດຂັບລົດ, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, ໂໝດຂັບລົດ"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3763,6 +3810,10 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, ໂໝດຂັບລົດ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
+    <!-- no translation found for automation (4149709009727746346) -->
+    <skip />
+    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
+    <skip />
     <string name="device_dashboard_title" msgid="1632344734979021025">"ອຸປະກອນ ແລະ ອຸປະກອນເສີມ"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"ແຜ່ນສຳຜັດ, ແປ້ນພິມ, ຈໍສະແດງຜົນ, ສຽງ, ການພິມ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ຄວາມສະຫວ່າງ, ສີ, ຮູບແບບສີສັນມືດ, ໜ້າຈໍລັອກ, ຂໍ້ຄວາມ"</string>
@@ -4699,98 +4750,52 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"ອະນຸຍາດໃຫ້ຕົວແທນນີ້ເຂົ້າເຖິງຂໍ້ມູນ ຫຼື ດຳເນີນການໃນແອັບ"</string>
     <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"ສິດເຂົ້າເຖິງຂອງຕົວແທນ"</string>
     <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"ຕົວແທນທີ່ສາມາດເຂົ້າເຖິງຂໍ້ມູນ ຫຼື ດຳເນີນການໃນແອັບນີ້ໄດ້"</string>
-    <!-- no translation found for pcc_audit_log_dashboard_title (2619580522474554974) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_clear_menu (1080532917975537834) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_enable_title (7384766605838634147) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (4911407082111966802) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_title (5776000304929833810) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (7632657245259032920) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_title (7204813932712199455) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (7224836015189103338) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_title (4892855624670170282) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_category_title (3242119030429630845) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_banner_title (5585035564753273017) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_title (8297569718532796535) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_summary (2893372046483227788) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_view_button_text (1469655987482633266) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_download_button_text (1225455990048903913) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloading_msg (8749526225475070614) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_downloaded_msg (3790368830757651264) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_download_failed_msg (2469164245501855977) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_copy_failed_msg (7632420237067336515) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_load_failed_msg (8400385774455654657) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_failed_msg (7429779582131414950) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_status_failed_msg (1224398338870702501) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_clear_failed_msg (949446636273093943) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_viewer_no_logs (2379562343516150901) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_title (2442488610156407666) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_message (1387683624459440445) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_detailed_confirm_positive (2552940786545346421) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (1622223165777609159) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (336722369415686559) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_positive (7691847408833446343) -->
-    <skip />
-    <!-- no translation found for pcc_query_summary (810903811935593688) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_unknown (8614577841298804403) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_actor (5604455839615053690) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_entry_type (2400632569520034784) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_feature (5529582397715857082) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_timestamp (6639028842705387035) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_trigger (8310910912105567102) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egress_package (2131521418866174369) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_egressed_query (3562402411319855360) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_label_response (1451272263850642629) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_pcc_gateway_network (8939342351421330346) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_entry_type_proactive_assistance (1824442173709562611) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_feature_unset (8739551771352112285) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_metadata_info (2877607254115406738) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_no_entries (4188409445198844137) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_zero_bytes (6405133904353782756) -->
-    <skip />
+    <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
+    <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"ລຶບ"</string>
+    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"ອະນຸຍາດໃຫ້ບັນທຶກຂໍ້ມູນ"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"ບັນທຶກ ແລະ ກວດສອບຂໍ້ມູນທີ່ສົ່ງຈາກ Private Compute Core. \n\n "<annotation id="url">"ສຶກສາເພີ່ມເຕີມກ່ຽວກັບ Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"ຈຳກັດ"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"ບັນທຶກຊຸດຍ່ອຍຂອງຂໍ້ມູນສູງສຸດ 3 ມື້ ຫຼື 100 MB"</string>
+    <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"ລະອຽດ"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"ບັນທຶກຂໍ້ມູນດິບທັງໝົດສູງສຸດ 12 ຊົ່ວໂມງ ຫຼື 100 MB"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"ດາວໂຫຼດບັນທຶກ"</string>
+    <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"ດາວໂຫຼດບັນທຶກ"</string>
+    <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"ດາວໂຫຼດບັນທຶກ"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"ບັນທຶກສະຫຼຸບ"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"ເບິ່ງສະຫຼຸບ"</string>
+    <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"ບັນທຶກການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດ"</string>
+    <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"ດາວໂຫຼດ"</string>
+    <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"ກຳລັງດາວໂຫຼດບັນທຶກ…"</string>
+    <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"ດາວໂຫຼດບັນທຶກແລ້ວ"</string>
+    <string name="pcc_audit_log_download_failed_msg" msgid="2469164245501855977">"ດາວໂຫຼດບັນທຶກບໍ່ສຳເລັດ"</string>
+    <string name="pcc_audit_log_copy_failed_msg" msgid="7632420237067336515">"ສຳເນົາບັນທຶກບໍ່ສຳເລັດ"</string>
+    <string name="pcc_audit_log_load_failed_msg" msgid="8400385774455654657">"ໂຫຼດບັນທຶກບໍ່ສຳເລັດ"</string>
+    <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"ໂຫຼດເມຕາເດຕາຂອງບັນທຶກບໍ່ສຳເລັດ"</string>
+    <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"ອັບເດດສະຖານະການບັນທຶກບໍ່ສຳເລັດ"</string>
+    <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"ລຶບລ້າງບັນທຶກບໍ່ສຳເລັດ"</string>
+    <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"ບໍ່ມີບັນທຶກ"</string>
+    <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"ປ່ຽນໄປໃຊ້ການບັນທຶກແບບລະອຽດບໍ?"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"ການບັນທຶກແບບລະອຽດຈະບັນທຶກຂໍ້ມູນດິບທັງໝົດ ເຊິ່ງອາດມີຂໍ້ມູນລະອຽດອ່ອນ"</string>
+    <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"ປ່ຽນ"</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"ປິດການບັນທຶກຂໍ້ມູນບໍ?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"ຫາກທ່ານປິດການບັນທຶກ, ລະບົບຈະລຶບບັນທຶກປັດຈຸບັນຂອງທ່ານ."</string>
+    <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"ປິດ"</string>
+    <string name="pcc_query_summary" msgid="810903811935593688">"ສະຫຼຸບຄຳຊອກຫາ"</string>
+    <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"ບໍ່ຮູ້ຈັກ"</string>
+    <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"ຜູ້ດຳເນີນການ"</string>
+    <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"ປະເພດລາຍການ"</string>
+    <string name="pcc_audit_log_label_feature" msgid="5529582397715857082">"ຄຸນສົມບັດ"</string>
+    <string name="pcc_audit_log_label_timestamp" msgid="6639028842705387035">"ເວລາ"</string>
+    <string name="pcc_audit_log_label_trigger" msgid="8310910912105567102">"ກະຕຸ້ນ"</string>
+    <string name="pcc_audit_log_label_egress_package" msgid="2131521418866174369">"ແພັກເກດຂາອອກ"</string>
+    <string name="pcc_audit_log_label_egressed_query" msgid="3562402411319855360">"ຄຳຊອກຫາທີ່ສົ່ງອອກ"</string>
+    <string name="pcc_audit_log_label_response" msgid="1451272263850642629">"ຄຳຕອບ"</string>
+    <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"ເຄືອຂ່າຍເກດເວ PCC"</string>
+    <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດ"</string>
+    <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"ຍົກເລີກການຕັ້ງຄ່າແລ້ວ"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"ບັນທຶກມີຂະໜາດໄຟລ໌ຮວມສູງສຸດ 100 MB, ຫຼັງຈາກນັ້ນບັນທຶກໃໝ່ຈະປ່ຽນແທນບັນທຶກເກົ່າ\n\nລາຍການຫຼ້າສຸດ: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nຂະໜາດໄຟລ໌: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ບໍ່ມີລາຍການບັນທຶກທີ່ບັນທຶກໄວ້"</string>
+    <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"ແຕະ​ເພື່ອ​ປຸກ"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ແຕະ​ໜ້າ​ຈໍ​ຕຳແໜ່ງ​ໃດ​ກໍ​ໄດ້​ສອງ​ເທື່ອ ເພື່ອ​ປຸກ​ອຸ​ປະ​ກອນ"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"ການເປີດລິ້ງ"</string>
@@ -4933,14 +4938,10 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"ຜູ້ຊ່ວຍ, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"ອະນຸຍາດໃຫ້ຈັດການສຽງຂອງຜູ້ຊ່ວຍ"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"ອະນຸຍາດໃຫ້ແອັບນີ້ຈັດການສຽງຂອງຜູ້ຊ່ວຍໃນອຸປະກອນນີ້."</string>
-    <!-- no translation found for manage_contacts_title (3597149426290234565) -->
-    <skip />
-    <!-- no translation found for keywords_manage_contacts (646928967965510697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts (3015575000169009697) -->
-    <skip />
-    <!-- no translation found for allow_manage_contacts_description (9072918712533691064) -->
-    <skip />
+    <string name="manage_contacts_title" msgid="3597149426290234565">"ຈັດການລາຍຊື່ຜູ້ຕິດຕໍ່"</string>
+    <string name="keywords_manage_contacts" msgid="646928967965510697">"ລາຍຊື່ຜູ້ຕິດຕໍ່, ຜູ້ຄົນ, ປຶ້ມທີ່ຢູ່"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"ອະນຸຍາດໃຫ້ເຂົ້າເຖິງເພື່ອຈັດການລາຍຊື່ຜູ້ຕິດຕໍ່ທັງໝົດ"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"ອະນຸຍາດໃຫ້ແອັບນີ້ອ່ານ, ແກ້ໄຂ ແລະ ລຶບລາຍຊື່ຜູ້ຕິດຕໍ່ທັງໝົດຢູ່ອຸປະກອນນີ້, ຮວມທັງບ່ອນຈັດເກັບຂໍ້ມູນທີ່ເຊື່ອມຕໍ່ໄວ້. ນອກຈາກນີ້, ແອັບນີ້ຍັງອາດເຂົ້າເຖິງຂໍ້ມູນກ່ຽວກັບບຸກຄົນທີ່ເຊື່ອມຕໍ່ຂອງທ່ານເຊິ່ງໄດ້ຮັບຈາກແອັບຕ່າງໆນຳ. ຫາກໄດ້ຮັບອະນຸຍາດ, ແອັບນີ້ອາດເຂົ້າເຖິງລາຍຊື່ຜູ້ຕິດຕໍ່ຕອນໃດກໍໄດ້."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"ອະນຸຍາດການເຂົ້າເຖິງເພື່ອຈັດການໄຟລ໌ທັງໝົດ"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ອະນຸຍາດໃຫ້ແອັບນີ້ອ່ານ, ແກ້ໄຂ ແລະ ລຶບໄຟລ໌ທັງໝົດຢູ່ອຸປະກອນນີ້ ຫຼື ບ່ອນຈັດເກັບຂໍ້ມູນໃດກໍຕາມທີ່ເຊື່ອມຕໍ່ໄວ້. ຫາກໄດ້ຮັບອະນຸຍາດແລ້ວ, ແອັບຈະສາມາດເຂົ້າເຖິງໄຟລ໌ໂດຍແຈ້ງໃຫ້ທ່ານຮັບຮູ້ຢ່າງຈະແຈ້ງໄດ້."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ສາມາດເຂົ້າເຖິງໄຟລ໌ທັງໝົດ"</string>
@@ -5006,6 +5007,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"ອະນຸຍາດໃຫ້ແກ້ໄຂການຕັ້ງຄ່າລະບົບໄດ້"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"ການ​ອະ​ນຸ​ຍາດ​ນີ້​ອະ​ນຸ​ຍາດໃຫ້​ແອັບດັດ​ແປງ​ການ​ຕັ້ງ​ຄ່າ​ລະ​ບົບ​ໄດ້."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"ອະນຸຍາດຈາກແຫລ່ງທີ່ມານີ້"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"ອະນຸຍາດໃຫ້ແອັບນີ້ຕິດຕັ້ງແອັບອື່ນໆ"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"ອະນຸຍາດທຸກເທື່ອ"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"ຖາມທຸກເທື່ອ"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"ທ່ານຈະບໍ່ສາມາດປ່ຽນແປງການຕັ້ງຄ່າເຫຼົ່ານີ້ໃນລະຫວ່າງການໂທໄດ້."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"ການອະນຸຍາດໃຫ້ແຫຼ່ງທີ່ມານີ້ຕິດຕັ້ງແອັບອາດເຮັດໃຫ້ອຸປະກອນ ແລະ ຂໍ້ມູນຂອງທ່ານມີຄວາມສ່ຽງ."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"ບິດ​ສອງ​ຄັ້ງ​ສຳ​ລັບ​ກ້ອງ​ຖ່າຍ​ຮູບ"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"ເປີດ​ກ້ອງ​ຖ່າຍ​ຮູບ​ໂດຍ​ການ​ບິດ​ຂໍ້​ມື​ຂອງ​ທ່ານ​ສອງ​ຄັ້ງ"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"ຂະໜາດສະແດງຜົນ"</string>
@@ -5051,8 +5057,7 @@
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"ເພື່ອຮັກສາອຸປະກອນຂອງທ່ານໃຫ້ປອດໄພ, ການປົກປ້ອງຂັ້ນສູງແນະນຳໃຫ້ບໍ່ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ບໍ່ປອດໄພດັ່ງກ່າວໂດຍອັດຕະໂນມັດ."</string>
     <string name="wifi_autojoin_disabled_positive_button" msgid="1526169946424203242">"ກັບຄືນ"</string>
     <string name="wifi_autojoin_disabled_negative_button" msgid="1413901361810590236">"ຢືນຢັນການເປີດ"</string>
-    <!-- no translation found for learn_more_about_advanced_protection (4707558393587681971) -->
-    <skip />
+    <string name="learn_more_about_advanced_protection" msgid="4707558393587681971">"ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການປົກປ້ອງຂັ້ນສູງ"</string>
     <string name="condition_turn_off" msgid="402707350778441939">"ປິດ"</string>
     <string name="condition_turn_on" msgid="3911077299444314791">"ເປີດ​ໃຊ້"</string>
     <string name="condition_expand_show" msgid="1501084007540953213">"ສະແດງ"</string>
@@ -5219,6 +5224,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"SMS ແບບພຣີມຽມອາດເຮັດໃຫ້ທ່ານເສຍເງິນ ແລະ ຈະເພີ່ມຄ່າໃຊ້ຈ່າຍໃຫ້ກັບບິນຜູ້ໃຫ້ບໍລິການຂອງທ່ານ. ຫາກທ່ານເປີດໃຊ້ສິດອະນຸຍາດໃຫ້ກັບແອັບໃດໜຶ່ງ, ທ່ານຈະສາມາດສົ່ງ SMS ແບບພຣີມຽມໂດຍໃຊ້ແອັບນັ້ນໄດ້."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS ພຣີມຽມ"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ປິດ"</string>
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"ຈັບຄູ່ເພື່ອເຊື່ອມຕໍ່"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} ແລະ {count,plural, =1{ອຸປະກອນອື່ນໆອີກ 1 ເຄື່ອງ}other{ອຸປະກອນອື່ນໆອີກ # ເຄື່ອງ}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"ເຊື່ອມຕໍ່ຫາ <xliff:g id="ID_1">%1$s</xliff:g> ແລ້ວ"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"ເຊື່ອມຕໍ່ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ແລ້ວ"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"ຕັດການເຊື່ອມຕໍ່ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ແລ້ວ"</string>
@@ -6117,6 +6124,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"ລືມ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ບໍ?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"ລືມ"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"ການເຊື່ອມຕໍ່ທີ່ຈັດການໂດຍ"</string>
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"ອຸປະກອນສະເໝືອນ"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Ultra-Wideband (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"ຊ່ວຍລະບຸຕຳແໜ່ງທີ່ສຳພັນກັນຂອງອຸປະກອນທີ່ຢູ່ໃກ້ຄຽງທີ່ມີ UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"ປິດໂໝດຢູ່ໃນຍົນເພື່ອໃຊ້ UWB"</string>
@@ -6169,8 +6177,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ອື່ນໆ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ໂມງ"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ເລືອກປະເພດອຸປະກອນ"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (2746363013782622559) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"ການເລືອກປະເພດອຸປະກອນຈະຊ່ວຍໃນການກຳນົດເສັ້ນທາງສຽງເມື່ອເຊື່ອມຕໍ່ອຸປະກອນຫຼາຍເຄື່ອງ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ຂີດຈຳກັດອັດຕາດາວໂຫຼດເຄືອຂ່າຍ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ຕັ້ງຄ່າຂີດຈຳກັດອັດຕາການເຂົ້າແບນວິດເຄືອຂ່າຍເຊິ່ງນຳໃຊ້ກັບເຄືອຂ່າຍທັງໝົດທີ່ສະໜອງການເຊື່ອມຕໍ່ອິນເຕີເນັດ."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ຕັ້ງຄ່າຂີດຈຳກັດອັດຕາການດາວໂຫຼດເຄືອຂ່າຍ"</string>
@@ -6464,6 +6471,10 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ຖືກບລັອກ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"ຈຳກັດການໃຊ້ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"ແອັບທັງໝົດ"</string>
+    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
+    <skip />
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# ນທ}other{# ນທ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ຊມ}other{# ຊມ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6474,6 +6485,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"ບໍ່ມີການຈຳກັດເວລາ"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"ຕັ້ງຄ່າການຈຳກັດເວລາ (ຊມ:ນທ)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# ຊົ່ວໂມງ ປັດຂຶ້ນ ຫຼື ປັດລົງເພື່ອປັບຄ່າຊົ່ວໂມງ}other{# ຊົ່ວໂມງ ປັດຂຶ້ນ ຫຼື ປັດລົງເພື່ອປັບຄ່າຊົ່ວໂມງ}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# ນາທີ ປັດຂຶ້ນ ຫຼື ປັດລົງເພື່ອປັບຄ່ານາທີ}other{# ນາທີ ປັດຂຶ້ນ ຫຼື ປັດລົງເພື່ອປັບຄ່ານາທີ}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ລາຍລະອຽດແອັບ"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"ການປ່ຽນແປງການຕັ້ງຄ່າແອັບເຫຼົ່ານີ້ຈະມີຜົນກັບອຸປະກອນນີ້ເທົ່ານັ້ນ"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"ແອັບລະບົບພ້ອມນຳໃຊ້ສະເໝີ ແລະ ບໍ່ສາມາດມີຂີດຈຳກັດເວລາ ຫຼື ຖືກບລັອກໄດ້"</string>
@@ -6646,8 +6659,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍລາຍນິ້ວມື, ການປົດລັອກດ້ວຍໜ້າ ຫຼື ຮູບແບບຂອງທ່ານ"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍລາຍນິ້ວມື, ການປົດລັອກດ້ວຍໜ້າ ຫຼື ລະຫັດຜ່ານຂອງທ່ານ"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍລະບົບຊີວະມິຕິ ຫຼື ການລັອກໜ້າຈໍຂອງທ່ານ"</string>
-    <!-- no translation found for app_lock_main_footer (4945668979868159789) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;ກ່ຽວກັບການລັອກແອັບ&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;ເນື້ອຫາການແຈ້ງເຕືອນຈະຖືກເຊື່ອງໄວ້&lt;/li&gt;\n&lt;li&gt;ວິດເຈັດ ແລະ ທາງລັດຕ່າງໆຈະຖືກລຶບອອກ&lt;/li&gt;\n&lt;li&gt;ຕົວແທນ AI ແລະ ບໍລິການຕ່າງໆ ທີ່ທ່ານອະນຸຍາດໃຫ້ເຂົ້າເຖິງແອັບທີ່ລັອກໄວ້ ຈະຍັງຄົງສາມາດເຂົ້າເຖິງຂໍ້ມູນຂອງແອັບເຫຼົ່ານັ້ນໄດ້&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການລັອກແອັບ"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"ຫາກທ່ານກຳລັງແບ່ງປັນອຸປະກອນ, ທ່ານອາດຕ້ອງການເຊື່ອງແອັບທີ່ມີຄວາມລະອຽດອ່ອນຂອງທ່ານບໍ່ໃຫ້ຜູ້ອື່ນເຫັນດ້ວຍການລັອກແຍກຕ່າງຫາກ"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"ວິທີເຊື່ອງແອັບທີ່ມີຄວາມລະອຽດອ່ອນ"</string>
@@ -6708,37 +6720,24 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth ປິດຢູ່"</string>
     <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"ເລືອກຮູບພາບບໍ່ສຳເລັດ"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"ແອັບພລິເຄຊັນ <xliff:g id="APP_NAME">%1$s</xliff:g> ຈະບໍ່ຈັດການ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ອີກຕໍ່ໄປ"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
+    <string name="associated_device_title" msgid="705288637627531284">"ອຸປະກອນໃຊ້ຮ່ວມ"</string>
+    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
     <skip />
-    <string name="associated_devices_summary" msgid="8089866166973271760">"ຈັດການອຸປະກອນທີ່ເຊື່ອມໂຍງກັບອຸປະກອນຂອງທ່ານ."</string>
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍແບບຂ້າມອຸປະກອນ"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"ອະນຸຍາດລະບົບອັດຕະໂນມັດ AI ທີ່ຄຳນຶງເຖິງບໍລິບົດ"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດ"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ຊິ້ງຂໍ້ມູນບໍລິບົດເພື່ອບໍລິການທີ່ປັບແຕ່ງສ່ວນຕົວ"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"ອຸປະກອນຂອງທ່ານ"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍແບບຂ້າມອຸປະກອນ"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"ອະນຸຍາດໃຫ້ເຂົ້າເຖິງຫາກໂທລະສັບປົດລັອກຢູ່"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 ນາທີ"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 ນາທີ"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 ນາທີ"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 ນາທີ"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d ນາທີກ່ອນ"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ອຸປະກອນເຄື່ອງນີ້ຈະຍອມຮັບສະເພາະຄຳຮ້ອງຂໍລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍແບບຂ້າມອຸປະກອນເທົ່ານັ້ນ. ການດຳເນີນການນີ້ຊ່ວຍໃຫ້ໝັ້ນໃຈໄດ້ວ່າອຸປະກອນຂອງທ່ານຈະໄດ້ຮັບການປົກປ້ອງເມື່ອບໍ່ໄດ້ນຳໃຊ້."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ມີຜົນກັບພາຫະນະ, ໂທລະທັດ ແລະ ອຸປະກອນອື່ນໆທີ່ບໍ່ມີການພິສູດຢືນຢັນລະບົບຊີວະມິຕິ"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍແບບຂ້າມອຸປະກອນຈະຊ່ວຍໃຫ້ທ່ານເຮັດໜ້າວຽກຕ່າງໆຢູ່ອຸປະກອນຂອງທ່ານໃຫ້ສຳເລັດໄດ້ເຖິງແມ່ນວ່າອຸປະກອນຈະລັອກຢູ່.\nສຳລັບອຸປະກອນທີ່ບໍ່ມີການພິສູດຢືນຢັນລະບົບຊີວະມິຕິ ເຊັ່ນ: ໂທລະທັດ ແລະ ພາຫະນະບາງຮຸ່ນ, ທ່ານສາມາດກຳນົດໃຫ້ຕ້ອງປົດລັອກອຸປະກອນຂອງທ່ານກ່ອນໄດ້. ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ທ່ານສາມາດ "<annotation id="link">"ປ່ຽນການຈຳກັດເວລາ"</annotation>" ໄດ້ທຸກເວລາ."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID ການອອກອາກາດ: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"ການສະຕຣີມສຽງ"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"ແຕະເພື່ອຟັງ Auracast ຢູ່ຫູຟັງເອຍບັດສຽງ LE"</string>
@@ -6758,7 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ການສະຕຣີມສຽງສິ້ນສຸດແລ້ວ"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດ"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດຈະໃຊ້ຂໍ້ມູນຢູ່ໜ້າຈໍຂອງທ່ານ, ການແຈ້ງເຕືອນຂອງທ່ານ ແລະ ຂໍ້ມູນຈາກແອັບທີ່ທ່ານເລືອກເພື່ອສະແດງການແນະນຳໃຫ້ທ່ານເຫັນໃນເວລາທີ່ເໝາະສົມ."</string>
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"ສຶກສາເພີ່ມເຕີມກ່ຽວກັບຄຸນສົມບັດທີ່ໃຊ້ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດ"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"ໃຊ້ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດ"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"ອຸປະກອນຕ້ອງຮອງຮັບການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດ"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດບໍ່ພ້ອມໃຫ້ນຳໃຊ້ໃນອຸປະກອນເຄື່ອງນີ້"</string>
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"ແອັບທີ່ເຊື່ອມຕໍ່ແລ້ວ"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"ເລືອກແອັບທີ່ຕ້ອງການໃຫ້ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດສາມາດໃຊ້ເພື່ອສະແດງການແນະນຳໄດ້"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"ແອັບທີ່ການຊ່ວຍເຫຼືອແບບອັດຕະໂນມັດສາມາດໃຊ້ໄດ້"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"ລາຍລະອຽດຂອງ Store"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"App Store ນີ້ລົງທະບຽນກັບ Android ແລ້ວ"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"ຂໍ້ມູນ Store"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"ຂໍ້ກຳນົດ, ນະໂຍບາຍ ແລະ ການຊ່ວຍເຫຼືອຂອງ Store"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"App Store ນີ້ລົງທະບຽນກັບ Android ແລ້ວ ແລະ ສາມາດຕິດຕັ້ງ ແລະ ຈັດການແອັບຢູ່ອຸປະກອນຂອງທ່ານໄດ້. ຄຳຕິຊົມ, ການດາວໂຫຼດ ແລະ ການອັບເດດແອັບໃດກໍຕາມຈະຈັດການໂດຍນັກພັດທະນາ."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"ສຶກສາເພີ່ມເຕີມ"</string>
 </resources>
