@@ -21,8 +21,9 @@ import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.BooleanValuePreference
-import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ReadWritePermit
+import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.preference.BooleanValuePreferenceBinding
 import com.android.settingslib.widget.SelectorWithWidgetPreference
 
@@ -46,6 +47,8 @@ class ActionTimeoutOptionPreference(
         ReadWritePermit.ALLOW
 
     override val supportsWrite = true
+
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.DEEP_LINK_ONLY

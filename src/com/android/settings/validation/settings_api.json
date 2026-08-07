@@ -90,6 +90,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_accessibility_control_timeout_preference_fragment",
+      "purpose": "Allows configuring the duration for which temporary notifications and on-screen controls remain visible before disappearing.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_adaptive_connectivity",
       "purpose": "Allows users to manage adaptive connectivity features, such as automatically switching between Wi-Fi and mobile networks to ensure connection stability or optimize battery life.",
       "parameters": [],
@@ -1966,6 +1974,24 @@
         "preconditions": []
       },
       "set": null
+    },
+    {
+      "screenKey": "api_accessibility_control_timeout_preference_fragment",
+      "prefKey": "prf_accessibility_control_timeout",
+      "type": "CustomEnum:com.android.settings.accessibility.actiontimeout.ui.ActionTimeoutOption",
+      "purpose": "Allows configuring the duration for which temporary notifications and on-screen controls remain visible before disappearing.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
     },
     {
       "screenKey": "api_adaptive_connectivity",

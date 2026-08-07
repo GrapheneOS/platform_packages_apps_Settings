@@ -119,6 +119,13 @@
     "type": "string"
   },
   {
+    "preference_key": "accessibility_control_timeout",
+    "file_name": "ActionTimeoutApiScreen.kt",
+    "screen_key": "api_accessibility_control_timeout_preference_fragment",
+    "writable": true,
+    "type": "-"
+  },
+  {
     "preference_key": "accessibility_control_timeout_10secs",
     "file_name": "ActionTimeoutSettingsScreen.kt",
     "screen_key": "accessibility_control_timeout_preference_fragment",

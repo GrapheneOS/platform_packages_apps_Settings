@@ -26,6 +26,7 @@ import com.android.settings.accessibility.VibrationScreen
 import com.android.settings.accessibility.VibrationScreenApi
 import com.android.settings.accessibility.a11yactivity.ui.A11yActivityScreen
 import com.android.settings.accessibility.a11yservice.ui.A11yServiceScreen
+import com.android.settings.accessibility.actiontimeout.ui.ActionTimeoutApiScreen
 import com.android.settings.accessibility.actiontimeout.ui.ActionTimeoutSettingsScreen
 import com.android.settings.accessibility.audioadjustment.ui.AudioAdjustmentScreen
 import com.android.settings.accessibility.autoclick.ui.AutoclickScreen
@@ -646,7 +647,8 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = PairHearingDeviceScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = AppInfoScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = MagnificationScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = ActionTimeoutSettingsScreen.KEY),
+        PerScreenCatalystConfig(enabled = false, screenKey = ActionTimeoutSettingsScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = ActionTimeoutApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = AudioAdjustmentScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = AutoclickScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ButtonShortcutSettingScreen.KEY),
