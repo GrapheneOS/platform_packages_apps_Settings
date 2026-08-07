@@ -93,8 +93,9 @@ open class ColorFilterDataStore(private val context: Context) :
         }
 
     protected fun getStoredBaseColor(): Int {
-        val currentValue = colorFilterValue ?: return 0
-        return getBaseColor(currentValue)
+        val currentValue = colorFilterValue ?: return DEFAULT_COLOR
+        val baseColor = getBaseColor(currentValue)
+        return if (baseColor == 0) DEFAULT_COLOR else baseColor
     }
 
     protected fun getStoredIntensity(): Int {
