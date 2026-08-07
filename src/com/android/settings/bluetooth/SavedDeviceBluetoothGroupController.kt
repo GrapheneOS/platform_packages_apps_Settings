@@ -63,7 +63,7 @@ class SavedDeviceBluetoothGroupController(context: Context, preferenceKey: Strin
             SavedBluetoothDeviceUpdater(
                 context,
                 this,
-                /* showDeviceWithoutNames= */ false,
+                /* showConnectedDevice= */ true,
                 fragment.metricsCategory,
             )
     }
