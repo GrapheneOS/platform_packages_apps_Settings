@@ -161,4 +161,102 @@ public class RegionalPreferencesDataUtilsTest {
         assertEquals(ResourcesUtils.getResourcesString(
                 mApplicationContext, "default_string_of_regional_preference"), result);
     }
+
+    @Test
+    public void hasNumberingSystems_nullLocale_returnsFalse() {
+        boolean result =
+                RegionalPreferencesDataUtils.hasNumberingSystems(null, mApplicationContext);
+        assertEquals(false, result);
+    }
+
+    @Test
+    public void getNumberingSystemLocales_returnsSet() {
+        java.util.Set<Locale> locales =
+                RegionalPreferencesDataUtils.getNumberingSystemLocales(mApplicationContext);
+        org.junit.Assert.assertNotNull(locales);
+    }
+
+    @Test
+    public void hasNumberingSystems_supportedLocaleWithNu_returnsTrue() {
+        String[] supported = LocalePicker.getSupportedLocales(mApplicationContext);
+        Locale target = null;
+        for (String localeId : supported) {
+            Locale l = Locale.forLanguageTag(localeId);
+            if (l.getUnicodeLocaleType("nu") != null) {
+                target = l;
+                break;
+            }
+        }
+        if (target != null) {
+            Locale baseLocale = target.stripExtensions();
+            boolean result =
+                    RegionalPreferencesDataUtils.hasNumberingSystems(
+                            baseLocale, mApplicationContext);
+            assertEquals(true, result);
+        }
+    }
+
+    @Test
+    public void sameLanguageAndScript_sameLanguageAndScript_returnsTrue() {
+        Locale locale1 = Locale.forLanguageTag("zh-Hant-TW");
+        Locale locale2 = Locale.forLanguageTag("zh-Hant-HK");
+        boolean result = RegionalPreferencesDataUtils.sameLanguageAndScript(locale1, locale2);
+        assertEquals(true, result);
+    }
+
+    @Test
+    public void sameLanguageAndScript_sameLanguageNoScript_returnsTrue() {
+        Locale locale1 = Locale.forLanguageTag("en-US");
+        Locale locale2 = Locale.forLanguageTag("en-GB");
+        boolean result = RegionalPreferencesDataUtils.sameLanguageAndScript(locale1, locale2);
+        assertEquals(true, result);
+    }
+
+    @Test
+    public void sameLanguageAndScript_differentLanguage_returnsFalse() {
+        Locale locale1 = Locale.forLanguageTag("en-US");
+        Locale locale2 = Locale.forLanguageTag("fr-FR");
+        boolean result = RegionalPreferencesDataUtils.sameLanguageAndScript(locale1, locale2);
+        assertEquals(false, result);
+    }
+
+    @Test
+    public void sameLanguageAndScript_differentScript_returnsFalse() {
+        Locale locale1 = Locale.forLanguageTag("zh-Hans-CN");
+        Locale locale2 = Locale.forLanguageTag("zh-Hant-TW");
+        boolean result = RegionalPreferencesDataUtils.sameLanguageAndScript(locale1, locale2);
+        assertEquals(false, result);
+    }
+
+    @Test
+    public void appendLocaleExtension_appendsExtensions() {
+        Locale originalDefault = Locale.getDefault();
+        try {
+            Locale.setDefault(Locale.forLanguageTag("en-US-u-mu-celsius-nu-arab"));
+            Locale target = Locale.forLanguageTag("fr-FR");
+            Locale result = RegionalPreferencesDataUtils.appendLocaleExtension(target);
+            assertEquals("fr", result.getLanguage());
+            assertEquals("FR", result.getCountry());
+            assertEquals("celsius", result.getUnicodeLocaleType("mu"));
+            assertEquals("arab", result.getUnicodeLocaleType("nu"));
+        } finally {
+            Locale.setDefault(originalDefault);
+        }
+    }
+
+    @Test
+    public void measurementSystemConverter_inputMetric_resultIsMetricString() {
+        String result = RegionalPreferencesDataUtils.measurementSystemConverter(mApplicationContext,
+                RegionalPreferencesDataUtils.MEASUREMENT_SYSTEM_METRIC);
+        assertEquals(ResourcesUtils.getResourcesString(
+                mApplicationContext, "metric_measurement_system"), result);
+    }
+
+    @Test
+    public void hasNumberingSystems_nonNullLocaleWithoutNu_returnsFalse() {
+        boolean result =
+                RegionalPreferencesDataUtils.hasNumberingSystems(
+                        Locale.US, mApplicationContext);
+        assertEquals(false, result);
+    }
 }
