@@ -1155,4 +1155,7 @@
     <!-- Whether to show option to remove animations in Setup Wizard. Disabled by default. -->
     <bool name="config_enable_remove_animations_in_setup_wizard">false</bool>
 
+    <!-- Whether to show the Firmware updates category and Available updates preference on desktop devices. -->
+    <bool name="config_enable_desktop_firmware_updates">true</bool>
+
 </resources>
