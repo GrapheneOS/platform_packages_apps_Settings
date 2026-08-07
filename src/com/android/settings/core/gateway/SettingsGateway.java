@@ -139,13 +139,18 @@ import com.android.settings.gestures.SwipeToNotificationSettings;
 import com.android.settings.gestures.SystemNavigationGestureSettings;
 import com.android.settings.input.gamecontroller.GameControllerFragment;
 import com.android.settings.input.gamecontroller.GameControllerListFragment;
+import com.android.settings.inputmethod.ActionCornerFragment;
 import com.android.settings.inputmethod.AvailableVirtualKeyboardFragment;
 import com.android.settings.inputmethod.KeyboardSettings;
 import com.android.settings.inputmethod.ModifierKeysSettings;
+import com.android.settings.inputmethod.MouseSettingFragment;
 import com.android.settings.inputmethod.NewKeyboardLayoutEnabledLocalesFragment;
 import com.android.settings.inputmethod.PhysicalKeyboardFragment;
+import com.android.settings.inputmethod.PointerTouchpadFragment;
 import com.android.settings.inputmethod.SpellCheckersSettings;
 import com.android.settings.inputmethod.TouchpadAndMouseSettings;
+import com.android.settings.inputmethod.TouchpadSettingFragment;
+import com.android.settings.inputmethod.TouchpadThreeFingerTapFragment;
 import com.android.settings.inputmethod.UserDictionaryList;
 import com.android.settings.inputmethod.UserDictionarySettings;
 import com.android.settings.language.LanguageAndRegionSettings;
@@ -271,6 +276,11 @@ public class SettingsGateway {
         ModifierKeysSettings.class.getName(),
         NewKeyboardLayoutEnabledLocalesFragment.class.getName(),
         TouchpadAndMouseSettings.class.getName(),
+        TouchpadSettingFragment.class.getName(),
+        MouseSettingFragment.class.getName(),
+        PointerTouchpadFragment.class.getName(),
+        TouchpadThreeFingerTapFragment.class.getName(),
+        ActionCornerFragment.class.getName(),
         SpellCheckersSettings.class.getName(),
         UserDictionaryList.class.getName(),
         UserDictionarySettings.class.getName(),
