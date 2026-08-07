@@ -16,7 +16,6 @@
 
 package com.android.settings.appfunctions
 
-import com.android.server.connectivity.Flags as ConnectivityFlags
 import com.android.settings.IccLockApiScreen
 import com.android.settings.TrustedCredentialsScreenApi
 import com.android.settings.UserCredentialsScreenApi
@@ -197,6 +196,7 @@ import com.android.settings.network.NetworkProviderScreen
 import com.android.settings.network.apn.ApnEditScreenApi
 import com.android.settings.network.apn.ApnSettingsScreen
 import com.android.settings.network.ethernet.EthernetScreen
+import com.android.settings.network.isSyncAirplaneModeWithWatchesEnabled
 import com.android.settings.network.telephony.CellularSecurityScreenApi
 import com.android.settings.network.telephony.MobileNetworkScreen
 import com.android.settings.network.telephony.MobileNetworkScreenApi
@@ -428,7 +428,7 @@ private fun getCatalystScreenConfigs() =
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
         ),
         PerScreenCatalystConfig(
-            enabled = ConnectivityFlags.syncAirplaneModeWithWatches(),
+            enabled = isSyncAirplaneModeWithWatchesEnabled(),
             screenKey = AirplaneModeSettingsScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
         ),

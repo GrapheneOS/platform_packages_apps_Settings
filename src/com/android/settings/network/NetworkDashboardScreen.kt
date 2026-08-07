@@ -18,7 +18,6 @@ package com.android.settings.network
 import android.app.settings.SettingsEnums.SETTINGS_NETWORK_CATEGORY
 import android.content.Context
 import androidx.fragment.app.Fragment
-import com.android.server.connectivity.Flags as ConnectivityFlags
 import com.android.settings.R
 import com.android.settings.Settings.NetworkDashboardActivity
 import com.android.settings.core.PreferenceScreenMixin
@@ -70,7 +69,7 @@ open class NetworkDashboardScreen : PreferenceScreenMixin, PreferenceIconProvide
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             +MobileNetworkListScreen.KEY order -15
-            if (ConnectivityFlags.syncAirplaneModeWithWatches()) {
+            if (isSyncAirplaneModeWithWatchesEnabled()) {
                 // Note : The following 2 preferences are mutually exclusive and only at most one of
                 // them can be shown at a time. This is because they use different Preferences under
                 // the hood and are shown based on whether or not a watch is connected to the phone.
