@@ -21,7 +21,6 @@ import android.view.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
 import com.android.settings.api.asSettings
-import com.android.settingslib.metadata.IntroducedVersion
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -47,14 +46,14 @@ class ColorFilterApiScreen :
             key = KEY_COLOR_FILTER_ENABLED,
             purpose = R.string.color_filter_main_switch_purpose,
             type = AnyBoolean,
-            introducedVersion = API_CINNAMON_BUN
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             // TODO (b/540619736): Update sensitivity after Security approval during IC review.
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     val context = apiContext.asSettings().context
-                    ColorFilterDataStore(context).getBoolean(ColorFilterDataStore.KEY_ENABLED)
+                    ColorFilterDataStore(context).getBoolean(ColorFilterDataStore.PREF_KEY_ENABLED)
                         ?: false
                 }
             }
@@ -63,7 +62,7 @@ class ColorFilterApiScreen :
                 execute { value ->
                     val context = apiContext.asSettings().context
                     ColorFilterDataStore(context)
-                        .setBoolean(ColorFilterDataStore.KEY_ENABLED, value)
+                        .setBoolean(ColorFilterDataStore.PREF_KEY_ENABLED, value)
                 }
             }
         }
@@ -80,9 +79,9 @@ class ColorFilterApiScreen :
                 execute {
                     val context = apiContext.asSettings().context
                     val dataStore = ColorFilterDataStore(context)
-                    dataStore.getInt(ColorFilterDataStore.KEY_HUE)
+                    dataStore.getInt(ColorFilterDataStore.PREF_KEY_HUE)
                         ?: dataStore.getDefaultValue(
-                            ColorFilterDataStore.KEY_HUE,
+                            ColorFilterDataStore.PREF_KEY_HUE,
                             Int::class.javaObjectType,
                         )
                         ?: 0
@@ -92,7 +91,7 @@ class ColorFilterApiScreen :
                 permissions(WRITE_SECURE_SETTINGS)
                 execute { value ->
                     val context = apiContext.asSettings().context
-                    ColorFilterDataStore(context).setInt(ColorFilterDataStore.KEY_HUE, value)
+                    ColorFilterDataStore(context).setInt(ColorFilterDataStore.PREF_KEY_HUE, value)
                 }
             }
         }
@@ -105,14 +104,14 @@ class ColorFilterApiScreen :
                     min = ColorFilterIntensitySliderPreference.INTENSITY_MIN,
                     max = ColorFilterIntensitySliderPreference.INTENSITY_MAX,
                 ),
-            introducedVersion = API_CINNAMON_BUN
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             // TODO (b/540619736): Update sensitivity after Security approval during IC review.
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     val context = apiContext.asSettings().context
-                    ColorFilterDataStore(context).getInt(ColorFilterDataStore.KEY_INTENSITY)
+                    ColorFilterDataStore(context).getInt(ColorFilterDataStore.PREF_KEY_INTENSITY)
                         ?: ColorFilterIntensitySliderPreference.INTENSITY_MIN
                 }
             }
@@ -120,17 +119,18 @@ class ColorFilterApiScreen :
                 permissions(WRITE_SECURE_SETTINGS)
                 execute { value ->
                     val context = apiContext.asSettings().context
-                    ColorFilterDataStore(context).setInt(ColorFilterDataStore.KEY_INTENSITY, value)
+                    ColorFilterDataStore(context)
+                        .setInt(ColorFilterDataStore.PREF_KEY_INTENSITY, value)
                 }
             }
         }
     }
 
     companion object {
-        const val KEY = "api_color_filter_settings"
-        const val KEY_COLOR_FILTER_ENABLED = "color_filter_enabled"
-        const val KEY_COLOR_FILTER_HUE = "color_filter_hue"
-        const val KEY_COLOR_FILTER_INTENSITY = "color_filter_intensity"
+        internal const val KEY = "api_color_filter_settings"
+        internal const val KEY_COLOR_FILTER_ENABLED = ColorFilterDataStore.PREF_KEY_ENABLED
+        internal const val KEY_COLOR_FILTER_HUE = ColorFilterDataStore.PREF_KEY_HUE
+        internal const val KEY_COLOR_FILTER_INTENSITY = ColorFilterDataStore.PREF_KEY_INTENSITY
 
         internal const val MIN_HUE = 0
         internal const val MAX_HUE = 359

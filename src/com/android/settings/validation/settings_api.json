@@ -2339,7 +2339,7 @@
     },
     {
       "screenKey": "api_color_filter_settings",
-      "prefKey": "color_filter_enabled",
+      "prefKey": "prf_color_filter_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether color filter is enabled or disabled",
       "parameters": [],
@@ -2357,7 +2357,7 @@
     },
     {
       "screenKey": "api_color_filter_settings",
-      "prefKey": "color_filter_hue",
+      "prefKey": "prf_color_filter_hue",
       "type": "IntInRange:0:359:1",
       "purpose": "Hue level",
       "parameters": [],
@@ -2375,7 +2375,7 @@
     },
     {
       "screenKey": "api_color_filter_settings",
-      "prefKey": "color_filter_intensity",
+      "prefKey": "prf_color_filter_intensity",
       "type": "IntInRange:20:100:1",
       "purpose": "Intensity level",
       "parameters": [],

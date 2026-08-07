@@ -21,7 +21,7 @@
     android:title="@string/accessibility_display_color_filter_preference_title">
 
     <com.android.settingslib.widget.MainSwitchPreference
-        android:key="accessibility_color_filter_enabled"
+        android:key="prf_color_filter_enabled"
         android:title="@string/accessibility_color_filter_primary_switch_title"
         android:summary="@string/color_filter_main_switch_summary"
         settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterMainSwitchPreferenceController"/>
@@ -31,13 +31,13 @@
         android:title="@string/color_filter_color_picker_category_title">
 
         <com.android.settings.accessibility.colorfilter.ui.ColorFilterHueSliderPreference
-            android:key="color_filter_hue"
+            android:key="prf_color_filter_hue"
             android:title="@string/color_filter_hue_title"
             android:layout="@layout/color_filter_color_spectrum_preference_slider"
             settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterHuePreferenceController"/>
 
         <com.android.settings.accessibility.colorfilter.ui.ColorFilterIntensitySliderPreference
-            android:key="color_filter_intensity"
+            android:key="prf_color_filter_intensity"
             android:title="@string/color_filter_intensity_title"
             settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterIntensityPreferenceController"/>
     </PreferenceCategory>
