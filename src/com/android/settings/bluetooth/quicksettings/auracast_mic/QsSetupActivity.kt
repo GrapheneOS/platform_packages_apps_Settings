@@ -19,57 +19,44 @@ package com.android.settings.bluetooth.quicksettings.auracast_mic
 import android.Manifest
 import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
-import android.content.ActivityNotFoundException
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.content.pm.PackageManager
 import android.graphics.Color
-import android.graphics.ImageDecoder
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
-import android.net.Uri
 import android.os.Bundle
 import android.provider.Settings
 import android.util.Log
 import android.view.ViewGroup
 import android.view.Window
 import android.widget.FrameLayout
-import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Cancel
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
@@ -81,37 +68,24 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.ImageBitmap
-import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.graphics.painter.BitmapPainter
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.dimensionResource
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
-import androidx.compose.ui.unit.dp
 import androidx.core.graphics.drawable.toDrawable
-import androidx.core.net.toUri
 import com.android.settings.R
 import com.android.settings.overlay.FeatureFactory
-import java.io.IOException
-import kotlinx.coroutines.CancellationException
-import kotlinx.coroutines.CoroutineDispatcher
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.withContext
 
 open class QsSetupActivity : ComponentActivity() {
     private val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
@@ -125,30 +99,6 @@ open class QsSetupActivity : ComponentActivity() {
     private var isServiceRunningState by mutableStateOf(AuracastMicService.isServiceRunning)
     private var isMutedState by mutableStateOf(AuracastMicService.isMuted)
     private var isProcessingState by mutableStateOf(false)
-    private var imageUriState by mutableStateOf<Uri?>(null)
-
-    private val pickImageLauncher =
-        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-            if (result.resultCode != RESULT_OK) return@registerForActivityResult
-
-            result.data?.data?.let { uri ->
-                Log.d(TAG, "Selected image uri: $uri")
-                try {
-                    contentResolver.takePersistableUriPermission(
-                        uri,
-                        Intent.FLAG_GRANT_READ_URI_PERMISSION,
-                    )
-                } catch (e: SecurityException) {
-                    Log.w(TAG, "takePersistableUriPermission not applicable", e)
-                }
-                imageUriState = uri
-                try {
-                    Settings.Secure.putString(contentResolver, SECURE_KEY_IMAGE_URI, uri.toString())
-                } catch (e: SecurityException) {
-                    Log.w(TAG, "Failed to save secure image uri", e)
-                }
-            }
-        }
 
     private val recordAudioPermissionLauncher =
         registerForActivityResult(ActivityResultContracts.RequestPermission()) { isGranted ->
@@ -182,8 +132,6 @@ open class QsSetupActivity : ComponentActivity() {
         requestWindowFeature(Window.FEATURE_NO_TITLE)
         setFinishOnTouchOutside(true)
 
-        syncInitialData()
-
         val initialName = getSecureName()
         val initialCode = getSecureCode()
         val composeView =
@@ -214,7 +162,6 @@ open class QsSetupActivity : ComponentActivity() {
                                 isServiceRunning = isServiceRunningState,
                                 isMuted = isMutedState,
                                 isProcessing = isProcessingState,
-                                imageUri = imageUriState,
                                 initialName = initialName,
                                 initialCode = initialCode,
                                 onProcessingChange = { isProcessingState = it },
@@ -227,27 +174,6 @@ open class QsSetupActivity : ComponentActivity() {
                                                 action = AuracastMicService.ACTION_TOGGLE_MUTE
                                             }
                                     startService(toggleIntent)
-                                },
-                                onAddImageClicked = {
-                                    if (AuracastMicService.isServiceRunning)
-                                        return@QsSetupContent
-                                    Log.d(TAG, "btnAddImage clicked")
-                                    try {
-                                        val intent =
-                                            Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
-                                                type = "image/*"
-                                                addCategory(Intent.CATEGORY_OPENABLE)
-                                            }
-                                        pickImageLauncher.launch(intent)
-                                    } catch (e: ActivityNotFoundException) {
-                                        Log.e(TAG, "Failed to start image picker", e)
-                                        Toast.makeText(
-                                                this@QsSetupActivity,
-                                                getString(R.string.auracast_mic_add_image_error),
-                                                Toast.LENGTH_SHORT,
-                                            )
-                                            .show()
-                                    }
                                 },
                                 onTimeoutReset = {
                                     Log.w(
@@ -330,23 +256,6 @@ open class QsSetupActivity : ComponentActivity() {
         } catch (e: SecurityException) {
             Log.w(TAG, "Failed to read secure broadcast code", e)
             null
-        }
-    }
-
-    private fun syncInitialData() {
-        val secureImageUri =
-            try {
-                Settings.Secure.getString(contentResolver, SECURE_KEY_IMAGE_URI)
-            } catch (e: SecurityException) {
-                Log.w(TAG, "Failed to read secure image uri", e)
-                null
-            }
-        if (!secureImageUri.isNullOrEmpty()) {
-            try {
-                imageUriState = secureImageUri.toUri()
-            } catch (e: IllegalArgumentException) {
-                Log.w(TAG, "Failed to load secure image uri", e)
-            }
         }
     }
 
@@ -498,10 +407,8 @@ open class QsSetupActivity : ComponentActivity() {
         internal const val TAG = "QsSetupActivity"
         private const val SECURE_KEY_BROADCAST_NAME = "bluetooth_le_broadcast_name"
         private const val SECURE_KEY_BROADCAST_CODE = "bluetooth_le_broadcast_code"
-        private const val SECURE_KEY_IMAGE_URI = "bluetooth_le_broadcast_image_uri"
         private const val KEY_PENDING_BROADCAST_NAME = "pending_broadcast_name"
         private const val KEY_PENDING_BROADCAST_CODE = "pending_broadcast_code"
-        internal const val MAX_IMAGE_DIMENSION = 800
         internal const val BUTTON_LOCK_TIMEOUT_MS = 5000L
     }
 }
@@ -513,13 +420,11 @@ fun QsSetupContent(
     isServiceRunning: Boolean,
     isMuted: Boolean,
     isProcessing: Boolean,
-    imageUri: Uri?,
     initialName: String,
     initialCode: String?,
     onProcessingChange: (Boolean) -> Unit,
     onStartClicked: (String, String) -> Boolean,
     onMuteClicked: () -> Unit,
-    onAddImageClicked: () -> Unit,
     onTimeoutReset: () -> Unit,
 ) {
     val context = LocalContext.current
@@ -567,12 +472,6 @@ fun QsSetupContent(
                 ),
         )
 
-        ImagePickerCard(
-            imageUri = imageUri,
-            isServiceRunning = isServiceRunning,
-            onAddImageClicked = onAddImageClicked,
-        )
-
         SecuritySettingsSection(
             initialCode = initialCode,
             name = name,
@@ -601,106 +500,6 @@ fun QsSetupContent(
             onStartClicked = onStartClicked,
             onTimeoutReset = onTimeoutReset,
         )
-    }
-}
-
-@Composable
-fun ImagePickerCard(
-    imageUri: Uri?,
-    isServiceRunning: Boolean,
-    ioDispatcher: CoroutineDispatcher = Dispatchers.IO,
-    onAddImageClicked: () -> Unit,
-) {
-    val context = LocalContext.current
-    Row(
-        modifier =
-            Modifier.fillMaxWidth()
-                .padding(bottom = dimensionResource(id = R.dimen.auracast_mic_setup_margin_xlarge)),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.Center,
-    ) {
-        Card(
-            modifier =
-                Modifier.padding(
-                        end = dimensionResource(id = R.dimen.auracast_mic_setup_margin_normal)
-                    )
-                    .size(dimensionResource(id = R.dimen.auracast_mic_setup_umo_image_size)),
-            shape =
-                RoundedCornerShape(
-                    dimensionResource(id = R.dimen.auracast_mic_setup_image_corner_radius)
-                ),
-            colors =
-                CardDefaults.cardColors(
-                    containerColor = MaterialTheme.colorScheme.tertiaryContainer
-                ),
-        ) {
-            var bitmap by remember(imageUri) { mutableStateOf<ImageBitmap?>(null) }
-
-            if (imageUri != null) {
-                LaunchedEffect(imageUri) {
-                    try {
-                        val bm =
-                            withContext(ioDispatcher) {
-                                val source =
-                                    ImageDecoder.createSource(context.contentResolver, imageUri)
-                                ImageDecoder.decodeBitmap(source) { decoder, info, _ ->
-                                    val maxDim = QsSetupActivity.MAX_IMAGE_DIMENSION
-                                    val width = info.size.width
-                                    val height = info.size.height
-                                    if (width > maxDim || height > maxDim) {
-                                        val scale = maxDim.toFloat() / maxOf(width, height)
-                                        decoder.setTargetSize(
-                                            (width * scale).toInt().coerceAtLeast(1),
-                                            (height * scale).toInt().coerceAtLeast(1),
-                                        )
-                                    }
-                                }
-                            }
-                        bitmap = bm?.asImageBitmap()
-                    } catch (e: CancellationException) {
-                        throw e
-                    } catch (e: IOException) {
-                        Log.e(QsSetupActivity.TAG, "Failed to read image IO", e)
-                        bitmap = null
-                    } catch (e: SecurityException) {
-                        Log.e(QsSetupActivity.TAG, "Failed to read image Security", e)
-                        bitmap = null
-                    } catch (e: IllegalArgumentException) {
-                        Log.e(QsSetupActivity.TAG, "Failed to decode image Args", e)
-                        bitmap = null
-                    }
-                }
-            }
-
-            val imagePainter =
-                bitmap?.let { BitmapPainter(it) } ?: painterResource(id = R.drawable.bg_umo_default)
-
-            Image(
-                painter = imagePainter,
-                contentDescription = null,
-                modifier = Modifier.fillMaxSize().testTag("ivUmoImage"),
-                contentScale = ContentScale.Crop,
-            )
-        }
-
-        OutlinedButton(
-            onClick = onAddImageClicked,
-            enabled = !isServiceRunning,
-            modifier = Modifier.testTag("btnAddImage"),
-            shape =
-                RoundedCornerShape(
-                    dimensionResource(id = R.dimen.auracast_mic_setup_button_corner_radius)
-                ),
-            contentPadding =
-                PaddingValues(
-                    horizontal = dimensionResource(id = R.dimen.auracast_mic_setup_padding_small),
-                    vertical = 8.dp,
-                ),
-        ) {
-            Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(18.dp))
-            Spacer(modifier = Modifier.width(8.dp))
-            Text(text = stringResource(id = R.string.auracast_mic_add_image_label))
-        }
     }
 }
 
