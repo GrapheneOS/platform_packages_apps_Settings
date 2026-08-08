@@ -23,6 +23,7 @@ import android.os.Bundle
 import android.provider.Settings
 import android.util.Log
 import android.view.LayoutInflater
+import android.view.accessibility.Flags as viewFlags
 import android.widget.AdapterView
 import android.widget.TextView
 import androidx.annotation.DrawableRes
@@ -62,7 +63,7 @@ class MagnificationModeChooser : InstrumentedDialogFragment() {
                     drawableId = R.drawable.accessibility_magnification_mode_window,
                     mode = MagnificationMode.WINDOW,
                 ),
-                if (!Flags.enableMagnificationNewSettingsPage()) {
+                if (!viewFlags.enableMagnificationNewSettingsPage()) {
                     MagnificationModeInfo(
                         title =
                             getText(R.string.accessibility_magnification_mode_dialog_option_switch),

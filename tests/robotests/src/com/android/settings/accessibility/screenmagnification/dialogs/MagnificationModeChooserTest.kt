@@ -25,6 +25,7 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
+import android.view.accessibility.Flags as viewFlags
 import android.widget.AdapterView
 import android.widget.ListView
 import android.widget.TextView
@@ -115,7 +116,7 @@ class MagnificationModeChooserTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_NEW_SETTINGS_PAGE)
+    @DisableFlags(viewFlags.FLAG_ENABLE_MAGNIFICATION_NEW_SETTINGS_PAGE)
     fun launchDialog_flagDisabled_verifyListAdapterData() {
         val alertDialog = launchDialog()
         val listView: ListView = getListViewInDialog(alertDialog)
@@ -136,7 +137,7 @@ class MagnificationModeChooserTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_NEW_SETTINGS_PAGE)
+    @EnableFlags(viewFlags.FLAG_ENABLE_MAGNIFICATION_NEW_SETTINGS_PAGE)
     fun launchDialog_flagEnabled_verifyListAdapterData() {
         val alertDialog = launchDialog()
         val listView: ListView = getListViewInDialog(alertDialog)

@@ -383,15 +383,6 @@ public final class AccessibilityUtil {
         }
     }
 
-    /** Safely checks if enableMagnificationNewSettingsPage flag is enabled. */
-    public static boolean isMagnificationNewSettingsPageEnabled() {
-        try {
-            return FlagsWrapper.enableMagnificationNewSettingsPage();
-        } catch (LinkageError e) {
-            return false;
-        }
-    }
-
     /** Safely checks if enableMagnificationOneFingerPanningGesture flag is enabled. */
     public static boolean isMagnificationOneFingerPanningGestureEnabled() {
         try {
@@ -413,10 +404,6 @@ public final class AccessibilityUtil {
     private static class FlagsWrapper {
         static boolean enableMouseKeyEnhancement() {
             return Flags.enableMouseKeyEnhancement();
-        }
-
-        static boolean enableMagnificationNewSettingsPage() {
-            return Flags.enableMagnificationNewSettingsPage();
         }
 
         static boolean enableMagnificationOneFingerPanningGesture() {
