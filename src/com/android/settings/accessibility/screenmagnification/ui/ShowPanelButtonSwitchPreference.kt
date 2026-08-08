@@ -18,15 +18,16 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.provider.Settings
+import android.view.accessibility.Flags
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.internal.accessibility.common.ShortcutConstants
 import com.android.internal.accessibility.util.ShortcutUtils
 import com.android.settings.R
-import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.FULLSCREEN
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.accessibility.extensions.isWindowMagnificationSupported
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
@@ -55,7 +56,11 @@ class ShowPanelButtonSwitchPreference :
 
     private lateinit var lifecycleContext: PreferenceLifecycleContext
 
-    override fun storage(context: Context): KeyValueStore = SettingsSecureStore.get(context)
+    override val storageKey: String
+        get() = STORAGE_KEY
+
+    override fun storage(context: Context): KeyValueStore =
+        SettingsSecureStore.get(context).withKeyMapping(KEY, STORAGE_KEY)
 
     override fun getReadPermissions(context: Context) = SettingsSecureStore.getReadPermissions()
 
@@ -95,7 +100,7 @@ class ShowPanelButtonSwitchPreference :
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
-        return AccessibilityUtil.isMagnificationNewSettingsPageEnabled() &&
+        return Flags.enableMagnificationNewSettingsPage() &&
             !context.isInSetupWizard() &&
             context.isWindowMagnificationSupported()
     }
@@ -146,6 +151,7 @@ class ShowPanelButtonSwitchPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_PANEL_BUTTON_ENABLED
+        const val KEY = "prf_magnification_show_panel_button_enabled"
+        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_PANEL_BUTTON_ENABLED
     }
 }

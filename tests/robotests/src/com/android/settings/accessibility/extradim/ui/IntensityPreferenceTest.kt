@@ -57,8 +57,8 @@ class IntensityPreferenceTest {
     }
 
     @Test
-    fun getKey_returnsSettingKey() {
-        val key = intensityPreference.key
+    fun getStorageKey_returnsSettingKey() {
+        val key = intensityPreference.storageKey
         assertThat(key).isEqualTo(IntensityDataStore.SETTING_KEY)
     }
 

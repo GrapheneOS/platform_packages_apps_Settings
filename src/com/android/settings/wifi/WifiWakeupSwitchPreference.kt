@@ -193,7 +193,7 @@ class WifiWakeupSwitchPreference :
 
     companion object {
         const val TAG = "WifiWakeupSwitchPreference"
-        const val KEY = "enable_wifi_wakeup"
+        const val KEY = "prf_wifi_wakeup_enabled"
         private const val REQUEST_CODE = 600
     }
 }

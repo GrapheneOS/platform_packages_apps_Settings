@@ -2045,26 +2045,6 @@
       }
     },
     {
-      "screenKey": "api_app_data_usage_screen",
-      "prefKey": "prf_immutable_background_data_saver_footer",
-      "type": "AnyString",
-      "purpose": "Provides a detailed breakdown of mobile data and Wi-Fi consumption for a specific app, and allows users to manage background data permissions and data saver exceptions.",
-      "parameters": [
-        {
-          "name": "app",
-          "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package name of the app",
-          "required": true
-        }
-      ],
-      "sensitivity": "DoNotExpose",
-      "get": {
-        "permissions": [],
-        "preconditions": []
-      },
-      "set": null
-    },
-    {
       "screenKey": "api_app_storage_settings",
       "prefKey": "prf_app_size_value",
       "type": "AnyInt",
@@ -2359,7 +2339,7 @@
     },
     {
       "screenKey": "api_color_filter_settings",
-      "prefKey": "color_filter_enabled",
+      "prefKey": "prf_color_filter_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether color filter is enabled or disabled",
       "parameters": [],
@@ -2377,7 +2357,7 @@
     },
     {
       "screenKey": "api_color_filter_settings",
-      "prefKey": "color_filter_hue",
+      "prefKey": "prf_color_filter_hue",
       "type": "IntInRange:0:359:1",
       "purpose": "Hue level",
       "parameters": [],
@@ -2395,7 +2375,7 @@
     },
     {
       "screenKey": "api_color_filter_settings",
-      "prefKey": "color_filter_intensity",
+      "prefKey": "prf_color_filter_intensity",
       "type": "IntInRange:20:100:1",
       "purpose": "Intensity level",
       "parameters": [],

@@ -67,7 +67,7 @@ public class NumberingSystemLocaleListFragment extends DashboardFragment {
             new BaseSearchIndexProvider(R.xml.regional_preference_numbering_system_page) {
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {
-                    return !getNumberingSystemLocales().isEmpty();
+                    return !getNumberingSystemLocales(context).isEmpty();
                 }
             };
 

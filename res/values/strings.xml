@@ -16638,16 +16638,12 @@
     <!-- Auracast mic tile service -->
     <!-- Title for the Quick Settings tile and setup screen for broadcasting voice via Auracast [CHAR LIMIT=30] -->
     <string name="auracast_mic_title">Voice broadcast</string>
-    <!-- Label for the button to add a custom image for the voice broadcast [CHAR LIMIT=30] -->
-    <string name="auracast_mic_add_image_label">Add image</string>
     <!-- Title for the setting to make the voice broadcast private, requiring a password [CHAR LIMIT=30] -->
     <string name="auracast_mic_private_channel">Private channel</string>
     <!-- Summary for the setting to make the voice broadcast private [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_private_channel_summary">Turning this on will require users to enter a password</string>
     <!-- Label for the text field to enter a custom name for the voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_broadcast_name_label">Broadcast Name</string>
-    <!-- Default name for a Voicecast broadcast [CHAR LIMIT=30] -->
-    <string name="auracast_mic_default_broadcast_name">Voicecast</string>
     <!-- Label for the text field to enter a password for a private voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_password_label">Password</string>
     <string name="auracast_mic_default_password" translatable="false">1234</string>
@@ -16671,8 +16667,6 @@
     <string name="auracast_mic_show_password">Show password</string>
     <!-- Subtitle for the voice broadcast Quick Settings tile when Bluetooth is turned off [CHAR LIMIT=30] -->
     <string name="auracast_mic_bt_off_subtitle">Bluetooth off</string>
-    <!-- Error message shown when adding an image to the voice broadcast setup fails [CHAR LIMIT=NONE] -->
-    <string name="auracast_mic_add_image_error">Failed to select image</string>
     <!-- Title for auracast mic notification [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_notification_title">You\'re broadcasting your voice</string>
     <!-- Content text for auracast mic notification [CHAR LIMIT=NONE] -->

@@ -24,26 +24,15 @@ import com.android.settings.applications.AppInfoBase
 import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
-import com.android.settings.widget.FooterPreferenceBinding
-import com.android.settings.widget.FooterPreferenceMetadata
-import com.android.settings.wifi.repository.DataUsageRepository
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
-import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.ApiPreference
-import com.android.settingslib.metadata.preferencesapi.GetConfig
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
-import com.android.settingslib.metadata.preferencesapi.multiusers.ManagementScope.OWN_USER
-import com.android.settingslib.metadata.preferencesapi.multiusers.PreferenceTarget.USER
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.Precondition
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
-import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 
@@ -169,8 +158,6 @@ class AppDataUsageScreenApi :
                 }
             }
         }
-
-        preferences.add(ExemptFooterPreference(repository, this))
     }
 
     companion object {
@@ -202,53 +189,5 @@ class AppDataUsageScreenApi :
             }
             return null
         }
-    }
-}
-
-private class ExemptFooterPreference(
-    private val repository: DataUsageRepository,
-    private val screen: AppDataUsageScreenApi,
-) :
-    ApiPreference<String, String>(flagConfig = null, appliesTo = USER(canManage = OWN_USER)),
-    FooterPreferenceMetadata,
-    FooterPreferenceBinding,
-    PreferenceAvailabilityProvider,
-    PreferenceTitleProvider {
-
-    override val purpose: Int = R.string.app_data_usage_screen_purpose
-    override val key: String = "prf_immutable_background_data_saver_footer"
-    override val type = AnyString
-    override val valueType: Class<String> = String::class.java
-    override val supportsWrite: Boolean = false
-
-    override val getScreenParameters = { screen.keyParameters }
-    override val getParametersSchema = { screen.keyParametersSchema }
-    override val getParameters = { screen.keyParameters }
-
-    override val screenPermissions = null
-    override val screenPreconditions = emptyList<Precondition>()
-    override val permissions = null
-    override val preconditions = emptyList<Precondition>()
-
-    override val get =
-        GetConfig<String>(permissions = null, preconditions = emptyList(), execute = { "" })
-    override val set = null
-
-    private fun getPackageName(): String? =
-        screen.keyParameters?.get(AppDataUsageScreenApi.KEY_APP_PACKAGE_NAME)
-
-    override fun isAvailable(context: Context): Boolean {
-        val packageName = getPackageName() ?: return false
-        return repository.isImmutableBackgroundAndDataSaver(packageName) &&
-            getTitle(context) != null
-    }
-
-    override val availabilityDescription: String = "Immutable background and data saver footer"
-
-    override fun getAvailabilityStability(): PreconditionStability = PreconditionStability.UNSTABLE
-
-    override fun getTitle(context: Context): CharSequence? {
-        val packageName = getPackageName() ?: return null
-        return AppDataUsageScreenApi.getAppProvidedString(context, packageName)
     }
 }

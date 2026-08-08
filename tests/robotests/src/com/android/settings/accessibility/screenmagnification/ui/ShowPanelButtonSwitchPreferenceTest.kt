@@ -21,9 +21,9 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
+import android.view.accessibility.Flags
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ApplicationProvider
-import com.android.server.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode
@@ -54,7 +54,12 @@ class ShowPanelButtonSwitchPreferenceTest {
 
     @Test
     fun key() {
-        assertThat(preference.key)
+        assertThat(preference.key).isEqualTo("prf_magnification_show_panel_button_enabled")
+    }
+
+    @Test
+    fun storageKey() {
+        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_PANEL_BUTTON_ENABLED)
     }
 

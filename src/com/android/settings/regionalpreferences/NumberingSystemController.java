@@ -21,7 +21,6 @@ import android.os.LocaleList;
 
 import androidx.annotation.NonNull;
 
-import com.android.internal.app.LocaleStore;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.localepicker.LocaleFeatureProviderImpl;
 
@@ -35,9 +34,7 @@ public class NumberingSystemController extends BasePreferenceController {
     private LocaleList mLocaleList;
     public NumberingSystemController(@NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
-        // Initialize the supported languages to LocaleInfos
-        LocaleStore.fillCache(context);
-        mLocaleList = getNumberingSystemLocales();
+        mLocaleList = getNumberingSystemLocales(context);
     }
 
     /**
@@ -56,8 +53,8 @@ public class NumberingSystemController extends BasePreferenceController {
         return mLocaleList.isEmpty() ? CONDITIONALLY_UNAVAILABLE : AVAILABLE;
     }
 
-    private static LocaleList getNumberingSystemLocales() {
-        Set<Locale> localeList = RegionalPreferencesDataUtils.getNumberingSystemLocales();
+    private LocaleList getNumberingSystemLocales(Context context) {
+        Set<Locale> localeList = RegionalPreferencesDataUtils.getNumberingSystemLocales(context);
         if (localeList.isEmpty()) {
             return LocaleList.getEmptyLocaleList();
         }
@@ -67,6 +64,6 @@ public class NumberingSystemController extends BasePreferenceController {
     @Override
     @NonNull
     public CharSequence getSummary() {
-        return new LocaleFeatureProviderImpl().getLocaleNames(getNumberingSystemLocales());
+        return new LocaleFeatureProviderImpl().getLocaleNames(getNumberingSystemLocales(mContext));
     }
 }

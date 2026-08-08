@@ -137,9 +137,9 @@ open class ColorFilterDataStore(private val context: Context) :
      * @return `true` if the key is supported, `false` otherwise.
      */
     override fun contains(key: String): Boolean =
-        key == KEY_ENABLED ||
-            key == KEY_INTENSITY ||
-            key == KEY_HUE ||
+        key == PREF_KEY_ENABLED ||
+            key == PREF_KEY_INTENSITY ||
+            key == PREF_KEY_HUE ||
             modeColorMap.containsKey(key)
 
     /**
@@ -152,13 +152,13 @@ open class ColorFilterDataStore(private val context: Context) :
      */
     @Suppress("UNCHECKED_CAST")
     override fun <T : Any> getDefaultValue(key: String, valueType: Class<T>): T? {
-        if (key == KEY_ENABLED) {
+        if (key == PREF_KEY_ENABLED) {
             return false as? T
         }
-        if (key == KEY_INTENSITY) {
+        if (key == PREF_KEY_INTENSITY) {
             return DEFAULT_INTENSITY as? T
         }
-        if (key == KEY_HUE) {
+        if (key == PREF_KEY_HUE) {
             return defaultHue as? T
         }
         if (modeColorMap.containsKey(key)) {
@@ -177,16 +177,16 @@ open class ColorFilterDataStore(private val context: Context) :
     @Suppress("UNCHECKED_CAST")
     override fun <T : Any> getValue(key: String, valueType: Class<T>): T? {
         val currentValue = colorFilterValue
-        if (key == KEY_ENABLED) {
+        if (key == PREF_KEY_ENABLED) {
             val enabled = enabledValue ?: false
             return enabled as? T
         }
-        if (key == KEY_INTENSITY) {
+        if (key == PREF_KEY_INTENSITY) {
             if (currentValue == null) return null
             val intensity = getIntensity(currentValue)
             return intensity.coerceIn(MIN_INTENSITY, MAX_INTENSITY) as? T
         }
-        if (key == KEY_HUE) {
+        if (key == PREF_KEY_HUE) {
             if (currentValue == null) return null
             val currentBaseColor = getBaseColor(currentValue)
             val baseColor = if (currentBaseColor == 0) DEFAULT_COLOR else currentBaseColor
@@ -213,7 +213,7 @@ open class ColorFilterDataStore(private val context: Context) :
      * @param value The new value to persist.
      */
     override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {
-        if (key == KEY_ENABLED) {
+        if (key == PREF_KEY_ENABLED) {
             if (value == null) {
                 enabledValue = null
                 return
@@ -222,7 +222,7 @@ open class ColorFilterDataStore(private val context: Context) :
             updateSystemColorFilter(getStoredBaseColor(), getStoredIntensity(), value)
             return
         }
-        if (key == KEY_INTENSITY) {
+        if (key == PREF_KEY_INTENSITY) {
             val enabled = enabledValue ?: false
             if (value == null) {
                 updateSystemColorFilter(getStoredBaseColor(), DEFAULT_INTENSITY, enabled)
@@ -232,7 +232,7 @@ open class ColorFilterDataStore(private val context: Context) :
             updateSystemColorFilter(getStoredBaseColor(), value, enabled)
             return
         }
-        if (key == KEY_HUE) {
+        if (key == PREF_KEY_HUE) {
             if (value == null) return
             if (value !is Int) return
             val enabled = enabledValue ?: false
@@ -289,7 +289,7 @@ open class ColorFilterDataStore(private val context: Context) :
             val newValue = enabledValue ?: false
             if (newValue != lastEnabledValue) {
                 lastEnabledValue = newValue
-                notifyChange(KEY_ENABLED, reason)
+                notifyChange(PREF_KEY_ENABLED, reason)
             }
         } else if (key == KEY_COLOR_FILTER) {
             val newValue = colorFilterValue
@@ -305,10 +305,10 @@ open class ColorFilterDataStore(private val context: Context) :
                     if (oldValue != null) getIntensity(oldValue) else DEFAULT_INTENSITY
 
                 if (newIntensity != oldIntensity) {
-                    notifyChange(KEY_INTENSITY, reason)
+                    notifyChange(PREF_KEY_INTENSITY, reason)
                 }
                 if (newBaseColor != oldBaseColor) {
-                    notifyChange(KEY_HUE, reason)
+                    notifyChange(PREF_KEY_HUE, reason)
                     for ((modeKey, modeColor) in modeColorMap) {
                         val wasActive = oldBaseColor == modeColor
                         val isActive = newBaseColor == modeColor
@@ -346,12 +346,13 @@ open class ColorFilterDataStore(private val context: Context) :
         internal const val KEY_ENABLED = Settings.Secure.ACCESSIBILITY_COLOR_FILTER_ENABLED
         internal const val KEY_COLOR_FILTER = Settings.Secure.ACCESSIBILITY_COLOR_FILTER
 
+        internal const val PREF_KEY_ENABLED = "prf_color_filter_enabled"
         // The color_filter_intensity is not an official setting. It is a local preference key
         // used by this data store to expose the intensity value, which is packed into the alpha
         // channel of ACCESSIBILITY_COLOR_FILTER.
-        internal const val KEY_INTENSITY = "color_filter_intensity"
+        internal const val PREF_KEY_INTENSITY = "prf_color_filter_intensity"
         // The color_filter_hue is a transient secure setting (not an official Setting, not part
         // of Backup & Restore) and is only used for temporary 360 boundary preservation.
-        internal const val KEY_HUE = "color_filter_hue"
+        internal const val PREF_KEY_HUE = "prf_color_filter_hue"
     }
 }

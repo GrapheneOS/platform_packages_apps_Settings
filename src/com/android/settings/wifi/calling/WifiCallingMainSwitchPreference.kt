@@ -142,7 +142,7 @@ class WifiCallingMainSwitchPreference(private val subId: Int) :
 
     companion object {
         // TODO(b/372732219): The key is different from XML to avoid applying metadata to UI.
-        const val KEY = "wifi_calling_switch"
+        const val KEY = "prf_wifi_calling_enabled"
         const val TAG = KEY
 
         private fun Context.isCallStateIdle(subId: Int) =

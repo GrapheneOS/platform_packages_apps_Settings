@@ -17,6 +17,7 @@
 package com.android.settings.accessibility.colorfilter.ui
 
 import android.content.Context
+import android.view.LayoutInflater
 import androidx.preference.PreferenceViewHolder
 import androidx.test.core.app.ApplicationProvider
 import com.android.settingslib.widget.preference.slider.R as SettingsLibSliderR
@@ -72,9 +73,7 @@ class ColorFilterIntensitySliderPreferenceTest {
 
     private fun bindAndGetSlider(intensity: Int): Slider {
         preference.value = intensity
-        val view =
-            android.view.LayoutInflater.from(preference.context)
-                .inflate(preference.layoutResource, null)
+        val view = LayoutInflater.from(preference.context).inflate(preference.layoutResource, null)
         val viewHolder = PreferenceViewHolder.createInstanceForTests(view)
         preference.onBindViewHolder(viewHolder)
         ShadowLooper.idleMainLooper()

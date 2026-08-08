@@ -90,7 +90,9 @@ class ColorFilterApiScreenTest {
         val retrievedValue = tester.get<Boolean>(ColorFilterApiScreen.KEY_COLOR_FILTER_ENABLED)
 
         assertThat(retrievedValue).isTrue()
-        assertThat(ColorFilterDataStore(appContext).getBoolean(ColorFilterDataStore.KEY_ENABLED))
+        assertThat(
+                ColorFilterDataStore(appContext).getBoolean(ColorFilterDataStore.PREF_KEY_ENABLED)
+            )
             .isTrue()
     }
 
@@ -121,7 +123,7 @@ class ColorFilterApiScreenTest {
         val retrievedHue = tester.get<Int>(ColorFilterApiScreen.KEY_COLOR_FILTER_HUE)
 
         assertThat(retrievedHue).isEqualTo(testHue)
-        assertThat(ColorFilterDataStore(appContext).getInt(ColorFilterDataStore.KEY_HUE))
+        assertThat(ColorFilterDataStore(appContext).getInt(ColorFilterDataStore.PREF_KEY_HUE))
             .isEqualTo(testHue)
     }
 
@@ -153,7 +155,7 @@ class ColorFilterApiScreenTest {
         val retrievedIntensity = tester.get<Int>(ColorFilterApiScreen.KEY_COLOR_FILTER_INTENSITY)
 
         assertThat(retrievedIntensity).isEqualTo(testIntensity)
-        assertThat(ColorFilterDataStore(appContext).getInt(ColorFilterDataStore.KEY_INTENSITY))
+        assertThat(ColorFilterDataStore(appContext).getInt(ColorFilterDataStore.PREF_KEY_INTENSITY))
             .isEqualTo(testIntensity)
     }
 

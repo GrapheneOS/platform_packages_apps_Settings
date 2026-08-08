@@ -34,7 +34,7 @@ class ColorFilterHuePreferenceControllerTest {
     @get:Rule val settingStoreRule = SettingsStoreRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val key = ColorFilterDataStore.KEY_HUE
+    private val key = ColorFilterDataStore.PREF_KEY_HUE
     private lateinit var controller: ColorFilterHuePreferenceController
 
     @Before
@@ -53,14 +53,14 @@ class ColorFilterHuePreferenceControllerTest {
 
         controller.onPreferenceChange(ColorFilterHueSliderPreference(context), testHue)
 
-        assertThat(ColorFilterDataStore(context).getInt(ColorFilterDataStore.KEY_HUE))
+        assertThat(ColorFilterDataStore(context).getInt(ColorFilterDataStore.PREF_KEY_HUE))
             .isEqualTo(testHue)
     }
 
     @Test
     fun updateState_hueSavedInStore_updatesSliderValue() {
         val testHue = 120
-        ColorFilterDataStore(context).setInt(ColorFilterDataStore.KEY_HUE, testHue)
+        ColorFilterDataStore(context).setInt(ColorFilterDataStore.PREF_KEY_HUE, testHue)
         val preference = ColorFilterHueSliderPreference(context)
 
         controller.updateState(preference)

@@ -24,26 +24,23 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.Service
 import android.bluetooth.BluetoothAdapter
+import android.bluetooth.BluetoothManager
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.content.pm.ServiceInfo
-import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.media.AudioDeviceCallback
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import android.media.MediaMetadata
 import android.media.session.MediaSession
 import android.media.session.PlaybackState
+import android.os.Build
 import android.os.Bundle
 import android.os.IBinder
-import android.provider.Settings
 import android.util.Log
 import androidx.annotation.VisibleForTesting
-import androidx.core.graphics.scale
-import androidx.core.net.toUri
 import com.android.settings.R
 import java.util.concurrent.Executors
 import kotlin.time.Duration.Companion.hours
@@ -197,7 +194,7 @@ open class AuracastMicService : Service() {
         isServiceRunning = true
         val stateIntent = Intent(ACTION_SERVICE_STATE_CHANGED).apply { setPackage(packageName) }
         sendBroadcast(stateIntent)
-        lastBroadcastName = getString(R.string.auracast_mic_title)
+        lastBroadcastName = getDefaultBroadcastName(this)
         lastMicDeviceName = getString(R.string.auracast_mic_default_built_in_mic_name)
         mediaSession = MediaSession(this, "AuracastMicSession").apply { isActive = true }
         loopbackManager = AudioLoopbackManager(this)
@@ -308,8 +305,8 @@ open class AuracastMicService : Service() {
         if (intent.action == ACTION_START_BROADCAST) {
             // Handle incoming Broadcast start configuration
             val broadcastName =
-                intent.getStringExtra(EXTRA_BROADCAST_NAME)
-                    ?: getString(R.string.auracast_mic_default_broadcast_name)
+                intent.getStringExtra(EXTRA_BROADCAST_NAME)?.takeIf { it.isNotBlank() }
+                    ?: lastBroadcastName
             val broadcastCode = intent.getStringExtra(EXTRA_BROADCAST_CODE) ?: ""
             val micDeviceId = intent.getIntExtra(EXTRA_MIC_DEVICE_ID, 0)
             val micDeviceName =
@@ -396,70 +393,6 @@ open class AuracastMicService : Service() {
         )
     }
 
-    private fun getAlbumArtBitmap(): Bitmap? {
-        var bitmap: Bitmap? = null
-        val maxDim = 800
-        try {
-            val secureImageUri =
-                Settings.Secure.getString(contentResolver, "bluetooth_le_broadcast_image_uri")
-            if (!secureImageUri.isNullOrEmpty()) {
-                val uri = secureImageUri.toUri()
-                val options = BitmapFactory.Options()
-                options.inJustDecodeBounds = true
-                contentResolver.openInputStream(uri)?.use { inputStream ->
-                    BitmapFactory.decodeStream(inputStream, null, options)
-                }
-                var sampleSize = 1
-                while (
-                    options.outWidth / sampleSize > maxDim ||
-                        options.outHeight / sampleSize > maxDim
-                ) {
-                    sampleSize *= 2
-                }
-                options.inJustDecodeBounds = false
-                options.inSampleSize = sampleSize
-
-                if (Thread.currentThread().isInterrupted) return null
-
-                contentResolver.openInputStream(uri)?.use { inputStream ->
-                    bitmap = BitmapFactory.decodeStream(inputStream, null, options)
-                }
-            }
-        } catch (e: Exception) {
-            Log.w(TAG, "Failed to load secure image uri for UMO background", e)
-        }
-
-        if (Thread.currentThread().isInterrupted) return null
-
-        if (bitmap == null) {
-            try {
-                bitmap = BitmapFactory.decodeResource(resources, R.drawable.bg_umo_default)
-            } catch (e: Exception) {
-                Log.w(TAG, "Failed to load default ai image", e)
-            }
-        }
-
-        if (Thread.currentThread().isInterrupted) return null
-
-        bitmap?.let {
-            if (it.width > maxDim || it.height > maxDim) {
-                val scale = maxDim.toFloat() / kotlin.math.max(it.width, it.height)
-                val newWidth = (it.width * scale).toInt()
-                val newHeight = (it.height * scale).toInt()
-                try {
-                    val scaled = it.scale(newWidth, newHeight, true)
-                    if (scaled != it) {
-                        it.recycle()
-                    }
-                    bitmap = scaled
-                } catch (e: Exception) {
-                    Log.w(TAG, "Failed to scale bitmap", e)
-                }
-            }
-        }
-        return bitmap
-    }
-
     private fun updateMediaMetadata(broadcastName: String, micDeviceName: String) {
         val session = mediaSession ?: return
         val builder =
@@ -473,15 +406,6 @@ open class AuracastMicService : Service() {
                 .putLong(MediaMetadata.METADATA_KEY_DURATION, 24.hours.inWholeMilliseconds)
 
         session.setMetadata(builder.build())
-
-        serviceExecutor.execute {
-            val bitmap = getAlbumArtBitmap()
-            if (bitmap != null) {
-                builder.putBitmap(MediaMetadata.METADATA_KEY_ALBUM_ART, bitmap)
-                builder.putBitmap(MediaMetadata.METADATA_KEY_ART, bitmap)
-                session.setMetadata(builder.build())
-            }
-        }
     }
 
     private fun updatePlaybackState() {
@@ -639,5 +563,33 @@ open class AuracastMicService : Service() {
         val NOTIFICATION_ID = R.string.auracast_mic_title
 
         const val CUSTOM_ACTION_STOP = "action_stop"
+
+        const val BROADCAST_NAME_POSTFIX_MIN = 1000
+        const val BROADCAST_NAME_POSTFIX_MAX = 9999
+        const val BROADCAST_NAME_MAX_LENGTH = 32
+        const val BROADCAST_NAME_POSTFIX_LENGTH = 5
+
+        @SuppressLint("MissingPermission")
+        fun getDefaultBroadcastName(context: Context): String {
+            val phoneName =
+                try {
+                    context.getSystemService(BluetoothManager::class.java)?.adapter?.name?.takeIf {
+                        it.isNotBlank()
+                    }
+                } catch (e: SecurityException) {
+                    Log.w(TAG, "Missing permission to get Bluetooth name", e)
+                    null
+                } ?: Build.MODEL
+
+            val maxPrefixLength = BROADCAST_NAME_MAX_LENGTH - BROADCAST_NAME_POSTFIX_LENGTH
+            var prefix = phoneName
+            while (prefix.toByteArray(Charsets.UTF_8).size > maxPrefixLength) {
+                val lastCodePoint = prefix.codePointBefore(prefix.length)
+                prefix = prefix.dropLast(Character.charCount(lastCodePoint))
+            }
+            prefix = prefix.trimEnd()
+            val randomDigits = (BROADCAST_NAME_POSTFIX_MIN..BROADCAST_NAME_POSTFIX_MAX).random()
+            return "${prefix}_$randomDigits"
+        }
     }
 }

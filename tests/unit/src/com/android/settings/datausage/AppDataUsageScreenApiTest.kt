@@ -17,11 +17,14 @@
 package com.android.settings.datausage
 
 import android.content.Context
+import android.content.ContextWrapper
+import android.content.pm.PackageManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.R
 import com.android.settings.api.SettingsApiContext
 import com.android.settings.applications.AppInfoBase
 import com.android.settings.datausage.AppDataUsageScreenApi.Companion.KEY_APP_BACKGROUND_DATA_SWITCH
@@ -33,7 +36,6 @@ import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.Parameters
 import com.android.settings.wifi.repository.DataUsageRepository
-import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.ApiPreference
@@ -42,25 +44,16 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
-import android.content.ContextWrapper
-import android.content.pm.ApplicationInfo
-import android.content.pm.PackageManager
-import android.content.res.Resources
-import android.os.Bundle
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.ArgumentMatchers.anyInt
-import org.mockito.ArgumentMatchers.eq
 import org.mockito.Mock
 import org.mockito.Mockito.verify
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.mockito.kotlin.doReturn
-import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
-import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
 class AppDataUsageScreenApiTest {
@@ -83,16 +76,23 @@ class AppDataUsageScreenApiTest {
     @Before
     fun setUp() = runTest {
         val realContext = ApplicationProvider.getApplicationContext<Context>()
-        context = object : ContextWrapper(realContext) {
-            override fun getPackageManager(): PackageManager = mockPackageManager
-        }
+        context =
+            object : ContextWrapper(realContext) {
+                override fun getPackageManager(): PackageManager = mockPackageManager
+            }
         val factory = FakeFeatureFactory.setupForTest()
         FeatureFactory.setFactory(realContext, factory)
         systemServiceWrapper = SettingsApiContext(context)
 
         factory.mWifiFeatureProvider.stub { on { dataUsageRepository } doReturn repository }
 
-        repository.stub { onBlocking { getPackageUid(packageName) } doReturn testUid }
+        repository.stub {
+            onBlocking { getPackageUid(packageName) } doReturn testUid
+            onBlocking { isPolicyAllowAvailable(packageName) } doReturn true
+            onBlocking { isPolicyAllow(packageName) } doReturn true
+            onBlocking { isPolicyReject(packageName) } doReturn false
+            on { isImmutableBackgroundAndDataSaver(packageName) } doReturn false
+        }
 
         screen = AppDataUsageScreenApi()
         tester = ApiTester(screen)
@@ -139,11 +139,23 @@ class AppDataUsageScreenApiTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun getLaunchScreenExtra_returnsCorrectExtras() = runTest {
-        val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
-        val schema = screen.parametersSchema!!
-        val validated = schema.prepare(parameters.values)
-        screen.initializeParameters(validated)
+    fun metadata_parameters_areConfiguredCorrectly() {
+        val parametersSchema = screen.parametersSchema
+        assertThat(parametersSchema).isNotNull()
+        assertThat(parametersSchema!!.schema.size).isEqualTo(1)
+
+        val parameter = parametersSchema.schema[KEY_APP_PACKAGE_NAME]!!
+        assertThat(parameter.name).isEqualTo(KEY_APP_PACKAGE_NAME)
+        assertThat(parameter.purpose).isEqualTo(R.string.app_data_usage_parameter_purpose)
+        assertThat(parameter.required).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    fun prepareScreenExtras_addsPackageNameAndUid() = runTest {
+        repository.stub { onBlocking { getPackageUid(packageName) } doReturn testUid }
+        val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
+        screen.initializeParameters(parameters)
 
         val extras = screen.getLaunchScreenExtra(context)
 
@@ -152,25 +164,41 @@ class AppDataUsageScreenApiTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun getPossibleParameters_returnsFlow() = runTest {
-        val possibleParameters =
-            screen.getAllPossibleParameters(context, systemServiceWrapper).first()
-        assertThat(possibleParameters).isNotNull()
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    fun isFlagEnabled_flagDisabled_returnsFalse() {
+        assertThat(screen.isFlagEnabled(context)).isFalse()
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun backgroundDataSwitch_sensitivityLevel_isNoSensitivity() {
-        val preference = screen.preferences.first { it.key == KEY_APP_BACKGROUND_DATA_SWITCH }
+    fun isFlagEnabled_flagEnabled_returnsTrue() {
+        assertThat(screen.isFlagEnabled(context)).isTrue()
+    }
 
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    fun preferences_size_isCorrect() {
+        assertThat(screen.preferences.size).isEqualTo(2)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    fun backgroundDataSwitch_isConfiguredCorrectly() {
+        val preference =
+            screen.preferences.first { it.key == KEY_APP_BACKGROUND_DATA_SWITCH }
+                as ApiPreference<*, *>
+
+        assertThat(preference.purpose).isEqualTo(R.string.app_background_data_switch_purpose)
         assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.DEEP_LINK_ONLY)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun getBackgroundDataSwitch_policyIsNotReject_returnsTrue() = runTest {
-        repository.stub { onBlocking { isPolicyReject(packageName) } doReturn false }
+    fun getBackgroundDataSwitch_isNotPolicyReject_returnsTrue() = runTest {
+        repository.stub {
+            on { isImmutableBackgroundAndDataSaver(packageName) } doReturn false
+            onBlocking { isPolicyReject(packageName) } doReturn false
+        }
         val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
 
         val result = tester.get<Boolean>(KEY_APP_BACKGROUND_DATA_SWITCH, parameters)
@@ -180,8 +208,11 @@ class AppDataUsageScreenApiTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun getBackgroundDataSwitch_policyIsReject_returnsFalse() = runTest {
-        repository.stub { onBlocking { isPolicyReject(packageName) } doReturn true }
+    fun getBackgroundDataSwitch_isPolicyReject_returnsFalse() = runTest {
+        repository.stub {
+            on { isImmutableBackgroundAndDataSaver(packageName) } doReturn false
+            onBlocking { isPolicyReject(packageName) } doReturn true
+        }
         val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
 
         val result = tester.get<Boolean>(KEY_APP_BACKGROUND_DATA_SWITCH, parameters)
@@ -191,68 +222,31 @@ class AppDataUsageScreenApiTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun setBackgroundDataSwitch_setValueTrue_setPolicyRejectFalse() = runTest {
+    fun setBackgroundDataSwitch_setsPolicyRejectCorrectly() = runTest {
         val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
 
         tester.set(KEY_APP_BACKGROUND_DATA_SWITCH, true, parameters)
 
-        verify(repository).setPolicyReject(packageName, false)
+        org.mockito.kotlin.verify(repository).setPolicyReject(packageName, false)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun setBackgroundDataSwitch_setValueFalse_setPolicyRejectTrue() = runTest {
-        val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
-
-        tester.set(KEY_APP_BACKGROUND_DATA_SWITCH, false, parameters)
-
-        verify(repository).setPolicyReject(packageName, true)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun unrestrictedMobileDataSwitch_sensitivityLevel_isNoSensitivity() {
+    fun unrestrictedMobileDataSwitch_isConfiguredCorrectly() {
         val preference =
             screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
+                as ApiPreference<*, *>
 
+        assertThat(preference.purpose)
+            .isEqualTo(R.string.app_unrestricted_mobile_data_usage_switch_purpose)
         assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.DEEP_LINK_ONLY)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun unrestrictedMobileDataSwitchPreconditions_policyAllowAvailable_isAllowed() = runTest {
-        repository.stub { onBlocking { isPolicyAllowAvailable(packageName) } doReturn true }
-        val preference =
-            screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
-        val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
-        val operationContext =
-            ApiOperationContext(context, apiContext = systemServiceWrapper, parameters = parameters)
-
-        val result = preference.preconditions.first().evaluate(operationContext)
-
-        assertThat(result).isEqualTo(Allowed)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun unrestrictedMobileDataSwitchPreconditions_policyAllowNotAvailable_isNotAllowed() = runTest {
-        repository.stub { onBlocking { isPolicyAllowAvailable(packageName) } doReturn false }
-        val preference =
-            screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
-        val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
-        val operationContext =
-            ApiOperationContext(context, apiContext = systemServiceWrapper, parameters = parameters)
-
-        val result = preference.preconditions.first().evaluate(operationContext)
-
-        assertThat(result).isNotEqualTo(Allowed)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun getUnrestrictedMobileDataSwitch_policyIsAllow_returnsTrue() = runTest {
+    fun getUnrestrictedMobileDataSwitch_isPolicyAllow_returnsTrue() = runTest {
         repository.stub {
-            onBlocking { isPolicyAllowAvailable(packageName) } doReturn true
+            on { isImmutableBackgroundAndDataSaver(packageName) } doReturn false
             onBlocking { isPolicyAllow(packageName) } doReturn true
         }
         val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
@@ -264,9 +258,9 @@ class AppDataUsageScreenApiTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun getUnrestrictedMobileDataSwitch_policyIsNotAllow_returnsFalse() = runTest {
+    fun getUnrestrictedMobileDataSwitch_isNotPolicyAllow_returnsFalse() = runTest {
         repository.stub {
-            onBlocking { isPolicyAllowAvailable(packageName) } doReturn true
+            on { isImmutableBackgroundAndDataSaver(packageName) } doReturn false
             onBlocking { isPolicyAllow(packageName) } doReturn false
         }
         val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
@@ -278,39 +272,62 @@ class AppDataUsageScreenApiTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun setUnrestrictedMobileDataSwitch_setValueTrue_setPolicyAllowTrue() = runTest {
-        repository.stub { onBlocking { isPolicyAllowAvailable(packageName) } doReturn true }
+    fun setUnrestrictedMobileDataSwitch_setsPolicyAllowCorrectly() = runTest {
         val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
 
         tester.set(KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH, true, parameters)
 
-        verify(repository).setPolicyAllow(packageName, true)
+        org.mockito.kotlin.verify(repository).setPolicyAllow(packageName, true)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun setUnrestrictedMobileDataSwitch_setValueFalse_setPolicyAllowFalse() = runTest {
-        repository.stub { onBlocking { isPolicyAllowAvailable(packageName) } doReturn true }
-        val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
+    fun unrestrictedMobileDataSwitchPreconditions_isPolicyAllowAvailable_returnsAllowed() =
+        runTest {
+            repository.stub { onBlocking { isPolicyAllowAvailable(packageName) } doReturn true }
+            val preference =
+                screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
+            val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
+            val operationContext =
+                ApiOperationContext(
+                    context,
+                    apiContext = systemServiceWrapper,
+                    parameters = parameters,
+                )
 
-        tester.set(KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH, false, parameters)
+            val result = preference.preconditions.first().evaluate(operationContext)
 
-        verify(repository).setPolicyAllow(packageName, false)
-    }
+            assertThat(result).isEqualTo(Allowed)
+        }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    fun unrestrictedMobileDataSwitchPreconditions_isNotPolicyAllowAvailable_returnsCustom() =
+        runTest {
+            repository.stub { onBlocking { isPolicyAllowAvailable(packageName) } doReturn false }
+            val preference =
+                screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
+            val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
+            val operationContext =
+                ApiOperationContext(
+                    context,
+                    apiContext = systemServiceWrapper,
+                    parameters = parameters,
+                )
+
+            val result = preference.preconditions.first().evaluate(operationContext)
+
+            assertThat(result).isNotEqualTo(Allowed)
+        }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun backgroundDataSwitchPreconditions_isImmutable_changeIsNotAllowed() = runTest {
         repository.stub { on { isImmutableBackgroundAndDataSaver(packageName) } doReturn true }
         val preference = screen.preferences.first { it.key == KEY_APP_BACKGROUND_DATA_SWITCH }
-        val parameters =
-            screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
+        val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
         val operationContext =
-            ApiOperationContext(
-                context,
-                apiContext = systemServiceWrapper,
-                parameters = parameters,
-            )
+            ApiOperationContext(context, apiContext = systemServiceWrapper, parameters = parameters)
 
         val result = preference.set!!.preconditions.first().evaluate(operationContext)
 
@@ -337,14 +354,9 @@ class AppDataUsageScreenApiTest {
         repository.stub { on { isImmutableBackgroundAndDataSaver(packageName) } doReturn true }
         val preference =
             screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
-        val parameters =
-            screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
+        val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
         val operationContext =
-            ApiOperationContext(
-                context,
-                apiContext = systemServiceWrapper,
-                parameters = parameters,
-            )
+            ApiOperationContext(context, apiContext = systemServiceWrapper, parameters = parameters)
 
         val result = preference.set!!.preconditions.first().evaluate(operationContext)
 
@@ -361,49 +373,8 @@ class AppDataUsageScreenApiTest {
         }
         val parameters = Parameters(KEY_APP_PACKAGE_NAME to packageName)
 
-        val result =
-            tester.get<Boolean>(KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH, parameters)
+        val result = tester.get<Boolean>(KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH, parameters)
 
         assertThat(result).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun exemptFooterPreference_isImmutable_isAvailable() = runTest {
-        repository.stub { on { isImmutableBackgroundAndDataSaver(packageName) } doReturn true }
-        val appInfo = ApplicationInfo().apply {
-            metaData = Bundle().apply {
-                putInt(AppDataUsageScreenApi.METADATA_IMMUTABLE_BACKGROUND_DATA_SAVER_STRING, 12345)
-            }
-        }
-        whenever(mockPackageManager.getApplicationInfo(eq(packageName), anyInt())).thenReturn(appInfo)
-        val mockResources = mock<Resources>()
-        whenever(mockResources.getString(12345)).thenReturn("Exempt Text")
-        whenever(mockPackageManager.getResourcesForApplication(packageName)).thenReturn(mockResources)
-
-        val preference =
-            screen.preferences.first {
-                it.key == "prf_immutable_background_data_saver_footer"
-            }
-
-        val availabilityProvider = preference as PreferenceAvailabilityProvider
-        val isAvailable = availabilityProvider.isAvailable(context)
-
-        assertThat(isAvailable).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun exemptFooterPreference_notImmutable_isNotAvailable() = runTest {
-        repository.stub { on { isImmutableBackgroundAndDataSaver(packageName) } doReturn false }
-        val preference =
-            screen.preferences.first {
-                it.key == "prf_immutable_background_data_saver_footer"
-            }
-
-        val availabilityProvider = preference as PreferenceAvailabilityProvider
-        val isAvailable = availabilityProvider.isAvailable(context)
-
-        assertThat(isAvailable).isFalse()
     }
 }
