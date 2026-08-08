@@ -24,7 +24,6 @@ import android.text.TextUtils;
 import androidx.core.text.util.LocalePreferences;
 
 import com.android.internal.app.LocalePicker;
-import com.android.internal.app.LocaleStore;
 import com.android.settings.R;
 
 import java.util.HashSet;
@@ -138,17 +137,38 @@ public class RegionalPreferencesDataUtils {
         }
     }
 
-    static Set<Locale> getNumberingSystemLocales() {
+    /**
+     * Returns the set of user preferred locales that support numbering systems.
+     */
+    public static Set<Locale> getNumberingSystemLocales(Context context) {
         LocaleList localeList = LocaleList.getDefault();
         Set<Locale> localesHasNumberingSystems = new HashSet<>();
         for (int i = 0; i < localeList.size(); i++) {
             Locale locale = localeList.get(i);
-            LocaleStore.LocaleInfo localeInfo = LocaleStore.getLocaleInfo(locale);
-            if (localeInfo.hasNumberingSystems()) {
+            if (hasNumberingSystems(locale, context)) {
                 localesHasNumberingSystems.add(locale);
             }
         }
         return localesHasNumberingSystems;
+    }
+
+    /**
+     * Checks if the given locale has numbering systems supported in the system.
+     */
+    public static boolean hasNumberingSystems(Locale locale, Context context) {
+        if (locale == null) {
+            return false;
+        }
+        String[] supportedLocales = LocalePicker.getSupportedLocales(context);
+        String baseLanguageTag = locale.stripExtensions().toLanguageTag();
+        for (String localeId : supportedLocales) {
+            Locale l = Locale.forLanguageTag(localeId);
+            if (l.stripExtensions().toLanguageTag().equals(baseLanguageTag)
+                    && l.getUnicodeLocaleType("nu") != null) {
+                return true;
+            }
+        }
+        return false;
     }
 
     public static Locale appendLocaleExtension(Locale selectedLocale) {

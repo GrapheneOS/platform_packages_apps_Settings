@@ -19,7 +19,6 @@ import android.content.Context
 import android.os.LocaleList
 import com.android.internal.app.LocaleHelper
 import com.android.internal.app.LocalePicker
-import com.android.internal.app.LocaleStore
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.regionalpreferences.NumberingSystemItemController.ARG_KEY_REGIONAL_PREFERENCE
@@ -140,17 +139,14 @@ class NumberingSystemLocaleListApiFirstScreen :
     }
 
     private fun getNumberingSystemLocales(context: Context): Set<Locale> {
-        // Initialize the supported languages to LocaleInfos
-        LocaleStore.fillCache(context)
-
-        return RegionalPreferencesDataUtils.getNumberingSystemLocales()
+        return RegionalPreferencesDataUtils.getNumberingSystemLocales(context)
     }
 
     private fun getLocaleListWithNumberingSystem(
         context: Context,
         targetLocale: Locale,
     ): List<Locale> {
-        if (!LocaleStore.getLocaleInfo(targetLocale).hasNumberingSystems()) {
+        if (!RegionalPreferencesDataUtils.hasNumberingSystems(targetLocale, context)) {
             return emptyList()
         }
 
