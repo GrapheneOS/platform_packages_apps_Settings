@@ -2256,6 +2256,10 @@
     <string name="wireless_display_no_devices_found">No wireless displays</string>
     <!-- Description shown when no wireless displays are found during scanning, instructing the user [CHAR LIMIT=NONE] -->
     <string name="wireless_display_no_devices_found_summary">Check that your display is nearby and on the same Wi-Fi network</string>
+    <!-- Status summary for available wireless displays [CHAR LIMIT=40] -->
+    <string name="wireless_display_available">Available</string>
+    <!-- Status summary for connecting wireless displays [CHAR LIMIT=40] -->
+    <string name="wireless_display_connecting">Connecting</string>
 
     <!-- Built-in display settings category. Appears in External displays and Connected Displays fragments. -->
     <string name="builtin_display_settings_category">Built-in display</string>

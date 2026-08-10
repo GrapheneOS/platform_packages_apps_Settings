@@ -18,34 +18,157 @@ package com.android.settings.connecteddevice.display
 
 import android.app.settings.SettingsEnums
 import android.os.Bundle
+import android.view.View
+import androidx.annotation.VisibleForTesting
+import androidx.fragment.app.viewModels
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
+import com.android.app.displaylib.wireless.shared.model.WirelessDisplay
+import com.android.app.displaylib.wireless.shared.model.WirelessDisplayConnectionStatus
 import com.android.settings.R
+import com.android.settings.core.SubSettingLauncher
 import com.android.settings.dashboard.DashboardFragment
+import kotlinx.coroutines.launch
 
 /** Settings fragment that shows available wireless displays to connect to. */
 class AvailableWirelessDisplaysFragment : DashboardFragment() {
 
-    override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
-        super.onCreatePreferences(savedInstanceState, rootKey)
-        preferenceScreen
-            .findPreference<PreferenceCategory>(KEY_AVAILABLE_DISPLAYS_CATEGORY)
-            ?.isVisible = false
+    @VisibleForTesting var testFactory: ViewModelProvider.Factory? = null
+
+    @get:VisibleForTesting
+    val viewModel: WirelessDisplaysPreferenceViewModel by viewModels {
+        testFactory ?: WirelessDisplaysPreferenceViewModel.Factory
     }
 
-    override fun getPreferenceScreenResId(): Int {
-        return R.xml.available_wireless_displays_settings
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+
+        viewLifecycleOwner.lifecycleScope.launch {
+            viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                launch {
+                    viewModel.uiState.collect { state -> updateDisplayPreferences(state.displays) }
+                }
+                launch {
+                    viewModel.event.collect { event ->
+                        when (event) {
+                            is WirelessDisplaysPreferenceViewModel.UiEvent.NavigateToSettings -> {
+                                launchTabbedDisplaySettings(event.displayId)
+                                activity?.finish()
+                            }
+                        }
+                    }
+                }
+            }
+        }
     }
 
-    override fun getLogTag(): String {
-        return TAG
+    override fun onStart() {
+        super.onStart()
+        viewModel.startDiscovery()
     }
 
-    override fun getMetricsCategory(): Int {
-        return SettingsEnums.DISPLAY
+    override fun onStop() {
+        super.onStop()
+        viewModel.stopDiscovery()
+    }
+
+    override fun getPreferenceScreenResId() = R.xml.available_wireless_displays_settings
+
+    override fun getLogTag() = TAG
+
+    override fun getMetricsCategory() = SettingsEnums.DISPLAY
+
+    @VisibleForTesting
+    fun updateDisplayPreferences(displays: List<WirelessDisplay>) {
+        val screen = preferenceScreen ?: return
+        val zeroStatePref = screen.findPreference<Preference>(KEY_NO_AVAILABLE_DISPLAYS_PLACEHOLDER)
+        val category =
+            screen.findPreference<PreferenceCategory>(KEY_AVAILABLE_DISPLAYS_CATEGORY) ?: return
+
+        if (displays.isEmpty()) {
+            zeroStatePref?.isVisible = true
+            category.isVisible = false
+            category.removeAll()
+            return
+        }
+
+        zeroStatePref?.isVisible = false
+        category.isVisible = true
+
+        val currentKeys = displays.map { getPreferenceKey(it) }.toSet()
+        removeStalePreferences(category, currentKeys)
+        addOrUpdateDisplayPreferences(category, displays)
+    }
+
+    private fun removeStalePreferences(category: PreferenceCategory, currentKeys: Set<String>) {
+        for (i in category.preferenceCount - 1 downTo 0) {
+            val pref = category.getPreference(i)
+            if (pref.key !in currentKeys) {
+                category.removePreference(pref)
+            }
+        }
+    }
+
+    private fun addOrUpdateDisplayPreferences(
+        category: PreferenceCategory,
+        displays: List<WirelessDisplay>,
+    ) {
+        for (display in displays) {
+            val key = getPreferenceKey(display)
+            var pref = category.findPreference<Preference>(key)
+            if (pref == null) {
+                pref =
+                    Preference(category.context).apply {
+                        this.key = key
+                        setIcon(R.drawable.ic_cast_24dp)
+                    }
+                category.addPreference(pref)
+            }
+            pref.title = display.name
+            pref.summary = getDisplayStatusSummary(display)
+            pref.isEnabled = display.connectionStatus != WirelessDisplayConnectionStatus.CONNECTING
+            pref.setOnPreferenceClickListener {
+                viewModel.connectToDisplay(display.id)
+                true
+            }
+        }
+    }
+
+    private fun launchTabbedDisplaySettings(displayId: Int) {
+        val context = context ?: return
+        SubSettingLauncher(context)
+            .setDestination(TabbedDisplayPreferenceFragment::class.java.name)
+            .setTitleRes(R.string.external_display_settings_title)
+            .setSourceMetricsCategory(metricsCategory)
+            .setArguments(
+                Bundle().apply {
+                    putInt(ExternalDisplaySettingsConfiguration.DISPLAY_ID_ARG, displayId)
+                }
+            )
+            .launch()
+    }
+
+    private fun getPreferenceKey(display: WirelessDisplay): String =
+        "wireless_display_${display.id}"
+
+    private fun getDisplayStatusSummary(display: WirelessDisplay): String {
+        val context = context ?: return ""
+        val resId =
+            if (display.connectionStatus == WirelessDisplayConnectionStatus.CONNECTING) {
+                R.string.wireless_display_connecting
+            } else {
+                R.string.wireless_display_available
+            }
+        return context.getString(resId)
     }
 
     companion object {
         private const val TAG = "AvailableWirelessDisplaysFragment"
-        private const val KEY_AVAILABLE_DISPLAYS_CATEGORY = "available_wireless_displays_category"
+        const val KEY_AVAILABLE_DISPLAYS_CATEGORY = "available_wireless_displays_category"
+        const val KEY_NO_AVAILABLE_DISPLAYS_PLACEHOLDER = "no_available_displays_placeholder"
     }
 }
