@@ -51,6 +51,9 @@ class WifiWakeupSwitchPreference :
     PreferenceSummaryProvider,
     PreferenceLifecycleProvider {
 
+    override val bindingKey
+        get() = BINDING_KEY
+
     override val icon: Int
         get() = R.drawable.ic_auto_wifi
 
@@ -61,14 +64,14 @@ class WifiWakeupSwitchPreference :
         }
 
     override fun onCreate(context: PreferenceLifecycleContext) {
-        context.requirePreference<SwitchPreferenceCompat>(KEY).onPreferenceChangeListener =
+        context.requirePreference<SwitchPreferenceCompat>(BINDING_KEY).onPreferenceChangeListener =
             Preference.OnPreferenceChangeListener { _, _ ->
                 !(shouldShowLocationSettings(context) || shouldShowWifiScanSettings(context))
             }
     }
 
     override fun onResume(context: PreferenceLifecycleContext) {
-        context.notifyPreferenceChange(KEY)
+        context.notifyPreferenceChange(BINDING_KEY)
     }
 
     override fun onActivityResult(
@@ -81,7 +84,7 @@ class WifiWakeupSwitchPreference :
             return false
         }
         context.getKeyValueStore(KEY)?.setBoolean(KEY, true)
-        context.notifyPreferenceChange(KEY)
+        context.notifyPreferenceChange(BINDING_KEY)
         return true
     }
 
@@ -147,7 +150,7 @@ class WifiWakeupSwitchPreference :
             broadcastReceiver =
                 object : BroadcastReceiver() {
                     override fun onReceive(context: Context, intent: Intent) {
-                        notifyChange(KEY, PreferenceChangeReason.VALUE)
+                        notifyChange(BINDING_KEY, PreferenceChangeReason.VALUE)
                     }
                 }
             val intentFilter = IntentFilter(LocationManager.MODE_CHANGED_ACTION)
@@ -194,6 +197,7 @@ class WifiWakeupSwitchPreference :
     companion object {
         const val TAG = "WifiWakeupSwitchPreference"
         const val KEY = "prf_wifi_wakeup_enabled"
+        const val BINDING_KEY = "enable_wifi_wakeup"
         private const val REQUEST_CODE = 600
     }
 }
