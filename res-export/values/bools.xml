@@ -23,4 +23,8 @@
 
   <!-- Whether to show the top level Device category for desktop. -->
   <bool name="config_show_top_level_device_category">false</bool>
+
+  <!-- Whether to show search in the primary pane of the two-pane layout. -->
+  <bool name="config_enable_search_in_primary_pane">false</bool>
+
 </resources>
