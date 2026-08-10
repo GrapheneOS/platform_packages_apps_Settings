@@ -55,6 +55,18 @@ class DisplayBlockSurfaceRenderer(
     var surfaceSize: Size? = null
         private set
 
+    var onSurfaceRendered: (() -> Unit)? = null
+        set(callback) {
+            // We're starting the fade in process last, and starting wallpaper rendering as early
+            // as possible in the code, so if rendering finished very early before callback is set,
+            // immediately invoke the callback here.
+            if (callback != null && wallpaperSurface != null && oldSurfaces.isEmpty()) {
+                callback.invoke()
+            } else {
+                field = callback
+            }
+        }
+
     private val updateSurfaceViewRunnable = Runnable { updateSurfaceView() }
 
     private val holderCallback =
@@ -141,18 +153,23 @@ class DisplayBlockSurfaceRenderer(
             val fetchedSurface = injector.wallpaper(displayId)
             Trace.endSection()
             if (fetchedSurface == null) {
-                // Fetch failed, schedule a retry
-                injector.handler.postDelayed(
-                    updateSurfaceViewRunnable,
-                    REFETCH_WALLPAPER_DELAY.inWholeMilliseconds,
-                )
+                // Fetch failed, schedule a retry and inform surface rendered so animation is not
+                // blocked
+                injector.handler.post {
+                    onSurfaceRendered?.invoke()
+                    injector.handler.postDelayed(
+                        updateSurfaceViewRunnable,
+                        REFETCH_WALLPAPER_DELAY.inWholeMilliseconds,
+                    )
+                }
             } else {
                 injector.handler.post { handleFetchedWallpaperSurface(displayId, fetchedSurface) }
             }
         }
     }
 
-    private fun handleFetchedWallpaperSurface(
+    @VisibleForTesting
+    internal fun handleFetchedWallpaperSurface(
         fetchedForDisplayId: Int,
         fetchedSurface: SurfaceControl,
     ) {
@@ -222,6 +239,9 @@ class DisplayBlockSurfaceRenderer(
         oldSurfaces.clear()
 
         Trace.endSection()
+
+        // Inform surface rendered so DisplayBlock could start fade in animation
+        onSurfaceRendered?.invoke()
     }
 
     companion object {
