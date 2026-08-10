@@ -137,3 +137,10 @@ flag {
     description: "Enables formatting unmountable public volumes in the PublicVolumeSettings fragment."
     bug: "522075975"
 }
+
+flag {
+    name: "enable_desktop_firmware_updates"
+    namespace: "android_settings"
+    description: "Controls whether to show the Firmware updates category and Available updates preference in Settings on Desktop devices."
+    bug: "474599378"
+}
