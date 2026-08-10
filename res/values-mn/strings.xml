@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Дахин эхлүүлэх"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Цуцлах"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Аудио горим"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Дэвшилтэт"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Төхөөрөмжийн дэлгэрэнгүйд LE аудионы асаах/унтраахыг харуул"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Bluetooth LE Аудиогийн зөвшөөрсөн жагсаалтыг алгасах"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"LE Аудиогийн нэмэлт хэрэгслийг Зөвшөөрсөн жагсаалтын шалгуурт нийцэж байгаа эсэхийг баталгаажуулаагүй байсан ч өгөгдмөлөөр LE Аудиог ашиглана уу."</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Оролтын талбарыг сонгоход навигацын самбарт гарын сэлгэгчийн товчийг харуулахыг зөвшөөрнө"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Гарын аппууд"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>-н хэл, аппын тохиргоо"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Боломжтой гарын аппууд"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Сонголт"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Хүртээмж"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetooth HCI snoop log filtering MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Шүүх горим тохируулна уу. (Өөрчлөлтийг хэрэгжүүлэх бол Bluetooth-г идэвхгүй болгож, идэвхжүүлнэ үү)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Энэ сонголтыг өөрчлөхийн тулд Bluetooth HCI snoop log горимыг Идэвхжүүлэн шүүсэн болгож тохируул"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Үйлчилгээтэй танилцахыг хүчлэх"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"GATT өгөгдлийн баазыг агаараар лог хийх"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Дэлгэц уншигчийг ерөнхийдөө хараагүй болон сул хараатай хүмүүст зориулсан"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Дэлгэц дээрх зүйлсийг чанга уншуулахын тулд товшино уу"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Авто, автомашин жолоодох горим"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Авто, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Авто"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"автоматжуулалт"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Төхөөрөмж ба дагалдах хэрэгсэл"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Мэдрэгч самбар, гар, дэлгэц, дуу чимээ, хэвлэх"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Гэрэлтүүлэг, өнгө, бараан загвар, түгжээтэй дэлгэц, текст"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Харилцагчид болон дуудлагын жагсаалтад хандахыг зөвшөөрөх үү?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Bluetooth төхөөрөмж болох <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> таны харилцагчид болон дуудлагын жагсаалтад хандахыг хүсэж байна. Үүнд ирж буй болон залгасан дуудлагын талаарх өгөгдөл багтана.\n\nТа өмнө нь <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>-д холбогдож байгаагүй."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Гэрэлтүүлэг"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Дэлгэцийг түгжих"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Харагдах байдал"</string>
     <string name="category_name_color" msgid="937514550918977151">"Өнгө"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Блоклосон (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Хязгаартай (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Бүх апп"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Ямар ч блоклосон апп байхгүй"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Цагийн хязгаартай апп байхгүй"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# минут}other{# минут}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# цаг}other{# цаг}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Саяхны, Нүүр хуудас, Буцах."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматаар түгжээ тайлах боломжгүй"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM-н хамгаалалтыг автоматаар түгжээ тайлах функцтэй хамт ашиглахад дэлгэцийн түгжээ шаардлагатай. Та SIM-ээ хамгаалахын тулд гар аргаар түгжээ тайлахыг ашиглах боломжтой хэвээр байна."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Зураг нэмэх"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Хувийн суваг"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Үүнийг асаах нь хэрэглэгчдээс нууц үг оруулахыг шаардана"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Нэвтрүүлэлтийн нэр"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Нууц үг"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Төхөөрөмжийн микрофон"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Утастай микрофон"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Нэвтрүүлэлт"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Таны нууц үг 4–16 тэмдэгттэй байх ёстой бөгөөд зөвхөн үсэг, тоо, тэмдэг ашиглана уу"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Эхлүүлэх"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Дуусгах"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Дууг хаах"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Дууг нээх"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Нууц үгийг харуулах"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth унтраалттай"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Зураг сонгож чадсангүй"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> аппликейшн цаашид <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-г удирдахгүй"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Дэмжигч төхөөрөмжүүд"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Дэлгэцийн автоматжуулалт зэрэг онцлогийг хянах"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Төхөөрөмж хоорондын дэлгэцийн автоматжуулалт"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Хам сэдвийг мэддэг ХОУ-ы автоматжуулалт зөвшөөрөх"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive Assistance"</string>

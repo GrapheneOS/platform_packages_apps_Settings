@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"ৰিষ্টাৰ্ট কৰক"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"বাতিল কৰক"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"ব্লুটুথ LE অডিঅ’ ম’ড"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"উচ্চখাপৰ"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"ডিভাইচৰ সবিশেষত LE অডিঅ’ৰ ট’গল দেখুৱাওক"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"ব্লুটুথ LE অডিঅ’ৰ অনুমতি দিয়া সূচী বাইপাছ কৰক"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"LE অডিঅ’ৰ পৰিধীয় ডিভাইচে অনুমতি দিয়া সূচীৰ যোগ্যতাৰ মাপকাঠী মানি চলিছে বুলি সত্যাপন নকৰিলেও ডিফ’ল্ট হিচাপে LE অডিঅ’ ব্যৱহাৰ কৰক।"</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"কোনো ইনপুট ক্ষেত্ৰ বাছনি কৰা হ’লে কীব’ৰ্ড সলনি কৰা বুটামটো নেভিগেশ্বন বাৰত দেখুওৱাৰ অনুমতি দিয়ক"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"কীব’র্ড এপ্‌"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>ৰ বাবে ভাষা আৰু এপৰ ছেটিং"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"উপলব্ধ কীব’ৰ্ড এপ্‌"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"বিকল্পসমূহ"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"সাধ্য সুবিধা"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"ব্লুটুথ HCI স্নুপ লগ ফিল্টাৰ কৰা MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"ফিল্টাৰ কৰা ম’ডটো ছেট কৰক। (সলনি কৰা কাৰ্যসমূহ কাৰ্যকৰী হ\'বলৈ ব্লুটুথ অক্ষম আৰু সক্ষম কৰক)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"এই বিকল্পটো সলনি কৰিবলৈ ফিল্টাৰ কৰা সক্ষম কৰিবলৈ ব্লুটুথ HCI স্নুপ লগ ম\'ড ছেট কৰক"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"সেৱা আৱিষ্কাৰ কৰিবলৈ বাধ্য কৰক"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"অ’ভাৰ দ্য এয়াৰ লগত GATT ডেটাবে’ছ কেপচাৰ কৰক"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"স্ক্ৰীন ৰীডাৰ সেৱা প্ৰধানতঃ দৃষ্টিহীন আৰু চকুৰে কম দেখা লোকৰ বাবে"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"আপোনাৰ স্ক্ৰীনত থকা বস্তুবোৰ ডাঙৰকৈ পঢ়ি দিয়া শুনিবলৈ সেইবোৰ স্পৰ্শ কৰক"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ব্লুটুথ, Android Auto, গাড়ীচালনা ম’ড"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ব্লুটুথ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ব্লুটুথ, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"অট’মেশ্বন"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"ডিভাইচ আৰু আনুষংগিক বস্তু"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"টাচ্চপেড, কীব’ৰ্ড, ডিছপ্লে’, ধ্বনি, প্ৰিণ্ট"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"উজ্জ্বলতা, ৰং, গাঢ় ৰঙৰ থীম, লক স্ক্ৰীন, পাঠ"</string>
@@ -4404,7 +4400,7 @@
     <string name="notification_content_block_summary" msgid="329171999992248925">"শ্বেডত বা পেৰিফেৰাল ডিভাইচত জাননী কেতিয়াও নেদেখুৱাব"</string>
     <string name="app_notification_fsi_permission_title" msgid="2260977598430154428">"পূৰ্ণ স্ক্ৰীনৰ জাননীসমূহক অনুমতি দিয়ক"</string>
     <string name="app_notification_fsi_permission_summary" msgid="7673487977631068039">"ডিভাইচ লক হৈ থাকোঁতে জাননীসমূহক পূৰ্ণ স্ক্ৰীন ল’বলৈ অনুমতি দিয়ক"</string>
-    <string name="notification_badge_title" msgid="6854537463548411313">"জাননী বিন্দুক অনুমতি দিয়ক"</string>
+    <string name="notification_badge_title" msgid="6854537463548411313">"জাননী বিন্দুৰ অনুমতি দিয়ক"</string>
     <string name="notification_channel_badge_title" msgid="6505542437385640049">"জাননী বিন্দু দেখুৱাওক"</string>
     <string name="app_notification_override_dnd_title" msgid="3769539356442226691">"অসুবিধা নিদিবক অগ্ৰাহ্য কৰক"</string>
     <string name="app_notification_override_dnd_summary" msgid="4894641191397562920">"অসুবিধা নিদিব ম\'ড অন হৈ থকা অৱস্থাত এই জাননীসমূহক ব্যাঘাত সৃষ্টি কৰি থাকিব দিয়ক"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"সম্পৰ্কসূচী আৰু কল লগ এক্সেছ কৰিবলৈ দিবনে?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"এটা ব্লুটুথ ডিভাইচ <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>এ আপোনাৰ সম্পৰ্কসূচী আৰু কল লগ এক্সেছ কৰিব বিচাৰিছে। ইয়াত অন্তৰ্গামী আৰু বহিৰ্গামী কল সম্পৰ্কীয় ডেটা অন্তৰ্ভুক্ত।\n\nআপুনি আগতে <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>ৰ সৈতে সংযোগ কৰা নাই।"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"উজ্জ্বলতা"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"ডিছপ্লে’ লক কৰক"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"ৰূপ"</string>
     <string name="category_name_color" msgid="937514550918977151">"ৰং"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"অৱৰোধিত (<xliff:g id="COUNT">%1$d</xliff:g> টা)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"সীমাসহ (<xliff:g id="COUNT">%1$d</xliff:g> টা)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"আটাইবোৰ এপ্"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"কোনো অৱৰোধ কৰা এপ্‌ নাই"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"সময়সীমা থকা কোনো এপ্‌ নাই"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# মিনিট}one{# মিনিট}other{# মিনিট}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ঘণ্টা}one{# ঘণ্টা}other{# ঘণ্টা}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"শেহতীয়া, গৃহপৃষ্ঠা, উভতি যাওক।"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"স্বয়ংক্ৰিয় আনলকৰ সুবিধাটো উপলব্ধ নহয়"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"স্বয়ংক্ৰিয় আনলকৰ সৈতে ছিমৰ সুৰক্ষা ব্যৱহাৰ কৰিবলৈ এটা স্ক্ৰীন লকৰ আৱশ্যক। আপোনাৰ ছিমখন সুৰক্ষিত কৰিবলৈ আপুনি তথাপি মেনুৱেল আনলক ব্যৱহাৰ কৰিব পাৰে।"</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"প্ৰতিচ্ছবি যোগ দিয়ক"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ব্যক্তিগত চেনেল"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"এইটো অন কৰিলে ব্যৱহাৰকাৰীসকলে এটা পাছৱৰ্ড দিব লাগিব"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"সম্প্ৰচাৰৰ নাম"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"পাছৱৰ্ড"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"ডিভাইচৰ মাইক"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"তাঁৰযুক্ত মাইক"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"সম্প্ৰচাৰণ"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"আপোনাৰ পাছৱৰ্ডটোত ৪–১৬ টা বৰ্ণসংখ্যা থাকিবই লাগিব আৰু সেইটোত কেৱল বৰ্ণ, সংখ্যা আৰু চিহ্ন ব্যৱহাৰ কৰিব পাৰি"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"আৰম্ভ কৰক"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"সমাপ্ত কৰক"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"মিউট কৰক"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"আনমিউট কৰক"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"পাছৱৰ্ড দেখুৱাওক"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ব্লুটুথ অফ হৈ আছে"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"প্ৰতিচ্ছবি বাছনি কৰিব পৰা নগ’ল"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> এপ্লিকেশ্বনে আৰু <xliff:g id="DEVICE_NAME">%2$s</xliff:g> পৰিচালনা নকৰে"</string>
     <string name="associated_device_title" msgid="705288637627531284">"সহযোগী ডিভাইচ"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"স্ক্ৰীন অট’মেশ্বনৰ দৰে সুবিধাসমূহ নিয়ন্ত্ৰণ কৰক"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ক্ৰছ-ডিভাইচৰ স্ক্ৰীন অট’মেশ্বন"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"প্ৰসংগ সচেতন AI অট’মেশ্বনৰ অনুমতি দিয়ক"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"সক্ৰিয় সহায়"</string>

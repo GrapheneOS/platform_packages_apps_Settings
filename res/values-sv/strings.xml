@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Starta om"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Avbryt"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio-läge"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Avancerat"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Visa reglage för LE Audio i Enhetsinfo"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Hoppa över godkännandelistan för Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Använd LE Audio som standard även om LE Audio-kringutrustningen inte har bekräftats uppfylla kraven för godkännandelistan."</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Tillåt att knappen för tangentbordsbyte visas i navigeringsfältet när ett inmatningsfält har valts"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Tangentbordsappar"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Språk- och appinställningar för <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Tillgängliga tangentbordsappar"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Alternativ"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Tillgänglighet"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtrering av MAP för HCI snoop-logg för Bluetooth"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Ställ in filtreringsläge. (Inaktivera och aktivera Bluetooth för att ändringarna ska gälla)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Ändra genom att ställa in läget för HCI snoop-logg för Bluetooth på Filtrering har aktiverats"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Tvinga fram tjänstidentifiering"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Registrera GATT-databasen i loggar via trådlös anslutning"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Skärmläsaren är främst avsedd för blinda eller personer med nedsatt syn"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tryck på objekt på skärmen om du vill höra dem upplästa"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, körläge"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automatisering"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Enhet och tillbehör"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Styrplatta, tangentbord, skärm, ljud, utskrift"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ljusstyrka, färg, mörkt tema, låsskärm, text"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Vill du tillåta åtkomst till kontakter och samtalshistorik?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"En Bluetooth-enhet, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, vill få åtkomst till dina kontakter och samtalshistoriken. Detta inkluderar data om inkommande och utgående samtal.\n\nDu har inte anslutit till <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> tidigare."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Ljusstyrka"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Låsskärm"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Utseende"</string>
     <string name="category_name_color" msgid="937514550918977151">"Färg"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blockerade (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Med gränser (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Alla appar"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Inga blockerade appar"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Inga appar med tidsgränser"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# tim}other{# tim}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Senaste, Hem, Tillbaka."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisk upplåsning är inte tillgängligt"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Skärmlås krävs för att använda SIM-skydd med automatisk upplåsning. Du kan fortfarande använda manuell upplåsning för att skydda SIM-kortet."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Röstcasting"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Lägg till bild"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Om du aktiverar detta måste användarna ange ett lösenord"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Utsändningsnamn"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Röstcasting"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Lösenord"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Enhetens mikrofon"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Mikrofon med kabel"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Sänder"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Lösenordet måste innehålla 4–16 tecken och endast bokstäver, siffror och symboler"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Starta"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Avsluta"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Ljud av"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Ljud på"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Visa lösenord"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth är inaktiverat"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Det gick inte att välja bilden"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> hanterar inte längre <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Tillhörande enheter"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Styr funktioner som skärmautomatisering"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Skärmautomatisering för flera enheter"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Tillåt innehållsmedveten AI-automatisering"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiv hjälp"</string>

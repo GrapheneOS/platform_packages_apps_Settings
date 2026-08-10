@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"ပြန်စရန်"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"မလုပ်တော့"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"ဘလူးတုသ် LE Audio မုဒ်"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"အဆင့်မြင့်"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"‘စက်အသေးစိတ်’ တွင် LE audio ခလုတ်ပြရန်"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"‘ဘလူးတုသ် LE Audio ခွင့်ပြုစာရင်း’ ကို ရှောင်ကွင်းရန်"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"LE Audio အရန်ပစ္စည်းကို ‘ခွင့်ပြုစာရင်း’ သတ်မှတ်ချက်နှင့် ကိုက်ညီသည်ဟု အတည်ပြုမထားစေကာမူ LE Audio ကို မူရင်းသတ်မှတ်ချက်အတိုင်း သုံးနိုင်သည်။"</string>
@@ -2222,7 +2221,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ထည့်သွင်းမှုအကွက်ကို ရွေးချယ်ထားချိန်တွင် လမ်းညွှန်ဘား၌ ကီးဘုတ်ပြောင်းခလုတ်ကို ပြသခွင့်ပြုသည်"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"ကီးဘုတ်အက်ပ်များ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> အတွက် ဘာသာစကားနှင့် အက်ပ်ဆက်တင်များ"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"လက်ကွက်၊ ကီးဘုတ်အက်ပ်၊ ဘာသာစကား၊ အပြင်အဆင်"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"ရနိုင်သော ကီးဘုတ်အက်ပ်များ"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"ရွေးစရာများ"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"အများသုံးနိုင်မှု"</string>
@@ -2526,10 +2525,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"MAP စစ်ထုတ်သည့် ဘလူးတုသ် HCI snoop မှတ်တမ်း"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"စစ်ထုတ်မုဒ် သတ်မှတ်ပါ။ (အပြောင်းအလဲများ သက်ရောက်စေရန် ဘလူးတုသ်ပိတ်ပြီး ဖွင့်ပါ)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"ဤရွေးစရာပြောင်းရန် ဘလူးတုသ် HCI snoop log မုဒ်ကို ‘စစ်ထုတ်မှုဖွင့်ထားသည်’ ဟု သတ်မှတ်သည်"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"ဝန်ဆောင်မှုရှာဖွေခြင်းကို မဖြစ်မနေလုပ်ဆောင်ရန်"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"GATT ဒေတာဘေ့စ်ကို ကြိုးမဲ့မှတ်တမ်းများတွင် ရယူနိုင်သည်"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"မျက်နှာပြင်ဖတ်စနစ်သည် အဓိကအားဖြင့် မျက်မမြင်နှင့် မျက်စိမှုန်သူများအတွက် ဖြစ်သည်"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"ဖန်သားပြင်ပေါ်ရှိ အရာများကို အသံထွက်ဖတ်စေရန်အတွက် ၎င်းတို့ကို တို့ပါ"</string>
@@ -3810,10 +3807,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ဘလူးတုသ်၊ Android Auto၊ မောင်းနှင်မုဒ်"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ဘလူးတုသ်၊ Android Auto၊ NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ဘလူးတုသ်၊ Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"အလိုအလျောက်စနစ်"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s၊ %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"စက်ပစ္စည်းနှင့် ဆက်စပ်ပစ္စည်းများ"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"တာ့ချ်ပက်၊ ကီးဘုတ်၊ ဖန်သားပြင်၊ အသံ၊ ပရင့်"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"တောက်ပမှု၊ အရောင်၊ အမှောင်အပြင်အဆင်၊ လော့ခ်စခရင်၊ စာသား"</string>
@@ -6059,6 +6054,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"အဆက်အသွယ်များနှင့် ခေါ်ဆိုမှုမှတ်တမ်းသို့ ဝင်ခွင့်ပေးမလား။"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"ဘလူးတုသ်သုံးစက် <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> က သင်၏ အဆက်အသွယ်များနှင့် ခေါ်ဆိုမှတ်တမ်းသို့ ဝင်ခွင့်ရလိုသည်။ ၎င်းတွင် အဝင်နှင့် အထွက်ခေါ်ဆိုမှုများဆိုင်ရာ ဒေတာ ပါဝင်သည်။\n\nသင်သည် <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> ကို ယခင်က မချိတ်ဆက်ဖူးပါ။"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"တောက်ပမှု"</string>
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"အသင့်ပါဖန်သားပြင် တောက်ပမှု"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"လော့ခ်ချထားချိန် ဖန်သားပြင်"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"အပြင်အဆင်"</string>
     <string name="category_name_color" msgid="937514550918977151">"အရောင်"</string>
@@ -6472,10 +6468,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ပိတ်ထားသည်များ (<xliff:g id="COUNT">%1$d</xliff:g> ခု)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"ကန့်သတ်ချက်ရှိသည်များ (<xliff:g id="COUNT">%1$d</xliff:g> ခု)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"အက်ပ်အားလုံး"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"ပိတ်ထားသောအက်ပ်များ မရှိပါ"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"သုံးချိန်ကန့်သတ်ထားသော အက်ပ်များမရှိပါ"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# မိနစ်}other{# မိနစ်}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# နာရီ}other{# နာရီ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6702,28 +6696,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"လတ်တလော၊ ပင်မ၊ နောက်သို့။"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"အော်တိုလော့ခ်ဖွင့်ခြင်း မရနိုင်ပါ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"အော်တိုလော့ခ်ဖွင့်ခြင်းဖြင့် ဆင်းမ်ကတ်ကာကွယ်ရေးသုံးရန် စခရင်လော့ခ် လိုအပ်သည်။ ဆင်းမ်ကတ်ကို ကာကွယ်ရန် ကိုယ်တိုင်လော့ခ်ဖွင့်ခြင်းကို သုံးနိုင်ပါသေးသည်။"</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"ပုံထည့်ရန်"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"သီးသန့်ချန်နယ်"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"၎င်းကိုဖွင့်ပါက အသုံးပြုသူများသည် စကားဝှက်ထည့်ရမည်"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ထုတ်လွှင့်မှုအမည်"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"စကားဝှက်"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"စက်၏မိုက်"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"ကြိုးတပ်မိုက်"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"ထုတ်လွှင့်နေသည်"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"သင်၏စကားဝှက်တွင် စာလုံး ၄-၁၆ လုံး ပါဝင်ရမည်ဖြစ်ပြီး အက္ခရာ၊ နံပါတ်နှင့် သင်္ကေတများကိုသာ သုံးပါ"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"စတင်ရန်"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"အဆုံးသတ်ရန်"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"အသံပိတ်ရန်"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"အသံဖွင့်ရန်"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"စကားဝှက်ကို ပြပါ"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ဘလူးတုသ် ပိတ်ထားသည်"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"ပုံရွေး၍ မရလိုက်ပါ"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> အပလီကေးရှင်းသည် <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ကို စီမံတော့မည်မဟုတ်ပါ"</string>
     <string name="associated_device_title" msgid="705288637627531284">"တွဲချိတ်သုံးနိုင်သော စက်ပစ္စည်းများ"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"စခရင် အလိုအလျောက်စနစ်ကဲ့သို့ လုပ်ဆောင်ချက်များကို ထိန်းချုပ်နိုင်သည်"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"စက်များကြားသုံးနိုင်သော စခရင် အလိုအလျောက်စနစ်"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"ဆက်စပ်မှု သိရှိသော AI အလိုအလျောက်စနစ် ခွင့်ပြုရန်"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်"</string>

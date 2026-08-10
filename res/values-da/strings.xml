@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Genstart"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Deaktiver"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Tilstanden Bluetooth LE-lyd"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Avanceret"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Vis kontakten til LE-lyd i Enhedsoplysninger"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Omgå tilladelsesliste for Bluetooth LE-lyd"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Brug LE-lyd som standard, selvom det ikke er verificeret, at den eksterne LE-lydenhed opfylder kriterierne for tilladelseslisten."</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Tillad, at knappen til tastaturskift vises på navigationslinjen, når et indtastningsfelt er valgt"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Tastaturapps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Sprog- og appindstillinger for <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Tilgængelige tastaturapps"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Valgmuligheder"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Hjælpefunktioner"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtrering af Bluetooth HCI snoop log MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Angiv filtreringstilstand (deaktiver og aktivér Bluetooth for at få ændringer til at træde i kraft)."</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Angiv tilstanden for Bluetooth HCI snoop log til Filtreret er aktiveret for at ændre denne mulighed"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Gennemtving tjenesteregistrering"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Registrer GATT-databasen i over-the-air-logs"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Skærmlæser primært til blinde og svagtseende brugere"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tryk på elementer på din skærm for at få dem læst op"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, køretilstand"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automatisering"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Enhed og tilbehør"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchplade, tastatur, skærm, lyd, udskrivning"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Lysstyrke, farve, Mørkt tema, låseskærm, tekst"</string>
@@ -4926,8 +4922,8 @@
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Anbefales for længere batteritid"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Ingen"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Deaktivering af adgang til data om appbrug for denne app forhindrer ikke din administrator i at holde øje med dataforbrug for apps på din arbejdsprofil"</string>
-    <string name="draw_overlay" msgid="7902083260500573027">"Vis oven på andre apps"</string>
-    <string name="system_alert_window_settings" msgid="6458633954424862521">"Vis oven på andre apps"</string>
+    <string name="draw_overlay" msgid="7902083260500573027">"Vis over andre apps"</string>
+    <string name="system_alert_window_settings" msgid="6458633954424862521">"Vis over andre apps"</string>
     <string name="permit_draw_overlay" msgid="4468994037192804075">"Tillad visning over andre apps"</string>
     <string name="allow_overlay_description" msgid="1607235723669496298">"Tillad, at denne app vises oven på de andre apps, du bruger. Denne app kan registrere, hvor du trykker, eller ændre det, der vises på skærmen."</string>
     <string name="media_routing_control_title" msgid="6402800638960066807">"Skift medieoutput"</string>
@@ -4993,7 +4989,7 @@
     <string name="media_management_apps_description" msgid="8000565658455268524">"Hvis du tillader dette, kan denne app redigere og slette mediefiler, der er oprettet med andre apps, uden at spørge dig. Appen skal have adgangstilladelse til filer og medier."</string>
     <string name="keywords_media_management_apps" msgid="7499959607583088690">"Medier, Fil, Administration, Administrator, Administrer, Rediger, Redigeringsværktøj, App, Applikation, Program"</string>
     <string name="keywords_vr_listener" msgid="902737490270081131">"vr virtual reality lyttefunktion stereo hjælpetjeneste"</string>
-    <string name="overlay_settings" msgid="2030836934139139469">"Vis oven på andre apps"</string>
+    <string name="overlay_settings" msgid="2030836934139139469">"Vis over andre apps"</string>
     <string name="filter_overlay_apps" msgid="2483998217116789206">"Apps med tilladelse"</string>
     <string name="app_permission_summary_allowed" msgid="1155115629167757278">"Tilladt"</string>
     <string name="app_permission_summary_not_allowed" msgid="2673793662439097900">"Ikke tilladt"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Vil du give adgang til kontakter og opkaldshistorik?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"En Bluetooth-enhed, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, vil gerne have adgang til dine kontakter og din opkaldshistorik. Dette omfatter data om indgående og udgående opkald.\n\nDu har ikke oprettet forbindelse til <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> før."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Lysstyrke"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Låseskærm"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Udseende"</string>
     <string name="category_name_color" msgid="937514550918977151">"Farve"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokeret (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Med grænser (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Alle apps"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Der er ingen blokerede apps"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Ingen apps med tidsgrænser"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min.}one{# min}other{# min.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# t.}one{# hr}other{# t.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> og <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Seneste, Hjem, Tilbage."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisk oplåsning er ikke tilgængelig"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Du skal have en skærmlås for at bruge SIM-beskyttelse med automatisk oplåsning. Du kan stadig bruge manuel oplåsning til at beskytte dit SIM."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Tilføj billede"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Hvis du aktiverer dette, skal brugerne angive en adgangskode"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Navn på udsendelse"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Adgangskode"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Enhedens mikrofon"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Mikrofon med ledning"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Udsender"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Din adgangskode skal indeholde 4-16 tegn og må kun bestå af bogstaver, tal og symboler"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Start"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Afslut"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Slå lyden fra"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Slå lyden til"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Vis adgangskode"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth er slået fra"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Billedet kunne ikke vælges"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> administrerer ikke længere <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Tilknyttede enheder"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Styr funktioner som f.eks. skærmautomatisering"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Skærmautomatisering på tværs af enheder"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Tillad kontekstbevidst AI-automatisering"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiv hjælp"</string>

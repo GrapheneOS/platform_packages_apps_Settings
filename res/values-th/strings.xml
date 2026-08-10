@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"รีสตาร์ท"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"ยกเลิก"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"โหมด Bluetooth LE Audio"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"ขั้นสูง"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"แสดงปุ่มสลับ LE Audio ในรายละเอียดอุปกรณ์"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"ข้ามรายการที่อนุญาต Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"ใช้ LE Audio โดยค่าเริ่มต้นแม้ว่าอุปกรณ์ต่อพ่วง LE Audio จะไม่ได้รับการยืนยันว่าเป็นไปตามเกณฑ์รายการที่อนุญาตก็ตาม"</string>
@@ -1554,9 +1553,9 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"ตัวเลือกขนาด"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"ตัวเลือกสไตล์"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"การตั้งค่าการล็อกซิม"</string>
-    <string name="sim_protection_settings_title" msgid="4179808915618064531">"การป้องกันซิม"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"การปกป้องซิม"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"การล็อกซิม"</string>
-    <string name="sim_protection_title" msgid="5847083181754796539">"การป้องกันซิม"</string>
+    <string name="sim_protection_title" msgid="5847083181754796539">"การปกป้องซิม"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"คุณสามารถปกป้องซิมด้วยการกำหนดให้ต้องใช้ PIN เพื่อปลดล็อกเมื่อนำออกจากอุปกรณ์นี้"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"นำ eSIM ออกจากอุปกรณ์นี้ไม่ได้"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"เมื่อปกป้องซิมการ์ดด้วย PIN ระบบจะล็อกเมื่อคุณรีสตาร์ท รีเซ็ตเป็นค่าเริ่มต้น หรือนำซิมออก โดยค่าเริ่มต้น อุปกรณ์จะปลดล็อกซิมโดยอัตโนมัติเมื่อคุณปลดล็อกอุปกรณ์\n\nคุณยังเลือกปลดล็อกซิมการ์ดด้วยตนเองได้โดยการป้อน PIN นอกจากนี้ยังมีการปกป้องด้วยตนเองสำหรับ eSIM ด้วย\n\nการโทรฉุกเฉินจะใช้งานได้แม้ว่าซิมจะล็อกอยู่"</string>
@@ -1580,7 +1579,7 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"ยืนยัน"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ยกเลิก"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"บันทึก PIN ลงในเครื่องมือจัดการรหัสผ่าน"</string>
-    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"การตั้งค่าการป้องกันซิม"</string>
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"การตั้งค่าการปกป้องซิม"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"ต้องใช้ PIN ของซิม"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ต้องใช้ PIN ของ eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"จัดการโดย Android"</string>
@@ -1598,9 +1597,9 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"ปลดล็อกอุปกรณ์เพื่อปลดล็อกซิม"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"ป้อน PIN เพื่อปลดล็อกซิม"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"การปกป้องซิมอัตโนมัติต้องใช้การล็อกหน้าจอ ตอนนี้ใช้ได้เฉพาะการปกป้องด้วยตนเอง"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"ป้อน PIN เพื่อเปิดการป้องกันซิม"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"ป้อน PIN เพื่อเปิดการปกป้องซิม"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ป้อน PIN ของซิมปัจจุบันเพื่อดำเนินการต่อ"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"ป้อน PIN เพื่อปิดการป้องกันซิม"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"ป้อน PIN เพื่อปิดการปกป้องซิม"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ใช้ค่าเริ่มต้นของผู้ให้บริการ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"เลือกโหมดการปกป้องซิม"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"ปลดล็อกด้วยตนเอง"</string>
@@ -1837,7 +1836,7 @@
     <string name="main_clear_progress_title" msgid="7239741132015617719">"กำลังลบ"</string>
     <string name="main_clear_progress_text" msgid="4636695115176327972">"โปรดรอสักครู่…"</string>
     <string name="call_settings_title" msgid="2531072044177194164">"การตั้งค่าการโทร"</string>
-    <string name="call_settings_summary" msgid="8244293779053318053">"ตั้งค่าข้อความเสียง การโอนสาย สายเรียกซ้อน หมายเลขผู้โทร"</string>
+    <string name="call_settings_summary" msgid="8244293779053318053">"ตั้งค่าข้อความเสียง การโอนสาย สายเรียกซ้อน บริการระบุตัวตนผู้โทร"</string>
     <string name="tether_settings_title_usb" msgid="5926474044238409099">"เชื่อมต่อเน็ตผ่าน USB"</string>
     <string name="tether_settings_title_wifi" msgid="4327056146425282159">"ฮอตสปอตแบบพกพาได้"</string>
     <string name="tether_settings_title_bluetooth" msgid="8878813702520141084">"ต่ออินเทอร์เน็ตผ่านบลูทูธ"</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"อนุญาตให้แสดงปุ่มตัวสลับแป้นพิมพ์ในแถบนำทาง เมื่อเลือกช่องป้อนข้อมูล"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"แอปแป้นพิมพ์"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"การตั้งค่าภาษาและแอปสำหรับ <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"แอปแป้นพิมพ์ที่พร้อมใช้งาน"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"ตัวเลือก"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"การช่วยเหลือพิเศษ"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"MAP การกรองบันทึก HCI Snoop ของบลูทูธ"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"ตั้งค่าโหมดการกรอง (ปิดและเปิดบลูทูธเพื่อให้การเปลี่ยนแปลงมีผล)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"ตั้งค่าโหมดบันทึก HCI Snoop ของบลูทูธเป็น \"เปิดใช้รายการที่กรอง\" เพื่อเปลี่ยนตัวเลือกนี้"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"บังคับใช้ Service Discovery"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"บันทึกฐานข้อมูล GATT ในบันทึกแบบผ่านอากาศ (OTA)"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"โปรแกรมอ่านหน้าจอสำหรับผู้ที่ตาบอดหรือมีสายตาเลือนรางเป็นหลัก"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"แตะรายการบนหน้าจอเพื่อฟังการอ่านออกเสียง"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"บลูทูธ, Android Auto, โหมดขับรถ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"บลูทูธ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"บลูทูธ, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"การทำงานอัตโนมัติ"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"อุปกรณ์และอุปกรณ์เสริม"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"ทัชแพด แป้นพิมพ์ จอแสดงผล เสียง การพิมพ์"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ความสว่าง สี ธีมมืด หน้าจอล็อก ข้อความ"</string>
@@ -4941,7 +4937,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"จัดการรายชื่อติดต่อ"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"รายชื่อติดต่อ, ผู้คน, สมุดที่อยู่"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"อนุญาตให้เข้าถึงเพื่อจัดการรายชื่อติดต่อทั้งหมด"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"อนุญาตให้แอปนี้อ่าน แก้ไข และลบรายชื่อติดต่อทั้งหมดในอุปกรณ์นี้รวมถึงวอลุ่มของพื้นที่เก็บข้อมูลที่เชื่อมต่อ นอกจากนี้ แอปนี้อาจเข้าถึงข้อมูลเกี่ยวกับบุคคลที่เชื่อมต่อซึ่งได้รับจากแอป หากได้รับสิทธิ์ แอปนี้จะเข้าถึงรายชื่อติดต่อได้ทุกเมื่อ"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"อนุญาตให้แอปนี้อ่าน แก้ไข และลบรายชื่อติดต่อทั้งหมดในอุปกรณ์นี้รวมถึงวอลุ่มของพื้นที่เก็บข้อมูลที่เชื่อมต่อ นอกจากนี้ แอปนี้อาจเข้าถึงข้อมูลเกี่ยวกับบุคคลที่เชื่อมต่อซึ่งได้รับจากแอปต่างๆ หากได้รับสิทธิ์ แอปนี้จะเข้าถึงรายชื่อติดต่อได้ทุกเมื่อ"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"อนุญาตให้เข้าถึงเพื่อจัดการไฟล์ทั้งหมด"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"อนุญาตให้แอปนี้อ่าน แก้ไข และลบไฟล์ทั้งหมดในอุปกรณ์นี้หรือวอลุ่มของพื้นที่เก็บข้อมูลใดๆ ที่เชื่อมต่อ หากได้รับอนุญาต ​แอปอาจเข้าถึงไฟล์ได้โดยที่คุณไม่ทราบอย่างชัดแจ้ง"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"เข้าถึงไฟล์ทั้งหมดได้"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"อนุญาตให้เข้าถึงรายชื่อติดต่อและบันทึกการโทรไหม"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"อุปกรณ์บลูทูธ <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> ต้องการเข้าถึงรายชื่อติดต่อและบันทึกการโทร ซึ่งรวมถึงข้อมูลเกี่ยวกับสายเรียกเข้าและโทรออก\n\nคุณไม่เคยเชื่อมต่อกับ <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> มาก่อน"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"ความสว่าง"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"หน้าจอล็อก"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"ลักษณะที่ปรากฏ"</string>
     <string name="category_name_color" msgid="937514550918977151">"สี"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ถูกบล็อก (<xliff:g id="COUNT">%1$d</xliff:g> รายการ)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"จำกัดการใช้ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"แอปทั้งหมด"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"ไม่มีแอปที่บล็อก"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"ไม่มีแอปที่มีการจำกัดเวลา"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# นาที}other{# นาที}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ชม.}other{# ชม.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ล่าสุด หน้าแรก ย้อนกลับ"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"การปลดล็อกอัตโนมัติไม่พร้อมใช้งาน"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ต้องมีการล็อกหน้าจอเพื่อใช้การปกป้องซิมที่มีระบบปลดล็อกอัตโนมัติ คุณยังคงใช้การปลดล็อกด้วยตนเองเพื่อปกป้องซิมได้"</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"การกระจายเสียง"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"เพิ่มรูปภาพ"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ช่องส่วนตัว"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"การเปิดใช้ตัวเลือกนี้จะกำหนดให้ผู้ใช้ต้องป้อนรหัสผ่าน"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ชื่อการออกอากาศ"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"การกระจายเสียง"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"รหัสผ่าน"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"ไมโครโฟนของอุปกรณ์"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"ไมค์แบบใช้สาย"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"กำลังออกอากาศ"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"รหัสผ่านต้องมีอักขระ 4-16 ตัว และใช้ได้เฉพาะตัวอักษร ตัวเลข และสัญลักษณ์เท่านั้น"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"เริ่ม"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"สิ้นสุด"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"ปิดเสียง"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"เปิดเสียง"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"แสดงรหัสผ่าน"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"บลูทูธปิดอยู่"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"เลือกรูปภาพไม่สำเร็จ"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"แอปพลิเคชัน <xliff:g id="APP_NAME">%1$s</xliff:g> จะไม่จัดการ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> อีกต่อไป"</string>
     <string name="associated_device_title" msgid="705288637627531284">"อุปกรณ์ที่ใช้ร่วมกัน"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"ควบคุมฟีเจอร์ต่างๆ เช่น การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติ"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติข้ามอุปกรณ์"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"อนุญาตการทำงานอัตโนมัติของ AI ที่คำนึงถึงบริบท"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"การให้ความช่วยเหลือเชิงรุก"</string>
@@ -6762,7 +6762,7 @@
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"อุปกรณ์ต้องรองรับการให้ความช่วยเหลือเชิงรุก"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"การให้ความช่วยเหลือเชิงรุกไม่พร้อมใช้งานในอุปกรณ์นี้"</string>
     <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"แอปที่เชื่อมต่อ"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"เลือกแอปที่ต้องการให้การให้ความช่วยเหลือเชิงรุกใช้เพื่อแสดงคำแนะนำ"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"เลือกแอปที่ฟีเจอร์การให้ความช่วยเหลือเชิงรุกสามารถใช้เพื่อแสดงคำแนะนำ"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"แอปที่การให้ความช่วยเหลือเชิงรุกใช้ได้"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"รายละเอียดของ Store"</string>
     <string name="ras_store_details_summary" msgid="8900736891546561159">"App Store นี้ลงทะเบียนกับ Android แล้ว"</string>

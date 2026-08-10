@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"ری سٹارٹ کریں"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"منسوخ کریں"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"‏بلوٹوتھ LE آڈیو وضع"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"جدید ترین"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"‏آلے کی تفصیلات میں LE آڈیو ٹوگل کریں دکھائیں"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"‏بلوٹوتھ LE آڈیو کی اجازت یافتہ فہرست کو بائی پاس کریں"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"‏اجازت یافتہ کی فہرست کے معیار کو پورا کرنے کے لیے LE آڈیو پیریفرل کی تصدیق کے نہ ہونے کے باوجود LE آڈیو کو بطور ڈیفالٹ استعمال کریں۔"</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ان پٹ فیلڈ منتخب ہونے پر، کی بورڈ سوئچر بٹن کو نیویگیشن بار میں دکھانے کی اجازت دیں"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"کی بورڈ ایپس"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"‫<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> کے لیے زبان اور ایپ کی ترتیبات"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"‫Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"دستیاب کی بورڈ ایپس"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"اختیارات"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"ایکسیسبیلٹی"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"‏بلوٹوتھ HCI اسنوپ لاگ فلٹرنگ MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"فلٹرنگ وضع سیٹ کریں۔ (تبدیلیاں اثر انداز ہونے کیلئے بلوٹوتھ کو غیر فعال اور فعال کریں)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"‏اس اختیار کو تبدیل کرنے کیلئے بلوٹوتھ HCI اسنوپ لاگ وضع کو فعال کردہ فلٹر کردہ پر سیٹ کریں"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"سروس کی دریافت کو فورس کریں"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"‏وائرلیس نیٹ ورک کنکشن پر لاگز میں GATT ڈیٹا بیس کیپچر کریں"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"سکرین قاری بنیادی طور پر اندھے پن اور کم بصارت والے لوگوں کیلئے ہے"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"آئٹمز کو بہ آواز بلند پڑھتے ہوئے سننے کیلئے اپنی اسکرین پر ان آئٹمز کو تھپتھپائیں"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"‏بلوٹوتھ، Android Auto، ڈرائیونگ موڈ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"‏بلوٹوتھ، Android Auto، ‏NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"‏بلوٹوتھ، Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"آٹومیشن"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"‫%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"آلہ اور لوازمات"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"ٹچ پیڈ، کی بورڈ، ڈسپلے، آواز، پرنٹ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"چمک، رنگ، تاریک تھیم، مقفل اسکرین، ٹیکسٹ"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"رابطوں اور کال لاگ تک رسائی کی اجازت دیں؟"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> بلوٹوتھ آلہ آپ کے رابطوں اور کال لاگ تک رسائی حاص کرنا چاہتا ہے۔ اس میں اِن کمینگ اور آؤٹ گوئنگ کالز کا ڈیٹا شامل ہے۔\n\nآپ پہلے کبھی بھی <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> سے منسلک نہیں ہوئے ہیں۔"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"چمکیلاپن"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"مقفل ڈسپلے"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"ہیئت"</string>
     <string name="category_name_color" msgid="937514550918977151">"رنگ"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"بلاک کردہ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"‫(<xliff:g id="COUNT">%1$d</xliff:g>) کی حدود کے ساتھ"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"سبھی ایپس"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"مسدود کردہ کوئی ایپ نہیں ہے"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"وقت کی حدود والی کوئی ایپ نہیں"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{‫# منٹ}other{‫# منٹ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{‫# گھنٹہ}other{# گھنٹے}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"‫<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"حالیہ، ہوم، پیچھے جائیں۔"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"خودکار غیر مقفل کرنا دستیاب نہیں ہے"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏خودکار غیر مقفل کے ساتھ SIM پروٹیکشن استعمال کرنے کے لیے اسکرین لاک درکار ہے۔ آپ اب بھی اپنی SIM کی حفاظت کے لیے دستی غیر مقفل کا استعمال کر سکتے ہیں۔"</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"‫Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"تصویر شامل کریں"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"نجی چینل"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"اسے آن کرنے پر صارفین کو پاس ورڈ درج کرنے کی ضرورت ہوگی"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"براڈکاسٹ کا نام"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"‫Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"پاس ورڈ"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"آلے کا مائیک"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"تار والا مائیک"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"نشریات"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"‏آپ کا پاس ورڈ ‎4–16 حروف پر مشتمل ہونا چاہیے اور صرف حروف، نمبرز اور علامتیں استعمال کرنا چاہیے"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"شروع کریں"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"ختم کریں"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"خاموش کریں"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"آواز چالو کریں"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"پاس ورڈ دکھائیں"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"بلوٹوتھ آف ہے"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"تصویر منتخب کرنے میں ناکام"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"ایپلیکیشن <xliff:g id="APP_NAME">%1$s</xliff:g> اب <xliff:g id="DEVICE_NAME">%2$s</xliff:g> کا نظم نہیں کرے گی"</string>
     <string name="associated_device_title" msgid="705288637627531284">"ساتھی آلات"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"اسکرین آٹومیشن جیسی کنٹرول کی خصوصیات"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"کراس آلہ اسکرین آٹومیشن"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"‏سیاق و سباق سے آگاہ AI آٹومیشن کی اجازت دیں"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"فعال معاونت"</string>

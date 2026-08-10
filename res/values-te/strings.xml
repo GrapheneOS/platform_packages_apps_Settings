@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"రీస్టార్ట్ చేయండి"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"రద్దు చేయండి"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"బ్లూటూత్ LE ఆడియో మోడ్"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"అడ్వాన్స్‌డ్"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"డివైజ్‌ వివరాలలో LE ఆడియో టోగుల్‌ చూపండి"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"బ్లూటూత్ LE ఆడియో వైట్‌లిస్ట్‌ను బైపాస్ చేయండి"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"వైట్‌లిస్ట్ ప్రమాణాలకు అనుగుణంగా LE ఆడియో పెరిఫెరల్ వెరిఫై చేయబడనప్పటికీ ఆటోమేటిక్‌గా LE ఆడియోను ఉపయోగించండి."</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ఏదైనా ఒక ఇన్‌పుట్ ఫీల్డ్‌ను ఎంచుకున్నప్పుడు నావిగేషన్ బార్‌లో కీబోర్డ్ స్విచర్ బటన్‌ను చూపేందుకు అనుమతిని ఇవ్వండి"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"కీబోర్డ్ యాప్‌లు"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>‌కు సంబంధించిన లాంగ్వేజ్ &amp; యాప్ సెట్టింగ్‌లు"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"అందుబాటులో ఉన్న కీబోర్డ్ యాప్‌లు"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"ఆప్షన్‌లు"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"యాక్సెసిబిలిటీ"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"బ్లూటూత్ HCI స్నూప్ లాగ్ ఫిల్టరింగ్ MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"ఫిల్టరింగ్ మోడ్ సెట్ చేయండి. (మార్పులు అమలులోకి రావడానికి బ్లూటూత్‌ని డిజేబల్ చేసి, ఎనేబుల్ చేయండి)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"ఈ ఆప్షన్‌ను మార్చడానికి బ్లూటూత్ HCI స్నూప్ లాగ్ మోడ్‌ను ఎనేబుల్ చేసిన ఫిల్టరింగ్‌కి సెట్ చేయండి"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"సర్వీస్ డిస్కవరీని ఫోర్స్ చేయండి"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"ఓవర్-ది-ఎయిర్ లాగ్‌లలో GATT డేటాబేస్‌ను క్యాప్చర్ చేయండి"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"స్క్రీన్ రీడర్ అనేది ప్రధానంగా అంధులైన, అస్పష్టమైన చూపు కలిగి ఉన్న వ్యక్తుల కోసం ఉద్దేశించినది"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"స్క్రీన్‌పై ఉన్న ఐటెమ్‌లను ట్యాప్ చేస్తే బిగ్గరగా చదివి వినిపిస్తుంది"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"బ్లూటూత్, Android Auto, డ్రైవింగ్ మోడ్"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"బ్లూటూత్, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"బ్లూటూత్, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"ఆటోమేషన్"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"డివైజ్ &amp; యాక్సెసరీలు"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"టచ్‌ప్యాడ్, కీబోర్డ్, డిస్‌ప్లే, సౌండ్, ప్రింట్"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"బ్రైట్‌నెస్, రంగు, డార్క్ థీమ్, లాక్ స్క్రీన్, టెక్స్ట్"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"కాంటాక్ట్‌లకు, కాల్ లాగ్‌కు యాక్సెస్‌ను అనుమతించాలా?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"బ్లూటూత్ పరికరం, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, మీ కాంటాక్ట్‌లు, కాల్ లాగ్‌ను యాక్సెస్ చేయాలనుకుంటోంది. ఇది ఇన్‌కమింగ్, అవుట్‌గోయింగ్ కాల్స్‌ల డేటాతో కూడి ఉంటుంది.\n\nమీరు ఇంతకు ముందెన్నడూ <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>కు కనెక్ట్ కాలేదు."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"ప్రకాశం"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"లాక్ డిస్‌ప్లే"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"కనిపించే తీరు"</string>
     <string name="category_name_color" msgid="937514550918977151">"రంగు"</string>
@@ -6472,10 +6470,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"(<xliff:g id="COUNT">%1$d</xliff:g>) బ్లాక్ అయ్యాయి"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"పరిమితులతో (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"అన్ని యాప్‌లు"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"బ్లాక్ చేసిన యాప్‌లు ఏవీ లేవు"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"సమయ పరిమితులు ఉన్న యాప్‌లు ఏవీ లేవు"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# నిమి}other{# నిమి}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# గం}other{# గం}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6702,28 +6698,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ఇటీవలివి, హోమ్, వెనుకకు."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ఆటోమేటిక్ అన్‌లాక్ అందుబాటులో లేదు"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ఆటోమేటిక్ అన్‌లాక్‌తో కూడిన SIM ప్రొటెక్షన్‌ను ఉపయోగించడానికి స్క్రీన్ లాక్ తప్పనిసరి. మీరు మీ SIMను సురక్షితంగా ఉంచుకోవడానికి ఇప్పటికీ మాన్యువల్ అన్‌లాక్‌ను ఉపయోగించవచ్చు."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"వాయిస్‌కాస్ట్"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"ఇమేజ్‌ను యాడ్ చేయండి"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ప్రైవేట్ ఛానెల్"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"దీన్ని ఆన్ చేస్తే, యూజర్లు పాస్‌వర్డ్‌ను ఎంటర్ చేయాల్సి ఉంటుంది"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"బ్రాడ్‌కాస్ట్ (ప్రసారం) పేరు"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"వాయిస్‌కాస్ట్"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"పాస్‌వర్డ్"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"డివైజ్ మైక్రోఫోన్"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"వైర్ ఉన్న మైక్రోఫోన్"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"ప్రసారం చేస్తోంది"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"మీ పాస్‌వర్డ్‌లో తప్పనిసరిగా 4–16 క్యారెక్టర్లు ఉండాలి. అక్షరాలను, నంబర్లను, లేదా సింబల్స్‌ను మాత్రమే ఉపయోగించాలి"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"ప్రారంభించండి"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"ముగించండి"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"మ్యూట్ చేయండి"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"అన్‌మ్యూట్ చేయండి"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"పాస్‌వర్డ్‌ను చూపండి"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"బ్లూటూత్ ఆఫ్‌లో ఉంది"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"ఇమేజ్‌ను సెలెక్ట్ చేయడం విఫలమైంది"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> అప్లికేషన్ ఇకపై <xliff:g id="DEVICE_NAME">%2$s</xliff:g>‌ను మేనేజ్ చేయదు"</string>
     <string name="associated_device_title" msgid="705288637627531284">"సెకండరీ డివైజ్‌లు"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"స్క్రీన్ ఆటోమేషన్ వంటి ఫీచర్‌లను కంట్రోల్ చేయండి"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"క్రాస్-డివైజ్ స్క్రీన్ ఆటోమేషన్"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"సందర్భాన్ని తెలుసుకునే AI ఆటోమేషన్‌ను అనుమతించండి"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"ముందస్తు సహాయం"</string>

@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"ಮರುಪ್ರಾರಂಭಿಸಿ"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"ರದ್ದುಮಾಡಿ"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"ಬ್ಲೂಟೂತ್ LE ಆಡಿಯೋ ಮೋಡ್"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"ಅಡ್ವಾನ್ಸಡ್"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"ಸಾಧನ ವಿವರಗಳಲ್ಲಿ LE ಆಡಿಯೋ ಟಾಗಲ್ ತೋರಿಸಿ"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"ಬೈಪಾಸ್ ಬ್ಲೂಟೂತ್ LE ಆಡಿಯೊ ಅನುಮತಿ ಪಟ್ಟಿ"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"ಅನುಮತಿ ಪಟ್ಟಿ ಮಾನದಂಡಗಳನ್ನು ಪೂರೈಸಲು, LE ಆಡಿಯೊ ಪೆರಿಫೆರಲ್ ಅನ್ನು ದೃಢೀಕರಿಸಿರದಿದ್ದರೂ ಸಹ ಡೀಫಾಲ್ಟ್ ಆಗಿ LE ಆಡಿಯೊ ಬಳಸಿ."</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ಇನ್‌ಪುಟ್ ಫೀಲ್ಡ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿದಾಗ, ನ್ಯಾವಿಗೇಶನ್‌ ಬಾರ್‌ನಲ್ಲಿ ಕೀಬೋರ್ಡ್ ಸ್ವಿಚರ್ ಬಟನ್ ಅನ್ನು ತೋರಿಸಲು ಅನುಮತಿಸಿ"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"ಕೀಬೋರ್ಡ್ ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"ಇದಕ್ಕೆ ಭಾಷೆ ಮತ್ತು ಆ್ಯಪ್‌ ಸೆಟ್ಟಿಂಗ್‌ಗಳು: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"ಲಭ್ಯವಿರುವ ಕೀಬೋರ್ಡ್ ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"ಆಯ್ಕೆಗಳು"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"ಬ್ಲೂಟೂತ್ HCI ಸ್ನೂಪ್ ಲಾಗ್ ಫಿಲ್ಟರಿಂಗ್ MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"ಫಿಲ್ಟರಿಂಗ್ ಮೋಡ್ ಅನ್ನು ಸೆಟ್ ಮಾಡಿ. (ಬದಲಾವಣೆಗಳು ಜಾರಿಗೆ ಬರಲು ಬ್ಲೂಟೂತ್ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ ಮತ್ತು ಸಕ್ರಿಯಗೊಳಿಸಿ)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"ಈ ಆಯ್ಕೆಯನ್ನು ಬದಲಿಸಲು ಬ್ಲೂಟೂತ್ HCI ಸ್ನೂಪ್ ಲಾಗ್ ಮೋಡ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ ಫಿಲ್ಟರ್ ಮಾಡಲಾಗಿದೆ ಎಂದು ಸೆಟ್ ಮಾಡಿ"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"ಸೇವಾ ಅನ್ವೇಷಣೆಯನ್ನು ಬಲವಂತವಾಗಿ ಪ್ರಾರಂಭಿಸಿ"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"ಏರ್ ಲಾಗ್‌ಗಳಲ್ಲಿ GATT ಡೇಟಾಬೇಸ್ ಅನ್ನು ಕ್ಯಾಪ್ಚರ್ ಮಾಡಿ"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"ಸ್ಕ್ರೀನ್‌ರೀಡರ್ ಮುಖ್ಯವಾಗಿ ದೃಷ್ಟಿಹೀನತೆ ಮತ್ತು ಕಡಿಮೆ ದೃಷ್ಟಿ ಹೊಂದಿರುವವರಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ ಮೇಲಿನ ಐಟಂಗಳನ್ನು ಗಟ್ಟಿ ಧ್ವನಿಯಲ್ಲಿ ಓದಿ ಹೇಳುವುದನ್ನು ಆಲಿಸಲು ಅವುಗಳನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ"</string>
@@ -3720,7 +3718,7 @@
     <string name="restriction_settings_title" msgid="4293731103465972557">"ನಿರ್ಬಂಧಗಳು"</string>
     <string name="restriction_menu_reset" msgid="92859464456364092">"ನಿರ್ಬಂಧಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"</string>
     <string name="restriction_menu_change_pin" msgid="2505923323199003718">"ಪಿನ್‌ ಬದಲಾಯಿಸಿ"</string>
-    <string name="help_label" msgid="2896538416436125883">"ಸಹಾಯ,ಪ್ರತಿಕ್ರಿಯೆ"</string>
+    <string name="help_label" msgid="2896538416436125883">"ಸಹಾಯ, ಪ್ರತಿಕ್ರಿಯೆ"</string>
     <string name="user_account_title" msgid="6389636876210834864">"ವಿಷಯಕ್ಕಾಗಿ ಖಾತೆ"</string>
     <string name="user_picture_title" msgid="7176437495107563321">"ಫೋಟೋ ID"</string>
     <string name="extreme_threats_title" msgid="1098958631519213856">"ತೀವ್ರ ಬೆದರಿಕೆಗಳು"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ಬ್ಲೂಟೂತ್, Android Auto, ಡ್ರೈವಿಂಗ್ ಮೋಡ್"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ಬ್ಲೂಟೂತ್, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ಬ್ಲೂಟೂತ್, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"ಆಟೋಮೇಷನ್"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"ಸಾಧನ ಮತ್ತು ಆ್ಯಕ್ಸೆಸರಿಗಳು"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"ಟಚ್‌ಪ್ಯಾಡ್, ಕೀಬೋರ್ಡ್, ಡಿಸ್‌ಪ್ಲೇ, ಸೌಂಡ್, ಪ್ರಿಂಟ್"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ಪ್ರಖರತೆ, ಬಣ್ಣ, ಡಾರ್ಕ್ ಥೀಮ್, ಲಾಕ್ ಸ್ಕ್ರೀನ್, ಪಠ್ಯ"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"ಸಂಪರ್ಕಗಳು ಮತ್ತು ಕರೆಯ ಲಾಗ್‌ಗೆ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು ಅನುಮತಿಸಬೇಕೇ?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"ಬ್ಲೂಟೂತ್ ಸಾಧನ, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, ನಿಮ್ಮ ಸಂಪರ್ಕಗಳು ಮತ್ತು ಕರೆಯ ಲಾಗ್ ಅನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು ಬಯಸುತ್ತದೆ. ಇದು ಒಳಬರುವ ಮತ್ತು ಹೊರಹೋಗುವ ಕರೆಗಳ ಡೇಟಾವನ್ನು ಒಳಗೊಂಡಿರುತ್ತದೆ.\n\nನೀವು ಈ ಮೊದಲು <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> ಗೆ ಕನೆಕ್ಟ್ ಆಗಿರಲಿಲ್ಲ."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"ಪ್ರಖರತೆ"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"ಲಾಕ್ ಡಿಸ್‌ಪ್ಲೇ"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"ನೋಟ"</string>
     <string name="category_name_color" msgid="937514550918977151">"ಬಣ್ಣ"</string>
@@ -6472,10 +6470,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"ಮಿತಿಗಳೊಂದಿಗೆ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳು"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿಲ್ಲ"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"ಸಮಯದ ಮಿತಿಗಳನ್ನು ಹೊಂದಿರುವ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳಿಲ್ಲ"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# ನಿಮಿಷ}one{# ನಿಮಿಷ}other{# ನಿಮಿಷ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ಗಂ}one{# ಗಂ}other{# ಗಂ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6702,28 +6698,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ಇತ್ತೀಚಿನವುಗಳು, ಹೋಮ್, ಹಿಂದೆ."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ಸ್ವಯಂಚಾಲಿತ ಅನ್‌ಲಾಕ್ ಲಭ್ಯವಿಲ್ಲ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ಸ್ವಯಂಚಾಲಿತ ಅನ್‌ಲಾಕ್‌ನೊಂದಿಗೆ SIM ರಕ್ಷಣೆಯನ್ನು ಬಳಸಲು ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಅಗತ್ಯವಿದೆ. ನಿಮ್ಮ SIM ಅನ್ನು ರಕ್ಷಿಸಲು ನೀವು ಈಗಲೂ ಹಸ್ತಚಾಲಿತ ಅನ್‌ಲಾಕ್ ಅನ್ನು ಬಳಸಬಹುದು."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"ವಾಯ್ಸ್‌ಕಾಸ್ಟ್"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"ಚಿತ್ರವನ್ನು ಸೇರಿಸಿ"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ಖಾಸಗಿ ಚಾನಲ್"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"ಇದನ್ನು ಆನ್ ಮಾಡುವುದರಿಂದ ಬಳಕೆದಾರರು ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ನಮೂದಿಸುವ ಅಗತ್ಯವಿರುತ್ತದೆ"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ಪ್ರಸಾರದ ಹೆಸರು"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"ವಾಯ್ಸ್‌ಕಾಸ್ಟ್"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"ಪಾಸ್‌ವರ್ಡ್"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"ಸಾಧನದ ಮೈಕ್"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"ವೈರ್ ಸಂಪರ್ಕ ಹೊಂದಿರುವ ಮೈಕ್"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"ಪ್ರಸಾರ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ 4-16 ಅಕ್ಷರಗಳನ್ನು ಹೊಂದಿರಬೇಕು ಮತ್ತು ಅಕ್ಷರಗಳು, ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಚಿಹ್ನೆಗಳನ್ನು ಮಾತ್ರ ಬಳಸಬೇಕು"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"ಪ್ರಾರಂಭಿಸಿ"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"ಕೊನೆಗೊಳಿಸಿ"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"ಮ್ಯೂಟ್ ಮಾಡಿ"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"ಅನ್‌ಮ್ಯೂಟ್ ಮಾಡಿ"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"ಪಾಸ್‌ವರ್ಡ್ ತೋರಿಸಿ"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ಬ್ಲೂಟೂತ್ ಆಫ್ ಆಗಿದೆ"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಲು ವಿಫಲವಾಗಿದೆ"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"ಆ್ಯಪ್ <xliff:g id="APP_NAME">%1$s</xliff:g> ಇನ್ನು ಮುಂದೆ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ಅನ್ನು ನಿರ್ವಹಿಸುವುದಿಲ್ಲ"</string>
     <string name="associated_device_title" msgid="705288637627531284">"ಕಂಪ್ಯಾನಿಯನ್ ಸಾಧನಗಳು"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್‌ನಂತಹ ಫೀಚರ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ಕ್ರಾಸ್-ಸಾಧನ ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"ಕಾಂಟೆಕ್ಸ್ಟ್‌ನ ಅರಿವಿರುವ AI ಆಟೋಮೇಷನ್ ಅನ್ನು ಅನುಮತಿಸಿ"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"ಪ್ರೋಆ್ಯಕ್ಟಿವ್ ಅಸಿಸ್ಟೆನ್ಸ್"</string>

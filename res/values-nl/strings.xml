@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Opnieuw opstarten"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Annuleren"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio-modus"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Geavanceerd"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Schakelaar voor LE Audio tonen in Apparaatgegevens"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Toelatingslijst voor Bluetooth LE Audio negeren"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Gebruik standaard LE Audio, ook als niet is geverifieerd of LE Audio-randapparatuur voldoet aan de criteria van de toelatingslijst"</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"De knop voor de toetsenbordkiezer tonen in de navigatiebalk als een invoerveld is geselecteerd"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Toetsenbord-apps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Taal- en app-instellingen voor <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Beschikbare toetsenbord-apps"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Opties"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Toegankelijkheid"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"MAP-filter voor snoop-logbestand voor bluetooth-HCI"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Filtermodus instellen. (Zet bluetooth aan en uit om de wijzigingen door te voeren)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Zet de modus van het snoop-logbestand voor bluetooth-HCI op Gefilterd staat aan om deze optie te wijzigen"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Servicedetectie afdwingen"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"De GATT-database vastleggen in over-the-air-logboeken"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Schermlezer voornamelijk voor blinden en slechtzienden"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tik op items op je scherm om ze hardop te laten voorlezen"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, rijstand"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automatisering"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Apparaat en accessoires"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, toetsenbord, scherm, geluid, afdrukken"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Helderheid, kleur, donker thema, vergrendelscherm, tekst"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Toegang tot contacten en gesprekslijst toestaan?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Een bluetooth-apparaat (<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>) wil toegang tot je contacten en gesprekslijst. Dit omvat gegevens over inkomende en uitgaande gesprekken.\n\nJe hebt niet eerder verbinding gemaakt met <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Helderheid"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Schermvergrendeling"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Weergave"</string>
     <string name="category_name_color" msgid="937514550918977151">"Kleur"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Geblokkeerd (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Met limieten (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Alle apps"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Geen geblokkeerde apps"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Geen apps met tijdslimieten"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# u}other{# u}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recent, Start, Terug."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisch ontgrendelen niet beschikbaar"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Er is een schermvergrendeling vereist om simkaartbeveiliging met automatisch ontgrendelen te gebruiken. Je kunt nog steeds handmatig ontgrendelen gebruiken om je simkaart te beveiligen."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Afbeelding toevoegen"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privékanaal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Als je dit aanzet, moeten gebruikers een wachtwoord invoeren"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Naam van uitzending"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Wachtwoord"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Microfoon van apparaat"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Bedrade microfoon"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Uitzending"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Je wachtwoord moet 4 tot 16 tekens bevatten en mag alleen letters, cijfers en symbolen bevatten"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Starten"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Beëindigen"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Geluid uitzetten"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Geluid aanzetten"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Wachtwoord tonen"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth uit"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Kan afbeelding niet selecteren"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"App <xliff:g id="APP_NAME">%1$s</xliff:g> beheert <xliff:g id="DEVICE_NAME">%2$s</xliff:g> niet meer"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Bijbehorende apparaten"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Functies zoals schermautomatisering beheren"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device schermautomatisering"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Contextbewuste AI-automatisering toestaan"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactieve ondersteuning"</string>

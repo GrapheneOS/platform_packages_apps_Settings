@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Restartēt"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Atcelt"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio režīms"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Papildu"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"LE Audio slēdzis informācijā par ierīci"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Apiet Bluetooth LE Audio atļaušanas sarakstu"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Pēc noklusējuma izmantot LE Audio, pat ja nav pārbaudīta LE Audio perifērijas ierīces atbilstība atļaušanas saraksta kritērijiem."</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Atļaut rādīt tastatūras pārslēdzēja pogu navigācijas joslā, kad ir atlasīts ievades lauks"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Tastatūras lietotnes"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Valodas un lietotņu iestatījumi šīm lietotnēm: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Pieejamās tastatūras lietotnes"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Opcijas"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Pieejamība"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetooth HCI okšķerēšanas žurnāla filtrēšanas MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Iestatiet filtrēšanas režīmu. (Atspējojiet un iespējojiet Bluetooth, lai izmaiņas stātos spēkā.)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Lai mainītu šo opciju, iestatiet Bluetooth HCI okšķerēšanas žurnāla režīmu “Iespējot filtrētos”."</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Piespiedu pakalpojumu atklāšana"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Tvert GATT datu bāzi bezvadu žurnālos"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Ekrāna lasītājs, kas galvenokārt paredzēts akliem un vājredzīgiem lietotājiem"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Pieskarieties vienumiem ekrānā, lai tie tiktu skaļi nolasīti."</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, braukšanas režīms"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automatizācija"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Ierīce un piederumi"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Skārienpaliktnis, tastatūra, displejs, skaņa, drukāšana"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Spilgtums, krāsa, tumšais motīvs, bloķēšanas ekrāns, teksts"</string>
@@ -4001,7 +3997,7 @@
     <string name="spatial_audio_wired_headphones" msgid="2237355789145828648">"Vadu austiņas"</string>
     <string name="spatial_audio_text" msgid="8201387855375146000">"Audio no saderīga multivides satura kļūst iekļaujošāks"</string>
     <string name="spatial_summary_off" msgid="8272678804629774378">"Izslēgts"</string>
-    <string name="spatial_summary_on_one" msgid="6239933399496282994">"Ieslēgts (<xliff:g id="OUTPUT_DEVICE">%1$s</xliff:g>)"</string>
+    <string name="spatial_summary_on_one" msgid="6239933399496282994">"Ieslēgts / <xliff:g id="OUTPUT_DEVICE">%1$s</xliff:g>"</string>
     <string name="spatial_summary_on_two" msgid="4526919818832483883">"Ieslēgts (<xliff:g id="OUTPUT_DEVICE_0">%1$s</xliff:g> un <xliff:g id="OUTPUT_DEVICE_1">%2$s</xliff:g>)"</string>
     <string name="spatial_audio_footer_title" msgid="8775010547623606088">"Varat arī ieslēgt funkciju “Telpiskais audio” Bluetooth ierīcēm."</string>
     <string name="spatial_audio_footer_learn_more_text" msgid="3826811708094366301">"Saistītie ierīces iestatījumi"</string>
@@ -6060,6 +6056,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Vai atļaujat piekļūt kontaktpersonu datiem un zvanu žurnālam?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Bluetooth ierīce “<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>” pieprasa atļauju piekļūt jūsu kontaktpersonu datiem un zvanu žurnālam. Tas attiecas arī uz datiem par ienākošajiem un izejošajiem zvaniem.\n\nJūs iepriekš neesat izveidojis savienojumu ar ierīci “<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>”."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Spilgtums"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Displeja bloķēšana"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Izskats"</string>
     <string name="category_name_color" msgid="937514550918977151">"Krāsa"</string>
@@ -6472,10 +6470,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloķētās (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Ar ierobežojumiem (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Visas lietotnes"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Nav bloķētu lietotņu"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Nav lietotņu ar laika ierobežojumiem"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# minūte}zero{# minūšu}one{# minūte}other{# minūtes}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# stunda}zero{# stundu}one{# stunda}other{# stundas}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6702,28 +6698,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nesenie, Sākums, Atpakaļ."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automātiska atbloķēšana nav pieejama"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Lai izmantotu SIM aizsardzību ar automātisku atbloķēšanu, ir nepieciešama ekrāna bloķēšana. Joprojām varat izmantot manuālu atbloķēšanu savas SIM kartes aizsargāšanai."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Balss apraide"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Pievienot attēlu"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privāts kanāls"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Ieslēdzot šo opciju, lietotājiem būs jāievada parole."</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Apraides nosaukums"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Balss apraide"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Parole"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Ierīces mikrofons"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Vadu mikrofons"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Notiek apraidīšana"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Parolei ir jābūt 4–16 rakstzīmes garai, un tajā drīkst izmantot tikai burtus, ciparus un simbolus."</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Sākt"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Beigt"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Izslēgt skaņu"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Ieslēgt skaņu"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Rādīt paroli"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth izslēgts"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Neizdevās atlasīt attēlu"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Lietotnē <xliff:g id="APP_NAME">%1$s</xliff:g> vairs netiks pārvaldīta ierīce “<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”."</string>
     <string name="associated_device_title" msgid="705288637627531284">"Palīgierīces"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Pārvaldiet tādas funkcijas kā ekrāna automatizācija"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Vairāku ierīču ekrāna automatizācija"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Atļaut kontekstam atbilstošu MI automatizāciju"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktīva palīdzība"</string>
