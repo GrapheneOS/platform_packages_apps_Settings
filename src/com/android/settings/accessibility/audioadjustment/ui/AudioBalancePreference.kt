@@ -55,9 +55,6 @@ class AudioBalancePreference(context: Context) :
     override val key: String
         get() = KEY
 
-    override val storageKey: String
-        get() = STORAGE_KEY
-
     override fun getWritePermit(context: Context, callingPid: Int, callingUid: Int) =
         ReadWritePermit.ALLOW
 
@@ -159,8 +156,7 @@ class AudioBalancePreference(context: Context) :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_master_balance"
-        const val STORAGE_KEY = SETTING_KEY
+        const val KEY = SETTING_KEY
         // Percentage of max to be used as a snap to threshold
         internal const val SNAP_TO_PERCENTAGE: Float = 0.03f
     }
