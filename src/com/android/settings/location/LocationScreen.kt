@@ -119,7 +119,7 @@ private class LocationMainSwitch : BooleanValuePreference, MainSwitchPreferenceB
     override fun tags(context: Context) = arrayOf(HERO_SET)
 
     companion object {
-        const val KEY = "prf_location_enabled"
+        const val KEY = "location_main_switch"
     }
 }
 

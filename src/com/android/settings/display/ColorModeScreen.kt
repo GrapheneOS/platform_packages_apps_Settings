@@ -118,7 +118,7 @@ open class ColorModeScreen :
         private val screenMetadata : ColorModeScreen
     ) : PreferenceMetadata, PreferenceSummaryProvider, PreferenceAvailabilityProvider, PersistentPreference<String> {
         override val key : String
-            get() = "prf_selected_color_mode"
+            get() = "color_mode_preference"
 
         override val purpose : Int
             get() = screenMetadata.purpose

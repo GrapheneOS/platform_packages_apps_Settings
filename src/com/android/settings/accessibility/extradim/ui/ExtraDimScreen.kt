@@ -134,7 +134,7 @@ open class ExtraDimScreen(private val context: Context) :
                     +PersistentAfterRestartsPreference(context, extraDimStorage)
                     +AccessibilityShortcutPreference(
                         context = context,
-                        key = "prf_extra_dim_shortcut_enabled",
+                        key = "reduce_bright_colors_shortcut",
                         purpose = R.string.reduce_bright_colors_shortcut_purpose,
                         title = R.string.reduce_bright_colors_shortcut_title,
                         componentName = REDUCE_BRIGHT_COLORS_COMPONENT_NAME,

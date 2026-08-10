@@ -115,6 +115,6 @@ open class DataSaverScreen(context: Context) :
     }
 
     companion object {
-        const val KEY = "scr_data_saver"
+        const val KEY = "restrict_background_parent_entry"
     }
 }

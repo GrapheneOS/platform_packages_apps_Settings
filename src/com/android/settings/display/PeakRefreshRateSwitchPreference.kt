@@ -25,7 +25,6 @@ import com.android.internal.display.RefreshRateSettingsUtils.findHighestRefreshR
 import com.android.settings.R
 import com.android.settings.contract.KEY_SMOOTH_DISPLAY
 import com.android.settings.metrics.PreferenceActionMetricsProvider
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyValueStoreDelegate
@@ -59,15 +58,8 @@ class PeakRefreshRateSwitchPreference :
 
     override fun tags(context: Context) = arrayOf(KEY_SMOOTH_DISPLAY)
 
-    override val bindingKey: String
-        get() = BINDING_KEY
-
-    override val storageKey: String
-        get() = STORAGE_KEY
-
     override fun storage(context: Context): KeyValueStore =
         PeakRefreshRateStore(context, SettingsSystemStore.get(context))
-            .withKeyMapping(KEY, STORAGE_KEY)
 
     override fun getReadPermissions(context: Context) = SettingsSystemStore.getReadPermissions()
 
@@ -136,7 +128,7 @@ class PeakRefreshRateSwitchPreference :
             context.defaultPeakRefreshRate.refreshRateAsBoolean(context) as T
 
         override fun <T : Any> getValue(key: String, valueType: Class<T>): T? {
-            val refreshRate = settingsStore.getFloat(STORAGE_KEY) ?: context.defaultPeakRefreshRate
+            val refreshRate = settingsStore.getFloat(KEY) ?: context.defaultPeakRefreshRate
             return refreshRate.refreshRateAsBoolean(context) as T
         }
 
@@ -145,12 +137,12 @@ class PeakRefreshRateSwitchPreference :
 
         override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) =
             when {
-                key != STORAGE_KEY -> {}
-                value == null -> settingsStore.setFloat(STORAGE_KEY, null)
+                key != KEY -> {}
+                value == null -> settingsStore.setFloat(KEY, null)
                 else -> {
                     val peakRefreshRate =
                         if (value as Boolean) context.refreshRateIfON() else DEFAULT_REFRESH_RATE
-                    settingsStore.setFloat(STORAGE_KEY, peakRefreshRate)
+                    settingsStore.setFloat(KEY, peakRefreshRate)
                 }
             }
 
@@ -158,9 +150,7 @@ class PeakRefreshRateSwitchPreference :
     }
 
     companion object {
-        const val KEY = "prf_peak_refresh_rate_enabled"
-        const val BINDING_KEY = "peak_refresh_rate"
-        const val STORAGE_KEY = PEAK_REFRESH_RATE
+        const val KEY = PEAK_REFRESH_RATE
         private const val INVALIDATE_REFRESH_RATE: Float = -1f
 
         private val Context.peakRefreshRate: Float
