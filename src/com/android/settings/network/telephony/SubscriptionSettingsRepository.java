@@ -49,6 +49,11 @@ public class SubscriptionSettingsRepository {
         return SubscriptionManager.getDefaultDataSubscriptionId();
     }
 
+    /** Sets the default mobile data subscription id. */
+    public void setDefaultDataSubscriptionId(int subId) {
+        getSubscriptionManager().setDefaultDataSubId(subId);
+    }
+
     /** Gets the list of visible active subscriptions. */
     public List<SubscriptionInfo> getVisibleActiveSubscriptionInfoList() {
         return getSubscriptionManager().getActiveSubscriptionInfoList(true);
