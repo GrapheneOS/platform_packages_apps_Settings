@@ -1125,8 +1125,6 @@
     <!-- Whether to enable the device state app functions. -->
     <bool name="config_device_state_app_functions_enabled">false</bool>
 
-    <!-- Whether to show search in the primary pane of the two-pane layout. -->
-    <bool name="config_enable_search_in_primary_pane">false</bool>
 
     <!-- Whether to make the embedded page header fixed-size (non-collapsing) in two-pane split screen. -->
     <bool name="config_fixed_embedded_header_size">false</bool>
