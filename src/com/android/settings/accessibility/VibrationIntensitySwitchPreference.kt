@@ -43,7 +43,6 @@ import com.android.settingslib.preference.SwitchPreferenceBinding
 open class VibrationIntensitySwitchPreference(
     context: Context,
     key: String,
-    override val bindingKey: String,
     @StringRes purpose: Int,
     val settingsProviderKey: String,
     private val mainSwitchPreferenceKey: String,
@@ -59,7 +58,7 @@ open class VibrationIntensitySwitchPreference(
     private val storage by lazy {
         VibrationIntensitySettingsStore(
             context,
-            preferenceKey = bindingKey,
+            preferenceKey = key,
             settingsProviderKey = settingsProviderKey,
             vibrationUsage,
         )
@@ -84,8 +83,7 @@ open class VibrationIntensitySwitchPreference(
         if (isChecked) {
             preference.context.playVibrationSettingsPreview(vibrationUsage)
         }
-        storage(preference.context).setBoolean(bindingKey, isChecked)
-        return true
+        return false // value has been updated
     }
 
     override fun getEnabledDescription() = "The vibration setting (vibrate_on) must be enabled."

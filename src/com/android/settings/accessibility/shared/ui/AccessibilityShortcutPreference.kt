@@ -163,7 +163,7 @@ open class AccessibilityShortcutPreference(
 
     override fun onCreate(context: PreferenceLifecycleContext) {
         super.onCreate(context)
-        val shortcutPreference = context.requirePreference<ShortcutPreference>(bindingKey)
+        val shortcutPreference = context.requirePreference<ShortcutPreference>(key)
         shortcutPreference.setOnClickCallback(
             object : ShortcutPreference.OnClickCallback {
 

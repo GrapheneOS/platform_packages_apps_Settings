@@ -51,6 +51,6 @@ class AmbientDisplayMainSwitchPreference : BooleanValuePreference, MainSwitchPre
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        val KEY = "prf_always_on_display_enabled"
+        val KEY = "ambient_display_always_on_key"
     }
 }
