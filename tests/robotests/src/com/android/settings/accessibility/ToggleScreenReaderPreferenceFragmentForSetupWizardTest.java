@@ -41,33 +41,32 @@ import java.util.List;
 
 /** Tests for {@link ToggleScreenReaderPreferenceFragmentForSetupWizard}. */
 @RunWith(RobolectricTestRunner.class)
-public class ToggleScreenReaderPreferenceFragmentForSetupWizardTest
-        extends BaseShortcutInteractionsInSuwTestCases<
-                ToggleScreenReaderPreferenceFragmentForSetupWizard> {
+public class ToggleScreenReaderPreferenceFragmentForSetupWizardTest extends
+        BaseShortcutInteractionsInSuwTestCases<ToggleScreenReaderPreferenceFragmentForSetupWizard> {
 
     private static final String PLACEHOLDER_PACKAGE_NAME = "com.placeholder.example";
     private static final String A11Y_SERVICE_CLASS_NAME = "fakeA11yServiceClass";
 
     private static final String DEFAULT_INTRO = "default intro";
-    private static final String SHORTCUT_PREF_KEY = "prf_service_shortcut_enabled";
+    private static final String SHORTCUT_PREF_KEY = "service_shortcut";
     private static final ComponentName PLACEHOLDER_A11Y_SERVICE =
             new ComponentName(PLACEHOLDER_PACKAGE_NAME, A11Y_SERVICE_CLASS_NAME);
 
     @Test
     public void getMetricsCategory() {
-        assertThat(new ToggleScreenReaderPreferenceFragmentForSetupWizard().getMetricsCategory())
-                .isEqualTo(SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SCREEN_READER);
+        assertThat(
+                new ToggleScreenReaderPreferenceFragmentForSetupWizard().getMetricsCategory()
+        ).isEqualTo(SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SCREEN_READER);
     }
 
     @NonNull
     @Override
     public ToggleScreenReaderPreferenceFragmentForSetupWizard launchFragment() {
         AccessibilityServiceInfo a11yServiceInfo =
-                spy(
-                        AccessibilityTestUtils.createAccessibilityServiceInfo(
-                                getContext(),
-                                PLACEHOLDER_A11Y_SERVICE,
-                                /* isAlwaysOnService= */ false));
+                spy(AccessibilityTestUtils.createAccessibilityServiceInfo(
+                        getContext(),
+                        PLACEHOLDER_A11Y_SERVICE,
+                        /* isAlwaysOnService= */ false));
         when(a11yServiceInfo.loadIntro(any())).thenReturn(DEFAULT_INTRO);
         getA11yManager().setInstalledAccessibilityServiceList(List.of(a11yServiceInfo));
         getA11yManager().setAccessibilityServiceWarningExempted(a11yServiceInfo.getComponentName());
@@ -85,7 +84,8 @@ public class ToggleScreenReaderPreferenceFragmentForSetupWizardTest
     @Override
     public Bundle getFragmentArgs() {
         Bundle bundle = new Bundle();
-        bundle.putParcelable(AccessibilitySettings.EXTRA_COMPONENT_NAME, getFeatureComponent());
+        bundle.putParcelable(
+                AccessibilitySettings.EXTRA_COMPONENT_NAME, getFeatureComponent());
         return bundle;
     }
 

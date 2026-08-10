@@ -21,14 +21,13 @@ import android.content.Context
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.metrics.PreferenceActionMetricsProvider
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.BooleanValuePreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.MainSwitchPreferenceBinding
 
 // LINT.IfChange
@@ -39,9 +38,6 @@ class DoubleTapPowerMainSwitchPreference :
     PreferenceAvailabilityProvider {
     override val key: String
         get() = KEY
-
-    override val storageKey: String
-        get() = STORAGE_KEY
 
     override val purpose: Int
         get() = R.string.double_tap_power_button_gesture_enabled_purpose
@@ -55,8 +51,7 @@ class DoubleTapPowerMainSwitchPreference :
     override val preferenceActionMetrics: Int
         get() = SettingsEnums.ACTION_DOUBLE_TAP_POWER_ENABLED
 
-    override fun storage(context: Context): KeyValueStore =
-        createDataStore(context).withKeyMapping(KEY, STORAGE_KEY)
+    override fun storage(context: Context): KeyValueStore = createDataStore(context)
 
     override val availabilityDescription =
         "The device must support the double tap power button gesture."
@@ -81,12 +76,11 @@ class DoubleTapPowerMainSwitchPreference :
 
     override val supportsWrite = true
     companion object {
-        const val KEY = "prf_power_button_double_press_enabled"
-        const val STORAGE_KEY = Settings.Secure.DOUBLE_TAP_POWER_BUTTON_GESTURE_ENABLED
+        const val KEY = Settings.Secure.DOUBLE_TAP_POWER_BUTTON_GESTURE_ENABLED
 
         // The default value is true.
         fun createDataStore(context: Context) =
-            SettingsSecureStore.get(context).apply { setDefaultValue(STORAGE_KEY, true) }
+            SettingsSecureStore.get(context).apply { setDefaultValue(KEY, true) }
     }
 }
 // LINT.ThenChange(DoubleTapPowerMainSwitchPreferenceController.java)

@@ -44,7 +44,7 @@ class DoubleTapPowerMainSwitchPreferenceTest {
     private fun getSwitchPreference(): MainSwitchPreference =
         preference.createAndBindWidget(context)
 
-    private val key = DoubleTapPowerMainSwitchPreference.STORAGE_KEY
+    private val key = DoubleTapPowerMainSwitchPreference.KEY
 
     @Test
     @Config(shadows = [SettingsShadowResources::class])

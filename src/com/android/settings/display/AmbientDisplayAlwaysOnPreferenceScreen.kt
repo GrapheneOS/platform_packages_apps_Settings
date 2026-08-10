@@ -202,7 +202,7 @@ open class AmbientDisplayAlwaysOnPreferenceScreen(context: Context) :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "scr_always_on_display"
+        const val KEY = "ambient_display_always_on_screen"
         const val PROP_AWARE_AVAILABLE = "ro.vendor.aware_available"
 
         private val Context.isAmbientWallpaperOptionsAvailable: Boolean

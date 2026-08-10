@@ -172,7 +172,7 @@ class UseServicePreference(
         get() = SensitivityLevel.DEEP_LINK_ONLY
 
     companion object {
-        const val KEY = "prf_use_service_enabled"
+        const val KEY = "use_service"
         private const val SERVICE_WARNING_DIALOG_REQUEST_CODE =
             "serviceWarningRequestFromUseServiceToggle"
     }

@@ -190,15 +190,11 @@ open class DarkModeScreen(context: Context) : BaseDarkModeScreen(context, false)
     override val key
         get() = KEY
 
-    override val bindingKey: String
-        get() = BINDING_KEY
-
     override val purpose: Int
         get() = R.string.dark_ui_mode_purpose
 
     companion object {
-        const val KEY = "scr_dark_ui_mode"
-        const val BINDING_KEY = "dark_ui_mode"
+        const val KEY = "dark_ui_mode"
     }
 }
 
@@ -218,6 +214,6 @@ open class DarkModeScreenOnAccessibility(context: Context) : BaseDarkModeScreen(
     override fun isIndexable(context: Context) = false
 
     companion object {
-        const val KEY = "scr_dark_ui_mode_accessibility"
+        const val KEY = "dark_ui_mode_accessibility"
     }
 }
