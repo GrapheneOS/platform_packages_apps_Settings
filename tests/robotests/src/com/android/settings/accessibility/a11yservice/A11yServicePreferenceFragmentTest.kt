@@ -639,8 +639,8 @@ class A11yServicePreferenceFragmentTest :
     companion object {
         private const val TOP_INTRO_PREF_KEY = "top_intro"
         private const val ILLUSTRATION_PREF_KEY = "animated_image"
-        private const val USE_SERVICE_PREF_KEY = "prf_use_service_enabled"
-        private const val SHORTCUT_PREF_KEY = "prf_service_shortcut_enabled"
+        private const val USE_SERVICE_PREF_KEY = "use_service"
+        private const val SHORTCUT_PREF_KEY = "service_shortcut"
         private const val A11Y_SERVICE_SETTINGS_PREF_KEY = "accessibility_service_settings"
         private const val HTML_FOOTER_PERF_KEY = "html_footer_info"
         private const val PLAIN_TEXT_FOOTER_PREF_KEY = "footer_info"

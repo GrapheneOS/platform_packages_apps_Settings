@@ -93,7 +93,7 @@ class DataSaverMainSwitchPreference :
     }
 
     companion object {
-        const val KEY = "prf_use_data_saver_enabled"
+        const val KEY = "use_data_saver"
 
         /** Creates [KeyValueStore] for data saver preference. */
         fun createDataStore(context: Context): KeyValueStore =

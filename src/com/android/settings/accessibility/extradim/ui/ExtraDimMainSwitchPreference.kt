@@ -58,6 +58,6 @@ class ExtraDimMainSwitchPreference(
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_extra_dim_enabled"
+        const val KEY = "reduce_bright_colors_switch"
     }
 }
