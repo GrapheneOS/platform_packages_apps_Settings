@@ -136,6 +136,8 @@
     <string name="set_primary_sim_calls_precondition" translatable="false">The device must have multiple active SIMs to select a primary calls preference.</string>
     <string name="get_primary_sim_texts_precondition" translatable="false">The device must have one active SIM to get a primary SIM texts information.</string>
     <string name="set_primary_sim_texts_precondition" translatable="false">The device must have multiple active SIMs to select a primary texts preference.</string>
+    <string name="get_primary_sim_mobile_data_precondition" translatable="false">The device must have one active SIM to get a primary mobile data information.</string>
+    <string name="set_primary_sim_mobile_data_precondition" translatable="false">The device must have multiple active SIMs to select a primary mobile data preference.</string>
     <string name="sensor_toggle_unsupported" translatable="false">This device does not support hardware toggles for this sensor.</string>
     <string name="safety_source_unavailable" translatable="false">These settings are not supported.</string>
     <string name="content_capture_unavailable" translatable="false">This feature is not available on your device or has been disabled by your administrator.</string>

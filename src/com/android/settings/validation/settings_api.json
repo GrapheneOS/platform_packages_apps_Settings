@@ -2932,7 +2932,7 @@
     {
       "screenKey": "api_mobile_network_list",
       "prefKey": "prf_key_primary_sim_calls",
-      "type": "GeneratedType:mobile_network_active_subscription_ids_description",
+      "type": "GeneratedType:active_subscription_ids_description_for_primary_sim_calls",
       "purpose": "The preferred SIM card used for making phone calls",
       "parameters": [],
       "sensitivity": "NoSensitivity",
@@ -2955,8 +2955,32 @@
     },
     {
       "screenKey": "api_mobile_network_list",
+      "prefKey": "prf_key_primary_sim_mobile_data",
+      "type": "GeneratedType:active_subscription_ids_description_for_primary_sim_mobile_data",
+      "purpose": "The preferred SIM card used for mobile data access",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device must have one active SIM to get a primary mobile data information."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device must have multiple active SIMs to select a primary mobile data preference."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_mobile_network_list",
       "prefKey": "prf_key_primary_sim_texts",
-      "type": "GeneratedType:mobile_network_active_subscription_ids_description",
+      "type": "GeneratedType:active_subscription_ids_description_for_primary_sim_texts",
       "purpose": "The preferred SIM card used for sending text messages",
       "parameters": [],
       "sensitivity": "NoSensitivity",
