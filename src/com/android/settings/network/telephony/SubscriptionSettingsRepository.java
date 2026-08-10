@@ -73,4 +73,14 @@ public class SubscriptionSettingsRepository {
     public int[] getActiveSubscriptionIdList() {
         return getSubscriptionManager().getActiveSubscriptionIdList();
     }
+
+    /** Gets the default SMS subscription id. */
+    public int getDefaultSmsSubscriptionId() {
+        return SubscriptionManager.getDefaultSmsSubscriptionId();
+    }
+
+    /** Sets the default SMS subscription id. */
+    public void setDefaultSmsSubscriptionId(int subId) {
+        getSubscriptionManager().setDefaultSmsSubId(subId);
+    }
 }

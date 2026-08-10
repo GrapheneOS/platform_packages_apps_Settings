@@ -87,7 +87,7 @@ class MobileNetworkListScreenApiTest {
             .thenReturn(listOf(subInfo1, subInfo2))
         whenever(subRepository.defaultVoiceSubscriptionId).thenReturn(subId1)
 
-        assertThat(tester.get<Int>(MobileNetworkListScreenApi.PRI_KEY_PRIMARY_SIM_CALLS))
+        assertThat(tester.get<Int>(MobileNetworkListScreenApi.PRF_KEY_PRIMARY_SIM_CALLS))
             .isEqualTo(1)
     }
 
@@ -108,7 +108,7 @@ class MobileNetworkListScreenApiTest {
             .thenReturn(listOf(subInfo1, subInfo2))
         whenever(subRepository.defaultVoiceSubscriptionId).thenReturn(subId1)
 
-        tester.set(MobileNetworkListScreenApi.PRI_KEY_PRIMARY_SIM_CALLS, subId1)
+        tester.set(MobileNetworkListScreenApi.PRF_KEY_PRIMARY_SIM_CALLS, subId1)
 
         verify(subRepository).setDefaultVoiceSubscriptionId(subId1)
     }
@@ -131,7 +131,7 @@ class MobileNetworkListScreenApiTest {
             .thenReturn(listOf(subInfo1, subInfo2))
         whenever(subRepository.defaultVoiceSubscriptionId).thenReturn(subId1)
 
-        tester.set(MobileNetworkListScreenApi.PRI_KEY_PRIMARY_SIM_CALLS, inputSubId)
+        tester.set(MobileNetworkListScreenApi.PRF_KEY_PRIMARY_SIM_CALLS, inputSubId)
 
         verify(subRepository).setDefaultVoiceSubscriptionId(inputSubId)
     }
@@ -139,7 +139,6 @@ class MobileNetworkListScreenApiTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun primarySimCalls_setButPreconditionFails_throwsException() = runTest {
-        val subId = 123
         val subId1 = 1
         val subInfo1 = mock(SubscriptionInfo::class.java)
 
@@ -150,7 +149,67 @@ class MobileNetworkListScreenApiTest {
         whenever(subRepository.defaultVoiceSubscriptionId).thenReturn(subId1)
 
         assertThrows(FailedPreconditionException::class.java) {
-            tester.set(MobileNetworkListScreenApi.PRI_KEY_PRIMARY_SIM_CALLS, subId)
+            tester.set(MobileNetworkListScreenApi.PRF_KEY_PRIMARY_SIM_CALLS, subId1)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun primarySimTexts_get_returnsSubId() = runTest {
+        val subId1 = 1
+        val subId2 = 2
+        val subInfo1 = mock(SubscriptionInfo::class.java)
+        val subInfo2 = mock(SubscriptionInfo::class.java)
+
+        whenever(subInfo1.subscriptionId).thenReturn(subId1)
+        whenever(subInfo1.displayName).thenReturn("test1")
+        whenever(subInfo2.subscriptionId).thenReturn(subId2)
+        whenever(subInfo2.displayName).thenReturn("test2")
+        whenever(subRepository.activeSubscriptionIdList).thenReturn(intArrayOf(subId1, subId2))
+        whenever(subRepository.visibleActiveSubscriptionInfoList)
+            .thenReturn(listOf(subInfo1, subInfo2))
+        whenever(subRepository.defaultSmsSubscriptionId).thenReturn(subId1)
+
+        assertThat(tester.get<Int>(MobileNetworkListScreenApi.PRF_KEY_PRIMARY_SIM_TEXTS))
+            .isEqualTo(1)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun primarySimTexts_setValidSubId_setsDefaultSmsSubscriptionId() = runTest {
+        val subId1 = 1
+        val subId2 = 2
+        val subInfo1 = mock(SubscriptionInfo::class.java)
+        val subInfo2 = mock(SubscriptionInfo::class.java)
+
+        whenever(subInfo1.subscriptionId).thenReturn(subId1)
+        whenever(subInfo1.displayName).thenReturn("test1")
+        whenever(subInfo2.subscriptionId).thenReturn(subId2)
+        whenever(subInfo2.displayName).thenReturn("test2")
+        whenever(subRepository.activeSubscriptionIdList).thenReturn(intArrayOf(subId1, subId2))
+        whenever(subRepository.visibleActiveSubscriptionInfoList)
+            .thenReturn(listOf(subInfo1, subInfo2))
+
+        tester.set(MobileNetworkListScreenApi.PRF_KEY_PRIMARY_SIM_TEXTS, subId1)
+
+        verify(subRepository).setDefaultSmsSubscriptionId(subId1)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun primarySimTexts_setButPreconditionFails_throwsException() = runTest {
+        // Change this to match the ID of the SIM you mocked
+        val subId1 = 1
+        val subInfo1 = mock(SubscriptionInfo::class.java)
+
+        whenever(subInfo1.subscriptionId).thenReturn(subId1)
+        whenever(subInfo1.displayName).thenReturn("test1")
+        // Precondition will fail because size is 1 (not > 1)
+        whenever(subRepository.activeSubscriptionIdList).thenReturn(intArrayOf(subId1))
+        whenever(subRepository.visibleActiveSubscriptionInfoList).thenReturn(listOf(subInfo1))
+
+        assertThrows(FailedPreconditionException::class.java) {
+            tester.set(MobileNetworkListScreenApi.PRF_KEY_PRIMARY_SIM_TEXTS, subId1)
         }
     }
 }
