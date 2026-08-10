@@ -49,6 +49,11 @@ public class SubscriptionSettingsRepository {
         return SubscriptionManager.getDefaultDataSubscriptionId();
     }
 
+    /** Sets the default mobile data subscription id. */
+    public void setDefaultDataSubscriptionId(int subId) {
+        getSubscriptionManager().setDefaultDataSubId(subId);
+    }
+
     /** Gets the list of visible active subscriptions. */
     public List<SubscriptionInfo> getVisibleActiveSubscriptionInfoList() {
         return getSubscriptionManager().getActiveSubscriptionInfoList(true);
@@ -72,5 +77,15 @@ public class SubscriptionSettingsRepository {
     /** Gets the list of active subscription ids. */
     public int[] getActiveSubscriptionIdList() {
         return getSubscriptionManager().getActiveSubscriptionIdList();
+    }
+
+    /** Gets the default SMS subscription id. */
+    public int getDefaultSmsSubscriptionId() {
+        return SubscriptionManager.getDefaultSmsSubscriptionId();
+    }
+
+    /** Sets the default SMS subscription id. */
+    public void setDefaultSmsSubscriptionId(int subId) {
+        getSubscriptionManager().setDefaultSmsSubId(subId);
     }
 }

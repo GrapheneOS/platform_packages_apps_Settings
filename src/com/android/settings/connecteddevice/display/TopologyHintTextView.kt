@@ -206,6 +206,6 @@ constructor(context: Context, attrs: AttributeSet? = null, defStyleAttr: Int = 0
 
     private companion object {
         val HINT_CYCLE_DELAY_MS = 5.seconds
-        val HINT_ANIMATION_DURATION_MS = 250.milliseconds
+        val HINT_ANIMATION_DURATION_MS = 200.milliseconds
     }
 }

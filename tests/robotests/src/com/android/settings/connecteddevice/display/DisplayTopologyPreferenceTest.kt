@@ -581,6 +581,50 @@ class DisplayTopologyPreferenceTest {
     }
 
     @Test
+    fun initialTopology_blocksHaveFullAlphaWithoutHiding() {
+        setupPaneWithTwoDisplays()
+        val blocks = getPaneChildren()
+        assertThat(blocks).isNotEmpty()
+        blocks.forEach { block -> assertThat(block.alpha).isEqualTo(1.0f) }
+    }
+
+    @Test
+    fun changeToMirroringMode_setsBlocksAlphaToZeroBeforeRender() {
+        setupPaneWithTwoDisplays()
+        setMirroringMode(true)
+        preference.controller.refreshPane()
+        shadowOf(Looper.getMainLooper()).idle()
+
+        val blocks = getPaneChildren()
+        assertThat(blocks).isNotEmpty()
+        blocks.forEach { block -> assertThat(block.alpha).isEqualTo(0.0f) }
+        assertThat(preference.controller.topologyHint.visibility).isEqualTo(View.GONE)
+    }
+
+    @Test
+    fun stopMirroringMode_triggersAnimationAndUpdatesTopologyHint() {
+        setupPaneWithTwoDisplays()
+        setMirroringMode(true)
+        preference.controller.refreshPane()
+        shadowOf(Looper.getMainLooper()).idle()
+
+        setMirroringMode(false)
+        preference.controller.refreshPane()
+        shadowOf(Looper.getMainLooper()).idle()
+
+        val blocks = getPaneChildren()
+        assertThat(blocks).isNotEmpty()
+        blocks.forEach { block -> assertThat(block.alpha).isEqualTo(0.0f) }
+
+        // Simulate wallpaper surface rendering completion
+        blocks.forEach { block -> block.onSurfaceRendered?.invoke() }
+        shadowOf(Looper.getMainLooper()).idle()
+
+        blocks.forEach { block -> assertThat(block.alpha).isEqualTo(1.0f) }
+        assertThat(preference.controller.topologyHint.visibility).isEqualTo(View.VISIBLE)
+    }
+
+    @Test
     fun applyNewTopologyViaListenerUpdate() {
         setupPaneWithTwoDisplays()
 

@@ -556,7 +556,9 @@ class DisplayBlockTest {
         val lp = block.wallpaperView().layoutParams as FrameLayout.LayoutParams
         val margin1 = lp.leftMargin // H + A
 
-        val backgroundLp = block.findViewById<View>(R.id.display_block_background).layoutParams as FrameLayout.LayoutParams
+        val backgroundLp =
+            block.findViewById<View>(R.id.display_block_background).layoutParams
+                as FrameLayout.LayoutParams
         val a = backgroundLp.leftMargin // horizontalArrowMargin (A)
         val h = margin1 - a // highlightPx (H)
 
@@ -588,6 +590,81 @@ class DisplayBlockTest {
         val newWpLp = block.wallpaperView().layoutParams as FrameLayout.LayoutParams
         assertThat(newWpLp.width).isEqualTo(w2)
         assertThat(newWpLp.leftMargin).isEqualTo(h) // New margin should be just H
+    }
+
+    @Test
+    fun reset_withHideBlockTrue_setsAlphaToZero() {
+        block.alpha = 1.0f
+        block.reset(
+            DISPLAY_ID,
+            DISPLAY_ID,
+            PointF(0f, 0f),
+            PointF(BLOCK_WIDTH, BLOCK_HEIGHT),
+            0.5f,
+            DISPLAY_SIZE,
+            ArrowMovement.immovable(),
+            hideBlock = true,
+        )
+        assertThat(block.alpha).isEqualTo(0.0f)
+    }
+
+    @Test
+    fun reset_withHideBlockFalse_setsAlphaToOne() {
+        block.alpha = 0.0f
+        block.reset(
+            DISPLAY_ID,
+            DISPLAY_ID,
+            PointF(0f, 0f),
+            PointF(BLOCK_WIDTH, BLOCK_HEIGHT),
+            0.5f,
+            DISPLAY_SIZE,
+            ArrowMovement.immovable(),
+            hideBlock = false,
+        )
+        assertThat(block.alpha).isEqualTo(1.0f)
+    }
+
+    @Test
+    fun onSurfaceRendered_invokedImmediately_whenSurfaceAlreadyRendered() {
+        var callbackInvoked = false
+        block.reset(
+            DISPLAY_ID,
+            DISPLAY_ID,
+            PointF(0f, 0f),
+            PointF(BLOCK_WIDTH, BLOCK_HEIGHT),
+            0.5f,
+            DISPLAY_SIZE,
+            ArrowMovement.immovable(),
+        )
+        block.surfaceRenderer.handleFetchedWallpaperSurface(
+            DISPLAY_ID,
+            mock(SurfaceControl::class.java),
+        )
+
+        block.onSurfaceRendered = { callbackInvoked = true }
+
+        assertThat(callbackInvoked).isTrue()
+    }
+
+    @Test
+    fun updateSurfaceView_whenWallpaperFetchFails_invokesOnSurfaceRenderedAndSchedulesRetry() {
+        var callbackInvoked = false
+        injector.wallpapers.remove(DISPLAY_ID)
+        block.reset(
+            DISPLAY_ID,
+            DISPLAY_ID,
+            PointF(0f, 0f),
+            PointF(BLOCK_WIDTH, BLOCK_HEIGHT),
+            0.5f,
+            DISPLAY_SIZE,
+            ArrowMovement.immovable(),
+        )
+        block.onSurfaceRendered = { callbackInvoked = true }
+
+        block.surfaceRenderer.updateSurfaceView()
+        injector.testHandler.flush()
+
+        assertThat(callbackInvoked).isTrue()
     }
 
     private fun applyRequestedSize() {

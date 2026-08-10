@@ -665,7 +665,10 @@
     <string name="mobile_network_pref_screen_purpose_api" translatable="false">Allows users to configure specific SIM card preferences connectivity, including data usage tracking, roaming toggles, network type selection, calling preferences like Wi-Fi Calling, hardware identification like IMEI, and cellular security features like 2G protection. This screen is identical on device with: mobile_network_pref_screen</string>
     <string name="mobile_network_pref_screen_parameter_sub_id_purpose" translatable="false">The subscription ID</string>
     <string name="mobile_network_pref_screen_parameter_sub_id_description" translatable="false">The active subscription ID and display name of the current SIM.</string>
-    <string name="mobile_network_active_subscription_ids_description" translatable="false">A list representing the active subscription IDs and display names of available SIMs.</string>    <string name="mobile_network_auto_data_switching_purpose" translatable="false">If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.</string>
+    <string name="active_subscription_ids_description_for_primary_sim_calls" translatable="false">A list representing the active subscription IDs and display names of available SIMs for primary SIM calls.</string>
+    <string name="active_subscription_ids_description_for_primary_sim_texts" translatable="false">A list representing the active subscription IDs and display names of available SIMs for primary SIM texts.</string>
+    <string name="active_subscription_ids_description_for_primary_sim_mobile_data" translatable="false">A list representing the active subscription IDs and display names of available SIMs for primary SIM mobile data.</string>
+    <string name="mobile_network_auto_data_switching_purpose" translatable="false">If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.</string>
     <string name="mobile_network_data_roaming_switching_purpose" translatable="false">If enabled, allows the device to connect to data services when roaming outside your primary network area.</string>
     <string name="device_state_bedtime_mode_screen_purpose" translatable="false">device_state_bedtime_mode_screen</string>
     <string name="device_state_dnd_mode_display_settings_purpose" translatable="false">device_state_dnd_mode_display_settings</string>
@@ -735,8 +738,9 @@
     <string name="one_handed_pref_screen_main_switch_purpose" translatable="false">Toggles the one-handed system gesture which pulls down the top half of the screen</string>
     <string name="one_handed_pref_screen_shortcut_purpose" translatable="false">Toggles the one-handed shortcut to allow quick access to enable/disable the one-handed gesture</string>
     <string name="one_handed_pref_screen_swipe_down_purpose" translatable="false">Sets the behavior for swiping down, whether to move the screen down or to show notifications</string>
-    <string name="manage_accounts_purpose" translatable="false">manage_accounts_pref</string>
+    <string name="manage_accounts_purpose" translatable="false">Allows users to manage the accounts added to the device.</string>
     <string name="accounts_category_purpose" translatable="false">accounts_category</string>
+    <string name="auto_sync_account_purpose" translatable="false">Lets apps automatically refresh data in the background to keep accounts up to date.</string>
     <string name="backup_category_purpose" translatable="false">backup_category</string>
     <!-- Long press power button screen start -->
     <string name="long_press_power_assistant_sensitivity_purpose" translatable="false">Sets the duration the power button must be held to trigger the assigned long-press action.</string>

@@ -16,6 +16,7 @@
 
 package com.android.settings.notification
 
+import android.app.Flags.nmOldNasMigrationCleanup
 import android.os.UserManager
 import android.provider.Settings.Secure
 import com.android.settings.R
@@ -157,16 +158,21 @@ class ConfigureNotificationSettingsApiScreen :
                 execute { value ->
                     val defaultNAS = notificationBackend.defaultNotificationAssistant
                     val cn = if (value) defaultNAS else null
-                    val userId = context.userId
-                    if (
-                        Secure.getIntForUser(
-                            context.contentResolver,
-                            Secure.NAS_SETTINGS_UPDATED,
-                            0,
-                            userId,
-                        ) == 0
-                    ) {
-                        notificationBackend.setNASMigrationDoneAndResetDefault(userId, cn != null)
+                    if (!nmOldNasMigrationCleanup()) {
+                        val userId = context.userId
+                        if (
+                            Secure.getIntForUser(
+                                context.contentResolver,
+                                Secure.NAS_SETTINGS_UPDATED,
+                                0,
+                                userId,
+                            ) == 0
+                        ) {
+                            notificationBackend.setNASMigrationDoneAndResetDefault(
+                                userId,
+                                cn != null,
+                            )
+                        }
                     }
                     notificationBackend.setNotificationAssistantGranted(cn)
                 }

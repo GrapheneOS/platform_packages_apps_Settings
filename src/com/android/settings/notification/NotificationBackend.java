@@ -15,6 +15,7 @@
  */
 package com.android.settings.notification;
 
+import static android.app.Flags.nmOldNasMigrationCleanup;
 import static android.app.NotificationManager.IMPORTANCE_NONE;
 import static android.app.NotificationManager.IMPORTANCE_UNSPECIFIED;
 import static android.content.pm.LauncherApps.ShortcutQuery.FLAG_MATCH_CACHED;
@@ -572,6 +573,10 @@ public class NotificationBackend {
     }
 
     public void setNASMigrationDoneAndResetDefault(int userId, boolean loadFromConfig) {
+        if (nmOldNasMigrationCleanup()) {
+            throw new IllegalStateException(
+                    "Can't be used when nm_old_nas_migration_cleanup is enabled");
+        }
         try {
             sINM.setNASMigrationDoneAndResetDefault(userId, loadFromConfig);
         } catch (Exception e) {

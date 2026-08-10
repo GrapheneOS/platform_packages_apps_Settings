@@ -51,9 +51,6 @@ class WifiWakeupSwitchPreference :
     PreferenceSummaryProvider,
     PreferenceLifecycleProvider {
 
-    override val bindingKey
-        get() = BINDING_KEY
-
     override val icon: Int
         get() = R.drawable.ic_auto_wifi
 
@@ -64,14 +61,14 @@ class WifiWakeupSwitchPreference :
         }
 
     override fun onCreate(context: PreferenceLifecycleContext) {
-        context.requirePreference<SwitchPreferenceCompat>(BINDING_KEY).onPreferenceChangeListener =
+        context.requirePreference<SwitchPreferenceCompat>(KEY).onPreferenceChangeListener =
             Preference.OnPreferenceChangeListener { _, _ ->
                 !(shouldShowLocationSettings(context) || shouldShowWifiScanSettings(context))
             }
     }
 
     override fun onResume(context: PreferenceLifecycleContext) {
-        context.notifyPreferenceChange(BINDING_KEY)
+        context.notifyPreferenceChange(KEY)
     }
 
     override fun onActivityResult(
@@ -84,7 +81,7 @@ class WifiWakeupSwitchPreference :
             return false
         }
         context.getKeyValueStore(KEY)?.setBoolean(KEY, true)
-        context.notifyPreferenceChange(BINDING_KEY)
+        context.notifyPreferenceChange(KEY)
         return true
     }
 
@@ -150,7 +147,7 @@ class WifiWakeupSwitchPreference :
             broadcastReceiver =
                 object : BroadcastReceiver() {
                     override fun onReceive(context: Context, intent: Intent) {
-                        notifyChange(BINDING_KEY, PreferenceChangeReason.VALUE)
+                        notifyChange(KEY, PreferenceChangeReason.VALUE)
                     }
                 }
             val intentFilter = IntentFilter(LocationManager.MODE_CHANGED_ACTION)
@@ -196,8 +193,7 @@ class WifiWakeupSwitchPreference :
 
     companion object {
         const val TAG = "WifiWakeupSwitchPreference"
-        const val KEY = "enable_wifi_wakeup"
-        const val BINDING_KEY = "enable_wifi_wakeup"
+        const val KEY = "prf_wifi_wakeup_enabled"
         private const val REQUEST_CODE = 600
     }
 }

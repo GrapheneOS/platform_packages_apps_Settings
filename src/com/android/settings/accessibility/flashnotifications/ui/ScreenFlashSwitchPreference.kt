@@ -25,6 +25,7 @@ import androidx.preference.Preference.OnPreferenceClickListener
 import com.android.settings.R
 import com.android.settings.accessibility.FlashNotificationsUtil
 import com.android.settings.accessibility.ScreenFlashNotificationColorDialogFragment
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.PrimarySwitchPreferenceBinding
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
@@ -44,8 +45,11 @@ class ScreenFlashSwitchPreference :
         R.string.screen_flash_notification_purpose,
         R.string.screen_flash_notification_title,
     ),
-    PreferenceSummaryProvider, PrimarySwitchPreferenceBinding, PreferenceLifecycleProvider,
-    OnPreferenceClickListener, KeyedObserver<String?> {
+    PreferenceSummaryProvider,
+    PrimarySwitchPreferenceBinding,
+    PreferenceLifecycleProvider,
+    OnPreferenceClickListener,
+    KeyedObserver<String?> {
 
     private lateinit var lifecycleContext: PreferenceLifecycleContext
     private lateinit var fragmentManager: FragmentManager
@@ -66,8 +70,13 @@ class ScreenFlashSwitchPreference :
         storage(context).removeObserver(this)
     }
 
+    override val storageKey: String
+        get() = STORAGE_KEY
+
     override fun storage(context: Context): KeyValueStore =
-        SettingsSystemStore.get(context).apply { setDefaultValue(KEY, false) }
+        SettingsSystemStore.get(context)
+            .apply { setDefaultValue(STORAGE_KEY, false) }
+            .withKeyMapping(KEY, STORAGE_KEY)
 
     override fun getReadPermissions(context: Context) = SettingsSystemStore.getReadPermissions()
 
@@ -83,7 +92,7 @@ class ScreenFlashSwitchPreference :
         context: Context,
         value: Boolean?,
         callingPid: Int,
-        callingUid: Int
+        callingUid: Int,
     ) = ReadWritePermit.ALLOW
 
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
@@ -95,7 +104,7 @@ class ScreenFlashSwitchPreference :
         return FlashNotificationsUtil.getColorDescriptionText(
             context,
             storage(context).getInt(SCREEN_FLASH_NOTIFICATION_COLOR)
-                ?: FlashNotificationsUtil.DEFAULT_SCREEN_FLASH_COLOR
+                ?: FlashNotificationsUtil.DEFAULT_SCREEN_FLASH_COLOR,
         )
     }
 
@@ -104,10 +113,11 @@ class ScreenFlashSwitchPreference :
             storage(preference.context).getInt(SCREEN_FLASH_NOTIFICATION_COLOR)
                 ?: FlashNotificationsUtil.DEFAULT_SCREEN_FLASH_COLOR
 
-        ScreenFlashNotificationColorDialogFragment.getInstance(initialColor).show(
-            fragmentManager,
-            ScreenFlashNotificationColorDialogFragment::class.java.getSimpleName()
-        )
+        ScreenFlashNotificationColorDialogFragment.getInstance(initialColor)
+            .show(
+                fragmentManager,
+                ScreenFlashNotificationColorDialogFragment::class.java.getSimpleName(),
+            )
         return true
     }
 
@@ -116,6 +126,7 @@ class ScreenFlashSwitchPreference :
     }
 
     companion object {
-        const val KEY = Settings.System.SCREEN_FLASH_NOTIFICATION
+        const val KEY = "prf_screen_flash_notification_enabled"
+        const val STORAGE_KEY = Settings.System.SCREEN_FLASH_NOTIFICATION
     }
 }
