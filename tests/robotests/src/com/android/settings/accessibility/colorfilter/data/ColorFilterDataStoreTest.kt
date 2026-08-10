@@ -249,7 +249,7 @@ class ColorFilterDataStoreTest {
     }
 
     @Test
-    fun setValue_intensityWhenFilterUnset_preservesBaseColorZero() {
+    fun setValue_intensityWhenFilterUnset_setsBaseColorToDefault() {
         dataStore.setValue(
             ColorFilterDataStore.PREF_KEY_INTENSITY,
             Int::class.javaObjectType,
@@ -262,9 +262,29 @@ class ColorFilterDataStoreTest {
                 ColorFilterDataStore.KEY_COLOR_FILTER,
                 -1,
             )
-        assertThat(storedValue and ColorFilterDataStore.MASK_RGB_COLOR).isEqualTo(0)
+        assertThat(storedValue and ColorFilterDataStore.MASK_RGB_COLOR).isEqualTo(0x0000ff)
         val hue = dataStore.getValue(ColorFilterDataStore.PREF_KEY_HUE, Int::class.javaObjectType)
         assertThat(hue).isEqualTo(240)
+    }
+
+    @Test
+    fun setValue_intensityWhenBaseColorZero_updatesToDefaultColor() {
+        setSecureColorFilter(buildColorFilterValue(0, TEST_INTENSITY_LOW))
+
+        dataStore.setValue(
+            ColorFilterDataStore.PREF_KEY_INTENSITY,
+            Int::class.javaObjectType,
+            TEST_INTENSITY_MID,
+        )
+
+        val storedValue =
+            Settings.Secure.getInt(
+                appContext.contentResolver,
+                ColorFilterDataStore.KEY_COLOR_FILTER,
+                -1,
+            )
+        assertThat(storedValue and ColorFilterDataStore.MASK_RGB_COLOR).isEqualTo(0x0000ff)
+        assertThat(getStoredIntensity(storedValue)).isEqualTo(TEST_INTENSITY_MID)
     }
 
     @Test
@@ -437,6 +457,14 @@ class ColorFilterDataStoreTest {
         val enabled =
             Settings.Secure.getInt(appContext.contentResolver, ColorFilterDataStore.KEY_ENABLED, -1)
         assertThat(enabled).isEqualTo(1)
+
+        val storedValue =
+            Settings.Secure.getInt(
+                appContext.contentResolver,
+                ColorFilterDataStore.KEY_COLOR_FILTER,
+                -1,
+            )
+        assertThat(storedValue and ColorFilterDataStore.MASK_RGB_COLOR).isEqualTo(0x0000ff)
     }
 
     @Test
