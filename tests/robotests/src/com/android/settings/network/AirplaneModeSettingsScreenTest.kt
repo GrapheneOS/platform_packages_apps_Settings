@@ -199,7 +199,7 @@ class AirplaneModeSettingsScreenTest {
 
         screen.onCreate(lifecycleContext)
         shadowOf(context.contentResolver).getContentObservers(Global.getUriFor("")).forEach {
-            it.onChange(true, Global.getUriFor(AirplaneModePreference.STORAGE_KEY))
+            it.onChange(true, Global.getUriFor(AirplaneModePreference.KEY))
         }
 
         verify(lifecycleContext).notifyPreferenceChange(AirplaneModeSettingsScreen.KEY)
@@ -223,7 +223,7 @@ class AirplaneModeSettingsScreenTest {
 
         screen.onCreate(lifecycleContext)
         shadowOf(context.contentResolver).getContentObservers(Global.getUriFor("")).forEach {
-            it.onChange(true, Global.getUriFor(AirplaneModePreference.STORAGE_KEY))
+            it.onChange(true, Global.getUriFor(AirplaneModePreference.KEY))
         }
 
         verify(lifecycleContext, never()).notifyPreferenceChange(AirplaneModeSettingsScreen.KEY)
@@ -237,7 +237,7 @@ class AirplaneModeSettingsScreenTest {
 
         screen.onDestroy(lifecycleContext)
         shadowOf(context.contentResolver).getContentObservers(Global.getUriFor("")).forEach {
-            it.onChange(true, Global.getUriFor(AirplaneModePreference.STORAGE_KEY))
+            it.onChange(true, Global.getUriFor(AirplaneModePreference.KEY))
         }
 
         verify(lifecycleContext, never()).notifyPreferenceChange(AirplaneModeSettingsScreen.KEY)

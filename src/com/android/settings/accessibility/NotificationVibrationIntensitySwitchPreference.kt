@@ -33,7 +33,6 @@ class NotificationVibrationIntensitySwitchPreference(
     VibrationIntensitySwitchPreference(
         context = context,
         key = key,
-        bindingKey = "toggle_notification_vibration_intensity",
         purpose = purpose,
         settingsProviderKey = NOTIFICATION_VIBRATION_INTENSITY,
         mainSwitchPreferenceKey = mainSwitchPreferenceKey,

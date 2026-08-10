@@ -21,6 +21,7 @@ import androidx.preference.Preference
 import androidx.preference.TwoStatePreference
 import com.android.settings.accessibility.hearingdevices.data.HearingDeviceAudioRoutingDataStore
 import com.android.settingslib.datastore.KeyValueStore
+import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ReadWritePermit
@@ -31,7 +32,6 @@ import com.android.settingslib.preference.SwitchPreferenceBinding
 class HearingDeviceAudioRoutingSwitchPreference(
     private val context: Context,
     override val key: String,
-    override val bindingKey: String,
     private val settingsProviderKey: String,
     titleRes: Int,
     private val summaryOnRes: Int,

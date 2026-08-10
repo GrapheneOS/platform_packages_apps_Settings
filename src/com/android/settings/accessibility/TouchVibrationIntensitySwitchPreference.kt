@@ -33,7 +33,6 @@ class TouchVibrationIntensitySwitchPreference(
     VibrationIntensitySwitchPreference(
         context = context,
         key = key,
-        bindingKey = "toggle_haptic_feedback_intensity",
         purpose = purpose,
         settingsProviderKey = HAPTIC_FEEDBACK_INTENSITY,
         mainSwitchPreferenceKey = mainSwitchPreferenceKey,
