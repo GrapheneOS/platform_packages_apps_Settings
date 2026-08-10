@@ -17,6 +17,7 @@
 package com.android.settings.notification;
 
 import static android.app.Flags.nmContextualDisplayLaunch;
+import static android.app.Flags.nmOldNasMigrationCleanup;
 
 import android.content.ComponentName;
 import android.content.Context;
@@ -84,9 +85,11 @@ public class NotificationAssistantPreferenceController extends TogglePreferenceC
     }
 
     public void setNotificationAssistantGranted(ComponentName cn) {
-        if (Settings.Secure.getIntForUser(mContext.getContentResolver(),
-                Settings.Secure.NAS_SETTINGS_UPDATED, 0, mUserId) == 0) {
-            mNotificationBackend.setNASMigrationDoneAndResetDefault(mUserId, cn != null);
+        if (!nmOldNasMigrationCleanup()) {
+            if (Settings.Secure.getIntForUser(mContext.getContentResolver(),
+                    Settings.Secure.NAS_SETTINGS_UPDATED, 0, mUserId) == 0) {
+                mNotificationBackend.setNASMigrationDoneAndResetDefault(mUserId, cn != null);
+            }
         }
         mNotificationBackend.setNotificationAssistantGranted(cn);
         if (mPreference != null) {
