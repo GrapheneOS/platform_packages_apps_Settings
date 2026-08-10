@@ -5539,8 +5539,8 @@
     <string name="action_corner_action_notifications">Notifications</string>
     <!-- Text for 'Quick settings' action radio button. [CHAR LIMIT=60] -->
     <string name="action_corner_action_quick_settings">Quick settings</string>
-    <!-- Text for 'Note' action radio button. [CHAR LIMIT=60] -->
-    <string name="action_corner_action_note_title">Note-taking</string>
+    <!-- Text for 'Notes' action radio button. [CHAR LIMIT=60] -->
+    <string name="action_corner_action_note_title">Notes</string>
     <!-- Text for 'Peek/unpeek desktop' action radio button. [CHAR LIMIT=60] -->
     <string name="action_corner_action_peek_title">Peek/unpeek desktop</string>
     <!-- Title text for action selection dialog. [CHAR LIMIT=NONE] -->
