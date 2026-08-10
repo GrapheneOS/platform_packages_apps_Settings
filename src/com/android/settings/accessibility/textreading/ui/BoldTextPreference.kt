@@ -41,9 +41,6 @@ class BoldTextPreference(
     ),
     SwitchPreferenceBinding {
 
-    override val storageKey: String
-        get() = STORAGE_KEY
-
     override fun tags(context: Context): Array<String> {
         if (isUiOnly) {
             return arrayOf(UI_ONLY_PREFERENCE)
@@ -72,7 +69,6 @@ class BoldTextPreference(
     override fun storage(context: Context): KeyValueStore = storage
 
     companion object {
-        const val KEY = "prf_bold_text_enabled"
-        const val STORAGE_KEY = BoldTextDataStore.KEY
+        const val KEY = BoldTextDataStore.KEY
     }
 }

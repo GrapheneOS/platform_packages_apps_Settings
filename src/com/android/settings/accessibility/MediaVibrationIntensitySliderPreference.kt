@@ -28,7 +28,6 @@ class MediaVibrationIntensitySliderPreference(context: Context) :
     VibrationIntensitySliderPreference(
         context = context,
         key = KEY,
-        storageKey = STORAGE_KEY,
         purpose = R.string.media_vibration_intensity_purpose,
         vibrationUsage = VibrationAttributes.USAGE_MEDIA,
         title = R.string.accessibility_media_vibration_title,
@@ -45,11 +44,8 @@ class MediaVibrationIntensitySliderPreference(context: Context) :
 
     override fun isAvailable(context: Context) = context.isMediaVibrationPreferenceSupported()
 
-    override fun dependencies(context: Context) = arrayOf("prf_vibration_enabled")
-
     companion object {
-        const val KEY = "prf_media_vibration_intensity"
-        const val STORAGE_KEY = Settings.System.MEDIA_VIBRATION_INTENSITY
+        const val KEY = Settings.System.MEDIA_VIBRATION_INTENSITY
     }
 }
 // LINT.ThenChange(MediaVibrationIntensityPreferenceController.java)
