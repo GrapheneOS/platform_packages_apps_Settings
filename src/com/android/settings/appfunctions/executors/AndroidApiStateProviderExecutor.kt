@@ -21,7 +21,6 @@ import android.content.Context
 import android.util.Log
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
-import com.android.settings.appfunctions.stateprovidersources.AppsStateSource
 import com.android.settings.appfunctions.stateprovidersources.DeviceStateSource
 import com.android.settings.appfunctions.stateprovidersources.ManagedProfileStateSource
 import com.android.settings.appfunctions.stateprovidersources.MobileDataUsageStateSource
@@ -54,7 +53,6 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
             MobileNetworkStateSource(),
             NotificationsStateSource(),
             RecentAppsStateSource(),
-            AppsStateSource(),
         )
 
     override suspend fun execute(
