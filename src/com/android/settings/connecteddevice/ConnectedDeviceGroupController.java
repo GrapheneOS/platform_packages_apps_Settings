@@ -98,6 +98,9 @@ public class ConnectedDeviceGroupController extends BasePreferenceController
 
     @Override
     public void onStart() {
+      if(mLocalBluetoothManager != null) {
+        mLocalBluetoothManager.getEventManager().registerCallback(this);
+      }
         if (mExternalDisplayUpdater != null) {
             mExternalDisplayUpdater.registerCallback();
             mExternalDisplayUpdater.refreshPreference();
@@ -138,6 +141,10 @@ public class ConnectedDeviceGroupController extends BasePreferenceController
 
     @Override
     public void onStop() {
+        if (mLocalBluetoothManager != null) {
+            mLocalBluetoothManager.getEventManager().unregisterCallback(this);
+        }
+
         if (mExternalDisplayUpdater != null) {
             mExternalDisplayUpdater.unregisterCallback();
         }

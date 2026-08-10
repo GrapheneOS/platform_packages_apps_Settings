@@ -59,6 +59,7 @@ import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settings.testutils.shadow.ShadowDesktopSettingsUtils;
+import com.android.settingslib.bluetooth.BluetoothEventManager;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
@@ -108,6 +109,7 @@ public class ConnectedDeviceGroupControllerTest {
     @Mock private InputManager mInputManager;
     @Mock private CachedBluetoothDeviceManager mCachedDeviceManager;
     @Mock private LocalBluetoothManager mLocalBluetoothManager;
+    @Mock private BluetoothEventManager mEventManager;
     @Mock private CachedBluetoothDevice mCachedDevice;
     @Mock private BluetoothDevice mDevice;
     @Mock private Resources mResources;
@@ -143,6 +145,7 @@ public class ConnectedDeviceGroupControllerTest {
         ShadowBluetoothUtils.sLocalBluetoothManager = mLocalBluetoothManager;
         mLocalBluetoothManager = Utils.getLocalBtManager(mContext);
         when(mLocalBluetoothManager.getCachedDeviceManager()).thenReturn(mCachedDeviceManager);
+        when(mLocalBluetoothManager.getEventManager()).thenReturn(mEventManager);
 
         mConnectedDeviceGroupController = spy(new ConnectedDeviceGroupController(mContext));
 
