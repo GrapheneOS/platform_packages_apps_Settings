@@ -28,12 +28,17 @@ import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
 import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settingslib.bluetooth.BluetoothCallback
+import com.android.settingslib.bluetooth.BluetoothUtils
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.bluetooth.LocalBluetoothManager
+import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
 
 // LINT.IfChange
 class TopLevelBluetoothDashboardController(private val context: Context, preferenceKey: String) :
-    BasePreferenceController(context, preferenceKey), DefaultLifecycleObserver, BluetoothCallback {
+    BasePreferenceController(context, preferenceKey),
+    DefaultLifecycleObserver,
+    BluetoothCallback,
+    LocalBluetoothProfileManager.ServiceListener {
 
     private val localManager: LocalBluetoothManager? = Utils.getLocalBtManager(context)
     @VisibleForTesting var preference: Preference? = null
@@ -50,11 +55,13 @@ class TopLevelBluetoothDashboardController(private val context: Context, prefere
 
     override fun onStart(owner: LifecycleOwner) {
         localManager?.eventManager?.registerCallback(this)
+        localManager?.profileManager?.addServiceListener(this)
         updateSummary()
     }
 
     override fun onStop(owner: LifecycleOwner) {
         localManager?.eventManager?.unregisterCallback(this)
+        localManager?.profileManager?.removeServiceListener(this)
     }
 
     override fun onBluetoothStateChanged(bluetoothState: Int) {
@@ -65,8 +72,28 @@ class TopLevelBluetoothDashboardController(private val context: Context, prefere
         updateSummary()
     }
 
-    override fun onConnectionStateChanged(cachedDevice: CachedBluetoothDevice?, state: Int) {
+    override fun onProfileConnectionStateChanged(
+        cachedDevice: CachedBluetoothDevice,
+        state: Int,
+        bluetoothProfile: Int,
+    ) {
         updateSummary()
+    }
+
+    override fun onServiceConnected() {
+        updateSummary()
+    }
+
+    override fun onServiceDisconnected() {
+        updateSummary()
+    }
+
+    private fun isDeviceConnected(cachedDevice: CachedBluetoothDevice): Boolean {
+        val device = cachedDevice.device
+        if (device != null && BluetoothUtils.isExclusivelyManagedBluetoothDevice(context, device)) {
+            return false
+        }
+        return cachedDevice.isConnected
     }
 
     private fun updateSummary() {
@@ -80,7 +107,7 @@ class TopLevelBluetoothDashboardController(private val context: Context, prefere
         val state = manager.bluetoothAdapter.state
         if (state == BluetoothAdapter.STATE_ON) {
             val cachedDevices = manager.cachedDeviceManager.cachedDevicesCopy
-            val connectedDevices = cachedDevices.filter { it.isConnected }
+            val connectedDevices = cachedDevices.filter { isDeviceConnected(it) }
             if (connectedDevices.isEmpty()) {
                 pref.summary = context.getString(R.string.bluetooth_pair_to_connect)
             } else if (connectedDevices.size == 1) {
