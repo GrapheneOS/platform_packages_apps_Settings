@@ -100,8 +100,6 @@ public class AudioStreamMediaService extends Service {
     @VisibleForTesting
     static final String TOGGLE_LIVE_CAPTION_ACTION = "toggle_live_caption_action";
 
-    private static final String LIVE_CAPTION_TEXT = "Live Caption";
-
     private final MetricsFeatureProvider mMetricsFeatureProvider =
             FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
     private final HandlerThread mHandlerThread =
@@ -853,7 +851,11 @@ public class AudioStreamMediaService extends Service {
     }
 
     private PlaybackState.Builder createBaseBuilder(
-            int state, long actions, boolean showLiveCaption, int liveCaptionIconRes) {
+            int state,
+            long actions,
+            boolean showLiveCaption,
+            String liveCaptionText,
+            int liveCaptionIconRes) {
         PlaybackState.Builder builder =
                 new PlaybackState.Builder()
                         .setState(state, STATIC_PLAYBACK_POSITION, ZERO_PLAYBACK_SPEED)
@@ -864,7 +866,7 @@ public class AudioStreamMediaService extends Service {
         }
         if (showLiveCaption) {
             builder.addCustomAction(
-                    TOGGLE_LIVE_CAPTION_ACTION, LIVE_CAPTION_TEXT, liveCaptionIconRes);
+                    TOGGLE_LIVE_CAPTION_ACTION, liveCaptionText, liveCaptionIconRes);
         }
         return builder;
     }
@@ -873,13 +875,24 @@ public class AudioStreamMediaService extends Service {
         boolean showLiveCaption =
                 mCaptionController != null && mCaptionController.isCaptioningSupported();
         int iconRes = 0;
+        String liveCaptionText = "";
         if (showLiveCaption && mCaptionController != null) {
+            boolean enabled = mCaptionController.isLiveCaptionEnabled();
             iconRes =
-                    mCaptionController.isLiveCaptionEnabled()
+                    enabled
                             ? R.drawable.ic_volume_odi_captions
                             : R.drawable.ic_volume_odi_captions_disabled;
+            String status =
+                    enabled
+                            ? getString(R.string.live_caption_enabled)
+                            : getString(R.string.live_caption_disabled);
+            liveCaptionText =
+                    getString(
+                            R.string.live_caption_status_template,
+                            status,
+                            getString(R.string.live_caption_title));
         }
-        return createBaseBuilder(state, actions, showLiveCaption, iconRes).build();
+        return createBaseBuilder(state, actions, showLiveCaption, liveCaptionText, iconRes).build();
     }
 
     private boolean isBroadcastSinkProfileEnabled() {
