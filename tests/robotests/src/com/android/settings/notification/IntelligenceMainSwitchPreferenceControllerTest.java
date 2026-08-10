@@ -21,7 +21,9 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.junit.Assert.assertFalse;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyBoolean;
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
@@ -31,8 +33,11 @@ import android.app.Flags;
 import android.app.INotificationManager;
 import android.content.ComponentName;
 import android.content.Context;
+import android.os.UserHandle;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
+import android.provider.Settings;
 
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.FragmentManager;
@@ -121,5 +126,39 @@ public class IntelligenceMainSwitchPreferenceControllerTest {
         mController.setChecked(false);
 
         verify(mInm).setNotificationAssistantAccessGranted(null, true);
+    }
+
+    /**
+     * Verifies that when FLAG_NM_OLD_NAS_MIGRATION_CLEANUP is enabled,
+     * setNASMigrationDoneAndResetDefault is not invoked regardless of NAS settings update status.
+     */
+    @Test
+    @EnableFlags(Flags.FLAG_NM_OLD_NAS_MIGRATION_CLEANUP)
+    public void setNotificationAssistantGranted_flagEnabled_skipsMigrationReset() throws Exception {
+        Settings.Secure.putInt(mContext.getContentResolver(),
+                Settings.Secure.NAS_SETTINGS_UPDATED, 0);
+
+        mController.setNotificationAssistantGranted(mApproved);
+
+        verify(mInm, never()).setNASMigrationDoneAndResetDefault(anyInt(), anyBoolean());
+        verify(mInm).setNotificationAssistantAccessGranted(mApproved, true);
+    }
+
+    /**
+     * Verifies that when FLAG_NM_OLD_NAS_MIGRATION_CLEANUP is disabled and
+     * NAS_SETTINGS_UPDATED is 0,
+     * setNASMigrationDoneAndResetDefault is called to perform legacy migration reset.
+     */
+    @Test
+    @DisableFlags(Flags.FLAG_NM_OLD_NAS_MIGRATION_CLEANUP)
+    public void setNotificationAssistantGranted_flagDisabled_resetsDefaultWhenNotUpdated()
+            throws Exception {
+        Settings.Secure.putInt(mContext.getContentResolver(),
+                Settings.Secure.NAS_SETTINGS_UPDATED, 0);
+
+        mController.setNotificationAssistantGranted(mApproved);
+
+        verify(mInm).setNASMigrationDoneAndResetDefault(UserHandle.myUserId(), true);
+        verify(mInm).setNotificationAssistantAccessGranted(mApproved, true);
     }
 }
