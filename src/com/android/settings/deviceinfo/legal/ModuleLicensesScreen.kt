@@ -90,7 +90,7 @@ open class ModuleLicensesScreen :
     }
 
     companion object {
-        const val KEY = "scr_module_license"
+        const val KEY = "module_license"
     }
 }
 // LINT.ThenChange(ModuleLicensesListPreferenceController.java,

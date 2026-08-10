@@ -20,7 +20,6 @@ import android.content.Context
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.accessibility.extradim.data.ExtraDimDataStore
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
@@ -38,7 +37,7 @@ class PersistentAfterRestartsPreference(
     SwitchPreference(
         key = KEY,
         purpose = R.string.reduce_bright_colors_persist_across_reboots_purpose,
-        title = R.string.reduce_bright_colors_persist_preference_title,
+        title = R.string.reduce_bright_colors_persist_preference_title
     ),
     PreferenceLifecycleProvider {
 
@@ -50,17 +49,11 @@ class PersistentAfterRestartsPreference(
     override val indexable
         get() = false
 
-    override val storageKey: String
-        get() = STORAGE_KEY
-
     override fun getEnabledDescription() = "The 'Extra dim' setting must be enabled"
 
     override fun isEnabled(context: Context): Boolean = extraDimStorage.getBoolean(KEY) == true
 
-    override fun storage(context: Context): KeyValueStore =
-        SettingsSecureStore.get(context)
-            .apply { setDefaultValue(STORAGE_KEY, false) }
-            .withKeyMapping(KEY, STORAGE_KEY)
+    override fun storage(context: Context): KeyValueStore = SettingsSecureStore.get(context).apply { setDefaultValue(KEY, false) }
 
     override fun getReadPermissions(context: Context) = SettingsSecureStore.getReadPermissions()
 
@@ -98,7 +91,6 @@ class PersistentAfterRestartsPreference(
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        private const val KEY = "prf_extra_dim_persist_across_reboots_enabled"
-        private const val STORAGE_KEY = Settings.Secure.REDUCE_BRIGHT_COLORS_PERSIST_ACROSS_REBOOTS
+        private const val KEY = Settings.Secure.REDUCE_BRIGHT_COLORS_PERSIST_ACROSS_REBOOTS
     }
 }

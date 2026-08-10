@@ -59,8 +59,7 @@ class AudioBalancePreferenceTest {
 
     @Test
     fun staticProperties_areCorrect() {
-        assertThat(preference.key).isEqualTo("prf_master_balance")
-        assertThat(preference.storageKey).isEqualTo(AudioBalanceDataStore.SETTING_KEY)
+        assertThat(preference.key).isEqualTo(AudioBalanceDataStore.SETTING_KEY)
         assertThat(preference.title).isEqualTo(R.string.accessibility_toggle_primary_balance_title)
         assertThat(preference.purpose).isEqualTo(R.string.a11y_audio_balance_purpose)
         assertThat(preference.getMinValue(context)).isEqualTo(BALANCE_MIN_VALUE)

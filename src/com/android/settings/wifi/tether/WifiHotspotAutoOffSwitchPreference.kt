@@ -101,6 +101,6 @@ class WifiHotspotAutoOffSwitchPreference :
     }
 
     companion object {
-        const val KEY = "prf_wifi_hotspot_auto_turn_off"
+        const val KEY = "wifi_tether_auto_turn_off"
     }
 }

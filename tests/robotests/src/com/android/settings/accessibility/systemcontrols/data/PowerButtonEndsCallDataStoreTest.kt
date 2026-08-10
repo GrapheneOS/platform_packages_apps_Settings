@@ -39,64 +39,51 @@ class PowerButtonEndsCallDataStoreTest {
 
     @Test
     fun getBoolean_hangupEnabled_shouldReturnTrue() {
-        settingsStore.setInt(
-            PowerButtonEndsCallDataStore.STORAGE_KEY,
-            INCALL_POWER_BUTTON_BEHAVIOR_HANGUP,
-        )
+        settingsStore.setInt(PowerButtonEndsCallDataStore.KEY, INCALL_POWER_BUTTON_BEHAVIOR_HANGUP)
 
-        assertThat(dataStore.getBoolean(PowerButtonEndsCallDataStore.STORAGE_KEY)).isTrue()
+        assertThat(dataStore.getBoolean(PowerButtonEndsCallDataStore.KEY)).isTrue()
     }
 
     @Test
     fun getBoolean_screenOffEnabled_shouldReturnFalse() {
         settingsStore.setInt(
-            PowerButtonEndsCallDataStore.STORAGE_KEY,
+            PowerButtonEndsCallDataStore.KEY,
             INCALL_POWER_BUTTON_BEHAVIOR_SCREEN_OFF,
         )
 
-        assertThat(dataStore.getBoolean(PowerButtonEndsCallDataStore.STORAGE_KEY)).isFalse()
+        assertThat(dataStore.getBoolean(PowerButtonEndsCallDataStore.KEY)).isFalse()
     }
 
     @Test
     fun setBoolean_true_shouldStoreHangup() {
-        dataStore.setBoolean(PowerButtonEndsCallDataStore.STORAGE_KEY, true)
+        dataStore.setBoolean(PowerButtonEndsCallDataStore.KEY, true)
 
-        assertThat(settingsStore.getInt(PowerButtonEndsCallDataStore.STORAGE_KEY))
+        assertThat(settingsStore.getInt(PowerButtonEndsCallDataStore.KEY))
             .isEqualTo(INCALL_POWER_BUTTON_BEHAVIOR_HANGUP)
     }
 
     @Test
     fun setBoolean_false_shouldStoreScreenOff() {
-        dataStore.setBoolean(PowerButtonEndsCallDataStore.STORAGE_KEY, false)
+        dataStore.setBoolean(PowerButtonEndsCallDataStore.KEY, false)
 
-        assertThat(settingsStore.getInt(PowerButtonEndsCallDataStore.STORAGE_KEY))
+        assertThat(settingsStore.getInt(PowerButtonEndsCallDataStore.KEY))
             .isEqualTo(INCALL_POWER_BUTTON_BEHAVIOR_SCREEN_OFF)
     }
 
     @Test
     fun setValue_true_shouldStoreHangup() {
-        dataStore.setValue(
-            PowerButtonEndsCallDataStore.STORAGE_KEY,
-            Boolean::class.javaObjectType,
-            true,
-        )
+        dataStore.setValue(PowerButtonEndsCallDataStore.KEY, Boolean::class.javaObjectType, true)
 
-        assertThat(settingsStore.getInt(PowerButtonEndsCallDataStore.STORAGE_KEY))
+        assertThat(settingsStore.getInt(PowerButtonEndsCallDataStore.KEY))
             .isEqualTo(INCALL_POWER_BUTTON_BEHAVIOR_HANGUP)
     }
 
     @Test
     fun getValue_hangupEnabled_shouldReturnTrue() {
-        settingsStore.setInt(
-            PowerButtonEndsCallDataStore.STORAGE_KEY,
-            INCALL_POWER_BUTTON_BEHAVIOR_HANGUP,
-        )
+        settingsStore.setInt(PowerButtonEndsCallDataStore.KEY, INCALL_POWER_BUTTON_BEHAVIOR_HANGUP)
 
         assertThat(
-                dataStore.getValue(
-                    PowerButtonEndsCallDataStore.STORAGE_KEY,
-                    Boolean::class.javaObjectType,
-                )
+                dataStore.getValue(PowerButtonEndsCallDataStore.KEY, Boolean::class.javaObjectType)
             )
             .isTrue()
     }

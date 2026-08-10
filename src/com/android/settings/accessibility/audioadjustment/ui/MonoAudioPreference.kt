@@ -19,7 +19,6 @@ package com.android.settings.accessibility.audioadjustment.ui
 import android.content.Context
 import android.provider.Settings
 import com.android.settings.R
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.ReadWritePermit
@@ -35,13 +34,7 @@ class MonoAudioPreference :
         summary = R.string.accessibility_toggle_primary_mono_summary,
     ) {
 
-    override val storageKey: String
-        get() = STORAGE_KEY
-
-    override fun storage(context: Context): KeyValueStore =
-        SettingsSystemStore.get(context)
-            .apply { setDefaultValue(STORAGE_KEY, false) }
-            .withKeyMapping(KEY, STORAGE_KEY)
+    override fun storage(context: Context): KeyValueStore = SettingsSystemStore.get(context).apply { setDefaultValue(KEY, false) }
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.NO_SENSITIVITY
@@ -56,7 +49,6 @@ class MonoAudioPreference :
     override val supportsWrite = true
 
     companion object {
-        const val KEY = "prf_mono_audio_enabled"
-        const val STORAGE_KEY = Settings.System.MASTER_MONO
+        const val KEY = Settings.System.MASTER_MONO
     }
 }

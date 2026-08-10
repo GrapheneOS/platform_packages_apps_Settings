@@ -54,12 +54,7 @@ class ShowPanelButtonSwitchPreferenceTest {
 
     @Test
     fun key() {
-        assertThat(preference.key).isEqualTo("prf_magnification_show_panel_button_enabled")
-    }
-
-    @Test
-    fun storageKey() {
-        assertThat(preference.storageKey)
+        assertThat(preference.key)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_PANEL_BUTTON_ENABLED)
     }
 

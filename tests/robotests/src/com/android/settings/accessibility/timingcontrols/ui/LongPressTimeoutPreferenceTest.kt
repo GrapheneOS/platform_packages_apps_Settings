@@ -24,8 +24,8 @@ import androidx.annotation.StringRes
 import androidx.preference.ListPreference
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.shared.data.StringToIntDataStoreWrapper
 import com.android.settings.testutils.SettingsStoreRule
-import com.android.settings.utils.KeyMappingDataStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
@@ -47,12 +47,7 @@ class LongPressTimeoutPreferenceTest {
 
     @Test
     fun key() {
-        assertThat(preference.key).isEqualTo("prf_long_press_timeout")
-    }
-
-    @Test
-    fun storageKey() {
-        assertThat(preference.storageKey).isEqualTo(Settings.Secure.LONG_PRESS_TIMEOUT)
+        assertThat(preference.key).isEqualTo(Settings.Secure.LONG_PRESS_TIMEOUT)
     }
 
     @Test
@@ -112,8 +107,9 @@ class LongPressTimeoutPreferenceTest {
     }
 
     @Test
-    fun storage_returnsKeyMappingDataStore() {
-        assertThat(preference.storage(context)).isInstanceOf(KeyMappingDataStore::class.java)
+    fun storage_returnsStringToIntDataStoreWrapper() {
+        assertThat(preference.storage(context))
+            .isInstanceOf(StringToIntDataStoreWrapper::class.java)
     }
 
     @Test

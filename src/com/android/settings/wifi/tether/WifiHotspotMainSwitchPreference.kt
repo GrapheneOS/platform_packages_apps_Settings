@@ -100,6 +100,6 @@ class WifiHotspotMainSwitchPreference(private val wifiHotspotStore: KeyValueStor
 
     companion object {
         const val TAG = "WifiHotspotMainSwitchPreference"
-        const val KEY = "prf_use_wifi_hotspot_enabled"
+        const val KEY = "use_wifi_hotspot"
     }
 }

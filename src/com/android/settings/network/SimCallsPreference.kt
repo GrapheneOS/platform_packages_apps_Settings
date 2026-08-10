@@ -88,7 +88,7 @@ class SimCallsPreference() :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_primary_call_sim"
+        const val KEY = "sim_calls_preference_key"
         const val TAG = "SimCallsPreference"
     }
 }

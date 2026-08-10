@@ -24,7 +24,6 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.testutils.SettingsStoreRule
-import com.android.settings.utils.KeyMappingDataStore
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
@@ -41,13 +40,8 @@ class MonoAudioPreferenceTest {
     private val settingsSystemStore = SettingsSystemStore.get(context)
 
     @Test
-    fun key_matchesPreferenceKey() {
-        assertThat(preference.key).isEqualTo("prf_mono_audio_enabled")
-    }
-
-    @Test
-    fun storageKey_matchesSettingKey() {
-        assertThat(preference.storageKey).isEqualTo(MONO_AUDIO_SETTING_KEY)
+    fun key_matchesSettingKey() {
+        assertThat(preference.key).isEqualTo(MONO_AUDIO_SETTING_KEY)
     }
 
     @Test
@@ -72,8 +66,8 @@ class MonoAudioPreferenceTest {
     }
 
     @Test
-    fun storage_returnsKeyMappingDataStore() {
-        assertThat(preference.storage(context)).isInstanceOf(KeyMappingDataStore::class.java)
+    fun storage_returnsSettingsSystemStore() {
+        assertThat(preference.storage(context)).isInstanceOf(SettingsSystemStore::class.java)
     }
 
     @Test

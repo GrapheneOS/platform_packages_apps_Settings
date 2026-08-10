@@ -118,6 +118,6 @@ class SupervisionSafeSitesSwitchPreference(protected val dataStore: SupervisionS
     }
 
     companion object {
-        const val KEY = "prf_web_content_filters_browser_filter_enabled"
+        const val KEY = "web_content_filters_browser_filter"
     }
 }
