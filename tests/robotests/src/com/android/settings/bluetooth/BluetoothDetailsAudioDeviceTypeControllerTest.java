@@ -38,6 +38,7 @@ import androidx.preference.PreferenceCategory;
 
 import com.android.settings.R;
 import com.android.settings.flags.Flags;
+import com.android.settingslib.bluetooth.A2dpProfile;
 import com.android.settingslib.bluetooth.LeAudioProfile;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
@@ -53,6 +54,8 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadows.ShadowLooper;
+
+import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(
@@ -197,5 +200,42 @@ public class BluetoothDetailsAudioDeviceTypeControllerTest
         verify(mAudioManager)
                 .setBluetoothAudioDeviceCategory(
                         eq(MAC_ADDRESS), eq(AUDIO_DEVICE_CATEGORY_SPEAKER));
+    }
+
+    @Test
+    public void isAvailable_uiAccessibleProfileHasLeAudio_returnsTrue() {
+        when(mCachedDevice.getUiAccessibleProfiles()).thenReturn(List.of(mLeAudioProfile));
+
+        assertThat(mController.isAvailable()).isTrue();
+    }
+
+    @Test
+    public void isAvailable_uiAccessibleProfileHasA2dp_returnsTrue() {
+        A2dpProfile a2dpProfile = org.mockito.Mockito.mock(A2dpProfile.class);
+        when(mCachedDevice.getUiAccessibleProfiles()).thenReturn(List.of(a2dpProfile));
+
+        assertThat(mController.isAvailable()).isTrue();
+    }
+
+    @Test
+    public void isAvailable_noAudioProfilesAndProfilesDisabled_returnsFalse() {
+        when(mCachedDevice.getUiAccessibleProfiles()).thenReturn(List.of());
+        when(mLeAudioProfile.isEnabled(mCachedDevice.getDevice())).thenReturn(false);
+
+        assertThat(mController.isAvailable()).isFalse();
+    }
+
+    @Test
+    public void onResume_addServiceListener() {
+        mController.onResume();
+
+        verify(mProfileManager).addServiceListener(mController);
+    }
+
+    @Test
+    public void onPause_removeServiceListener() {
+        mController.onPause();
+
+        verify(mProfileManager).removeServiceListener(mController);
     }
 }
