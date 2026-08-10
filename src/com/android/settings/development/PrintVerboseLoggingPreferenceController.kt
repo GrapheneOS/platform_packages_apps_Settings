@@ -71,8 +71,4 @@ class PrintVerboseLoggingController(val context: Context) :
         super.onDeveloperOptionsSwitchDisabled()
         SystemProperties.set(PRINT_DEBUG_LOG_PROP, PRINT_DEBUG_LOG_PROP_DISABLED)
     }
-
-    override fun isAvailable(): Boolean {
-        return Flags.enablePrintDebugOption()
-    }
 }
