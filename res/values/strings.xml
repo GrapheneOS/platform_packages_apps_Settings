@@ -2328,9 +2328,9 @@
     <!-- External Display settings. Default topology hint. -->
     <string name="external_display_topology_hint">Hold and drag to rearrange displays</string>
     <!-- External Display settings. DisplayTopology panel hint to indicate that display blocks can be tapped again to show arrows (that can be used to move and rearrange displays) -->
-    <string name="external_display_tap_to_show_arrows">Tap to show navigation arrows</string>
+    <string name="external_display_tap_to_show_arrows">Select to show navigation arrows</string>
     <!-- External Display settings. DisplayTopology panel hint to indicate that arrows can be tapped to move display block in the desired direction -->
-    <string name="external_display_tap_arrows_to_rearrange">Tap arrows to rearrange displays</string>
+    <string name="external_display_tap_arrows_to_rearrange">Select arrows to rearrange displays</string>
     <!-- External Display settings. -->
     <string name="external_display_mirroring_title">Mirror built-in display</string>
     <!-- External Display settings. Dialog title to confirm if resolution change wants to be applied (change was first temporarily applied while showing dialog). -->
