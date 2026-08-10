@@ -321,6 +321,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_manage_accounts_screen",
+      "purpose": "Allows users to manage the accounts added to the device.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_mobile_network_list",
       "purpose": "Provides a list of installed SIM cards and allows users to add new ones, either physical or eSIM.",
       "parameters": [],
@@ -2908,6 +2916,19 @@
         "permissions": [],
         "preconditions": []
       }
+    },
+    {
+      "screenKey": "api_manage_accounts_screen",
+      "prefKey": "prf_auto_sync_account_data_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Lets apps automatically refresh data in the background to keep accounts up to date.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
     },
     {
       "screenKey": "api_mobile_network_list",

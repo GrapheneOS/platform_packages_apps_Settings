@@ -64,12 +64,14 @@ public class AutoSyncDataPreferenceController extends AbstractPreferenceControll
         mForceDisable = forceDisable;
     }
 
+    // LINT.IfChange
     @Override
     public void updateState(Preference preference) {
         TwoStatePreference switchPreference = (TwoStatePreference) preference;
         switchPreference.setChecked(ContentResolver.getMasterSyncAutomaticallyAsUser(
                 mUserHandle.getIdentifier()));
     }
+    // LINT.ThenChange(../accounts/ManageAccountsApiScreen.kt)
 
     @Override
     public boolean handlePreferenceTreeClick(Preference preference) {
@@ -173,5 +175,4 @@ public class AutoSyncDataPreferenceController extends AbstractPreferenceControll
             }
         }
     }
-
 }

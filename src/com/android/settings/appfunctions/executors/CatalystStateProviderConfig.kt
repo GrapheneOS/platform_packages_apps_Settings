@@ -48,6 +48,7 @@ import com.android.settings.accessibility.textreading.ui.TextReadingScreen
 import com.android.settings.accessibility.timingcontrols.ui.TimingControlsScreen
 import com.android.settings.accounts.AccountDetailApiScreen
 import com.android.settings.accounts.AccountScreen
+import com.android.settings.accounts.ManageAccountsApiScreen
 import com.android.settings.accounts.ManageAccountsScreen
 import com.android.settings.accounts.ManagedProfileApiScreen
 import com.android.settings.applications.AppDashboardScreen
@@ -888,6 +889,7 @@ private fun getCatalystScreenConfigs() =
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = ManageAccountsScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = ManageAccountsApiScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = AppInfoNotificationAccessScreen.KEY,
