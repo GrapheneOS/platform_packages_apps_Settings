@@ -66,13 +66,8 @@ class AutoclickDelayPreferenceTest {
     }
 
     @Test
-    fun key_isAccessibilityAutoclickDelayPreferenceKey() {
-        assertThat(preference.key).isEqualTo("prf_accessibility_autoclick_delay")
-    }
-
-    @Test
-    fun storageKey_isAccessibilityAutoclickDelaySettingKey() {
-        assertThat(preference.storageKey).isEqualTo(Settings.Secure.ACCESSIBILITY_AUTOCLICK_DELAY)
+    fun key_isAccessibilityAutoclickDelaySettingKey() {
+        assertThat(preference.key).isEqualTo(Settings.Secure.ACCESSIBILITY_AUTOCLICK_DELAY)
     }
 
     @Test
@@ -127,8 +122,8 @@ class AutoclickDelayPreferenceTest {
     @Test
     fun storage_returnsSettingsSecureStoreWithDefault() {
         val store = preference.storage(context)
-
-        assertThat(store.getDefaultValue(preference.storageKey, Int::class.javaObjectType))
+        assertThat(store).isInstanceOf(SettingsSecureStore::class.java)
+        assertThat(store.getDefaultValue(preference.key, Int::class.javaObjectType))
             .isEqualTo(AccessibilityManager.AUTOCLICK_DELAY_WITH_INDICATOR_DEFAULT)
     }
 
