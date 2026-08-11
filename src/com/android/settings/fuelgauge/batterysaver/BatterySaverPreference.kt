@@ -139,7 +139,7 @@ class BatterySaverPreference :
     }
 
     companion object {
-        const val KEY = "prf_battery_saver_mode"
+        const val KEY = "battery_saver"
         private const val SWITCH_ANIMATION_DURATION: Long = 350L
     }
 }

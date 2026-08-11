@@ -23,7 +23,6 @@ import com.android.settings.R
 import com.android.settings.Utils
 import com.android.settings.contract.KEY_BATTERY_PERCENTAGE
 import com.android.settings.metrics.PreferenceActionMetricsProvider
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyValueStoreDelegate
 import com.android.settingslib.datastore.SettingsSystemStore
@@ -44,9 +43,6 @@ class BatteryPercentageSwitchPreference :
     PreferenceActionMetricsProvider,
     PreferenceAvailabilityProvider {
 
-    override val storageKey: String
-        get() = STORAGE_KEY
-
     override val preferenceActionMetrics: Int
         get() = OPEN_BATTERY_PERCENTAGE
 
@@ -54,7 +50,6 @@ class BatteryPercentageSwitchPreference :
 
     override fun storage(context: Context): KeyValueStore =
         BatteryPercentageStorage(context, SettingsSystemStore.get(context))
-            .withKeyMapping(KEY, STORAGE_KEY)
 
     override val availabilityDescription =
         "The device must have a battery present and the device must support making the battery percentage setting available."
@@ -118,8 +113,7 @@ class BatteryPercentageSwitchPreference :
     }
 
     companion object {
-        const val KEY = "prf_show_battery_percent_enabled"
-        const val STORAGE_KEY = Settings.System.SHOW_BATTERY_PERCENT
+        const val KEY = Settings.System.SHOW_BATTERY_PERCENT
     }
 }
 // LINT.ThenChange(BatteryPercentagePreferenceController.java)

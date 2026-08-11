@@ -56,14 +56,11 @@ class KeyboardVibrationSwitchPreference(
     private val storage by lazy {
         VibrationToggleSettingsStore(
             context,
-            preferenceKey = bindingKey,
+            preferenceKey = key,
             settingsProviderKey = KEYBOARD_VIBRATION_ENABLED,
             defaultValue = DEFAULT_VALUE,
         )
     }
-
-    override val bindingKey: String
-        get() = "toggle_keyboard_vibration_enabled"
 
     override val preferenceActionMetrics: Int
         get() = SettingsEnums.ACTION_KEYBOARD_VIBRATION_CHANGED

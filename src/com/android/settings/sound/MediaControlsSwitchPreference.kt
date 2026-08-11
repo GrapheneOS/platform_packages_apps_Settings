@@ -22,7 +22,6 @@ import android.provider.Settings.Secure.MEDIA_CONTROLS_RESUME
 import com.android.settings.R
 import com.android.settings.contract.KEY_PIN_MEDIA_PLAYER
 import com.android.settings.metrics.PreferenceActionMetricsProvider
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.ReadWritePermit
@@ -38,10 +37,6 @@ class MediaControlsSwitchPreference(private val mediaControlsStore: KeyValueStor
         R.string.media_controls_resume_description,
     ),
     PreferenceActionMetricsProvider {
-
-    override val storageKey: String
-        get() = STORAGE_KEY
-
     override val sensitivityLevel
         get() = SensitivityLevel.NO_SENSITIVITY
 
@@ -63,14 +58,13 @@ class MediaControlsSwitchPreference(private val mediaControlsStore: KeyValueStor
     override fun getWritePermit(context: Context, callingPid: Int, callingUid: Int) =
         ReadWritePermit.ALLOW
 
-    override fun storage(context: Context): KeyValueStore = mediaControlsStore.withKeyMapping(KEY, STORAGE_KEY)
+    override fun storage(context: Context): KeyValueStore = mediaControlsStore
 
     companion object {
-        const val KEY = "prf_media_resumption_enabled"
-        const val STORAGE_KEY = MEDIA_CONTROLS_RESUME
+        const val KEY = MEDIA_CONTROLS_RESUME
 
         val Context.mediaControlsDataStore: KeyValueStore
-            get() = SettingsSecureStore.get(this).apply { setDefaultValue(STORAGE_KEY, true) }
+            get() = SettingsSecureStore.get(this).apply { setDefaultValue(KEY, true) }
     }
 }
 // LINT.ThenChange(MediaControlsPreferenceController.java)

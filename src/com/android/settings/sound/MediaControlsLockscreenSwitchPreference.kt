@@ -22,7 +22,6 @@ import android.provider.Settings.Secure.MEDIA_CONTROLS_LOCK_SCREEN
 import com.android.settings.R
 import com.android.settings.contract.KEY_SHOW_MEDIA_ON_LOCK_SCREEN
 import com.android.settings.metrics.PreferenceActionMetricsProvider
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.MUSTPASS_SET
@@ -39,9 +38,6 @@ class MediaControlsLockscreenSwitchPreference :
         R.string.media_controls_lockscreen_description,
     ),
     PreferenceActionMetricsProvider {
-
-    override val storageKey: String
-        get() = STORAGE_KEY
 
     override val preferenceActionMetrics: Int
         get() = ACTION_SHOW_MEDIA_ON_LOCK_SCREEN
@@ -61,14 +57,13 @@ class MediaControlsLockscreenSwitchPreference :
     override fun getWritePermit(context: Context, callingPid: Int, callingUid: Int) =
         ReadWritePermit.ALLOW
 
-    override fun storage(context: Context) = context.dataStore.withKeyMapping(KEY, STORAGE_KEY)
+    override fun storage(context: Context) = context.dataStore
 
     companion object {
-        const val KEY = "prf_media_controls_lock_screen_enabled"
-        const val STORAGE_KEY = MEDIA_CONTROLS_LOCK_SCREEN
+        const val KEY = MEDIA_CONTROLS_LOCK_SCREEN
 
         private val Context.dataStore: KeyValueStore
-            get() = SettingsSecureStore.get(this).apply { setDefaultValue(STORAGE_KEY, true) }
+            get() = SettingsSecureStore.get(this).apply { setDefaultValue(KEY, true) }
     }
 }
 // LINT.ThenChange(MediaControlsLockScreenPreferenceController.java)

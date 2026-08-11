@@ -48,12 +48,6 @@ class OutlineTextPreferenceTest {
     fun getKey_matchSettingKey() {
         // pref key must match setting key to automatically observe the setting change
         assertThat(outlineTextPreference.key)
-            .isEqualTo("prf_high_text_contrast_enabled")
-    }
-
-    @Test
-    fun getStorageKey_matchStorageKey() {
-        assertThat(outlineTextPreference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_HIGH_TEXT_CONTRAST_ENABLED)
     }
 
