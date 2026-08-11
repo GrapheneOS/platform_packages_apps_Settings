@@ -148,7 +148,7 @@ class MediaVolumePreference(private val audioHelper: AudioHelper) :
     }
 
     companion object {
-        const val KEY = "prf_media_volume"
+        const val KEY = "media_volume"
     }
 }
 // LINT.ThenChange(MediaVolumePreferenceController.java)

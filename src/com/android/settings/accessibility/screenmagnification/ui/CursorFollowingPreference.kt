@@ -30,7 +30,6 @@ import com.android.settings.accessibility.MagnificationCapabilities.Magnificatio
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.accessibility.screenmagnification.dialogs.CursorFollowingModeChooser
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
@@ -65,9 +64,6 @@ class CursorFollowingPreference :
 
     override val key: String
         get() = KEY
-
-    override val storageKey: String
-        get() = STORAGE_KEY
 
     override val purpose: Int
         get() = R.string.accessibility_magnification_cursor_following_mode_purpose
@@ -201,17 +197,15 @@ class CursorFollowingPreference :
     }
 
     companion object {
-        const val KEY = "prf_magnification_cursor_mode"
-        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CURSOR_FOLLOWING_MODE
+        const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CURSOR_FOLLOWING_MODE
         private const val CURSOR_FOLLOWING_MODE_CHOOSER_REQUEST_KEY = "cursorFollowingModeChooser"
-
         private val Context.dataStore: KeyValueStore
             get() =
                 SettingsSecureStore.get(this).apply {
                     setDefaultValue(
-                        STORAGE_KEY,
+                        KEY,
                         Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CURSOR_FOLLOWING_MODE_CONTINUOUS,
                     )
-                }.withKeyMapping(KEY, STORAGE_KEY)
+                }
     }
 }

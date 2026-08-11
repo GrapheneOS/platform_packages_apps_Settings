@@ -64,12 +64,6 @@ class AlwaysOnSwitchPreferenceTest {
     @Test
     fun key() {
         assertThat(preference.key)
-            .isEqualTo("prf_magnification_always_on_enabled")
-    }
-
-    @Test
-    fun storageKey() {
-        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_ALWAYS_ON_ENABLED)
     }
 

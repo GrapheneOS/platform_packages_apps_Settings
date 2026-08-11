@@ -340,7 +340,7 @@ class ColorCorrectionScreen :
                     {
                         +AccessibilityShortcutPreference(
                             context = context,
-                            key = "prf_color_correction_shortcut_enabled",
+                            key = "daltonizer_shortcut_key",
                             purpose = R.string.daltonizer_shortcut_key_purpose,
                             title = R.string.accessibility_daltonizer_shortcut_title,
                             componentName = DALTONIZER_COMPONENT_NAME,
@@ -371,7 +371,7 @@ class ColorCorrectionScreen :
                     {
                         +AccessibilityShortcutPreference(
                             context = context,
-                            key = "prf_color_correction_shortcut_enabled",
+                            key = "daltonizer_shortcut_key",
                             purpose = R.string.daltonizer_shortcut_key_purpose,
                             title = R.string.accessibility_daltonizer_shortcut_title,
                             componentName = DALTONIZER_COMPONENT_NAME,
@@ -389,7 +389,7 @@ class ColorCorrectionScreen :
 
     private fun isMainSwitchOn(context: Context): Boolean =
         isPeeking ||
-            (SettingsSecureStore.get(context).getBoolean(ColorCorrectionMainSwitchPreference.STORAGE_KEY)
+            (SettingsSecureStore.get(context).getBoolean(ColorCorrectionMainSwitchPreference.KEY)
                 ?: false)
 
     private class AvailablePreferenceCategory(
@@ -417,7 +417,7 @@ class ColorCorrectionScreen :
                     .apply {
                         val store = SettingsSecureStore.get(context)
                         store.addObserver(
-                            ColorCorrectionMainSwitchPreference.STORAGE_KEY,
+                            ColorCorrectionMainSwitchPreference.KEY,
                             this,
                             HandlerExecutor.main,
                         )
@@ -432,7 +432,7 @@ class ColorCorrectionScreen :
         override fun onDestroy(context: PreferenceLifecycleContext) {
             observer?.let {
                 val store = SettingsSecureStore.get(context)
-                store.removeObserver(ColorCorrectionMainSwitchPreference.STORAGE_KEY, it)
+                store.removeObserver(ColorCorrectionMainSwitchPreference.KEY, it)
                 store.removeObserver(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER, it)
             }
             observer = null

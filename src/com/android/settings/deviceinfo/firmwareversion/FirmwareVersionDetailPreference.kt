@@ -119,7 +119,7 @@ class FirmwareVersionDetailPreference :
     companion object {
         const val DELAY_TIMER_MILLIS = 500L
         const val ACTIVITY_TRIGGER_COUNT = 3
-        const val KEY = "prf_os_firmware_version"
+        const val KEY = "os_firmware_version"
     }
 }
 // LINT.ThenChange(FirmwareVersionDetailPreferenceController.java)

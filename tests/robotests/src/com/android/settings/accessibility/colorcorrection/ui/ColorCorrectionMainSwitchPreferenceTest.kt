@@ -112,12 +112,6 @@ class ColorCorrectionMainSwitchPreferenceTest {
     @Test
     fun getKey_matchesSettingKey() {
         assertThat(preference.key)
-            .isEqualTo("prf_color_correction_enabled")
-    }
-
-    @Test
-    fun getStorageKey_matchesStorageKey() {
-        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED)
     }
 
@@ -148,7 +142,7 @@ class ColorCorrectionMainSwitchPreferenceTest {
     @Test
     fun isPeeking_setTrue_storageReturnsTrue() {
         preference.isPeeking = true
-        assertThat(preference.storage(appContext).getBoolean(preference.storageKey)).isTrue()
+        assertThat(preference.storage(appContext).getBoolean(preference.key)).isTrue()
     }
 
     @Test
@@ -156,18 +150,18 @@ class ColorCorrectionMainSwitchPreferenceTest {
         preference.isPeeking = false
 
         setColorCorrectionStateInSetting(enable = false)
-        assertThat(preference.storage(appContext).getBoolean(preference.storageKey)).isFalse()
+        assertThat(preference.storage(appContext).getBoolean(preference.key)).isFalse()
 
         setColorCorrectionStateInSetting(enable = true)
-        assertThat(preference.storage(appContext).getBoolean(preference.storageKey)).isTrue()
+        assertThat(preference.storage(appContext).getBoolean(preference.key)).isTrue()
     }
 
     @Test
     fun isPeeking_setTrue_storageGetValueReturnsTrue() {
         preference.isPeeking = true
         val storage = preference.storage(appContext)
-        assertThat(storage.getValue(preference.storageKey, Boolean::class.javaObjectType)).isTrue()
-        assertThat(storage.getValue(preference.storageKey, Boolean::class.java)).isTrue()
+        assertThat(storage.getValue(preference.key, Boolean::class.javaObjectType)).isTrue()
+        assertThat(storage.getValue(preference.key, Boolean::class.java)).isTrue()
     }
 
     @Test
@@ -176,10 +170,10 @@ class ColorCorrectionMainSwitchPreferenceTest {
         val storage = preference.storage(appContext)
 
         setColorCorrectionStateInSetting(enable = false)
-        assertThat(storage.getValue(preference.storageKey, Boolean::class.javaObjectType)).isFalse()
+        assertThat(storage.getValue(preference.key, Boolean::class.javaObjectType)).isFalse()
 
         setColorCorrectionStateInSetting(enable = true)
-        assertThat(storage.getValue(preference.storageKey, Boolean::class.javaObjectType)).isTrue()
+        assertThat(storage.getValue(preference.key, Boolean::class.javaObjectType)).isTrue()
     }
 
     private fun setColorCorrectionStateInSetting(enable: Boolean) {

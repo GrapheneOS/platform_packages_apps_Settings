@@ -64,8 +64,8 @@ public class ToggleColorInversionPreferenceFragmentTest extends
     public final CheckFlagsRule mCheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule();
     @Rule
     public final SettingsStoreRule mSettingsStoreRule = new SettingsStoreRule();
-    private static final String MAIN_SWITCH_PREF_KEY = "prf_color_inversion_enabled";
-    private static final String SHORTCUT_PREF_KEY = "prf_color_inversion_shortcut_enabled";
+    private static final String MAIN_SWITCH_PREF_KEY = "accessibility_display_inversion_enabled";
+    private static final String SHORTCUT_PREF_KEY = "color_inversion_shortcut_key";
     private final Context mContext = ApplicationProvider.getApplicationContext();
     private FragmentScenario<ToggleColorInversionPreferenceFragment> mFragScenario = null;
     private ToggleColorInversionPreferenceFragment mFragment;

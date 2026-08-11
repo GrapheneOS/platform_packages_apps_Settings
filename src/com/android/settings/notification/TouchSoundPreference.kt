@@ -49,12 +49,6 @@ class TouchSoundPreference(context: Context) :
     PreferenceActionMetricsProvider,
     PreferenceAvailabilityProvider {
 
-    override val storageKey: String
-        get() = STORAGE_KEY
-
-    override val bindingKey: String
-        get() = STORAGE_KEY
-
     private val storage = TouchSoundStorage(context)
 
     override val preferenceActionMetrics: Int
@@ -85,8 +79,7 @@ class TouchSoundPreference(context: Context) :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_tap_and_click_sounds_enabled"
-        const val STORAGE_KEY = SOUND_EFFECTS_ENABLED
+        const val KEY = SOUND_EFFECTS_ENABLED
     }
 }
 
@@ -96,19 +89,10 @@ internal class TouchSoundStorage(private val context: Context) : KeyValueStoreDe
     @VisibleForTesting internal var job: Job? = null
 
     override val keyValueStoreDelegate: KeyValueStore =
-        SettingsSystemStore.get(context).apply { setDefaultValue(TouchSoundPreference.STORAGE_KEY, true) }
-
-    private fun mapKey(key: String) = if (key == TouchSoundPreference.KEY) TouchSoundPreference.STORAGE_KEY else key
-
-    override fun contains(key: String): Boolean = super.contains(mapKey(key))
-
-    override fun <T : Any> getValue(key: String, valueType: Class<T>): T? =
-        super.getValue(mapKey(key), valueType)
-
-    override fun getBoolean(key: String): Boolean? = super.getBoolean(mapKey(key))
+        SettingsSystemStore.get(context).apply { setDefaultValue(TouchSoundPreference.KEY, true) }
 
     override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {
-        super.setValue(mapKey(key), valueType, value)
+        super.setValue(key, valueType, value)
         val isChecked = getBoolean(key)
         job?.cancel()
         job =
@@ -120,10 +104,6 @@ internal class TouchSoundStorage(private val context: Context) : KeyValueStoreDe
                     audioManager.unloadSoundEffects()
                 }
             }
-    }
-
-    override fun setBoolean(key: String, value: Boolean?) {
-        setValue(key, Boolean::class.javaObjectType, value)
     }
 }
 // LINT.ThenChange(TouchSoundPreferenceController.java)

@@ -124,7 +124,7 @@ open class ColorInversionScreen :
                 {
                     +AccessibilityShortcutPreference(
                         context = context,
-                        key = "prf_color_inversion_shortcut_enabled",
+                        key = "color_inversion_shortcut_key",
                         purpose = R.string.color_inversion_shortcut_key_purpose,
                         title = R.string.accessibility_display_inversion_shortcut_title,
                         componentName = COLOR_INVERSION_COMPONENT_NAME,

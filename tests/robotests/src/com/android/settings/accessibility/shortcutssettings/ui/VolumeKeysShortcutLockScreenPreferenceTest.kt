@@ -50,12 +50,7 @@ class VolumeKeysShortcutLockScreenPreferenceTest {
 
     @Test
     fun key() {
-        assertThat(preference.key).isEqualTo("prf_accessibility_shortcut_on_lockscreen_enabled")
-    }
-
-    @Test
-    fun storageKey() {
-        assertThat(preference.storageKey).isEqualTo(Settings.Secure.ACCESSIBILITY_SHORTCUT_ON_LOCK_SCREEN)
+        assertThat(preference.key).isEqualTo(Settings.Secure.ACCESSIBILITY_SHORTCUT_ON_LOCK_SCREEN)
     }
 
     @Test
@@ -76,6 +71,7 @@ class VolumeKeysShortcutLockScreenPreferenceTest {
 
         val store = preference.storage(context)
 
+        assertThat(store).isInstanceOf(SettingsSecureStore::class.java)
         assertThat(store.getBoolean(preference.key)).isTrue()
     }
 
@@ -85,6 +81,7 @@ class VolumeKeysShortcutLockScreenPreferenceTest {
 
         val store = preference.storage(context)
 
+        assertThat(store).isInstanceOf(SettingsSecureStore::class.java)
         assertThat(store.getBoolean(preference.key)).isFalse()
     }
 

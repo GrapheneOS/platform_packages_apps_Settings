@@ -31,7 +31,7 @@ import com.android.settingslib.preference.PreferenceBinding
 class KernelVersionPreference : PersistentPreference<String>, PreferenceMetadata, PreferenceSummaryProvider, PreferenceBinding {
 
     override val key: String
-        get() = "prf_kernel_version"
+        get() = "kernel_version"
 
     override val purpose: Int
         get() = R.string.kernel_version_purpose

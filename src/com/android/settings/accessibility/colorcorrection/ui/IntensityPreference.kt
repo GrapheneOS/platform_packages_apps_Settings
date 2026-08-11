@@ -22,7 +22,6 @@ import android.view.accessibility.AccessibilityManager
 import androidx.preference.Preference
 import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.settings.R
-import com.android.settings.utils.withKeyMapping
 import com.android.settings.accessibility.shared.utils.DebounceConfigurationChangeCommitController
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
@@ -55,16 +54,13 @@ class IntensityPreference(context: Context) :
     private var settingsKeyedObserver: KeyedObserver<String>? = null
     private val dataStore: KeyValueStore by lazy {
         SettingsSecureStore.get(context).apply {
-            setDefaultValue(STORAGE_KEY, DEFAULT_SATURATION_LEVEL)
+            setDefaultValue(KEY, DEFAULT_SATURATION_LEVEL)
             setDefaultValue(SETTING_KEY_COLOR_CORRECTION_MODE, DEFAULT_MODE)
-        }.withKeyMapping(KEY, STORAGE_KEY)
+        }
     }
 
     override val key: String
         get() = KEY
-
-    override val storageKey: String
-        get() = STORAGE_KEY
 
     override val purpose: Int
         get() = R.string.accessibility_display_daltonizer_saturation_level_purpose
@@ -182,7 +178,7 @@ class IntensityPreference(context: Context) :
                 observer,
                 HandlerExecutor.main,
             )
-            dataStore.addObserver(STORAGE_KEY, observer, HandlerExecutor.main)
+            dataStore.addObserver(KEY, observer, HandlerExecutor.main)
         }
     }
 
@@ -190,7 +186,7 @@ class IntensityPreference(context: Context) :
         settingsKeyedObserver?.let { observer ->
             dataStore.removeObserver(SETTING_KEY_COLOR_CORRECTION_MODE, observer)
             dataStore.removeObserver(SETTING_KEY_COLOR_CORRECTION_ENABLED, observer)
-            dataStore.removeObserver(STORAGE_KEY, observer)
+            dataStore.removeObserver(KEY, observer)
         }
         settingsKeyedObserver = null
         debounceCommitController?.cancelPendingCommit()
@@ -215,8 +211,7 @@ class IntensityPreference(context: Context) :
         private const val CONDITION_DESCRIPTION =
             "Color correction must be enabled and the mode must not be grayscale."
 
-        internal const val KEY = "prf_color_correction_saturation"
-        internal const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL
+        internal const val KEY = Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL
         private const val SETTING_KEY_COLOR_CORRECTION_ENABLED =
             Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED
         private const val SETTING_KEY_COLOR_CORRECTION_MODE =

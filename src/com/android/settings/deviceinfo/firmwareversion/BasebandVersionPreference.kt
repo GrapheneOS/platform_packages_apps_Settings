@@ -39,7 +39,7 @@ class BasebandVersionPreference :
     PreferenceBinding {
 
     override val key: String
-        get() = "prf_base_band"
+        get() = "base_band"
 
     override val purpose: Int
         get() = R.string.base_band_purpose
