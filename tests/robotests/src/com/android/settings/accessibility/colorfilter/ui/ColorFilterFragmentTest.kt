@@ -18,6 +18,10 @@ package com.android.settings.accessibility.colorfilter.ui
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import android.view.accessibility.Flags
 import androidx.fragment.app.FragmentFactory
 import androidx.fragment.app.testing.FragmentScenario
 import androidx.lifecycle.Lifecycle
@@ -28,6 +32,7 @@ import com.android.settingslib.datastore.SettingsSecureStore
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -36,6 +41,9 @@ import org.robolectric.annotation.Config
 /** Tests for [ColorFilterFragment]. */
 @RunWith(RobolectricTestRunner::class)
 class ColorFilterFragmentTest {
+
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
     private val context: Context = ApplicationProvider.getApplicationContext()
     private var fragScenario: FragmentScenario<ColorFilterFragment>? = null
     private var fragment: ColorFilterFragment? = null
@@ -167,6 +175,22 @@ class ColorFilterFragmentTest {
 
     private fun isSettingEnabled(): Boolean? =
         SettingsSecureStore.get(context).getBoolean(ColorFilterDataStore.KEY_ENABLED)
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
+    fun searchIndexProvider_flagEnabled_doesNotSuppressKeys() {
+        val nonIndexableKeys =
+            ColorFilterFragment.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeys(context)
+        assertThat(nonIndexableKeys).doesNotContain(ColorFilterDataStore.PREF_KEY_ENABLED)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
+    fun searchIndexProvider_flagDisabled_suppressesAllKeys() {
+        val nonIndexableKeys =
+            ColorFilterFragment.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeys(context)
+        assertThat(nonIndexableKeys).contains(ColorFilterDataStore.PREF_KEY_ENABLED)
+    }
 
     private class TestFragment : ColorFilterFragment() {
         fun testGetPreferenceScreenResId(): Int = getPreferenceScreenResId()
