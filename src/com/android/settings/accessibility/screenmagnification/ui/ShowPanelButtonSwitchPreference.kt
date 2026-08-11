@@ -27,7 +27,6 @@ import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.FULLSCREEN
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.accessibility.extensions.isWindowMagnificationSupported
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
@@ -56,11 +55,7 @@ class ShowPanelButtonSwitchPreference :
 
     private lateinit var lifecycleContext: PreferenceLifecycleContext
 
-    override val storageKey: String
-        get() = STORAGE_KEY
-
-    override fun storage(context: Context): KeyValueStore =
-        SettingsSecureStore.get(context).withKeyMapping(KEY, STORAGE_KEY)
+    override fun storage(context: Context): KeyValueStore = SettingsSecureStore.get(context)
 
     override fun getReadPermissions(context: Context) = SettingsSecureStore.getReadPermissions()
 
@@ -151,7 +146,6 @@ class ShowPanelButtonSwitchPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_magnification_show_panel_button_enabled"
-        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_PANEL_BUTTON_ENABLED
+        const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_PANEL_BUTTON_ENABLED
     }
 }
