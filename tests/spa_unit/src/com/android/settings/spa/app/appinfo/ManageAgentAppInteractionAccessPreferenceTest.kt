@@ -17,7 +17,6 @@ package com.android.settings.spa.app.appinfo
 
 import android.app.AppInteractionManager
 import android.content.Context
-import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.os.UserManager
@@ -37,6 +36,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.dx.mockito.inline.extended.ExtendedMockito
 import com.android.settings.R
 import com.android.settingslib.spa.testutils.delay
+import com.android.settingslib.utils.StringUtil
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
@@ -57,8 +57,8 @@ import org.mockito.quality.Strictness
 
 @RunWith(AndroidJUnit4::class)
 class ManageAgentAppInteractionAccessPreferenceTest {
-    @get:Rule val composeTestRule = createComposeRule()
-    @get:Rule val checkFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
+    @get:Rule(order = 0) val checkFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
+    @get:Rule(order = 1) val composeTestRule = createComposeRule()
 
     @Mock private lateinit var appInteractionManager: AppInteractionManager
     @Mock private lateinit var packageManager: PackageManager
@@ -80,7 +80,9 @@ class ManageAgentAppInteractionAccessPreferenceTest {
                 .startMocking()
         whenever(context.getSystemService(Context.APP_INTERACTION_SERVICE))
             .thenReturn(appInteractionManager)
-        doReturn(listOf(PACKAGE_NAME)).whenever(appInteractionManager).interactorPackageNames
+        doReturn(emptyMap<String, Int>())
+            .whenever(appInteractionManager)
+            .getInteractorAccessFlags(any())
         whenever(context.packageManager).thenReturn(packageManager)
         doReturn(false).whenever(packageManager).hasSystemFeature(any())
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
@@ -104,7 +106,11 @@ class ManageAgentAppInteractionAccessPreferenceTest {
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
+                StringUtil.getIcuPluralsString(
+                    context,
+                    0,
+                    R.string.manage_agent_app_interaction_access_settings_summary,
+                )
             )
             .assertDoesNotExist()
     }
@@ -121,7 +127,11 @@ class ManageAgentAppInteractionAccessPreferenceTest {
             .assertIsDisplayed()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
+                StringUtil.getIcuPluralsString(
+                    context,
+                    0,
+                    R.string.manage_agent_app_interaction_access_settings_summary,
+                )
             )
             .assertIsDisplayed()
     }
@@ -129,7 +139,7 @@ class ManageAgentAppInteractionAccessPreferenceTest {
     @Test
     @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun content_display_invalidAgent_flagEnabled() {
-        doReturn(emptyList<String>()).whenever(appInteractionManager).interactorPackageNames
+        doReturn(null).whenever(appInteractionManager).getInteractorAccessFlags(any())
 
         setContent()
 
@@ -140,7 +150,11 @@ class ManageAgentAppInteractionAccessPreferenceTest {
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
+                StringUtil.getIcuPluralsString(
+                    context,
+                    0,
+                    R.string.manage_agent_app_interaction_access_settings_summary,
+                )
             )
             .assertDoesNotExist()
     }
@@ -159,7 +173,11 @@ class ManageAgentAppInteractionAccessPreferenceTest {
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
+                StringUtil.getIcuPluralsString(
+                    context,
+                    0,
+                    R.string.manage_agent_app_interaction_access_settings_summary,
+                )
             )
             .assertDoesNotExist()
     }
@@ -182,7 +200,11 @@ class ManageAgentAppInteractionAccessPreferenceTest {
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
+                StringUtil.getIcuPluralsString(
+                    context,
+                    0,
+                    R.string.manage_agent_app_interaction_access_settings_summary,
+                )
             )
             .assertDoesNotExist()
     }
@@ -197,7 +219,8 @@ class ManageAgentAppInteractionAccessPreferenceTest {
         val intent =
             argumentCaptor { verify(context).startActivityAsUser(capture(), any()) }.firstValue
         assertThat(intent.action).isEqualTo(AppInteractionManager.ACTION_MANAGE_INTERACTOR_ACCESS)
-        assertThat(intent.getStringExtra(Intent.EXTRA_PACKAGE_NAME)).isEqualTo(PACKAGE_NAME)
+        assertThat(intent.getStringExtra(AppInteractionManager.EXTRA_INTERACTOR_PACKAGE_NAME))
+            .isEqualTo(PACKAGE_NAME)
     }
 
     private fun setContent() {

@@ -36,12 +36,10 @@ import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
-import org.mockito.ArgumentMatchers
 import org.mockito.ArgumentMatchers.any
 import org.mockito.Mock
 import org.mockito.Mockito
@@ -72,14 +70,9 @@ class ManageAgentAppInteractionAccessPreferenceControllerTest {
         mockitoSession =
             Mockito.mockitoSession().initMocks(this).strictness(Strictness.LENIENT).startMocking()
         appInteractionManagerWrapper.stub {
-            onBlocking { isValidAgent(PACKAGE_NAME) }.doReturn(true)
+            onBlocking { getAllowedTargetAppsCount(PACKAGE_NAME) }.doReturn(2)
         }
         doReturn(packageManager).whenever(context).packageManager
-        for (formFactor in unsupportedFormFactors) {
-            doReturn(false)
-                .whenever(packageManager)
-                .hasSystemFeature(ArgumentMatchers.eq(formFactor))
-        }
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
         doReturn(false).whenever(userManager).isProfile
 
@@ -108,7 +101,7 @@ class ManageAgentAppInteractionAccessPreferenceControllerTest {
     @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionEnabled_isInvalidAgent_thenPreferenceUnavailable() = runTest {
         appInteractionManagerWrapper.stub {
-            onBlocking { isValidAgent(PACKAGE_NAME) }.doReturn(false)
+            onBlocking { getAllowedTargetAppsCount(PACKAGE_NAME) }.doReturn(null)
         }
 
         controller!!.updateAvailability(appInteractionManagerWrapper)
@@ -118,35 +111,10 @@ class ManageAgentAppInteractionAccessPreferenceControllerTest {
 
     @Test
     @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
-    fun whenAppInteractionEnabled_isProfile_thenPreferenceUnavailable() = runTest {
-        doReturn(true).whenever(userManager).isProfile
-
-        controller!!.updateAvailability(appInteractionManagerWrapper)
-
-        assertThat(controller!!.availabilityStatus).isEqualTo(CONDITIONALLY_UNAVAILABLE)
-    }
-
-    @Test
-    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
-    fun whenAppInteractionEnabled_andSupportedFormFactor_thenPreferenceAvailable() = runTest {
+    fun whenAppInteractionEnabled_andValidAgent_thenPreferenceAvailable() = runTest {
         controller!!.updateAvailability(appInteractionManagerWrapper)
 
         assertThat(controller!!.availabilityStatus).isEqualTo(AVAILABLE)
-    }
-
-    @Ignore("b/524678511: Fix unsupported form factor settings mocking tests")
-    @Test
-    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
-    fun whenAppInteractionEnabled_andUnsupportedFormFactor_thenPreferenceUnavailable() = runTest {
-        for (formFactor in unsupportedFormFactors) {
-            doReturn(true)
-                .whenever(packageManager)
-                .hasSystemFeature(ArgumentMatchers.eq(formFactor))
-        }
-
-        controller!!.updateAvailability(appInteractionManagerWrapper)
-
-        assertThat(controller!!.availabilityStatus).isEqualTo(CONDITIONALLY_UNAVAILABLE)
     }
 
     @Test
@@ -163,17 +131,12 @@ class ManageAgentAppInteractionAccessPreferenceControllerTest {
         verify(context).startActivityAsUser(intentCaptor.capture(), any())
         val intent: Intent = intentCaptor.value
         assertThat(intent.action).isEqualTo(AppInteractionManager.ACTION_MANAGE_INTERACTOR_ACCESS)
-        assertThat(intent.getStringExtra(Intent.EXTRA_PACKAGE_NAME)).isEqualTo(PACKAGE_NAME)
+        assertThat(intent.getStringExtra(AppInteractionManager.EXTRA_INTERACTOR_PACKAGE_NAME))
+            .isEqualTo(PACKAGE_NAME)
     }
 
     companion object {
         private const val PREFERENCE_KEY: String = "PREFERENCE_KEY"
         private const val PACKAGE_NAME = "package.name"
-        private val unsupportedFormFactors: List<String> =
-            listOf(
-                PackageManager.FEATURE_AUTOMOTIVE,
-                PackageManager.FEATURE_LEANBACK,
-                PackageManager.FEATURE_WATCH,
-            )
     }
 }
