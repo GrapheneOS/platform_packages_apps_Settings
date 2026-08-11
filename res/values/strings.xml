@@ -11643,6 +11643,28 @@
     <string name="pcc_audit_log_disable_confirm_positive">Turn Off</string>
     <!-- Title for the query summary in audit log. [CHAR LIMIT=50] -->
     <string name="pcc_query_summary">Query summary</string>
+     <!-- Introduction for viewing the PCC audit log summary page. [CHAR LIMIT=50] -->
+    <string name="pcc_audit_log_summary_introduction">Summary of data leaving Private Compute Core to your default digital assistant.\n\nProactive Assistance settings</string>
+    <!-- Label for Request Sent details in PCC audit log entry details. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_summary_details_request_sent">Request Sent</string>
+    <!-- Label for Response details in PCC audit log entry details. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_summary_details_response">Response</string>
+    <!-- Label for Foreground App details in PCC audit log entry details. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_summary_details_foreground_app">Foreground app</string>
+    <!-- Label for Default Digital Assistant details in PCC audit log entry details. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_summary_details_digital_assistant">Default digital assistant</string>
+    <!-- Label for Request Sent header in PCC audit log entry details. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_details_request_sent_header">Request Sent</string>
+    <!-- Label for Response header in PCC audit log entry details. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_details_response_header">Response</string>
+    <!-- Label for Foreground App header in PCC audit log entry details. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_details_foreground_app_header">Foreground app</string>
+    <!-- Label for Default Digital Assistant header in PCC audit log entry details. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_details_digital_assistant_header">Default digital assistant</string>
+    <!-- Label for the title of each entry in the PCC audit log viewer. [CHAR LIMIT=100] -->
+    <string name="pcc_audit_log_viewer_entry_title"><xliff:g id="timestamp" example="10:15 AM">%1$s</xliff:g></string>
+    <!-- Label for the show more entries button in the PCC audit log viewer. [CHAR LIMIT=50] -->
+    <string name="pcc_audit_log_show_more_entries">{count, plural, one{<xliff:g id="count" example="1">{count}</xliff:g> More item} other{<xliff:g id="count" example="10">{count}</xliff:g> More items}}</string>
     <!-- Label for 'Unknown' state in PCC audit log entry details. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_label_unknown">Unknown</string>
     <!-- Label for 'Actor' parameter in PCC audit log entry details. [CHAR LIMIT=30] -->

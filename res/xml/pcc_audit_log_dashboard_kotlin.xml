@@ -66,7 +66,7 @@
             android:key="pcc_proactive_assistance_preference"
             android:title="@string/pcc_proactive_assistance_preference_title"
             android:summary="@string/pcc_proactive_assistance_preference_summary"
-            android:fragment="com.android.settings.privacy.pcc.AuditLogViewerFragment" />
+            android:fragment="com.android.settings.privacy.pcc.AuditLogViewerFragmentKotlin" />
     </PreferenceCategory>
 
     <com.android.settingslib.widget.ZeroStatePreference
