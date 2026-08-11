@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Az eszköz zárolásának feloldása"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Kiválasztotta, hogy ujjlenyomattal is feloldhassa telefonját. Ha most kihagyja a lépéseket, később kell majd beállítania a funkciót. Ez hozzávetőlegesen egy percet vesz igénybe."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Kiválasztotta, hogy ujjlenyomattal is feloldhassa eszközét. Ha most kihagyja a lépéseket, később kell majd beállítania a funkciót. Ez hozzávetőlegesen egy percet vesz igénybe."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Minta védi a telefonját, ha elveszik, vagy ha ellopják."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Minta védi az eszközét, ha elveszik, vagy ha ellopják."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Minta védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt is. Nem tudja majd hitelesítésre használni az ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Minta védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt is. Nem tudja majd hitelesítésre használni az ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Minta védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Minta védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Minta védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt. Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát és ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Minta védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt. Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát és ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"PIN-kód védi a telefonját, ha elveszik, vagy ha ellopják."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"PIN-kód védi az eszközét, ha elveszik, vagy ha ellopják."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"PIN-kód védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt is. Nem tudja majd hitelesítésre használni az ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"PIN-kód védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt is. Nem tudja majd hitelesítésre használni az ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"PIN-kód védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"PIN-kód védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"PIN-kód védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt. Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát és ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"PIN-kód védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt. Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát és ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Jelszó védi a telefonját, ha elveszik, vagy ha ellopják."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Jelszó védi az eszközt, ha elveszik, vagy ha ellopják."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Jelszó védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt is. Nem tudja majd hitelesítésre használni az ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Jelszó védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt is. Nem tudja majd hitelesítésre használni az ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Jelszó védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Jelszó védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Jelszó védi a telefonját, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt. Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát és ujjlenyomatát az appokban."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Jelszó védi az eszközét, ha elveszik, vagy ha ellopják.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ezzel törli az eszközön tárolt ujjlenyomatmodellt. Arcmodellje is véglegesen és biztonságosan törölve lesz. Nem tudja majd hitelesítésre használni az arcát és ujjlenyomatát az appokban."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Az eszköz védelmi funkcióit nem lehet bekapcsolni. Nem fogja tudni megakadályozni, hogy mások használják a táblagépet, ha elveszett, ellopták vagy visszaállították."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Az eszköz védelmi funkcióit nem lehet bekapcsolni. Nem fogja tudni megakadályozni, hogy mások használják az eszközt, ha elveszett, ellopták vagy visszaállították."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Az eszköz védelmi funkcióit nem lehet bekapcsolni. Nem fogja tudni megakadályozni, hogy mások használják a telefont ha elveszett, ellopták vagy visszaállították."</string>

@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Avaa laitteen lukitus"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Olet valinnut sormenjäljen yhdeksi tavaksi avata puhelimen lukitus. Jos ohitat tämän nyt, sinun on otettava se käyttöön myöhemmin. Käyttöönottoon kuluu vain noin minuutti."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Olet valinnut sormenjäljen yhdeksi tavaksi avata laitteen lukitus. Jos ohitat tämän nyt, sinun on otettava se käyttöön myöhemmin. Käyttöönottoon kuluu vain noin minuutti."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Kuvio suojaa puhelintasi, jos se katoaa tai varastetaan"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Kuvio suojaa laitettasi, jos se katoaa tai varastetaan"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Kuvio suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa myös laitteelle tallennetun sormenjälkimallin. Et voi käyttää sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Kuvio suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa myös laitteelle tallennetun sormenjälkimallin. Et voi käyttää sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Kuvio suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Kuvio suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Kuvio suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa laitteelle tallennetun sormenjälkimallin. Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi tai sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Kuvio suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa laitteelle tallennetun sormenjälkimallin. Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi tai sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"PIN-koodi suojaa puhelintasi, jos se katoaa tai varastetaan"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"PIN-koodi suojaa laitettasi, jos se katoaa tai varastetaan"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"PIN-koodi suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa myös laitteelle tallennetun sormenjälkimallin. Et voi käyttää sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"PIN-koodi suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa myös laitteelle tallennetun sormenjälkimallin. Et voi käyttää sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"PIN-koodi suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"PIN-koodi suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"PIN-koodi suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa laitteelle tallennetun sormenjälkimallin. Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi tai sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"PIN-koodi suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa laitteelle tallennetun sormenjälkimallin. Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi tai sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Salasana suojaa puhelintasi, jos se katoaa tai varastetaan"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Salasana suojaa laitettasi, jos se katoaa tai varastetaan"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Salasana suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa myös laitteelle tallennetun sormenjälkimallin. Et voi käyttää sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Salasana suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa myös laitteelle tallennetun sormenjälkimallin. Et voi käyttää sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Salasana suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Salasana suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Salasana suojaa puhelintasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa laitteelle tallennetun sormenjälkimallin. Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi tai sormenjälkeäsi todentamiseen sovelluksissa."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Salasana suojaa laitettasi, jos se katoaa tai varastetaan.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Tämä poistaa laitteelle tallennetun sormenjälkimallin. Myös kasvomalli poistetaan pysyvästi ja turvallisesti. Et voi käyttää kasvojasi tai sormenjälkeäsi todentamiseen sovelluksissa."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Laitteen suojausominaisuuksia ei oteta käyttöön. Et voi estää tabletin käyttöä, jos se varastetaan, katoaa tai sen tiedot pyyhitään."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Laitteen suojausominaisuuksia ei oteta käyttöön. Et voi estää laitteen käyttöä, jos se varastetaan, katoaa tai sen tiedot pyyhitään."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Laitteen suojausominaisuuksia ei oteta käyttöön. Et voi estää puhelimen käyttöä, jos se varastetaan, katoaa tai sen tiedot pyyhitään."</string>

@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Atrakinti įrenginį"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Pasirinkote naudoti piršto atspaudą kaip vieną iš telefono atrakinimo būdų. Jei praleisite dabar, turėsite nustatyti funkciją vėliau. Nustatymas užtruks tik apie minutę."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Pasirinkote naudoti piršto atspaudą kaip vieną iš įrenginio atrakinimo būdų. Jei praleisite dabar, turėsite nustatyti funkciją vėliau. Nustatymas užtruks tik apie minutę."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Atrakinimo piešinys apsaugo pamestą ar pavogtą telefoną"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Atrakinimo piešinys apsaugo pamestą ar pavogtą įrenginį"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Atrakinimo piešinys apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, įrenginyje ištrinamas išsaugotas piršto atspaudo modelis. Negalėsite naudoti piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Atrakinimo piešinys apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, įrenginyje ištrinamas išsaugotas piršto atspaudo modelis. Negalėsite naudoti piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Atrakinimo piešinys apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Atrakinimo piešinys apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Atrakinimo piešinys apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Įrenginyje išsaugotas piršto atspaudo modelis ištrinamas. Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido ar piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Atrakinimo piešinys apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Įrenginyje išsaugotas piršto atspaudo modelis ištrinamas. Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido ar piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"PIN kodas apsaugo pamestą ar pavogtą telefoną"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"PIN kodas apsaugo pamestą ar pavogtą įrenginį"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"PIN kodas apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, įrenginyje ištrinamas išsaugotas piršto atspaudo modelis. Negalėsite naudoti piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"PIN kodas apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, įrenginyje ištrinamas išsaugotas piršto atspaudo modelis. Negalėsite naudoti piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"PIN kodas apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"PIN kodas apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"PIN kodas apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Įrenginyje išsaugotas piršto atspaudo modelis ištrinamas. Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido ar piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"PIN kodas apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Įrenginyje išsaugotas piršto atspaudo modelis ištrinamas. Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido ar piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Slaptažodis apsaugo pamestą ar pavogtą telefoną"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Slaptažodis apsaugo pamestą ar pavogtą įrenginį"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Slaptažodis apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, įrenginyje ištrinamas išsaugotas piršto atspaudo modelis. Negalėsite naudoti piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Slaptažodis apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, įrenginyje ištrinamas išsaugotas piršto atspaudo modelis. Negalėsite naudoti piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Slaptažodis apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Slaptažodis apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Slaptažodis apsaugo pamestą ar pavogtą telefoną.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Įrenginyje ištrinamas išsaugotas piršto atspaudo modelis. Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido ar piršto atspaudo tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Slaptažodis apsaugo pamestą ar pavogtą įrenginį.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Įrenginyje ištrinamas išsaugotas piršto atspaudo modelis. Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido ar piršto atspaudo tapatybei nustatyti programose."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Įrenginio apsaugos funkcijos nebus įjungtos. Negalėsite užtikrinti, kad kiti asmenys negalėtų pasinaudoti planšetiniu kompiuteriu, jei jis bus pavogtas ar nustatytas iš naujo arba jį pamesite."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Įrenginio apsaugos funkcijos nebus įjungtos. Negalėsite užtikrinti, kad kiti asmenys negalėtų pasinaudoti įrenginiu, jei jis bus pavogtas ar nustatytas iš naujo arba jį pamesite."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Įrenginio apsaugos funkcijos nebus įjungtos. Negalėsite užtikrinti, kad kiti asmenys negalėtų pasinaudoti telefonu, jei jis bus pavogtas ar nustatytas iš naujo arba jį pamesite."</string>
