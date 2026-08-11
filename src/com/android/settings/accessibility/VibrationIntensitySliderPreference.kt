@@ -49,7 +49,6 @@ import kotlin.math.min
 open class VibrationIntensitySliderPreference(
     context: Context,
     override val key: String,
-    override val storageKey: String,
     @StringRes override val purpose: Int,
     @Usage val vibrationUsage: Int,
     @StringRes override val title: Int = 0,
@@ -64,7 +63,7 @@ open class VibrationIntensitySliderPreference(
         VibrationIntensitySettingsStore(
             context,
             preferenceKey = key,
-            settingsProviderKey = storageKey,
+            settingsProviderKey = key,
             vibrationUsage,
         )
     }

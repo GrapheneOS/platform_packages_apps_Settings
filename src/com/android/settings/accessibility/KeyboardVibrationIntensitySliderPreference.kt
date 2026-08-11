@@ -31,7 +31,6 @@ class KeyboardVibrationIntensitySliderPreference(context: Context) :
     VibrationIntensitySliderPreference(
         context = context,
         key = KEY,
-        storageKey = STORAGE_KEY,
         purpose = R.string.keyboard_vibration_intensity_purpose,
         vibrationUsage = VibrationAttributes.USAGE_IME_FEEDBACK,
         title = R.string.accessibility_keyboard_vibration_title,
@@ -50,8 +49,6 @@ class KeyboardVibrationIntensitySliderPreference(context: Context) :
 
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
-    override fun dependencies(context: Context) = arrayOf("prf_vibration_enabled")
-
     override fun isAvailable(context: Context): Boolean {
         val isVibrationSupported = context.resources.getBoolean(
             com.android.internal.R.bool.config_keyboardVibrationSettingsSupported
@@ -63,8 +60,7 @@ class KeyboardVibrationIntensitySliderPreference(context: Context) :
     }
 
     companion object {
-        const val KEY = "prf_keyboard_vibration_intensity"
-        const val STORAGE_KEY = Settings.System.KEYBOARD_VIBRATION_INTENSITY
+        const val KEY = Settings.System.KEYBOARD_VIBRATION_INTENSITY
     }
 }
 // LINT.ThenChange(KeyboardVibrationIntensitySliderPreferenceController.java)

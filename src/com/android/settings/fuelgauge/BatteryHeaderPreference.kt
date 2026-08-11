@@ -139,7 +139,7 @@ class BatteryHeaderPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        private const val KEY = "prf_battery_value"
+        private const val KEY = "battery_header"
         private const val BATTERY_MAX_LEVEL: Long = 100L
 
         private fun quickUpdateHeaderPreference(preference: UsageProgressBarPreference) {

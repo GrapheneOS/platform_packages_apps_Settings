@@ -40,7 +40,6 @@ class HearingDeviceAudioRoutingSwitchPreferenceTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val key = "test_key"
-    private val bindingKey = "hearing_device_notification_routing"
     private val settingsKey = "Settings.Secure.HEARING_AID_RINGTONE_ROUTING"
     private val testTitleRes = R.string.accessibility_hearing_device_notification_routing_title
     private val testSummaryOnRes =
@@ -54,7 +53,6 @@ class HearingDeviceAudioRoutingSwitchPreferenceTest {
         HearingDeviceAudioRoutingSwitchPreference(
             context,
             key,
-            bindingKey,
             settingsKey,
             testTitleRes,
             testSummaryOnRes,

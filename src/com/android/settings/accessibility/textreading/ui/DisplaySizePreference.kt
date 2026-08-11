@@ -225,6 +225,6 @@ internal class DisplaySizePreference(
     }
 
     companion object {
-        const val KEY = "prf_display_size"
+        const val KEY = "display_size"
     }
 }
