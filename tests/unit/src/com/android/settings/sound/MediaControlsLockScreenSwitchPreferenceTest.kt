@@ -35,7 +35,7 @@ import org.junit.runner.RunWith
 class MediaControlsLockScreenSwitchPreferenceTest {
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private var originalValue: Boolean? = null
-    private val key = MediaControlsLockscreenSwitchPreference.STORAGE_KEY
+    private val key = MediaControlsLockscreenSwitchPreference.KEY
 
     private val preference = MediaControlsLockscreenSwitchPreference()
 

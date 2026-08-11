@@ -420,12 +420,12 @@ abstract class VibrationIntensitySliderPreferenceTestCase {
         }
     }
 
-    private fun getRawStoredValue() = SettingsSystemStore.get(context).getInt(preference.storageKey)
+    private fun getRawStoredValue() = SettingsSystemStore.get(context).getInt(preference.key)
 
     private fun setMainSwitchValue(value: Boolean?) =
         SettingsSystemStore.get(context).setBoolean(VIBRATE_ON, value)
 
-    protected fun setValue(value: Int?) = preference.storage(context).setInt(preference.storageKey, value)
+    protected fun setValue(value: Int?) = preference.storage(context).setInt(preference.key, value)
 
     protected fun createWidget(): SliderPreference = preference.createAndBindWidget(context)
 

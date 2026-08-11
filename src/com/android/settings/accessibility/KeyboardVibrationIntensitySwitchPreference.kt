@@ -37,7 +37,6 @@ class KeyboardVibrationIntensitySwitchPreference(
     VibrationIntensitySwitchPreference(
         context = context,
         key = key,
-        bindingKey = "toggle_keyboard_vibration_intensity",
         purpose = purpose,
         settingsProviderKey = KEYBOARD_VIBRATION_INTENSITY,
         mainSwitchPreferenceKey = mainSwitchPreferenceKey,

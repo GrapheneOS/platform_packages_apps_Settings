@@ -63,7 +63,7 @@ class RampingRingerVibrationSwitchPreference(
     private val storage by lazy {
         VibrationToggleSettingsStore(
             context,
-            preferenceKey = bindingKey,
+            preferenceKey = key,
             settingsProviderKey = APPLY_RAMPING_RINGER,
             dependencyStore =
                 VibrationIntensitySettingsStore(
@@ -74,9 +74,6 @@ class RampingRingerVibrationSwitchPreference(
                 ),
         )
     }
-
-    override val bindingKey: String
-        get() = "toggle_apply_ramping_ringer"
 
     override val keywords: Int
         get() = R.string.keywords_ramping_ringer_vibration
@@ -114,7 +111,6 @@ class RampingRingerVibrationSwitchPreference(
             // in the same screen. Use ring vibration intensity for this preview.
             preference.context.playVibrationSettingsPreview(USAGE_RINGTONE)
         }
-        storage(preference.context).setBoolean(bindingKey, enabled)
         return true
     }
 
