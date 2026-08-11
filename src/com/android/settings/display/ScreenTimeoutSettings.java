@@ -18,6 +18,7 @@ package com.android.settings.display;
 
 import static android.app.admin.DevicePolicyResources.Strings.Settings.OTHER_OPTIONS_DISABLED_BY_ADMIN;
 import static android.hardware.SensorPrivacyManager.Sensors.CAMERA;
+import static android.provider.Settings.Secure.CONTEXTUAL_SCREEN_TIMEOUT_ENABLED;
 import static android.provider.Settings.System.SCREEN_OFF_TIMEOUT;
 
 import static com.android.settings.display.UtilsKt.isAdaptiveSleepSupported;
@@ -75,7 +76,7 @@ public class ScreenTimeoutSettings extends RadioButtonPickerFragment
         implements HelpResourceProvider {
     private static final String TAG = "ScreenTimeout";
 
-    private static final String KEY_ADAPTIVE_TIMEOUT = "prf_adaptive_timeout_enabled";
+    private static final String KEY_ADAPTIVE_TIMEOUT = CONTEXTUAL_SCREEN_TIMEOUT_ENABLED;
 
     /** If there is no setting in the provider, use this. */
     public static final int FALLBACK_SCREEN_TIMEOUT_VALUE = 30000;

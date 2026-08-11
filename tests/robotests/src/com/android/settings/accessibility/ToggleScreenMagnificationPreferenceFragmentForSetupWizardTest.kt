@@ -73,6 +73,6 @@ class ToggleScreenMagnificationPreferenceFragmentForSetupWizardTest :
     }
 
     companion object {
-        private const val SHORTCUT_PREF_KEY = "prf_magnification_shortcut_enabled"
+        private const val SHORTCUT_PREF_KEY = "magnification_shortcut_preference"
     }
 }

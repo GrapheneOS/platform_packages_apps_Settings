@@ -35,7 +35,7 @@ class SimpleBuildNumberPreference :
     PersistentPreference<String>, PreferenceMetadata, PreferenceSummaryProvider, PreferenceBinding {
 
     override val key: String
-        get() = "prf_os_build_number"
+        get() = "os_build_number"
 
     override val purpose: Int
         get() = R.string.os_build_number_purpose

@@ -62,9 +62,6 @@ class AdaptiveSleepPreference :
     override val key: String
         get() = KEY
 
-    override val storageKey: String
-        get() = STORAGE_KEY
-
     override val purpose: Int
         get() = R.string.adaptive_sleep_purpose
 
@@ -130,21 +127,8 @@ class AdaptiveSleepPreference :
         override val keyValueStoreDelegate
             get() = settingsStore
 
-        private fun mapKey(key: String) = if (key == KEY) STORAGE_KEY else key
-
-        override fun contains(key: String): Boolean = settingsStore.contains(mapKey(key))
-
         override fun <T : Any> getValue(key: String, valueType: Class<T>) =
-            (context.canBeEnabled() && settingsStore.getBoolean(mapKey(key)) == true) as T
-
-        override fun getBoolean(key: String): Boolean? =
-            context.canBeEnabled() && settingsStore.getBoolean(mapKey(key)) == true
-
-        override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) =
-            settingsStore.setValue(mapKey(key), valueType, value)
-
-        override fun setBoolean(key: String, value: Boolean?) =
-            settingsStore.setBoolean(mapKey(key), value)
+            (context.canBeEnabled() && settingsStore.getBoolean(key) == true) as T
     }
 
     override fun onStart(context: PreferenceLifecycleContext) {
@@ -175,8 +159,7 @@ class AdaptiveSleepPreference :
     }
 
     companion object {
-        const val KEY = "prf_screen_attention_enabled"
-        const val STORAGE_KEY = Settings.Secure.ADAPTIVE_SLEEP
+        const val KEY = Settings.Secure.ADAPTIVE_SLEEP
 
         @Suppress("DEPRECATION")
         private fun Context.canBeEnabled() =

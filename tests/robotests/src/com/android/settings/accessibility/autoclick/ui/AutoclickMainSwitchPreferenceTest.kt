@@ -63,12 +63,7 @@ class AutoclickMainSwitchPreferenceTest {
 
     @Test
     fun key_isAutoClickEnabledSettingKey() {
-        assertThat(preference.key).isEqualTo("prf_accessibility_autoclick_enabled")
-    }
-
-    @Test
-    fun storageKey_isAutoClickEnabledStorageKey() {
-        assertThat(preference.storageKey).isEqualTo(Settings.Secure.ACCESSIBILITY_AUTOCLICK_ENABLED)
+        assertThat(preference.key).isEqualTo(Settings.Secure.ACCESSIBILITY_AUTOCLICK_ENABLED)
     }
 
     @Test
@@ -85,7 +80,7 @@ class AutoclickMainSwitchPreferenceTest {
 
     @Test
     fun storage_returnsSettingsSecureStore() {
-        assertThat(preference.storage(context)).isInstanceOf(com.android.settingslib.datastore.KeyValueStore::class.java)
+        assertThat(preference.storage(context)).isInstanceOf(SettingsSecureStore::class.java)
     }
 
     @Test

@@ -21,7 +21,6 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
@@ -38,9 +37,6 @@ class FollowKeyboardSwitchPreference :
         R.string.accessibility_screen_magnification_follow_keyboard_summary,
     ),
     PreferenceAvailabilityProvider {
-
-    override val storageKey
-        get() = STORAGE_KEY
 
     override fun storage(context: Context): KeyValueStore = context.dataStore
 
@@ -73,12 +69,8 @@ class FollowKeyboardSwitchPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_magnification_follow_keyboard_enabled"
-        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_FOLLOW_KEYBOARD_ENABLED
+        const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_FOLLOW_KEYBOARD_ENABLED
         private val Context.dataStore: KeyValueStore
-            get() =
-                SettingsSecureStore.get(this)
-                    .apply { setDefaultValue(STORAGE_KEY, true) }
-                    .withKeyMapping(KEY, STORAGE_KEY)
+            get() = SettingsSecureStore.get(this).apply { setDefaultValue(KEY, true) }
     }
 }

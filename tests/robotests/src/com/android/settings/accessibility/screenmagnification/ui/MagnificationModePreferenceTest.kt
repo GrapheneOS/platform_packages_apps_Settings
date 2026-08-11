@@ -57,12 +57,7 @@ class MagnificationModePreferenceTest {
 
     @Test
     fun key() {
-        assertThat(preference.key).isEqualTo("prf_magnification_mode")
-    }
-
-    @Test
-    fun storageKey() {
-        assertThat(preference.storageKey).isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CAPABILITY)
+        assertThat(preference.key).isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CAPABILITY)
     }
 
     @Test
