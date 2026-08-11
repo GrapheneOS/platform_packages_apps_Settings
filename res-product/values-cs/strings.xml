@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Odemknout zařízení"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Jako jeden ze způsobů odemknutí telefonu jste se rozhodli používat otisk prstu. Pokud nastavení přeskočíte, bude ho potřeba dokončit později. Nastavení trvá jen chviličku."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Jako jeden ze způsobů odemknutí zařízení jste se rozhodli používat otisk prstu. Pokud nastavení přeskočíte, bude ho potřeba dokončit později. Nastavení trvá jen chviličku."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Gesto chrání telefon v případě ztráty nebo odcizení"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Gesto chrání zařízení v případě ztráty nebo odcizení"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Gesto chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí také smažete model otisku prstu uložený v zařízení. Otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Gesto chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí také smažete model otisku prstu uložený v zařízení. Otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Gesto chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Bude také trvale a bezpečně smazán model obličeje. K ověření v aplikacích nebudete moci používat obličej."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Gesto chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Bude také trvale a bezpečně smazán model obličeje. K ověření v aplikacích nebudete moci používat obličej."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Gesto chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí smažete model otisku prstu uložený v zařízení. Bude také trvale a bezpečně smazán model obličeje. Obličej ani otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Gesto chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí smažete model otisku prstu uložený v zařízení. Bude také trvale a bezpečně smazán model obličeje. Obličej ani otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"PIN chrání telefon v případě ztráty nebo odcizení."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"PIN chrání zařízení v případě ztráty nebo odcizení."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"PIN chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí také smažete model otisku prstu uložený v zařízení. Otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"PIN chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí také smažete model otisku prstu uložený v zařízení. Otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"PIN chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Bude také trvale a bezpečně smazán model obličeje. K ověření v aplikacích nebudete moci používat obličej."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"PIN chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Bude také trvale a bezpečně smazán model obličeje. K ověření v aplikacích nebudete moci používat obličej."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"PIN chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí smažete model otisku prstu uložený v zařízení. Bude také trvale a bezpečně smazán model obličeje. Obličej ani otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"PIN chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí smažete model otisku prstu uložený v zařízení. Bude také trvale a bezpečně smazán model obličeje. Obličej ani otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Heslo chrání telefon v případě ztráty nebo odcizení"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Heslo chrání zařízení v případě ztráty nebo odcizení"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Heslo chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí také smažete model otisku prstu uložený v zařízení. Otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Heslo chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí také smažete model otisku prstu uložený v zařízení. Otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Heslo chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Bude také trvale a bezpečně smazán model obličeje. K ověření v aplikacích nebudete moci používat obličej."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Heslo chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Bude také trvale a bezpečně smazán model obličeje. K ověření v aplikacích nebudete moci používat obličej."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Heslo chrání telefon v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí smažete model otisku prstu uložený v zařízení. Bude také trvale a bezpečně smazán model obličeje. Obličej ani otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Heslo chrání zařízení v případě ztráty nebo odcizení.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Touto akcí smažete model otisku prstu uložený v zařízení. Bude také trvale a bezpečně smazán model obličeje. Obličej ani otisk prstu nebudete moci používat ani k ověřování v aplikacích."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Nebudou zapnuty funkce ochrany zařízení. V případě ztráty, odcizení nebo resetování tabletu nebudete moci ostatním zabránit v jeho používání."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Nebudou zapnuty funkce ochrany zařízení. V případě ztráty, odcizení nebo resetování zařízení nebudete moci ostatním zabránit v jeho používání."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Nebudou zapnuty funkce ochrany zařízení. V případě ztráty, odcizení nebo resetování telefonu nebudete moci ostatním zabránit v jeho používání."</string>

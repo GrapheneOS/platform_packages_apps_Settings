@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Откључавање уређаја"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Изабрали сте да користите отисак прста као један начин за откључавање телефона. Ако сада прескочите, мораћете касније да обавите ово подешавање. За подешавање је потребно само око минут времена."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Изабрали сте да користите отисак прста као један начин за откључавање уређаја. Ако сада прескочите, мораћете касније да обавите ово подешавање. За подешавање је потребно само око минут времена."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Шаблон штити телефон ако га изгубите или га неко украде"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Шаблон штити уређај ако га изгубите или га неко украде"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Шаблон штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише и модел отиска прста који је сачуван на уређају. Нећете моћи да потврђујете идентитет отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Шаблон штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише и модел отиска прста који је сачуван на уређају. Нећете моћи да потврђујете идентитет отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Шаблон штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Шаблон штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Шаблон штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише модел отиска прста који је сачуван на уређају. Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем нити отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Шаблон штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише модел отиска прста који је сачуван на уређају. Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем нити отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"PIN штити телефон ако га изгубите или га неко украде"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"PIN штити уређај ако га изгубите или га неко украде"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"PIN штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише и модел отиска прста који је сачуван на уређају. Нећете моћи да потврђујете идентитет отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"PIN штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише и модел отиска прста који је сачуван на уређају. Нећете моћи да потврђујете идентитет отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"PIN штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"PIN штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"PIN штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише модел отиска прста који је сачуван на уређају. Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем нити отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"PIN штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише модел отиска прста који је сачуван на уређају. Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем нити отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Лозинка штити телефон ако га изгубите или га неко украде"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Лозинка штити уређај ако га изгубите или га неко украде"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Лозинка штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише и модел отиска прста који је сачуван на уређају. Нећете моћи да потврђујете идентитет отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Лозинка штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише и модел отиска прста који је сачуван на уређају. Нећете моћи да потврђујете идентитет отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Лозинка штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Лозинка штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Лозинка штити телефон ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише модел отиска прста који је сачуван на уређају. Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем нити отиском прста у апликацијама."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Лозинка штити уређај ако га изгубите или га неко украде.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Тиме се брише модел отиска прста који је сачуван на уређају. Модел лица ће се такође трајно и безбедно избрисати. Нећете моћи да потврђујете идентитет лицем нити отиском прста у апликацијама."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Функције заштите уређаја неће бити укључене. Нећете моћи да спречите друге људе да користе овај таблет ако буде изгубљен, украден или ресетован."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Функције заштите уређаја неће бити укључене. Нећете моћи да спречите друге људе да користе овај уређај ако буде изгубљен, украден или ресетован."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Функције заштите уређаја неће бити укључене. Нећете моћи да спречите друге људе да користе овај телефон ако буде изгубљен, украден или ресетован."</string>

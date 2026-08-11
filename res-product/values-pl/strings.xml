@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Odblokowuj urządzenie"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Jedną z wybranych metod odblokowywania telefonu jest odcisk palca. Jeśli nie skonfigurujesz tej funkcji teraz, będzie trzeba to zrobić później. Zajmie Ci to około minuty."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Jedną z wybranych metod odblokowywania urządzenia jest odcisk palca. Jeśli nie skonfigurujesz tej funkcji teraz, będzie trzeba to zrobić później. Zajmie Ci to około minuty."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Wzór będzie chronił telefon w razie jego utraty lub kradzieży"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Wzór będzie chronił urządzenie w razie jego utraty lub kradzieży"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Wzór będzie chronił telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca również zostanie usunięty. Nie będzie można uwierzytelniać się w aplikacjach odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Wzór będzie chronił Twoje urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca również zostanie usunięty. Nie będzie można uwierzytelniać się w aplikacjach odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Wzór będzie chronił telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Wzór będzie chronił urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Wzór będzie chronił telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca zostanie usunięty. Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy ani odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Wzór będzie chronił urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca zostanie usunięty. Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy ani odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"Kod PIN będzie chronił telefon w razie jego utraty lub kradzieży"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"Kod PIN będzie chronił urządzenie w razie jego utraty lub kradzieży"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"Kod PIN będzie chronił telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca również zostanie usunięty. Nie będzie można uwierzytelniać się w aplikacjach odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"Kod PIN będzie chronił urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca również zostanie usunięty. Nie będzie można uwierzytelniać się w aplikacjach odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"Kod PIN będzie chronił telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"Kod PIN będzie chronił urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"Kod PIN będzie chronił telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca zostanie usunięty. Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy ani odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"Kod PIN będzie chronił urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca zostanie usunięty. Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy ani odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Hasło będzie chroniło telefon w razie jego utraty lub kradzieży"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Hasło będzie chroniło urządzenie w razie jego utraty lub kradzieży"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Hasło będzie chroniło telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca również zostanie usunięty. Nie będzie można uwierzytelniać się w aplikacjach odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Hasło będzie chroniło urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca również zostanie usunięty. Nie będzie można uwierzytelniać się w aplikacjach odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Hasło będzie chroniło telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Hasło będzie chroniło urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Hasło będzie chroniło telefon w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca zostanie usunięty. Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy ani odciskiem palca."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Hasło będzie chroniło urządzenie w razie jego utraty lub kradzieży.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Zapisany na nim model odcisku palca zostanie usunięty. Twój model twarzy również zostanie trwale i bezpiecznie usunięty. Nie będzie można uwierzytelniać się w aplikacjach za pomocą funkcji rozpoznawania twarzy ani odciskiem palca."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Zabezpieczenia urządzenia nie zostaną włączone. Nie będzie można zablokować tego tabletu, gdy zostanie zgubiony, skradziony lub zresetowany."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Zabezpieczenia urządzenia nie zostaną włączone. Nie będzie można zablokować tego urządzenia, gdy zostanie zgubione, skradzione lub zresetowane."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Zabezpieczenia urządzenia nie zostaną włączone. Nie będzie można zablokować tego telefonu, gdy zostanie zgubiony, skradziony lub zresetowany."</string>

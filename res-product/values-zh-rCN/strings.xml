@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"解锁设备"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"您已选择使用指纹作为解锁手机的方式之一。如果现在跳过，则需要在以后完成设置。设置过程只需大约一分钟时间。"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"您已选择使用指纹作为解锁设备的方式之一。如果现在跳过，则需要在以后完成设置。设置过程只需大约一分钟时间。"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"手机丢失或被盗时，解锁图案可以保护其中的数据"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"设备丢失或被盗时，解锁图案可以保护其中的数据"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"手机丢失或被盗时，解锁图案可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做也会删除您的设备上存储的指纹模型。您将无法在应用内使用指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"设备丢失或被盗时，解锁图案可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做也会删除您的设备上存储的指纹模型。您将无法在应用内使用指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"手机丢失或被盗时，解锁图案可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"设备丢失或被盗时，解锁图案可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"手机丢失或被盗时，解锁图案可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做会删除您的设备上存储的指纹模型。系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部或指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"设备丢失或被盗时，解锁图案可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做会删除您的设备上存储的指纹模型。系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部或指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"手机丢失或被盗时，锁屏数字密码可以保护其中的数据"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"设备丢失或被盗时，锁屏数字密码可以保护其中的数据"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"手机丢失或被盗时，锁屏数字密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做也会删除您的设备上存储的指纹模型。您将无法在应用内使用指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"设备丢失或被盗时，锁屏数字密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做也会删除您的设备上存储的指纹模型。您将无法在应用内使用指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"手机丢失或被盗时，锁屏数字密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"设备丢失或被盗时，锁屏数字密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"手机丢失或被盗时，锁屏数字密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做会删除您的设备上存储的指纹模型。系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部或指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"设备丢失或被盗时，锁屏数字密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做会删除您的设备上存储的指纹模型。系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部或指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"手机丢失或被盗时，密码可以保护其中的数据"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"设备丢失或被盗时，密码可以保护其中的数据"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"手机丢失或被盗时，密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做也会删除您的设备上存储的指纹模型。您将无法在应用内使用指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"设备丢失或被盗时，密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做也会删除您的设备上存储的指纹模型。您将无法在应用内使用指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"手机丢失或被盗时，密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"设备丢失或被盗时，密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"手机丢失或被盗时，密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做会删除您的设备上存储的指纹模型。系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部或指纹验证自己的身份。"</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"设备丢失或被盗时，密码可以保护其中的数据。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>这样做会删除您的设备上存储的指纹模型。系统也会妥善地将您的脸部模型永久删除。您将无法在应用内使用面部或指纹验证自己的身份。"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"系统将不会启用设备保护功能。如果您的平板电脑丢失、被盗或被重置，您将无法防止他人使用此平板电脑。"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"系统将不会启用设备保护功能。如果您的设备丢失、被盗或被重置，您将无法防止他人使用此设备。"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"系统将不会启用设备保护功能。如果您的手机丢失、被盗或被重置，您将无法防止他人使用此手机。"</string>

@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Déverrouiller votre appareil"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Vous avez choisi d\'utiliser votre empreinte digitale pour déverrouiller votre téléphone. Si vous ignorez cette étape maintenant, vous devrez la reprendre plus tard. La configuration ne prend qu\'une minute environ."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Vous avez choisi d\'utiliser votre empreinte digitale pour déverrouiller votre appareil. Si vous ignorez cette étape maintenant, vous devrez la reprendre plus tard. La configuration ne prend qu\'une minute environ."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Un schéma protège votre téléphone en cas de perte ou de vol"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Un schéma protège votre appareil en cas de perte ou de vol"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Un schéma protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera également supprimée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Un schéma protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera également supprimée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Un schéma protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Un schéma protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Un schéma protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera supprimée. Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage ou de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Un schéma protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera supprimée. Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage ou de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"Un code protège votre téléphone en cas de perte ou de vol"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"Un code protège votre appareil en cas de perte ou de vol"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"Un code protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera également supprimée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"Un code protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera également supprimée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"Un code protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"Un code protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"Un code protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera supprimée. Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage ou de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"Un code protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera supprimée. Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage ou de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Un mot de passe protège votre téléphone en cas de perte ou de vol"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Un mot de passe protège votre appareil en cas de perte ou de vol"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Un mot de passe protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera également supprimée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Un mot de passe protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale enregistrée sur votre appareil sera également supprimée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Un mot de passe protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Un mot de passe protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Un mot de passe protège votre téléphone en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stockée sur votre appareil sera supprimée. Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage ou de votre empreinte digitale."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Un mot de passe protège votre appareil en cas de perte ou de vol.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>L\'empreinte digitale stocké sur votre appareil sera supprimé. Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez plus vous authentifier dans les applications à l\'aide de votre visage ou de votre empreinte digitale."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Les fonctionnalités de protection de l\'appareil ne seront pas activées. Vous ne pourrez pas empêcher d\'autres personnes d\'utiliser cette tablette en cas de perte, de vol ou de réinitialisation."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Les fonctionnalités de protection de l\'appareil ne seront pas activées. Vous ne pourrez pas empêcher d\'autres personnes d\'utiliser cet appareil en cas de perte, de vol ou de réinitialisation."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Les fonctionnalités de protection de l\'appareil ne seront pas activées. Vous ne pourrez pas empêcher d\'autres personnes d\'utiliser ce téléphone en cas de perte, de vol ou de réinitialisation."</string>

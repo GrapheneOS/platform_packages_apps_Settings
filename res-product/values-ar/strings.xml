@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"فتح قفل الجهاز"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"لقد اخترت استخدام بصمة الإصبع كوسيلة لفتح قفل هاتفك. إذا تخطيت ذلك الآن، فسيكون عليك إعداده لاحقًا. لن يستغرق منك الإعداد سوى دقيقة تقريبًا."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"لقد اخترت استخدام بصمة الإصبع كوسيلة لفتح قفل جهازك. إذا تخطيت ذلك الآن، فسيكون عليك إعداده لاحقًا. لن يستغرق منك الإعداد سوى دقيقة تقريبًا."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"يحمي النقش هاتفك في حال فقدانه أو سرقته"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"يحمي النقش جهازك في حال فقدانه أو سرقته"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"يحمي النقش هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"يحمي النقش جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"يحمي النقش هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"يحمي النقش هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"يحمي النقش هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"يحمي النقش جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك، وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"يحمي رقم التعريف الشخصي هاتفك في حال فقدانه أو سرقته"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"يحمي رقم التعريف الشخصي جهازك في حال فقدانه أو سرقته"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"يحمي رقم التعريف الشخصي هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"يحمي رقم التعريف الشخصي جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"يحمي رقم التعريف الشخصي هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"يحمي رقم التعريف الشخصي جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"يحمي رقم التعريف الشخصي هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك، وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"يحمي رقم التعريف الشخصي جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"تحمي كلمة المرور هاتفك في حال فقدانه أو سرقته"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"تحمي كلمة المرور جهازك في حال فقدانه أو سرقته"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"تحمي كلمة المرور هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"تحمي كلمة المرور جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"تحمي كلمة المرور هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"تحمي كلمة المرور جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"تحمي كلمة المرور هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"تحمي كلمة المرور جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك، وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"لن يتم تفعيل ميزات حماية الجهاز. ولن تتمكن من منع الآخرين من استخدام هذا الجهاز اللوحي في حالة فقدانه أو سرقته أو إعادة ضبطه."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"لن يتم تفعيل ميزات حماية الجهاز. ولن تتمكن من منع الآخرين من استخدام هذا الجهاز في حالة فقدانه أو سرقته أو إعادة ضبطه."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"لن يتم تفعيل ميزات حماية الجهاز. ولن تتمكن من منع الآخرين من استخدام هذا الهاتف في حالة فقدانه أو سرقته أو إعادة ضبطه."</string>

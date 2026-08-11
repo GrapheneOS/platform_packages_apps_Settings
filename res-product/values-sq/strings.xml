@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Shkyç pajisjen"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Ke zgjedhur që të përdorësh gjurmën e gishtit si një mënyrë për ta shkyçur telefonin. Nëse e anashkalon tani, do të të duhet ta konfigurosh këtë më vonë. Konfigurimi zgjat vetëm rreth një minutë."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Ke zgjedhur që të përdorësh gjurmën e gishtit si një mënyrë për ta shkyçur pajisjen. Nëse e anashkalon tani, do të të duhet ta konfigurosh këtë më vonë. Konfigurimi zgjat vetëm rreth një minutë."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Motivi mbron telefonin tënd nëse të humbet apo ta vjedhin"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Motivi mbron pajisjen tënde nëse të humbet apo ta vjedhin"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Motivi mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin gjithashtu modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Nuk do të mund ta përdorësh gjurmën e gishtit për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Motivi mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin gjithashtu modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Nuk do të mund ta përdorësh gjurmën e gishtit për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Motivi mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Motivi mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Motivi mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën ose gjurmën e gishtit për vërtetimin në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Motivi mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën ose gjurmën e gishtit për vërtetimin në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"Kodi PIN mbron telefonin tënd nëse të humbet apo ta vjedhin"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"Kodi PIN mbron pajisjen tënde nëse të humbet apo ta vjedhin"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"Kodi PIN mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin gjithashtu modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Nuk do të mund ta përdorësh gjurmën e gishtit për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"Kodi PIN mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin gjithashtu modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Nuk do të mund ta përdorësh gjurmën e gishtit për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"Kodi PIN mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"Kodi PIN mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"Kodi PIN mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën ose gjurmën e gishtit për vërtetimin në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"Kodi PIN mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën ose gjurmën e gishtit për vërtetimin në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Fjalëkalimi mbron telefonin tënd nëse të humbet apo ta vjedhin"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Fjalëkalimi mbron pajisjen tënde nëse të humbet apo ta vjedhin"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Fjalëkalimi mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin gjithashtu modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Nuk do të mund ta përdorësh gjurmën e gishtit për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Fjalëkalimi mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin gjithashtu modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Nuk do të mund ta përdorësh gjurmën e gishtit për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Fjalëkalimi mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Fjalëkalimi mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën për vërtetim në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Fjalëkalimi mbron telefonin tënd nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën ose gjurmën e gishtit për vërtetimin në aplikacione."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Fjalëkalimi mbron pajisjen tënde nëse të humbet apo ta vjedhin.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Kjo fshin modelin e gjurmës së gishtit të ruajtur në pajisjen tënde. Modeli yt i fytyrës do të fshihet gjithashtu përgjithmonë dhe në mënyrë të sigurt. Nuk do të mund ta përdorësh fytyrën ose gjurmën e gishtit për vërtetimin në aplikacione."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Veçoritë e mbrojtjes së pajisjes nuk do të aktivizohen. Ti nuk do mund të parandalosh që të tjerët të mos e përdorin këtë tablet nëse ai humb, vidhet ose rivendoset."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Veçoritë e mbrojtjes së pajisjes nuk do të aktivizohen. Ti nuk do mund të parandalosh që të tjerët të mos e përdorin këtë pajisje nëse ajo humb, vidhet ose rivendoset."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Veçoritë e mbrojtjes së pajisjes nuk do të aktivizohen. Ti nuk do mund të parandalosh që të tjerët të mos e përdorin këtë telefon nëse ai humb, vidhet ose rivendoset."</string>

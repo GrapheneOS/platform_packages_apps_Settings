@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Ontsluit jou toestel"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Jy het gekies om jou vingerafdruk te gebruik as een manier om jou foon te ontsluit. As jy dit nou oorslaan, sal jy dit later moet opstel. Dit neem net ’n minuut of wat om op te stel."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Jy het gekies om jou vingerafdruk te gebruik as een manier om jou toestel te ontsluit. As jy dit nou oorslaan, sal jy dit later moet opstel. Dit neem net ’n minuut of wat om op te stel."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"’n Patroon beskerm jou foon as dit wegraak of gesteel word"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"’n Patroon beskerm jou toestel as dit wegraak of gesteel word"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"’n Patroon beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jy sal nie jou vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"’n Patroon beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jy sal nie jou vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"’n Patroon beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"’n Patroon beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"’n Patroon beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig of vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"’n Patroon beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig of vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"’n PIN beskerm jou foon as dit wegraak of gesteel word"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"’n PIN beskerm jou toestel as dit wegraak of gesteel word"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"’n PIN beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jy sal nie jou vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"’n PIN beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jy sal nie jou vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"’n PIN beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"’n PIN beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"’n PIN beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig of vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"’n PIN beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig of vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"’n Wagwoord beskerm jou foon as dit wegraak of gesteel word"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"’n Wagwoord beskerm jou toestel as dit wegraak of gesteel word"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"’n Wagwoord beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jy sal nie jou vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"’n Wagwoord beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee ook die vingerafdrukmodel uit wat op jou toestel geberg is. Jy sal nie jou vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"’n Wagwoord beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"’n Wagwoord beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"’n Wagwoord beskerm jou foon as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee die vingerafdrukmodel uit wat op jou toestel geberg is. Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig of vingerafdruk vir stawing in apps kan gebruik nie."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"’n Wagwoord beskerm jou toestel as dit wegraak of gesteel word.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dit vee die vingerafdrukmodel uit wat op jou toestel geberg is. Jou gesigmodel sal ook permanent en veilig uitgevee word. Jy sal nie jou gesig of vingerafdruk vir stawing in apps kan gebruik nie."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Toestelbeskermingkenmerke sal nie aangeskakel word nie. Jy sal nie ander mense kan keer om hierdie tablet te gebruik as dit verloor, gesteel of teruggestel word nie."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Toestelbeskermingkenmerke sal nie aangeskakel word nie. Jy sal nie ander mense kan keer om hierdie toestel te gebruik as dit verloor, gesteel of teruggestel word nie."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Toestelbeskermingkenmerke sal nie aangeskakel word nie. Jy sal nie ander mense kan keer om hierdie te foon gebruik as dit verloor, gesteel of teruggestel word nie."</string>

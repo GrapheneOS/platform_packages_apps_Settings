@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"আপনার ডিভাইস আনলক করুন"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"আপনার ফোন আনলক করার একটি উপায় হিসেবে আপনি ফিঙ্গারপ্রিন্টের ব্যবহার বেছে নিয়েছেন। যদি এখন এটি এড়িয়ে যান, তাহলে পরে আপনাকে এটি সেট-আপ করতে হবে। সেট-আপ করতে মাত্র এক মিনিট মতো সময় লাগতে পারে।"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"আপনার ডিভাইস আনলক করার একটি উপায় হিসেবে আপনি ফিঙ্গারপ্রিন্টের ব্যবহার বেছে নিয়েছেন। যদি এখন এটি এড়িয়ে যান, তাহলে পরে আপনাকে এটি সেট-আপ করতে হবে। সেট-আপ করতে মাত্র এক মিনিট মতো সময় লাগতে পারে।"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, প্যাটার্ন সেটিকে সুরক্ষিত রাখে"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, প্যাটার্ন সেটিকে সুরক্ষিত রাখে"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, প্যাটার্ন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেলও মুছে ফেলে। অ্যাপে যাচাইকরণের জন্য আপনার ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, প্যাটার্ন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেলও মুছে ফেলে। অ্যাপে যাচাইকরণের জন্য আপনার ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, প্যাটার্ন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। ফেস ব্যবহার করে আপনি অ্যাপে যাচাইকরণ করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, প্যাটার্ন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। ফেস ব্যবহার করে আপনি অ্যাপে যাচাইকরণ করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, প্যাটার্ন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেল মুছে ফেলে। আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। অ্যাপে যাচাইকরণের জন্য আপনার ফেস বা ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, প্যাটার্ন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেল মুছে ফেলে। আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। অ্যাপে যাচাইকরণের জন্য আপনার ফেস বা ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, পিন সেটিকে সুরক্ষিত রাখে"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, পিন সেটিকে সুরক্ষিত রাখে"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, পিন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেলও মুছে ফেলে। অ্যাপে যাচাইকরণের জন্য আপনার ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, পিন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেলও মুছে ফেলে। অ্যাপে যাচাইকরণের জন্য আপনার ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, পিন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। ফেস ব্যবহার করে আপনি অ্যাপে যাচাইকরণ করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, পিন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। ফেস ব্যবহার করে আপনি অ্যাপে যাচাইকরণ করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, পিন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেল মুছে ফেলে। আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। অ্যাপে যাচাইকরণের জন্য আপনার ফেস বা ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, পিন সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেল মুছে ফেলে। আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। অ্যাপে যাচাইকরণের জন্য আপনার ফেস বা ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, পাসওয়ার্ড সেটিকে সুরক্ষিত রাখে"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, পাসওয়ার্ড সেটিকে সুরক্ষিত রাখে"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, পাসওয়ার্ড সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেলও মুছে ফেলে। অ্যাপে যাচাইকরণের জন্য আপনার ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, পাসওয়ার্ড সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেলও মুছে ফেলে। অ্যাপে যাচাইকরণের জন্য আপনার ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, পাসওয়ার্ড সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। ফেস ব্যবহার করে আপনি অ্যাপে যাচাইকরণ করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, পাসওয়ার্ড সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। ফেস ব্যবহার করে আপনি অ্যাপে যাচাইকরণ করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"আপনার ফোন হারিয়ে গেলে বা চুরি হয়ে গেলে, পাসওয়ার্ড সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেল মুছে ফেলে। আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। অ্যাপে যাচাইকরণের জন্য আপনার ফেস বা ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"আপনার ডিভাইস হারিয়ে গেলে বা চুরি হয়ে গেলে, পাসওয়ার্ড সেটিকে সুরক্ষিত রাখে।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>এটি আপনার ডিভাইসে স্টোর করা ফিঙ্গারপ্রিন্ট মডেল মুছে ফেলে। আপনার ফেস মডেলও স্থায়ীভাবে এবং নিরাপদে মুছে ফেলা হবে। অ্যাপে যাচাইকরণের জন্য আপনার ফেস বা ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারবেন না।"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"ডিভাইসের সুরক্ষা বৈশিষ্ট্যগুলি চালু করা হবে না। এই ট্যাবলেটটি হারিয়ে গেলে, চুরি হয়ে গেলে অথবা রিসেট করা হলে সেটি অন্যদের ব্যবহার করতে আপনি আটকাতে পারবেন না।"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"ডিভাইসের সুরক্ষা বৈশিষ্ট্যগুলি চালু করা হবে না। এই ডিভাইসটি হারিয়ে গেলে, চুরি হয়ে গেলে অথবা রিসেট করা হলে সেটি অন্যদের ব্যবহার করতে আপনি আটকাতে পারবেন না।"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"ডিভাইসের সুরক্ষা বৈশিষ্ট্যগুলি চালু করা হবে না। এই ফোনটি হারিয়ে গেলে, চুরি হয়ে গেলে অথবা রিসেট করা হলে সেটি অন্যদের ব্যবহার করতে আপনি আটকাতে পারবেন না।"</string>

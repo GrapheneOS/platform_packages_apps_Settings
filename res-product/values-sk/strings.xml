@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Odomknúť zariadenie"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Vybrali ste, že chcete používať odtlačok prsta ako jeden zo spôsobov odomknutia telefónu. Ak tento krok preskočíte, budete musieť odtlačok prsta nastaviť neskôr. Trvá to približne minútu."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Vybrali ste, že chcete používať odtlačok prsta ako jeden zo spôsobov odomknutia zariadenia. Ak tento krok preskočíte, budete musieť odtlačok prsta nastaviť neskôr. Trvá to približne minútu."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Vzor chráni telefón v prípade jeho straty alebo odcudzenia"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Vzor chráni zariadenie v prípade jeho straty alebo odcudzenia"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Vzor chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia tiež odstráni model odtlačku prsta uložený v zariadení. V aplikáciách nebudete môcť používať overovanie odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Vzor chráni vaše zariadenie v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia tiež odstráni model odtlačku prsta uložený v zariadení. V aplikáciách nebudete môcť používať overovanie odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Vzor chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Vzor chráni vaše zariadenie v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Vzor chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia odstráni model odtlačku prsta uložený v zariadení. Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou ani odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Vzor chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia odstráni model odtlačku prsta uložený v zariadení. Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou ani odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"PIN chráni telefón v prípade jeho straty alebo odcudzenia"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"PIN chráni zariadenie v prípade jeho straty alebo odcudzenia"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"PIN chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia tiež odstráni model odtlačku prsta uložený v zariadení. V aplikáciách nebudete môcť používať overovanie odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"PIN chráni vaše zariadenie v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia tiež odstráni model odtlačku prsta uložený v zariadení. V aplikáciách nebudete môcť používať overovanie odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"PIN chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"PIN chráni vaše zariadenie v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"PIN chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia odstráni model odtlačku prsta uložený v zariadení. Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou ani odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"PIN chráni vaše zariadenie v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia odstráni model odtlačku prsta uložený v zariadení. Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou ani odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Heslo chráni telefón v prípade jeho straty alebo odcudzenia"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Heslo chráni zariadenie v prípade jeho straty alebo odcudzenia"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Heslo chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia tiež odstráni model odtlačku prsta uložený v zariadení. V aplikáciách nebudete môcť používať overovanie odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Heslo chráni vaše zariadenie v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia tiež odstráni model odtlačku prsta uložený v zariadení. V aplikáciách nebudete môcť používať overovanie odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Heslo chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Heslo chráni vaše zariadenie v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Heslo chráni váš telefón v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia odstráni model odtlačku prsta uložený v zariadení. Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou ani odtlačkom prsta."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Heslo chráni vaše zariadenie v prípade straty alebo krádeže.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Táto akcia odstráni model odtlačku prsta uložený v zariadení. Váš model tváre bude tiež trvale a bezpečne odstránený. V aplikáciách nebudete môcť používať overovanie tvárou ani odtlačkom prsta."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Funkcie ochrany zariadenia sa nezapnú. V prípade straty, krádeže alebo obnovenia nebudete môcť cudzím osobám zabrániť v používaní tohto tabletu."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Funkcie ochrany zariadenia sa nezapnú. V prípade straty, krádeže alebo obnovenia nebudete môcť cudzím osobám zabrániť v používaní tohto zariadenia."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Funkcie ochrany zariadenia sa nezapnú. V prípade straty, krádeže alebo obnovenia nebudete môcť cudzím osobám zabrániť v používaní tohto telefónu."</string>
