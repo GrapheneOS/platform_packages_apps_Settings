@@ -56,7 +56,7 @@ class DarkModeScreenTest() {
 
     @Test
     fun key() {
-        assertThat(preferenceScreenCreator.key).isEqualTo(DarkModeScreen.KEY)
+        assertThat(preferenceScreenCreator.key).isEqualTo("dark_ui_mode")
     }
 
     @Test
@@ -130,7 +130,7 @@ class DarkModeScreenTest() {
     fun onStart_settingChanges_notifyPrefChange() {
         val mockLifecycleContext =
             mock<PreferenceLifecycleContext> {
-                on { preferenceScreenKey } doReturn preferenceScreenCreator.bindingKey
+                on { preferenceScreenKey } doReturn preferenceScreenCreator.key
                 on { applicationContext } doReturn context
             }
         preferenceScreenCreator.onStart(mockLifecycleContext)
@@ -145,7 +145,7 @@ class DarkModeScreenTest() {
     fun onStop_settingChanges_doNotNotifyPrefChange() {
         val mockLifecycleContext =
             mock<PreferenceLifecycleContext> {
-                on { preferenceScreenKey } doReturn preferenceScreenCreator.bindingKey
+                on { preferenceScreenKey } doReturn preferenceScreenCreator.key
                 on { applicationContext } doReturn context
             }
         preferenceScreenCreator.onStart(mockLifecycleContext)
