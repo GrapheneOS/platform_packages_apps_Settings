@@ -1,0 +1,25 @@
+<!--
+    Copyright (C) 2026 The Android Open Source Project
+
+    Licensed under the Apache License, Version 2.0 (the "License")
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="32dp"
+    android:tint="?attr/colorControlNormal"
+    android:viewportWidth="36"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M14.3,30.1C13.867,30.1 13.5,29.967 13.2,29.7C12.933,29.4 12.8,29.033 12.8,28.6C12.8,28.167 12.933,27.817 13.2,27.55C13.5,27.25 13.867,27.1 14.3,27.1H34.45C34.883,27.1 35.233,27.25 35.5,27.55C35.8,27.817 35.95,28.167 35.95,28.6C35.95,29.033 35.8,29.4 35.5,29.7C35.233,29.967 34.883,30.1 34.45,30.1H14.3ZM14.3,17.5C13.867,17.5 13.5,17.367 13.2,17.1C12.933,16.8 12.8,16.433 12.8,16C12.8,15.567 12.933,15.217 13.2,14.95C13.5,14.65 13.867,14.5 14.3,14.5H34.45C34.883,14.5 35.233,14.65 35.5,14.95C35.8,15.217 35.95,15.567 35.95,16C35.95,16.433 35.8,16.8 35.5,17.1C35.233,17.367 34.883,17.5 34.45,17.5H14.3ZM14.3,4.85C13.867,4.85 13.5,4.717 13.2,4.45C12.933,4.15 12.8,3.783 12.8,3.35C12.8,2.917 12.933,2.567 13.2,2.3C13.5,2 13.867,1.85 14.3,1.85H34.45C34.883,1.85 35.233,2 35.5,2.3C35.8,2.567 35.95,2.917 35.95,3.35C35.95,3.783 35.8,4.15 35.5,4.45C35.233,4.717 34.883,4.85 34.45,4.85H14.3ZM3.4,31.95C2.467,31.95 1.667,31.633 1,31C0.333,30.367 -0,29.583 -0,28.65C-0,27.683 0.317,26.883 0.95,26.25C1.617,25.583 2.417,25.25 3.35,25.25C4.317,25.25 5.117,25.583 5.75,26.25C6.383,26.917 6.7,27.717 6.7,28.65C6.7,29.55 6.367,30.333 5.7,31C5.067,31.633 4.3,31.95 3.4,31.95ZM3.4,19.35C2.467,19.35 1.667,19.033 1,18.4C0.333,17.733 -0,16.933 -0,16C-0,15.067 0.333,14.283 1,13.65C1.667,12.983 2.467,12.65 3.4,12.65C4.3,12.65 5.067,12.983 5.7,13.65C6.367,14.283 6.7,15.067 6.7,16C6.7,16.933 6.367,17.733 5.7,18.4C5.067,19.033 4.3,19.35 3.4,19.35ZM3.35,6.7C2.417,6.7 1.617,6.383 0.95,5.75C0.317,5.083 -0,4.283 -0,3.35C-0,2.417 0.317,1.633 0.95,1C1.617,0.333 2.417,-0 3.35,-0C4.283,-0 5.067,0.333 5.7,1C6.367,1.633 6.7,2.417 6.7,3.35C6.7,4.283 6.367,5.083 5.7,5.75C5.067,6.383 4.283,6.7 3.35,6.7Z" />
+</vector>

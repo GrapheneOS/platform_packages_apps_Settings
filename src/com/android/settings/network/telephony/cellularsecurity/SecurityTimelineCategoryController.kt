@@ -26,7 +26,9 @@ import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
 import com.android.settings.network.SubscriptionUtil
+import com.android.settingslib.widget.BulletPreference
 import java.time.format.DateTimeFormatter
+import java.time.format.FormatStyle
 
 /**
  * [BasePreferenceController] for visibility of no data avaaible preference for Security timeline
@@ -74,8 +76,7 @@ class SecurityTimelineCategoryController(context: Context, prefKey: String) :
         // the active SIM.
         val cellularSecurityTimelineList =
             mCellularSecurityManager.getCellularSecurityTimelines(subId)
-        val groupedAndSortedEvents =
-            cellularSecurityTimelineList.groupByDateDescending(DATE_FORMAT_GROUP)
+        val groupedAndSortedEvents = cellularSecurityTimelineList.groupByDateDescending()
         groupedAndSortedEvents.forEach { (_, eventList) ->
             if (eventList.isNotEmpty()) {
                 val category =
@@ -85,7 +86,10 @@ class SecurityTimelineCategoryController(context: Context, prefKey: String) :
                     }
                 mPreferenceCategory?.addPreference(category)
                 category.title =
-                    mContext.getRelativeDateTitle(eventList[0].timestampMillis, DATE_TIME_FORMAT)
+                    mContext.getRelativeDateTitle(
+                        eventList[0].timestampMillis,
+                        DateTimeFormatter.ofLocalizedDate(FormatStyle.FULL),
+                    )
                 loadSecurityInfoByDate(eventList, category)
             }
         }
@@ -96,31 +100,25 @@ class SecurityTimelineCategoryController(context: Context, prefKey: String) :
         cellularSecurityTimelineList: List<CellularSecurityTimeline>,
         category: PreferenceCategory,
     ) {
-        val formatter = DateTimeFormatter.ofPattern(TIME_FORMAT)
         for (securityTimeline in cellularSecurityTimelineList) {
-            category.addPreference(createCellularSecurityTimeline(securityTimeline, formatter))
+            category.addPreference(createCellularSecurityTimeline(securityTimeline))
         }
     }
 
     private fun createCellularSecurityTimeline(
-        cellularSecurityTimeline: CellularSecurityTimeline,
-        formatter: DateTimeFormatter,
+        cellularSecurityTimeline: CellularSecurityTimeline
     ): Preference {
-        return Preference(mContext).apply {
+        return BulletPreference(mContext).apply {
             title = cellularSecurityTimeline.getCellularInfo(mContext)
             summary =
                 context.resources.getString(
                     R.string.security_timeline_event_time_sim_name,
-                    cellularSecurityTimeline.timestampMillis.formatWith(formatter),
+                    cellularSecurityTimeline.timestampMillis.formatDateTimeDefault(
+                        DateTimeFormatter.ofLocalizedTime(FormatStyle.SHORT)
+                    ),
                     simNameMap[cellularSecurityTimeline.subscriptionId],
                 )
             icon = mContext.getDrawable(cellularSecurityTimeline.icon)
         }
-    }
-
-    companion object {
-        const val TIME_FORMAT = "hh:mm a"
-        private const val DATE_TIME_FORMAT = "EEEE, MMMM d, yyyy"
-        private const val DATE_FORMAT_GROUP = "yyyyMMdd"
     }
 }

@@ -19,7 +19,6 @@ import android.annotation.DrawableRes
 import android.content.Context
 import android.os.Parcelable
 import android.telephony.CellularIdentifierDisclosure
-import android.telephony.CellularIdentifierDisclosure.CellularIdentifier
 import android.telephony.NetworkSecurityEvent
 import android.telephony.NetworkSecurityEvent.AlertCategory
 import android.telephony.NetworkSecurityEvent.AlertStatus
@@ -61,18 +60,53 @@ class CellularSecurityTimeline(val subscriptionId: Int, private val securityInfo
     @get:DrawableRes
     val icon: Int
         get() =
-            when (securityInfo) {
-                is CellularIdentifierDisclosure -> R.drawable.ic_cellular_identifier_disclosure
-                is SecurityAlgorithmUpdate -> R.drawable.ic_security_algorithm
-                is NetworkSecurityEvent -> R.drawable.ic_network_security
-                else -> R.drawable.ic_security_algorithm
+            when (val info = securityInfo) {
+                is CellularIdentifierDisclosure -> {
+                    if (isCellularIdentifierSuspicious(info)) {
+                        R.drawable.ic_cellular_identifier_suspicious
+                    } else {
+                        R.drawable.ic_cellular_identifier_disclosure
+                    }
+                }
+
+                is SecurityAlgorithmUpdate -> {
+                    if (isSecurityAlgorithmEncrypted(info)) {
+                        R.drawable.ic_encrypted_network
+                    } else {
+                        R.drawable.ic_unencrypted_network
+                    }
+                }
+
+                is NetworkSecurityEvent -> getNetworkSecurityEventIcon(info)
+                else -> R.drawable.ic_cellular_identifier_disclosure
             }
+
+    private fun getNetworkSecurityEventIcon(event: NetworkSecurityEvent): Int {
+        return when (event.alertCategory) {
+            NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE,
+            NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_2G,
+            NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_3G,
+            NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_4G -> R.drawable.ic_network_security
+            NetworkSecurityEvent.ALERT_CATEGORY_IMPRISONMENT ->
+                R.drawable.ic_cell_tower_lock_security
+            NetworkSecurityEvent.ALERT_CATEGORY_DOS_NETWORK -> R.drawable.ic_cellular_block_security
+            NetworkSecurityEvent.ALERT_CATEGORY_ATTRACTIVE_CELL ->
+                R.drawable.ic_suspicious_cell_tower
+            NetworkSecurityEvent.ALERT_CATEGORY_JAMMING ->
+                R.drawable.ic_network_interference_security
+            NetworkSecurityEvent.ALERT_CATEGORY_LOCATION_TRACKING -> R.drawable.ic_location_security
+            NetworkSecurityEvent.ALERT_CATEGORY_UNAUTH_SMS -> R.drawable.ic_unverified_sms_security
+            NetworkSecurityEvent.ALERT_CATEGORY_UNAUTH_EMERGENCY_MSG ->
+                R.drawable.ic_unverified_emergency_security
+            else -> R.drawable.ic_network_security
+        }
+    }
 
     /** Returns the formatted cellular security description string. */
     fun getCellularInfo(context: Context): String {
         return when (val info = securityInfo) {
             is CellularIdentifierDisclosure -> {
-                getCellularIdentifierMsg(info.cellularIdentifier, context)
+                getCellularIdentifierMsg(info, context)
             }
             is SecurityAlgorithmUpdate -> {
                 if (isSecurityAlgorithmEncrypted(info)) {
@@ -128,9 +162,10 @@ class CellularSecurityTimeline(val subscriptionId: Int, private val securityInfo
                     R.string.network_security_alert_detected
                 NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_BARRED ->
                     R.string.network_security_alert_detected_blocked
-                NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_DEPRIORITIZED,
+                NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_DEPRIORITIZED ->
+                    R.string.network_security_alert_mitigated_cell_deprioritized
                 NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED ->
-                    R.string.network_security_alert_detected_mitigated
+                    R.string.network_security_alert_mitigated_unspecified
                 else -> 0
             }
 
@@ -145,19 +180,41 @@ class CellularSecurityTimeline(val subscriptionId: Int, private val securityInfo
     }
 
     private fun getCellularIdentifierMsg(
-        @CellularIdentifier identifier: Int,
+        identifier: CellularIdentifierDisclosure,
         context: Context,
     ): String {
+        val isSuspicious = isCellularIdentifierSuspicious(identifier)
+
         val stringResId =
-            when (identifier) {
+            when (identifier.cellularIdentifier) {
                 CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_UNKNOWN ->
-                    R.string.cellular_identifier_unknown_recorded
+                    if (isSuspicious) {
+                        R.string.cellular_identifier_suspicious_unknown_recording
+                    } else {
+                        R.string.cellular_identifier_unknown_recorded
+                    }
+
                 CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_IMSI ->
-                    R.string.cellular_identifier_imsi_recorded
+                    if (isSuspicious) {
+                        R.string.cellular_identifier_suspicious_imsi_recording
+                    } else {
+                        R.string.cellular_identifier_imsi_recorded
+                    }
+
                 CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_IMEI ->
-                    R.string.cellular_identifier_imei_recorded
+                    if (isSuspicious) {
+                        R.string.cellular_identifier_suspicious_imei_recording
+                    } else {
+                        R.string.cellular_identifier_imei_recorded
+                    }
+
                 CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_SUCI ->
-                    R.string.cellular_identifier_suci_recorded
+                    if (isSuspicious) {
+                        R.string.cellular_identifier_suspicious_suci_recording
+                    } else {
+                        R.string.cellular_identifier_suci_recorded
+                    }
+
                 else -> 0
             }
         return getResString(stringResId, context)
@@ -165,6 +222,11 @@ class CellularSecurityTimeline(val subscriptionId: Int, private val securityInfo
 
     private fun isSecurityAlgorithmEncrypted(update: SecurityAlgorithmUpdate): Boolean {
         return update.securityLevel != SecurityAlgorithmUpdate.SECURITY_LEVEL_INSECURE
+    }
+
+    private fun isCellularIdentifierSuspicious(disclosure: CellularIdentifierDisclosure): Boolean {
+        return disclosure.nasProtocolMessage ==
+            CellularIdentifierDisclosure.NAS_PROTOCOL_MESSAGE_THREAT_IDENTIFIER_TRUE
     }
 
     private fun getResString(stringResId: Int, context: Context): String {

@@ -114,7 +114,8 @@ class CellularSecurityManager private constructor(context: Context) {
         securityTimelineSparseArray.clear()
     }
 
-    private fun updateTelephonyListeners() {
+    @VisibleForTesting
+    fun updateTelephonyListeners() {
         synchronized(mLock) {
             for (listener in mListenerList) {
                 listener.cleanup()
@@ -188,20 +189,21 @@ class CellularSecurityManager private constructor(context: Context) {
         TelephonyCallback.NetworkSecurityEventsListener {
 
         override fun onSecurityAlgorithmsChanged(securityAlgorithmUpdate: SecurityAlgorithmUpdate) {
-            Log.d(TAG, "onSecurityAlgorithmsChanged")
+            Log.d(TAG, "onSecurityAlgorithmsChanged securityAlgorithm: $securityAlgorithmUpdate")
             updateSecurityAlgorithmUpdate(subscriptionId, securityAlgorithmUpdate)
         }
 
         override fun onCellularIdentifierDisclosedChanged(
             disclosure: CellularIdentifierDisclosure
         ) {
-            Log.d(TAG, "onCellularIdentifierDisclosedChanged")
+            Log.d(TAG, "onCellularIdentifierDisclosedChanged disclosure: $disclosure")
             updateCellularIdentifierDisclosed(subscriptionId, disclosure)
         }
 
         override fun onNetworkSecurityEvents(events: Set<NetworkSecurityEvent>) {
             Log.d(TAG, "onNetworkSecurityEvents")
             for (event in events) {
+                Log.d(TAG, "onNetworkSecurityEvents event: $event")
                 updateNetworkSecurity(subscriptionId, event)
             }
         }

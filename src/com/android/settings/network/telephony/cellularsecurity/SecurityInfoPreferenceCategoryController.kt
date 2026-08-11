@@ -19,11 +19,11 @@ package com.android.settings.network.telephony.cellularsecurity
 import android.content.Context
 import android.telephony.SecurityAlgorithmUpdate
 import android.telephony.SubscriptionManager.INVALID_SUBSCRIPTION_ID
-import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
+import com.android.settingslib.widget.BulletPreference
 
 /**
  * [BasePreferenceController] for visibility of preference categories in Security timeline page.
@@ -207,7 +207,7 @@ class SecurityInfoPreferenceCategoryController(context: Context, prefKey: String
         val integrity = mContext.getSecurityAlgorithmName(securityAlgorithmUpdate.integrity)
 
         val preference =
-            Preference(mContext).apply {
+            BulletPreference(mContext).apply {
                 title = mContext.getString(titleResId)
                 summary =
                     mContext.getString(
