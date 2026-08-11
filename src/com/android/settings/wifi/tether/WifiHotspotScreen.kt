@@ -251,7 +251,7 @@ open class WifiHotspotScreen(context: Context) :
 
     companion object {
         const val TAG = "WifiHotspotScreen"
-        const val KEY = "wifi_tether"
+        const val KEY = "scr_wifi_tether"
     }
 }
 // LINT.ThenChange(WifiTetherSettings.java)

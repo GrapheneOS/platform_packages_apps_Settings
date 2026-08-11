@@ -33,14 +33,15 @@ class PowerButtonEndsCallDataStore(private val context: Context) : KeyValueStore
     override val keyValueStoreDelegate: KeyValueStore
         get() =
             SettingsSecureStore.get(context).apply {
-                setDefaultValue(KEY, INCALL_POWER_BUTTON_BEHAVIOR_DEFAULT)
+                setDefaultValue(STORAGE_KEY, INCALL_POWER_BUTTON_BEHAVIOR_DEFAULT)
             }
 
-    override fun contains(key: String): Boolean = keyValueStoreDelegate.contains(KEY)
+    override fun contains(key: String): Boolean = keyValueStoreDelegate.contains(STORAGE_KEY)
 
     @Suppress("UNCHECKED_CAST")
     override fun <T : Any> getValue(key: String, valueType: Class<T>): T? {
-        return (keyValueStoreDelegate.getInt(KEY) == INCALL_POWER_BUTTON_BEHAVIOR_HANGUP) as? T?
+        return (keyValueStoreDelegate.getInt(STORAGE_KEY) == INCALL_POWER_BUTTON_BEHAVIOR_HANGUP)
+            as? T?
     }
 
     override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {
@@ -51,7 +52,7 @@ class PowerButtonEndsCallDataStore(private val context: Context) : KeyValueStore
 
         if (value is Boolean) {
             keyValueStoreDelegate.setInt(
-                KEY,
+                STORAGE_KEY,
                 when (value) {
                     true -> INCALL_POWER_BUTTON_BEHAVIOR_HANGUP
                     else -> INCALL_POWER_BUTTON_BEHAVIOR_SCREEN_OFF
@@ -61,7 +62,8 @@ class PowerButtonEndsCallDataStore(private val context: Context) : KeyValueStore
     }
 
     companion object {
-        const val KEY = INCALL_POWER_BUTTON_BEHAVIOR
+        const val KEY = "prf_power_button_ends_call_enabled"
+        const val STORAGE_KEY = INCALL_POWER_BUTTON_BEHAVIOR
         private const val LOG_TAG = "PowerButtonEndsCallDataStore"
     }
 }

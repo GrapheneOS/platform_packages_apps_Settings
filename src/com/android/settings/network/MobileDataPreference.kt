@@ -110,6 +110,6 @@ class MobileDataPreference :
     }
 
     companion object {
-        const val KEY = "mobile_data"
+        const val KEY = "prf_mobile_data_enabled"
     }
 }

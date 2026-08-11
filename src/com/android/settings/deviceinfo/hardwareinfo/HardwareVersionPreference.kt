@@ -73,7 +73,7 @@ class HardwareVersionPreference :
 
 
     companion object {
-        const val KEY = "hardware_info_device_revision"
+        const val KEY = "prf_device_revision"
     }
 }
 // LINT.ThenChange(HardwareRevisionPreferenceController.java)

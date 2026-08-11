@@ -184,7 +184,7 @@ class A11yServiceShortcutPreference(
         get() = SensitivityLevel.DEEP_LINK_ONLY
 
     companion object {
-        const val KEY = "service_shortcut"
+        const val KEY = "prf_service_shortcut_enabled"
         const val SERVICE_WARNING_DIALOG_REQUEST_CODE =
             "serviceWarningRequestFromA11yServiceShortcut"
     }

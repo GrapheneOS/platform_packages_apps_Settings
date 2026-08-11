@@ -44,6 +44,9 @@ class PowerButtonEndsCallPreference :
     override val preferenceActionMetrics: Int
         get() = ACTION_POWER_BUTTON_ENDS_CALL
 
+    override val storageKey: String
+        get() = PowerButtonEndsCallDataStore.STORAGE_KEY
+
     override val availabilityDescription =
         "The device must have a power button. The device must be voice capable."
 

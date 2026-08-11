@@ -224,7 +224,7 @@ open class AutoBrightnessScreen :
     }
 
     companion object {
-        const val KEY = "auto_brightness_entry"
+        const val KEY = "scr_adaptive_brightness"
         private const val DEFAULT_VALUE = SCREEN_BRIGHTNESS_MODE_MANUAL
     }
 }

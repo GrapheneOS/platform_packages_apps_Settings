@@ -59,8 +59,13 @@ class PersistentAfterRestartsPreferenceTest {
     }
 
     @Test
-    fun getKey_equalsSettingKey() {
-        assertThat(preference.key)
+    fun getKey_equalsPreferenceKey() {
+        assertThat(preference.key).isEqualTo("prf_extra_dim_persist_across_reboots_enabled")
+    }
+
+    @Test
+    fun getStorageKey_equalsSettingKey() {
+        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.REDUCE_BRIGHT_COLORS_PERSIST_ACROSS_REBOOTS)
     }
 

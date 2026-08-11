@@ -71,7 +71,7 @@ class DeviceModelPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "hardware_info_device_model"
+        const val KEY = "prf_device_model"
     }
 }
 // LINT.ThenChange(DeviceModelPreferenceController.java)

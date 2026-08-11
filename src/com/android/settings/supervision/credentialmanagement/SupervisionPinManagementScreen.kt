@@ -154,7 +154,7 @@ class SupervisionPinManagementScreen :
         makeLaunchIntent(context, SupervisionPinManagementActivity::class.java, metadata?.key)
 
     companion object {
-        const val KEY = "supervision_pin_management"
+        const val KEY = "scr_supervision_pin_management"
         internal const val GROUP_KEY = "pin_management_group"
     }
 }

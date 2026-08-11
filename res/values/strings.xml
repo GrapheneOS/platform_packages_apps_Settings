@@ -5539,8 +5539,8 @@
     <string name="action_corner_action_notifications">Notifications</string>
     <!-- Text for 'Quick settings' action radio button. [CHAR LIMIT=60] -->
     <string name="action_corner_action_quick_settings">Quick settings</string>
-    <!-- Text for 'Note' action radio button. [CHAR LIMIT=60] -->
-    <string name="action_corner_action_note_title">Note-taking</string>
+    <!-- Text for 'Notes' action radio button. [CHAR LIMIT=60] -->
+    <string name="action_corner_action_note_title">Notes</string>
     <!-- Text for 'Peek/unpeek desktop' action radio button. [CHAR LIMIT=60] -->
     <string name="action_corner_action_peek_title">Peek/unpeek desktop</string>
     <!-- Title text for action selection dialog. [CHAR LIMIT=NONE] -->
@@ -9446,6 +9446,9 @@
 
     <!-- Setting title for controlling how caption text display in real time [CHAR LIMIT=40]-->
     <string name="live_caption_title">Live Caption</string>
+
+    <!-- Template for Live Caption status and title. [CHAR LIMIT=NONE] -->
+    <string name="live_caption_status_template">%1$s, %2$s</string>
 
     <!-- Setting summary for controlling how caption text display in real time [CHAR LIMIT=NONE]-->
     <string name="live_caption_summary">Get captions for calls, videos, and other media</string>
@@ -16690,7 +16693,7 @@
     <!-- Title for manage accesses category [CHAR LIMIT=30] -->
     <string name="associated_device_manage_accesses_title">Your devices</string>
     <!-- Title for cross device screen automation category [CHAR LIMIT=40] -->
-    <string name="cross_device_screen_automation_title">Cross device screen automation</string>
+    <string name="cross_device_screen_automation_title">Cross-device screen automation</string>
     <!-- Title for device access since last time unlock preference [CHAR LIMIT=50] -->
     <string name="device_access_since_last_unlock_title">Allow access if phone was unlocked</string>
     <!-- Option for 5 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
@@ -16702,9 +16705,9 @@
     <!-- Option for 60 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
     <string name="device_access_since_last_unlock_60_minutes">60 minutes</string>
     <!-- Summary for device access since last unlock preference [CHAR LIMIT=100] -->
-    <string name="device_access_since_last_unlock_summary">%1$d minute ago</string>
+    <string name="device_access_since_last_unlock_summary">%1$d minutes ago</string>
     <!-- Footer text for the device access since last unlock preference page [CHAR LIMIT=NONE] -->
-    <string name="device_access_since_last_unlock_footer">For your security, this device only accepts cross-device screen automation requests. This ensures that your device remains protected when not in active use.</string>
+    <string name="device_access_since_last_unlock_footer">For security, this device only accepts cross-device screen automation requests based on the duration you choose. This ensures that your device remains protected when not in active use.</string>
     <!-- Footer text describing devices without biometric authentication [CHAR LIMIT=NONE] -->
     <string name="device_access_since_last_unlock_footer_devices">Applies to vehicles, TVs, and other devices without biometric authentication</string>
     <!-- Footer text describing cross device screen automation settings with a link to change the time limit [CHAR LIMIT=NONE] -->

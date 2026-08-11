@@ -215,6 +215,23 @@ public class AudioStreamMediaServiceTest {
         doReturn(mPackageManager).when(mAudioStreamMediaService).getPackageManager();
         when(mResources.getDisplayMetrics()).thenReturn(mDisplayMetrics);
         mDisplayMetrics.density = 1.5f;
+        when(mResources.getString(com.android.settings.R.string.live_caption_enabled))
+                .thenReturn("On");
+        when(mResources.getString(com.android.settings.R.string.live_caption_disabled))
+                .thenReturn("Off");
+        when(mResources.getString(com.android.settings.R.string.live_caption_title))
+                .thenReturn("Live Caption");
+        when(mResources.getString(com.android.settings.R.string.bluetooth)).thenReturn("Bluetooth");
+        when(mResources.getString(
+                        com.android.settings.R.string.live_caption_status_template,
+                        "On",
+                        "Live Caption"))
+                .thenReturn("On, Live Caption");
+        when(mResources.getString(
+                        com.android.settings.R.string.live_caption_status_template,
+                        "Off",
+                        "Live Caption"))
+                .thenReturn("Off, Live Caption");
     }
 
     @After
@@ -263,7 +280,7 @@ public class AudioStreamMediaServiceTest {
         assertThat(newChannel).isNotNull();
         assertThat(newChannel.getId()).isEqualTo(CHANNEL_ID);
         assertThat(newChannel.getName())
-                .isEqualTo(mContext.getString(com.android.settings.R.string.bluetooth));
+                .isEqualTo(mResources.getString(com.android.settings.R.string.bluetooth));
         assertThat(newChannel.getImportance()).isEqualTo(NotificationManager.IMPORTANCE_HIGH);
     }
 
@@ -1170,7 +1187,18 @@ public class AudioStreamMediaServiceTest {
                     mLiveCaptionEnabled
                             ? com.android.settings.R.drawable.ic_volume_odi_captions
                             : com.android.settings.R.drawable.ic_volume_odi_captions_disabled;
-            builder.addCustomAction("toggle_live_caption_action", "Live Caption", iconRes);
+            String status =
+                    mLiveCaptionEnabled
+                            ? mResources.getString(
+                                    com.android.settings.R.string.live_caption_enabled)
+                            : mResources.getString(
+                                    com.android.settings.R.string.live_caption_disabled);
+            String expectedText =
+                    mResources.getString(
+                            com.android.settings.R.string.live_caption_status_template,
+                            status,
+                            mResources.getString(com.android.settings.R.string.live_caption_title));
+            builder.addCustomAction("toggle_live_caption_action", expectedText, iconRes);
         }
         return builder.build();
     }

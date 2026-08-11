@@ -230,6 +230,6 @@ open class MobileNetworkListScreen(context: Context) :
     }
 
     companion object {
-        const val KEY = "mobile_network_list"
+        const val KEY = "scr_mobile_network_list"
     }
 }

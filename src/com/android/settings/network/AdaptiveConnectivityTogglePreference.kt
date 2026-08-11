@@ -23,6 +23,7 @@ import android.provider.Settings.Secure.ADAPTIVE_CONNECTIVITY_ENABLED
 import com.android.settings.R
 import com.android.settings.contract.KEY_ADAPTIVE_CONNECTIVITY
 import com.android.settings.metrics.PreferenceActionMetricsProvider
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyValueStoreDelegate
 import com.android.settingslib.datastore.SettingsSecureStore
@@ -38,6 +39,9 @@ class AdaptiveConnectivityTogglePreference :
     override val key
         get() = KEY
 
+    override val storageKey: String
+        get() = STORAGE_KEY
+
     override val purpose: Int
         get() = R.string.adaptive_connectivity_enabled_purpose
 
@@ -50,7 +54,7 @@ class AdaptiveConnectivityTogglePreference :
     override fun tags(context: Context) = arrayOf(KEY_ADAPTIVE_CONNECTIVITY)
 
     override fun storage(context: Context): KeyValueStore =
-        AdaptiveConnectivityToggleStorage(context)
+        AdaptiveConnectivityToggleStorage(context).withKeyMapping(KEY, STORAGE_KEY)
 
     override fun getReadPermissions(context: Context) = SettingsSecureStore.getReadPermissions()
 
@@ -92,7 +96,8 @@ class AdaptiveConnectivityTogglePreference :
     }
 
     companion object {
-        const val KEY = ADAPTIVE_CONNECTIVITY_ENABLED
+        const val KEY = "prf_adaptive_connectivity_enabled"
+        const val STORAGE_KEY = ADAPTIVE_CONNECTIVITY_ENABLED
         const val DEFAULT_VALUE = true
     }
 }

@@ -20,6 +20,7 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.os.Bundle
 import android.view.View
+import android.view.accessibility.Flags
 import androidx.preference.Preference
 import androidx.viewpager.widget.ViewPager
 import com.android.settings.R
@@ -160,7 +161,12 @@ open class ColorFilterFragment : DashboardFragment() {
         private const val PREVIEW_PREF_KEY = "preview_preference"
 
         @JvmField
-        val SEARCH_INDEX_DATA_PROVIDER = BaseSearchIndexProvider(R.xml.color_filter_settings)
+        val SEARCH_INDEX_DATA_PROVIDER =
+            object : BaseSearchIndexProvider(R.xml.color_filter_settings) {
+                override fun isPageSearchEnabled(context: Context): Boolean {
+                    return Flags.enableColorFilter()
+                }
+            }
     }
 }
 // LINT.ThenChange(ColorFilterApiScreen.kt)

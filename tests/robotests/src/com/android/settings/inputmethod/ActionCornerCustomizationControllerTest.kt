@@ -208,7 +208,7 @@ class ActionCornerCustomizationControllerTest {
         const val TARGET = ACTION_CORNER_BOTTOM_LEFT_ACTION
         const val NONE_TITLE = "None"
         const val HOME_TITLE = "Home"
-        const val NOTE_TITLE = "Note-taking"
+        const val NOTE_TITLE = "Notes"
         const val PEEK_TITLE = "Peek/unpeek desktop"
         const val METRICS = SettingsEnums.ACTION_BOTTOM_LEFT_ACTION_CORNER_SHORTCUT_CHANGED
 

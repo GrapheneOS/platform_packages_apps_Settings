@@ -46,7 +46,8 @@ import com.android.settingslib.core.lifecycle.Lifecycle;
 
 /** Controller responsible for the bluetooth audio device type selection */
 public class BluetoothDetailsAudioDeviceTypeController extends BluetoothDetailsController
-        implements Preference.OnPreferenceChangeListener {
+        implements Preference.OnPreferenceChangeListener,
+                LocalBluetoothProfileManager.ServiceListener {
     private static final String TAG = "BluetoothDetailsAudioDeviceTypeController";
 
     private static final boolean DEBUG = false;
@@ -77,6 +78,14 @@ public class BluetoothDetailsAudioDeviceTypeController extends BluetoothDetailsC
     @Override
     public boolean isAvailable() {
         // Available only for A2DP and BLE devices.
+        if (mCachedDevice.getUiAccessibleProfiles().stream()
+                .anyMatch(
+                        profile ->
+                                profile instanceof A2dpProfile
+                                        || profile instanceof LeAudioProfile)) {
+            return true;
+        }
+
         A2dpProfile a2dpProfile = mProfileManager.getA2dpProfile();
         boolean a2dpProfileEnabled = false;
         if (a2dpProfile != null) {
@@ -90,6 +99,28 @@ public class BluetoothDetailsAudioDeviceTypeController extends BluetoothDetailsC
         }
 
         return a2dpProfileEnabled || leAudioProfileEnabled;
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        mProfileManager.addServiceListener(this);
+    }
+
+    @Override
+    public void onPause() {
+        super.onPause();
+        mProfileManager.removeServiceListener(this);
+    }
+
+    @Override
+    public void onServiceConnected() {
+        refresh();
+    }
+
+    @Override
+    public void onServiceDisconnected() {
+        refresh();
     }
 
     @Override

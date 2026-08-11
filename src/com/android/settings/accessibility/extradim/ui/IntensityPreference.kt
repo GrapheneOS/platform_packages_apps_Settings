@@ -39,6 +39,9 @@ class IntensityPreference(
     override val key: String
         get() = KEY
 
+    override val storageKey: String
+        get() = STORAGE_KEY
+
     override val purpose: Int
         get() = R.string.reduce_bright_colors_level_purpose
 
@@ -62,7 +65,8 @@ class IntensityPreference(
 
     override fun getUnitOfMeasurement() = "%"
 
-    override fun isEnabled(context: Context): Boolean = extraDimStorage.getBoolean(KEY) == true
+    override fun isEnabled(context: Context): Boolean =
+        extraDimStorage.getBoolean(STORAGE_KEY) == true
 
     override fun storage(context: Context): KeyValueStore = storage
 
@@ -83,6 +87,7 @@ class IntensityPreference(
     ): @ReadWritePermit Int? = ReadWritePermit.ALLOW
 
     override val supportsWrite = true
+
     override fun onCreate(context: PreferenceLifecycleContext) {
         if (settingsKeyedObserver == null) {
             settingsKeyedObserver = KeyedObserver { _, _ ->
@@ -103,6 +108,7 @@ class IntensityPreference(
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        private const val KEY = IntensityDataStore.SETTING_KEY
+        private const val KEY = "prf_extra_dim_level"
+        private const val STORAGE_KEY = IntensityDataStore.SETTING_KEY
     }
 }

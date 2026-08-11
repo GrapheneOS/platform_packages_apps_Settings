@@ -313,7 +313,15 @@ public class ToggleSubscriptionDialogActivity extends SubscriptionActionDialogAc
 
     private void handleTogglePsimAction() {
         if (mSubscriptionManager.canDisablePhysicalSubscription() && mSubInfo != null) {
-            mSubscriptionManager.setUiccApplicationsEnabled(mSubInfo.getSubscriptionId(), mEnable);
+            try {
+                mSubscriptionManager.setUiccApplicationsEnabled(
+                        mSubInfo.getSubscriptionId(), mEnable);
+            } catch (SecurityException e) {
+                // TODO(b/493837746): Handle SecurityException properly when DPM
+                // policy blocks physical SIM.
+                Log.e(TAG, "SecurityException: cannot enable/disable physical SIM "
+                        + "due to device policy", e);
+            }
             finish();
         } else {
             Log.i(TAG, "The device does not support toggling pSIM. It is enough to just "

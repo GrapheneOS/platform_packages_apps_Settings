@@ -180,8 +180,15 @@ public class ChooseSimActivity extends Activity
                         SubscriptionInfo removableSub =
                                 SubscriptionUtil.getFirstRemovableSubscription(this);
                         if (removableSub != null) {
-                            subMgr.setUiccApplicationsEnabled(
-                                    removableSub.getSubscriptionId(), true);
+                            try {
+                                subMgr.setUiccApplicationsEnabled(
+                                        removableSub.getSubscriptionId(), true);
+                            } catch (SecurityException e) {
+                                // TODO(b/493837746): Handle SecurityException
+                                // properly when DPM policy blocks physical SIM.
+                                Log.e(TAG, "SecurityException: cannot enable physical SIM "
+                                        + "due to device policy", e);
+                            }
                         }
                     }
                     finish();

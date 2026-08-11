@@ -200,7 +200,7 @@ class BluetoothPreference(private val bluetoothDataStore: BluetoothDataStore) :
     }
 
     companion object {
-        const val KEY = "use_bluetooth"
+        const val KEY = "prf_bluetooth_enabled"
 
         @Suppress("DEPRECATION")
         fun createDataStore(context: Context) =

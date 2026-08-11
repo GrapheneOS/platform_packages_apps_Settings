@@ -235,7 +235,7 @@ class WifiSwitchPreference(private val scope: CoroutineScope) :
 
     companion object {
         private const val TAG = "WifiSwitchPreference"
-        const val KEY = "main_toggle_wifi"
+        const val KEY = "prf_wifi_enabled"
 
         private fun Context.isRadioAllowed() =
             WirelessUtils.isRadioAllowed(this, Settings.Global.RADIO_WIFI)

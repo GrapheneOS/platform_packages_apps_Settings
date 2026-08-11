@@ -111,6 +111,6 @@ class WifiDataUsagePreference(context: Context):
 
     companion object {
         private const val TAG = "WifiDataUsagePreference"
-        const val KEY = "non_carrier_data_usage"
+        const val KEY = "prf_non_carrier_data_usage"
     }
 }

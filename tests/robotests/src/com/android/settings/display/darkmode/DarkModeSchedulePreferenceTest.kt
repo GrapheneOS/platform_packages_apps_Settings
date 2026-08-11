@@ -83,7 +83,7 @@ class DarkModeSchedulePreferenceTest {
 
     @Test
     fun key() {
-        assertThat(preference.key).isEqualTo("dark_ui_auto_mode")
+        assertThat(preference.key).isEqualTo(DarkModeSchedulePreference.KEY)
     }
 
     @Test
