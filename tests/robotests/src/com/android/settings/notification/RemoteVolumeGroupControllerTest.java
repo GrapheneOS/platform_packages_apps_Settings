@@ -38,12 +38,16 @@ import android.media.MediaRouter2Manager;
 import android.media.RoutingSessionInfo;
 import android.media.session.MediaSessionManager;
 import android.os.UserHandle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
 
+import com.android.media.flags.Flags;
 import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
@@ -71,6 +75,9 @@ import java.util.List;
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowBluetoothAdapter.class, ShadowInteractionJankMonitor.class})
 public class RemoteVolumeGroupControllerTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final String KEY_REMOTE_VOLUME_GROUP = "remote_media_group";
     private static final String TEST_SESSION_1_ID = "test_session_1_id";
@@ -231,6 +238,42 @@ public class RemoteVolumeGroupControllerTest {
         assertThat(intent.getParcelableExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
                 UserHandle.class)).isEqualTo(mContext.getUser());
         assertThat(targetUserCaptor.getValue()).isEqualTo(UserHandle.SYSTEM);
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_REMOVE_DISABLING_SETTINGS_OUTPUT_CHIP)
+    public void displayPreference_flagDisabled_noTransferableRoutes_switcherDisabled() {
+        // Verifies that when the flag is disabled and there are no transferable routes,
+        // the media output switcher preference is disabled and shows the app name.
+        when(mRouterManager.getTransferableRoutes(TEST_PACKAGE_NAME)).thenReturn(List.of());
+        initPackage();
+        mShadowPackageManager.addPackage(mPackageInfo, mPackageStats);
+
+        mController.displayPreference(mScreen);
+        final Preference preference = mPreferenceCategory.findPreference(
+                RemoteVolumeGroupController.SWITCHER_PREFIX + TEST_SESSION_1_ID);
+
+        assertThat(preference.isEnabled()).isFalse();
+        assertThat(preference.getTitle()).isEqualTo(TEST_APPLICATION_LABEL);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_REMOVE_DISABLING_SETTINGS_OUTPUT_CHIP)
+    public void displayPreference_flagEnabled_noTransferableRoutes_switcherEnabled() {
+        // Verifies that when the flag is enabled, even if there are no transferable routes,
+        // the media output switcher preference remains enabled and shows the media output title.
+        when(mRouterManager.getTransferableRoutes(TEST_PACKAGE_NAME)).thenReturn(List.of());
+        initPackage();
+        mShadowPackageManager.addPackage(mPackageInfo, mPackageStats);
+
+        mController.displayPreference(mScreen);
+        final Preference preference = mPreferenceCategory.findPreference(
+                RemoteVolumeGroupController.SWITCHER_PREFIX + TEST_SESSION_1_ID);
+
+        assertThat(preference.isEnabled()).isTrue();
+        assertThat(preference.getTitle()).isEqualTo(mContext.getString(
+                R.string.media_output_label_title, Utils.getApplicationLabel(mContext,
+                        TEST_PACKAGE_NAME)));
     }
 
     private void initPackage() {
