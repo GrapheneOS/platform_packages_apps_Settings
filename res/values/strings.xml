@@ -11542,10 +11542,10 @@
     <string name="app_interaction_access_settings_summary">Agents that can access info or take actions in apps</string>
 
     <!-- Title for the entrypoint that navigates to the Manage App Interaction Access for specific Agent Settings page. [CHAR LIMIT=70]-->
-    <string name="manage_agent_app_interaction_access_settings_title">App access</string>
+    <string name="manage_agent_app_interaction_access_settings_title">Automation</string>
+    <!-- Summary for the Automation entry in Agent App Info, indicating the number of allowed apps. [CHAR LIMIT=70] -->
+    <string name="manage_agent_app_interaction_access_settings_summary">{count, plural, =0 {0 apps allowed} =1 {1 app allowed} other {# apps allowed}}</string>
 
-    <!-- Summary for the entrypoint that navigates to the Manage App Interaction Access for specific Agent Settings page. [CHAR LIMIT=130]-->
-    <string name="manage_agent_app_interaction_access_settings_summary">Allow this agent to access info or take actions in apps</string>
 
     <!-- Title for the entrypoint that navigates to the App Interaction Access of this Target app Settings page. [CHAR LIMIT=70]-->
     <string name="manage_target_app_interaction_access_settings_title">Agent access</string>
