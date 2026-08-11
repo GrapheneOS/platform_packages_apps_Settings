@@ -37,6 +37,7 @@ import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager
 import com.android.settingslib.bluetooth.LocalBluetoothAdapter
 import com.android.settingslib.bluetooth.LocalBluetoothManager
+import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
@@ -70,6 +71,7 @@ class TopLevelBluetoothDashboardControllerTest {
     private val mockBluetoothAdapter = mock<LocalBluetoothAdapter>()
     private val mockCachedDeviceManager = mock<CachedBluetoothDeviceManager>()
     private val mockEventManager = mock<BluetoothEventManager>()
+    private val mockProfileManager = mock<LocalBluetoothProfileManager>()
     private val screen = mock<PreferenceScreen>(defaultAnswer = Answers.RETURNS_DEEP_STUBS)
     private val preference = mock<Preference>()
     private val mockDevice = mock<CachedBluetoothDevice>()
@@ -86,6 +88,7 @@ class TopLevelBluetoothDashboardControllerTest {
             on { bluetoothAdapter } doReturn mockBluetoothAdapter
             on { cachedDeviceManager } doReturn mockCachedDeviceManager
             on { eventManager } doReturn mockEventManager
+            on { profileManager } doReturn mockProfileManager
         }
         screen.stub { on { findPreference<Preference>(preferenceKey) } doReturn preference }
 
@@ -196,6 +199,7 @@ class TopLevelBluetoothDashboardControllerTest {
         controller.onStart(lifecycleOwner)
 
         verify(mockEventManager).registerCallback(controller)
+        verify(mockProfileManager).addServiceListener(controller)
         verify(preference, times(2)).setSummary(context.getString(R.string.bluetooth_disabled))
     }
 
@@ -206,6 +210,7 @@ class TopLevelBluetoothDashboardControllerTest {
         controller.onStop(lifecycleOwner)
 
         verify(mockEventManager).unregisterCallback(controller)
+        verify(mockProfileManager).removeServiceListener(controller)
     }
 
     @Test
@@ -238,7 +243,7 @@ class TopLevelBluetoothDashboardControllerTest {
     }
 
     @Test
-    fun onConnectionStateChanged_updatesSummary() {
+    fun onProfileConnectionStateChanged_updatesSummary() {
         mockBluetoothAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_OFF }
         controller.displayPreference(screen)
 
@@ -249,7 +254,24 @@ class TopLevelBluetoothDashboardControllerTest {
         }
         mockCachedDeviceManager.stub { on { cachedDevicesCopy } doReturn listOf(mockDevice) }
 
-        controller.onConnectionStateChanged(mockDevice, BluetoothAdapter.STATE_CONNECTED)
+        controller.onProfileConnectionStateChanged(mockDevice, BluetoothAdapter.STATE_CONNECTED, 1)
+
+        verify(preference).setSummary("Real Buds")
+    }
+
+    @Test
+    fun onServiceConnected_updatesSummary() {
+        mockBluetoothAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_OFF }
+        controller.displayPreference(screen)
+
+        mockBluetoothAdapter.stub { on { state } doReturn BluetoothAdapter.STATE_ON }
+        mockDevice.stub {
+            on { isConnected } doReturn true
+            on { name } doReturn "Real Buds"
+        }
+        mockCachedDeviceManager.stub { on { cachedDevicesCopy } doReturn listOf(mockDevice) }
+
+        controller.onServiceConnected()
 
         verify(preference).setSummary("Real Buds")
     }
