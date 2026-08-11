@@ -1135,10 +1135,7 @@ public class Settings extends SettingsActivity {
 
         private static boolean isTargetIsMobileNetwork(@NonNull Intent intent) {
             String fragmentName = intent.getStringExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT);
-            if (fragmentName != null && !fragmentName.isEmpty()) {
-                return fragmentName.equals(MOBILE_NETWORK_FRAGMENT_NAME);
-            }
-            return false;
+            return MOBILE_NETWORK_FRAGMENT_NAME.equals(fragmentName);
         }
 
         private static boolean isSameSubId(Intent intent, Intent cachedIntent) {
