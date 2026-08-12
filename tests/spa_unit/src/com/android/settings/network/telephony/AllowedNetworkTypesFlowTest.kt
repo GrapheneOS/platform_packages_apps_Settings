@@ -40,17 +40,20 @@ class AllowedNetworkTypesFlowTest {
 
     private var allowedNetworkTypesListener: TelephonyCallback.AllowedNetworkTypesListener? = null
 
-    private val mockTelephonyManager = mock<TelephonyManager> {
-        on { createForSubscriptionId(SUB_ID) } doReturn mock
-        on { registerTelephonyCallback(any(), any()) } doAnswer {
-            allowedNetworkTypesListener =
-                it.arguments[1] as TelephonyCallback.AllowedNetworkTypesListener
+    private val mockTelephonyManager =
+        mock<TelephonyManager> {
+            on { createForSubscriptionId(SUB_ID) } doReturn mock
+            on { registerTelephonyCallback(any(), any()) } doAnswer
+                {
+                    allowedNetworkTypesListener =
+                        it.arguments[1] as TelephonyCallback.AllowedNetworkTypesListener
+                }
         }
-    }
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { getSystemService(TelephonyManager::class.java) } doReturn mockTelephonyManager
-    }
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { getSystemService(TelephonyManager::class.java) } doReturn mockTelephonyManager
+        }
 
     @Test
     fun allowedNetworkTypesFlow_initial_notSndInitialValue() = runBlocking {
@@ -63,9 +66,7 @@ class AllowedNetworkTypesFlowTest {
 
     @Test
     fun allowedNetworkTypesFlow_userReasonChanged_sendChanged(): Unit = runBlocking {
-        val listDeferred = async {
-            context.allowedNetworkTypesFlow(SUB_ID).toListWithTimeout()
-        }
+        val listDeferred = async { context.allowedNetworkTypesFlow(SUB_ID).toListWithTimeout() }
         delay(100)
 
         allowedNetworkTypesListener?.onAllowedNetworkTypesChanged(
@@ -78,9 +79,7 @@ class AllowedNetworkTypesFlowTest {
 
     @Test
     fun allowedNetworkTypesFlow_carrierReasonChanged_sendChanged(): Unit = runBlocking {
-        val listDeferred = async {
-            context.allowedNetworkTypesFlow(SUB_ID).toListWithTimeout()
-        }
+        val listDeferred = async { context.allowedNetworkTypesFlow(SUB_ID).toListWithTimeout() }
         delay(100)
 
         allowedNetworkTypesListener?.onAllowedNetworkTypesChanged(
@@ -93,15 +92,36 @@ class AllowedNetworkTypesFlowTest {
 
     @Test
     fun allowedNetworkTypesFlow_powerReasonChanged_notSendChanged() = runBlocking {
-        val listDeferred = async {
-            context.allowedNetworkTypesFlow(SUB_ID).toListWithTimeout()
-        }
+        val listDeferred = async { context.allowedNetworkTypesFlow(SUB_ID).toListWithTimeout() }
         delay(100)
 
         allowedNetworkTypesListener?.onAllowedNetworkTypesChanged(
             TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_POWER,
             ALLOWED_NETWORK_TYPE,
         )
+
+        assertThat(listDeferred.await()).isEmpty()
+    }
+
+    @Test
+    fun allowedNetworkTypesFlow_enable2gReasonChanged_sendChanged(): Unit = runBlocking {
+        val listDeferred = async { context.allowedNetworkTypesFlow(SUB_ID).toListWithTimeout() }
+        delay(100)
+
+        allowedNetworkTypesListener?.onAllowedNetworkTypesChanged(
+            TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_ENABLE_2G,
+            ALLOWED_NETWORK_TYPE,
+        )
+
+        assertThat(listDeferred.await()).containsExactly(ALLOWED_NETWORK_TYPE)
+    }
+
+    @Test
+    fun allowedNetworkTypesFlow_unknownReasonChanged_notSendChanged() = runBlocking {
+        val listDeferred = async { context.allowedNetworkTypesFlow(SUB_ID).toListWithTimeout() }
+        delay(100)
+
+        allowedNetworkTypesListener?.onAllowedNetworkTypesChanged(-1, ALLOWED_NETWORK_TYPE)
 
         assertThat(listDeferred.await()).isEmpty()
     }

@@ -21,16 +21,18 @@ import androidx.test.core.app.ApplicationProvider
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
+import org.mockito.MockitoAnnotations
 
 class EnabledNetworkModePreferenceTest {
 
     private val context = ApplicationProvider.getApplicationContext<Context>()
-    private var mobileNetworkData = MobileNetworkData(context, null, 0)
+    private var mobileNetworkData = MobileNetworkData(context, null, SUB_ID)
 
     private lateinit var preference: EnabledNetworkModePreference
 
     @Before
     fun setUp() {
+        MockitoAnnotations.openMocks(this)
         mobileNetworkData.enabledNetworkModeFlow.value =
             EnabledNetworkModeData(isAvailable = true, summary = NETWORK_MODE)
         preference = EnabledNetworkModePreference(mobileNetworkData)
@@ -56,6 +58,7 @@ class EnabledNetworkModePreferenceTest {
     }
 
     companion object {
+        private const val SUB_ID = 1
         private const val NETWORK_MODE = "5G"
     }
 }
