@@ -68,11 +68,13 @@ public class KeyboardSettingsPreferenceController extends BasePreferenceControll
 
     @Override
     public int getAvailabilityStatus() {
+        if (mCachedDevice == null || mCachedDevice.getAddress() == null) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
         List<HardKeyboardDeviceInfo> newHardKeyboards = getHardKeyboardList();
         if (!newHardKeyboards.isEmpty()) {
             for (HardKeyboardDeviceInfo hardKeyboardDeviceInfo : newHardKeyboards) {
-                if (mCachedDevice.getAddress() != null
-                        && hardKeyboardDeviceInfo.mBluetoothAddress != null
+                if (hardKeyboardDeviceInfo.mBluetoothAddress != null
                         && mCachedDevice.getAddress().equals(
                                 hardKeyboardDeviceInfo.mBluetoothAddress)) {
                     return AVAILABLE;
