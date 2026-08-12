@@ -134,6 +134,6 @@ class DarkModeSchedulePreference(
     }
 
     companion object {
-        const val KEY = "prf_dark_theme_auto_mode"
+        const val KEY = "dark_ui_auto_mode"
     }
 }

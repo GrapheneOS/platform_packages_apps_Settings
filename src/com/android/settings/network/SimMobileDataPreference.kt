@@ -85,7 +85,7 @@ class SimMobileDataPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_primary_data_sim"
+        const val KEY = "sim_mobile_datas_preference_key"
         const val TAG = "SimMobileDatasPreference"
     }
 }

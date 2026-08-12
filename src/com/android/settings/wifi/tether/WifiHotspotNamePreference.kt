@@ -213,7 +213,7 @@ class WifiHotspotNamePreference(
 
     companion object {
         private const val TAG = "WifiHotspotNamePreference"
-        const val KEY = "prf_wifi_hotspot_name"
+        const val KEY = "wifi_tether_network_name"
     }
 }
 // LINT.ThenChange(WifiTetherSSIDPreferenceController.java)
