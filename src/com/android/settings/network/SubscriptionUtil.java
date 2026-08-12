@@ -453,7 +453,7 @@ public class SubscriptionUtil {
     private static void removeItemFromDisplayNameSharedPreference(Context context, int subId) {
         getDisplayNameSharedPreferenceEditor(context)
                 .remove(SUB_ID + subId)
-                .commit();
+                .apply();
     }
 
     private static String getDisplayNameFromSharedPreference(Context context, int subid) {
