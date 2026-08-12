@@ -33,6 +33,7 @@ import android.os.UserManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.AlarmClock
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.testutils.FakeFeatureFactory
 import com.google.common.truth.Truth.assertThat
@@ -392,9 +393,43 @@ class SupervisionAppLimitsRepositoryTest {
         }
     }
 
-    private fun createResolveInfo(packageName: String): ResolveInfo {
+    private fun createResolveInfo(packageName: String, flags: Int = 0): ResolveInfo {
         return ResolveInfo().apply {
-            activityInfo = ActivityInfo().apply { this.packageName = packageName }
+            activityInfo =
+                ActivityInfo().apply {
+                    this.packageName = packageName
+                    applicationInfo =
+                        ApplicationInfo().apply {
+                            this.packageName = packageName
+                            this.flags = flags
+                        }
+                }
+        }
+    }
+
+    @Test
+    fun canBeDisabled_packageIsSystemAlarmApp_returnsFalse() {
+        runBlocking {
+            val packageName = "com.example.clock"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(emptySet<String>())
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(emptyArray())
+
+            val systemAlarmResolveInfo = createResolveInfo(packageName, ApplicationInfo.FLAG_SYSTEM)
+            whenever(mockPackageManager.queryIntentActivities(any<Intent>(), any<Int>()))
+                .thenAnswer { invocation ->
+                    val intent = invocation.arguments[0] as Intent
+                    if (intent.action == AlarmClock.ACTION_SHOW_ALARMS) {
+                        listOf(systemAlarmResolveInfo)
+                    } else {
+                        emptyList()
+                    }
+                }
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isFalse()
         }
     }
 
