@@ -25,6 +25,7 @@ import android.content.Intent
 import android.text.SpannableString
 import android.text.Spanned
 import android.text.style.ForegroundColorSpan
+import androidx.annotation.VisibleForTesting
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.repeatOnLifecycle
@@ -61,6 +62,11 @@ open class SupervisionAppLimitEditorScreen :
     private lateinit var fragmentViewModel: AppLimitEditorViewModel
     private lateinit var repository: SupervisionAppLimitsRepository
     private lateinit var fragment: CatalystFragment
+
+    @VisibleForTesting internal var allowSwitchPreference: SwitchPreferenceCompat? = null
+    @VisibleForTesting internal var noLimitPreference: SelectorWithWidgetPreference? = null
+    @VisibleForTesting internal var setLimitPreference: SelectorWithWidgetPreference? = null
+    @VisibleForTesting internal var timePickerPreference: Preference? = null
 
     override val key: String = KEY
 
@@ -121,11 +127,11 @@ open class SupervisionAppLimitEditorScreen :
             }
 
             // Set "Allow app" Switch Listener.
-            val switch =
+            allowSwitchPreference =
                 context.findPreference<SwitchPreferenceCompat>(
                     SupervisionAppLimitEditorAllowSwitchPreference.KEY
                 )
-            switch?.setOnPreferenceChangeListener { _, newValue ->
+            allowSwitchPreference?.setOnPreferenceChangeListener { _, newValue ->
                 val isAllowed = newValue as Boolean
                 val appItem =
                     fragmentViewModel.appItem.value ?: return@setOnPreferenceChangeListener false
@@ -134,11 +140,11 @@ open class SupervisionAppLimitEditorScreen :
             }
 
             // Set Time Limit Selector Click Listeners.
-            val noLimitPreference =
+            noLimitPreference =
                 context.findPreference<SelectorWithWidgetPreference>(
                     SupervisionAppLimitEditorNoLimitPreference.KEY
                 )
-            val setLimitPreference =
+            setLimitPreference =
                 context.findPreference<SelectorWithWidgetPreference>(
                     SupervisionAppLimitEditorSetLimitPreference.KEY
                 )
@@ -180,16 +186,6 @@ open class SupervisionAppLimitEditorScreen :
                             fragment.activity?.setResult(RESULT_OK, resultIntent)
                         }
                     }
-                    launch {
-                        fragmentViewModel.isTimePickerVisible.collect {
-                            val appItem = fragmentViewModel.appItem.value ?: return@collect
-                            updatePreferencesState(
-                                context,
-                                appItem,
-                                fragmentViewModel.updatedPolicy,
-                            )
-                        }
-                    }
                 }
             }
         }
@@ -202,20 +198,12 @@ open class SupervisionAppLimitEditorScreen :
             it.title = appItem.appName
             it.setAppIcon(appItem.icon!!)
         }
-        val switch =
-            context.findPreference<SwitchPreferenceCompat>(
-                SupervisionAppLimitEditorAllowSwitchPreference.KEY
-            )
-        switch?.let {
+        allowSwitchPreference?.let {
             if (!fragmentViewModel.canBeDisabled) {
                 it.isEnabled = false
             }
         }
-        val noLimitPreference =
-            context.findPreference<Preference>(SupervisionAppLimitEditorNoLimitPreference.KEY)
-        val setLimitPreference =
-            context.findPreference<Preference>(SupervisionAppLimitEditorSetLimitPreference.KEY)
-        val timePickerPreference =
+        timePickerPreference =
             context.findPreference<Preference>(SupervisionAppLimitEditorTimePickerPreference.KEY)
         val footer =
             context.findPreference<Preference>(SupervisionAppLimitEditorFooterPreference.KEY)
@@ -232,18 +220,6 @@ open class SupervisionAppLimitEditorScreen :
         appItem: AppItemData,
         updatedPolicy: PackageUsagePolicy?,
     ) {
-        val switch =
-            context.findPreference<SwitchPreferenceCompat>(
-                SupervisionAppLimitEditorAllowSwitchPreference.KEY
-            )
-        val noLimitPreference =
-            context.findPreference<SelectorWithWidgetPreference>(
-                SupervisionAppLimitEditorNoLimitPreference.KEY
-            )
-        val setLimitPreference =
-            context.findPreference<SelectorWithWidgetPreference>(
-                SupervisionAppLimitEditorSetLimitPreference.KEY
-            )
         val currentPolicy = updatedPolicy ?: appItem.policy
         val isAppAllowed =
             currentPolicy?.getType() == PackageUsagePolicy.TYPE_ALLOWED ||
@@ -252,26 +228,23 @@ open class SupervisionAppLimitEditorScreen :
 
         val isLimitSet = currentPolicy?.getType() == PackageUsagePolicy.TYPE_TIME_LIMIT
 
-        switch?.let {
+        allowSwitchPreference?.let {
             it.isChecked = isAppAllowed
             updateBlockedTextPreference(context, isVisible = !isAppAllowed)
             updateTimeLimitPreferencesVisibility(
                 context,
                 isCategoryVisible = isAppAllowed,
                 isLimitSet = isLimitSet,
-                isTimePickerVisible = fragmentViewModel.isTimePickerVisible.value,
             )
         }
 
         noLimitPreference?.let {
             it.isChecked =
                 currentPolicy == null || currentPolicy.getType() == PackageUsagePolicy.TYPE_ALLOWED
-            it.isVisible = isAppAllowed
         }
 
         setLimitPreference?.let {
             it.isChecked = isLimitSet
-            it.isVisible = isAppAllowed
             val limit = currentPolicy?.getTimeLimit() ?: Duration.ofMinutes(15)
             if (isLimitSet) {
                 val durationText = formatDuration(context, limit)
@@ -312,24 +285,12 @@ open class SupervisionAppLimitEditorScreen :
         context: PreferenceLifecycleContext,
         isCategoryVisible: Boolean,
         isLimitSet: Boolean,
-        isTimePickerVisible: Boolean,
     ) {
         val category = context.findPreference<Preference>(TIME_LIMIT_CATEGORY_KEY)
-        val noLimitPreference =
-            context.findPreference<Preference>(SupervisionAppLimitEditorNoLimitPreference.KEY)
-        val setLimitPreference =
-            context.findPreference<Preference>(SupervisionAppLimitEditorSetLimitPreference.KEY)
-        val timePickerPreference =
-            context.findPreference<Preference>(SupervisionAppLimitEditorTimePickerPreference.KEY)
         category?.isVisible = isCategoryVisible
         noLimitPreference?.isVisible = isCategoryVisible
         setLimitPreference?.isVisible = isCategoryVisible
-        // If an app already has a time limit set, _isTimeLimitEnabled Flow is already true.
-        // Clicking "Set time limit" does not change its value, so updatedPolicyFlow will not emit
-        // and updateTimeLimitPreferencesVisibility() would never be called. Observing the new
-        // isTimePickerVisible flow ensures a reactive update is triggered to expand the picker on
-        // user click.
-        val showTimePicker = isCategoryVisible && isLimitSet && isTimePickerVisible
+        val showTimePicker = isCategoryVisible && isLimitSet
         timePickerPreference?.isVisible = showTimePicker
     }
 
@@ -368,6 +329,15 @@ open class SupervisionAppLimitEditorScreen :
                     fragmentViewModel.updatedPolicy,
                 )
             }
+        }
+    }
+
+    override fun onDestroy(context: PreferenceLifecycleContext) {
+        if (isContainer(context)) {
+            allowSwitchPreference = null
+            noLimitPreference = null
+            setLimitPreference = null
+            timePickerPreference = null
         }
     }
 
