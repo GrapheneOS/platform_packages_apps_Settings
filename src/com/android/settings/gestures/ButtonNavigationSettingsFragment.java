@@ -62,7 +62,6 @@ public class ButtonNavigationSettingsFragment extends DashboardFragment {
     }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(com.android.settings.flags.Flags.catalystSettingsSearch()
-                    ? 0 : R.xml.button_navigation_settings);
+            new BaseSearchIndexProvider(0);
 }
 // LINT.ThenChange(ButtonNavigationSettingsApiScreen.kt)
