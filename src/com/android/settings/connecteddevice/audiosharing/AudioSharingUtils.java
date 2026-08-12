@@ -29,6 +29,8 @@ import android.bluetooth.BluetoothCsipSetCoordinator;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.content.Context;
+import android.media.AudioManager;
+import android.telecom.TelecomManager;
 import android.provider.Settings;
 import android.util.Log;
 import android.util.Pair;
@@ -449,4 +451,21 @@ public class AudioSharingUtils {
                         ? d1.getBondTimestamp().compareTo(d2.getBondTimestamp())
                         : d1.getName().compareTo(d2.getName());
             };
+
+    /** Check if the device is in a call. */
+    public static boolean isInCall(@NonNull Context context) {
+        TelecomManager telecomManager = context.getSystemService(TelecomManager.class);
+        if (telecomManager != null && telecomManager.isInCall()) {
+            return true;
+        }
+        AudioManager audioManager = context.getSystemService(AudioManager.class);
+        if (audioManager != null) {
+            int mode = audioManager.getMode();
+            if (mode == AudioManager.MODE_IN_CALL || mode == AudioManager.MODE_IN_COMMUNICATION) {
+                return true;
+            }
+        }
+        return false;
+    }
 }
+

@@ -30,6 +30,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.os.Bundle;
+import android.telephony.TelephonyManager;
 import android.util.FeatureFlagUtils;
 import android.util.Log;
 import android.util.Pair;
@@ -138,14 +139,20 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
             new BroadcastReceiver() {
                 @Override
                 public void onReceive(Context context, Intent intent) {
-                    if (intent.getIntExtra(BluetoothAdapter.EXTRA_STATE, BluetoothAdapter.ERROR)
-                                    == BluetoothAdapter.STATE_ON
-                            && !AudioSharingUtils.isAudioSharingProfileReady(mProfileManager)) {
-                        if (mProfileManager != null) {
-                            mProfileManager.addServiceListener(
-                                    AudioSharingSwitchBarController.this);
+                    String action = intent.getAction();
+                    if (BluetoothAdapter.ACTION_STATE_CHANGED.equals(action)) {
+                        if (intent.getIntExtra(BluetoothAdapter.EXTRA_STATE, BluetoothAdapter.ERROR)
+                                        == BluetoothAdapter.STATE_ON
+                                && !AudioSharingUtils.isAudioSharingProfileReady(mProfileManager)) {
+                            if (mProfileManager != null) {
+                                mProfileManager.addServiceListener(
+                                        AudioSharingSwitchBarController.this);
+                            }
+                        } else {
+                            updateSwitch();
+                            mListener.onAudioSharingStateChanged();
                         }
-                    } else {
+                    } else if (TelephonyManager.ACTION_PHONE_STATE_CHANGED.equals(action)) {
                         updateSwitch();
                         mListener.onAudioSharingStateChanged();
                     }
@@ -359,6 +366,7 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
         mListener = listener;
         mBluetoothAdapter = BluetoothAdapter.getDefaultAdapter();
         mIntentFilter = new IntentFilter(BluetoothAdapter.ACTION_STATE_CHANGED);
+        mIntentFilter.addAction(TelephonyManager.ACTION_PHONE_STATE_CHANGED);
         mBtManager = Utils.getLocalBtManager(context);
         mEventManager = mBtManager == null ? null : mBtManager.getEventManager();
         mProfileManager = mBtManager == null ? null : mBtManager.getProfileManager();
@@ -379,6 +387,9 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
             return;
         }
         mContext.registerReceiver(mReceiver, mIntentFilter, Context.RECEIVER_EXPORTED_UNAUDITED);
+        if (AudioSharingUtils.isInCall(mContext)) {
+            mSwitchBar.setEnabled(false);
+        }
         updateSwitch();
         registerCallbacks();
         if (!AudioSharingUtils.isAudioSharingProfileReady(mProfileManager)) {
@@ -416,6 +427,12 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
         if (mBroadcast == null || mAssistant == null) {
             mSwitchBar.setChecked(false);
             Log.d(TAG, "Skip onCheckedChanged, profile not support.");
+            return;
+        }
+        if (isChecked && AudioSharingUtils.isInCall(mContext)) {
+            Log.d(TAG, "Skip startAudioSharing, isInCall is true.");
+            mSwitchBar.setChecked(false);
+            mSwitchBar.setEnabled(false);
             return;
         }
         mSwitchBar.setEnabled(false);
@@ -630,6 +647,7 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
                                     isBluetoothOn()
                                             && AudioSharingUtils.isAudioSharingProfileReady(
                                                     mProfileManager)
+                                            && !AudioSharingUtils.isInCall(mContext)
                                             && (isBroadcasting
                                                     // Always enable toggle when no connected sink.
                                                     // We have dialog to guide users to connect
