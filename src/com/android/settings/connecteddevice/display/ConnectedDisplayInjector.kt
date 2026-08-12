@@ -221,28 +221,27 @@ open class ConnectedDisplayInjector(open val context: Context) {
     open suspend fun getDisplaysWithAdditionalInfo(): List<DisplayDeviceAdditionalInfo> =
         coroutineScope {
             val baseDisplayDevices = getDisplays()
-            val deferredInfo =
-                baseDisplayDevices.map { display ->
-                    // Fetch concurrently
-                    async(Dispatchers.IO) {
-                        val connectionPreference = getDisplayConnectionPreference(display.uniqueId)
-                        val hdrPreference = getUserHdrPreference(display.id)
-                        DisplayDeviceAdditionalInfo(
-                            display.id,
-                            display.uniqueId,
-                            display.name,
-                            display.mode,
-                            display.supportedModes,
-                            display.isEnabled,
-                            display.isConnectedDisplay,
-                            display.rotation,
-                            display.isHdrSupported,
-                            display.physicalDpi,
-                            connectionPreference,
-                            hdrPreference,
-                        )
-                    }
+            val deferredInfo = baseDisplayDevices.map { display ->
+                // Fetch concurrently
+                async(Dispatchers.IO) {
+                    val connectionPreference = getDisplayConnectionPreference(display.uniqueId)
+                    val hdrPreference = getUserHdrPreference(display.id)
+                    DisplayDeviceAdditionalInfo(
+                        display.id,
+                        display.uniqueId,
+                        display.name,
+                        display.mode,
+                        display.supportedModes,
+                        display.isEnabled,
+                        display.isConnectedDisplay,
+                        display.rotation,
+                        display.isHdrSupported,
+                        display.physicalDpi,
+                        connectionPreference,
+                        hdrPreference,
+                    )
                 }
+            }
             deferredInfo.awaitAll()
         }
 
@@ -418,7 +417,6 @@ open class ConnectedDisplayInjector(open val context: Context) {
                 com.android.graphics.surfaceflinger.flags.Flags.syncedResolutionSwitch()
 
         fun isUserPreferredHdrModeEnabled() =
-            com.android.window.flags.Flags.enableUserPreferredHdrMode() &&
-                SystemProperties.getBoolean(SYSPROP_ENABLE_HDR_MODE_SPLITTING, false)
+            SystemProperties.getBoolean(SYSPROP_ENABLE_HDR_MODE_SPLITTING, false)
     }
 }
