@@ -260,6 +260,16 @@ class SoundWorkProfileSoundsApiScreenTest {
         }
     }
 
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun get_workUsePersonalSounds_settingNotSet_returnsFalse() {
+        val workUserId = 10
+        setUpWorkProfile(workUserId)
+
+        // Verifies that when the setting is not explicitly set, it defaults to false (0)
+        assertThat(tester.get<Boolean>("work_use_personal_sounds")).isFalse()
+    }
+
     @Implements(AudioSystem::class)
     object ShadowAudioSystem {
         private var isSingleVolume = false
