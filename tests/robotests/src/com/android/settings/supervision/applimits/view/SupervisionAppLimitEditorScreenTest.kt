@@ -497,7 +497,7 @@ class SupervisionAppLimitEditorScreenTest {
         assertThat(timePickerPreference.isEnabled).isFalse()
     }
 
-     @Test
+    @Test
     fun onCreate_updatesLimitPreferences_whenAllowedAndNoLimit() {
         mockInstalledApps(
             testPackageName,
@@ -876,6 +876,40 @@ class SupervisionAppLimitEditorScreenTest {
             assertThat(updatedPolicy?.getType()).isEqualTo(PackageUsagePolicy.TYPE_TIME_LIMIT)
             assertThat(updatedPolicy?.getTimeLimit()).isEqualTo(newLimit)
         }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onCreate_updatesLimitPreferenceSummary_whenTimeLimitSet() {
+        val limitPolicy =
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_TIME_LIMIT)
+                .setTimeLimit(Duration.ofHours(2))
+                .build()
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, limitPolicy)
+        testFragment.arguments =
+            android.os.Bundle().apply {
+                putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, testPackageName)
+                putParcelable(SupervisionAppLimitEditorScreen.ARG_POLICY, limitPolicy)
+            }
+        val setLimitPreference = SelectorWithWidgetPreference(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        val expectedSummary =
+            StringUtil.getIcuPluralsString(
+                context,
+                2,
+                R.string.supervision_app_limit_usage_summary_hours,
+            )
+        assertThat(setLimitPreference.summary?.toString()).isEqualTo(expectedSummary)
     }
 
     @Test
