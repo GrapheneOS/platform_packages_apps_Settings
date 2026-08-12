@@ -176,6 +176,42 @@ class ColorCorrectionMainSwitchPreferenceTest {
         assertThat(storage.getValue(preference.key, Boolean::class.javaObjectType)).isTrue()
     }
 
+    @Test
+    fun isPeeking_setTrue_differentKey_storageGetBooleanDelegatesToBaseStorage() {
+        preference.isPeeking = true
+        val differentKey = "different_key"
+        Settings.Secure.putInt(appContext.contentResolver, differentKey, 1)
+
+        // Verifies that peeking only affects the specific KEY
+        assertThat(preference.storage(appContext).getBoolean(differentKey)).isTrue()
+    }
+
+    @Test
+    fun isPeeking_setTrue_differentKey_storageGetValueDelegatesToBaseStorage() {
+        preference.isPeeking = true
+        val differentKey = "different_key"
+        Settings.Secure.putInt(appContext.contentResolver, differentKey, 1)
+
+        val storage = preference.storage(appContext)
+        // Verifies that peeking only affects the specific KEY for getValue
+        assertThat(storage.getValue(differentKey, Boolean::class.javaObjectType)).isTrue()
+    }
+
+    @Test
+    fun isPeeking_setTrue_differentValueType_storageGetValueDelegatesToBaseStorage() {
+        preference.isPeeking = true
+        val storage = preference.storage(appContext)
+
+        Settings.Secure.putInt(
+            appContext.contentResolver,
+            Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED,
+            42,
+        )
+
+        // Verifies that peeking only intercepts Boolean value types
+        assertThat(storage.getValue(preference.key, Int::class.javaObjectType)).isEqualTo(42)
+    }
+
     private fun setColorCorrectionStateInSetting(enable: Boolean) {
         Settings.Secure.putInt(
             appContext.contentResolver,
