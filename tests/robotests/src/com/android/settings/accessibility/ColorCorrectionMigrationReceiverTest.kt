@@ -21,6 +21,7 @@ import android.app.NotificationManager
 import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.provider.Settings
 import android.provider.Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN
 import android.provider.Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN
@@ -46,6 +47,7 @@ import org.robolectric.annotation.Config
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowApplication
 import org.robolectric.shadows.ShadowNotificationManager
+import org.robolectric.shadows.ShadowPackageManager
 
 /** Tests for [ColorCorrectionMigrationReceiver]. */
 @RunWith(RobolectricTestRunner::class)
@@ -60,6 +62,7 @@ class ColorCorrectionMigrationReceiverTest {
     private lateinit var shadowApplication: ShadowApplication
     private lateinit var shadowNotificationManager: ShadowNotificationManager
     private lateinit var shadowAccessibilityManager: ShadowAccessibilityManager
+    private lateinit var shadowPackageManager: ShadowPackageManager
 
     @Before
     fun setUp() {
@@ -69,6 +72,8 @@ class ColorCorrectionMigrationReceiverTest {
         shadowApplication = Shadows.shadowOf(context as Application)
         shadowAccessibilityManager =
             Shadow.extract(context.getSystemService(AccessibilityManager::class.java))
+        shadowPackageManager = Shadows.shadowOf(context.packageManager)
+        shadowPackageManager.setSystemFeature(PackageManager.FEATURE_PC, false)
         receiver = ColorCorrectionMigrationReceiver()
     }
 
@@ -88,6 +93,21 @@ class ColorCorrectionMigrationReceiverTest {
 
         assertPromptState(ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN)
         verifyNotificationSent()
+    }
+
+    @Test
+    fun onRestored_pcDevice_promptUnnecessary() {
+        shadowPackageManager.setSystemFeature(PackageManager.FEATURE_PC, true)
+        setPromptStateAndColorCorrectionState(
+            ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN,
+            isEnabled = false,
+            hasShortcut = false,
+        )
+
+        receiver.onReceive(context, Intent(ColorCorrectionMigrationReceiver.ACTION_RESTORED))
+
+        assertPromptState(ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNNECESSARY)
+        verifyNotificationNotSent()
     }
 
     @Test
@@ -117,6 +137,22 @@ class ColorCorrectionMigrationReceiverTest {
 
         assertPromptState(ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN)
         verifyNotificationSent()
+    }
+
+    @Test
+    fun onPreBootCompleted_pcDevice_promptUnnecessary() {
+        shadowPackageManager.setSystemFeature(PackageManager.FEATURE_PC, true)
+        setPromptStateAndColorCorrectionState(
+            ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN,
+            isEnabled = true,
+            hasShortcut = true,
+        )
+
+        val intent = Intent(Intent.ACTION_PRE_BOOT_COMPLETED)
+        receiver.onReceive(context, intent)
+
+        assertPromptState(ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNNECESSARY)
+        verifyNotificationNotSent()
     }
 
     @Test
