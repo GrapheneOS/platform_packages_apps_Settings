@@ -275,8 +275,11 @@ open class SupervisionAppLimitEditorScreen :
             val limit = currentPolicy?.getTimeLimit() ?: Duration.ofMinutes(15)
             if (isLimitSet) {
                 val durationText = formatDuration(context, limit)
+                // android.R.attr.colorControlActivated is used instead of
+                // android.R.attr.colorPrimary to ensure the text uses the active system theme
+                // color rather than the un-themed framework default primary color.
                 val primaryColor =
-                    Utils.getColorAttrDefaultColor(context, android.R.attr.colorPrimary)
+                    Utils.getColorAttrDefaultColor(context, android.R.attr.colorControlActivated)
                 val spannableSummary =
                     SpannableString(durationText).apply {
                         setSpan(

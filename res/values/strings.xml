@@ -16070,10 +16070,12 @@
     <string name="supervision_app_limit_editor_app_blocked_text">This app is now blocked on this device. It can\u2019t be seen or used.</string>
     <!-- Title for app limit editor "No time limit" option [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_no_limit_title">No time limit</string>
-    <!-- Title for app limit editor "Set time limit" option. (HH:MM) is text indicating that the time limit is formatted in hours and minutes. [CHAR LIMIT=NONE] -->
-    <string name="supervision_app_limit_editor_set_limit_title">Set time limit (HH:MM)</string>
-    <!-- Separator between hours and minutes scroll fields in time picker. Example: 12 : 30  [CHAR LIMIT=2] -->
-    <string name="supervision_time_picker_separator">:</string>
+    <!-- Title for app limit editor "Set time limit" option. [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_set_limit_title">Set time limit</string>
+    <!-- Label for hours scroll field in supervision time picker. [CHAR LIMIT=20] -->
+    <string name="supervision_time_picker_hours_label">Hours</string>
+    <!-- Label for minutes scroll field in supervision time picker. [CHAR LIMIT=20] -->
+    <string name="supervision_time_picker_minutes_label">Minutes</string>
     <!-- Content description for hours scroll field in time picker. {count} is the selected number of hours. [CHAR LIMIT=NONE] -->
     <string name="supervision_time_picker_hours_content_description">{count, plural,
         =1      {# hour swipe up or swipe down to adjust the hours value}
