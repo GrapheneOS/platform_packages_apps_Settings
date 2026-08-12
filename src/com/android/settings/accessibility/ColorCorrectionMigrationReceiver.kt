@@ -31,6 +31,7 @@ import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.internal.accessibility.common.ShortcutConstants
 import com.android.settings.R
 import com.android.settings.SettingsActivity
+import com.android.settings.accessibility.extensions.isDesktop
 import com.android.settings.overlay.FeatureFactory
 import com.google.common.annotations.VisibleForTesting
 
@@ -62,51 +63,60 @@ class ColorCorrectionMigrationReceiver : BroadcastReceiver() {
                 showNotification(context)
             }
             ACTION_RESTORED -> {
-                val isPromptStatusShown =
-                    Settings.Secure.getInt(
-                        context.contentResolver,
-                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
-                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN,
-                    ) == Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN
-                if (isPromptStatusShown) {
+                if (
+                    context.colorCorrectionPromptStatus ==
+                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN
+                ) {
                     Log.i(
                         TAG,
                         "restored broadcast received but prompt status is already SHOWN; skipping.",
                     )
                     return
                 }
+
+                if (context.isDesktop()) {
+                    Log.i(
+                        TAG,
+                        "restored on PC / desktop device; skipping CC migration" +
+                            " for userId: ${context.userId}",
+                    )
+                    context.colorCorrectionPromptStatus =
+                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNNECESSARY
+                    return
+                }
+
                 Log.i(
                     TAG,
                     "restored from backup; showing notification for userId: ${context.userId}",
                 )
-                Settings.Secure.putInt(
-                    context.contentResolver,
-                    Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
-                    Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN,
-                )
+                context.colorCorrectionPromptStatus =
+                    Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN
                 showNotification(context)
             }
             Intent.ACTION_PRE_BOOT_COMPLETED -> {
-                val isPromptStatusUnknown =
-                    Settings.Secure.getInt(
-                        context.contentResolver,
-                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
-                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN,
-                    ) == Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN
-                if (!isPromptStatusUnknown) {
+                if (
+                    context.colorCorrectionPromptStatus !=
+                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN
+                ) {
                     Log.i(
                         TAG,
-                        "prompt status is already decided (SHOWN or UNNECESSARY); skipping CC migration for userId: ${context.userId}",
+                        "prompt status is already decided (SHOWN or UNNECESSARY);" +
+                            " skipping CC migration for userId: ${context.userId}",
                     )
                     return
                 }
 
-                val isCcEnabled =
-                    Settings.Secure.getInt(
-                        context.contentResolver,
-                        Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED,
-                        0,
-                    ) == 1
+                if (context.isDesktop()) {
+                    Log.i(
+                        TAG,
+                        "PC / desktop device; skipping CC migration" +
+                            " for userId: ${context.userId}",
+                    )
+                    context.colorCorrectionPromptStatus =
+                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNNECESSARY
+                    return
+                }
+
                 val shortcutTypes =
                     AccessibilityUtil.getUserShortcutTypesFromSettings(
                         context,
@@ -114,27 +124,21 @@ class ColorCorrectionMigrationReceiver : BroadcastReceiver() {
                     )
                 val hasShortcut = shortcutTypes != ShortcutConstants.UserShortcutType.DEFAULT
 
-                if (isCcEnabled || hasShortcut) {
+                if (context.isColorCorrectionEnabled || hasShortcut) {
                     Log.i(
                         TAG,
                         "enabled or has shortcut before OTA update; notifying user for userId: ${context.userId}",
                     )
-                    Settings.Secure.putInt(
-                        context.contentResolver,
-                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
-                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN,
-                    )
+                    context.colorCorrectionPromptStatus =
+                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN
                     showNotification(context)
                 } else {
                     Log.i(
                         TAG,
                         "not enabled and no shortcut before OTA update; not performing migration for userId: ${context.userId}",
                     )
-                    Settings.Secure.putInt(
-                        context.contentResolver,
-                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
-                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNNECESSARY,
-                    )
+                    context.colorCorrectionPromptStatus =
+                        Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNNECESSARY
                 }
             }
         }
@@ -219,6 +223,29 @@ class ColorCorrectionMigrationReceiver : BroadcastReceiver() {
             putExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS, fragmentArgs)
         }
     }
+
+    private var Context.colorCorrectionPromptStatus: Int
+        get() =
+            Settings.Secure.getInt(
+                contentResolver,
+                Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
+                Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN,
+            )
+        set(value) {
+            Settings.Secure.putInt(
+                contentResolver,
+                Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
+                value,
+            )
+        }
+
+    private val Context.isColorCorrectionEnabled: Boolean
+        get() =
+            Settings.Secure.getInt(
+                contentResolver,
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED,
+                0,
+            ) == 1
 
     companion object {
         private val TAG = ColorCorrectionMigrationReceiver::class.java.simpleName
