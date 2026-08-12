@@ -29,6 +29,7 @@ import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
 import android.os.UserHandle
 import android.os.UserManager
+import android.provider.AlarmClock
 import android.util.Log
 import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.Utils as SettingsLibUtils
@@ -154,7 +155,8 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
                 context.packageManager.getUnsuspendablePackages(arrayOf(packageName))
             if (
                 (keepEnabledPackages as? Set<String>)?.contains(packageName) == true ||
-                    unsuspendablePackages.contains(packageName)
+                    unsuspendablePackages.contains(packageName) ||
+                    isSystemAlarmApp(context, packageName)
             ) {
                 return@withContext false
             }
@@ -225,6 +227,17 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
                         UserHandle.getUserHandleForUid(app.uid),
                     ) == true
         }
+
+    private fun isSystemAlarmApp(context: Context, packageName: String): Boolean {
+        val intent = Intent(AlarmClock.ACTION_SHOW_ALARMS).setPackage(packageName)
+        return context.packageManager
+            .queryIntentActivities(intent, PackageManager.MATCH_DEFAULT_ONLY)
+            .any { resolveInfo ->
+                val appInfo = resolveInfo.activityInfo.applicationInfo
+                (appInfo.flags and
+                    (ApplicationInfo.FLAG_SYSTEM or ApplicationInfo.FLAG_UPDATED_SYSTEM_APP)) != 0
+            }
+    }
 
     override suspend fun getAppUsageDurations(
         startTime: Long,
