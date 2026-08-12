@@ -120,6 +120,6 @@ class ToggleColorInversionPreferenceFragmentForSetupWizard :
     override fun getHelpResource(): Int = 0 // Hides help center in action bar and footer bar in SuW
 
     companion object {
-        internal const val MAIN_SWITCH_PREF_KEY = "prf_color_inversion_enabled"
+        internal const val MAIN_SWITCH_PREF_KEY = "accessibility_display_inversion_enabled"
     }
 }

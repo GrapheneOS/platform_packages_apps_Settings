@@ -181,7 +181,7 @@ class SeparateRingVolumePreference(private val audioHelper: AudioHelper) :
     }
 
     companion object {
-        const val KEY = "prf_ring_volume"
+        const val KEY = "separate_ring_volume"
     }
 }
 

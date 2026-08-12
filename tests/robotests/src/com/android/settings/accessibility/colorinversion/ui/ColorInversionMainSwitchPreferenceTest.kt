@@ -99,12 +99,6 @@ class ColorInversionMainSwitchPreferenceTest {
     @Test
     fun getKey_matchesSettingKey() {
         assertThat(preference.key)
-            .isEqualTo("prf_color_inversion_enabled")
-    }
-
-    @Test
-    fun getStorageKey_matchesStorageKey() {
-        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_DISPLAY_INVERSION_ENABLED)
     }
 

@@ -46,7 +46,6 @@ import com.android.settings.RestrictedListPreference
 import com.android.settings.connecteddevice.display.SelectedDisplayPreferenceFragment.PrefInfo
 import com.android.settings.testutils.InstantTaskExecutorRule
 import com.android.settingslib.RestrictedSwitchPreference
-import com.android.window.flags.Flags.FLAG_ENABLE_USER_PREFERRED_HDR_MODE
 import com.android.window.flags.Flags.FLAG_HIDE_3BUTTON_NAV_ON_EXTERNAL_DISPLAY
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertNull
@@ -231,7 +230,6 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
     fun testExternalDisplaySelected_showsExternalPreferences() {
         fragment = initFragment()
         val display = mDisplays.first { it.id == EXTERNAL_DISPLAY_ID }
@@ -395,7 +393,6 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
     fun testExternalDisplaySelected_hdrNotSupported() {
         fragment = initFragment()
         val displayId = 123
@@ -423,7 +420,6 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
     fun testHdrPreference_onToggle_updatesHdrPreference() {
         fragment = initFragment()
         val display = mDisplays.first { it.id == EXTERNAL_DISPLAY_ID }

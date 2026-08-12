@@ -107,15 +107,17 @@ suspend fun CoroutineScope.getEnabledPreferencesHierarchy(
     return hierarchies.filterNotNull().toMap()
 }
 
-fun CoroutineScope.getEnabledPreferencesHierarchy(
+suspend fun CoroutineScope.getEnabledPreferencesHierarchy(
     context: Context,
     screenMetadata: PreferenceScreenMetadata,
 ): Map<PreferenceScreenMetadata, List<PreferenceHierarchyNode>> {
     val preferenceHierarchy = mutableListOf<PreferenceHierarchyNode>()
-    screenMetadata.getPreferenceHierarchy(
-        context,
-        this
-    ).forEach { preferenceHierarchy.add(it) }
+    screenMetadata.getPreferenceHierarchy(context, this).forEachRecursivelyAsyncExceptRoot {
+        val metadata = it.metadata
+        if (!metadata.isExposable(context)) return@forEachRecursivelyAsyncExceptRoot
+        if (metadata is PreferenceScreenMetadata) return@forEachRecursivelyAsyncExceptRoot
+        preferenceHierarchy.add(it)
+    }
 
     return mapOf(screenMetadata to preferenceHierarchy)
 }

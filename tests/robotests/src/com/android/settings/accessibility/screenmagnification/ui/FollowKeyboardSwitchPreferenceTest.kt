@@ -53,12 +53,6 @@ class FollowKeyboardSwitchPreferenceTest {
     @Test
     fun key() {
         assertThat(preference.key)
-            .isEqualTo("prf_magnification_follow_keyboard_enabled")
-    }
-
-    @Test
-    fun storageKey() {
-        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_FOLLOW_KEYBOARD_ENABLED)
     }
 

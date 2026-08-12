@@ -62,8 +62,8 @@ public class ToggleDaltonizerPreferenceFragmentTest extends
         BaseShortcutInteractionsTestCases<ToggleDaltonizerPreferenceFragment> {
     @Rule
     public final SettingsStoreRule mSettingsStoreRule = new SettingsStoreRule();
-    private static final String MAIN_SWITCH_PREF_KEY = "prf_color_correction_enabled";
-    private static final String SHORTCUT_PREF_KEY = "prf_color_correction_shortcut_enabled";
+    private static final String MAIN_SWITCH_PREF_KEY = "accessibility_display_daltonizer_enabled";
+    private static final String SHORTCUT_PREF_KEY = "daltonizer_shortcut_key";
     private final Context mContext = ApplicationProvider.getApplicationContext();
     private FragmentScenario<ToggleDaltonizerPreferenceFragment> mFragScenario = null;
     private ToggleDaltonizerPreferenceFragment mFragment;
@@ -129,17 +129,17 @@ public class ToggleDaltonizerPreferenceFragmentTest extends
 
     @Test
     @TestParameters(
-        customName = "deuteranomaly",
-        value = "{modePrefKey: \"daltonizer_mode_deuteranomaly\", expectedValue: 12}")
+            customName = "deuteranomaly",
+            value = "{modePrefKey: \"daltonizer_mode_deuteranomaly\", expectedValue: 12}")
     @TestParameters(
-        customName = "protanomaly",
-        value = "{modePrefKey: \"daltonizer_mode_protanomaly\", expectedValue: 11}")
+            customName = "protanomaly",
+            value = "{modePrefKey: \"daltonizer_mode_protanomaly\", expectedValue: 11}")
     @TestParameters(
-        customName = "tritanomaly",
-        value = "{modePrefKey: \"daltonizer_mode_tritanomaly\", expectedValue: 13}")
+            customName = "tritanomaly",
+            value = "{modePrefKey: \"daltonizer_mode_tritanomaly\", expectedValue: 13}")
     @TestParameters(
-        customName = "grayscale",
-        value = "{modePrefKey: \"daltonizer_mode_grayscale\", expectedValue: 0}")
+            customName = "grayscale",
+            value = "{modePrefKey: \"daltonizer_mode_grayscale\", expectedValue: 0}")
     public void setDaltonizerMode_updateSettingData(String modePrefKey, int expectedValue) {
         Settings.Secure.putInt(mContext.getContentResolver(),
                 Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, ON);

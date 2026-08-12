@@ -144,7 +144,7 @@ class CallVolumePreference(private val audioHelper: AudioHelper) :
     }
 
     companion object {
-        const val KEY = "prf_call_volume"
+        const val KEY = "call_volume"
     }
 }
 // LINT.ThenChange(CallVolumePreferenceController.java)

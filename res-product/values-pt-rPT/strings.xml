@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"Desbloquear o dispositivo"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Optou por usar a sua impressão digital como uma forma de desbloquear o telemóvel. Se ignorar agora, terá de configurar esta opção mais tarde. A configuração demora apenas alguns minutos."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Optou por usar a sua impressão digital como uma forma de desbloquear o dispositivo. Se ignorar agora, terá de configurar esta opção mais tarde. A configuração demora apenas alguns minutos."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Um padrão protege o seu telemóvel em caso de perda ou roubo"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Um padrão protege o seu dispositivo em caso de perda ou roubo"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Um padrão protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto também elimina o modelo de impressão digital armazenado no seu dispositivo. Não vai poder usar a sua impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Um padrão protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto também elimina o modelo de impressão digital armazenado no seu dispositivo. Não vai poder usar a sua impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Um padrão protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Um padrão protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Um padrão protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto elimina o modelo de impressão digital armazenado no seu dispositivo. O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara ou impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Um padrão protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto elimina o modelo de impressão digital armazenado no seu dispositivo. O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara ou impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"Um PIN protege o seu telemóvel em caso de perda ou roubo"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"Um PIN protege o seu dispositivo em caso de perda ou roubo"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"Um PIN protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto também elimina o modelo de impressão digital armazenado no seu dispositivo. Não vai poder usar a sua impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"Um PIN protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto também elimina o modelo de impressão digital armazenado no seu dispositivo. Não vai poder usar a sua impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"Um PIN protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"Um PIN protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"Um PIN protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto elimina o modelo de impressão digital armazenado no seu dispositivo. O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara ou impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"Um PIN protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto elimina o modelo de impressão digital armazenado no seu dispositivo. O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara ou impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Uma palavra-passe protege o seu telemóvel em caso de perda ou roubo"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Uma palavra-passe protege o seu dispositivo em caso de perda ou roubo"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Uma palavra-passe protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto também elimina o modelo de impressão digital armazenado no seu dispositivo. Não vai poder usar a sua impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Uma palavra-passe protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto também elimina o modelo de impressão digital armazenado no seu dispositivo. Não vai poder usar a sua impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Uma palavra-passe protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Uma palavra-passe protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>O seu modelo de cara também será eliminado de forma permanente e segura. Não vai poder usar a sua cara para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Uma palavra-passe protege o seu telemóvel em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto elimina o modelo de impressão digital armazenado no seu dispositivo. O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara ou impressão digital para autenticação em apps."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Uma palavra-passe protege o seu dispositivo em caso de perda ou roubo.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Isto elimina o modelo de impressão digital armazenado no seu dispositivo. O seu modelo de cara também vai ser eliminado de forma permanente e segura. Não vai poder usar a sua cara ou impressão digital para autenticação em apps."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"As funcionalidades de proteção do dispositivo não serão ativadas. Não poderá impedir terceiros de utilizar este tablet em caso de perda, de roubo ou de reposição."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"As funcionalidades de proteção do dispositivo não serão ativadas. Não poderá impedir terceiros de utilizar este dispositivo em caso de perda, de roubo ou de reposição."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"As funcionalidades de proteção do dispositivo não serão ativadas. Não poderá impedir terceiros de utilizar este telemóvel em caso de perda, de roubo ou de reposição."</string>

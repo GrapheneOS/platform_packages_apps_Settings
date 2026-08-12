@@ -39,3 +39,5 @@ fun Context.isInSetupWizard(): Boolean {
 }
 
 fun Context.isPowerSaveMode() = getSystemService(PowerManager::class.java)?.isPowerSaveMode == true
+
+fun Context.isDesktop(): Boolean = packageManager.hasSystemFeature(PackageManager.FEATURE_PC)

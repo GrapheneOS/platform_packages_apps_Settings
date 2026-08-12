@@ -43,17 +43,18 @@ import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.PreferenceBinding
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
+
 @ProvidePreferenceScreen(MobileNetworkListScreen.KEY)
 open class MobileNetworkListScreen(context: Context) :
     PreferenceScreenMixin,
@@ -64,7 +65,6 @@ open class MobileNetworkListScreen(context: Context) :
     PreferenceRestrictionMixin,
     OnPreferenceClickListener {
     override fun tags(context: Context) = arrayOf(APP_FUNCTION_MOBILE_DATA)
-
 
     private var subscriptionInfoList: List<SubscriptionInfo>? = null
     private var onSubscriptionsChangedListener: OnSubscriptionsChangedListener? = null
@@ -111,7 +111,8 @@ open class MobileNetworkListScreen(context: Context) :
 
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
-    override fun isAvailable(context: Context) = SimRepository(context).showMobileNetworkPageEntrance()
+    override fun isAvailable(context: Context) =
+        SimRepository(context).showMobileNetworkPageEntrance()
 
     override fun isEnabled(context: Context) =
         super<PreferenceRestrictionMixin>.isEnabled(context) &&
@@ -200,33 +201,30 @@ open class MobileNetworkListScreen(context: Context) :
                     }
                 }
             }
-            +SimCallsPreference() order +130
-            +SimSmsPreference() order +140
-            +SimMobileDataPreference() order +150
         }
 
-    class MobileNetworkListScreenPreference(
-        private val screenMetadata : MobileNetworkListScreen
-    ) : PreferenceMetadata, PreferenceSummaryProvider, PreferenceAvailabilityProvider {
-        override val key : String
+    class MobileNetworkListScreenPreference(private val screenMetadata: MobileNetworkListScreen) :
+        PreferenceMetadata, PreferenceSummaryProvider, PreferenceAvailabilityProvider {
+        override val key: String
             get() = "mobile_network_list_preference"
 
-        override val purpose : Int
+        override val purpose: Int
             get() = screenMetadata.purpose
 
         override fun tags(context: Context) = arrayOf(METADATA_IN_UI)
 
         override val indexable = false
 
-        override fun isEnabled(context: Context) : Boolean = screenMetadata.isEnabled(context)
+        override fun isEnabled(context: Context): Boolean = screenMetadata.isEnabled(context)
 
-        override fun getSummary(context: Context) : CharSequence? = screenMetadata.getSummary(context)
+        override fun getSummary(context: Context): CharSequence? =
+            screenMetadata.getSummary(context)
 
         override val availabilityDescription = screenMetadata.availabilityDescription
 
         override fun getAvailabilityStability() = screenMetadata.getAvailabilityStability()
 
-        override fun isAvailable(context: Context) : Boolean = screenMetadata.isAvailable(context)
+        override fun isAvailable(context: Context): Boolean = screenMetadata.isAvailable(context)
     }
 
     companion object {

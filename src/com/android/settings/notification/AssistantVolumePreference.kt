@@ -138,7 +138,7 @@ class AssistantVolumePreference(private val audioHelper: AudioHelper) :
     }
 
     companion object {
-        const val KEY = "prf_assistant_volume"
+        const val KEY = "assistant_volume"
 
         fun hasFeatureWatch(context: Context) =
             context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_WATCH)

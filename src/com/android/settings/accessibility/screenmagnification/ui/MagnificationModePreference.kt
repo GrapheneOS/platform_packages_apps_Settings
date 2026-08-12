@@ -24,19 +24,18 @@ import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.accessibility.extensions.isWindowMagnificationSupported
 import com.android.settings.accessibility.screenmagnification.dialogs.MagnificationModeChooser
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.DiscreteIntValue
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.PreferenceBinding
 
 class MagnificationModePreference :
@@ -54,9 +53,6 @@ class MagnificationModePreference :
 
     override val key: String
         get() = KEY
-
-    override val storageKey: String
-        get() = STORAGE_KEY
 
     override val purpose: Int
         get() = R.string.accessibility_magnification_capability_purpose
@@ -77,8 +73,7 @@ class MagnificationModePreference :
     override val valuesDescription: Int
         get() = R.array.magnification_mode_summaries
 
-    override fun storage(context: Context): KeyValueStore =
-        SettingsSecureStore.get(context).withKeyMapping(KEY, STORAGE_KEY)
+    override fun storage(context: Context): KeyValueStore = SettingsSecureStore.get(context)
 
     override fun getReadPermissions(context: Context) = SettingsSecureStore.getReadPermissions()
 
@@ -129,8 +124,7 @@ class MagnificationModePreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_magnification_mode"
-        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CAPABILITY
+        const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CAPABILITY
         private const val MODE_CHOOSER_REQUEST_KEY = "magnificationModeChooser"
     }
 }

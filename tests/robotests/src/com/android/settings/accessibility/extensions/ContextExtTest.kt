@@ -59,6 +59,17 @@ class ContextExtTest {
 
     @Test
     @TestParameters(
+        "{hasPcFeature: false, expectedReturnValue: false}",
+        "{hasPcFeature: true, expectedReturnValue: true}",
+    )
+    fun isDesktop(hasPcFeature: Boolean, expectedReturnValue: Boolean) {
+        shadowPackageManager.setSystemFeature(PackageManager.FEATURE_PC, hasPcFeature)
+
+        assertThat(appContext.isDesktop()).isEqualTo(expectedReturnValue)
+    }
+
+    @Test
+    @TestParameters(
         "{inSetupWizard: false, expectedReturnValue: false}",
         "{inSetupWizard: true, expectedReturnValue: true}",
     )

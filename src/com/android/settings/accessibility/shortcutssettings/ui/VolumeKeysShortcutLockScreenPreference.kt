@@ -21,7 +21,6 @@ import android.provider.Settings
 import android.view.accessibility.AccessibilityManager
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.HARDWARE
 import com.android.settings.R
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceSummaryProvider
@@ -38,17 +37,14 @@ class VolumeKeysShortcutLockScreenPreference() :
     ),
     PreferenceSummaryProvider {
 
-    override val storageKey
-        get() = STORAGE_KEY
-
     override fun storage(context: Context): KeyValueStore {
 
         return SettingsSecureStore.get(context).apply {
             // The shortcut is enabled by default on the lock screen as long as the user has
             // enabled the shortcut with the warning dialog
             val default = getBoolean(Settings.Secure.ACCESSIBILITY_SHORTCUT_DIALOG_SHOWN) ?: false
-            setDefaultValue(STORAGE_KEY, default)
-        }.withKeyMapping(KEY, STORAGE_KEY)
+            setDefaultValue(KEY, default)
+        }
     }
 
     override fun getEnabledDescription(): String = "At least one accessibility shortcut must be assigned to the volume keys."
@@ -76,7 +72,6 @@ class VolumeKeysShortcutLockScreenPreference() :
         get() = SensitivityLevel.REQUIRES_CONFIRMATION
 
     companion object {
-        const val KEY = "prf_accessibility_shortcut_on_lockscreen_enabled"
-        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_SHORTCUT_ON_LOCK_SCREEN
+        const val KEY = Settings.Secure.ACCESSIBILITY_SHORTCUT_ON_LOCK_SCREEN
     }
 }

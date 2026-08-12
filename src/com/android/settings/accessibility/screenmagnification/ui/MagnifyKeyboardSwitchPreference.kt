@@ -25,19 +25,18 @@ import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.ALL
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.FULLSCREEN
 import com.android.settings.accessibility.extensions.isWindowMagnificationSupported
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 class MagnifyKeyboardSwitchPreference :
     SwitchPreference(
@@ -51,9 +50,6 @@ class MagnifyKeyboardSwitchPreference :
     KeyedObserver<String?> {
 
     private lateinit var lifecycleContext: PreferenceLifecycleContext
-
-    override val storageKey
-        get() = STORAGE_KEY
 
     override fun storage(context: Context): KeyValueStore = context.dataStore
 
@@ -125,18 +121,17 @@ class MagnifyKeyboardSwitchPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_magnification_magnify_nav_and_ime_enabled"
-        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_MAGNIFY_NAV_AND_IME
+        const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_MAGNIFY_NAV_AND_IME
 
         private val Context.dataStore: KeyValueStore
             get() =
                 SettingsSecureStore.get(this).apply {
                     setDefaultValue(
-                        STORAGE_KEY,
+                        KEY,
                         AccessibilityUtils.getMagnificationMagnifyKeyboardDefaultValue(
                             this@dataStore
                         ) == AccessibilityUtil.State.ON,
                     )
-                }.withKeyMapping(KEY, STORAGE_KEY)
+                }
     }
 }

@@ -65,6 +65,6 @@ class ToggleColorInversionPreferenceFragmentForSetupWizardTest :
         fragment?.findPreference(SHORTCUT_PREF_KEY)
 
     companion object {
-        private const val SHORTCUT_PREF_KEY = "prf_color_inversion_shortcut_enabled"
+        private const val SHORTCUT_PREF_KEY = "color_inversion_shortcut_key"
     }
 }

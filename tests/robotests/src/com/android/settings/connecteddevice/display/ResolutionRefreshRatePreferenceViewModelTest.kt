@@ -33,7 +33,6 @@ import com.android.settings.connecteddevice.display.ResolutionRefreshRatePrefere
 import com.android.settings.connecteddevice.display.ResolutionRefreshRatePreferenceViewModel.ResolutionItem
 import com.android.settings.connecteddevice.display.ResolutionRefreshRatePreferenceViewModel.UiState
 import com.android.settings.testutils.InstantTaskExecutorRule
-import com.android.window.flags.Flags.FLAG_ENABLE_USER_PREFERRED_HDR_MODE
 import com.google.common.truth.Truth.assertThat
 import java.time.Duration
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -191,7 +190,6 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
     fun init_withHdrPreferenceSdrOnly_filtersOutHdrModes() {
         setupDisplayWithHdrModes()
         whenever(mMockedInjector.getUserHdrPreference(EXTERNAL_DISPLAY_ID))
@@ -210,7 +208,6 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
     fun init_withHdrPreferenceHdrAllowed_filtersOutSdrDuplicateModes() {
         setupDisplayWithHdrModes()
         whenever(mMockedInjector.getUserHdrPreference(EXTERNAL_DISPLAY_ID))
@@ -229,7 +226,6 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
     fun init_withHdrPreferenceSdrOnly_keepsActiveHdrMode() {
         val hdrActiveMode = Mode(0, 1920, 1080, 60f, 60f, floatArrayOf(), intArrayOf(1))
         val sdrAlternative = Mode(1, 1920, 1080, 60f, 60f, floatArrayOf(), intArrayOf())

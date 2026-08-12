@@ -82,7 +82,7 @@ open class MagnificationScreen : PreferenceScreenMixin {
                 {
                     +AccessibilityShortcutPreference(
                         context = context,
-                        key = "prf_magnification_shortcut_enabled",
+                        key = "magnification_shortcut_preference",
                         purpose = R.string.magnification_shortcut_preference_purpose,
                         title = R.string.accessibility_screen_magnification_shortcut_title,
                         componentName = MAGNIFICATION_COMPONENT_NAME,

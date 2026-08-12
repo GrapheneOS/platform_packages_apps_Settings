@@ -21,14 +21,13 @@ import android.provider.Settings.Secure.CHARGING_SOUNDS_ENABLED
 import com.android.settings.R
 import com.android.settings.contract.KEY_CHARGING_SOUNDS
 import com.android.settings.metrics.PreferenceActionMetricsProvider
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 class ChargingSoundPreference :
@@ -41,12 +40,6 @@ class ChargingSoundPreference :
     PreferenceAvailabilityProvider {
     override val preferenceActionMetrics: Int
         get() = ACTION_CHARGING_SOUND
-
-    override val storageKey: String
-        get() = STORAGE_KEY
-
-    override val bindingKey: String
-        get() = STORAGE_KEY
 
     override fun tags(context: Context) = arrayOf(KEY_CHARGING_SOUNDS)
 
@@ -73,14 +66,10 @@ class ChargingSoundPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_charging_sounds_enabled"
-        const val STORAGE_KEY = CHARGING_SOUNDS_ENABLED
+        const val KEY = CHARGING_SOUNDS_ENABLED
 
         private val Context.dataStore: KeyValueStore
-            get() =
-                SettingsSecureStore.get(this)
-                    .apply { setDefaultValue(STORAGE_KEY, true) }
-                    .withKeyMapping(KEY, STORAGE_KEY)
+            get() = SettingsSecureStore.get(this).apply { setDefaultValue(KEY, true) }
     }
 }
 // LINT.ThenChange(ChargingSoundPreferenceController.java)

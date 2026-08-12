@@ -231,66 +231,6 @@
     <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"I-unlock ang iyong device"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"Pinili mong gamitin ang iyong fingerprint bilang isang paraan para i-unlock ang iyong telepono. Kung lalaktaw ka ngayon, kakailanganin mo itong i-set up sa ibang pagkakataon. Tumatagal lang nang isang minuto o higit pa ang pag-set up."</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"Pinili mong gamitin ang iyong fingerprint bilang isang paraan para i-unlock ang iyong device. Kung lalaktaw ka ngayon, kakailanganin mo itong i-set up sa ibang pagkakataon. Tumatagal lang nang isang minuto o higit pa ang pag-set up."</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"Pinoprotektahan ng pattern ang iyong telepono kung mawala o manakaw ito"</string>
-    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"Pinoprotektahan ng pattern ang iyong device kung mawala o manakaw ito"</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"Pinoprotektahan ng pattern ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete din nito ang modelo ng fingerprint na naka-store sa iyong device. Hindi mo magagamit ang iyong fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"Pinoprotektahan ng pattern ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete din nito ang modelo ng fingerprint na naka-store sa iyong device. Hindi mo magagamit ang iyong fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"Pinoprotektahan ng pattern ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Permanente at secure ding ide-delete ang iyong face model. Hindi mo magagamit ang iyong mukha para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"Pinoprotektahan ng pattern ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Permanente at secure ding ide-delete ang iyong face model. Hindi mo magagamit ang iyong mukha para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"Pinoprotektahan ng pattern ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete nito ang modelo ng fingerprint na naka-store sa iyong device. Permanente at secure na ide-delete din ang iyong face model. Hindi mo magagamit ang iyong mukha o fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"Pinoprotektahan ng pattern ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete nito ang modelo ng fingerprint na naka-store sa iyong device. Permanente at secure na ide-delete din ang iyong face model. Hindi mo magagamit ang iyong mukha o fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"Pinoprotektahan ng PIN ang iyong telepono kung mawala o manakaw ito"</string>
-    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"Pinoprotektahan ng PIN ang iyong device kung mawala o manakaw ito"</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"Pinoprotektahan ng PIN ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete din nito ang modelo ng fingerprint na naka-store sa iyong device. Hindi mo magagamit ang iyong fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"Pinoprotektahan ng PIN ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete din nito ang modelo ng fingerprint na naka-store sa iyong device. Hindi mo magagamit ang iyong fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"Pinoprotektahan ng PIN ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Permanente at secure ding ide-delete ang iyong face model. Hindi mo magagamit ang iyong mukha para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"Pinoprotektahan ng PIN ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Permanente at secure ding ide-delete ang iyong face model. Hindi mo magagamit ang iyong mukha para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"Pinoprotektahan ng PIN ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete nito ang modelo ng fingerprint na naka-store sa iyong device. Permanente at secure na ide-delete din ang iyong face model. Hindi mo magagamit ang iyong mukha o fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"Pinoprotektahan ng PIN ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete nito ang modelo ng fingerprint na naka-store sa iyong device. Permanente at secure na ide-delete din ang iyong face model. Hindi mo magagamit ang iyong mukha o fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"Pinoprotektahan ng password ang iyong telepono kung mawala o manakaw ito"</string>
-    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"Pinoprotektahan ng password ang iyong device kung mawala o manakaw ito"</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"Pinoprotektahan ng password ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete din nito ang modelo ng fingerprint na naka-store sa iyong device. Hindi mo magagamit ang iyong fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"Pinoprotektahan ng password ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete din nito ang modelo ng fingerprint na naka-store sa iyong device. Hindi mo magagamit ang iyong fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"Pinoprotektahan ng password ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Permanente at secure ding ide-delete ang iyong face model. Hindi mo magagamit ang iyong mukha para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"Pinoprotektahan ng password ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Permanente at secure ding ide-delete ang iyong face model. Hindi mo magagamit ang iyong mukha para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"Pinoprotektahan ng password ang iyong telepono kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete nito ang modelo ng fingerprint na naka-store sa iyong device. Permanente at secure na ide-delete din ang iyong face model. Hindi mo magagamit ang iyong mukha o fingerprint para sa pag-authenticate sa mga app."</string>
-    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"Pinoprotektahan ng password ang iyong device kung mawala o manakaw ito.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Dine-delete nito ang modelo ng fingerprint na naka-store sa iyong device. Permanente at secure na ide-delete din ang iyong face model. Hindi mo magagamit ang iyong mukha o fingerprint para sa pag-authenticate sa mga app."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"Hindi mao-on ang mga feature sa pagprotekta ng device. Hindi mo mapipigilan ang ibang tao na gamitin ang tablet na ito kung mawala, manakaw, o ma-reset ito."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"Hindi mao-on ang mga feature sa pagprotekta ng device. Hindi mo mapipigilan ang ibang tao na gamitin ang device na ito kung mawala, manakaw, o ma-reset ito."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"Hindi mao-on ang mga feature sa pagprotekta ng device. Hindi mo mapipigilan ang ibang tao na gamitin ang teleponong ito kung mawala, manakaw, o ma-reset ito."</string>
