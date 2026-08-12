@@ -31,8 +31,10 @@ import static org.mockito.ArgumentMatchers.nullable;
 import static org.mockito.Mockito.doAnswer;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.AppOpsManager;
 import android.app.admin.DevicePolicyManager;
 import android.app.admin.EnforcingAdmin;
 import android.app.admin.SystemAuthority;
@@ -135,6 +137,27 @@ public class ExternalSourcesDetailsTest {
 
         assertThat(mFragment.refreshUi()).isTrue();
         assertThat(mSwitchPref.isDisabledByAdmin()).isFalse();
+    }
+
+    @Test
+    public void refreshUi_hasApplicationInfo_checksEcmRestriction() {
+        ReflectionHelpers.setField(mFragment, "mPackageInfo", mPackageInfo);
+        mPackageInfo.applicationInfo = new ApplicationInfo();
+        mPackageInfo.applicationInfo.uid = mAppUid;
+        final AppStateInstallAppsBridge appBridge = mock(AppStateInstallAppsBridge.class);
+        ReflectionHelpers.setField(mFragment, "mAppBridge", appBridge);
+        InstallAppsState mockInstallAppsState = mock(InstallAppsState.class);
+        when(mockInstallAppsState.isPotentialAppSource()).thenReturn(true);
+        boolean canInstall = true;
+        when(mockInstallAppsState.canInstallApps()).thenReturn(canInstall);
+        when(appBridge.createInstallAppsStateFor(nullable(String.class), anyInt()))
+                .thenReturn(mockInstallAppsState);
+        ReflectionHelpers.setField(mFragment, "mPackageName", mPackageName);
+
+        mFragment.refreshUi();
+
+        verify(mSwitchPref).checkEcmRestrictionAndSetDisabled(
+                AppOpsManager.OPSTR_REQUEST_INSTALL_PACKAGES, mPackageName, canInstall);
     }
 
     @Test

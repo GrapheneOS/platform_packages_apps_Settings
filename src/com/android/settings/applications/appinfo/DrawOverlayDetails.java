@@ -29,9 +29,9 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.preference.Preference;
 import androidx.preference.Preference.OnPreferenceChangeListener;
 import androidx.preference.Preference.OnPreferenceClickListener;
-import androidx.preference.TwoStatePreference;
 
 import com.android.settings.R;
+import com.android.settingslib.RestrictedSwitchPreference;
 import com.android.settings.Utils;
 import com.android.settings.applications.AppInfoWithHeader;
 import com.android.settings.applications.AppStateAppOpsBridge.PermissionState;
@@ -52,7 +52,7 @@ public class DrawOverlayDetails extends AppInfoWithHeader implements OnPreferenc
     private AppStateOverlayBridge mOverlayBridge;
     private AppOpsManager mAppOpsManager;
     @Nullable
-    private TwoStatePreference mSwitchPref = null;
+    private RestrictedSwitchPreference mSwitchPref = null;
     private OverlayState mOverlayState;
 
     @Override
@@ -70,7 +70,7 @@ public class DrawOverlayDetails extends AppInfoWithHeader implements OnPreferenc
 
         // find preferences
         addPreferencesFromResource(R.xml.draw_overlay_permissions_details);
-        mSwitchPref = findPreference(KEY_APP_OPS_SETTINGS_SWITCH);
+        mSwitchPref = (RestrictedSwitchPreference) findPreference(KEY_APP_OPS_SETTINGS_SWITCH);
 
         // install event listeners
         mSwitchPref.setOnPreferenceChangeListener(this);
@@ -144,7 +144,12 @@ public class DrawOverlayDetails extends AppInfoWithHeader implements OnPreferenc
         boolean isAllowed = mOverlayState.isPermissible();
         mSwitchPref.setChecked(isAllowed);
         // you cannot ask a user to grant you a permission you did not have!
-        mSwitchPref.setEnabled(mOverlayState.permissionDeclared && mOverlayState.controlEnabled);
+        boolean isEnabled = mOverlayState.permissionDeclared && mOverlayState.controlEnabled;
+        mSwitchPref.setEnabled(isEnabled);
+        if (isEnabled) {
+            mSwitchPref.checkEcmRestrictionAndSetDisabled(
+                    AppOpsManager.OPSTR_SYSTEM_ALERT_WINDOW, mPackageName, isAllowed);
+        }
 
         return true;
     }
