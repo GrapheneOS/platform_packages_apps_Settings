@@ -175,7 +175,7 @@ class MobileNetworkScreenApi :
                 if (!SubscriptionManager.isValidSubscriptionId(subId)) {
                     Custom(
                         "This is not a valid subscription id",
-                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 } else if (subscriptionRepository.getDefaultDataSubscriptionId() == subId) {
                     Custom(

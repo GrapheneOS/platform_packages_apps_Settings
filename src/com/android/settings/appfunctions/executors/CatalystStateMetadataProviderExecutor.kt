@@ -230,8 +230,7 @@ constructor(
         return DeviceStateMetadataProviderExecutorResult(
             metadata = perScreenDeviceStatesList,
             itemizationTypes = itemizationTypes.values.toSet(),
-            hintText =
-                "When an intentUri includes '%24itemization', that must be replaced by an actual itemization value before launching.",
+            hintText = CatalystStateMetadataV2ProviderExecutor.ITEMIZATION_HINT_TEXT,
         )
     }
 
@@ -374,12 +373,7 @@ constructor(
                     return@forEach
                 }
 
-            val sensitivityLevel =
-                when (metadataProto.sensitivityLevel) {
-                    SensitivityLevel.MUST_PROVIDE_UNDO -> Sensitivity.MUST_PROVIDE_UNDO
-                    SensitivityLevel.REQUIRES_CONFIRMATION -> Sensitivity.REQUIRES_CONFIRMATION
-                    else -> null
-                }
+            val sensitivityLevel = metadataProto.sensitivityLevel.toSensitivity()
 
             val writable =
                 if (metadataProto.sensitivityLevel > 2) { // requires confirmation or do not expose

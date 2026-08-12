@@ -51,6 +51,7 @@ import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NONE
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 import kotlinx.coroutines.CoroutineScope
 
@@ -203,7 +204,7 @@ open class DarkModeScreenOnAccessibility(context: Context) : BaseDarkModeScreen(
     override val key
         get() = KEY
 
-    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE, APP_FUNCTION_NONE)
 
     override val purpose: Int
         get() = R.string.dark_ui_mode_accessibility_purpose
