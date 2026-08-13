@@ -25,6 +25,11 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=accessibility_color_and_motion, :settings:fragment_args_key=accessibility_color_and_motion}"
   },
   {
+    "file_name": "ActionTimeoutApiScreen.kt",
+    "item_name": "api_accessibility_control_timeout_preference_fragment",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_accessibility_control_timeout_preference_fragment, :settings:fragment_args_key=api_accessibility_control_timeout_preference_fragment}"
+  },
+  {
     "file_name": "ActionTimeoutSettingsScreen.kt",
     "item_name": "accessibility_control_timeout_preference_fragment",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=accessibility_control_timeout_preference_fragment, :settings:fragment_args_key=accessibility_control_timeout_preference_fragment}"

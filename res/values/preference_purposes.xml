@@ -45,6 +45,7 @@
     <string name="use_service_purpose" translatable="false">Whether the accessibility service is enabled</string>
     <string name="accessibility_color_and_motion_purpose" translatable="false">Provides accessibility options for adjusting display colors, theme, blur effects, animations, and text cursor behavior to improve visibility and reduce motion sensitivity.</string>
     <string name="a11y_action_timeout_setting_screen_purpose" translatable="false">Allows configuring the duration for which temporary notifications and on-screen controls remain visible before disappearing.</string>
+    <string name="a11y_action_timeout_option_enum_purpose" translatable="false">Allows configuring the duration for which temporary notifications and on-screen controls remain visible before disappearing.</string>
     <string name="a11y_action_timeout_top_intro_purpose" translatable="false">short intro on what Accessibility timeout means</string>
     <string name="a11y_action_timeout_illustration_purpose" translatable="false">illustrate the behavior of the Accessibility timeout</string>
     <string name="a11y_action_timeout_option_purpose" translatable="false">The timeout value options of the Accessibility timeout. Note that only one of the options will be set to true at a time, and setting one to true will set the others to false.</string>
