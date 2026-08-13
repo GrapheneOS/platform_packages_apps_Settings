@@ -46,9 +46,11 @@ import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.search.SearchIndexable;
+import com.android.settingslib.search.SearchIndexableRaw;
 import com.android.settingslib.utils.ThreadUtils;
 
 import java.text.Collator;
@@ -286,6 +288,7 @@ public final class PhysicalKeyboardFragment extends DashboardFragment
         for (HardKeyboardDeviceInfo hardKeyboardDeviceInfo : newHardKeyboards) {
             // TODO(yukawa): Consider using com.android.settings.widget.GearPreference
             final Preference pref = new Preference(getPrefContext());
+            pref.setKey(hardKeyboardDeviceInfo.mDeviceIdentifier.getDescriptor());
             pref.setTitle(hardKeyboardDeviceInfo.mDeviceName);
             String currentLayout =
                     InputPeripheralsSettingsUtils.getSelectedKeyboardLayoutLabelForUser(context,
@@ -526,6 +529,32 @@ public final class PhysicalKeyboardFragment extends DashboardFragment
                     // TODO(b/483182050): Temporary mitigation by hiding keyboard settings.
                     return !Utils.shouldDisableKeyboardSettingsInDemoMode(context)
                             && !getHardKeyboards(context).isEmpty();
+                }
+
+                @Override
+                public List<SearchIndexableRaw> getDynamicRawDataToIndex(
+                        Context context, boolean enabled) {
+                    if (!Flags.enableInputDeviceIndexableProvider()) {
+                        return super.getDynamicRawDataToIndex(context, enabled);
+                    }
+
+                    List<SearchIndexableRaw> indexRaws = new ArrayList<>();
+                    List<SearchIndexableRaw> superRaws =
+                            super.getDynamicRawDataToIndex(context, enabled);
+                    if (superRaws != null) {
+                        indexRaws.addAll(superRaws);
+                    }
+
+                    List<HardKeyboardDeviceInfo> keyboards = getHardKeyboards(context);
+                    for (HardKeyboardDeviceInfo keyboard : keyboards) {
+                        SearchIndexableRaw raw = new SearchIndexableRaw(context);
+                        raw.key = keyboard.mDeviceIdentifier.getDescriptor();
+                        raw.title = keyboard.mDeviceName;
+                        raw.screenTitle = context.getString(R.string.physical_keyboard_title);
+                        indexRaws.add(raw);
+                    }
+
+                    return indexRaws;
                 }
             };
 }
