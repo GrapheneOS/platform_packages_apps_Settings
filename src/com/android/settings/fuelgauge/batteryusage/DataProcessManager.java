@@ -285,34 +285,32 @@ public class DataProcessManager {
                     return null;
                 }
                 final long startTime = System.currentTimeMillis();
+                // Obtains current on top events to ensure it's not lost by early returns.
+                final List<AppUsageEvent> currentAppUsageList =
+                        DataProcessor.getCurrentAppOnTopEvents(mContext);
                 // Loads the current battery usage data from the battery stats service.
                 final Map<Long, UsageEvents> usageEventsMap = new ArrayMap<>();
                 for (int userId : mUserIdsSeries.getVisibleUserIds()) {
                     final UsageEvents usageEventsForCurrentUser =
                             DataProcessor.getCurrentAppUsageEventsForUser(
                                     mContext, mUserIdsSeries, userId, mRawStartTimestamp);
-                    if (usageEventsForCurrentUser == null) {
-                        // If fail to load usage events for any user, return null directly and
-                        // screen-on time will not be shown in the UI.
-                        if (userId == mUserIdsSeries.getCurrentUserId()) {
-                            mIsCurrentAppUsageLoaded = true;
-                            return null;
-                        }
-                    } else {
+                    if (usageEventsForCurrentUser != null) {
                         usageEventsMap.put(Long.valueOf(userId), usageEventsForCurrentUser);
                     }
                 }
-                final List<AppUsageEvent> currentAppUsageList =
-                        DataProcessor.generateAppUsageEventListFromUsageEvents(
-                                mContext, usageEventsMap);
+                if (!usageEventsMap.isEmpty()) {
+                    currentAppUsageList.addAll(
+                            DataProcessor.generateAppUsageEventListFromUsageEvents(
+                                    mContext, usageEventsMap));
+                }
                 Log.d(
                         TAG,
                         String.format(
                                 "execute loadCurrentAppUsageList size=%d in %d/ms",
                                 currentAppUsageList.size(),
                                 (System.currentTimeMillis() - startTime)));
-                if (currentAppUsageList == null || currentAppUsageList.isEmpty()) {
-                    Log.d(TAG, "currentAppUsageList is null or empty");
+                if (currentAppUsageList.isEmpty()) {
+                    Log.d(TAG, "currentAppUsageList is empty");
                 } else {
                     mAppUsageEventList.addAll(currentAppUsageList);
                 }
