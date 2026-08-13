@@ -56,21 +56,6 @@ sealed class OptionData {
         override val isRisk = !isApproved
     }
 
-    data class PrevalenceData(val isWidelyDistributed: Boolean) : OptionData() {
-        override val summaryResId =
-            if (isWidelyDistributed) R.string.abt_build_prevalence_summary_positive
-            else R.string.abt_build_prevalence_summary_negative
-        override val iconResId =
-            if (isWidelyDistributed) R.drawable.ic_check_circle_green
-            else R.drawable.ic_abt_recommendation
-        override val explanationResId =
-            if (isWidelyDistributed) R.string.abt_build_prevalence_summary_explanation_positive
-            else R.string.abt_build_prevalence_summary_explanation_negative
-        override val learnMoreResId = R.string.abt_build_prevalence_learn_more
-        override val learnMoreUrl = "https://verify.android/about#topic-build"
-        override val isRisk = !isWidelyDistributed
-    }
-
     data class BootloaderData(val isLocked: Boolean) : OptionData() {
         override val summaryResId =
             if (isLocked) R.string.abt_bootloader_locked_summary_positive
@@ -135,10 +120,6 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
         CERTIFIED_ANDROID_BUILD(
             BinaryTransparencyFragment.CERTIFIED_BUILD_KEY,
             R.string.abt_official_certified_android_build_title,
-        ),
-        BUILD_PREVALENCE(
-            BinaryTransparencyFragment.BUILD_PREVALENCE_KEY,
-            R.string.abt_build_prevalence_title,
         ),
         BOOTLOADER_LOCKED(
             BinaryTransparencyFragment.BOOTLOADER_LOCKED_KEY,
