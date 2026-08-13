@@ -19,6 +19,7 @@ package com.android.settings.network.telephony.satellite;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL;
+import static android.telephony.CarrierConfigManager.KEY_EMERGENCY_MESSAGING_SUPPORTED_BOOL;
 import static android.telephony.CarrierConfigManager.KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING;
 import static android.telephony.CarrierConfigManager.KEY_SATELLITE_CARRIER_WEBSITE_CONTAIN_SUPPORTED_APPS_BOOL;
 
@@ -114,7 +115,13 @@ public class SatelliteSettingFooterController extends TelephonyBasePreferenceCon
         result += getHtmlStringCombination(R.string.satellite_footer_content_section_2);
         result += getHtmlStringCombination(R.string.satellite_footer_content_section_3);
         result += getHtmlStringCombination(R.string.satellite_footer_content_section_4);
-
+        boolean isEmergencyMessagingSupported =
+                FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                        .getCarrierConfigRepository()
+                        .getBoolean(mSubId, KEY_EMERGENCY_MESSAGING_SUPPORTED_BOOL);
+        if (!isEmergencyMessagingSupported) {
+            result += getHtmlStringCombination(R.string.satellite_footer_content_section_6);
+        }
         if (isEntitlementSupport) {
             switch (ntnType) {
                 case CARRIER_ROAMING_NTN_CONNECT_MANUAL:
@@ -139,7 +146,6 @@ public class SatelliteSettingFooterController extends TelephonyBasePreferenceCon
             }
         } else {
             if (ntnType == CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC) {
-                result += getHtmlStringCombination(R.string.satellite_footer_content_section_6);
                 result += getHtmlStringCombination(R.string.satellite_footer_content_section_5);
                 return result;
             }

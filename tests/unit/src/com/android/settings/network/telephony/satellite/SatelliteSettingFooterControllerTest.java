@@ -19,6 +19,7 @@ package com.android.settings.network.telephony.satellite;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL;
+import static android.telephony.CarrierConfigManager.KEY_EMERGENCY_MESSAGING_SUPPORTED_BOOL;
 import static android.telephony.CarrierConfigManager.KEY_SATELLITE_CARRIER_WEBSITE_CONTAIN_SUPPORTED_APPS_BOOL;
 
 import static com.android.settings.network.telephony.satellite.SatelliteSettingFooterController
@@ -27,10 +28,6 @@ import static com.android.settings.network.telephony.satellite.SatelliteSettingF
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.anyInt;
-import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.atLeastOnce;
-import static org.mockito.Mockito.doReturn;
-import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
@@ -196,9 +193,6 @@ public class SatelliteSettingFooterControllerTest {
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_5"))).isFalse();
-        assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_6"))).isFalse();
     }
 
     @Test
@@ -219,9 +213,6 @@ public class SatelliteSettingFooterControllerTest {
         ArgumentCaptor<CharSequence> summary = ArgumentCaptor.forClass(CharSequence.class);
         verify(mFooterPreference).setSummary(summary.capture());
 
-        assertThat(
-            summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                "satellite_footer_content_section_6"))).isTrue();
         assertThat(
             summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                 "satellite_footer_content_section_5"))).isTrue();
@@ -251,9 +242,6 @@ public class SatelliteSettingFooterControllerTest {
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_5"))).isFalse();
-        assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_6"))).isFalse();
     }
 
     @Test
@@ -287,9 +275,6 @@ public class SatelliteSettingFooterControllerTest {
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_7", TEST_OPERATOR_NAME))).isTrue();
-        assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_6"))).isFalse();
     }
 
     @Test
@@ -323,9 +308,6 @@ public class SatelliteSettingFooterControllerTest {
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_7", TEST_OPERATOR_NAME))).isTrue();
-        assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_6"))).isFalse();
     }
 
     @Test
@@ -359,9 +341,6 @@ public class SatelliteSettingFooterControllerTest {
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_7", TEST_OPERATOR_NAME))).isTrue();
-        assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_6"))).isFalse();
     }
 
     @Test
@@ -393,6 +372,31 @@ public class SatelliteSettingFooterControllerTest {
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_5"))).isFalse();
+    }
+
+    @Test
+    public void displayPreferenceScreen_emergencyMessageIsSupport_noSection6String() {
+        // Verifies footer content for HYBRID connection type without entitlement support.
+        // In this case, section 7 and 8 should be displayed.
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
+                CARRIER_ROAMING_NTN_CONNECT_HYBRID);
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                false);
+        CarrierConfigRepository.Companion.setBooleanForTest(TEST_SUB_ID,
+                KEY_EMERGENCY_MESSAGING_SUPPORTED_BOOL, true);
+        PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
+        when(mFooterPreference.getKey()).thenReturn(KEY_FOOTER_PREFERENCE);
+        screen.addPreference(mFooterPreference);
+        mController.init(TEST_SUB_ID);
+        mController.setCarrierRoamingNtnAvailability(true, true, 0);
+
+        // Trigger preference display
+        mController.displayPreference(screen);
+
+        // Capture and verify the summary
+        ArgumentCaptor<CharSequence> summary = ArgumentCaptor.forClass(CharSequence.class);
+        verify(mFooterPreference).setSummary(summary.capture());
+
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_6"))).isFalse();
