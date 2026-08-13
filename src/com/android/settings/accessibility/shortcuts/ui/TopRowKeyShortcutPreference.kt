@@ -27,7 +27,7 @@ import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 class TopRowKeyShortcutPreference(context: Context, targets: Set<String>) :
     ShortcutOptionPreference(context, UserShortcutType.TOP_ROW_KEY, targets),
@@ -55,7 +55,7 @@ class TopRowKeyShortcutPreference(context: Context, targets: Set<String>) :
     override val availabilityDescription =
         "The device must support Top Row key shortcut settings. There must be an attached keyboard. The keyboard must have a Accessibility key."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         // Should only be available if there is an attached keyboard with an a11y key or the setting

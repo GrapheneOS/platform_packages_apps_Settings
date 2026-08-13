@@ -37,7 +37,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 @ProvidePreferenceScreen(InstallUnknownAppsAppDetailScreen.KEY, parameterized = true)
 open class InstallUnknownAppsAppDetailScreen : SpecialAccessAppDetailScreen {
@@ -87,7 +87,7 @@ open class InstallUnknownAppsAppDetailScreen : SpecialAccessAppDetailScreen {
     override val availabilityDescription =
         "The app must be enabled, and must have requested install unknown apps permission."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context) =
         super.isAvailable(context) &&

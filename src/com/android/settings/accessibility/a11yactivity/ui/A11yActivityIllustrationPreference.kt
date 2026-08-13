@@ -16,7 +16,6 @@
 
 package com.android.settings.accessibility.a11yactivity.ui
 
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import android.accessibilityservice.AccessibilityShortcutInfo
 import android.content.ContentResolver
 import android.content.Context
@@ -24,6 +23,7 @@ import android.net.Uri
 import com.android.settings.R
 import com.android.settings.accessibility.shared.ui.ImageUriPreference
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 internal class A11yActivityIllustrationPreference(
     private val shortcutInfo: AccessibilityShortcutInfo
@@ -31,7 +31,7 @@ internal class A11yActivityIllustrationPreference(
 
     override val availabilityDescription = UI_ONLY_PREFERENCE
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 

@@ -20,10 +20,10 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
@@ -85,7 +85,7 @@ class GameControllerApiScreen :
             if (controllers.any { it.inputDeviceIdentifier.descriptor == descriptor }) {
                 Allowed
             } else {
-                Custom(R.string.game_controller_unsupported, PreconditionStability.UNSTABLE)
+                Custom(R.string.game_controller_unsupported, Stability.UNSTABLE)
             }
         }
     }

@@ -22,10 +22,10 @@ import com.android.settings.api.asSettings
 import com.android.settings.flags.Flags as SettingsFlags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 /** Catalyst preference screen metadata for the Associated Devices list fragment. */
 @ProvidePreferenceScreen(AssociatedDeviceListScreen.KEY)
@@ -47,10 +47,7 @@ open class AssociatedDeviceListScreen :
             ) {
                 Allowed
             } else {
-                Custom(
-                    R.string.associated_device_list_screen_unavailable,
-                    PreconditionStability.UNSTABLE,
-                )
+                Custom(R.string.associated_device_list_screen_unavailable, Stability.UNSTABLE)
             }
         }
     }

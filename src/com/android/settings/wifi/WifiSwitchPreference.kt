@@ -54,6 +54,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.SwitchPreferenceBinding
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -61,8 +62,6 @@ import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
-
 
 // LINT.IfChange
 class WifiSwitchPreference(private val scope: CoroutineScope) :
@@ -85,9 +84,10 @@ class WifiSwitchPreference(private val scope: CoroutineScope) :
 
     override fun tags(context: Context) = arrayOf(KEY_WIFI, MUSTPASS_SET)
 
-    override fun getEnabledDescription(): String = "This setting must not be restricted by a device administrator. Preference cannot be changed while satellite messaging is active. Preference cannot be turned on while in airplane mode."
+    override fun getEnabledDescription(): String =
+        "This setting must not be restricted by a device administrator. Preference cannot be changed while satellite messaging is active. Preference cannot be turned on while in airplane mode."
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override fun isEnabled(context: Context) = super<PreferenceRestrictionMixin>.isEnabled(context)
 

@@ -59,7 +59,7 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(HearingDevicesScreen.KEY)
@@ -219,7 +219,7 @@ open class HearingDevicesScreen(context: Context) :
     override val availabilityDescription =
         "The device must support hearing devices (Hearing Aid or HAP Client Bluetooth Profile)."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean = hearingAidHelper.isHearingAidSupported
 
@@ -291,7 +291,7 @@ open class HearingDevicesScreen(context: Context) :
 
         override val availabilityDescription = UI_ONLY_PREFERENCE
 
-        override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+        override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
         override fun isAvailable(context: Context): Boolean =
             SettingsLibFlags.hearingDevicesGranularOutputRouting()

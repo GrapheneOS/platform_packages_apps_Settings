@@ -30,7 +30,6 @@ import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.BooleanValuePreference
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceHierarchy
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
@@ -39,10 +38,11 @@ import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.TopIntroPreference
 import kotlinx.coroutines.CoroutineScope
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 
 // LINT.IfChange
 @ProvidePreferenceScreen(NightDisplayScreen.KEY)
@@ -52,11 +52,13 @@ open class NightDisplayScreen(val context: Context) :
     PrimarySwitchPreferenceBinding,
     PreferenceAvailabilityProvider,
     PreferenceSummaryProvider {
-    override fun tags(context: Context) = arrayOf(
-        APP_FUNCTION_UNCATEGORIZED,
-        // exclude this screen from api result since we have the same data (and more) in api_night_display screen
-        UI_ONLY_PREFERENCE
-    )
+    override fun tags(context: Context) =
+        arrayOf(
+            APP_FUNCTION_UNCATEGORIZED,
+            // exclude this screen from api result since we have the same data (and more) in
+            // api_night_display screen
+            UI_ONLY_PREFERENCE,
+        )
 
     val colorDisplayManager: ColorDisplayManager? =
         context.getSystemService(ColorDisplayManager::class.java)
@@ -95,6 +97,7 @@ open class NightDisplayScreen(val context: Context) :
         ReadWritePermit.ALLOW
 
     override val supportsWrite = true
+
     override fun storage(context: Context): KeyValueStore = NightDisplayStorage(context)
 
     override fun fragmentClass(): Class<out Fragment>? = NightDisplaySettings::class.java
@@ -105,15 +108,15 @@ open class NightDisplayScreen(val context: Context) :
     override fun getPreferenceHierarchy(
         context: Context,
         coroutineScope: CoroutineScope,
-    ): PreferenceHierarchy = preferenceHierarchy(context) {
-        +NightDisplayScreenPreference(this@NightDisplayScreen)
-        +NightDisplayTopIntroPreference()
-    }
+    ): PreferenceHierarchy =
+        preferenceHierarchy(context) {
+            +NightDisplayScreenPreference(this@NightDisplayScreen)
+            +NightDisplayTopIntroPreference()
+        }
 
-    override val availabilityDescription =
-        "The device must support night display settings."
+    override val availabilityDescription = "The device must support night display settings."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean = context.isNightDisplaySettingsAvailable
 
@@ -122,14 +125,15 @@ open class NightDisplayScreen(val context: Context) :
     override val sensitivityLevel: @SensitivityLevel Int
         get() = SensitivityLevel.NO_SENSITIVITY
 
-    class NightDisplayScreenPreference(
-        private val screenMetadata : NightDisplayScreen
-    ) : PreferenceMetadata, PreferenceSummaryProvider,
-        BooleanValuePreference, PreferenceAvailabilityProvider {
-        override val key : String
+    class NightDisplayScreenPreference(private val screenMetadata: NightDisplayScreen) :
+        PreferenceMetadata,
+        PreferenceSummaryProvider,
+        BooleanValuePreference,
+        PreferenceAvailabilityProvider {
+        override val key: String
             get() = "night_display_preference"
 
-        override val purpose : Int
+        override val purpose: Int
             get() = screenMetadata.purpose
 
         override fun tags(context: Context) = arrayOf(METADATA_IN_UI)
@@ -138,33 +142,37 @@ open class NightDisplayScreen(val context: Context) :
 
         override fun getEnabledDescription(): String? = screenMetadata.getEnabledDescription()
 
-        override fun isEnabled(context: Context) : Boolean = screenMetadata.isEnabled(context)
+        override fun isEnabled(context: Context): Boolean = screenMetadata.isEnabled(context)
 
-        override fun getSummary(context: Context) : CharSequence? = screenMetadata.getSummary(context)
+        override fun getSummary(context: Context): CharSequence? =
+            screenMetadata.getSummary(context)
 
         override val availabilityDescription = screenMetadata.availabilityDescription
 
         override fun getAvailabilityStability() = screenMetadata.getAvailabilityStability()
 
-        override fun isAvailable(context: Context) : Boolean = screenMetadata.isAvailable(context)
+        override fun isAvailable(context: Context): Boolean = screenMetadata.isAvailable(context)
 
-        override fun storage(context: Context) : KeyValueStore = screenMetadata.storage(context)
+        override fun storage(context: Context): KeyValueStore = screenMetadata.storage(context)
 
-        override fun getReadPermissions(context: Context) = screenMetadata.getReadPermissions(context)
+        override fun getReadPermissions(context: Context) =
+            screenMetadata.getReadPermissions(context)
 
         override fun getReadPermit(
             context: Context,
             callingPid: Int,
-            callingUid: Int
-        ) : @ReadWritePermit Int = screenMetadata.getReadPermit(context, callingPid, callingUid)
+            callingUid: Int,
+        ): @ReadWritePermit Int = screenMetadata.getReadPermit(context, callingPid, callingUid)
 
-        override fun getWritePermissions(context: Context) = screenMetadata.getWritePermissions(context)
+        override fun getWritePermissions(context: Context) =
+            screenMetadata.getWritePermissions(context)
 
         override fun getWritePermit(
             context: Context,
             callingPid: Int,
-            callingUid: Int
-        ) : @ReadWritePermit Int = screenMetadata.getWritePermit(context, callingPid, callingUid)
+            callingUid: Int,
+        ): @ReadWritePermit Int = screenMetadata.getWritePermit(context, callingPid, callingUid)
+
         override val supportsWrite = true
     }
 
@@ -194,7 +202,7 @@ internal class NightDisplayTopIntroPreference :
 
     override val availabilityDescription = UI_ONLY_PREFERENCE
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean = context.isNightDisplaySettingsAvailable
 }

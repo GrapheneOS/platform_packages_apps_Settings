@@ -26,8 +26,7 @@ import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
-
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 class VolumeKeysShortcutLockScreenPreference() :
     SwitchPreference(
@@ -47,9 +46,10 @@ class VolumeKeysShortcutLockScreenPreference() :
         }
     }
 
-    override fun getEnabledDescription(): String = "At least one accessibility shortcut must be assigned to the volume keys."
+    override fun getEnabledDescription(): String =
+        "At least one accessibility shortcut must be assigned to the volume keys."
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override fun isEnabled(context: Context): Boolean {
         return context

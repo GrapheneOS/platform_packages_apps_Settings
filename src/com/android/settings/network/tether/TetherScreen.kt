@@ -31,13 +31,13 @@ import com.android.settings.wifi.tether.WifiHotspotScreen
 import com.android.settingslib.TetherUtil
 import com.android.settingslib.Utils
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
+import com.android.settingslib.metadata.preferencesapi.Stability
+import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
 @ProvidePreferenceScreen(TetherScreen.KEY)
@@ -47,7 +47,6 @@ open class TetherScreen :
     PreferenceAvailabilityProvider,
     PreferenceRestrictionMixin {
     override fun tags(context: Context) = arrayOf(APP_FUNCTION_MOBILE_DATA)
-
 
     override val key: String
         get() = KEY
@@ -71,7 +70,7 @@ open class TetherScreen :
 
     override val availabilityDescription = "The device must support tethering."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) = TetherUtil.isTetherAvailable(context)
 

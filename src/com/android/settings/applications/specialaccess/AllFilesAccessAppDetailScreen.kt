@@ -39,7 +39,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 /**
  * The app detail catalyst screen for "All files access" special app access.
@@ -94,7 +94,7 @@ open class AllFilesAccessAppDetailScreen : SpecialAccessAppDetailScreen {
     override val availabilityDescription =
         "The app must be enabled, and must have requested manage external storage permission."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override val sensitivityLevel = SensitivityLevel.DO_NOT_EXPOSE
 

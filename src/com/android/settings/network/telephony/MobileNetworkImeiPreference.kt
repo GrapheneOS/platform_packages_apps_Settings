@@ -33,7 +33,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 import kotlinx.coroutines.launch
 
@@ -65,7 +65,7 @@ class MobileNetworkImeiPreference(private val data: MobileNetworkData) :
     override val availabilityDescription =
         "The user must be an admin user, and the device must have mobile data or voice capability, and the subscription ID must be valid."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context) = data.imeiInfoDataFlow.value.isAvailable
 

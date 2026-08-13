@@ -31,11 +31,11 @@ import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.DiscreteIntValue
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 
 // TODO(b/426597986): Update permissions, permit and sensitivity level
@@ -100,7 +100,7 @@ class ButtonLocationPreference(context: Context) :
     override val availabilityDescription =
         "The device must be using 3-button navigation, or the operating system must be configured to enable customising the button location."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         return AccessibilityUtil.isAccessibilityButtonLocationConfigurable(context)

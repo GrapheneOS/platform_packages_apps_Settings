@@ -26,12 +26,12 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.multiusers.ManagementScope
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.preconditions.reusable.HasWorkProfile
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
@@ -54,7 +54,7 @@ class ManagedProfileApiScreen :
             } else {
                 Custom(
                     R.string.managed_profile_settings_screen_not_supported,
-                    stability = PreconditionStability.UNSTABLE,
+                    stability = Stability.UNSTABLE,
                 )
             }
         }
@@ -92,7 +92,7 @@ class ManagedProfileApiScreen :
                 else
                     Custom(
                         "Toggling whether work apps show up in personal apps search is unavailable.",
-                        PreconditionStability.UNSTABLE,
+                        Stability.UNSTABLE,
                     )
             }
             get {
@@ -122,7 +122,7 @@ class ManagedProfileApiScreen :
                     if (managedUser == null)
                         EnterpriseRestriction("The device must have a work profile.")
                     else if (quietModeEnabler.isQuietModeEnabled)
-                        Custom("Work apps needs to be disabled", PreconditionStability.UNSTABLE)
+                        Custom("Work apps needs to be disabled", Stability.UNSTABLE)
                     else Allowed
                 }
                 execute { isChecked ->

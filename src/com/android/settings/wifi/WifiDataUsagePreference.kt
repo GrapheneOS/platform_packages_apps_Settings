@@ -31,13 +31,13 @@ import com.android.settings.datausage.lib.DataUsageFormatter
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.net.DataUsageController
 
-class WifiDataUsagePreference(context: Context):
+class WifiDataUsagePreference(context: Context) :
     PersistentPreference<String>,
     PreferenceMetadata,
     PreferenceSummaryProvider,
@@ -53,24 +53,27 @@ class WifiDataUsagePreference(context: Context):
         val dataUsageController = DataUsageController(context)
         val usageInfo = dataUsageController.getDataUsageInfo(networkTemplate)
         val dataUsageFormatter = DataUsageFormatter(context)
-        dataUsage = context.getString(
-            R.string.data_usage_template,
-            dataUsageFormatter.formatDataUsage(usageInfo.usageLevel),
-            usageInfo.period
-        )
+        dataUsage =
+            context.getString(
+                R.string.data_usage_template,
+                dataUsageFormatter.formatDataUsage(usageInfo.usageLevel),
+                usageInfo.period,
+            )
         Log.d(TAG, "wifiDataUsage=$dataUsage")
         isEnabled = dataUsageController.getHistoricalUsageLevel(networkTemplate) > 0
         if (isEnabled) {
-            val args = Bundle().apply {
-                putParcelable(DataUsageList.EXTRA_NETWORK_TEMPLATE, networkTemplate)
-                putInt(DataUsageList.EXTRA_SUB_ID, SubscriptionManager.INVALID_SUBSCRIPTION_ID)
-            }
-            launchIntent = SubSettingLauncher(context)
-                .setArguments(args)
-                .setDestination(DataUsageList::class.java.name)
-                .setTitleRes(R.string.non_carrier_data_usage)
-                .setSourceMetricsCategory(SettingsEnums.PAGE_UNKNOWN)
-                .toIntent()
+            val args =
+                Bundle().apply {
+                    putParcelable(DataUsageList.EXTRA_NETWORK_TEMPLATE, networkTemplate)
+                    putInt(DataUsageList.EXTRA_SUB_ID, SubscriptionManager.INVALID_SUBSCRIPTION_ID)
+                }
+            launchIntent =
+                SubSettingLauncher(context)
+                    .setArguments(args)
+                    .setDestination(DataUsageList::class.java.name)
+                    .setTitleRes(R.string.non_carrier_data_usage)
+                    .setSourceMetricsCategory(SettingsEnums.PAGE_UNKNOWN)
+                    .toIntent()
         }
     }
 
@@ -93,14 +96,14 @@ class WifiDataUsagePreference(context: Context):
 
     override val availabilityDescription = "The device must have a wifi radio."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean = isAvailable
 
     override fun getEnabledDescription() =
         "The device must have wifi data usage (at least one byte must have been transferred using wifi)."
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override fun isEnabled(context: Context): Boolean = isEnabled
 
