@@ -23,11 +23,11 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.contract.KEY_REMOVE_ANIMATION
 import com.android.settings.metrics.PreferenceActionMetricsProvider
-import com.android.settings.utils.withKeyMapping
-import com.android.settingslib.datastore.AbstractKeyedDataObservable
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyValueStore
+import com.android.settingslib.datastore.AbstractKeyedDataObservable
 import com.android.settingslib.datastore.KeyedObserver
+import com.android.settingslib.datastore.NoOpKeyedObservable
 import com.android.settingslib.datastore.SettingsGlobalStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
@@ -46,9 +46,6 @@ class RemoveAnimationsPreference :
     PreferenceLifecycleProvider {
 
     private var mSettingsKeyedObserver: KeyedObserver<String>? = null
-
-    override val storageKey
-        get() = STORAGE_KEY
 
     override val icon: Int
         @DrawableRes get() = R.drawable.ic_accessibility_animation
@@ -77,8 +74,7 @@ class RemoveAnimationsPreference :
         }
     }
 
-    override fun storage(context: Context): KeyValueStore =
-        RemoveAnimationsStorage(context).withKeyMapping(KEY, STORAGE_KEY)
+    override fun storage(context: Context): KeyValueStore = RemoveAnimationsStorage(context)
 
     override fun getReadPermissions(context: Context) = SettingsGlobalStore.getReadPermissions()
 
@@ -117,25 +113,27 @@ class RemoveAnimationsPreference :
             }
         }
 
-        override fun contains(key: String) = key == STORAGE_KEY
+        override fun contains(key: String) = key == KEY
 
         override fun <T : Any> getValue(key: String, valueType: Class<T>) =
             when {
-                key == STORAGE_KEY && valueType == Boolean::class.javaObjectType ->
+                key == KEY && valueType == Boolean::class.javaObjectType ->
                     !isAnimationEnabled(context) as T
                 else -> null
             }
 
         override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {
-            if (key == STORAGE_KEY && value is Boolean) {
+            if (key == KEY && value is Boolean) {
                 setAnimationEnabled(context, !value)
             }
         }
     }
 
     companion object {
-        const val KEY = "prf_remove_animations_enabled"
-        const val STORAGE_KEY = Settings.Global.ANIMATOR_DURATION_SCALE
+        // This KEY must match the key used in accessibility_color_and_motion.xml for this
+        // preference, at least until the entire screen is migrated to Catalyst and that XML
+        // is deleted. Use any key from the set of 3 toggle animation keys.
+        const val KEY = Settings.Global.ANIMATOR_DURATION_SCALE
 
         const val ANIMATION_ON_VALUE: Float = 1.0f
         const val ANIMATION_OFF_VALUE: Float = 0.0f
