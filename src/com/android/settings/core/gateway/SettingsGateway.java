@@ -168,6 +168,8 @@ import com.android.settings.network.apn.ApnSettings;
 import com.android.settings.network.telephony.CellularSecuritySettingsFragment;
 import com.android.settings.network.telephony.MobileNetworkSettings;
 import com.android.settings.network.telephony.NetworkSelectSettings;
+import com.android.settings.network.telephony.cellularsecurity.SecurityInformationFragment;
+import com.android.settings.network.telephony.cellularsecurity.SecurityTimelineFragment;
 import com.android.settings.network.telephony.satellite.SatelliteSetting;
 import com.android.settings.network.tether.TetherSettings;
 import com.android.settings.notification.BubbleNotificationSettings;
@@ -470,6 +472,8 @@ public class SettingsGateway {
         AppLockFragment.class.getName(),
         AudioStreamsQrCodeScanFragment.class.getName(),
         AudioStreamDetailsFragment.class.getName(),
+        SecurityInformationFragment.class.getName(),
+        SecurityTimelineFragment.class.getName(),
     };
 
     public static final String[] SETTINGS_FOR_RESTRICTED = {
