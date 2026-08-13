@@ -39,6 +39,7 @@ import com.android.settings.wifi.repository.DataUsageRepository
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.ApiPreference
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.google.common.truth.Truth.assertThat
@@ -376,5 +377,12 @@ class AppDataUsageScreenApiTest {
         val result = tester.get<Boolean>(KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH, parameters)
 
         assertThat(result).isTrue()
+    }
+
+    @Test
+    fun tags_containsMobileDataTag() {
+        assertThat(screen.tags(context))
+            .asList()
+            .contains(PreferencesApiScreen.APP_FUNCTION_MOBILE_DATA)
     }
 }

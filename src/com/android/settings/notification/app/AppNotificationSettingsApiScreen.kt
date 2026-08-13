@@ -19,12 +19,16 @@ package com.android.settings.notification.app
 import android.Manifest.permission.STATUS_BAR_SERVICE
 import android.content.Context
 import android.content.pm.PackageManager
+import android.os.Bundle
 import com.android.settings.R
 import com.android.settings.applications.AppInfoBase.ARG_PACKAGE_NAME
 import com.android.settings.applications.InstalledPackageName
+import com.android.settings.applications.PackageParameterizedScreenFactory
 import com.android.settings.flags.Flags
 import com.android.settings.notification.NotificationBackend
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
+import com.android.settingslib.metadata.KeyParametersSchema
+import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFactory
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
@@ -33,6 +37,7 @@ import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
+import kotlinx.coroutines.flow.Flow
 
 @ProvidePreferenceScreen(AppNotificationSettingsApiScreen.KEY, parameterized = true)
 class AppNotificationSettingsApiScreen :
@@ -129,7 +134,22 @@ class AppNotificationSettingsApiScreen :
         return AppData(packageName, uid)
     }
 
-    companion object {
+    companion object : ParameterizedPreferenceScreenArgumentsFactory {
         const val KEY = "app_notifications"
+
+        private val delegate = PackageParameterizedScreenFactory(ARG_PACKAGE_NAME)
+
+        override val parametersSchema: KeyParametersSchema
+            get() = delegate.parametersSchema
+
+        @JvmStatic
+        override fun keyParameters(context: Context): Flow<ValidatedKeyParameters> =
+            delegate.keyParameters(context)
+
+        @Deprecated(
+            "This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use keyParameters instead."
+        )
+        @JvmStatic
+        fun parameters(context: Context): Flow<Bundle> = delegate.parameters(context)
     }
 }

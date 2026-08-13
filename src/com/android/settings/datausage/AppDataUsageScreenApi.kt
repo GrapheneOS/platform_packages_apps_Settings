@@ -18,15 +18,20 @@ package com.android.settings.datausage
 
 import android.content.Context
 import android.content.pm.PackageManager
+import android.os.Bundle
 import android.util.Log
 import com.android.settings.R
 import com.android.settings.applications.AppInfoBase
 import com.android.settings.applications.InstalledPackageName
+import com.android.settings.applications.PackageParameterizedScreenFactory
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
+import com.android.settingslib.metadata.KeyParametersSchema
+import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFactory
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -34,6 +39,7 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.runBlocking
 
 /**
@@ -57,6 +63,7 @@ class AppDataUsageScreenApi :
 
     init {
         flag { Flags.catalystMigration26q2() }
+        tags(PreferencesApiScreen.APP_FUNCTION_MOBILE_DATA)
 
         parameters {
             parameter(
@@ -160,7 +167,7 @@ class AppDataUsageScreenApi :
         }
     }
 
-    companion object {
+    companion object : ParameterizedPreferenceScreenArgumentsFactory {
         private const val TAG = "AppDataUsageScreenApi"
         const val KEY = "api_app_data_usage_screen"
         const val KEY_APP_PACKAGE_NAME = "app"
@@ -169,6 +176,21 @@ class AppDataUsageScreenApi :
             "prf_app_unrestricted_mobile_data_enabled"
         const val METADATA_IMMUTABLE_BACKGROUND_DATA_SAVER_STRING =
             "com.android.settings.datausage.IMMUTABLE_BACKGROUND_DATA_SAVER_STRING"
+
+        private val delegate = PackageParameterizedScreenFactory(KEY_APP_PACKAGE_NAME)
+
+        override val parametersSchema: KeyParametersSchema
+            get() = delegate.parametersSchema
+
+        @JvmStatic
+        override fun keyParameters(context: Context): Flow<ValidatedKeyParameters> =
+            delegate.keyParameters(context)
+
+        @Deprecated(
+            "This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use keyParameters instead."
+        )
+        @JvmStatic
+        fun parameters(context: Context): Flow<Bundle> = delegate.parameters(context)
 
         @JvmStatic
         fun getAppProvidedString(context: Context, packageName: String): String? {
