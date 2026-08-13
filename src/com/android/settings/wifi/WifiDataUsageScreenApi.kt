@@ -23,11 +23,10 @@ import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.Disallowed
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @ProvidePreferenceScreen(WifiDataUsageScreenApi.KEY)
 class WifiDataUsageScreenApi :
@@ -47,10 +46,13 @@ class WifiDataUsageScreenApi :
             if (repository.isAvailable) Allowed
             else if (!repository.hasFeatureWifi) {
                 Log.w(TAG, "Wifi Data Usage Screen is unavailable!")
-                Custom("The device does not have Wi-Fi hardware.", stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                Custom(
+                    "The device does not have Wi-Fi hardware.",
+                    stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                )
             } else {
                 Log.w(TAG, "Wifi Data Usage Screen is unavailable!")
-                Custom("The device has recorded no data usage.", stability = PreconditionStability.UNSTABLE)
+                Custom("The device has recorded no data usage.", stability = Stability.UNSTABLE)
             }
         }
 

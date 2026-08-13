@@ -16,7 +16,6 @@
 
 package com.android.settings.applications.specialaccess
 
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import android.Manifest.permission.READ_SYSTEM_PREFERENCES
 import android.Manifest.permission.WRITE_SYSTEM_PREFERENCES
 import android.app.AppOpsManager
@@ -36,6 +35,7 @@ import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFa
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 @ProvidePreferenceScreen(WriteSystemPreferencesAppDetailScreen.KEY, parameterized = true)
 open class WriteSystemPreferencesAppDetailScreen : SpecialAccessAppDetailScreen {
@@ -56,7 +56,7 @@ open class WriteSystemPreferencesAppDetailScreen : SpecialAccessAppDetailScreen 
     override val keyParametersSchema: KeyParametersSchema
         get() = parametersSchema
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_write_system_preferences_app_detail_purpose
 
@@ -83,7 +83,8 @@ open class WriteSystemPreferencesAppDetailScreen : SpecialAccessAppDetailScreen 
 
     // Edge case: what if the app's read permission is revoked/granted
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
+
     override fun isAvailable(context: Context) =
         super.isAvailable(context) &&
             writeSystemPreferencesFilter(context, packageInfo?.applicationInfo)

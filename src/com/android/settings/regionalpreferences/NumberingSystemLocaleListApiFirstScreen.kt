@@ -28,10 +28,10 @@ import com.android.settings.regionalpreferences.RegionalPreferencesDataUtils.upd
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
@@ -79,10 +79,7 @@ class NumberingSystemLocaleListApiFirstScreen :
             if (getNumberingSystemLocales(context).isNotEmpty()) {
                 Allowed
             } else {
-                Custom(
-                    R.string.numbering_system_screen_unavailable,
-                    stability = PreconditionStability.UNSTABLE,
-                )
+                Custom(R.string.numbering_system_screen_unavailable, stability = Stability.UNSTABLE)
             }
         }
 

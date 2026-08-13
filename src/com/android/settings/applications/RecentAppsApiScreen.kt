@@ -16,23 +16,23 @@
 
 package com.android.settings.applications
 
+// import com.android.settingslib.metadata.ProvidePreferenceScreen
 import android.Manifest
 import android.content.Context
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
-//import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.TimeDuration
 import kotlin.time.Duration.Companion.milliseconds
 
 // LINT.IfChange
-//@ProvidePreferenceScreen(RecentAppsApiScreen.KEY, parameterized = true)
+// @ProvidePreferenceScreen(RecentAppsApiScreen.KEY, parameterized = true)
 open class RecentAppsApiScreen :
     PreferencesApiScreen(
         key = KEY,
@@ -65,7 +65,7 @@ open class RecentAppsApiScreen :
             } else {
                 Custom(
                     R.string.recently_opened_apps_not_recent_reason,
-                    stability = PreconditionStability.UNSTABLE,
+                    stability = Stability.UNSTABLE,
                 )
             }
         }

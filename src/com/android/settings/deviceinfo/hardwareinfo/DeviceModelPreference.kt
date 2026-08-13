@@ -22,10 +22,10 @@ import com.android.settings.deviceinfo.HardwareInfoPreferenceController
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 
 // LINT.IfChange
@@ -53,10 +53,9 @@ class DeviceModelPreference :
     override fun getSummary(context: Context): CharSequence? =
         HardwareInfoPreferenceController.getDeviceModel()
 
-    override val availabilityDescription =
-        "The device must support showing the device model."
+    override val availabilityDescription = "The device must support showing the device model."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.resources.getBoolean(R.bool.config_show_device_model)
@@ -75,4 +74,3 @@ class DeviceModelPreference :
     }
 }
 // LINT.ThenChange(DeviceModelPreferenceController.java)
-

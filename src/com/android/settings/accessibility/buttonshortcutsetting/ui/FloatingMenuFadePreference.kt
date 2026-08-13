@@ -29,8 +29,7 @@ import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
-
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 /**
  * [SwitchPreference] that controls whether the floating accessibility button fades when inactive.
@@ -55,9 +54,10 @@ class FloatingMenuFadePreference :
         }
     }
 
-    override fun getEnabledDescription(): String = "The accessibility floating menu must be enabled."
+    override fun getEnabledDescription(): String =
+        "The accessibility floating menu must be enabled."
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override fun isEnabled(context: Context): Boolean {
         return AccessibilityUtil.isFloatingMenuEnabled(context)

@@ -27,11 +27,11 @@ import com.android.settings.R
 import com.android.settings.Utils
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.SwitchPreferenceBinding
 
 /**
@@ -54,7 +54,7 @@ class RampingRingerVibrationSwitchPreference(
     SwitchPreference(
         key = key,
         purpose = purpose,
-        title = R.string.vibrate_when_ringing_option_ramping_ringer
+        title = R.string.vibrate_when_ringing_option_ramping_ringer,
     ),
     PreferenceAvailabilityProvider,
     OnPreferenceChangeListener,
@@ -81,7 +81,7 @@ class RampingRingerVibrationSwitchPreference(
     override val availabilityDescription =
         "The device must be voice capable and ramping ringer must not be enabled by telephony config."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context) =
         deviceConfig.isVoiceCapable(context) && !deviceConfig.isTelephonyRampingRingerEnabled()
@@ -90,9 +90,10 @@ class RampingRingerVibrationSwitchPreference(
 
     override fun dependencies(context: Context) = arrayOf(ringPreferenceKey)
 
-    override fun getEnabledDescription() = "The vibration setting (vibrate_on) must be enabled and ${ringPreferenceKey} must not be set to 0."
+    override fun getEnabledDescription() =
+        "The vibration setting (vibrate_on) must be enabled and ${ringPreferenceKey} must not be set to 0."
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override fun isEnabled(context: Context) = storage.isPreferenceEnabled()
 

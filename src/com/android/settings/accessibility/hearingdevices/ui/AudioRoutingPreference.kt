@@ -24,9 +24,9 @@ import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityAudioRoutingFragment
 import com.android.settings.core.SubSettingLauncher
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 class AudioRoutingPreference : PreferenceMetadata, PreferenceAvailabilityProvider {
     override val key: String
@@ -51,7 +51,7 @@ class AudioRoutingPreference : PreferenceMetadata, PreferenceAvailabilityProvide
 
     override val availabilityDescription = UI_ONLY_PREFERENCE
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean =
         FeatureFlagUtils.isEnabled(context, FeatureFlagUtils.SETTINGS_AUDIO_ROUTING)

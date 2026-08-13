@@ -46,10 +46,7 @@ import kotlinx.coroutines.withContext
 
 /** Abstract base class for screens displaying supported apps for web content filters. */
 abstract class SupervisionWebContentFilterSupportedAppsScreen :
-    PreferenceScreenMixin,
-    PreferenceLifecycleProvider,
-    PreferenceTitleProvider,
-    PreferenceBinding {
+    PreferenceScreenMixin, PreferenceLifecycleProvider, PreferenceTitleProvider, PreferenceBinding {
     protected var supportedApps: List<SupportedApp> = emptyList()
     private var supervisionClient: SupervisionMessengerClient? = null
     private var settingsStore: SettingsStore? = null
@@ -148,25 +145,24 @@ abstract class SupervisionWebContentFilterSupportedAppsScreen :
     private suspend fun filterSupportedApps(
         context: Context,
         supportedApps: List<SupportedApp>,
-    ): List<SupportedApp> =
-        supportedApps.ifEmpty {
-            (supervisionClient?.getSupportedApps(listOf(supportedAppsKey))?.get(supportedAppsKey)
-                    ?: emptyList())
-                .filter { it.packageName != null }
-                .filter { supportedApp ->
-                    val packageName = supportedApp.packageName!!
-                    try {
-                        context.packageManager.getApplicationInfo(packageName, 0)
-                        true
-                    } catch (e: PackageManager.NameNotFoundException) {
-                        Log.d(TAG, "Package not found for supported app, skipping: $packageName", e)
-                        false
-                    } catch (e: Exception) {
-                        Log.d(TAG, "Exception thrown for supported app, skipping: $packageName", e)
-                        false
-                    }
+    ): List<SupportedApp> = supportedApps.ifEmpty {
+        (supervisionClient?.getSupportedApps(listOf(supportedAppsKey))?.get(supportedAppsKey)
+                ?: emptyList())
+            .filter { it.packageName != null }
+            .filter { supportedApp ->
+                val packageName = supportedApp.packageName!!
+                try {
+                    context.packageManager.getApplicationInfo(packageName, 0)
+                    true
+                } catch (e: PackageManager.NameNotFoundException) {
+                    Log.d(TAG, "Package not found for supported app, skipping: $packageName", e)
+                    false
+                } catch (e: Exception) {
+                    Log.d(TAG, "Exception thrown for supported app, skipping: $packageName", e)
+                    false
                 }
-        }
+            }
+    }
 
     private fun addSupportedAppsPreferences(context: PreferenceLifecycleContext) {
         val fragmentInstance = context.lifecycleOwner
@@ -183,7 +179,7 @@ abstract class SupervisionWebContentFilterSupportedAppsScreen :
                         addPreference(it)
                         if (
                             (supportedApp.learnMoreLink != null) &&
-                            fragmentInstance is CatalystFragment
+                                fragmentInstance is CatalystFragment
                         ) {
                             fragmentInstance.attachFooter(
                                 it.key,
