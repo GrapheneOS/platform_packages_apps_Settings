@@ -180,6 +180,7 @@ import com.android.settings.notification.NotificationAccessSettings;
 import com.android.settings.notification.NotificationAssistantPicker;
 import com.android.settings.notification.PoliteNotificationsPreferenceFragment;
 import com.android.settings.notification.SoundSettings;
+import com.android.settings.notification.StatusBarSettings;
 import com.android.settings.notification.SummarizationPreferenceFragment;
 import com.android.settings.notification.SystemHighlightPreferenceFragment;
 import com.android.settings.notification.app.AppBubbleNotificationSettings;
@@ -474,6 +475,7 @@ public class SettingsGateway {
         AudioStreamDetailsFragment.class.getName(),
         SecurityInformationFragment.class.getName(),
         SecurityTimelineFragment.class.getName(),
+        StatusBarSettings.class.getName(),
     };
 
     public static final String[] SETTINGS_FOR_RESTRICTED = {
