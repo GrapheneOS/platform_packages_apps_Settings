@@ -24,7 +24,6 @@ import com.android.internal.accessibility.common.ShortcutConstants
 import com.android.internal.accessibility.util.ShortcutUtils
 import com.android.settings.R
 import com.android.settings.accessibility.MagnificationCapabilities
-import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.FULLSCREEN
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.accessibility.extensions.isWindowMagnificationSupported
 import com.android.settingslib.datastore.HandlerExecutor
@@ -35,7 +34,6 @@ import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceIndexableProvider
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
-import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
@@ -46,8 +44,8 @@ class ShowPanelButtonSwitchPreference :
         KEY,
         R.string.accessibility_screen_magnification_show_panel_button_purpose,
         R.string.accessibility_screen_magnification_show_panel_button_title,
+        R.string.accessibility_screen_magnification_show_panel_button_summary,
     ),
-    PreferenceSummaryProvider,
     PreferenceAvailabilityProvider,
     PreferenceIndexableProvider,
     PreferenceLifecycleProvider,
@@ -121,22 +119,6 @@ class ShowPanelButtonSwitchPreference :
         "Screen magnification must be set to full screen."
 
     override fun getEnabledStability() = PreconditionStability.UNSTABLE
-
-    override fun isEnabled(context: Context): Boolean {
-        @MagnificationCapabilities.MagnificationMode
-        val mode = MagnificationCapabilities.getCapabilities(context)
-        return mode == FULLSCREEN
-    }
-
-    override fun getSummary(context: Context): CharSequence? {
-        return context.getText(
-            if (isEnabled(context)) {
-                R.string.accessibility_screen_magnification_show_panel_button_summary
-            } else {
-                R.string.accessibility_screen_magnification_show_panel_button_unavailable_summary
-            }
-        )
-    }
 
     override fun onKeyChanged(key: String?, reason: Int) {
         lifecycleContext.notifyPreferenceChange(KEY)

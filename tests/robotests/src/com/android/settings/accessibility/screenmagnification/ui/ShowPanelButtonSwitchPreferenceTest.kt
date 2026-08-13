@@ -25,8 +25,6 @@ import android.view.accessibility.Flags
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
-import com.android.settings.accessibility.MagnificationCapabilities
-import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode
 import com.android.settings.testutils.AccessibilityTestUtils.setWindowMagnificationSupported
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.inflateViewHolder
@@ -36,7 +34,6 @@ import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
-import com.google.testing.junit.testparameterinjector.TestParameters
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -62,6 +59,12 @@ class ShowPanelButtonSwitchPreferenceTest {
     fun getTitle() {
         assertThat(preference.title)
             .isEqualTo(R.string.accessibility_screen_magnification_show_panel_button_title)
+    }
+
+    @Test
+    fun getSummary() {
+        assertThat(preference.summary)
+            .isEqualTo(R.string.accessibility_screen_magnification_show_panel_button_summary)
     }
 
     @Test
@@ -98,50 +101,6 @@ class ShowPanelButtonSwitchPreferenceTest {
     fun isAvailable_flagDisabled_returnsFalse() {
         setWindowMagnificationSupported(context, true)
         assertThat(preference.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @TestParameters(
-        customName = "FullScreenMode",
-        value = ["{mode: ${MagnificationMode.FULLSCREEN}, expectedEnabled: true}"],
-    )
-    @TestParameters(
-        customName = "WindowMode",
-        value = ["{mode: ${MagnificationMode.WINDOW}, expectedEnabled: false}"],
-    )
-    @TestParameters(
-        customName = "AllMode",
-        value = ["{mode: ${MagnificationMode.ALL}, expectedEnabled: false}"],
-    )
-    fun isEnabled_dependsOnCapabilityMode(@MagnificationMode mode: Int, expectedEnabled: Boolean) {
-        MagnificationCapabilities.setCapabilities(context, mode)
-
-        assertThat(preference.isEnabled(context)).isEqualTo(expectedEnabled)
-    }
-
-    @Test
-    fun getSummary_preferenceEnabled_returnsEnabledSummary() {
-        MagnificationCapabilities.setCapabilities(context, MagnificationMode.FULLSCREEN)
-
-        assertThat(preference.getSummary(context))
-            .isEqualTo(
-                context.getString(
-                    R.string.accessibility_screen_magnification_show_panel_button_summary
-                )
-            )
-    }
-
-    @Test
-    fun getSummary_preferenceDisabled_returnsUnavailableSummary() {
-        MagnificationCapabilities.setCapabilities(context, MagnificationMode.WINDOW)
-
-        assertThat(preference.getSummary(context))
-            .isEqualTo(
-                context.getString(
-                    R.string
-                        .accessibility_screen_magnification_show_panel_button_unavailable_summary
-                )
-            )
     }
 
     @Test
