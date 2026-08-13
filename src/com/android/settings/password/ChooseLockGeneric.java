@@ -651,6 +651,9 @@ public class ChooseLockGeneric extends SettingsActivity {
             } else if (requestCode == CHOOSE_LOCK_REQUEST) {
                 if (resultCode != RESULT_CANCELED) {
                     getActivity().setResult(resultCode, data);
+                    if (Flags.safetyCenterLockScreenNotificationFix()) {
+                        LockScreenSafetySource.onLockScreenChange(getContext());
+                    }
                 } else {
                     // If PASSWORD_TYPE_KEY is set, this activity is used as a trampoline to start
                     // the actual password enrollment. If the result is canceled, which means the
@@ -665,6 +668,9 @@ public class ChooseLockGeneric extends SettingsActivity {
             } else if (requestCode == CHOOSE_LOCK_BEFORE_BIOMETRIC_REQUEST
                     && resultCode == BiometricEnrollBase.RESULT_FINISHED) {
                 mWaitingForBiometricEnrollment = false;
+                if (Flags.safetyCenterLockScreenNotificationFix()) {
+                    LockScreenSafetySource.onLockScreenChange(getContext());
+                }
                 Intent intent = getBiometricEnrollIntent(getActivity());
                 if (data != null) {
                     // ChooseLockGeneric should have requested for a Gatekeeper Password Handle to
