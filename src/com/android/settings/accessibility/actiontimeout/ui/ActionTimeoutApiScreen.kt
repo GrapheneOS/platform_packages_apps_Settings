@@ -77,11 +77,6 @@ class ActionTimeoutApiScreen :
                         Int::class.javaObjectType,
                         value.asApiValue,
                     )
-                    store.setValue(
-                        ActionTimeoutOptionDataStore.NON_INTERACTIVE_UI_TIMEOUT_SETTING_KEY,
-                        Int::class.javaObjectType,
-                        value.asApiValue,
-                    )
                 }
             }
         }
