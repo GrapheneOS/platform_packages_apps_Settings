@@ -30,7 +30,9 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
 import com.android.settings.SettingsLaunchpadActivityTest.Companion.preconditionsAreMet
 import com.android.settings.core.PreferenceScreenMixin
+import com.android.settings.search.SearchFeatureProviderImpl
 import com.android.settings.spa.SpaActivity
+import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
@@ -96,6 +98,7 @@ class SettingsLaunchpadActivityTest {
     }
 
     private lateinit var context: Context
+    private lateinit var featureFactory: FakeFeatureFactory
     private lateinit var fakeFactory: FakeParameterizedFactory
     private lateinit var fakeApiFactory: PreferenceScreenMetadataFactory
     private lateinit var fakeApiWithPermissionsFactory: PreferenceScreenMetadataFactory
@@ -275,7 +278,7 @@ class SettingsLaunchpadActivityTest {
 
         override fun keyParameters(
             context: Context,
-            apiContext: ApiContext
+            apiContext: ApiContext,
         ): Flow<ValidatedKeyParameters> = throw NotImplementedError("Factory only")
 
         override val parametersSchema: KeyParametersSchema
@@ -286,6 +289,8 @@ class SettingsLaunchpadActivityTest {
     fun setUp() {
         MockitoAnnotations.initMocks(this)
         context = ApplicationProvider.getApplicationContext()
+        featureFactory = FakeFeatureFactory.setupForTest()
+        featureFactory.searchFeatureProvider = SearchFeatureProviderImpl()
         clearAllStartedActivities()
         currentGrantedPermissions.clear()
         GraphTestUtils.setRegistryApiContextGenerator { ctx: Context ->
@@ -307,14 +312,15 @@ class SettingsLaunchpadActivityTest {
         fakeStaticSpaApiFactory = PreferenceScreenMetadataFactory { FakeStaticSpaScreen() }
         fakeCustomIntentFactory = PreferenceScreenMetadataFactory { FakeCustomIntentScreen() }
 
-        val factories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(6) {
-            it.put(API_SCREEN_KEY, fakeApiFactory)
-            it.put(API_SCREEN_WITH_PERMISSIONS_KEY, fakeApiWithPermissionsFactory)
-            it.put(CUSTOM_INTENT_SCREEN_KEY, fakeCustomIntentFactory)
-            it.put(DYNAMIC_SPA_SCREEN_KEY, fakeDynamicSpaApiFactory)
-            it.put(STATIC_SPA_SCREEN_KEY, fakeStaticSpaApiFactory)
-            it.put(TEST_SCREEN_KEY, fakeFactory)
-        }
+        val factories =
+            FixedArrayMap<String, PreferenceScreenMetadataFactory>(6) {
+                it.put(API_SCREEN_KEY, fakeApiFactory)
+                it.put(API_SCREEN_WITH_PERMISSIONS_KEY, fakeApiWithPermissionsFactory)
+                it.put(CUSTOM_INTENT_SCREEN_KEY, fakeCustomIntentFactory)
+                it.put(DYNAMIC_SPA_SCREEN_KEY, fakeDynamicSpaApiFactory)
+                it.put(STATIC_SPA_SCREEN_KEY, fakeStaticSpaApiFactory)
+                it.put(TEST_SCREEN_KEY, fakeFactory)
+            }
         PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
         PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
     }
@@ -389,6 +395,26 @@ class SettingsLaunchpadActivityTest {
 
         assertThat(activity.isFinishing).isTrue()
         assertThat(getNextStartedActivity(activity)).isNull()
+    }
+
+    @Test
+    fun onCreate_verifiedSearchCaller_shouldSucceed() {
+        val intent =
+            Intent(context, SettingsLaunchpadActivity::class.java).apply {
+                putExtra(EXTRA_SCREEN_KEY, TEST_SCREEN_KEY)
+            }
+
+        val controller = setupActivity(intent)
+        val activity = controller.get()
+        activity.launchedFromPackageToReturn =
+            featureFactory.searchFeatureProvider.getSettingsIntelligencePkgName(context)
+        activity.launchedFromUidToReturn = 10123
+        currentGrantedPermissions.clear()
+
+        controller.create()
+
+        assertThat(activity.isFinishing).isTrue()
+        assertThat(getNextStartedActivity(activity)).isNotNull()
     }
 
     @Test
@@ -817,11 +843,15 @@ class SettingsLaunchpadActivityTest {
     @Test
     fun onCreate_unexpectedException_shouldNotCrashAndFinish() {
         val crashScreenKey = "crash_screen_key"
-        val factories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) {
-            it.put(crashScreenKey, PreferenceScreenMetadataFactory {
-                throw RuntimeException("Simulated unexpected exception")
-            })
-        }
+        val factories =
+            FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) {
+                it.put(
+                    crashScreenKey,
+                    PreferenceScreenMetadataFactory {
+                        throw RuntimeException("Simulated unexpected exception")
+                    },
+                )
+            }
         PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
         PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
 
@@ -983,7 +1013,7 @@ class SettingsLaunchpadActivityTest {
 
         override fun keyParameters(
             context: Context,
-            apiContext: ApiContext
+            apiContext: ApiContext,
         ): Flow<ValidatedKeyParameters> {
             throw NotImplementedError("Not needed for this test")
         }
