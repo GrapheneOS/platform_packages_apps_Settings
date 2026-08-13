@@ -23,7 +23,7 @@ import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBindingPlaceholder
 import com.android.settingslib.preference.SwitchPreferenceBinding
 import com.android.systemui.shared.Flags.notificationSoundEnabledPreference
@@ -52,8 +52,7 @@ class NotificationSoundEnabledPreference :
                 com.android.internal.R.bool.config_showNotificationSoundPreference
             )
 
-    override fun getAvailabilityStability(): PreconditionStability =
-        PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability(): Stability = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun getReadPermissions(context: Context) = SettingsSystemStore.getReadPermissions()
 

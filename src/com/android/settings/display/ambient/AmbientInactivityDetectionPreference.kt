@@ -22,8 +22,7 @@ import com.android.settings.R
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
-
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 class AmbientInactivityDetectionPreference(context: Context) :
     SwitchPreference(
@@ -39,7 +38,7 @@ class AmbientInactivityDetectionPreference(context: Context) :
 
     override fun getEnabledDescription(): String = "Always-on display must be enabled."
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override fun isEnabled(context: Context) = dozeAlwaysOnDataStore.getBoolean(DOZE_ALWAYS_ON)!!
 

@@ -50,7 +50,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.transition.SettingsTransitionHelper
 import com.android.systemui.shared.Flags.brightnessSystemUiDialog
@@ -96,7 +96,7 @@ class BrightnessLevelPreference :
     override fun getEnabledDescription(): String =
         "This setting must not be restricted by a device administrator."
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override fun isEnabled(context: Context) = super<PreferenceRestrictionMixin>.isEnabled(context)
 
@@ -235,18 +235,14 @@ class BrightnessLevelPreference :
             context.sendBroadcastAsUser(intent, UserHandle.SYSTEM)
         } else {
             options.setOverrideTaskTransition(true)
-            context.startActivityAsUser(
-                intent(context)!!,
-                options.toBundle(),
-                UserHandle.SYSTEM,
-            )
+            context.startActivityAsUser(intent(context)!!, options.toBundle(), UserHandle.SYSTEM)
         }
         return true
     }
 
     override val availabilityDescription = "The default display must be internal."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context) = context.isBrightnessLevelSettingsAvailable
 

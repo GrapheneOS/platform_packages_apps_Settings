@@ -23,9 +23,9 @@ import android.content.Intent
 import com.android.settings.R
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 /** Represents the preference for navigating to the settings screen of an accessibility service. */
 class A11yServiceSettingPreference(private val serviceInfo: AccessibilityServiceInfo) :
@@ -65,7 +65,7 @@ class A11yServiceSettingPreference(private val serviceInfo: AccessibilityService
     override val availabilityDescription =
         "The device must not be during setup and there must be an activity that display the activity service settings."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         return !context.isInSetupWizard() && intent(context) != null

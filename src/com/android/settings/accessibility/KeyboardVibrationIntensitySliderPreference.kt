@@ -23,7 +23,7 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.metrics.PreferenceActionMetricsProvider
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 /** Accessibility settings for keyboard vibration, as a slider. */
 // LINT.IfChange
@@ -47,16 +47,20 @@ class KeyboardVibrationIntensitySliderPreference(context: Context) :
     override val availabilityDescription =
         "The device must support keyboard vibration intensity settings."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean {
-        val isVibrationSupported = context.resources.getBoolean(
-            com.android.internal.R.bool.config_keyboardVibrationSettingsSupported
-        )
-        val isIntensitySupported = context.resources.getBoolean(
-            com.android.internal.R.bool.config_keyboardVibrationSettingsIntensitySupported
-        )
-        return isVibrationSupported && isIntensitySupported && Flags.keyboardIntensitySliderEnabled()
+        val isVibrationSupported =
+            context.resources.getBoolean(
+                com.android.internal.R.bool.config_keyboardVibrationSettingsSupported
+            )
+        val isIntensitySupported =
+            context.resources.getBoolean(
+                com.android.internal.R.bool.config_keyboardVibrationSettingsIntensitySupported
+            )
+        return isVibrationSupported &&
+            isIntensitySupported &&
+            Flags.keyboardIntensitySliderEnabled()
     }
 
     companion object {

@@ -24,11 +24,11 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
@@ -54,7 +54,7 @@ class ColorModeApiScreen :
             if (!context.colorDisplayManager.isDeviceColorManaged) {
                 HardwareUnsupported("The device does not have a wide color gamut display")
             } else if (ColorDisplayManager.areAccessibilityTransformsEnabled(context)) {
-                Custom(R.string.color_mode_unsupported, stability = PreconditionStability.UNSTABLE)
+                Custom(R.string.color_mode_unsupported, stability = Stability.UNSTABLE)
             } else {
                 Allowed
             }

@@ -16,7 +16,6 @@
 
 package com.android.settings.applications.specialaccess.pictureinpicture
 
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import android.Manifest.permission.USE_PINNED_WINDOWING_LAYER
 import android.app.ActivityManager
 import android.app.AppOpsManager
@@ -43,6 +42,7 @@ import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFa
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 @ProvidePreferenceScreen(PictureInPictureAppDetailScreen.KEY, parameterized = true)
 open class PictureInPictureAppDetailScreen : SpecialAccessAppDetailScreen {
@@ -63,7 +63,7 @@ open class PictureInPictureAppDetailScreen : SpecialAccessAppDetailScreen {
     override val keyParametersSchema: KeyParametersSchema
         get() = parametersSchema
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_picture_in_picture_app_detail_purpose
 
@@ -96,7 +96,7 @@ open class PictureInPictureAppDetailScreen : SpecialAccessAppDetailScreen {
     override val availabilityDescription =
         "The app must be enabled, and must have requested picture in picture permission."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context) =
         super.isAvailable(context) && pictureInPictureFilter(context, packageInfo?.applicationInfo)

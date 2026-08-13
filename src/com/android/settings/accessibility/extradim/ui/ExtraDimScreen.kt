@@ -34,7 +34,6 @@ import com.android.settingslib.PrimarySwitchPreferenceBinding
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.BooleanValuePreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceHierarchy
 import com.android.settingslib.metadata.PreferenceMetadata
@@ -42,6 +41,7 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.Stability
 import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(ExtraDimScreen.KEY)
@@ -86,7 +86,7 @@ open class ExtraDimScreen(private val context: Context) :
     override val availabilityDescription =
         "The device must support the reduce bright colors feature."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.reduceBrightColorsAvailabilityStatus == AVAILABLE
@@ -110,6 +110,7 @@ open class ExtraDimScreen(private val context: Context) :
     ): @ReadWritePermit Int = ReadWritePermit.ALLOW
 
     override val supportsWrite = true
+
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
         Intent(Settings.ACTION_REDUCE_BRIGHT_COLORS_SETTINGS).apply {
             highlightPreference(metadata?.key)

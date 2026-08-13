@@ -22,7 +22,6 @@ import android.content.Context
 import android.content.Intent
 import android.media.RingtoneManager
 import android.media.audio.Flags as AudioFlags
-import android.telecom.PhoneAccountHandle
 import android.telephony.SubscriptionManager
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.preference.Preference
@@ -33,11 +32,11 @@ import com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.M
 import com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchResult
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.preference.PreferenceBindingPlaceholder
 
@@ -69,7 +68,7 @@ class SimRingtonePreference(private val context: Context, private val subId: Int
     override val availabilityDescription =
         "The device must have more than 1 active SIM and have the corresponding config enabled."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context) =
         context.resources.getBoolean(R.bool.config_show_sim_specific_ringtone) &&

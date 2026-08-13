@@ -22,12 +22,12 @@ import androidx.preference.Preference
 import com.android.settings.bluetooth.BluetoothDeviceUpdater
 import com.android.settings.connecteddevice.DevicePreferenceCallback
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceCategoryBinding
 
 abstract class HearingDevicePreferenceCategory(key: String, purpose: Int, title: Int) :
@@ -81,7 +81,7 @@ abstract class HearingDevicePreferenceCategory(key: String, purpose: Int, title:
 
     override val availabilityDescription = "The device must support Bluetooth."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean =
         context.packageManager.hasSystemFeature(PackageManager.FEATURE_BLUETOOTH)
