@@ -47,7 +47,7 @@ import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.CoroutineScope
 import org.junit.Before
@@ -460,7 +460,8 @@ class ColorCorrectionScreenTest {
 
         assertThat(intensityCategory!!.availabilityDescription)
             .isEqualTo("Dynamic category availability")
-        assertThat(intensityCategory.getAvailabilityStability()).isEqualTo(Stability.UNSTABLE)
+        assertThat(intensityCategory.getAvailabilityStability())
+            .isEqualTo(PreconditionStability.UNSTABLE)
     }
 
     @Test

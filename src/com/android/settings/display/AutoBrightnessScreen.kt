@@ -48,7 +48,7 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(AutoBrightnessScreen.KEY)
@@ -118,7 +118,7 @@ open class AutoBrightnessScreen :
 
     override val availabilityDescription = "The device must support adaptive brightness."
 
-    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.autoBrightnessAvailabilityStatus == AVAILABLE
@@ -126,7 +126,7 @@ open class AutoBrightnessScreen :
     override fun getEnabledDescription(): String =
         "This setting must not be restricted by a device administrator."
 
-    override fun getEnabledStability() = Stability.UNSTABLE
+    override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
     override fun isEnabled(context: Context) = super<PreferenceRestrictionMixin>.isEnabled(context)
 

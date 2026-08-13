@@ -49,7 +49,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NONE
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.supervision.SupervisionLog
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
@@ -173,7 +173,7 @@ open class SupervisionDashboardScreen :
     override val availabilityDescription =
         "The device must not be in demo mode, or the device must support supervision during demo mode."
 
-    override fun getAvailabilityStability() = Stability.UNSTABLE
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context) = !Utils.shouldHideSupervisionInDemoMode(context)
 

@@ -37,7 +37,7 @@ import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 class ShowPanelButtonSwitchPreference :
     SwitchPreference(
@@ -90,7 +90,7 @@ class ShowPanelButtonSwitchPreference :
     override val availabilityDescription =
         "The device must not be during setup, must support window magnification."
 
-    override fun getAvailabilityStability() = Stability.UNSTABLE
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         return Flags.enableMagnificationNewSettingsPage() &&
@@ -118,7 +118,7 @@ class ShowPanelButtonSwitchPreference :
     override fun getEnabledDescription(): String =
         "Screen magnification must be set to full screen."
 
-    override fun getEnabledStability() = Stability.UNSTABLE
+    override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
     override fun onKeyChanged(key: String?, reason: Int) {
         lifecycleContext.notifyPreferenceChange(KEY)

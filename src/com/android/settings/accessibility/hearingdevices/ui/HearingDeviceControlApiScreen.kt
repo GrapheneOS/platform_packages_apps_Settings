@@ -36,10 +36,10 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel.Companion.NO_SENSITIVITY
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.PercentageInt
 
 /**
@@ -294,22 +294,22 @@ class HearingDeviceControlApiScreen :
         private val BT_ADDRESS_MISSING =
             Custom(
                 reason = R.string.hearing_device_control_bt_address_missing,
-                stability = Stability.UNSTABLE,
+                stability = PreconditionStability.UNSTABLE,
             )
         private val DEVICE_NOT_FOUND =
             Custom(
                 reason = R.string.hearing_device_control_device_not_found,
-                stability = Stability.UNSTABLE,
+                stability = PreconditionStability.UNSTABLE,
             )
         private val CONTROL_NOT_SUPPORTED =
             Custom(
                 reason = R.string.hearing_device_control_unsupported,
-                stability = Stability.UNSTABLE,
+                stability = PreconditionStability.UNSTABLE,
             )
         private val PRESET_NOT_FOUND =
             Custom(
                 reason = R.string.hearing_device_control_preset_not_found,
-                stability = Stability.UNSTABLE,
+                stability = PreconditionStability.UNSTABLE,
             )
     }
 }

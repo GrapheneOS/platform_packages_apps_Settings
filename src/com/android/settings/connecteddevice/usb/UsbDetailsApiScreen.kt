@@ -28,10 +28,10 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
@@ -69,7 +69,7 @@ class UsbDetailsApiScreen :
                     else ->
                         Custom(
                             R.string.usb_transcode_files_unavailable,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                 }
             }
@@ -93,7 +93,7 @@ class UsbDetailsApiScreen :
                 } else {
                     Custom(
                         R.string.usb_charge_connected_device_unavailable,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
             }
@@ -104,7 +104,7 @@ class UsbDetailsApiScreen :
                 } else {
                     Custom(
                         R.string.usb_charge_connected_device_unavailable,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
             }

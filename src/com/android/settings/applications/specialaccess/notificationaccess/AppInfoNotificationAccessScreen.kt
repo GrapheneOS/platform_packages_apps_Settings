@@ -29,6 +29,7 @@ import android.service.notification.NotificationListenerService.FLAG_FILTER_TYPE
 import android.service.notification.NotificationListenerService.FLAG_FILTER_TYPE_ONGOING
 import android.service.notification.NotificationListenerService.FLAG_FILTER_TYPE_SILENT
 import com.android.settings.R
+import com.android.settings.applications.InstalledPackageName
 import com.android.settings.applications.getApplicationInfo
 import com.android.settings.contract.TAG_DEVICE_STATE_PREFERENCE
 import com.android.settings.contract.TAG_DEVICE_STATE_SCREEN
@@ -42,13 +43,14 @@ import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFactory
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferenceHierarchy
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.android.settingslib.preference.SwitchPreferenceBinding
 import com.android.settingslib.widget.MainSwitchPreferenceBinding
 import kotlinx.coroutines.CoroutineScope
@@ -106,9 +108,10 @@ private constructor(
     override val keyParametersSchema: KeyParametersSchema
         get() = parametersSchema
 
-    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.device_state_app_info_notification_access_purpose
+
 
     override val screenTitle: Int
         get() = R.string.manage_notification_access_title
@@ -136,7 +139,7 @@ private constructor(
 
     override val availabilityDescription = "The app must be enabled."
 
-    override fun getAvailabilityStability() = Stability.UNSTABLE
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context) = appInfo != null
 
@@ -162,32 +165,27 @@ private constructor(
         }
 
     class AppInfoNotificationAccessScreenPreference(
-        private val screenMetadata: AppInfoNotificationAccessScreen
-    ) :
-        PreferenceMetadata,
-        PreferenceSummaryProvider,
-        PreferenceTitleProvider,
-        PreferenceAvailabilityProvider {
-        override val key: String
+        private val screenMetadata : AppInfoNotificationAccessScreen
+    ) : PreferenceMetadata, PreferenceSummaryProvider, PreferenceTitleProvider, PreferenceAvailabilityProvider {
+        override val key : String
             get() = "device_state_app_info_notification_access_preference"
 
-        override val purpose: Int
+        override val purpose : Int
             get() = screenMetadata.purpose
 
         override val indexable = false
 
         override fun tags(context: Context) = arrayOf(METADATA_IN_UI)
 
-        override fun isEnabled(context: Context): Boolean = screenMetadata.isEnabled(context)
+        override fun isEnabled(context: Context) : Boolean = screenMetadata.isEnabled(context)
 
-        override fun getSummary(context: Context): CharSequence? =
-            screenMetadata.getSummary(context)
+        override fun getSummary(context: Context) : CharSequence? = screenMetadata.getSummary(context)
 
         override val availabilityDescription = screenMetadata.availabilityDescription
 
         override fun getAvailabilityStability() = screenMetadata.getAvailabilityStability()
 
-        override fun isAvailable(context: Context): Boolean = screenMetadata.isAvailable(context)
+        override fun isAvailable(context: Context) : Boolean = screenMetadata.isAvailable(context)
 
         override fun getTitle(context: Context): CharSequence? = screenMetadata.getTitle(context)
     }
@@ -202,12 +200,7 @@ private constructor(
 
         @JvmStatic
         override val parametersSchema = KeyParametersSchema {
-            parameter(
-                KEY_SERVICE,
-                "The componentname of the service",
-                required = true,
-                type = NotificationListenerService,
-            )
+            parameter(KEY_SERVICE, "The componentname of the service", required = true, type = NotificationListenerService)
         }
 
         @JvmStatic
@@ -217,10 +210,7 @@ private constructor(
             // or make this function the primary implementation and the legacy parameters() should
             // call this one.
             return parameters(context).map { bundle ->
-                val service =
-                    bundle.getString(KEY_APP_PACKAGE_NAME)!! +
-                        "/" +
-                        bundle.getString(KEY_SERVICE_NAME)!!
+                val service = bundle.getString(KEY_APP_PACKAGE_NAME)!! + "/" + bundle.getString(KEY_SERVICE_NAME)!!
                 parametersSchema.prepare(Bundle(1).apply { putString(KEY_SERVICE, service) })
             }
         }

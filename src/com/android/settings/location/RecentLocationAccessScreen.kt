@@ -31,13 +31,13 @@ import com.android.settings.dashboard.profileselector.ProfileSelectFragment
 import com.android.settings.flags.Flags
 import com.android.settingslib.applications.RecentAppOpsAccess
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.utils.StringUtil
 import kotlinx.coroutines.CoroutineScope
 
@@ -65,17 +65,15 @@ open class RecentLocationAccessScreen : PreferenceScreenMixin, PreferenceAvailab
 
     override val availabilityDescription = "Location must be enabled."
 
-    override fun getAvailabilityStability() = Stability.UNSTABLE
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
-    override fun isAvailable(context: Context) =
-        LocationEnabler(context, null, null)
-            .isEnabled(
-                Settings.Secure.getInt(
-                    context.contentResolver,
-                    Settings.Secure.LOCATION_MODE,
-                    Settings.Secure.LOCATION_MODE_OFF,
-                )
-            )
+    override fun isAvailable(context: Context) = LocationEnabler(context, null, null).isEnabled(
+        Settings.Secure.getInt(
+            context.contentResolver,
+            Settings.Secure.LOCATION_MODE,
+            Settings.Secure.LOCATION_MODE_OFF
+        )
+    )
 
     override fun fragmentClass(): Class<out Fragment>? =
         RecentLocationAccessSeeAllFragment::class.java
@@ -84,13 +82,13 @@ open class RecentLocationAccessScreen : PreferenceScreenMixin, PreferenceAvailab
         preferenceHierarchy(context) {
             // not showing system app access for now
             val userManager = UserManager.get(context)
-            val accessList =
-                RecentAppOpsAccess.createForLocation(context).getAppListSorted(false).filter {
-                    access ->
+            val accessList = RecentAppOpsAccess.createForLocation(context)
+                .getAppListSorted(false)
+                .filter { access ->
                     RecentLocationAccessPreferenceController.isRequestMatchesProfileType(
                         userManager,
                         access,
-                        ProfileSelectFragment.ProfileType.ALL,
+                        ProfileSelectFragment.ProfileType.ALL
                     )
                 }
             for (i in 0 until accessList.size) {
@@ -105,7 +103,7 @@ open class RecentLocationAccessScreen : PreferenceScreenMixin, PreferenceAvailab
 
 private class LocationAccessAppPreference(
     private val access: RecentAppOpsAccess.Access,
-    private val index: Int,
+    private val index: Int
 ) : PreferenceMetadata, PreferenceTitleProvider, PreferenceSummaryProvider {
 
     override val key: String
@@ -116,13 +114,12 @@ private class LocationAccessAppPreference(
 
     override fun getTitle(context: Context): CharSequence? = access.label
 
-    override fun getSummary(context: Context): CharSequence? =
-        StringUtil.formatRelativeTime(
-            context,
-            (System.currentTimeMillis() - access.accessFinishTime).toDouble(),
-            false,
-            RelativeDateTimeFormatter.Style.LONG,
-        )
+    override fun getSummary(context: Context): CharSequence? = StringUtil.formatRelativeTime(
+        context,
+        (System.currentTimeMillis() - access.accessFinishTime).toDouble(),
+        false,
+        RelativeDateTimeFormatter.Style.LONG
+    )
 
     override fun intent(context: Context) =
         Intent(Intent.ACTION_MANAGE_APP_PERMISSION).apply {
@@ -133,6 +130,8 @@ private class LocationAccessAppPreference(
         }
 
     override fun extras(context: Context): Bundle? {
-        return Bundle(1).apply { putString(Intent.EXTRA_PACKAGE_NAME, access.packageName) }
+        return Bundle(1).apply {
+            putString(Intent.EXTRA_PACKAGE_NAME, access.packageName)
+        }
     }
 }

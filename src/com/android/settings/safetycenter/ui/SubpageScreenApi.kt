@@ -24,10 +24,10 @@ import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.safetycenter.SafetyCenterDataTransformer
 import kotlin.reflect.KClass
 
@@ -54,13 +54,14 @@ abstract class SubpageScreenApi(
     init {
         flag { Flags.catalystMigration26q2() && Flags.enableSafetyCenterNewUi() }
 
-        precondition(
-            "There must be safety information made available for this screen from on-device safety sources."
-        ) {
+        precondition("There must be safety information made available for this screen from on-device safety sources.") {
             if (SafetyCenterSubpageRegistry.isSubpageAvailable(context, subpageRegistryKey)) {
                 Allowed
             } else {
-                Custom(R.string.safety_source_unavailable, stability = Stability.UNSTABLE)
+                Custom(
+                    R.string.safety_source_unavailable,
+                    stability = PreconditionStability.UNSTABLE,
+                )
             }
         }
     }

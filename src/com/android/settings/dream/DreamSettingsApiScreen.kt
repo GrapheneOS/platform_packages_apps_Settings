@@ -28,11 +28,11 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledForUser
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.EType
@@ -120,7 +120,7 @@ class DreamSettingsApiScreen :
                 } else {
                     Custom(
                         R.string.when_to_dream_unavailable,
-                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                     )
                 }
             }
@@ -149,7 +149,7 @@ class DreamSettingsApiScreen :
                 } else {
                     Custom(
                         R.string.screensaver_unavailable_due_to_mode,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
             }

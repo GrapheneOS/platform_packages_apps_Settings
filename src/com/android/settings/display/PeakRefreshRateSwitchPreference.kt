@@ -36,7 +36,7 @@ import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlin.math.roundToInt
 
 // LINT.IfChange
@@ -80,7 +80,7 @@ class PeakRefreshRateSwitchPreference :
 
     override val availabilityDescription = "The device must support smooth display settings."
 
-    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.resources.getBoolean(R.bool.config_show_smooth_display) &&
@@ -90,13 +90,14 @@ class PeakRefreshRateSwitchPreference :
         context.getString(R.string.peak_refresh_rate_summary, context.peakRefreshRate.roundToInt())
 
     override fun onStart(context: PreferenceLifecycleContext) {
-        val listener = DeviceConfig.OnPropertiesChangedListener {
-            // Got notified if any property has been changed in NAMESPACE_DISPLAY_MANAGER. The
-            // KEY_PEAK_REFRESH_RATE_DEFAULT value could be added, changed, removed or
-            // unchanged.
-            // Just force a UI update for any case.
-            context.notifyPreferenceChange(KEY)
-        }
+        val listener =
+            DeviceConfig.OnPropertiesChangedListener {
+                // Got notified if any property has been changed in NAMESPACE_DISPLAY_MANAGER. The
+                // KEY_PEAK_REFRESH_RATE_DEFAULT value could be added, changed, removed or
+                // unchanged.
+                // Just force a UI update for any case.
+                context.notifyPreferenceChange(KEY)
+            }
 
         propertiesChangedListener = listener
 

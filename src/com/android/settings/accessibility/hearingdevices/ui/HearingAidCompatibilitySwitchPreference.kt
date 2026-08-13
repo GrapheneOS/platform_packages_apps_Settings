@@ -40,7 +40,7 @@ import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
 import com.android.settingslib.metadata.WarningInfo
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.SwitchPreferenceBinding
 
 class HearingAidCompatibilitySwitchPreference(private val context: Context) :
@@ -105,7 +105,7 @@ class HearingAidCompatibilitySwitchPreference(private val context: Context) :
 
     override val availabilityDescription = "The device must support hearing aid compatibility."
 
-    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean =
         telephonyManager.isHearingAidCompatibilitySupported()

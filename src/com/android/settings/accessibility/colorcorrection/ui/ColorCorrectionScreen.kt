@@ -51,7 +51,7 @@ import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import java.lang.ref.WeakReference
 import kotlinx.coroutines.CoroutineScope
 
@@ -403,7 +403,7 @@ class ColorCorrectionScreen :
 
         override val availabilityDescription = "Dynamic category availability"
 
-        override fun getAvailabilityStability() = Stability.UNSTABLE
+        override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
         private var observer: KeyedObserver<String?>? = null
 

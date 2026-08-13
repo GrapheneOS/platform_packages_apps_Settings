@@ -20,10 +20,10 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import java.util.TreeSet
 
 // LINT.IfChange
@@ -44,7 +44,10 @@ class UserDictionaryListApiScreen :
             if (localeSet.size > 1) {
                 Allowed
             } else {
-                Custom(R.string.user_dict_list_not_supported, stability = Stability.UNSTABLE)
+                Custom(
+                    R.string.user_dict_list_not_supported,
+                    stability = PreconditionStability.UNSTABLE,
+                )
             }
         }
     }

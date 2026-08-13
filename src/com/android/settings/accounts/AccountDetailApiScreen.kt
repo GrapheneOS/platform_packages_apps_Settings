@@ -32,10 +32,10 @@ import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlin.time.measureTimedValue
 
 // LINT.IfChange
@@ -51,6 +51,7 @@ class AccountDetailApiScreen :
     init {
         flag { Flags.catalystMigration26q2() }
         sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
+
 
         parameters {
             parameter(
@@ -73,7 +74,7 @@ class AccountDetailApiScreen :
                     }
                     ?: Custom(
                         "Can't find account with name $accountName",
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
             }
         }
@@ -85,7 +86,7 @@ class AccountDetailApiScreen :
             // TODO(b/479499461): Add support for multiple users.
             val userInfo = userManager.getUserInfo(Process.myUserHandle().identifier)
             if (!userInfo.isEnabled) {
-                Custom(PRECONDITIONS_USER_DISABLED, stability = Stability.UNSTABLE)
+                Custom(PRECONDITIONS_USER_DISABLED, stability = PreconditionStability.UNSTABLE)
             } else {
                 Allowed
             }
@@ -94,7 +95,7 @@ class AccountDetailApiScreen :
             if (getAccountsAsUser(Process.myUserHandle()).isNotEmpty()) {
                 Allowed
             } else {
-                Custom(PRECONDITIONS_NO_ACCOUNT, stability = Stability.UNSTABLE)
+                Custom(PRECONDITIONS_NO_ACCOUNT, stability = PreconditionStability.UNSTABLE)
             }
         }
     }

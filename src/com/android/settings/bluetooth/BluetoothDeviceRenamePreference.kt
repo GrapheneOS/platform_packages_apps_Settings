@@ -22,6 +22,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.os.UserManager
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.Utils
@@ -31,11 +32,11 @@ import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 
 // LINT.IfChange
@@ -77,7 +78,9 @@ class BluetoothDeviceRenamePreference(private val bluetoothDataStore: BluetoothD
             }
         context.registerReceiver(
             receiver,
-            IntentFilter().apply { addAction(ACTION_LOCAL_NAME_CHANGED) },
+            IntentFilter().apply {
+                addAction(ACTION_LOCAL_NAME_CHANGED)
+            },
         )
         broadcastReceiver = receiver
     }
@@ -96,18 +99,18 @@ class BluetoothDeviceRenamePreference(private val bluetoothDataStore: BluetoothD
     }
 
     override fun onPreferenceClick(preference: Preference): Boolean {
-        FeatureFactory.featureFactory.metricsFeatureProvider.action(
-            preference.context,
-            SettingsEnums.ACTION_BLUETOOTH_RENAME,
+        FeatureFactory.featureFactory.metricsFeatureProvider
+            .action(preference.context, SettingsEnums.ACTION_BLUETOOTH_RENAME)
+        LocalDeviceNameDialogFragment().show(
+            lifeCycleContext.childFragmentManager,
+            LocalDeviceNameDialogFragment.TAG
         )
-        LocalDeviceNameDialogFragment()
-            .show(lifeCycleContext.childFragmentManager, LocalDeviceNameDialogFragment.TAG)
         return true
     }
 
     override val availabilityDescription = "The device must support Bluetooth."
 
-    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean {
         if (Utils.isGuestUser(context)) {

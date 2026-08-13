@@ -19,10 +19,10 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 @ProvidePreferenceScreen(ContactsStorageApiScreen.KEY)
@@ -33,19 +33,16 @@ class ContactsStorageApiScreen :
         fragment = ContactsStorageSettings::class,
         purpose = R.string.contacts_storage_settings_purpose,
     ) {
-    init { // TODO(b/464954587): Add preference migration for the screen.
+    init {        // TODO(b/464954587): Add preference migration for the screen.
         flag { Flags.catalystMigration26q2() }
 
         precondition(R.string.contacts_storage_screen_preconditions) {
             if (ContactsStoragePreferenceController.isContactsStorageAvailable(context)) {
                 Allowed
             } else if (!ContactsStoragePreferenceController.newDefaultAccountApiEnabled()) {
-                Custom(
-                    "This device does not support this screen.",
-                    stability = Stability.STABLE_UNTIL_APK_UPDATE,
-                )
+                Custom("This device does not support this screen.", stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
             } else {
-                Custom("Error reading the default account.", stability = Stability.UNSTABLE)
+                Custom("Error reading the default account.", stability = PreconditionStability.UNSTABLE)
             }
         }
     }

@@ -41,7 +41,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @ProvidePreferenceScreen(DisplayOverOtherAppsAppDetailScreen.KEY, parameterized = true)
 open class DisplayOverOtherAppsAppDetailScreen : SpecialAccessAppDetailScreen {
@@ -95,7 +95,7 @@ open class DisplayOverOtherAppsAppDetailScreen : SpecialAccessAppDetailScreen {
     override val availabilityDescription =
         "The user must not be a managed profile. The app must be enabled, and must have requested system alert window permission."
 
-    override fun getAvailabilityStability() = Stability.UNSTABLE
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context) =
         super.isAvailable(context) &&

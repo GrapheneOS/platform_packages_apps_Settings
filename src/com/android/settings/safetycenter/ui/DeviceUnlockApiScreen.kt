@@ -20,10 +20,10 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 @ProvidePreferenceScreen(DeviceUnlockApiScreen.KEY)
@@ -48,7 +48,7 @@ class DeviceUnlockApiScreen :
             } else {
                 Custom(
                     R.string.device_unlock_subpage_screen_unavailable,
-                    stability = Stability.UNSTABLE,
+                    stability = PreconditionStability.UNSTABLE,
                 )
             }
         }

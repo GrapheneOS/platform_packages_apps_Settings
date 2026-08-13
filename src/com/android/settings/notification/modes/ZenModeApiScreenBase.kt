@@ -21,10 +21,10 @@ import android.os.Bundle
 import android.provider.Settings
 import android.service.notification.ZenPolicy
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.ApiPreconditions
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.notification.modes.ZenMode
 import com.android.settingslib.notification.modes.ZenModesBackend
 
@@ -78,10 +78,13 @@ interface ZenModeApiScreenBase {
     fun ApiOperationContext.validateMode(validations: Set<Validation>): ApiPreconditions {
         val mode = getMode()
         if (mode == null) {
-            return Custom("Mode not found", stability = Stability.UNSTABLE)
+            return Custom("Mode not found", stability = PreconditionStability.UNSTABLE)
         }
         if (Validation.IS_ENABLED in validations && !mode.isEnabled) {
-            return Custom("Mode '${mode.name}' is disabled", stability = Stability.UNSTABLE)
+            return Custom(
+                "Mode '${mode.name}' is disabled",
+                stability = PreconditionStability.UNSTABLE,
+            )
         }
         if (
             Validation.HAS_INTERRUPTION_FILTER in validations &&
@@ -89,13 +92,13 @@ interface ZenModeApiScreenBase {
         ) {
             return Custom(
                 "Mode '${mode.name}' is set to block no interruptions",
-                stability = Stability.UNSTABLE,
+                stability = PreconditionStability.UNSTABLE,
             )
         }
         if (Validation.CAN_EDIT_POLICY in validations && !mode.canEditPolicy()) {
             return Custom(
                 "The policy of mode '${mode.name}' cannot be edited at this time",
-                stability = Stability.UNSTABLE,
+                stability = PreconditionStability.UNSTABLE,
             )
         }
         return Allowed
