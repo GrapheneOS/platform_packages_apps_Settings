@@ -1090,7 +1090,6 @@
 
         <activity android:name=".vpn2.AppExclusionActivity"
                   android:label="@string/vpn_app_exclusion"
-                  android:featureFlag="android.provider.expose_vpn_app_exclusion_settings"
                   android:exported="true"
                   android:theme="@style/Theme.Settings.NoActionBar">
             <intent-filter>
