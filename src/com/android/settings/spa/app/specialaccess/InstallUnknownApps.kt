@@ -22,10 +22,16 @@ import android.app.AppOpsManager
 import android.app.AppOpsManager.MODE_DEFAULT
 import android.content.Context
 import android.content.pm.ApplicationInfo
+import android.content.pm.Flags
 import android.os.UserManager
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.ui.res.stringResource
 import com.android.settings.R
 import com.android.settingslib.spa.lifecycle.collectAsCallbackWithLifecycle
+import com.android.settingslib.spa.widget.preference.ListPreferenceModel
+import com.android.settingslib.spa.widget.preference.ListPreferenceOption
 import com.android.settingslib.spaprivileged.model.app.AppOps
 import com.android.settingslib.spaprivileged.model.app.AppOpsController
 import com.android.settingslib.spaprivileged.model.app.AppRecord
@@ -38,6 +44,7 @@ import kotlinx.coroutines.flow.map
 
 object InstallUnknownAppsListProvider : TogglePermissionAppListProvider {
     override val permissionType = "InstallUnknownApps"
+
     override fun createModel(context: Context) = InstallUnknownAppsListModel(context)
 }
 
@@ -50,13 +57,19 @@ class InstallUnknownAppsListModel(private val context: Context) :
     TogglePermissionAppListModel<InstallUnknownAppsRecord> {
     override val pageTitleResId = com.android.settingslib.R.string.install_other_apps
     override val switchTitleResId = R.string.external_source_switch_title
-    override val footerResId = R.string.install_all_warning
+    override val footerResId: Int
+        get() =
+            if (Flags.useThreeButtonSideloadingAppScreen())
+                R.string.install_apps_from_unknown_sources_warning
+            else R.string.install_all_warning
+
     override val switchRestrictionKeys =
         listOf(
             UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES,
             UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY,
         )
     override val switchifBlockedByAdminOverrideCheckedValueTo = false
+    override val radioIfBlockedByAdminOverrideSelectedIdTo = ASK_EVERY_TIME
     override val enhancedConfirmationKey: String = AppOpsManager.OPSTR_REQUEST_INSTALL_PACKAGES
 
     override fun transformItem(app: ApplicationInfo) =
@@ -86,8 +99,51 @@ class InstallUnknownAppsListModel(private val context: Context) :
         record.appOpsController.setAllowed(newAllowed)
     }
 
+    override val useRadioPreference: Boolean
+        get() = Flags.useThreeButtonSideloadingAppScreen()
+
+    @Composable
+    override fun buildRadioPreferenceModel(
+        record: InstallUnknownAppsRecord,
+        isChangeable: () -> Boolean,
+    ): ListPreferenceModel {
+        val isAllowedProvider = isAllowed(record)
+        val radioOptions = remember {
+            listOf(
+                ListPreferenceOption(
+                    id = ALWAYS_ALLOW,
+                    text = context.getString(R.string.external_source_always_allow),
+                ),
+                ListPreferenceOption(
+                    id = ASK_EVERY_TIME,
+                    text = context.getString(R.string.external_source_ask_every_time),
+                ),
+            )
+        }
+        val isAllowedValue = isAllowedProvider()
+        val selectedIdState =
+            remember(isAllowedValue) {
+                mutableIntStateOf(if (isAllowedValue == true) ALWAYS_ALLOW else ASK_EVERY_TIME)
+            }
+
+        val titleString = stringResource(R.string.install_other_apps_summary)
+
+        return object : ListPreferenceModel {
+            override val title = titleString
+            override val options = radioOptions
+            override val selectedId = selectedIdState
+            override val enabled = isChangeable
+            override val onIdSelected: (Int) -> Unit = { id ->
+                selectedIdState.intValue = id
+                setAllowed(record, id == ALWAYS_ALLOW)
+            }
+        }
+    }
+
     companion object {
         private val APP_OPS = AppOps(AppOpsManager.OP_REQUEST_INSTALL_PACKAGES)
+        private const val ALWAYS_ALLOW = 1
+        private const val ASK_EVERY_TIME = 0
 
         private fun isChangeable(
             record: InstallUnknownAppsRecord,
