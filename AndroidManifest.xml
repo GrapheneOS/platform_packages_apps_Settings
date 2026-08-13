@@ -6628,6 +6628,7 @@
         </service>
         <activity android:name="com.android.settings.bluetooth.quicksettings.auracast_mic.QsSetupActivity"
                 android:theme="@style/Theme.AuracastMic"
+                android:taskAffinity=""
                 android:excludeFromRecents="true"
                 android:exported="false">
         </activity>
