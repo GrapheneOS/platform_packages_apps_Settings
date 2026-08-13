@@ -28,12 +28,15 @@ import com.android.settings.wifi.utils.isAdminUser
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.PreferenceLifecycleContext
-import com.android.settingslib.metadata.PreferenceLifecycleProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.Stability
+
+import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.metadata.PreferenceLifecycleProvider
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
@@ -47,8 +50,7 @@ class MobileNetworkSpnPreference(private val context: Context, private val subId
     PreferenceAvailabilityProvider,
     PreferenceLifecycleProvider {
 
-    override val availabilityDescription =
-        "The user must be an admin user, the device must be mobile data capable or voice capable, and the subscription id must be valid."
+    override val availabilityDescription = "The user must be an admin user, the device must be mobile data capable or voice capable, and the subscription id must be valid."
 
     private val isAvailable =
         context.isAdminUser == true &&
@@ -59,17 +61,15 @@ class MobileNetworkSpnPreference(private val context: Context, private val subId
 
     override fun onStart(context: PreferenceLifecycleContext) {
         super.onStart(context)
-        job =
-            this.context
-                .subscriptionsChangedFlow()
-                .onEach {
-                    val newCarrierName = getCarrierName()
-                    if (carrierName != newCarrierName) {
-                        carrierName = newCarrierName
-                        context.notifyPreferenceChange(KEY)
-                    }
+        job = this.context.subscriptionsChangedFlow()
+            .onEach {
+                val newCarrierName = getCarrierName()
+                if (carrierName != newCarrierName) {
+                    carrierName = newCarrierName
+                    context.notifyPreferenceChange(KEY)
                 }
-                .launchIn(context.lifecycleScope)
+            }
+            .launchIn(context.lifecycleScope)
     }
 
     override fun onStop(context: PreferenceLifecycleContext) {
@@ -78,7 +78,7 @@ class MobileNetworkSpnPreference(private val context: Context, private val subId
         job = null
     }
 
-    override fun getAvailabilityStability() = Stability.UNSTABLE
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override val key: String
         get() = KEY

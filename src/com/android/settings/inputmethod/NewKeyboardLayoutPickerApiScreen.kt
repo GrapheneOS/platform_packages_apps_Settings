@@ -21,10 +21,10 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
@@ -64,9 +64,8 @@ class NewKeyboardLayoutPickerApiScreen :
             prepareScreenExtras { extras ->
                 val descriptor = parameters[PARAM_KEYBOARD_DESCRIPTOR]
                 val keyboards = PhysicalKeyboardFragment.getHardKeyboards(context)
-                val targetKeyboard = keyboards.find {
-                    it.mDeviceIdentifier.descriptor == descriptor
-                }
+                val targetKeyboard =
+                    keyboards.find { it.mDeviceIdentifier.descriptor == descriptor }
                 if (targetKeyboard != null) {
                     extras.putParcelable(
                         InputPeripheralsSettingsUtils.EXTRA_INPUT_DEVICE_IDENTIFIER,
@@ -121,7 +120,10 @@ class NewKeyboardLayoutPickerApiScreen :
                 keyboards.isEmpty() ||
                     keyboards.find { it.mDeviceIdentifier.descriptor == descriptor } == null
             ) {
-                Custom(R.string.physical_keyboard_layout_picker_unsupported, Stability.UNSTABLE)
+                Custom(
+                    R.string.physical_keyboard_layout_picker_unsupported,
+                    PreconditionStability.UNSTABLE,
+                )
             } else {
                 Allowed
             }

@@ -25,7 +25,7 @@ import com.android.settings.accessibility.shared.ui.BaseSurveyButtonPreference
 import com.android.settingslib.core.instrumentation.Instrumentable.METRICS_CATEGORY_UNKNOWN
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.asExecutor
 
@@ -40,7 +40,7 @@ class ForceInvertSurveyButtonPreference(metricsCategory: Int = METRICS_CATEGORY_
 
     override val availabilityDescription = UI_ONLY_PREFERENCE
 
-    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 

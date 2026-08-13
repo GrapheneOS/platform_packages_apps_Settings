@@ -28,10 +28,10 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithString
@@ -80,7 +80,7 @@ class ZenModeApiScreen :
                     if (!mode.isEnabled) {
                         return@precondition Custom(
                             "Mode '${mode.name}' is disabled",
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     }
                     if (mode.isActive) {
@@ -91,7 +91,7 @@ class ZenModeApiScreen :
                     if (!mode.isManualInvocationAllowed) {
                         return@precondition Custom(
                             "Mode '${mode.name}' doesn't allow manual activation",
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
                         return@precondition Allowed
@@ -126,7 +126,7 @@ class ZenModeApiScreen :
                 } else {
                     Custom(
                         R.string.mode_manual_duration_not_dnd_mode,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
             }

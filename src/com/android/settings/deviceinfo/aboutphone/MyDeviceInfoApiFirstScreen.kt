@@ -36,11 +36,11 @@ import com.android.settingslib.metadata.MUSTPASS
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.android.settingslib.utils.StringUtil
 
@@ -76,7 +76,7 @@ class MyDeviceInfoApiFirstScreen :
                 if (Utils.isGuestUser(context)) {
                     Custom(
                         "Guest users cannot change device name",
-                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                     )
                 } else {
                     Allowed
@@ -97,7 +97,7 @@ class MyDeviceInfoApiFirstScreen :
                     if (!validator.isTextValid(value)) {
                         Custom(
                             "New device name is invalid. ${validator.getErrorMessage(value)}",
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
                         Allowed

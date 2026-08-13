@@ -35,7 +35,7 @@ import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.createAndBindWidget
 import com.android.settingslib.widget.SliderPreference
 import com.android.settingslib.widget.preference.slider.R as SettingsLibSliderR
@@ -456,7 +456,7 @@ class IntensityPreferenceTest {
 
     @Test
     fun getEnabledStability_returnsUnstable() {
-        assertThat(preference.getEnabledStability()).isEqualTo(Stability.UNSTABLE)
+        assertThat(preference.getEnabledStability()).isEqualTo(PreconditionStability.UNSTABLE)
     }
 
     @Test
@@ -467,7 +467,7 @@ class IntensityPreferenceTest {
 
     @Test
     fun getAvailabilityStability_returnsUnstable() {
-        assertThat(preference.getAvailabilityStability()).isEqualTo(Stability.UNSTABLE)
+        assertThat(preference.getAvailabilityStability()).isEqualTo(PreconditionStability.UNSTABLE)
     }
 
     @Test

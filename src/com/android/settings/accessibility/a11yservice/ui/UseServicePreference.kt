@@ -38,7 +38,7 @@ import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.MainSwitchPreferenceBinding
 
 class UseServicePreference(
@@ -92,7 +92,7 @@ class UseServicePreference(
     override val availabilityDescription =
         "The service must be targeting SDK R or later if it is using the accessibility button."
 
-    override fun getAvailabilityStability() = Stability.UNSTABLE
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         return serviceInfo.run {
@@ -117,10 +117,11 @@ class UseServicePreference(
 
     override fun createWidget(context: Context): Preference {
         return super.createWidget(context).apply {
-            onPreferenceClickListener = Preference.OnPreferenceClickListener { _ ->
-                // We handled the preference click in #onPreferenceChange
-                true
-            }
+            onPreferenceClickListener =
+                Preference.OnPreferenceClickListener { _ ->
+                    // We handled the preference click in #onPreferenceChange
+                    true
+                }
         }
     }
 

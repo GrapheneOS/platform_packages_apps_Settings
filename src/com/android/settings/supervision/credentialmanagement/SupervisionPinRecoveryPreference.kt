@@ -17,6 +17,7 @@ package com.android.settings.supervision.credentialmanagement
 
 import android.app.Activity
 import android.app.settings.SettingsEnums.ACTION_SUPERVISION_FORGOT_PIN
+import android.app.supervision.SupervisionManager
 import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
@@ -32,11 +33,11 @@ import com.android.settings.spa.network.getActivity
 import com.android.settings.supervision.shared.canLaunchPinRecovery
 import com.android.settings.supervision.shared.isSupervisingCredentialSet
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 
 class SupervisionPinRecoveryPreference :
@@ -65,7 +66,7 @@ class SupervisionPinRecoveryPreference :
     override val availabilityDescription =
         "The device must support the PIN recovery screen and be able to launch it."
 
-    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean {
         if (!Flags.enableSupervisionPinRecoveryScreen()) {
@@ -104,7 +105,8 @@ class SupervisionPinRecoveryPreference :
         ) {
             // Navigate back to the dashboard.
             val activity =
-                (lifeCycleContext.baseContext.getActivity() as? androidx.activity.ComponentActivity)
+                (lifeCycleContext.baseContext.getActivity()
+                    as? androidx.activity.ComponentActivity)
             activity?.onBackPressedDispatcher?.onBackPressed()
         }
         lifeCycleContext.notifyPreferenceChange(KEY)

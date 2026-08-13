@@ -33,10 +33,10 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -103,7 +103,7 @@ class AppDataUsageScreenApi :
                     if (repository.isImmutableBackgroundAndDataSaver(packageName)) {
                         Custom(
                             R.string.app_background_data_switch_purpose,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
                         Allowed
@@ -135,7 +135,7 @@ class AppDataUsageScreenApi :
                         // TODO(b/474027987) Catalyst: migrate the Disallowed to InvalidPreference
                         Custom(
                             R.string.app_unrestricted_mobile_data_usage_switch_unavailable,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     }
                 }
@@ -151,7 +151,10 @@ class AppDataUsageScreenApi :
                 precondition(R.string.app_unrestricted_mobile_data_usage_switch_purpose) {
                     val packageName = parameters.getRequired(KEY_APP_PACKAGE_NAME)
                     if (repository.isImmutableBackgroundAndDataSaver(packageName)) {
-                        Custom(R.string.unrestricted_app_summary, stability = Stability.UNSTABLE)
+                        Custom(
+                            R.string.unrestricted_app_summary,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                     } else {
                         Allowed
                     }

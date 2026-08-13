@@ -108,10 +108,7 @@ open class AirplaneModeSettingsScreen(context: Context) :
         }
     }
 
-    override fun getPreferenceHierarchy(
-        context: Context,
-        coroutineScope: CoroutineScope,
-    ): com.android.settingslib.metadata.PreferenceHierarchy =
+    override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             +AirplaneModeDetailsPreference()
             +AirplaneModeSyncPreference(context)

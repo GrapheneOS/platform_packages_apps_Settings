@@ -24,10 +24,10 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
@@ -60,7 +60,7 @@ class BluetoothDashboardScreenApi :
                     bluetoothManager?.adapter
                         ?: return@precondition Custom(
                             R.string.bluetooth_not_supported_error,
-                            stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                         )
 
                 try {
@@ -69,20 +69,20 @@ class BluetoothDashboardScreenApi :
                     } else {
                         Custom(
                             R.string.bluetooth_auto_on_not_supported_error,
-                            stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                         )
                     }
                 } catch (e: NoSuchMethodError) {
                     Log.e(TAG, "isAutoOnSupported method not found", e)
                     Custom(
                         R.string.bluetooth_auto_on_api_missing_error,
-                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                     )
                 } catch (e: Exception) {
                     Log.e(TAG, "Error checking if Auto-On is supported", e)
                     Custom(
                         R.string.bluetooth_auto_on_hardware_check_failed_error,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
             }

@@ -30,11 +30,11 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
@@ -104,7 +104,10 @@ class MobileNetworkScreenApi :
                         ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
 
                 if (!SubscriptionManager.isValidSubscriptionId(subId)) {
-                    Custom("This is not a valid subscription id", stability = Stability.UNSTABLE)
+                    Custom(
+                        "This is not a valid subscription id",
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 } else {
                     Allowed
                 }
@@ -144,7 +147,7 @@ class MobileNetworkScreenApi :
                     ) {
                         Custom(
                             "Roaming is disallowed by the carrier",
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
                         Allowed
@@ -172,12 +175,18 @@ class MobileNetworkScreenApi :
                 if (!SubscriptionManager.isValidSubscriptionId(subId)) {
                     Custom(
                         "This is not a valid subscription id",
-                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 } else if (subscriptionRepository.getDefaultDataSubscriptionId() == subId) {
-                    Custom("This is the default data subscription", stability = Stability.UNSTABLE)
+                    Custom(
+                        "This is the default data subscription",
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 } else if (!telephonyRepository.isMobileDataCable()) {
-                    Custom("Mobile data is not available", stability = Stability.UNSTABLE)
+                    Custom(
+                        "Mobile data is not available",
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 } else {
                     Allowed
                 }

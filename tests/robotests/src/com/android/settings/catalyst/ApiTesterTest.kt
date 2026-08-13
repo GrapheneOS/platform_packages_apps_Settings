@@ -45,13 +45,13 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_BATTERY
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledForUser
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.preconditions.RegionalRestriction
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
@@ -251,7 +251,10 @@ class ApiTesterTest {
                 set {
                     valuePrecondition(0) { value ->
                         if (value == "a")
-                            Custom(R.string.custom_exception, stability = Stability.UNSTABLE)
+                            Custom(
+                                R.string.custom_exception,
+                                stability = PreconditionStability.UNSTABLE,
+                            )
                         else Allowed
                     }
                     execute { value -> theValue = value }
@@ -378,7 +381,7 @@ class ApiTesterTest {
                     } else
                         Custom(
                             R.string.parameter_must_be_parameter1,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                 }
                 get { execute { "hello" } }

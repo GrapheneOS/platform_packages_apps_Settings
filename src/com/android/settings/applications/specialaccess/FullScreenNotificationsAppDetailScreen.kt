@@ -37,7 +37,7 @@ import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFa
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 /**
  * The app detail catalyst screen for "Full-screen notifications" special app access.
@@ -99,7 +99,7 @@ open class FullScreenNotificationsAppDetailScreen : SpecialAccessAppDetailScreen
 
     // Edge case: what if the app's read permission is revoked/granted
 
-    override fun getAvailabilityStability() = Stability.UNSTABLE
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context) =
         super.isAvailable(context) && fullScreenIntentFilter(context, packageInfo?.applicationInfo)

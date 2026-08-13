@@ -27,7 +27,6 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settingslib.datastore.SettingsSecureStore
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
@@ -38,6 +37,7 @@ import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @RunWith(RobolectricTestRunner::class)
 class CaptionColorPreferencesTest {
@@ -64,8 +64,7 @@ class CaptionColorPreferencesTest {
                 override val key = "test_key"
                 override val purpose = 0
                 override val availabilityDescription = "availability description"
-
-                override fun getAvailabilityStability() = Stability.UNSTABLE
+                override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
             }
         whenever(captioningManager.rawUserStyle)
             .thenReturn(CaptioningManager.CaptionStyle.PRESET_CUSTOM)
@@ -80,8 +79,7 @@ class CaptionColorPreferencesTest {
                 override val key = "test_key"
                 override val purpose = 0
                 override val availabilityDescription = "availability description"
-
-                override fun getAvailabilityStability() = Stability.UNSTABLE
+                override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
             }
         // Use 0 as a representative non-custom preset value
         whenever(captioningManager.rawUserStyle).thenReturn(0)
@@ -96,8 +94,7 @@ class CaptionColorPreferencesTest {
                 override val key = "test_key"
                 override val purpose = 0
                 override val availabilityDescription = "availability description"
-
-                override fun getAvailabilityStability() = Stability.UNSTABLE
+                override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
             }
         assertThat(customPreference.dependencies(context).toList())
             .isEqualTo(listOf(CustomCaptionOptionsPreference.KEY))

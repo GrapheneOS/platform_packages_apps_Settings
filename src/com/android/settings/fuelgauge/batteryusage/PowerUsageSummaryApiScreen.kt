@@ -30,11 +30,11 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 import com.android.settingslib.metadata.preferencesapi.types.PercentageInt
@@ -115,7 +115,7 @@ class PowerUsageSummaryApiScreen :
                     if (batteryInfo.pluggedStatus == 0) {
                         Custom(
                             R.string.plugged_status_unsupported_value,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
                         Allowed
@@ -143,18 +143,27 @@ class PowerUsageSummaryApiScreen :
                     if (batteryInfo.discharging) {
                         Custom(
                             R.string.charging_related_value_unsupported,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else if (batteryInfo.isChargingOnHoldByDefender(context)) {
-                        Custom(R.string.power_charge_limited_reason, stability = Stability.UNSTABLE)
+                        Custom(
+                            R.string.power_charge_limited_reason,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                     } else if (batteryInfo.isDoneChargingUnderChargingOptimizationMode(context)) {
-                        Custom(R.string.done_charging_purpose, stability = Stability.UNSTABLE)
+                        Custom(
+                            R.string.done_charging_purpose,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                     } else if (batteryInfo.batteryStatus == BatteryManager.BATTERY_STATUS_FULL) {
-                        Custom("The device is fully charged.", stability = Stability.UNSTABLE)
+                        Custom(
+                            "The device is fully charged.",
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                     } else if (batteryInfo.remainingTimeUs <= 0L) {
                         Custom(
                             R.string.remaining_time_estimate_value_unsupported,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
                         Allowed
@@ -180,12 +189,12 @@ class PowerUsageSummaryApiScreen :
                     if (!batteryInfo.discharging) {
                         Custom(
                             R.string.discharging_related_value_unsupported,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else if (batteryInfo.remainingTimeUs <= 0L) {
                         Custom(
                             R.string.remaining_time_estimate_value_unsupported,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
                         Allowed

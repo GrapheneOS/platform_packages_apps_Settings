@@ -50,10 +50,10 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
@@ -145,7 +145,7 @@ class SettingsLaunchpadActivityTest {
                 if (preconditionsAreMet) {
                     Allowed
                 } else {
-                    Custom("Test preconditions not met", stability = Stability.UNSTABLE)
+                    Custom("Test preconditions not met", stability = PreconditionStability.UNSTABLE)
                 }
             }
         }
@@ -187,7 +187,7 @@ class SettingsLaunchpadActivityTest {
                 if (preconditionsAreMet) {
                     Allowed
                 } else {
-                    Custom("Test preconditions not met", stability = Stability.UNSTABLE)
+                    Custom("Test preconditions not met", stability = PreconditionStability.UNSTABLE)
                 }
             }
         }
@@ -203,7 +203,8 @@ class SettingsLaunchpadActivityTest {
         init {
             precondition("Test preconditions") {
                 if (preconditionsAreMet) Allowed
-                else Custom("Test preconditions not met", stability = Stability.UNSTABLE)
+                else
+                    Custom("Test preconditions not met", stability = PreconditionStability.UNSTABLE)
             }
         }
     }
@@ -219,7 +220,8 @@ class SettingsLaunchpadActivityTest {
 
             precondition("Test preconditions") {
                 if (preconditionsAreMet) Allowed
-                else Custom("Test preconditions not met", stability = Stability.UNSTABLE)
+                else
+                    Custom("Test preconditions not met", stability = PreconditionStability.UNSTABLE)
             }
         }
     }
@@ -273,7 +275,7 @@ class SettingsLaunchpadActivityTest {
 
         override fun keyParameters(
             context: Context,
-            apiContext: ApiContext,
+            apiContext: ApiContext
         ): Flow<ValidatedKeyParameters> = throw NotImplementedError("Factory only")
 
         override val parametersSchema: KeyParametersSchema
@@ -305,15 +307,14 @@ class SettingsLaunchpadActivityTest {
         fakeStaticSpaApiFactory = PreferenceScreenMetadataFactory { FakeStaticSpaScreen() }
         fakeCustomIntentFactory = PreferenceScreenMetadataFactory { FakeCustomIntentScreen() }
 
-        val factories =
-            FixedArrayMap<String, PreferenceScreenMetadataFactory>(6) {
-                it.put(API_SCREEN_KEY, fakeApiFactory)
-                it.put(API_SCREEN_WITH_PERMISSIONS_KEY, fakeApiWithPermissionsFactory)
-                it.put(CUSTOM_INTENT_SCREEN_KEY, fakeCustomIntentFactory)
-                it.put(DYNAMIC_SPA_SCREEN_KEY, fakeDynamicSpaApiFactory)
-                it.put(STATIC_SPA_SCREEN_KEY, fakeStaticSpaApiFactory)
-                it.put(TEST_SCREEN_KEY, fakeFactory)
-            }
+        val factories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(6) {
+            it.put(API_SCREEN_KEY, fakeApiFactory)
+            it.put(API_SCREEN_WITH_PERMISSIONS_KEY, fakeApiWithPermissionsFactory)
+            it.put(CUSTOM_INTENT_SCREEN_KEY, fakeCustomIntentFactory)
+            it.put(DYNAMIC_SPA_SCREEN_KEY, fakeDynamicSpaApiFactory)
+            it.put(STATIC_SPA_SCREEN_KEY, fakeStaticSpaApiFactory)
+            it.put(TEST_SCREEN_KEY, fakeFactory)
+        }
         PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
         PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
     }
@@ -816,15 +817,11 @@ class SettingsLaunchpadActivityTest {
     @Test
     fun onCreate_unexpectedException_shouldNotCrashAndFinish() {
         val crashScreenKey = "crash_screen_key"
-        val factories =
-            FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) {
-                it.put(
-                    crashScreenKey,
-                    PreferenceScreenMetadataFactory {
-                        throw RuntimeException("Simulated unexpected exception")
-                    },
-                )
-            }
+        val factories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) {
+            it.put(crashScreenKey, PreferenceScreenMetadataFactory {
+                throw RuntimeException("Simulated unexpected exception")
+            })
+        }
         PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
         PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
 
@@ -939,7 +936,7 @@ class SettingsLaunchpadActivityTest {
 
         override fun isAvailable(context: Context): Boolean = isAvailableToReturn
 
-        override fun getAvailabilityStability() = Stability.UNSTABLE
+        override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
         override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
             launchIntentToReturn
@@ -986,7 +983,7 @@ class SettingsLaunchpadActivityTest {
 
         override fun keyParameters(
             context: Context,
-            apiContext: ApiContext,
+            apiContext: ApiContext
         ): Flow<ValidatedKeyParameters> {
             throw NotImplementedError("Not needed for this test")
         }

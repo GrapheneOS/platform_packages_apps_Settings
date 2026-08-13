@@ -30,7 +30,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.Stability
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @ProvidePreferenceScreen(DisplayOverOtherAppsAppListScreen.KEY)
 open class DisplayOverOtherAppsAppListScreen :
@@ -78,7 +78,7 @@ open class DisplayOverOtherAppsAppListScreen :
     override val availabilityDescription =
         "This must not be a low ram device OR Android must be version P or below."
 
-    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) = isSystemAlertWindowEnabled(context)
 }

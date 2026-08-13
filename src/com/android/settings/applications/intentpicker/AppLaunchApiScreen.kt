@@ -31,10 +31,10 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 
@@ -83,25 +83,34 @@ class AppLaunchApiScreen :
                 appInfo == null -> {
                     Custom(
                         R.string.app_launch_screen_app_unavailable,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
                 appInfo.flags and ApplicationInfo.FLAG_INSTALLED == 0 -> {
                     Custom(
                         R.string.app_launch_screen_app_not_installed,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
                 !appInfo.enabled -> {
-                    Custom(R.string.app_launch_screen_app_disabled, stability = Stability.UNSTABLE)
+                    Custom(
+                        R.string.app_launch_screen_app_disabled,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 }
                 AppUtils.isInstant(appInfo) -> {
                     // Technically unstable but unlikely to change.
-                    Custom(R.string.app_launch_screen_app_instant, stability = Stability.UNSTABLE)
+                    Custom(
+                        R.string.app_launch_screen_app_instant,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 }
                 AppUtils.isBrowserApp(context, packageName, UserHandle.myUserId()) -> {
                     // Technically unstable but unlikely to change.
-                    Custom(R.string.app_launch_screen_app_browser, stability = Stability.UNSTABLE)
+                    Custom(
+                        R.string.app_launch_screen_app_browser,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 }
                 else -> Allowed
             }
@@ -131,7 +140,10 @@ class AppLaunchApiScreen :
                 if (userState != null) {
                     Allowed
                 } else {
-                    Custom(R.string.app_launch_preference_disabled, stability = Stability.UNSTABLE)
+                    Custom(
+                        R.string.app_launch_preference_disabled,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 }
             }
 

@@ -22,11 +22,11 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @ProvidePreferenceScreen(GestureNavigationDemoApiScreen.KEY)
 class GestureNavigationDemoApiScreen :
@@ -43,7 +43,7 @@ class GestureNavigationDemoApiScreen :
             if (context.displayId != Display.DEFAULT_DISPLAY) {
                 Custom(
                     R.string.gesture_navigation_demo_display_unsupported,
-                    stability = Stability.UNSTABLE,
+                    stability = PreconditionStability.UNSTABLE,
                 )
             } else if (intent.resolveActivity(context.packageManager) == null) {
                 DisabledByDeviceConfiguration(R.string.gesture_navigation_demo_activity_unsupported)

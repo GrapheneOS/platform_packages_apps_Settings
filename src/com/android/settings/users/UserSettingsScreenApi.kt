@@ -35,12 +35,12 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
 
@@ -96,7 +96,7 @@ class UserSettingsScreenApi :
                 if (userManager?.isGuestUser == true) {
                     Custom(
                         R.string.user_settings_main_switch_guest_user_unavailable,
-                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                     )
                 } else {
                     Allowed
@@ -132,13 +132,13 @@ class UserSettingsScreenApi :
                     if (!userCaps.mIsMain) {
                         Custom(
                             R.string.user_settings_main_switch_non_main_user_restricted,
-                            stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                         )
                     } else if (userCaps.mDisallowSwitchUser) {
                         // This one should not ever happen once the flag is released
                         Custom(
                             R.string.user_settings_main_switch_config_unsupported,
-                            stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                         )
                     } else {
                         Allowed
@@ -174,7 +174,7 @@ class UserSettingsScreenApi :
                     if (userManager.isGuestUser || userManager.isProfile) {
                         Custom(
                             R.string.user_settings_edit_name_restricted,
-                            stability = Stability.UNSTABLE,
+                            stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
                         Allowed
@@ -211,7 +211,7 @@ class UserSettingsScreenApi :
                 } else {
                     Custom(
                         R.string.user_settings_unavailable_user_not_admin,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
             }
@@ -260,7 +260,7 @@ class UserSettingsScreenApi :
                 } else {
                     Custom(
                         R.string.user_settings_unavailable_user_not_admin,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
             }
@@ -321,7 +321,7 @@ class UserSettingsScreenApi :
                 } else {
                     Custom(
                         R.string.user_settings_unavailable_user_not_admin,
-                        stability = Stability.UNSTABLE,
+                        stability = PreconditionStability.UNSTABLE,
                     )
                 }
             }
