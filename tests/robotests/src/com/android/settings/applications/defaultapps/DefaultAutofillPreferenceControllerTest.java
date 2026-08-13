@@ -85,11 +85,17 @@ public class DefaultAutofillPreferenceControllerTest {
     }
 
     @Test
-    public void updateState_hasNoApp_shouldNotReturnLabel() {
+    public void updateState_hasNoApp_shouldSetTitleToNone() {
         final Preference pref = mock(Preference.class);
 
         mController.updateState(pref);
-        verify(pref).setTitle(R.string.app_list_preference_none);
+        verify(pref).setTitle(R.string.service_list_preference_none);
+    }
+
+    @Test
+    public void getNoneStringRes_shouldReturnServiceListPreferenceNone() {
+        assertThat(mController.getNoneStringRes())
+                .isEqualTo(R.string.service_list_preference_none);
     }
 
     @Test

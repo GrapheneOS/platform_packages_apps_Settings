@@ -30,6 +30,7 @@ import android.os.UserManager;
 
 import androidx.preference.PreferenceScreen;
 
+import com.android.settings.R;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settingslib.applications.DefaultAppInfo;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
@@ -124,6 +125,11 @@ public class RadioButtonPickerFragmentTest {
     @Test
     public void shouldHaveNoCustomPreferenceLayout() {
         assertThat(mFragment.getRadioButtonPreferenceCustomLayoutResId()).isEqualTo(0);
+    }
+
+    @Test
+    public void getNoneStringRes_shouldReturnAppListPreferenceNone() {
+        assertThat(mFragment.getNoneStringRes()).isEqualTo(R.string.app_list_preference_none);
     }
 
     public static class TestFragment extends RadioButtonPickerFragment {

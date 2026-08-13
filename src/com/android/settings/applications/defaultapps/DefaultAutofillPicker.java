@@ -91,6 +91,11 @@ public class DefaultAutofillPicker extends DefaultAppPickerFragment {
         return fragment;
     }
 
+    @Override
+    protected int getNoneStringRes() {
+        return R.string.service_list_preference_none;
+    }
+
     /**
      * Custom dialog fragment that has a cancel listener used to propagate the result back to
      * caller (for the cases where the picker is launched by

@@ -39,6 +39,7 @@ import android.os.UserManager;
 import androidx.fragment.app.FragmentActivity;
 import androidx.preference.PreferenceScreen;
 
+import com.android.settings.R;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowFragment;
 import com.android.settings.testutils.shadow.ShadowSecureSettings;
@@ -134,6 +135,11 @@ public class DefaultAutofillPickerTest {
         final DefaultAppInfo info = mock(DefaultAppInfo.class);
         when(info.loadLabel()).thenReturn("test_app_name");
         assertThat(mPicker.getConfirmationMessage(info)).isNotNull();
+    }
+
+    @Test
+    public void getNoneStringRes_shouldReturnServiceListPreferenceNone() {
+        assertThat(mPicker.getNoneStringRes()).isEqualTo(R.string.service_list_preference_none);
     }
 
     @Test

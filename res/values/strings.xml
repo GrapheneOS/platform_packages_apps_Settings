@@ -12034,8 +12034,20 @@
     <!-- Ignore battery optimizations off description [CHAR LIMIT=NONE] -->
     <string name="ignore_optimizations_off_desc">Recommended for better battery life</string>
 
-    <!-- Label for None item in AppListPreference [CHAR LIMIT=40] -->
+    <!-- Label for None item in AppListPreference [CHAR LIMIT=40]
+         Note: "None" here refers to an APP (e.g., "Default wallet app: None"), whereas
+         @string/service_list_preference_none refers to a SERVICE. The strings are separated because
+         in languages with grammatical gender, "app" and "service" may require different
+         translations for "None". For example, in Spanish, this string should be translated as
+         "Ninguna" because "app" is feminine. -->
     <string name="app_list_preference_none">None</string>
+    <!-- Label for None item in ServiceListPreference [CHAR LIMIT=40]
+         Note: "None" here refers to a SERVICE (e.g., "Default autofill service: None"), whereas
+         @string/app_list_preference_none refers to an APP. The strings are separated because in
+         languages with grammatical gender, "service" and "app" may require different translations
+         for "None". For example, in Spanish, this string should be translated as "Ninguno" because
+         "service" is masculine. -->
+    <string name="service_list_preference_none">None</string>
 
     <!-- Warning message about disabling usage access on profile owner [CHAR LIMIT=NONE] -->
     <string name="work_profile_usage_access_warning">Turning off app usage data for this app doesn\'t

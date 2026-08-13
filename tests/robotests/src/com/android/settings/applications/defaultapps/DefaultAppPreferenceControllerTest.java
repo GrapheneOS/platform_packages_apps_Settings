@@ -18,6 +18,8 @@ package com.android.settings.applications.defaultapps;
 
 import static com.android.settingslib.widget.TwoTargetPreference.ICON_SIZE_MEDIUM;
 
+import static com.google.common.truth.Truth.assertThat;
+
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
@@ -91,6 +93,13 @@ public class DefaultAppPreferenceControllerTest {
         mController.updateState(pref);
 
         verify(pref).setIconSize(ICON_SIZE_MEDIUM);
+    }
+
+    @Test
+    public void getNoneStringRes_shouldReturnAppListPreferenceNone() {
+        mController = new TestPreferenceController(mContext);
+
+        assertThat(mController.getNoneStringRes()).isEqualTo(R.string.app_list_preference_none);
     }
 
     private static class TestPreferenceController extends DefaultAppPreferenceController {
