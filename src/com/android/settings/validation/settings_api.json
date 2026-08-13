@@ -3846,30 +3846,6 @@
     },
     {
       "screenKey": "app_notifications",
-      "prefKey": "prf_last_notification_time",
-      "type": "AnyString",
-      "purpose": "The time since the last notification was received from the application",
-      "parameters": [
-        {
-          "name": "package",
-          "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to configure.",
-          "required": true
-        }
-      ],
-      "sensitivity": "DoNotExpose",
-      "get": {
-        "permissions": [
-          "android.permission.PACKAGE_USAGE_STATS"
-        ],
-        "preconditions": [
-          "The time since the last notification was received from the application"
-        ]
-      },
-      "set": null
-    },
-    {
-      "screenKey": "app_notifications",
       "prefKey": "prf_notification_dot_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether a dot will be shown over the app icon in the home screen if the app has posted notifications.",
