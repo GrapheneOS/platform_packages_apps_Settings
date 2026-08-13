@@ -383,7 +383,9 @@ class QsSetupActivityTest {
     }
 
     @Test
-    fun testSwitchPrivate_togglesVisibilityAndPassword() {
+    fun testSwitchPrivate_preservesPasswordWhenToggledOffAndOn() {
+        // Verifies that disabling private channel does not clear the password code,
+        // and re-enabling it retains the existing password.
         shadowOf(ApplicationProvider.getApplicationContext<Application>())
             .grantPermissions(Manifest.permission.WRITE_SECURE_SETTINGS)
         val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
@@ -401,13 +403,16 @@ class QsSetupActivityTest {
             switchNode.assertIsOn()
             codeNode.assertExists()
 
-            // Turn off
+            // Turn off private channel - password field is hidden but code is preserved
             switchNode.performClick()
             codeNode.assertDoesNotExist()
 
-            // Turn on again
+            // Turn on private channel again - password field reappears with preserved password
             switchNode.performClick()
             codeNode.assertExists()
+
+            // Start button should remain enabled because the saved password was kept
+            composeTestRule.onNodeWithTag("btnStart").assertIsEnabled()
         }
     }
 
@@ -564,7 +569,9 @@ class QsSetupActivityTest {
     }
 
     @Test
-    fun testInitialState_whenCodeSavedAsEmpty_defaultsToPrivateOff() {
+    fun testInitialState_whenCodeSavedAsEmpty_defaultsToPrivateOffAndSetsDefaultPasswordOnEnable() {
+        // Verifies that when code is initially empty (private off), toggling private on
+        // sets the default password and enables the start button.
         val resolver = ApplicationProvider.getApplicationContext<Context>().contentResolver
         Settings.Secure.putString(resolver, "bluetooth_le_broadcast_code", "")
 
@@ -580,9 +587,15 @@ class QsSetupActivityTest {
             switchNode.assertIsOff()
             codeNode.assertDoesNotExist()
 
+            // Enable private channel when code is empty -> populates default password
             switchNode.performClick()
             switchNode.assertIsOn()
             codeNode.assertExists()
+
+            // Default password is valid, so tvPasswordError should not exist
+            // and start button should be enabled
+            composeTestRule.onNodeWithTag("tvPasswordError").assertDoesNotExist()
+            composeTestRule.onNodeWithTag("btnStart").assertIsEnabled()
         }
     }
 

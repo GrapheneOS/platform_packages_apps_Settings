@@ -527,12 +527,7 @@ fun SecuritySettingsSection(
                     onValueChange = { checked ->
                         onPrivateChange(checked)
                         if (checked && code.isEmpty()) {
-                            onCodeChange(
-                                initialCode?.takeIf { it.isNotEmpty() }
-                                    ?: context.getString(R.string.auracast_mic_default_password)
-                            )
-                        } else if (!checked) {
-                            onCodeChange("")
+                            onCodeChange(context.getString(R.string.auracast_mic_default_password))
                         }
                     },
                     enabled = !isServiceRunning,
