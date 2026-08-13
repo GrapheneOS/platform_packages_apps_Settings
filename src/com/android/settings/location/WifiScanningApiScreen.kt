@@ -44,7 +44,7 @@ open class WifiScanningApiScreen :
         flag { Flags.catalystMigration26q2() }
 
         preference(
-            key = "wifi_scanning",
+            key = "prf_wifi_scanning_enabled",
             purpose = R.string.wifi_scanning_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,

@@ -95,8 +95,8 @@ class ScreenPinningScreenApi :
 
     companion object {
         const val KEY = "screen_pinning_settings"
-        const val KEY_USE_APP_PINNING = "use_app_pinning"
-        const val KEY_USE_SCREEN_LOCK = "use_screen_lock"
+        const val KEY_USE_APP_PINNING = "prf_use_app_pinning_enabled"
+        const val KEY_USE_SCREEN_LOCK = "prf_use_screen_lock_enabled"
     }
 }
 // LINT.ThenChange(ScreenPinningSettings.java)

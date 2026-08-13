@@ -167,8 +167,8 @@ class StylusUsiDetailsApiScreen :
     companion object {
         const val KEY = "stylus_usi_details_api_screen"
         const val PARAM_KEY = "device_input_id"
-        const val HANDWRITING_SWITCH_KEY = "handwriting_switch"
-        const val IGNORE_BUTTON_KEY = "ignore_button"
+        const val HANDWRITING_SWITCH_KEY = "prf_handwriting_enabled"
+        const val IGNORE_BUTTON_KEY = "prf_ignore_physical_button_enabled"
 
         const val STYLUS_HANDWRITING_ENABLED = 1
         const val STYLUS_HANDWRITING_DISABLED = 0

@@ -72,7 +72,7 @@ class BubbleNotificationSettingsApiScreen :
 
     companion object {
         const val KEY = "api_bubble_notification_settings_screen"
-        const val PREFERENCE_KEY = "global_bubbles_toggle"
+        const val PREFERENCE_KEY = "prf_notification_bubbles_enabled"
     }
 }
 // LINT.ThenChange(BubbleNotificationSettings.java, BubbleNotificationScreen.kt,

@@ -125,7 +125,7 @@ class StatusBarSettingsSystemApiScreenTest {
     @DisableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
     fun getAgentIconPreference_flagDisabled_throwsFailedFlagCheckException() {
         assertThrows(FailedFlagCheckException::class.java) {
-            tester.get<Boolean>("status_bar_agent_icon")
+            tester.get<Boolean>("prf_status_bar_agent_icon_enabled")
         }
     }
 
@@ -134,7 +134,7 @@ class StatusBarSettingsSystemApiScreenTest {
     fun getAgentIconPreference_featureUnsupported_throwsDisabledByDeviceConfigurationException() {
         whenever(statusBarManager.isAgentTaskFeatureSupported()).thenReturn(false)
         assertThrows(DisabledByDeviceConfigurationException::class.java) {
-            tester.get<Boolean>("status_bar_agent_icon")
+            tester.get<Boolean>("prf_status_bar_agent_icon_enabled")
         }
     }
 
@@ -146,7 +146,7 @@ class StatusBarSettingsSystemApiScreenTest {
             Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
             null,
         )
-        assertThat(tester.get<Boolean>("status_bar_agent_icon")).isTrue()
+        assertThat(tester.get<Boolean>("prf_status_bar_agent_icon_enabled")).isTrue()
     }
 
     @Test
@@ -157,7 +157,7 @@ class StatusBarSettingsSystemApiScreenTest {
             Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
             1,
         )
-        assertThat(tester.get<Boolean>("status_bar_agent_icon")).isTrue()
+        assertThat(tester.get<Boolean>("prf_status_bar_agent_icon_enabled")).isTrue()
     }
 
     @Test
@@ -168,13 +168,13 @@ class StatusBarSettingsSystemApiScreenTest {
             Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
             0,
         )
-        assertThat(tester.get<Boolean>("status_bar_agent_icon")).isFalse()
+        assertThat(tester.get<Boolean>("prf_status_bar_agent_icon_enabled")).isFalse()
     }
 
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
     fun setAgentIconPreference_true_secureSettingSetToTrue() {
-        tester.set("status_bar_agent_icon", true)
+        tester.set("prf_status_bar_agent_icon_enabled", true)
         val value =
             Settings.Secure.getInt(
                 context.contentResolver,
@@ -187,7 +187,7 @@ class StatusBarSettingsSystemApiScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
     fun setAgentIconPreference_false_secureSettingSetToFalse() {
-        tester.set("status_bar_agent_icon", false)
+        tester.set("prf_status_bar_agent_icon_enabled", false)
         val value =
             Settings.Secure.getInt(
                 context.contentResolver,
@@ -200,14 +200,14 @@ class StatusBarSettingsSystemApiScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_batteryPercentage_returnsDefault() {
-        val value = tester.get("battery_percentage") as Boolean
+        val value = tester.get("prf_battery_percentage_enabled") as Boolean
         assertThat(value).isFalse()
     }
 
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun set_batteryPercentage_updatesSetting() {
-        tester.set("battery_percentage", true)
+        tester.set("prf_battery_percentage_enabled", true)
         val setting =
             Settings.System.getInt(context.contentResolver, Settings.System.SHOW_BATTERY_PERCENT, 0)
         assertThat(setting).isEqualTo(1)
@@ -228,20 +228,20 @@ class StatusBarSettingsSystemApiScreenTest {
         shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
         dpm.setLockTaskFeatures(admin, 0) // Disable system info
 
-        assertFailsWith<EnterpriseRestrictionException> { tester.get("battery_percentage") }
+        assertFailsWith<EnterpriseRestrictionException> { tester.get("prf_battery_percentage_enabled") }
     }
 
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_muteIcon_returnsDefault() {
-        val value = tester.get("mute_icon") as Boolean
+        val value = tester.get("prf_mute_icon_enabled") as Boolean
         assertThat(value).isTrue()
     }
 
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun set_muteIcon_updatesSetting() {
-        tester.set("mute_icon", false)
+        tester.set("prf_mute_icon_enabled", false)
         val setting =
             Settings.Secure.getInt(
                 context.contentResolver,
@@ -257,7 +257,7 @@ class StatusBarSettingsSystemApiScreenTest {
         val app = ApplicationProvider.getApplicationContext<Application>()
         shadowOf(app).setSystemService(Context.STATUS_BAR_SERVICE, null)
         assertThrows(DisabledByDeviceConfigurationException::class.java) {
-            tester.get<Boolean>("status_bar_agent_icon")
+            tester.get<Boolean>("prf_status_bar_agent_icon_enabled")
         }
     }
 }

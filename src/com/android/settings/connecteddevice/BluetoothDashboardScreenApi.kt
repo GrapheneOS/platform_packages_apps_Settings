@@ -110,7 +110,7 @@ class BluetoothDashboardScreenApi :
     companion object {
         private const val TAG = "BluetoothDashboardApi"
         const val KEY = "api_bluetooth_switchbar_screen"
-        const val BLUETOOTH_AUTO_ON_TOGGLE_KEY = "bluetooth_auto_on_settings_toggle"
+        const val BLUETOOTH_AUTO_ON_TOGGLE_KEY = "prf_bluetooth_auto_on_enabled"
     }
 }
 // LINT.ThenChange(BluetoothDashboardScreen.kt, BluetoothDashboardFragment.java)

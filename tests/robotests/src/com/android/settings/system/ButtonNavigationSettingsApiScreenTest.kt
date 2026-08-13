@@ -63,15 +63,15 @@ class ButtonNavigationSettingsApiScreenTest {
     @Test
     fun getButtonOrder() {
         // Default value is enabled.
-        assertThat(tester.get<Int>("button_order"))
+        assertThat(tester.get<Int>("prf_navigation_button_order"))
             .isEqualTo(ButtonNavigationOrder.BACK_HOME_RECENTS.asApiValue)
 
         setButtonOrder(1)
-        assertThat(tester.get<Int>("button_order"))
+        assertThat(tester.get<Int>("prf_navigation_button_order"))
             .isEqualTo(ButtonNavigationOrder.RECENTS_HOME_BACK.asApiValue)
 
         setButtonOrder(0)
-        assertThat(tester.get<Int>("button_order"))
+        assertThat(tester.get<Int>("prf_navigation_button_order"))
             .isEqualTo(ButtonNavigationOrder.BACK_HOME_RECENTS.asApiValue)
     }
 
@@ -80,18 +80,27 @@ class ButtonNavigationSettingsApiScreenTest {
         shadowApplication.denyPermissions(WRITE_SECURE_SETTINGS)
 
         assertFailsWith<MissingPermissionException> {
-            tester.set("button_order", ButtonNavigationOrder.RECENTS_HOME_BACK.asApiValue)
+            tester.set(
+                "prf_navigation_button_order",
+                ButtonNavigationOrder.RECENTS_HOME_BACK.asApiValue,
+            )
         }
     }
 
     @Test
     fun setButtonOrder() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
-        tester.set("button_order", ButtonNavigationOrder.RECENTS_HOME_BACK.asApiValue)
+        tester.set(
+            "prf_navigation_button_order",
+            ButtonNavigationOrder.RECENTS_HOME_BACK.asApiValue,
+        )
         assertThat(getButtonOrderFromSecureSettings())
             .isEqualTo(ButtonNavigationOrder.RECENTS_HOME_BACK.asApiValue)
 
-        tester.set("button_order", ButtonNavigationOrder.BACK_HOME_RECENTS.asApiValue)
+        tester.set(
+            "prf_navigation_button_order",
+            ButtonNavigationOrder.BACK_HOME_RECENTS.asApiValue,
+        )
         assertThat(getButtonOrderFromSecureSettings())
             .isEqualTo(ButtonNavigationOrder.BACK_HOME_RECENTS.asApiValue)
     }

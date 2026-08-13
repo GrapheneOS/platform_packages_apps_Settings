@@ -91,7 +91,7 @@ class WifiScanningApiScreenTest {
         Shadows.shadowOf(ApplicationProvider.getApplicationContext<Application>())
             .denyPermissions(NETWORK_SETTINGS)
 
-        assertFailsWith<MissingPermissionException> { tester.set("wifi_scanning", true) }
+        assertFailsWith<MissingPermissionException> { tester.set("prf_wifi_scanning_enabled", true) }
     }
 
     @Test
@@ -101,10 +101,10 @@ class WifiScanningApiScreenTest {
         val shadowWifiManager = Shadows.shadowOf(wifiManager)
 
         shadowWifiManager.setIsScanAlwaysAvailable(true)
-        assertThat(tester.get<AnyBoolean>("wifi_scanning")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_wifi_scanning_enabled")).isEqualTo(true)
 
         shadowWifiManager.setIsScanAlwaysAvailable(false)
-        assertThat(tester.get<AnyBoolean>("wifi_scanning")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_wifi_scanning_enabled")).isEqualTo(false)
     }
 
     @Test
@@ -115,10 +115,10 @@ class WifiScanningApiScreenTest {
         val shadowContext = Shadow.extract<ShadowContextImpl>(application.baseContext)
         shadowContext.setSystemService(Context.WIFI_SERVICE, mockWifiManager)
 
-        tester.set("wifi_scanning", true)
+        tester.set("prf_wifi_scanning_enabled", true)
         verify(mockWifiManager).setScanAlwaysAvailable(true)
 
-        tester.set("wifi_scanning", false)
+        tester.set("prf_wifi_scanning_enabled", false)
         verify(mockWifiManager).setScanAlwaysAvailable(false)
     }
 
@@ -127,7 +127,7 @@ class WifiScanningApiScreenTest {
     fun wifiScanning_hardwareUnsupported_throwsException() {
         SettingsShadowResources.overrideResource(R.bool.config_show_location_scanning, false)
 
-        assertFailsWith<HardwareUnsupportedException> { tester.get<AnyBoolean>("wifi_scanning") }
+        assertFailsWith<HardwareUnsupportedException> { tester.get<AnyBoolean>("prf_wifi_scanning_enabled") }
     }
 
     @Test
@@ -145,7 +145,7 @@ class WifiScanningApiScreenTest {
         @Suppress("DEPRECATION")
         userManager.setUserRestriction(UserManager.DISALLOW_CONFIG_LOCATION, true)
 
-        assertFailsWith<FailedPreconditionException> { tester.set("wifi_scanning", false) }
+        assertFailsWith<FailedPreconditionException> { tester.set("prf_wifi_scanning_enabled", false) }
         verify(mockWifiManager, never()).setScanAlwaysAvailable(anyBoolean())
     }
 
@@ -156,7 +156,7 @@ class WifiScanningApiScreenTest {
         val shadowContext = Shadow.extract<ShadowContextImpl>(application.baseContext)
         shadowContext.setSystemService(Context.USER_SERVICE, null)
 
-        assertFailsWith<IllegalStateException> { tester.set("wifi_scanning", true) }
+        assertFailsWith<IllegalStateException> { tester.set("prf_wifi_scanning_enabled", true) }
     }
 
     @Test
@@ -166,6 +166,6 @@ class WifiScanningApiScreenTest {
         val shadowContext = Shadow.extract<ShadowContextImpl>(application.baseContext)
         shadowContext.setSystemService(Context.WIFI_SERVICE, null)
 
-        assertFailsWith<IllegalStateException> { tester.set("wifi_scanning", true) }
+        assertFailsWith<IllegalStateException> { tester.set("prf_wifi_scanning_enabled", true) }
     }
 }
