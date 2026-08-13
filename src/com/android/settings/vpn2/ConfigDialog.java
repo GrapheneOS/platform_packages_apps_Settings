@@ -20,6 +20,7 @@ import android.content.Context;
 import android.content.DialogInterface;
 import android.content.pm.PackageManager;
 import android.net.ProxyInfo;
+import android.net.platform.flags.Flags;
 import android.os.Bundle;
 import android.os.SystemProperties;
 import android.text.Editable;
@@ -76,6 +77,7 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
     private TextInputGroup mServerInput;
     private TextInputGroup mUsernameInput;
     private TextInputGroup mPasswordInput;
+    private TextView mEapIdentityView;
     private Spinner mProxySettings;
     private TextView mProxyHost;
     private TextView mProxyPort;
@@ -88,6 +90,7 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
     private CheckBox mShowOptions;
     private CheckBox mAlwaysOnVpn;
     private TextView mAlwaysOnInvalidReason;
+    private final boolean mIsVpnEapIdentityEnabled;
 
     ConfigDialog(Context context, DialogInterface.OnClickListener listener,
             VpnProfile profile, boolean editing, boolean exists) {
@@ -97,6 +100,7 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
         mProfile = profile;
         mEditing = editing;
         mExists = exists;
+        mIsVpnEapIdentityEnabled = Flags.enableVpnEapIdentity();
     }
 
     @Override
@@ -116,6 +120,7 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
                 R.string.vpn_field_required);
         mPasswordInput = new TextInputGroup(mView, R.id.password_layout, R.id.password,
                 R.string.vpn_field_required);
+        mEapIdentityView = (TextView) mView.findViewById(R.id.eap_identity);
         mProxySettings = (Spinner) mView.findViewById(R.id.vpn_proxy_settings);
         loadProxySettings(mProxySettings);
         mProxyHost = (TextView) mView.findViewById(R.id.vpn_proxy_host);
@@ -140,6 +145,9 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
         if (mProfile.saveLogin) {
             mUsernameInput.setText(mProfile.username);
             mPasswordInput.setText(mProfile.password);
+        }
+        if (mIsVpnEapIdentityEnabled) {
+            mEapIdentityView.setText(mProfile.eapIdentity);
         }
         if (mProfile.proxy != null) {
             mProxyHost.setText(mProfile.proxy.getHost());
@@ -172,6 +180,9 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
         mServerInput.addTextChangedListener(this);
         mUsernameInput.addTextChangedListener(this);
         mPasswordInput.addTextChangedListener(this);
+        if (mIsVpnEapIdentityEnabled) {
+            mEapIdentityView.addTextChangedListener(this);
+        }
         mProxySettings.setOnItemSelectedListener(this);
         mProxyHost.addTextChangedListener(this);
         mProxyPort.addTextChangedListener(this);
@@ -366,6 +377,7 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
         mView.findViewById(R.id.options_ipsec_identity).setVisibility(View.GONE);
 
         setUsernamePasswordVisibility(type);
+        setEapIdentityVisibility(type);
 
         // Always enable identity for IKEv2/IPsec profiles.
         mView.findViewById(R.id.options_ipsec_identity).setVisibility(View.VISIBLE);
@@ -493,8 +505,15 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
     }
 
     private void setUsernamePasswordVisibility(int type) {
-        mView.findViewById(R.id.userpass).setVisibility(
-                requiresUsernamePassword(type) ? View.VISIBLE : View.GONE);
+        final boolean showUserPass = requiresUsernamePassword(type);
+        mView.findViewById(R.id.userpass).setVisibility(showUserPass ? View.VISIBLE : View.GONE);
+    }
+
+    private void setEapIdentityVisibility(int type) {
+        final boolean showEap = mIsVpnEapIdentityEnabled && mEditing
+                && type == VpnProfile.TYPE_IKEV2_IPSEC_USER_PASS;
+        mView.findViewById(R.id.eap_identity_layout)
+                .setVisibility(showEap ? View.VISIBLE : View.GONE);
     }
 
     private boolean requiresUsernamePassword(int type) {
@@ -516,8 +535,16 @@ class ConfigDialog extends AlertDialog implements TextWatcher,
     }
 
     VpnProfile getProfile() {
+        String eapIdentity = "";
+        if (getVpnType() == VpnProfile.TYPE_IKEV2_IPSEC_USER_PASS && mIsVpnEapIdentityEnabled) {
+            eapIdentity = mEapIdentityView.getText().toString();
+        }
+
         // First, save common fields.
-        VpnProfile profile = new VpnProfile(mProfile.key);
+        VpnProfile profile = new VpnProfile(mProfile.key, mProfile.isRestrictedToTestNetworks,
+                mProfile.excludeLocalRoutes, mProfile.requiresInternetValidation,
+                mProfile.ikeTunConnParams, mProfile.automaticNattKeepaliveTimerEnabled,
+                mProfile.automaticIpVersionSelectionEnabled, eapIdentity);
         profile.name = mNameInput.getText();
         profile.type = getVpnType();
         profile.server = mServerInput.getText().trim();
