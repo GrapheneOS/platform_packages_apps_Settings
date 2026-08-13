@@ -628,7 +628,6 @@
     <dimen name="auracast_mic_setup_padding_small">8dp</dimen>
     <dimen name="auracast_mic_setup_padding_large">24dp</dimen>
     <dimen name="auracast_mic_setup_margin_tiny">4dp</dimen>
-    <dimen name="auracast_mic_setup_margin_xsmall">6dp</dimen>
     <dimen name="auracast_mic_setup_margin_small">8dp</dimen>
     <dimen name="auracast_mic_setup_margin_normal">16dp</dimen>
     <dimen name="auracast_mic_setup_margin_medium">20dp</dimen>
