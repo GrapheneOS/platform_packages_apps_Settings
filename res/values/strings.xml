@@ -6385,17 +6385,15 @@
     <string name="accessibility_timeout_1min">1 minute</string>
     <!-- Option heading to leave the timeout requirement for accessibility users at 2 mins. [CHAR LIMIT=35] -->
     <string name="accessibility_timeout_2mins">2 minutes</string>
-    <!-- Title for accessibility settings timeout item. [CHAR LIMIT=43] -->
-    <string name="accessibility_setting_item_control_timeout_title">Time to take action (Accessibility timeout)</string>
-    <!-- Title for accessibility timeout footer. [CHAR LIMIT=65] -->
-    <string name="accessibility_control_timeout_about_title">About time to take action (Accessibility timeout)</string>
-    <!-- Accessibility timeout footer link content description [CHAR LIMIT=NONE] -->
-    <string name="accessibility_control_timeout_footer_learn_more_content_description">Learn more about time to take action (Accessibility timeout)</string>
-    <!-- Title for accessibility preference to accessibility timeout. [CHAR LIMIT=35] -->
-    <string name="accessibility_control_timeout_preference_title">Time to take action</string>
-    <!-- Descriptive text for accessibility preference to accessibility control timeout. [CHAR LIMIT=NONE] -->
+    <!-- Title for the 'time to take action' (previously known as "accessibility timeout") setting. [CHAR LIMIT=43] -->
+    <string name="accessibility_setting_item_control_timeout_title">Time to take action</string>
+    <!-- Footer content description for the 'time to take action' (previously known as 'accessibility timeout') settings page. [CHAR LIMIT=NONE] -->
+    <string name="accessibility_control_timeout_about_title">About time to take action</string>
+    <!-- Footer link text to open a help page to learn more about the 'time to take action' setting [CHAR LIMIT=NONE] -->
+    <string name="accessibility_control_timeout_footer_learn_more_content_description">Learn more about time to take action</string>
+    <!-- Footer text for the 'time to take action' (previously known as "accessibility timeout") settings page. [CHAR LIMIT=NONE] -->
     <string name="accessibility_control_timeout_preference_summary">This timing preference isn\u2019t supported by all apps</string>
-    <!-- Intro text for accessibility preference to accessibility control timeout. [CHAR LIMIT=NONE] -->
+    <!-- Intro text for the 'time to take action' (previously known as "accessibility timeout") settings page. [CHAR LIMIT=NONE] -->
     <string name="accessibility_control_timeout_preference_intro_text">Choose how long to show temporary messages that ask you to take action</string>
 
     <!-- Title for accessibility preference to choose long-press delay i.e. timeout before it is detected. [CHAR LIMIT=35] -->
@@ -6937,7 +6935,7 @@
     <string name="keywords_3_button_navigation">three buttons</string>
     <!-- List of synonyms used in the settings search bar to find the “Touch & hold delay”. [CHAR LIMIT=NONE] -->
     <string name="keywords_touch_and_hold_delay">dexterity, motor, senior, arthritis, rsi, stroke, tremor, multiple sclerosis, cerebral palsy, shaking, repetitive strain injury, hand</string>
-    <!-- List of synonyms used in the settings search bar to find the “Time to take action (Accessibility timeout)”. [CHAR LIMIT=NONE] -->
+    <!-- List of synonyms used in the settings search bar to find the “Time to take action” setting. [CHAR LIMIT=NONE] -->
     <string name="keywords_accessibility_timeout">delay, dexterity, senior</string>
 
     <skip />
