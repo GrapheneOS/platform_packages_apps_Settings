@@ -16,4 +16,7 @@ flag {
   namespace: "settings_ui"
   description: "Enables SearchIndexablesProvider architecture for input devices in Settings and disables legacy InputDeviceResultTask in SettingsIntelligence."
   bug: "498505741"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
 }
