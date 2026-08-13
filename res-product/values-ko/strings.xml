@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"무제한 모바일 및 데이터 전송량 제한이 있는 Wi-Fi 데이터"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"잠금 해제 후 최근 사용한 화면으로 바로 이동합니다. 잠금 화면에 알림이 표시되지 않습니다. 알림을 보려면 위에서 아래로 스와이프하세요."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"잠금 해제 후 최근 사용한 화면으로 바로 이동합니다. 잠금 화면에 알림이 표시되지 않습니다."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"지금 설정"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"지금 설정"</string>
 </resources>

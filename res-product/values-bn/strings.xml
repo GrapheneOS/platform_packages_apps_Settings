@@ -673,7 +673,7 @@
     <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"ফেস দিয়ে আনলক করুন"</string>
     <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"অফিসের জন্য ফেস আনলক"</string>
     <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"অফিসের জন্য ফেস দিয়ে আনলক করুন"</string>
-    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"\'ফেস আনলক\' কীভাবে সেট আপ করবেন"</string>
+    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"ফেস আনলক কীভাবে সেট-আপ করবেন"</string>
     <string name="security_settings_face_enroll_education_title" product="desktop" msgid="8858193013681141921">"ফেস দিয়ে আনলক করার সুবিধা কীভাবে সেট-আপ করবেন"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="default" msgid="3901871844780048667">"ফেস আনলক সেট আপ করুন"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"ফেস দিয়ে আনলক করার সুবিধা সেট-আপ করুন"</string>
@@ -687,7 +687,7 @@
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="desktop" msgid="8465796920263573315">"ফেস দিয়ে আনলক করার সুবিধা আবার সেট-আপ করুন"</string>
     <string name="security_settings_face_enroll_must_re_enroll_title" product="default" msgid="6236623084036789183">"ফেস আনলক আবার সেট আপ করুন"</string>
     <string name="security_settings_face_enroll_must_re_enroll_title" product="desktop" msgid="698089042328381491">"ফেস দিয়ে আনলক করার সুবিধা আবার সেট-আপ করুন"</string>
-    <string name="security_settings_face_enroll_improve_face_alert_title" product="default" msgid="7920547352014027595">"ফেস আনলক সেট আপ করুন"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_title" product="default" msgid="7920547352014027595">"ফেস আনলক সেট-আপ করুন"</string>
     <string name="security_settings_face_enroll_improve_face_alert_title" product="desktop" msgid="194826533308033819">"ফেস দিয়ে আনলক করার সুবিধা সেট-আপ করুন"</string>
     <string name="security_settings_face_settings_use_face_category" product="default" msgid="6762864609006881666">"এর জন্যে ফেস আনলক ব্যবহার করুন"</string>
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"এর জন্য ফেস দিয়ে আনলকের সুবিধা ব্যবহার করুন"</string>
@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"আনলিমিটেড মোবাইল ও মিটার করা ওয়াই-ফাই ডেটা"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"আনলক করার পরে, শেষ ব্যবহার করা স্ক্রিনে সরাসরি যান। লক স্ক্রিনে বিজ্ঞপ্তি দেখানো হবে না। সেগুলি দেখতে স্ক্রিনের উপর থেকে নিচের দিকে সোয়াইপ করুন।"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"আনলক করার পরে, শেষ ব্যবহার করা স্ক্রিনে সরাসরি যান। লক স্ক্রিনে বিজ্ঞপ্তি দেখানো হবে না।"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"এখনই সেট আপ করুন"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"এখনই সেট আপ করুন"</string>
 </resources>

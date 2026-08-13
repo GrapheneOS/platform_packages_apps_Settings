@@ -760,12 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"असीमित मोबाइल डेटा र सीमा तोकिएको Wi-Fi डेटा"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"अनलक गरेपछि सीधै पछिल्लो पटक प्रयोग गरिएकै स्क्रिनमा पुग्नुहोस्। लक स्क्रिनमा नोटिफिकेसनहरू देखाइने छैनन्। नोटिफिकेसनहरू हेर्न सिरानबाट तलतिर स्वाइप गर्नुहोस्।"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"अनलक गरेपछि सीधै पछिल्लो पटक प्रयोग गरिएकै स्क्रिनमा पुगियोस्। लक स्क्रिनमा सूचनाहरू देखाइने छैनन्।"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <!-- no translation found for user_add_user_button_done (4288771682387180576) -->
-    <skip />
-    <!-- no translation found for user_add_user_button_next (4342040361248882773) -->
-    <skip />
 </resources>

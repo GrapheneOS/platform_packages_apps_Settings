@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"പരിധിയില്ലാത്ത മൊബൈൽ ഡാറ്റയും മീറ്റർ ചെയ്ത വൈഫൈ ഡാറ്റയും"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"അൺലോക്ക് ചെയ്‌ത്, അവസാനം ഉപയോഗിച്ച സ്‌ക്രീനിലേക്ക് നേരിട്ട് പോകുക. ലോക്ക് സ്‌ക്രീനിൽ അറിയിപ്പ് കാണിക്കില്ല. അവ കാണാൻ മുകളിൽ നിന്ന് താഴോട്ട് സ്വെെപ്പ് ചെയ്യൂ."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"അൺലോക്ക് ചെയ്‌ത ശേഷം, അവസാനം ഉപയോഗിച്ച സ്‌ക്രീനിലേക്ക് നേരിട്ട് പോകുക. ലോക്ക് സ്‌ക്രീനിൽ അറിയിപ്പുകൾ കാണിക്കില്ല."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"ഇപ്പോൾ സജ്ജീകരിക്കുക"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"ഇപ്പോൾ സജ്ജീകരിക്കുക"</string>
 </resources>

@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Шексіз мобильдік және трафик саналатын Wi-Fi желісі"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Құлыпты ашқан соң, бірден соңғы ашылған экранға өтесіз. Құлыптаулы экранда хабарландырулар көрсетілмейді. Оларды көру үшін жоғарыдан төмен сырғытыңыз."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Құлыпты ашқан соң, бірден соңғы ашылған экранға өтесіз. Құлыптаулы экранда хабарландырулар көрсетілмейді."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Қазір реттеу"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Қазір реттеу"</string>
 </resources>

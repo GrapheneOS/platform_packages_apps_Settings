@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Neierobežoti mobilie dati un maksas Wi-Fi dati"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Pēc atbloķēšanas pāriesiet tieši uz pēdējo izmantoto ekrānu. Paziņojumi netiks rādīti bloķēšanas ekrānā. Lai tos skatītu, būs jāvelk lejup no augšas."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Pēc atbloķēšanas pārejiet tieši uz pēdējo izmantoto ekrānu. Paziņojumi netiks rādīti bloķēšanas ekrānā."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Iestatīt tūlīt"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Iestatīt tūlīt"</string>
 </resources>

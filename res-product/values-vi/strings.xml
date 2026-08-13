@@ -658,7 +658,7 @@
     <string name="dream_setup_description" product="default" msgid="8438386366154615008">"Chọn nội dung bạn sẽ thấy trên màn hình khi máy tính bảng được gắn vào đế sạc. Thiết bị có thể tiêu hao nhiều năng lượng hơn khi bạn dùng trình bảo vệ màn hình."</string>
     <string name="dream_setup_description" product="desktop" msgid="5397812906934631491">"Chọn nội dung bạn sẽ thấy trên màn hình khi thiết bị được gắn vào đế sạc. Thiết bị có thể tiêu hao nhiều năng lượng hơn khi bạn dùng trình bảo vệ màn hình."</string>
     <string name="display_settings" product="default" msgid="3387606354749476666">"Màn hình"</string>
-    <string name="sound_settings" product="default" msgid="1962377912191328861">"Âm thanh và kiểu rung"</string>
+    <string name="sound_settings" product="default" msgid="1962377912191328861">"Âm thanh và rung"</string>
     <string name="sound_settings" product="desktop" msgid="9077346630096747379">"Âm thanh"</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="default" msgid="4756935885820420260">"Cho phép mở khoá bằng khuôn mặt"</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="desktop" msgid="7194334858085778245">"Cho phép mở khoá bằng khuôn mặt"</string>
@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Dữ liệu di động không bị hạn chế và dữ liệu Wi-Fi có đo lượng dữ liệu"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Mở khoá xong sẽ chuyển thẳng đến màn hình bạn dùng gần đây nhất. Thông báo sẽ không hiện trên màn hình khoá. Vuốt từ trên xuống để xem thông báo."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Mở khoá xong sẽ chuyển thẳng đến màn hình bạn dùng gần đây nhất. Thông báo sẽ không hiện trên màn hình khoá."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Thiết lập ngay"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Thiết lập ngay"</string>
 </resources>

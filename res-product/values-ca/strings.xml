@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Dades mòbils i de la Wi‑Fi d\'ús mesurat sense restriccions"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"En desbloquejar, aniràs a la darrera pantalla utilitzada. Les notificacions no es mostraran a la pantalla de bloqueig. Llisca des de dalt per veure-les."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Després de desbloquejar, ves a la darrera pantalla utilitzada. Les notificacions no es mostraran a la pantalla de bloqueig."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Configura ara"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Configura ara"</string>
 </resources>

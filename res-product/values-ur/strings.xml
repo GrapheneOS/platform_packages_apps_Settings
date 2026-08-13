@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"‏غیر محدود موبائل اور میٹرڈ Wi-Fi ڈیٹا"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"غیر مقفل کرنے کے بعد، براہ راست آخری بار استعمال کردہ اسکرین پر جائیں۔ اطلاعات لاک اسکرین پر نہیں دکھائی دیں گی۔ انہیں دیکھنے کیلئے اوپر سے نیچے سوائپ کریں۔"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"غیر مقفل کرنے کے بعد، براہ راست آخری بار استعمال کردہ اسکرین پر جائیں۔ اطلاعات لاک اسکرین پر نہیں دکھائی دیں گی۔"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"ابھی سیٹ اپ کریں"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"ابھی سیٹ اپ کریں"</string>
 </resources>

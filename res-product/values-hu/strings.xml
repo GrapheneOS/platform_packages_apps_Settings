@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Nem korlátozott mobil- és forgalomkorlátos Wi-Fi-adatok"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Feloldás után a legutóbbi képernyő nyílik meg. Értesítések nem láthatók a lezárási képernyőn. A megtekintésükhöz csúsztasson lefelé a képernyő tetejéről."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Feloldás után a legutóbbi képernyő nyílik meg. Nem láthatók értesítések a lezárási képernyőn."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Beállítás most"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Beállítás most"</string>
 </resources>
