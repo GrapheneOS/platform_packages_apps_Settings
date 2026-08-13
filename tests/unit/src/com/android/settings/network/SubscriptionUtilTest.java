@@ -552,9 +552,12 @@ public class SubscriptionUtilTest {
         final CharSequence nameOfSub2 =
                 SubscriptionUtil.getUniqueSubscriptionDisplayName(info2, mContext);
 
+        // Since info2's name was changed to CARRIER_2, there is no longer an active
+        // naming conflict between info1 and info2. Both should return their clean original
+        // display names without numeric suffixes, and stale cached records are cleared.
         assertThat(nameOfSub1).isNotNull();
         assertThat(nameOfSub2).isNotNull();
-        assertEquals(CARRIER_1 + " 6789", nameOfSub1.toString());
+        assertEquals(CARRIER_1.toString(), nameOfSub1.toString());
         assertEquals(CARRIER_2.toString(), nameOfSub2.toString());
     }
 

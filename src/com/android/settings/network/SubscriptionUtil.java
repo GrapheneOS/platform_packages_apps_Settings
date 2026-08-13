@@ -292,9 +292,15 @@ public class SubscriptionUtil {
     @VisibleForTesting
     public static Map<Integer, CharSequence> getUniqueSubscriptionDisplayNames(Context context) {
         class DisplayInfo {
-            public SubscriptionInfo subscriptionInfo;
-            public CharSequence originalName;
-            public CharSequence uniqueName;
+            SubscriptionInfo mSubscriptionInfo;
+            String mOriginalName;
+            String mUniqueName;
+
+            DisplayInfo(SubscriptionInfo subscriptionInfo, String originalName) {
+                this.mSubscriptionInfo = subscriptionInfo;
+                this.mOriginalName = originalName;
+                this.mUniqueName = originalName;
+            }
         }
 
         // Map of SubscriptionId to DisplayName
@@ -306,42 +312,41 @@ public class SubscriptionUtil {
                             return (i != null && i.getDisplayName() != null);
                         })
                         .map(i -> {
-                            DisplayInfo info = new DisplayInfo();
-                            info.subscriptionInfo = i;
                             String displayName = i.getDisplayName().toString();
-                            info.originalName =
+                            String originalName =
                                     TextUtils.equals(displayName, PROFILE_GENERIC_DISPLAY_NAME)
                                             ? context.getResources().getString(R.string.sim_card)
                                             : displayName.trim();
-                            return info;
+                            return new DisplayInfo(i, originalName);
                         });
 
         // TODO(goldmanj) consider using a map of DisplayName to SubscriptionInfos.
         // A Unique set of display names
-        Set<CharSequence> uniqueNames = new HashSet<>();
+        Set<String> uniqueNames = new HashSet<>();
         // Return the set of duplicate names
-        final Set<CharSequence> duplicateOriginalNames = originalInfos.get()
-                .filter(info -> !uniqueNames.add(info.originalName))
-                .map(info -> info.originalName)
+        final Set<String> duplicateOriginalNames = originalInfos.get()
+                .filter(info -> !uniqueNames.add(info.mOriginalName))
+                .map(info -> info.mOriginalName)
                 .collect(Collectors.toSet());
 
         // If a display name is duplicate, append the final 4 digits of the phone number.
         // Creates a mapping of Subscription id to original display name + phone number display name
         final Supplier<Stream<DisplayInfo>> uniqueInfos = () -> originalInfos.get().map(info -> {
-            int infoSubId = info.subscriptionInfo.getSubscriptionId();
+            int infoSubId = info.mSubscriptionInfo.getSubscriptionId();
             String cachedDisplayName = getDisplayNameFromSharedPreference(
                     context, infoSubId);
-            if (isValidCachedDisplayName(cachedDisplayName, info.originalName.toString())) {
+            if (duplicateOriginalNames.contains(info.mOriginalName)
+                    && isValidCachedDisplayName(cachedDisplayName, info.mOriginalName)) {
                 Log.d(TAG, "use cached display name : for subId : " + infoSubId
                         + "cached display name : " + cachedDisplayName);
-                info.uniqueName = cachedDisplayName;
+                info.mUniqueName = cachedDisplayName;
                 return info;
             } else {
                 Log.d(TAG, "remove cached display name : " + infoSubId);
                 removeItemFromDisplayNameSharedPreference(context, infoSubId);
             }
 
-            if (duplicateOriginalNames.contains(info.originalName)) {
+            if (duplicateOriginalNames.contains(info.mOriginalName)) {
                 // This may return null, if the user cannot view the phone number itself.
                 String phoneNumber = "";
                 try {
@@ -359,37 +364,40 @@ public class SubscriptionUtil {
                             ? phoneNumber.substring(phoneNumber.length() - 4) : phoneNumber;
                 }
                 if (TextUtils.isEmpty(lastFourDigits)) {
-                    info.uniqueName = info.originalName;
+                    info.mUniqueName = info.mOriginalName;
                 } else {
-                    info.uniqueName = info.originalName + " " + lastFourDigits;
-                    Log.d(TAG, "Cache display name [" + info.uniqueName + "] for sub id "
+                    info.mUniqueName = info.mOriginalName + " " + lastFourDigits;
+                    Log.d(TAG, "Cache display name [" + info.mUniqueName + "] for sub id "
                             + infoSubId);
-                    saveDisplayNameToSharedPreference(context, infoSubId, info.uniqueName);
+                    saveDisplayNameToSharedPreference(context, infoSubId, info.mUniqueName);
                 }
             } else {
-                info.uniqueName = info.originalName;
+                info.mUniqueName = info.mOriginalName;
             }
             return info;
         });
+
+        // Evaluate the uniqueInfos stream once to avoid side effects running multiple times.
+        final List<DisplayInfo> uniqueInfosList = uniqueInfos.get().collect(Collectors.toList());
 
         // Check uniqueness a second time.
         // We might not have had permission to view the phone numbers.
         // There might also be multiple phone numbers whose last 4 digits the same.
         uniqueNames.clear();
-        final Set<CharSequence> duplicatePhoneNames = uniqueInfos.get()
-                .filter(info -> !uniqueNames.add(info.uniqueName))
-                .map(info -> info.uniqueName)
+        final Set<String> duplicatePhoneNames = uniqueInfosList.stream()
+                .filter(info -> !uniqueNames.add(info.mUniqueName))
+                .map(info -> info.mUniqueName)
                 .collect(Collectors.toSet());
 
-        return uniqueInfos.get().map(info -> {
-            if (duplicatePhoneNames.contains(info.uniqueName)) {
-                info.uniqueName = info.originalName + " "
-                        + info.subscriptionInfo.getSubscriptionId();
+        return uniqueInfosList.stream().map(info -> {
+            if (duplicatePhoneNames.contains(info.mUniqueName)) {
+                info.mUniqueName = info.mOriginalName + " "
+                        + info.mSubscriptionInfo.getSubscriptionId();
             }
             return info;
         }).collect(Collectors.toMap(
-                info -> info.subscriptionInfo.getSubscriptionId(),
-                info -> info.uniqueName));
+                info -> info.mSubscriptionInfo.getSubscriptionId(),
+                info -> info.mUniqueName));
     }
 
     /**
@@ -453,7 +461,7 @@ public class SubscriptionUtil {
     private static void removeItemFromDisplayNameSharedPreference(Context context, int subId) {
         getDisplayNameSharedPreferenceEditor(context)
                 .remove(SUB_ID + subId)
-                .commit();
+                .apply();
     }
 
     private static String getDisplayNameFromSharedPreference(Context context, int subid) {
