@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Αυτόματη ενεργοποίηση αύριο"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Αν απενεργοπ. το Bluetooth, θα ενεργοπ. την επόμενη ημέρα"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Διαθέσιμη συσκευή σε κοντινή απόσταση"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Σύζευξη δεξιού"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Σύζευξη αριστερού"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Σύζευξη του άλλου αυτιού"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Αίτημα πρόσβασης στο μήνυμα"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"Ορατή ως \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\" σε άλλες συσκευές"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Ενεργοποιήστε το Bluetooth για να συνδεθείτε σε άλλες συσκευές."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Ενεργοποιήστε το Bluetooth για να δείτε όλες τις αποθηκευμένες συσκευές"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Οι συσκευές σας"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Σύζευξη νέας συσκευής"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Απεν. μείωσ. φόρτ. εξοπλ. Bluetooth A2DP"</string>
@@ -171,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Επανεκκίνηση"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Ακύρωση"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Λειτουργία Bluetooth LE Audio"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Σύνθετες"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Εναλλαγή LE Audio στις λεπτομ. συσκευής"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Παράκαμψη λίστας επιτρεπομένων Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Χρήση του LE Audio από προεπιλογή, ακόμα και αν το περιφερειακό LE Audio δεν έχει επαληθευτεί, ώστε να πληροί τα κριτήρια της λίστας επιτρεπομένων."</string>
@@ -843,16 +840,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Μοτίβο"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Κωδικός πρόσβασης"</string>
-    <!-- no translation found for unlock_disable_frp_warning_title (3046246176796242924) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_screen_lock (7298291567480397045) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face (7647540083442037801) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_fingerprint (5488612664896646879) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (2323894579488547221) -->
-    <skip />
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Κατάργηση κλειδώματος οθόνης;"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Αν καταργήσετε το κλείδωμα οθόνης, τα δεδομένα σας δεν θα προστατεύονται σε περίπτωση απώλειας ή κλοπής της συσκευής σας.\n\nΟι λειτουργίες και οι εφαρμογές που απαιτούν έλεγχο ταυτότητας, όπως η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή, ενδέχεται να μην λειτουργούν σωστά."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Αν καταργήσετε το κλείδωμα οθόνης, το Ξεκλείδωμα με το πρόσωπο θα απενεργοποιηθεί. Τα δεδομένα σας δεν θα προστατεύονται σε περίπτωση απώλειας ή κλοπής της συσκευής σας.\n\nΟι λειτουργίες και οι εφαρμογές που απαιτούν έλεγχο ταυτότητας, όπως η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή, ενδέχεται να μην λειτουργούν σωστά."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Αν καταργήσετε το κλείδωμα οθόνης, το Ξεκλείδωμα με δακτυλικό αποτύπωμα θα απενεργοποιηθεί. Τα δεδομένα σας δεν θα προστατεύονται σε περίπτωση απώλειας ή κλοπής της συσκευής σας.\n\nΟι λειτουργίες και εφαρμογές που απαιτούν έλεγχο ταυτότητας, όπως η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή, ενδέχεται να μην λειτουργούν σωστά."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Αν καταργήσετε το κλείδωμα οθόνης, το Ξεκλείδωμα με το πρόσωπο και το Ξεκλείδωμα με δακτυλικό αποτύπωμα θα απενεργοποιηθούν. Τα δεδομένα σας δεν θα προστατεύονται σε περίπτωση απώλειας ή κλοπής της συσκευής σας.\n\nΟι λειτουργίες και οι εφαρμογές που απαιτούν έλεγχο ταυτότητας, όπως η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή, ενδέχεται να μην λειτουργούν σωστά."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Κατάργηση προστασίας προφίλ;"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Οι λειτουργίες προστασίας της συσκευής δεν θα λειτουργούν χωρίς το κλείδωμα οθόνης σας."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
@@ -2229,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Να επιτρέπεται η εμφάνιση του κουμπιού εναλλαγής πληκτρολογίου στη γραμμή πλοήγησης, όταν έχει επιλεγεί ένα πεδίο εισαγωγής"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Εφαρμογές πληκτρολογίου"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Ρυθμίσεις γλώσσας και εφαρμογών για <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Διαθέσιμες εφαρμογές πληκτρολογίου"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Επιλογές"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Προσβασιμότητα"</string>
@@ -2533,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"MAP φιλτραρίσματος καταγραφής παρακολούθησης Bluetooth HCI"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Ορίστε λειτουργία φιλτραρίσματος. (Απενεργοποίηση και ενεργοποίηση Bluetooth για εφαρμογή αλλαγών)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Ορισμός λειτουρ. καταγραφής παρακολούθησης Bluetooth HCI σε Ενεργοποιήθηκε το φιλτράρισμα για αλλαγή"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Επιβολή ανακάλυψης υπηρεσίας"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Λήψη της βάσης δεδομένων GATT σε αρχεία καταγραφής μέσω ασύρματης ενημέρωσης"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Αναγνώστης οθόνης κυρίως για άτομα με τύφλωση και μειωμένη όραση"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Πατήστε στοιχεία στην οθόνη σας για να ακούσετε την εκφώνησή τους"</string>
@@ -3290,110 +3281,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Τύπος δικτύου, κρυπτογράφηση, στοιχεία ελέγχου ειδοποιήσεων"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Οι συγκεκριμένες ρυθμίσεις συμβάλλουν στην προστασία των κλήσεων, των μηνυμάτων και των δεδομένων από παρωχημένα ή μη κρυπτογραφημένα δίκτυα που μπορεί να επιτρέψουν την κλοπή ή την παρακολούθηση των δεδομένων σας."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Ασφάλεια δικτύου κινητής τηλεφωνίας"</string>
-    <!-- no translation found for cellular_security_notifications (5788068169040491186) -->
-    <skip />
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Ειδοποιήσεις και ασφάλεια"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Ειδοποιήσεις δικτύου"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Λάβετε ειδοποιήσεις όταν η συσκευή σας συνδέεται σε μη κρυπτογραφημένο δίκτυο ή όταν το δίκτυο καταγράφει το μοναδικό αναγνωριστικό της συσκευής ή της SIM"</string>
-    <!-- no translation found for cellular_security_2G_network_generation_header (4567150840947599522) -->
-    <skip />
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Γενιές δικτύων"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Η λειτουργία Προστασία από δίκτυα 2G αποτρέπει τη χρήση δικτύων 2G, τα οποία είναι λιγότερο ασφαλή. Η συνδεσιμότητα σε ορισμένα μέρη μπορεί να περιοριστεί. Το 2G επιτρέπεται πάντα για κλήσεις έκτακτης ανάγκης, αλλά οι κλήσεις ενδέχεται να μην συνδέονται εάν βρίσκεστε σε κατάσταση διεθνούς περιαγωγής."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Προστασία από δίκτυα 2G"</string>
-    <!-- no translation found for cellular_security_information_item_summary (8413962576606891572) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_title (8594965787760153833) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_summary (4509390039150928988) -->
-    <skip />
-    <!-- no translation found for security_timeline_event_time_sim_name (6475530387969028537) -->
-    <skip />
-    <!-- no translation found for cellular_security_information_title (2597573792789527526) -->
-    <skip />
-    <!-- no translation found for cellular_security_information_summary (7479436427999943285) -->
-    <skip />
-    <!-- no translation found for cellular_2g_encryption_title (2033965801156695973) -->
-    <skip />
-    <!-- no translation found for cellular_3g_encryption_title (2756530714732644261) -->
-    <skip />
-    <!-- no translation found for cellular_4g_encryption_title (8013893044420881557) -->
-    <skip />
-    <!-- no translation found for cellular_5g_encryption_title (8594212560093019339) -->
-    <skip />
-    <!-- no translation found for call_sms_encryption_title (7256542653650698571) -->
-    <skip />
-    <!-- no translation found for data_encryption_title (4266397614929675619) -->
-    <skip />
-    <!-- no translation found for call_initiation_encryption_title (7526724816571961508) -->
-    <skip />
-    <!-- no translation found for call_data_encryption_title (3706805816419381138) -->
-    <skip />
-    <!-- no translation found for emergency_call_initiation_encryption_title (1780569654336811782) -->
-    <skip />
-    <!-- no translation found for emergency_call_data_encryption_title (2035288226756445953) -->
-    <skip />
-    <!-- no translation found for data_authentication_encryption_title (207829004187122085) -->
-    <skip />
-    <!-- no translation found for data_transfer_encryption_title (2336551072624947713) -->
-    <skip />
-    <!-- no translation found for cellular_encryption_verification_summary (4916390237933984470) -->
-    <skip />
-    <!-- no translation found for encryption_algorithm_not_available (3925880660694926592) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_title (5329076488708840820) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (6667274870984773178) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (1362321308603984055) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (7553950117635925538) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (4158634197517812940) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (8903798935235320383) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (7505840276844055859) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (2116622097201651417) -->
-    <skip />
-    <!-- no translation found for cellular_security_unencrypted_network (4283240969663664762) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade (8981604947754622656) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (829102031110233672) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (8741583069110774571) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (6747570627089698136) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (8478800203499675673) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (6568431129662290601) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (9081603564931217475) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (7943366674738765966) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (6591775999121344004) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (5809789504619334822) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (2875379948001563034) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (6778672729273291459) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (5344225416995270079) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (416068750320364494) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_mitigated (1432891364950443293) -->
-    <skip />
-    <!-- no translation found for network_security_alert_format (3230879994172589137) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_no_results_found (3030275710309504505) -->
-    <skip />
-    <!-- no translation found for today (4745902324209127449) -->
-    <skip />
-    <!-- no translation found for yesterday (1333394122332676491) -->
-    <skip />
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Χρονολόγιο ασφάλειας SIM"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Δείτε την αναλυτική λίστα των συμβάντων ασφαλείας για τις SIM σας"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Πληροφορίες ασφάλειας παρόχου <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Αυτή είναι η επισκόπηση των κρυπτογραφικών αλγορίθμων για την τρέχουσα σύνδεση μέσω αυτής της SIM. Αν δεν δημιουργήθηκε ποτέ σύνδεση με χρήση συγκεκριμένης γενιάς δικτύου, ενδέχεται να λείπουν κρυπτογραφικοί αλγόριθμοι."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Κρυπτογράφηση 2G"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Κρυπτογράφηση 3G"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Κρυπτογράφηση 4G"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"Κρυπτογράφηση 5G"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Κλήση και SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Δεδομένα (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Εκκίνηση κλήσης (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Δεδομένα κλήσεων (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Εκκίνηση κλήσης έκτακτης ανάγκης (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Δεδομένα κλήσεων έκτακτης ανάγκης (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Έλεγχος ταυτότητας δεδομένων (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Μεταφορά δεδομένων (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Κρυπτογράφηση: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nΕπαλήθευση: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Δ/Ι"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Χρονολόγιο ασφάλειας SIM"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Παρακάτω παρατίθενται όλα τα συμβάντα ασφαλείας που έχει εντοπίσει το μόντεμ κινητής τηλεφωνίας. Μπορείτε να φιλτράρετε τα συμβάντα κατά κάρτα SIM, αν έχετε εγκαταστήσει και ενεργοποιήσει πολλές κάρτες SIM."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Όλες οι κάρτες SIM"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Καταγράφηκε άγνωστο αναγνωριστικό"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"Ο αριθμός IMSI καταγράφηκε"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"Ο κωδικός IMEI καταγράφηκε"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"Ο κωδικός SUCI καταγράφηκε"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Έγινε σύνδεση στο κρυπτογραφημένο δίκτυο"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Έγινε σύνδεση σε μη κρυπτογραφημένο δίκτυο"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Υποβάθμιση επίθεσης"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Υποβάθμιση σε επίθεση 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Υποβάθμιση σε επίθεση 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Υποβάθμιση σε επίθεση 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Επίθεση φυλάκισης"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"Επίθεση DoS"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Ένας ψεύτικος σταθμός βάσης"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Επίθεση παρεμβολής"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Επίθεση παρακολούθησης τοποθεσίας"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"SMS χωρίς έλεγχο ταυτότητας"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Μήνυμα έκτακτης ανάγκης χωρίς έλεγχο ταυτότητας"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"δεν ανιχνεύεται πλέον."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"έχει εντοπιστεί."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"εντοπίστηκε και αποκλείστηκε."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"εντοπίστηκε και εξομαλύνθηκε."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Δεν βρέθηκαν αποτελέσματα"</string>
+    <string name="today" msgid="4745902324209127449">"Σήμερα"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Χθες"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Κρυπτογράφηση"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Γενιές δικτύων"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Μπορείτε να διαμορφώσετε κάθε εγκατεστημένη κάρτα SIM, έτσι ώστε να συνδέεται μόνο σε δίκτυα που υποστηρίζουν 3G, 4G και 5G. Η SIM δεν θα συνδεθεί σε παλαιότερα, μη ασφαλή δίκτυα 2G. Αυτή η ρύθμιση θα περιορίσει τη συνδεσιμότητα σε περίπτωση που το μόνο διαθέσιμο δίκτυο είναι 2G. Σε περίπτωση έκτακτης ανάγκης, μπορεί να χρησιμοποιηθεί το 2G."</string>
@@ -3858,8 +3799,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi-Fi, σημείο πρόσβασης Wi-Fi"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Συνδεδεμένες συσκευές"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, σύζευξη"</string>
-    <!-- no translation found for connected_devices_dashboard_desktop_summary (1469743321159687426) -->
-    <skip />
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Μετάδοση, εκτύπωση, κοινή χρήση, υπηρεσίες μεταξύ συσκευών"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, λειτουργία οδήγησης, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, λειτουργία οδήγησης"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3868,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, λειτουργία οδήγησης"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"αυτοματισμός"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Συσκευή και αξεσουάρ"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Επιφάνεια αφής, πληκτρολόγιο, οθόνη, ήχος, εκτύπωση"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Φωτεινότητα, χρώμα, σκούρο θέμα, οθόνη κλειδώματος, κείμενο"</string>
@@ -5065,16 +5003,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Να επιτρέπεται η τροποπ. των ρυθμ. συστήματος"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Αυτή η άδεια επιτρέπει σε μια εφαρμογή την τροποποίηση των ρυθμίσεων συστήματος."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Να επιτρέπεται από αυτή την πηγή"</string>
-    <!-- no translation found for install_other_apps_summary (6008229173681761523) -->
-    <skip />
-    <!-- no translation found for external_source_always_allow (8295755876016144844) -->
-    <skip />
-    <!-- no translation found for external_source_ask_every_time (3903100749829747758) -->
-    <skip />
-    <!-- no translation found for in_call_restricted_summary (714598201326562213) -->
-    <skip />
-    <!-- no translation found for install_apps_from_unknown_sources_warning (8425189713089905714) -->
-    <skip />
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Να επιτρέπεται σε αυτή την εφαρμογή να εγκαθιστά άλλες εφαρμογές"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Να επιτρέπεται πάντα"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Ερώτηση κάθε φορά"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Δεν είναι δυνατή η αλλαγή αυτών των ρυθμίσεων κατά τη διάρκεια ενεργής κλήσης."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Αν επιτρέψετε σε αυτή την πηγή να εγκαθιστά εφαρμογές, ενδέχεται να θέσετε σε κίνδυνο τη συσκευή και τα δεδομένα σας."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Περιστρέψτε δύο φορές για κάμερα"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Ανοίξτε την εφαρμογή κάμερας περιστρέφοντας δύο φορές τον καρπό σας"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Μέγεθος προβολής"</string>
@@ -5287,10 +5220,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Τα SMS ειδικής χρέωσης ενδέχεται να κοστίσουν και θα αυξήσουν το συνολικό ποσό των λογαριασμών σας κινητού τηλεφώνου. Εάν ενεργοποιήσετε την πρόσβαση για μια εφαρμογή, θα μπορείτε να στέλνετε SMS ειδικής χρέωσης χρησιμοποιώντας τη συγκεκριμένη εφαρμογή."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS με επιπλέον χρέωση"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Ανενεργό"</string>
-    <!-- no translation found for bluetooth_pair_to_connect (8996443442578117734) -->
-    <skip />
-    <!-- no translation found for top_level_bluetooth_device_summary_multiple (1431973726419335778) -->
-    <skip />
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Κάντε σύζευξη για σύνδεση"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"Η συσκευή {device_name} και {count,plural, =1{1 άλλη συσκευή}other{# άλλες συσκευές}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Συνδεδεμένο με <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Η συσκευή <xliff:g id="DEVICE_NAME">%1$s</xliff:g> έχει συνδεθεί"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Η συσκευή <xliff:g id="DEVICE_NAME">%1$s</xliff:g> έχει αποσυνδεθεί"</string>
@@ -6124,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Να επιτρέπεται η πρόσβαση στις επαφές και στο αρχείο καταγραφής κλήσεων;"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Η συσκευή Bluetooth <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> θέλει να αποκτήσει πρόσβαση στις επαφές και το αρχείο καταγραφής κλήσεων. Αυτό περιλαμβάνει δεδομένα σχετικά με τις εισερχόμενες και τις εξερχόμενες κλήσεις.\n\nΔεν έχετε συνδεθεί στη συσκευή <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> στο παρελθόν."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Φωτεινότητα"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Κλείδωμα οθόνης"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Εμφάνιση"</string>
     <string name="category_name_color" msgid="937514550918977151">"Χρώμα"</string>
@@ -6189,8 +6122,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Διαγραφή της συσκευής <xliff:g id="DEVICE_NAME">%1$s</xliff:g>;"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Διαγραφή"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Η διαχείριση της σύνδεσης γίνεται από την εφαρμογή"</string>
-    <!-- no translation found for virtual_device_list_title (5409452081935694327) -->
-    <skip />
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Εικονικές συσκευές"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Υπερευρεία ζώνη (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Συμβάλλει στον προσδιορισμό της σχετικής θέσης των κοντινών συσκευών με UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Απενεργοποιήστε τη λειτουργία πτήσης για να χρησιμοποιήσετε το UWB"</string>
@@ -6537,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Αποκλεισμένες (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Με περιορισμούς (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Όλες οι εφαρμογές"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Δεν υπάρχουν αποκλεισμένες εφαρμογές"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Δεν υπάρχουν εφαρμογές με χρονικά όρια"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# λ.}other{# λ.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ώ.}other{# ώ.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6551,10 +6481,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Χωρίς χρονικό όριο"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Ορισμός χρονικού ορίου (ΩΩ:ΛΛ)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
-    <!-- no translation found for supervision_time_picker_hours_content_description (1000278892601902559) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_content_description (2404060487138633030) -->
-    <skip />
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{Σύρετε προς τα πάνω ή προς τα κάτω # ώρα για να προσαρμόσετε την τιμή των ωρών}other{Σύρετε προς τα πάνω ή προς τα κάτω # ώρες για να προσαρμόσετε την τιμή των ωρών}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{Σύρετε προς τα πάνω ή προς τα κάτω # λεπτό για να προσαρμόσετε την τιμή των λεπτών}other{Σύρετε προς τα πάνω ή προς τα κάτω # λεπτά για να προσαρμόσετε την τιμή των λεπτών�}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Λεπτομέρειες εφαρμογής"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Οι αλλαγές σε αυτές τις ρυθμίσεις εφαρμογών ισχύουν μόνο για αυτή τη συσκευή"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Οι εφαρμογές συστήματος είναι πάντα διαθέσιμες και δεν μπορούν να έχουν χρονικά όρια ή να αποκλειστούν"</string>
@@ -6769,57 +6697,47 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Πρόσφατα, Αρχική, Πίσω."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Το αυτόματο ξεκλείδωμα δεν είναι διαθέσιμο"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Για τη χρήση της προστασίας SIM με αυτόματο ξεκλείδωμα, απαιτείται κλείδωμα οθόνης. Μπορείτε ακόμα να χρησιμοποιήσετε το μη αυτόματο ξεκλείδωμα για να προστατεύσετε τη SIM."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Μετάδοση φωνής"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Προσθήκη εικόνας"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Ιδιωτικό κανάλι"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Αν ενεργοποιηθεί αυτή η επιλογή, οι χρήστες θα πρέπει να εισαγάγουν κωδικό πρόσβασης"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Όνομα μετάδοσης"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Μετάδοση φωνής"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Κωδικός πρόσβασης"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Μικρόφωνο συσκευής"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Ενσύρματο μικρόφωνο"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Μετάδοση"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Ο κωδικός πρόσβασης πρέπει να περιέχει 4-16 χαρακτήρες και να χρησιμοποιεί μόνο γράμματα, αριθμούς και σύμβολα"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Έναρξη"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Τέλος"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Σίγαση"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Κατάργηση σίγασης"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Εμφάνιση κωδικού πρόσβασης"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"To Bluetooth είναι ανενεργό"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Δεν ήταν δυνατή η επιλογή της εικόνας"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Η εφαρμογή <xliff:g id="APP_NAME">%1$s</xliff:g> δεν θα διαχειρίζεται πλέον τη συσκευή <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
-    <skip />
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_title" msgid="705288637627531284">"Συνοδευτικές συσκευές"</string>
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Έλεγχος λειτουργιών όπως ο αυτοματισμός οθόνης"</string>
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Αυτοματισμός οθόνης πολλών συσκευών"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Να επιτρέπεται ο αυτοματισμός AI με γνώση των συμφραζομένων"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Προνοητική Υποστήριξη"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Συγχρονισμός δεδομένων περιβάλλοντος για εξατομικευμένες υπηρεσίες"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Οι συσκευές σας"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Αυτοματισμός οθόνης πολλών συσκευών"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Να επιτρέπεται η πρόσβαση αν το τηλέφωνο ήταν ξεκλειδωμένο"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 λεπτά"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 λεπτά"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 λεπτά"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 λεπτά"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"Πριν από %1$d λεπτό"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Για την ασφάλειά σας, αυτή η συσκευή δέχεται μόνο αιτήματα αυτοματισμού οθόνης πολλών συσκευών. Με αυτόν τον τρόπο, διασφαλίζεται ότι η συσκευή σας παραμένει προστατευμένη όταν δεν χρησιμοποιείται ενεργά."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Ισχύει για οχήματα, τηλεοράσεις και άλλες συσκευές χωρίς βιομετρικό έλεγχο ταυτότητας"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Ο αυτοματισμός οθόνης πολλών συσκευών σάς βοηθά να ολοκληρώνετε εργασίες στη συσκευή σας, ακόμα και όταν είναι κλειδωμένη.\nΓια συσκευές χωρίς βιομετρικό έλεγχο ταυτότητας, όπως ορισμένες τηλεοράσεις και οχήματα, μπορείτε να απαιτήσετε το ξεκλείδωμα της συσκευής σας. Για την ασφάλειά σας, μπορείτε να "<annotation id="link">"αλλάξετε το χρονικό όριο"</annotation>" ανά πάσα στιγμή."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Αναγνωριστικό μετάδοσης: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Ροή ήχου"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Πατήστε για ακρόαση Auracast σε ακουστικά ψείρες LE Audio"</string>
@@ -6839,27 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Η ροή ήχου έληξε"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Προνοητική Υποστήριξη"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"Η Προνοητική Υποστήριξη χρησιμοποιεί το περιεχόμενο της οθόνης, τις ειδοποιήσεις και τις πληροφορίες από τις εφαρμογές που επιλέγετε, για να σας εμφανίζει προτάσεις την κατάλληλη στιγμή."</string>
-    <!-- no translation found for personal_context_settings_learn_more (2220394985177163989) -->
-    <skip />
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Μάθετε περισσότερα σχετικά με τις λειτουργίες που χρησιμοποιούν την Προνοητική Υποστήριξη"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Χρήση Προνοητικής Υποστήριξης"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Η συσκευή πρέπει να υποστηρίζει την Προνοητική Υποστήριξη"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Η Προνοητική Υποστήριξη δεν είναι διαθέσιμη σε αυτή τη συσκευή"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6989971709658915140) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (4752064406886906643) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (2608806861948503807) -->
-    <skip />
-    <!-- no translation found for ras_store_details_title (6596931503438352871) -->
-    <skip />
-    <!-- no translation found for ras_store_details_summary (8900736891546561159) -->
-    <skip />
-    <!-- no translation found for ras_store_info_title (739588340286900622) -->
-    <skip />
-    <!-- no translation found for ras_store_info_summary (8665548671297148059) -->
-    <skip />
-    <!-- no translation found for ras_store_description_text (2322267269546801065) -->
-    <skip />
-    <!-- no translation found for ras_store_learn_more_text (5385508514493941614) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Συνδεδεμένες εφαρμογές"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Επιλέξτε ποιες εφαρμογές μπορεί να χρησιμοποιεί η Προνοητική Υποστήριξη για προτάσεις"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Εφαρμογές που μπορεί να χρησιμοποιεί η Προνοητική Υποστήριξη"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Λεπτομέρειες καταστήματος"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Αυτό το app store είναι καταχωρισμένο στο Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Πληροφορίες καταστήματος"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Όροι, πολιτικές και υποστήριξη καταστήματος"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Αυτό το app store είναι καταχωρισμένο στο Android και μπορεί να εγκαταστήσει και να διαχειριστεί εφαρμογές στη συσκευή σας. Η διαχείριση τυχόν κριτικών, λήψεων και ενημερώσεων εφαρμογών γίνεται από τον προγραμματιστή."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Μάθετε περισσότερα"</string>
 </resources>

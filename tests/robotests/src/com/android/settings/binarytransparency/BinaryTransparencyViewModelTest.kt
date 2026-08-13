@@ -84,7 +84,7 @@ class BinaryTransparencyViewModelTest {
         val successState = state as BinaryTransparencyUiState.Success
         assertThat(successState.buildInformation).isNotEmpty()
         assertThat(successState.expandableInformation)
-            .hasSize(4) // Approved Build, Wide Distribution, Bootloader, Boot State
+            .hasSize(3) // Approved Build, Bootloader, Boot State
     }
 
     @Test

@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Restart"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Cancel"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio mode"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Advanced"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Show LE audio toggle in Device Details"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Bypass Bluetooth LE Audio Allowlist"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Use LE Audio by default even if LE Audio peripheral hasn\'t been verified to meet Allowlist criteria."</string>
@@ -2222,7 +2221,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Allow the keyboard switcher button to be shown in the navigation bar, when an input field is selected"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Keyboard apps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Language and app settings for <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"input methods, keyboard apps, keyboard languages, keyboard layouts"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Available keyboard apps"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Options"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Accessibility"</string>
@@ -2526,10 +2525,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetooth HCI snoop log filtering MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Set filtering mode. (Disable and enable Bluetooth for the changes to take effect)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Set Bluetooth HCI snoop log mode to Enabled Filtered to change this option"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Force service discovery"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Capture the GATT database in over-the-air logs"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Screen reader primarily for people with blindness and low vision"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tap items on your screen to hear them read aloud"</string>
@@ -3810,10 +3807,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, driving mode"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automation"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Device &amp; accessories"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, keyboard, display, sound, print"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brightness, color, dark theme, lock screen, text"</string>
@@ -6059,6 +6054,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Allow access to contacts and call log?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"A Bluetooth device, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, wants to access your contacts and call log. This includes data about incoming and outgoing calls.\n\nYou haven’t connected to <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> before."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Brightness"</string>
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Internal display brightness"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Lock display"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Appearance"</string>
     <string name="category_name_color" msgid="937514550918977151">"Color"</string>
@@ -6699,28 +6695,26 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Home, Back."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatic unlock unavailable"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Add image"</string>
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Voice broadcast"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Private channel"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Turning this on will require users to enter a password"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Broadcast Name"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Password"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Device Mic"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Wired Mic"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Broadcasting"</string>
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Voice broadcast"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Your password must contain 4–16 characters and use only letters, numbers and symbols"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Start"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"End"</string>
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Start broadcast"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Stop broadcast"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Mute"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Unmute"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Show password"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth off"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Failed to select image"</string>
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"You\'re broadcasting your voice"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Listeners can hear audio captured by your phone mic but not your calls"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Application <xliff:g id="APP_NAME">%1$s</xliff:g> will no longer manage <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Companion Devices"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Control features like screen automation"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device screen automation"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Allow context aware AI automation"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive Assistance"</string>

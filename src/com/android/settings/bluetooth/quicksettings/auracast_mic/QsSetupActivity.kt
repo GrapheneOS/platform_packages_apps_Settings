@@ -441,8 +441,7 @@ fun QsSetupContent(
     val codeBytes = code.toByteArray(Charsets.UTF_8)
     val isValidPassword = code.matches(PASSWORD_REGEX) && (codeBytes.size in 4..16)
 
-    val passwordErrorVisible = isPrivate && (code.isNotEmpty() && !isValidPassword)
-    val isCodeEmpty = isPrivate && code.isEmpty()
+    val passwordErrorVisible = isPrivate && !isValidPassword
 
     val startButtonEnabled =
         if (isServiceRunning) {
@@ -451,7 +450,7 @@ fun QsSetupContent(
             if (!isPrivate) {
                 isValidName
             } else {
-                !isCodeEmpty && isValidPassword && isValidName
+                isValidPassword && isValidName
             }
         }
 
@@ -479,8 +478,8 @@ fun QsSetupContent(
             isPrivate = isPrivate,
             showPassword = showPassword,
             isServiceRunning = isServiceRunning,
+            nameErrorVisible = !isValidName,
             passwordErrorVisible = passwordErrorVisible,
-            isCodeEmpty = isCodeEmpty,
             onNameChange = { name = it },
             onCodeChange = { code = it },
             onPrivateChange = { isPrivate = it },
@@ -511,8 +510,8 @@ fun SecuritySettingsSection(
     isPrivate: Boolean,
     showPassword: Boolean,
     isServiceRunning: Boolean,
+    nameErrorVisible: Boolean,
     passwordErrorVisible: Boolean,
-    isCodeEmpty: Boolean,
     onNameChange: (String) -> Unit,
     onCodeChange: (String) -> Unit,
     onPrivateChange: (Boolean) -> Unit,
@@ -599,10 +598,22 @@ fun SecuritySettingsSection(
         )
     }
 
+    var nameErrorText: (@Composable () -> Unit)? = null
+    if (nameErrorVisible) {
+        nameErrorText = {
+            Text(
+                text =
+                    stringResource(id = R.string.audio_streams_main_page_name_dialog_format_alert),
+                modifier = Modifier.testTag("tvNameError"),
+            )
+        }
+    }
     OutlinedTextField(
         value = name,
         onValueChange = onNameChange,
         label = { Text(stringResource(id = R.string.auracast_mic_broadcast_name_label)) },
+        isError = nameErrorVisible,
+        supportingText = nameErrorText,
         trailingIcon = {
             if (name.isNotEmpty()) {
                 IconButton(onClick = { onNameChange("") }, enabled = !isServiceRunning) {
@@ -636,11 +647,21 @@ fun SecuritySettingsSection(
                     )
                     .testTag("layoutPassword")
         ) {
+            var passwordErrorText: (@Composable () -> Unit)? = null
+            if (passwordErrorVisible) {
+                passwordErrorText = {
+                    Text(
+                        text = stringResource(id = R.string.auracast_mic_password_error),
+                        modifier = Modifier.testTag("tvPasswordError"),
+                    )
+                }
+            }
             OutlinedTextField(
                 value = code,
                 onValueChange = onCodeChange,
                 label = { Text(stringResource(id = R.string.auracast_mic_password_label)) },
-                isError = passwordErrorVisible || isCodeEmpty,
+                isError = passwordErrorVisible,
+                supportingText = passwordErrorText,
                 trailingIcon = {
                     if (code.isNotEmpty()) {
                         IconButton(onClick = { onCodeChange("") }, enabled = !isServiceRunning) {
@@ -682,20 +703,6 @@ fun SecuritySettingsSection(
                     text = stringResource(id = R.string.auracast_mic_show_password),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
-
-            if (passwordErrorVisible || isCodeEmpty) {
-                Text(
-                    text = stringResource(id = R.string.auracast_mic_password_error),
-                    color = MaterialTheme.colorScheme.error,
-                    style = MaterialTheme.typography.bodySmall,
-                    modifier =
-                        Modifier.padding(
-                                top =
-                                    dimensionResource(id = R.dimen.auracast_mic_setup_margin_xsmall)
-                            )
-                            .testTag("tvPasswordError"),
                 )
             }
         }

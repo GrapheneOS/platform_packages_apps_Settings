@@ -23,6 +23,7 @@ import com.android.settings.R
 import com.android.settings.accessibility.actiontimeout.data.ActionTimeoutOptionDataStore
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.isExposable
 import com.android.settingslib.preference.createAndBindWidget
 import com.android.settingslib.widget.SelectorWithWidgetPreference
 import com.google.common.truth.Truth.assertThat
@@ -110,5 +111,11 @@ class ActionTimeoutOptionPreferenceTest {
                 ActionTimeoutOptionDataStore.INTERACTIVE_UI_TIMEOUT_SETTING_KEY
             )
         assertThat(storedTimeout).isEqualTo(30000)
+    }
+
+    @Test
+    fun isExposable_returnsFalse() {
+        val preference = createPreference()
+        assertThat(preference.isExposable(context)).isFalse()
     }
 }

@@ -27,6 +27,7 @@ import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import android.widget.SearchView;
 import android.widget.TextView;
+import android.view.accessibility.AccessibilityManager;
 
 import androidx.annotation.NonNull;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
@@ -145,6 +146,13 @@ public abstract class BaseTimeZonePicker extends InstrumentedFragment
                 mSearchView.setIconified(false);
                 mSearchView.setActivated(true);
                 mSearchView.setQuery("", true /* submit */);
+                AccessibilityManager accessibilityManager =
+                        getContext().getSystemService(AccessibilityManager.class);
+                if (accessibilityManager != null
+                        && accessibilityManager.isEnabled()
+                        && accessibilityManager.isTouchExplorationEnabled()) {
+                    mSearchView.clearFocus();
+                }
             }
 
             // Set zero margin and padding to align with the text horizontally in the preference

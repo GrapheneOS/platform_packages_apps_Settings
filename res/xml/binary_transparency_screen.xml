@@ -50,11 +50,6 @@
           android:summary="@string/abt_device_no_information_available" />
 
       <com.android.settingslib.widget.ExpandablePreference
-          android:key="abt_build_prevalence_preference_group"
-          android:title="@string/abt_build_prevalence_title"
-          android:summary="@string/abt_device_no_information_available" />
-
-      <com.android.settingslib.widget.ExpandablePreference
           android:key="abt_bootloader_locked_preference_group"
           android:title="@string/abt_bootloader_locked_title"
           android:summary="@string/abt_device_no_information_available" />

@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Reiniciar"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Cancelar"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Modo Bluetooth LE Audio"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Avançadas"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Ver botão LE Audio nos Detalhes"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Contornar lista de autorizações do Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Use o LE Audio por predefinição, mesmo se o cumprimento dos critérios da lista de autorizações pelo periférico com LE Audio não tiver sido validado."</string>
@@ -2222,7 +2221,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Permita que o botão do switcher de teclado seja apresentado na barra de navegação quando é selecionado um campo de entrada"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Apps de teclado"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Definições de idiomas e apps para <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"métodos de introdução, apps de teclado, idiomas do teclado"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Apps de teclado disponíveis"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Opções"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Acessibilidade"</string>
@@ -2526,10 +2525,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtro de registo de monitorização MAP Bluetooth HCI"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Defina o modo de filtragem. (Desative ou ative o Bluetooth para que as alterações entrem em vigor)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Defina modo de registo de monitorização Bluetooth HCI como Filtrado ativado para alterar esta opção"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Force a deteção de serviço"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Capture a base de dados GATT nos registos via rede sem fios"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Leitor de ecrã principalmente para pessoas invisuais ou com visão reduzida"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Toque nos itens do ecrã para que sejam lidos em voz alta"</string>
@@ -3810,10 +3807,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, modo de condução"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automatização"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Dispositivo e acessórios"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, teclado, ecrã, som e impressão"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brilho, cor, tema escuro, ecrã de bloqueio e texto"</string>
@@ -6059,6 +6054,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Permitir o acesso aos contactos e registo de chamadas?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Um dispositivo Bluetooth, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, quer aceder aos seus contactos e registo de chamadas. Isto inclui dados acerca de chamadas recebidas e efetuadas.\n\nNão estabeleceu ligação ao dispositivo <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> anteriormente."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Brilho"</string>
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Brilho do ecrã interno"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Ecrã de bloqueio"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Aspeto"</string>
     <string name="category_name_color" msgid="937514550918977151">"Cor"</string>
@@ -6471,10 +6467,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloqueadas (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Com limites (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Todas as apps"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Sem apps bloqueadas"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Nenhuma app com limites de tempo"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6695,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recentes, Ecrã principal e Anterior."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Desbloqueio automático indisponível"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"É necessário um bloqueio de ecrã para usar a proteção do SIM com o desbloqueio automático. Continua a poder usar o desbloqueio manual para proteger o SIM."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Adicionar imagem"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privado"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Se ativar esta opção, os utilizadores têm de introduzir uma palavra-passe"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Nome da transmissão"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Palavra-passe"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Microfone do dispositivo"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Microfone com fios"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"A transmitir"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"A sua palavra-passe tem de conter entre 4 e 16 carateres e usar apenas letras, números e símbolos"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Iniciar"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Terminar"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Desativar som"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Reativar som"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Mostrar palavra-passe"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desativado"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Falha ao selecionar a imagem"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"A aplicação <xliff:g id="APP_NAME">%1$s</xliff:g> vai deixar de gerir o dispositivo <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Dispositivos complementares"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Controle funcionalidades como a automatização do ecrã"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automatização de ecrãs multidispositivos"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Permita a automatização de IA sensível ao contexto"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Assistência proativa"</string>

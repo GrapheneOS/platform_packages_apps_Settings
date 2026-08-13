@@ -30,6 +30,7 @@ import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doNothing;
+import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
@@ -48,12 +49,15 @@ import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
 import android.bluetooth.BluetoothProfile;
 import android.bluetooth.BluetoothStatusCodes;
+import android.media.AudioManager;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.os.Bundle;
 import android.os.Looper;
+import android.telecom.TelecomManager;
+import android.telephony.TelephonyManager;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -164,6 +168,8 @@ public class AudioSharingSwitchBarControllerTest {
     @Mock private CachedBluetoothDevice mCachedDevice2;
     @Mock private BluetoothDevice mDevice1;
     @Mock private BluetoothDevice mDevice2;
+    @Mock private TelecomManager mTelecomManager;
+    @Mock private AudioManager mAudioManager;
     private SettingsMainSwitchBar mSwitchBar;
     private AudioSharingSwitchBarController mController;
     private FakeFeatureFactory mFeatureFactory;
@@ -176,6 +182,8 @@ public class AudioSharingSwitchBarControllerTest {
 
     @Before
     public void setUp() {
+        doReturn(mTelecomManager).when(mContext).getSystemService(TelecomManager.class);
+        doReturn(mAudioManager).when(mContext).getSystemService(AudioManager.class);
         mShadowBluetoothAdapter = Shadow.extract(BluetoothAdapter.getDefaultAdapter());
         mShadowBluetoothAdapter.setEnabled(true);
         mShadowBluetoothAdapter.setIsLeAudioBroadcastSourceSupported(
@@ -1293,6 +1301,76 @@ public class AudioSharingSwitchBarControllerTest {
         assertThat(childFragments)
                 .comparingElementsUsing(CLAZZNAME_EQUALS)
                 .containsExactly(AudioSharingProgressDialogFragment.class.getName());
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
+    public void updateSwitch_inCall_switchDisabled() {
+        mSwitchBar.setEnabled(true);
+        when(mTelecomManager.isInCall()).thenReturn(true);
+        when(mBroadcast.isEnabled(null)).thenReturn(false);
+        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of());
+
+        mController.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        assertThat(mSwitchBar.isEnabled()).isFalse();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
+    public void phoneStateChangedBroadcast_updatesSwitch() {
+        mSwitchBar.setEnabled(true);
+        when(mTelecomManager.isInCall()).thenReturn(false);
+        when(mBroadcast.isEnabled(null)).thenReturn(false);
+        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of());
+
+        mController.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Initially enabled (not in call)
+        assertThat(mSwitchBar.isEnabled()).isTrue();
+
+        // Trigger call active
+        when(mTelecomManager.isInCall()).thenReturn(true);
+        Intent intent = new Intent(TelephonyManager.ACTION_PHONE_STATE_CHANGED);
+        mContext.sendBroadcast(intent);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Now disabled
+        assertThat(mSwitchBar.isEnabled()).isFalse();
+        assertThat(mOnAudioSharingStateChanged).isTrue();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
+    public void onCheckedChangedToChecked_telecomInCall_blockSharing() {
+        when(mBtnView.isEnabled()).thenReturn(true);
+        when(mTelecomManager.isInCall()).thenReturn(true);
+        when(mBroadcast.isEnabled(null)).thenReturn(false);
+        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of());
+
+        mController.onCheckedChanged(mBtnView, /* isChecked= */ true);
+
+        verify(mBroadcast, never()).startPrivateBroadcast();
+        assertThat(mSwitchBar.isChecked()).isFalse();
+        assertThat(mSwitchBar.isEnabled()).isFalse();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
+    public void onCheckedChangedToChecked_voipInCall_blockSharing() {
+        when(mBtnView.isEnabled()).thenReturn(true);
+        when(mTelecomManager.isInCall()).thenReturn(false);
+        when(mAudioManager.getMode()).thenReturn(AudioManager.MODE_IN_COMMUNICATION);
+        when(mBroadcast.isEnabled(null)).thenReturn(false);
+        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of());
+
+        mController.onCheckedChanged(mBtnView, /* isChecked= */ true);
+
+        verify(mBroadcast, never()).startPrivateBroadcast();
+        assertThat(mSwitchBar.isChecked()).isFalse();
+        assertThat(mSwitchBar.isEnabled()).isFalse();
     }
 
     private Fragment setUpFragmentWithStartSharingIntent(boolean needHandleIntent) {

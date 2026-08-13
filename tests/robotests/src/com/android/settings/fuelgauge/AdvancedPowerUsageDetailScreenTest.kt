@@ -324,7 +324,7 @@ class AdvancedPowerUsageDetailScreenTest {
             )
         })
 
-        assertThat(tester.get<TimeDuration>("battery_usage_screen_time")).isEqualTo(2)
+        assertThat(tester.get<TimeDuration>("prf_battery_usage_screen_time")).isEqualTo(2)
     }
 
     @Test
@@ -338,7 +338,7 @@ class AdvancedPowerUsageDetailScreenTest {
             )
         })
 
-        assertThat(tester.get<TimeDuration>("battery_usage_screen_time")).isEqualTo(0)
+        assertThat(tester.get<TimeDuration>("prf_battery_usage_screen_time")).isEqualTo(0)
     }
     /**
      * battery_usage_background_time
@@ -356,7 +356,7 @@ class AdvancedPowerUsageDetailScreenTest {
             )
         })
 
-        assertThat(tester.get<TimeDuration>("battery_usage_background_time")).isEqualTo(9)
+        assertThat(tester.get<TimeDuration>("prf_battery_usage_background_time")).isEqualTo(9)
     }
 
     @Test
@@ -370,7 +370,7 @@ class AdvancedPowerUsageDetailScreenTest {
                 foregroundServiceUsageTimeInMs = 6000
             )
         })
-        assertThat(tester.get<TimeDuration>("battery_usage_background_time")).isEqualTo(0)
+        assertThat(tester.get<TimeDuration>("prf_battery_usage_background_time")).isEqualTo(0)
     }
 
     /**
@@ -388,7 +388,7 @@ class AdvancedPowerUsageDetailScreenTest {
                 otherConsumePower = 27.0
             )
         })
-        assertThat(tester.get<Int>("battery_usage_percentage")).isEqualTo(73)
+        assertThat(tester.get<Int>("prf_battery_usage_percentage")).isEqualTo(73)
     }
 
 
@@ -403,7 +403,7 @@ class AdvancedPowerUsageDetailScreenTest {
                 otherConsumePower = 27.0
             )
         })
-        assertThat(tester.get<Int>("battery_usage_percentage")).isEqualTo(0)
+        assertThat(tester.get<Int>("prf_battery_usage_percentage")).isEqualTo(0)
     }
 
     @Test
@@ -418,7 +418,7 @@ class AdvancedPowerUsageDetailScreenTest {
             )
         })
 
-        assertThat(tester.get<Int>("battery_usage_percentage")).isEqualTo(73)
+        assertThat(tester.get<Int>("prf_battery_usage_percentage")).isEqualTo(73)
     }
 
 

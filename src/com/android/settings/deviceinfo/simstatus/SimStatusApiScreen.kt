@@ -268,17 +268,17 @@ class SimStatusApiScreen :
         const val KEY = "api_sim_status"
         const val PARAM_SLOT_INDEX = "slot_index"
 
-        const val KEY_NETWORK_PROVIDER = "network_provider"
-        const val KEY_PHONE_NUMBER = "phone_number"
-        const val KEY_MOBILE_NETWORK_STATE = "mobile_network_state"
+        const val KEY_NETWORK_PROVIDER = "prf_network_provider"
+        const val KEY_PHONE_NUMBER = "prf_phone_number"
+        const val KEY_MOBILE_NETWORK_STATE = "prf_mobile_network_state"
 
-        const val KEY_SERVICE_STATE = "service_state"
-        const val KEY_SIGNAL_STRENGTH_DBM = "signal_strength_dbm"
-        const val KEY_SIGNAL_STRENGTH_ASU = "signal_strength_asu"
-        const val KEY_VOICE_NETWORK_TYPE = "voice_network_type"
-        const val KEY_DATA_NETWORK_TYPE = "data_network_type"
-        const val KEY_ROAMING = "roaming"
-        const val KEY_ICCID = "iccid"
+        const val KEY_SERVICE_STATE = "prf_service_state"
+        const val KEY_SIGNAL_STRENGTH_DBM = "prf_signal_strength_dbm"
+        const val KEY_SIGNAL_STRENGTH_ASU = "prf_signal_strength_asu"
+        const val KEY_VOICE_NETWORK_TYPE = "prf_voice_network_type"
+        const val KEY_DATA_NETWORK_TYPE = "prf_data_network_type"
+        const val KEY_ROAMING = "prf_roaming_enabled"
+        const val KEY_ICCID = "prf_iccid"
     }
 }
 

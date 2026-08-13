@@ -73,7 +73,7 @@ class PersonalContextSettingsApiScreen :
 
     companion object {
         const val KEY = "api_personal_context_settings"
-        const val MAIN_SWITCH_PREFERENCE_KEY = "prf_personal_context_main_switch"
+        const val MAIN_SWITCH_PREFERENCE_KEY = "prf_personal_context_enabled"
     }
 }
 // LINT.ThenChange(PersonalContextSettings.kt)

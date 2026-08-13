@@ -71,14 +71,6 @@ class ExpandableOptionsPreferenceControllerTest {
         assertThat(bootloaderPreference).isNotNull()
         assertThat(bootloaderPreference?.summary)
             .isEqualTo(context.getString(R.string.abt_device_no_information_available))
-
-        val buildPrevalencePreference =
-            preferenceCategory.findPreference<Preference>(
-                BinaryTransparencyFragment.BUILD_PREVALENCE_KEY
-            )
-        assertThat(buildPrevalencePreference).isNotNull()
-        assertThat(buildPrevalencePreference?.summary)
-            .isEqualTo(context.getString(R.string.abt_device_no_information_available))
     }
 
     @Test
@@ -86,7 +78,6 @@ class ExpandableOptionsPreferenceControllerTest {
         val infoMap =
             mapOf(
                 BinaryTransparencyFragment.CERTIFIED_BUILD_KEY to OptionData.PlayProtectData(true),
-                BinaryTransparencyFragment.BUILD_PREVALENCE_KEY to OptionData.PrevalenceData(false),
                 BinaryTransparencyFragment.BOOTLOADER_LOCKED_KEY to OptionData.BootloaderData(true),
                 BinaryTransparencyFragment.BOOT_STATE_KEY to
                     OptionData.BootData(BootStatus.VERIFIED),
@@ -95,7 +86,7 @@ class ExpandableOptionsPreferenceControllerTest {
         controller.displayPreference(preferenceScreen)
         controller.updateState(preferenceCategory)
 
-        assertThat(preferenceCategory.preferenceCount).isEqualTo(4)
+        assertThat(preferenceCategory.preferenceCount).isEqualTo(3)
 
         val certifiedBuildPreference =
             preferenceCategory.findPreference<ExpandablePreference>(
@@ -122,14 +113,6 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         assertThat(nestedPref?.isSelectable).isFalse()
         assertThat(nestedPref).isInstanceOf(LinkifySummaryPreference::class.java)
-
-        val buildPrevalencePreference =
-            preferenceCategory.findPreference<ExpandablePreference>(
-                BinaryTransparencyFragment.BUILD_PREVALENCE_KEY
-            )
-        assertThat(buildPrevalencePreference).isNotNull()
-        assertThat(buildPrevalencePreference?.summary)
-            .isEqualTo(context.getString(R.string.abt_build_prevalence_summary_negative))
 
         val bootStatePreference =
             preferenceCategory.findPreference<ExpandablePreference>(

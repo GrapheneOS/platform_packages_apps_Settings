@@ -95,7 +95,7 @@ class AdvancedConnectedDeviceApiScreen :
 
     companion object {
         const val KEY = "api_connection_preferences"
-        const val UWB_KEY = "uwb_settings"
+        const val UWB_KEY = "prf_ultra_wideband_enabled"
 
         private fun getUwbController(context: Context) = UwbPreferenceController(context, UWB_KEY)
 

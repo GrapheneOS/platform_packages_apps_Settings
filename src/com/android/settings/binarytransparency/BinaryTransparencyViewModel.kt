@@ -124,12 +124,6 @@ class BinaryTransparencyViewModel(
             expandableInformation[BinaryTransparencyFragment.CERTIFIED_BUILD_KEY] =
                 OptionData.PlayProtectData(mapping["certifiedBuild"] == "APPROVED_BUILD")
         }
-        if (mapping.containsKey("distributionLevel")) {
-            expandableInformation[BinaryTransparencyFragment.BUILD_PREVALENCE_KEY] =
-                OptionData.PrevalenceData(
-                    mapping["distributionLevel"] == "DISTRIBUTION_LEVEL_LARGE"
-                )
-        }
     }
 
     private fun extractBootloaderAndBootState(

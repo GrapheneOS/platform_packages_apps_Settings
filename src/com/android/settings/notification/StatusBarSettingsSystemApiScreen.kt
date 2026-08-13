@@ -47,7 +47,7 @@ class StatusBarSettingsSystemApiScreen :
 
         // Agent Icon
         preference(
-            key = "status_bar_agent_icon",
+            key = "prf_status_bar_agent_icon_enabled",
             type = AnyBoolean,
             purpose = R.string.status_bar_agent_task_toggle_purpose,
             introducedVersion = API_CINNAMON_BUN,
@@ -94,7 +94,7 @@ class StatusBarSettingsSystemApiScreen :
 
         // Mute (Silent) Icon Toggle
         preference(
-            key = "mute_icon",
+            key = "prf_mute_icon_enabled",
             type = AnyBoolean,
             purpose = R.string.mute_icon_visibility_toggle_purpose,
             introducedVersion = API_CINNAMON_BUN,
@@ -137,7 +137,7 @@ class StatusBarSettingsSystemApiScreen :
 
         // Battery Percentage Toggle
         preference(
-            key = "battery_percentage",
+            key = "prf_battery_percentage_enabled",
             type = AnyBoolean,
             purpose = R.string.battery_percentage_visibility_toggle_purpose,
             introducedVersion = API_CINNAMON_BUN,

@@ -20,9 +20,7 @@ import android.app.supervision.PackageUsagePolicy
 import android.content.Context
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.ViewModelProvider
-import androidx.lifecycle.repeatOnLifecycle
 import com.android.settings.CatalystFragment
 import com.android.settings.R
 import com.android.settings.spa.preference.ComposePreference
@@ -31,8 +29,6 @@ import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.preference.PreferenceBinding
-import java.time.Duration
-import kotlinx.coroutines.launch
 
 class SupervisionAppLimitEditorTimePickerPreference :
     PreferenceMetadata, PreferenceBinding, PreferenceLifecycleProvider {
@@ -47,26 +43,15 @@ class SupervisionAppLimitEditorTimePickerPreference :
         val viewModel = ViewModelProvider(fragment).get(AppLimitEditorViewModel::class.java)
         val timePickerPreference = context.requirePreference<ComposePreference>(KEY)
 
-        context.lifecycleScope.launch {
-            fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                viewModel.appItem.collect { appItem ->
-                    if (appItem != null) {
-                        timePickerPreference.setContent {
-                            val duration by viewModel.timeLimit.collectAsState()
+        timePickerPreference.setContent {
+            val duration by viewModel.timeLimit.collectAsState()
 
-                            SupervisionTimePicker(
-                                initialDuration = duration,
-                                onDurationChanged = { newDuration ->
-                                    viewModel.updateLimitPolicy(
-                                        PackageUsagePolicy.TYPE_TIME_LIMIT,
-                                        newDuration,
-                                    )
-                                },
-                            )
-                        }
-                    }
-                }
-            }
+            SupervisionTimePicker(
+                initialDuration = duration,
+                onDurationChanged = { newDuration ->
+                    viewModel.updateLimitPolicy(PackageUsagePolicy.TYPE_TIME_LIMIT, newDuration)
+                },
+            )
         }
     }
 

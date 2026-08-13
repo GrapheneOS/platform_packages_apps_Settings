@@ -129,6 +129,41 @@ class SavedDeviceBluetoothGroupControllerTest {
     }
 
     @Test
+    fun init_withValidFragmentContext_initializesBluetoothDeviceUpdater() {
+        // Arrange
+        packageManager.setSystemFeature(PackageManager.FEATURE_BLUETOOTH, true)
+        preferenceScreen.stub { on { findPreference<Preference>(any()) } doReturn preferenceGroup }
+        val fragment = mock<DashboardFragment> {
+            on { context } doReturn context
+            on { metricsCategory } doReturn 100
+        }
+        val freshController = SavedDeviceBluetoothGroupController(context, "saved_device_list")
+
+        // Act
+        freshController.init(fragment)
+        freshController.displayPreference(preferenceScreen)
+
+        // Assert
+        assertThat(freshController.isAvailable).isTrue()
+    }
+
+    @Test
+    fun init_withNullFragmentContext_doesNotInitializeUpdaterAndHandlesLifecycleSafely() {
+        // Arrange
+        val fragment = mock<DashboardFragment> {
+            on { context } doReturn null
+        }
+        val freshController = SavedDeviceBluetoothGroupController(context, "saved_device_list")
+
+        // Act
+        freshController.init(fragment)
+
+        // Assert - Lifecycle methods execute cleanly without throwing NPE when updater is null
+        freshController.onStart()
+        freshController.onStop()
+    }
+
+    @Test
     fun getPreferenceKey_returnsSavedDeviceList() {
         assertThat(controller.preferenceKey).isEqualTo("saved_device_list")
     }

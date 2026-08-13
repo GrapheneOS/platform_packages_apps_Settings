@@ -34,11 +34,13 @@ import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.dashboard.profileselector.ProfileSelectFragment;
+import com.android.settings.flags.Flags;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.inputmethod.InputMethodAndSubtypeUtilCompat;
 import com.android.settingslib.inputmethod.InputMethodPreference;
 import com.android.settingslib.inputmethod.InputMethodSettingValuesWrapper;
 import com.android.settingslib.search.SearchIndexable;
+import com.android.settingslib.search.SearchIndexableRaw;
 
 import java.text.Collator;
 import java.util.ArrayList;
@@ -222,6 +224,35 @@ public class AvailableVirtualKeyboardFragment extends DashboardFragment
         @Override
         public boolean isPageSearchEnabled(Context context) {
             return !Utils.shouldDisableKeyboardSettingsInDemoMode(context);
+        }
+
+        @Override
+        public List<SearchIndexableRaw> getDynamicRawDataToIndex(Context context, boolean enabled) {
+            if (!Flags.enableInputDeviceIndexableProvider()) {
+                return super.getDynamicRawDataToIndex(context, enabled);
+            }
+
+            List<SearchIndexableRaw> indexRaws = new ArrayList<>();
+            List<SearchIndexableRaw> superRaws =
+                    super.getDynamicRawDataToIndex(context, enabled);
+            if (superRaws != null) {
+                indexRaws.addAll(superRaws);
+            }
+
+            InputMethodSettingValuesWrapper valuesWrapper =
+                    InputMethodSettingValuesWrapper.getInstance(context);
+            valuesWrapper.refreshAllInputMethodAndSubtypes();
+            List<InputMethodInfo> imis = valuesWrapper.getInputMethodList();
+
+            for (InputMethodInfo imi : imis) {
+                SearchIndexableRaw raw = new SearchIndexableRaw(context);
+                raw.key = imi.getId();
+                raw.title = imi.loadLabel(context.getPackageManager()).toString();
+                raw.screenTitle = context.getString(R.string.keyboard_apps_category);
+                indexRaws.add(raw);
+            }
+
+            return indexRaws;
         }
     }
 

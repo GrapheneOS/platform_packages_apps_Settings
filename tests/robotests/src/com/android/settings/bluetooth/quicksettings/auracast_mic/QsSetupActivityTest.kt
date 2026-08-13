@@ -26,6 +26,7 @@ import android.content.Intent
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
+import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertIsOff
@@ -137,17 +138,36 @@ class QsSetupActivityTest {
         ActivityScenario.launch<QsSetupActivity>(intent).use {
             val nameNode = composeTestRule.onNodeWithTag("layoutName")
             val startBtn = composeTestRule.onNodeWithTag("btnStart")
+            val errorText =
+                ApplicationProvider.getApplicationContext<Context>()
+                    .getString(R.string.audio_streams_main_page_name_dialog_format_alert)
 
             nameNode.performTextClearance()
             nameNode.performTextInput("123") // Length 3, invalid
+            composeTestRule
+                .onNodeWithTag("tvNameError", useUnmergedTree = true)
+                .assertIsDisplayed()
+                .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
+
+            // Trigger Compose Skip Recomposition Branch for Jacoco
+            nameNode.performTextClearance()
+            nameNode.performTextInput("12") // Still invalid
+            composeTestRule.onNodeWithTag("tvNameError", useUnmergedTree = true).assertIsDisplayed()
 
             nameNode.performTextClearance()
             nameNode.performTextInput("1234") // Length 4, valid
+            composeTestRule
+                .onNodeWithTag("tvNameError", useUnmergedTree = true)
+                .assertDoesNotExist()
             startBtn.assertIsEnabled()
 
             nameNode.performTextClearance()
             nameNode.performTextInput("a".repeat(33)) // Length 33, invalid
+            composeTestRule
+                .onNodeWithTag("tvNameError", useUnmergedTree = true)
+                .assertIsDisplayed()
+                .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
         }
     }
@@ -163,6 +183,9 @@ class QsSetupActivityTest {
             val nameNode = composeTestRule.onNodeWithTag("layoutName")
             val codeNode = composeTestRule.onNodeWithTag("layoutCode")
             val startBtn = composeTestRule.onNodeWithTag("btnStart")
+            val errorText =
+                ApplicationProvider.getApplicationContext<Context>()
+                    .getString(R.string.auracast_mic_password_error)
 
             nameNode.performTextClearance()
             nameNode.performTextInput("ValidName")
@@ -170,27 +193,95 @@ class QsSetupActivityTest {
             composeTestRule.onNodeWithTag("switchPrivate").assertIsOn()
 
             codeNode.performTextClearance()
-            composeTestRule.onNodeWithTag("tvPasswordError").assertExists()
+            composeTestRule
+                .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .assertIsDisplayed()
+                .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
 
             codeNode.performTextInput("invalid pass")
-            composeTestRule.onNodeWithTag("tvPasswordError").assertExists()
+            composeTestRule
+                .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .assertIsDisplayed()
+                .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
+
+            // Trigger Compose Skip Recomposition Branch for Jacoco
+            codeNode.performTextClearance()
+            codeNode.performTextInput("ab") // Still invalid (length < 4)
+            composeTestRule
+                .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .assertIsDisplayed()
 
             codeNode.performTextClearance()
             codeNode.performTextInput("123")
-            composeTestRule.onNodeWithTag("tvPasswordError").assertExists()
+            composeTestRule
+                .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .assertIsDisplayed()
+                .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
 
             codeNode.performTextClearance()
             codeNode.performTextInput("a".repeat(17))
-            composeTestRule.onNodeWithTag("tvPasswordError").assertExists()
+            composeTestRule
+                .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .assertIsDisplayed()
+                .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
 
             codeNode.performTextClearance()
             codeNode.performTextInput("ValidPass123")
-            composeTestRule.onNodeWithTag("tvPasswordError").assertDoesNotExist()
+            composeTestRule
+                .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .assertDoesNotExist()
             startBtn.assertIsEnabled()
+        }
+    }
+
+    @Test
+    fun testFormValidation_allCombinationsForCoverage() {
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use {
+            val nameNode = composeTestRule.onNodeWithTag("layoutName")
+            val codeNode = composeTestRule.onNodeWithTag("layoutCode")
+            val startBtn = composeTestRule.onNodeWithTag("btnStart")
+            val switchNode = composeTestRule.onNodeWithTag("switchPrivate")
+
+            // Case 1: isPrivate = true, valid name, valid password -> start enabled
+            nameNode.performTextClearance()
+            nameNode.performTextInput("ValidName")
+            codeNode.performTextClearance()
+            codeNode.performTextInput("ValidPass123")
+            startBtn.assertIsEnabled()
+
+            // Case 2: isPrivate = true, invalid name, valid password -> start disabled
+            nameNode.performTextClearance()
+            nameNode.performTextInput("123")
+            startBtn.assertIsNotEnabled()
+
+            // Case 3: isPrivate = false, invalid name -> start disabled
+            switchNode.performClick()
+            startBtn.assertIsNotEnabled()
+
+            // Case 4: isPrivate = false, valid name -> start enabled
+            nameNode.performTextClearance()
+            nameNode.performTextInput("ValidName")
+            startBtn.assertIsEnabled()
+
+            // Case 5: isPrivate = true, valid name, invalid password -> start disabled
+            switchNode.performClick()
+            codeNode.performTextClearance()
+            codeNode.performTextInput("123") // invalid pass
+            startBtn.assertIsNotEnabled()
+
+            // Case 6: isPrivate = true, invalid name, invalid password -> start disabled
+            nameNode.performTextClearance()
+            nameNode.performTextInput("123")
+            startBtn.assertIsNotEnabled()
         }
     }
 

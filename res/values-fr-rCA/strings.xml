@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Redémarrer"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Annuler"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Mode Bluetooth LE Audio"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Avancées"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Afficher comm. LE Audio dans les détails"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Contourner la liste verte du Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Utilisez LE Audio par défaut même si le périphérique LE Audio n\'a pas été vérifié en fonction des critères de la liste verte."</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Autorisez l\'affichage du bouton de sélection du clavier dans la barre de navigation lorsqu\'un champ d\'entrée est sélectionné"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Applis de clavier"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Paramètres de langue et d\'appli pour <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Applis de clavier accessibles"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Options"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Accessibilité"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtrage MAP du journal de surveillance HCI Bluetooth"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Définissez le mode de filtrage. (Activer/désactiver le Bluetooth pour que les modif. prennent effet)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Définissez mode du journal de surveillance HCI Bluetooth à Activé avec filtrage pour modifier l\'option"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Forcer la découverte de services"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Capturer la base de données GATT dans les journaux par connexion sans fil"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Le lecteur d\'écran est destiné principalement aux personnes atteintes de cécité et de troubles de la vue"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Touchez les éléments à l\'écran pour les entendre à haute voix"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, mode Voiture"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, CCP"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automatisation"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Appareil et accessoires"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Pavé tactile, clavier, écran, son, impression"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Luminosité, couleur, thème Sombre, écran de verrouillage, texte"</string>
@@ -4753,16 +4749,16 @@
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Supprimer"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Autoriser la journalisation des données"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Journalisez les données qui quittent Private Compute Core et examinez-les. \n\n "<annotation id="url">"En savoir plus sur Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Enregistrez et examinez les données qui quittent Private Compute Core. \n\n "<annotation id="url">"En savoir plus sur cet espace"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Limitée"</string>
-    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Enregistre un sous-ensemble de données pour jusqu\'à trois jours ou jusqu\'à 100 Mo"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Enregistre un sous-ensemble de données pendant 3 jours maximum ou jusqu\'à 100 Mo"</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Détaillée"</string>
-    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Enregistre des données brutes exhaustives pendant 12 heures ou jusqu\'à 100 Mo"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Enregistre des données brutes exhaustives pendant 12 h maximum ou jusqu\'à 100 Mo"</string>
     <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Télécharger les journaux"</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Télécharger les journaux"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Télécharger les journaux"</string>
-    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Journaux de résumé"</string>
-    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Voyez le résumé"</string>
+    <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Journaux récapitulatifs"</string>
+    <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Voir le résumé"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Journaux d\'assistance proactive"</string>
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Télécharger"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Téléchargement des journaux en cours…"</string>
@@ -4793,7 +4789,7 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"Réseau de passerelle PCC"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Assistance proactive"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Non défini"</string>
-    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Les journaux ont une taille totale maximale de 100 Mo. Une fois cette limite atteinte, les entrées les plus récentes remplaceront les plus anciennes.\n\nDernière entrée : <xliff:g id="DATE_TIME">%1$s</xliff:g>\nTaille du fichier : <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Si les journaux dépassent 100 Mo, les entrées récentes remplaceront les anciennes\n\nDernière entrée : <xliff:g id="DATE_TIME">%1$s</xliff:g>\nTaille du fichier : <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Aucune entrée de journal enregistrée"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 o"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Toucher pour réveiller"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Autoriser l\'accès aux contacts et au journal d\'appels?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Un appareil Bluetooth, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, souhaite accéder à vos contacts et à votre journal d\'appels. Cela comprend des données à propos des appels entrants et sortants.\n\nVous ne vous êtes jamais connecté à <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> auparavant."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Luminosité"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Affichage de l\'écran de verrouillage"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Apparence"</string>
     <string name="category_name_color" msgid="937514550918977151">"Couleur"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloquées (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Avec limites (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Toutes les applis"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Aucune appli bloquée"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Aucune appli avec des limites de temps"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}one{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}one{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Récents, Accueil, Retour."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Déverrouillage automatique non accessible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Un verrouillage de l\'écran est requis pour utiliser la protection de la carte SIM avec le déverrouillage automatique. Vous pouvez toujours utiliser le déverrouillage manuel pour protéger votre carte SIM."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Ajouter une image"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privé"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"L\'activation de cette option obligera les utilisateurs à saisir un mot de passe"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Nom de diffusion"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Mot de passe"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Microphone de l\'appareil"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Microphone filaire"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Diffusion en cours…"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Votre mot de passe doit contenir de 4 à 16 caractères et utiliser uniquement des lettres, des chiffres et des symboles"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Démarrer"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Fin"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Désactiver le son"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Réactiver le son"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Afficher le mot de passe"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth désactivé"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Échec de la sélection de l\'image"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"L\'application <xliff:g id="APP_NAME">%1$s</xliff:g> ne gérera plus <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Appareils associés"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Contrôler des fonctionnalités, comme l\'automatisation de l\'écran"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automatisation de l\'écran multiappareil"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Autoriser l\'automat. par IA sensible au contexte"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Assistance proactive"</string>

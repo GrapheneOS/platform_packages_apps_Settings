@@ -1090,7 +1090,6 @@
 
         <activity android:name=".vpn2.AppExclusionActivity"
                   android:label="@string/vpn_app_exclusion"
-                  android:featureFlag="android.provider.expose_vpn_app_exclusion_settings"
                   android:exported="true"
                   android:theme="@style/Theme.Settings.NoActionBar">
             <intent-filter>
@@ -6628,6 +6627,7 @@
         </service>
         <activity android:name="com.android.settings.bluetooth.quicksettings.auracast_mic.QsSetupActivity"
                 android:theme="@style/Theme.AuracastMic"
+                android:taskAffinity=""
                 android:excludeFromRecents="true"
                 android:exported="false">
         </activity>

@@ -161,7 +161,8 @@ public interface SearchFeatureProvider {
         if (ActivityEmbeddingUtils.isEmbeddingActivityEnabled(context)
                 && ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(context)
                 && WindowSdkExtensions.getInstance().getExtensionVersion() >= 5) {
-            final ActivityOptions options = ActivityOptions.makeCustomAnimation(activity, 0, 0);
+            // Use makeBasic() so ActivityEmbedding falls back to the default open animation.
+            final ActivityOptions options = ActivityOptions.makeBasic();
             ActivityStack stack = ActivityEmbeddingController.getInstance(activity)
                     .getActivityStack(activity);
             final Bundle bundle = options.toBundle();

@@ -21,15 +21,14 @@ import android.os.PowerManager
 import android.provider.Settings
 import android.view.CrossWindowBlurListeners.CROSS_WINDOW_BLUR_SUPPORTED
 import com.android.settings.R
-import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsGlobalStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 class BlurSwitchPreference :
     SwitchPreference(
@@ -39,8 +38,6 @@ class BlurSwitchPreference :
     ),
     PreferenceAvailabilityProvider,
     PreferenceSummaryProvider {
-    override val storageKey
-        get() = STORAGE_KEY
 
     override val availabilityDescription = "The device must support cross window blur."
 
@@ -61,9 +58,7 @@ class BlurSwitchPreference :
         get() = R.string.keywords_blur_switch
 
     override fun storage(context: Context): KeyValueStore =
-        SettingsGlobalStore.get(context)
-            .apply { setDefaultValue(STORAGE_KEY, false) }
-            .withKeyMapping(KEY, STORAGE_KEY)
+        SettingsGlobalStore.get(context).apply { setDefaultValue(KEY, false) }
 
     override fun getSummary(context: Context): CharSequence? {
         return context.getString(
@@ -85,8 +80,7 @@ class BlurSwitchPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = "prf_reduce_window_blurs_enabled"
-        const val STORAGE_KEY = Settings.Global.DISABLE_WINDOW_BLURS
+        const val KEY = Settings.Global.DISABLE_WINDOW_BLURS
 
         private fun Context.isPowerSaveMode() =
             getSystemService(PowerManager::class.java)?.isPowerSaveMode == true

@@ -240,6 +240,17 @@
                         android:text="@string/vpn_save_login"/>
             </LinearLayout>
 
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/vpn_input_label"
+                android:id="@+id/eap_identity_layout"
+                android:hint="@string/vpn_eap_identity_optional"
+                android:visibility="gone"
+                app:endIconMode="clear_text">
+                <com.google.android.material.textfield.TextInputEditText
+                    style="@style/vpn_value"
+                    android:id="@+id/eap_identity"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
             <LinearLayout
                 android:id="@+id/connect"
                 android:layout_width="match_parent"

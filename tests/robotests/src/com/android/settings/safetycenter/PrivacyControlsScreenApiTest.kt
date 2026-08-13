@@ -153,9 +153,9 @@ class PrivacyControlsScreenApiTest {
         `when`(mockHelper.isSensorBlocked(sensor = SensorPrivacyManager.Sensors.CAMERA))
             .thenReturn(false)
 
-        assertThat(tester.get<Boolean>("privacy_camera_toggle")).isTrue()
+        assertThat(tester.get<Boolean>("prf_privacy_camera_enabled")).isTrue()
 
-        tester.set("privacy_camera_toggle", false)
+        tester.set("prf_privacy_camera_enabled", false)
         // setting toggle to false means blocking sensor (true)
         verify(mockHelper).setSensorBlocked(SensorPrivacyManager.Sensors.CAMERA, true)
     }
@@ -169,14 +169,14 @@ class PrivacyControlsScreenApiTest {
         `when`(mockHelper.isSensorBlocked(sensor = SensorPrivacyManager.Sensors.MICROPHONE))
             .thenReturn(false)
 
-        assertThat(tester.get<Boolean>("privacy_mic_toggle")).isTrue()
+        assertThat(tester.get<Boolean>("prf_privacy_microphone_enabled")).isTrue()
 
-        tester.set("privacy_mic_toggle", false)
+        tester.set("prf_privacy_microphone_enabled", false)
         // setting toggle to false means blocking sensor (true)
         verify(mockHelper).setSensorBlocked(SensorPrivacyManager.Sensors.MICROPHONE, true)
         `when`(mockHelper.isSensorBlocked(sensor = SensorPrivacyManager.Sensors.MICROPHONE))
             .thenReturn(true)
-        assertThat(tester.get<Boolean>("privacy_mic_toggle")).isFalse()
+        assertThat(tester.get<Boolean>("prf_privacy_microphone_enabled")).isFalse()
     }
 
     @Test
@@ -187,9 +187,9 @@ class PrivacyControlsScreenApiTest {
             Settings.Secure.CLIPBOARD_SHOW_ACCESS_NOTIFICATIONS,
             0,
         )
-        assertThat(tester.get<Boolean>("show_clip_access_notification")).isFalse()
+        assertThat(tester.get<Boolean>("prf_show_clipboard_access_notification_enabled")).isFalse()
 
-        tester.set("show_clip_access_notification", true)
+        tester.set("prf_show_clipboard_access_notification_enabled", true)
         assertThat(
                 Settings.Secure.getInt(
                     context.contentResolver,
@@ -204,9 +204,9 @@ class PrivacyControlsScreenApiTest {
     fun showPasswordToggle_getAndSet_works() {
         SettingsShadowResources.overrideResource(R.bool.config_show_show_password, true)
         Settings.System.putInt(context.contentResolver, Settings.System.TEXT_SHOW_PASSWORD, 0)
-        assertThat(tester.get<Boolean>("show_password")).isFalse()
+        assertThat(tester.get<Boolean>("prf_show_password_enabled")).isFalse()
 
-        tester.set("show_password", true)
+        tester.set("prf_show_password_enabled", true)
         assertThat(
                 Settings.System.getInt(context.contentResolver, Settings.System.TEXT_SHOW_PASSWORD)
             )
@@ -221,7 +221,9 @@ class PrivacyControlsScreenApiTest {
             ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
             true,
         )
-        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_password") }
+        assertFailsWith<DisabledByDeviceConfigurationException> {
+            tester.get<Boolean>("prf_show_password_enabled")
+        }
     }
 
     @Test
@@ -232,7 +234,9 @@ class PrivacyControlsScreenApiTest {
             ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
             false,
         )
-        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_password") }
+        assertFailsWith<DisabledByDeviceConfigurationException> {
+            tester.get<Boolean>("prf_show_password_enabled")
+        }
     }
 
     @Test
@@ -247,7 +251,9 @@ class PrivacyControlsScreenApiTest {
             ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
             false,
         )
-        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_secrets_touch") }
+        assertFailsWith<DisabledByDeviceConfigurationException> {
+            tester.get<Boolean>("prf_show_secrets_touch_enabled")
+        }
     }
 
     @Test
@@ -262,7 +268,9 @@ class PrivacyControlsScreenApiTest {
             ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
             true,
         )
-        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_secrets_touch") }
+        assertFailsWith<DisabledByDeviceConfigurationException> {
+            tester.get<Boolean>("prf_show_secrets_touch_enabled")
+        }
     }
 
     @Test
@@ -277,7 +285,9 @@ class PrivacyControlsScreenApiTest {
             ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
             false,
         )
-        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_secrets_physical") }
+        assertFailsWith<DisabledByDeviceConfigurationException> {
+            tester.get<Boolean>("prf_show_secrets_physical_enabled")
+        }
     }
 
     @Test
@@ -292,7 +302,9 @@ class PrivacyControlsScreenApiTest {
             ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
             true,
         )
-        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_secrets_physical") }
+        assertFailsWith<DisabledByDeviceConfigurationException> {
+            tester.get<Boolean>("prf_show_secrets_physical_enabled")
+        }
     }
 
     @Test
@@ -308,9 +320,9 @@ class PrivacyControlsScreenApiTest {
             true,
         )
         ShowSecretsSetting.setShouldShowTouchInput(context, false)
-        assertThat(tester.get<Boolean>("show_secrets_touch")).isFalse()
+        assertThat(tester.get<Boolean>("prf_show_secrets_touch_enabled")).isFalse()
 
-        tester.set("show_secrets_touch", true)
+        tester.set("prf_show_secrets_touch_enabled", true)
         assertThat(ShowSecretsSetting.shouldShowTouchInput(context)).isTrue()
     }
 
@@ -327,9 +339,9 @@ class PrivacyControlsScreenApiTest {
             true,
         )
         ShowSecretsSetting.setShouldShowPhysicalInput(context, false)
-        assertThat(tester.get<Boolean>("show_secrets_physical")).isFalse()
+        assertThat(tester.get<Boolean>("prf_show_secrets_physical_enabled")).isFalse()
 
-        tester.set("show_secrets_physical", true)
+        tester.set("prf_show_secrets_physical_enabled", true)
         assertThat(ShowSecretsSetting.shouldShowPhysicalInput(context)).isTrue()
     }
 }

@@ -108,7 +108,7 @@ open class AdvancedPowerUsageDetailScreen :
         }
 
         preference(
-            key = "battery_usage_screen_time",
+            key = "prf_battery_usage_screen_time",
             purpose = R.string.battery_usage_screen_time_package_purpose,
             type = TimeDuration,
             introducedVersion = API_CINNAMON_BUN,
@@ -131,7 +131,7 @@ open class AdvancedPowerUsageDetailScreen :
         }
 
         preference(
-            key = "battery_usage_background_time",
+            key = "prf_battery_usage_background_time",
             purpose = R.string.battery_usage_background_time_package_purpose,
             type = TimeDuration,
             introducedVersion = API_CINNAMON_BUN,
@@ -155,7 +155,7 @@ open class AdvancedPowerUsageDetailScreen :
         }
 
         preference(
-            key = "battery_usage_percentage",
+            key = "prf_battery_usage_percentage",
             purpose = R.string.battery_usage_percentage_package_purpose,
             type = PercentageInt,
             introducedVersion = API_CINNAMON_BUN,

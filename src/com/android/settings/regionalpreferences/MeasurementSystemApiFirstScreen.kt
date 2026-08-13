@@ -83,7 +83,7 @@ class MeasurementSystemApiFirstScreen :
 
     companion object {
         const val KEY = "regional_preference_measurement_system"
-        const val KEY_MEASUREMENT_SYSTEM_ITEM = "measurement_system_item_preference"
+        const val KEY_MEASUREMENT_SYSTEM_ITEM = "prf_measurement_system"
         const val INPUT_VALUE_DEFAULT = "default"
         const val INPUT_VALUE_USE_DEFAULT = "use default"
     }

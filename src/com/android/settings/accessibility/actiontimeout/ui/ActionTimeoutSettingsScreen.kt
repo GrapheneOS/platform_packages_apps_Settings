@@ -35,6 +35,7 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Comp
 import kotlinx.coroutines.CoroutineScope
 
 /** Preference screen for "Time to take action (Accessibility timeout)" settings. */
+// LINT.IfChange
 @ProvidePreferenceScreen(ActionTimeoutSettingsScreen.KEY)
 open class ActionTimeoutSettingsScreen(context: Context) :
     PreferenceScreenMixin, PreferenceSummaryProvider, PreferenceLifecycleProvider {
@@ -118,3 +119,4 @@ open class ActionTimeoutSettingsScreen(context: Context) :
         const val KEY = "accessibility_control_timeout_preference_fragment"
     }
 }
+// LINT.ThenChange(ActionTimeoutApiScreen.kt)

@@ -122,8 +122,8 @@ class UsbDetailsApiScreen :
 
     companion object {
         const val KEY = "usb_details_fragment"
-        const val PREFERENCE_KEY_CONVERT_VIDEOS_TO_AVC = "usb_transcode_files"
-        const val PREFERENCE_USB_DETAILS_POWER_ROLE = "usb_details_power_role"
+        const val PREFERENCE_KEY_CONVERT_VIDEOS_TO_AVC = "prf_usb_transcode_files_enabled"
+        const val PREFERENCE_USB_DETAILS_POWER_ROLE = "prf_usb_details_power_role_enabled"
     }
 }
 // LINT.ThenChange(UsbDetailsFragment.java)

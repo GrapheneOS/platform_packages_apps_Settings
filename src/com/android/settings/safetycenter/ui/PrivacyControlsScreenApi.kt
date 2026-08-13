@@ -50,7 +50,7 @@ class PrivacyControlsScreenApi :
     init {
         // Camera Access toggle
         preference(
-            key = "privacy_camera_toggle",
+            key = "prf_privacy_camera_enabled",
             purpose = R.string.privacy_camera_toggle_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,
@@ -81,7 +81,7 @@ class PrivacyControlsScreenApi :
 
         // Microphone Access toggle
         preference(
-            key = "privacy_mic_toggle",
+            key = "prf_privacy_microphone_enabled",
             purpose = R.string.privacy_mic_toggle_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,
@@ -112,7 +112,7 @@ class PrivacyControlsScreenApi :
 
         // Show clipboard access notification toggle
         preference(
-            key = "show_clip_access_notification",
+            key = "prf_show_clipboard_access_notification_enabled",
             purpose = R.string.show_clip_access_notification_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,
@@ -141,7 +141,7 @@ class PrivacyControlsScreenApi :
 
         // Show passwords toggle
         preference(
-            key = "show_password",
+            key = "prf_show_password_enabled",
             purpose = R.string.show_password_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,
@@ -189,7 +189,7 @@ class PrivacyControlsScreenApi :
 
         // Show secrets (touch) toggle
         preference(
-            key = "show_secrets_touch",
+            key = "prf_show_secrets_touch_enabled",
             purpose = R.string.show_secrets_touch_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,
@@ -231,7 +231,7 @@ class PrivacyControlsScreenApi :
 
         // Show secrets (physical) toggle
         preference(
-            key = "show_secrets_physical",
+            key = "prf_show_secrets_physical_enabled",
             purpose = R.string.show_secrets_physical_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,

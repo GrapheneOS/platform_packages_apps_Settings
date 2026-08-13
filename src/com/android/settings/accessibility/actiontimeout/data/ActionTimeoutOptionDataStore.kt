@@ -116,6 +116,7 @@ class ActionTimeoutOptionDataStore(context: Context) :
         const val INTERACTIVE_UI_TIMEOUT_SETTING_KEY =
             Settings.Secure.ACCESSIBILITY_INTERACTIVE_UI_TIMEOUT_MS
 
+        // LINT.IfChange
         val DISCRETE_TIMEOUT_OPTIONS =
             mapOf<Int, ActionTimeoutOption>(
                 Pair(
@@ -159,6 +160,8 @@ class ActionTimeoutOptionDataStore(context: Context) :
                     ),
                 ),
             )
+        // LINT.ThenChange(../ui/ActionTimeoutApiScreen.kt, ../ui/ActionTimeoutOptionPreference.kt,
+        // ../ui/ActionTimeoutSettingsScreen.kt)
     }
 }
 

@@ -20,6 +20,7 @@ import android.hardware.usb.UsbManager.FUNCTION_MIDI
 import android.hardware.usb.UsbManager.FUNCTION_MTP
 import android.hardware.usb.UsbManager.FUNCTION_PTP
 import android.hardware.usb.UsbPortStatus.DATA_ROLE_DEVICE
+import android.hardware.usb.UsbPortStatus.DATA_ROLE_HOST
 import android.hardware.usb.UsbPortStatus.POWER_ROLE_NONE
 import android.hardware.usb.UsbPortStatus.POWER_ROLE_SINK
 import android.hardware.usb.UsbPortStatus.POWER_ROLE_SOURCE
@@ -34,6 +35,7 @@ import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.google.common.truth.Truth.assertThat
+import org.junit.Assert.assertThrows
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -119,6 +121,22 @@ class UsbDetailsApiScreenTest {
             tester.get<Boolean>(PREFERENCE_KEY_CONVERT_VIDEOS_TO_AVC)
         } catch (e: FailedPreconditionException) {
             // no Crash
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    fun getBoolean_mtpEnabledButNotDeviceRole_failedException() {
+        // Verifies that the precondition fails when the data role is not DATA_ROLE_DEVICE,
+        // even if MTP is enabled.
+        mockUsbDetailsRepository.stub {
+            on { isMtpTranscodeEnabled() } doReturn true
+            on { getCurrentFunction() } doReturn FUNCTION_MTP
+            on { getDataRole() } doReturn DATA_ROLE_HOST
+        }
+
+        assertThrows(FailedPreconditionException::class.java) {
+            tester.get<Boolean>(PREFERENCE_KEY_CONVERT_VIDEOS_TO_AVC)
         }
     }
 

@@ -261,7 +261,7 @@ class SoundApiScreen :
     companion object {
         const val KEY = "api_sound_screen"
         private const val TAG = "SoundApiScreen"
-        const val KEY_MEDIA_OUTPUT = "prf_media_output_data"
+        const val KEY_MEDIA_OUTPUT = "prf_media_output"
     }
 }
 // LINT.ThenChange(VibrateIconPreferenceController.java,

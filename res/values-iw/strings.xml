@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"הפעלה אוטומטית ביום הבא"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"‏כיבית את ה-Bluetooth? הוא יפעיל את עצמו מחדש למחרת"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"מכשיר זמין בקרבת מקום"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"התאמה באוזן ימין"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"התאמה באוזן שמאל"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"התאמה באוזן השנייה"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"בקשת גישה להודעות"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"משתמשים אחרים רואים את המכשיר שלך בתור \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\""</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"‏צריך להפעיל Bluetooth כדי להתחבר למכשירים אחרים."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"‏כדי לראות את כל המכשירים השמורים, צריך להפעיל את ה-Bluetooth"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"המכשירים שלך"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"התאמה של מכשיר חדש"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"‏ביטול הורדת העומס של Bluetooth A2DP מהמעבד"</string>
@@ -171,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"הפעלה מחדש"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"ביטול"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"‏מצב Bluetooth LE Audio"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"אפשרויות מתקדמות"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"‏הצגת המתג של LE audio בפרטי המכשיר"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"‏מעקף רשימת ההיתרים של Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"‏ציוד היקפי יתחבר כברירת מחדל באמצעות LE Audio, גם אם הוא לא בהכרח עומד בקריטריונים של רשימת ההיתרים."</string>
@@ -843,16 +840,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"קו פתיחת נעילה"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"קוד סודי"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"סיסמה"</string>
-    <!-- no translation found for unlock_disable_frp_warning_title (3046246176796242924) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_screen_lock (7298291567480397045) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face (7647540083442037801) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_fingerprint (5488612664896646879) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (2323894579488547221) -->
-    <skip />
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"להסיר את נעילת המסך?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"‏אם מסירים את נעילת המסך, הנתונים לא יהיו מוגנים במקרה של אובדן או גניבה של המכשיר.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, Wallet או תשלום בטאץ\', לא יפעלו כמו שצריך."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"‏אם מסירים את נעילת המסך, התכונה ״פתיחה בזיהוי פנים״ תושבת. אם המכשיר יאבד או ייגנב, הנתונים שלך לא יהיו מוגנים.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, Wallet או תשלום בטאץ\', לא יפעלו כמו שצריך."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"‏אם מסירים את נעילת המסך, התכונה ״פתיחה בטביעת אצבע״ תושבת. אם המכשיר יאבד או ייגנב, הנתונים שלך לא יהיו מוגנים.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, Wallet או תשלום בטאץ\', לא יפעלו כמו שצריך."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"‏אם מסירים את נעילת המסך, התכונות \"פתיחה בזיהוי הפנים״ ו\"פתיחה בטביעת אצבע\" יושבתו. אם המכשיר יאבד או ייגנב, הנתונים שלך לא יהיו מוגנים.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, Wallet או תשלום בטאץ\', לא יפעלו כמו שצריך."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"להסיר את הגנת הפרופיל?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"התכונות להגנת המכשיר לא יפעלו בלי נעילת המסך."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"התכונות להגנת המכשיר לא יפעלו בלי נעילת המסך.<xliff:g id="EMPTY_LINE">
@@ -1566,7 +1558,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"‏הגנה על כרטיס ה-SIM"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"‏אפשר להגן על כרטיס ה-SIM באמצעות הגדרת קוד סודי לפתיחת הנעילה שלו אם הוא יוסר מהמכשיר הזה"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"‏אי אפשר להסיר את ה-eSIM מהמכשיר הזה"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"‏כשמגדירים קוד סודי לכרטיס ה-SIM, הוא ננעל כשמפעילים מחדש את המכשיר, מאפסים אותו להגדרות המקוריות או מוציאים ממנו את הכרטיס. כברירת מחדל, הנעילה של כרטיס ה-SIM נפתחת באופן אוטומטי כשפותחים את נעילת המכשיר.\n\nכדי לפתוח את כרטיס ה-SIM באופן ידני, אפשר להגדיר דרישה לקוד סודי. ההגנה הידנית זמינה גם לכרטיסי eSIM.\n\nאפשר לבצע שיחות חירום גם כשכרטיס ה-SIM נעול."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"‏כשמגדירים קוד סודי לכרטיס ה-SIM, הוא ננעל כשמפעילים מחדש את המכשיר, מאפסים אותו להגדרות המקוריות או מוציאים ממנו את הכרטיס. כברירת מחדל, הנעילה של כרטיס ה-SIM נפתחת באופן אוטומטי כשפותחים את נעילת המכשיר.\n\nאפשר גם להגדיר דרישה לקוד סודי כדי לפתוח את כרטיס ה-SIM באופן ידני. האפשרות הזו זמינה גם לכרטיסי eSIM.\n\nאפשר לבצע שיחות חירום גם כשכרטיס ה-SIM נעול."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"‏נעילת כרטיס ה-SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"‏שינוי הקוד הסודי של ה-SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"‏הגדרת קוד סודי חדש לכרטיס ה-SIM"</string>
@@ -2229,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"הכפתור להחלפת המקלדת מוצג בפס הניווט כשנבחר שדה להקלדה"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"אפליקציות מקלדת"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"הגדרות האפליקציה והשפה של <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"אפליקציות מקלדת זמינות"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"אפשרויות"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"נגישות"</string>
@@ -2533,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"‏סינון MAP של Bluetooth HCI snoop log"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"‏הגדרת מצב הסינון. (צריך להשבית ולהפעיל את ה-Bluetooth כדי שהשינויים ייכנסו לתוקף)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"‏צריך להגדיר את מצב יומן snoop של Bluetooth HCI ל\"מופעל\" ו\"מסונן\" כדי לשנות את האפשרות הזו"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"אילוץ זיהוי שירותים"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"‏תיעוד מסד הנתונים של GATT ביומנים אלחוטיים"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"קורא מסך שמיועד בעיקר לאנשים עם עיוורון או עם לקות ראייה"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"ניתן ללחוץ על פריטים במסך כדי לשמוע הקראה שלהם"</string>
@@ -3290,110 +3281,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"סוג הרשת, הצפנה, ניהול התראות"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"ההגדרות האלו עוזרות להגן על השיחות, ההודעות והנתונים שלך מפני רשתות מיושנות או לא מוצפנות שעלולות לחשוף אותך לגניבת נתונים או למעקב."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"אבטחת הרשת הסלולרית"</string>
-    <!-- no translation found for cellular_security_notifications (5788068169040491186) -->
-    <skip />
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"התראות ואבטחה"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"התראות רשת"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"‏קבלת התראה כשהמכשיר מתחבר לרשת לא מוצפנת, או כשרשת מתעדת את המזהה הייחודי של המכשיר או של כרטיס ה-SIM"</string>
-    <!-- no translation found for cellular_security_2G_network_generation_header (4567150840947599522) -->
-    <skip />
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"דורות של רשתות"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"‏התכונה \"הגנה ברשתות 2G\" מונעת חיבור לרשתות פחות מאובטחות. הפעלת שלה עלולה להגביל את הקישוריות במקומות מסוימים. תמיד אפשר להשתמש ברשת 2G לשיחות חירום, אבל בחו\"ל יכול להיות שלא תהיה אפשרות להתחבר לשיחות במצב \"נדידה\"."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"‏הגנה ברשתות 2G"</string>
-    <!-- no translation found for cellular_security_information_item_summary (8413962576606891572) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_title (8594965787760153833) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_summary (4509390039150928988) -->
-    <skip />
-    <!-- no translation found for security_timeline_event_time_sim_name (6475530387969028537) -->
-    <skip />
-    <!-- no translation found for cellular_security_information_title (2597573792789527526) -->
-    <skip />
-    <!-- no translation found for cellular_security_information_summary (7479436427999943285) -->
-    <skip />
-    <!-- no translation found for cellular_2g_encryption_title (2033965801156695973) -->
-    <skip />
-    <!-- no translation found for cellular_3g_encryption_title (2756530714732644261) -->
-    <skip />
-    <!-- no translation found for cellular_4g_encryption_title (8013893044420881557) -->
-    <skip />
-    <!-- no translation found for cellular_5g_encryption_title (8594212560093019339) -->
-    <skip />
-    <!-- no translation found for call_sms_encryption_title (7256542653650698571) -->
-    <skip />
-    <!-- no translation found for data_encryption_title (4266397614929675619) -->
-    <skip />
-    <!-- no translation found for call_initiation_encryption_title (7526724816571961508) -->
-    <skip />
-    <!-- no translation found for call_data_encryption_title (3706805816419381138) -->
-    <skip />
-    <!-- no translation found for emergency_call_initiation_encryption_title (1780569654336811782) -->
-    <skip />
-    <!-- no translation found for emergency_call_data_encryption_title (2035288226756445953) -->
-    <skip />
-    <!-- no translation found for data_authentication_encryption_title (207829004187122085) -->
-    <skip />
-    <!-- no translation found for data_transfer_encryption_title (2336551072624947713) -->
-    <skip />
-    <!-- no translation found for cellular_encryption_verification_summary (4916390237933984470) -->
-    <skip />
-    <!-- no translation found for encryption_algorithm_not_available (3925880660694926592) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_title (5329076488708840820) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (6667274870984773178) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (1362321308603984055) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (7553950117635925538) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (4158634197517812940) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (8903798935235320383) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (7505840276844055859) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (2116622097201651417) -->
-    <skip />
-    <!-- no translation found for cellular_security_unencrypted_network (4283240969663664762) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade (8981604947754622656) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (829102031110233672) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (8741583069110774571) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (6747570627089698136) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (8478800203499675673) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (6568431129662290601) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (9081603564931217475) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (7943366674738765966) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (6591775999121344004) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (5809789504619334822) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (2875379948001563034) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (6778672729273291459) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (5344225416995270079) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (416068750320364494) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_mitigated (1432891364950443293) -->
-    <skip />
-    <!-- no translation found for network_security_alert_format (3230879994172589137) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_no_results_found (3030275710309504505) -->
-    <skip />
-    <!-- no translation found for today (4745902324209127449) -->
-    <skip />
-    <!-- no translation found for yesterday (1333394122332676491) -->
-    <skip />
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"‏כרטיס SIM ‫%1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"‏ציר זמן של אירועי אבטחה בכרטיסי ה-SIM"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"‏הצגת רשימה מפורטת של אירועי אבטחה בכרטיסי ה-SIM"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"‏‫%1$s עד %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"פרטי האבטחה של <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"‏זוהי סקירה כללית של הצפנות הנתונים בחיבור הנוכחי דרך כרטיס ה-SIM הזה. אם לא נוצר מעולם חיבור באמצעות דור מסוים של רשת, יכול להיות שחסרות הצפנות."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"‏הצפנה ברשתות 2G"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"‏הצפנה ברשתות 3G"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"‏הצפנה ברשתות 4G"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"‏הצפנה ברשתות 5G"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"‏שיחות ו-SMS ‏(CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"‏נתונים (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"‏הוצאת שיחות (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"‏נתוני שיחות (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"‏הוצאת שיחות חירום (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"‏נתוני שיחות חירום (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"‏אימות נתונים (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"‏העברת נתונים (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"הצפנה: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nאימות: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"לא רלוונטי"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"‏ציר זמן של אירועי אבטחה בכרטיסי ה-SIM"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"‏בהמשך מוצגים כל אירועי האבטחה שזוהו על ידי המודם הסלולרי. אם יש לך כמה כרטיסי SIM מותקנים ופעילים, אפשר לסנן אירועים לפי כרטיס SIM."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"‏כל כרטיסי ה-SIM"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"נרשם מזהה לא ידוע"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"‏ה-IMSI נרשם"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"‏ה-IMEI נרשם"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"‏ה-SUCI נרשם"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"יש חיבור לרשת מוצפנת"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"יש חיבור לרשת לא מוצפנת"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"מתקפת שנמוך מאולץ"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"‏מתקפת שנמוך מאולץ ל-2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"‏מתקפת שנמוך מאולץ ל-3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"‏מתקפת שנמוך מאולץ ל-4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"מתקפת כליאה"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"‏מתקפת DoS"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"תחנת בסיס מזויפת"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"מתקפת שיבוש"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"מתקפת מעקב אחר מיקום"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"‏הודעת SMS שלא אומתה"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"הודעת חירום לא מאומתת"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"לא מזוהה יותר."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"זוהתה."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"זוהתה ונחסמה."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"זוהתה וטופלה."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"לא נמצאו תוצאות"</string>
+    <string name="today" msgid="4745902324209127449">"היום"</string>
+    <string name="yesterday" msgid="1333394122332676491">"אתמול"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"הצפנה"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"דורות של רשתות"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"‏אפשר לקבוע שכל כרטיס SIM שהותקן יתחבר רק לרשתות שתומכות ב-3G, ב-4G וב-5G. כרטיס ה-SIM לא יתחבר לרשתות 2G ישנות ולא מאובטחות. ההגדרה הזו עשויה להגביל את הקישוריות במקרה שהרשת הזמינה היחידה היא 2G. במקרה חירום, ניתן להשתמש ברשת 2G."</string>
@@ -3858,8 +3799,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"‏Wi-Fi, נקודת אינטרנט (Hotspot)"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"מכשירים מחוברים"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"‏Bluetooth, התאמה"</string>
-    <!-- no translation found for connected_devices_dashboard_desktop_summary (1469743321159687426) -->
-    <skip />
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"‏הפעלת Cast, הדפסה, שיתוף ושירותים מרכזיים למכשירים שלך"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"‏Bluetooth, מצב נהיגה, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"‏Bluetooth, מצב נהיגה"</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"‏Bluetooth,‏ NFC"</string>
@@ -3868,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"‏Bluetooth, ‏Android Auto, מצב נהיגה"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"‏Bluetooth, ‏Android Auto, ‏NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"‏Bluetooth, ‏Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"פעולות אוטומטיות"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"‏%1$s,‏ %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"מכשירים ואביזרים"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"לוח מגע, מקלדת, מסך, צליל, הדפסה"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"בהירות, צבע, עיצוב כהה, מסך נעילה, טקסט"</string>
@@ -5065,16 +5003,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"הרשאה לשנות את הגדרות המערכת"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"ההרשאה הזו מאפשרת לאפליקציה לשנות את הגדרות המערכת."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"לאפשר מהמקור הזה"</string>
-    <!-- no translation found for install_other_apps_summary (6008229173681761523) -->
-    <skip />
-    <!-- no translation found for external_source_always_allow (8295755876016144844) -->
-    <skip />
-    <!-- no translation found for external_source_ask_every_time (3903100749829747758) -->
-    <skip />
-    <!-- no translation found for in_call_restricted_summary (714598201326562213) -->
-    <skip />
-    <!-- no translation found for install_apps_from_unknown_sources_warning (8425189713089905714) -->
-    <skip />
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"האפליקציה יכולה להתקין אפליקציות אחרות"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"אישור לתמיד"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"אני רוצה לבחור בכל פעם"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"אי אפשר לשנות את ההגדרות האלה במהלך שיחה פעילה."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"אם המקור הזה יקבל הרשאה להתקין אפליקציות, המכשיר והנתונים שלך עלולים להיות בסיכון."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"סיבוב כפול להפעלת המצלמה"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"התכונה הזו מאפשרת לפתוח את אפליקציית המצלמה על ידי סיבוב כפול של פרק כף היד"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"גודל התצוגה"</string>
@@ -5287,10 +5220,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"‏פרימיום SMS עשוי לעלות כסף ויצורף לחשבונות הספק שלך. מתן הרשאה לאפליקציה יאפשר לך לשלוח פרימיום SMS באמצעות אפליקציה זו."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"‏‫SMS פרימיום"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"כבוי"</string>
-    <!-- no translation found for bluetooth_pair_to_connect (8996443442578117734) -->
-    <skip />
-    <!-- no translation found for top_level_bluetooth_device_summary_multiple (1431973726419335778) -->
-    <skip />
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"כדי להתחבר, צריך לבצע התאמה"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"‫{device_name} ו{count,plural, =1{מכשיר אחד נוסף}one{# מכשירים נוספים}two{# מכשירים נוספים}other{# מכשירים נוספים}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"מחובר אל <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"המכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g> מחובר"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"המכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g> מנותק"</string>
@@ -5342,7 +5273,7 @@
     <string name="system_navigation_title" msgid="4890381153527184636">"מעבר בין מסכים"</string>
     <string name="update_device_category_title" msgid="6588608879793647296">"עדכון המכשיר"</string>
     <string name="interaction_category_title" msgid="5712424978503035872">"אינטראקציה"</string>
-    <string name="automation_intelligence_category_title" msgid="1154006517484412196">"אוטומציה ובינה"</string>
+    <string name="automation_intelligence_category_title" msgid="1154006517484412196">"‏אוטומציה ו-AI"</string>
     <string name="system_management_category_title" msgid="5405726452116686478">"ניהול המערכת"</string>
     <string name="manage_data_category_title" msgid="1663320047422544008">"ניהול הנתונים"</string>
     <string name="swipe_up_to_switch_apps_title" msgid="6677266952021118342">"ניווט באמצעות 2 כפתורים"</string>
@@ -5568,7 +5499,7 @@
     <string name="credman_confirmation_change_provider_positive_button" msgid="7732302992885116967">"שינוי"</string>
     <string name="credman_limit_error_msg_title" msgid="1525814645803612135">"אפשר להפעיל רק 5 שירותים בכל פעם"</string>
     <string name="credman_limit_error_msg" msgid="2521803280130310063">"כדי להוסיף עוד שירות, צריך להשבית לפחות שירות אחד"</string>
-    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"כאן אפשר לבחור איזה שירות ישמור את נתוני ההתחברות לחשבונות וייתן הצעות למילוי אוטומטי. כדי לקבל הצעות משירותים נוספים, צריך להפעיל אותם."</string>
+    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"כאן אפשר לבחור איזה שירות ישמור את נתוני ההתחברות לחשבונות שלך וייתן לך הצעות למילוי אוטומטי. כדי לקבל הצעות משירותים נוספים, צריך להפעיל אותם."</string>
     <string name="credman_enable_confirmation_message" msgid="8407841892310870169">"‏%1$s עושה שימוש במידע המוצג במסך כדי לקבוע אילו פרטים ניתן למלא באופן אוטומטי."</string>
     <string name="credman_error_message_title" msgid="4099557206946333568">"מגבלת הסיסמאות, מפתחות הגישה ושירותי הנתונים"</string>
     <string name="credman_error_message" msgid="8334797097200415449">"ניתן להפעיל עד 5 סיסמאות, מפתחות גישה ושירותי נתונים בו-זמנית. יש להשבית אחד מהשירותים כדי להוסיף שירות אחר."</string>
@@ -6125,6 +6056,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"להעניק גישה לאנשי הקשר וליומן השיחות?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"‏מכשיר Bluetooth,‏ <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, מבקש לקבל גישה לאנשי הקשר וליומן השיחות. הגישה תכלול גם נתונים על שיחות נכנסות ויוצאות.\n\nלא התחברת בעבר למכשיר <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"בהירות"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"תצוגת מסך נעילה"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"מראה"</string>
     <string name="category_name_color" msgid="937514550918977151">"צבע"</string>
@@ -6190,8 +6123,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"למחוק את <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"מחיקה"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"החיבור מנוהל על ידי"</string>
-    <!-- no translation found for virtual_device_list_title (5409452081935694327) -->
-    <skip />
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"מכשירים וירטואליים"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"‏Ultra Wideband ‏(UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"‏עזרה בזיהוי המיקום היחסי של מכשירים עם UWB בקרבת מקום"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"‏כיבוי מצב טיסה לשימוש בתחום רחב סרט (UWB)"</string>
@@ -6552,10 +6484,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"ללא מגבלת זמן"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"הגדרת מגבלת זמן (שעות:דקות)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
-    <!-- no translation found for supervision_time_picker_hours_content_description (1000278892601902559) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_content_description (2404060487138633030) -->
-    <skip />
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{שעה אחת (#). כדי לשנות את מספר השעות, מחליקים למעלה או למטה}one{‫# שעות. כדי לשנות את מספר השעות, מחליקים למעלה או למטה}two{שעתיים (#). כדי לשנות את מספר השעות, מחליקים למעלה או למטה}other{‫# שעות. כדי לשנות את מספר השעות, מחליקים למעלה או למטה}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{‫# דקות. כדי לשנות את מספר הדקות, מחליקים למעלה או למטה}one{# דקות. כדי לשנות את מספר הדקות, החליקי למעלה או למטה}two{‫# דקות. כדי לשנות את מספר הדקות, מחליקים למעלה או למטה}other{‫# דקות. כדי לשנות את מספר הדקות, מחליקים למעלה או למטה}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"פרטי האפליקציה"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"שינויים בהגדרות האפליקציה האלה יתעדכנו רק במכשיר הזה"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"אפליקציות מערכת תמיד זמינות ואי אפשר להגדיר להן מגבלות זמן או לחסום אותן"</string>
@@ -6770,57 +6700,47 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"אפליקציות אחרונות, מסך הבית, חזרה"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"אי אפשר להשתמש בפתיחת נעילה אוטומטית"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏כדי להשתמש בהגנה על כרטיס ה-SIM עם פתיחת נעילה אוטומטית, צריך להגדיר נעילת מסך. עדיין אפשר להשתמש בפתיחת נעילה ידנית כדי להגן על כרטיס ה-SIM."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"הוספת תמונה"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ערוץ פרטי"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"כשמפעילים את ההגדרה הזו, המשתמשים צריכים להזין סיסמה"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"שם השידור"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"סיסמה"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"המיקרופון של המכשיר"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"מיקרופון בחיבור קווי"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"בשידור"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"הסיסמה חייבת להיות באורך 4 עד 16 תווים, ולהכיל רק אותיות, מספרים וסמלים"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"התחלה"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"סיום"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"השתקה"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"ביטול ההשתקה"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"הצגת הסיסמה"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"‏‫Bluetooth כבוי"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"לא ניתן לבחור את התמונה"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"האפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לא תנהל יותר את <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
-    <skip />
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_title" msgid="705288637627531284">"מכשירים נלווים"</string>
+    <string name="associated_devices_summary" msgid="4286726434566736766">"שליטה בתכונות כמו משימות אוטומטיות במסך"</string>
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"משימות אוטומטיות במסך במכשירים מקושרים אחרים"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"‏הרשאה לאוטומציה בעזרת AI בהתאם להקשר"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"הצעות שימושיות"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"סנכרון נתוני ההקשר לשירותים בהתאמה אישית"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"המכשירים שלך"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"משימות אוטומטיות במסך במכשירים מקושרים אחרים"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"מתן גישה אם הטלפון היה פתוח"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"‫5 דקות"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"‫10 דקות"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"‫30 דקות"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"‫60 דקות"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"‏לפני דקה (%1$d)"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"מטעמי אבטחה, המכשיר הזה מקבל רק בקשות למשימות אוטומטיות במסך ממכשירים מקושרים אחרים. כך המכשיר שלך מוגן גם כשהוא לא בשימוש פעיל."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ההגדרה חלה על כלי רכב, טלוויזיות ומכשירים אחרים בלי אימות ביומטרי"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"התכונה ״משימות אוטומטיות במסך במכשירים מקושרים אחרים״ מאפשרת לך לבצע משימות במכשיר גם כשהוא נעול.\nבמכשירים בלי אימות ביומטרי, כמו טלוויזיות וכלי רכב מסוימים, אפשר להגדיר שצריך לפתוח את נעילת המכשיר כדי להשתמש בתכונה. מטעמי אבטחה, אפשר "<annotation id="link">"לשנות את מגבלת הזמן"</annotation>" בכל שלב."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"מזהה השידור: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"שידור אודיו"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"‏צריך ללחוץ כדי להאזין ל-Auracast באוזניות כפתור LE Audio"</string>
@@ -6840,27 +6760,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"שידור האודיו הסתיים"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"הצעות שימושיות"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"התכונה \"הצעות שימושיות\" משתמשת בתוכן שמוצג במסך שלך, בהתראות ובמידע מאפליקציות שבחרת כדי להציג לך הצעות ברגע הנכון."</string>
-    <!-- no translation found for personal_context_settings_learn_more (2220394985177163989) -->
-    <skip />
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"מידע נוסף על תכונות שמשתמשות ב\"הצעות שימושיות\""</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"הפעלת ההצעות השימושיות"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"המכשיר חייב לתמוך בתכונה \"הצעות שימושיות\""</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"התכונה \"הצעות שימושיות\" לא זמינה במכשיר הזה"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6989971709658915140) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (4752064406886906643) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (2608806861948503807) -->
-    <skip />
-    <!-- no translation found for ras_store_details_title (6596931503438352871) -->
-    <skip />
-    <!-- no translation found for ras_store_details_summary (8900736891546561159) -->
-    <skip />
-    <!-- no translation found for ras_store_info_title (739588340286900622) -->
-    <skip />
-    <!-- no translation found for ras_store_info_summary (8665548671297148059) -->
-    <skip />
-    <!-- no translation found for ras_store_description_text (2322267269546801065) -->
-    <skip />
-    <!-- no translation found for ras_store_learn_more_text (5385508514493941614) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"אפליקציות מקושרות"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"אפשר לבחור את האפליקציות שישמשו את ההצעות השימושיות כדי להציע הצעות"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"אפליקציות שישמשו את ההצעות השימושיות"</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"פרטי החנות"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"‏חנות האפליקציות הזו רשומה ב-Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"פרטי החנות"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"תנאים, מדיניות ותמיכה לגבי החנות"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"‏חנות האפליקציות הזו רשומה ב-Android ויכולה להתקין ולנהל אפליקציות במכשיר שלך המפתח מנהל את כל הביקורות, ההורדות והעדכונים של האפליקציה."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"מידע נוסף"</string>
 </resources>

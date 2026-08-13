@@ -138,7 +138,7 @@ class AppBubbleNotificationSettingsApiScreen :
 
     companion object {
         const val KEY = "app_bubble_notification_settings"
-        const val PREFERENCE_KEY = "app_bubble_setting"
+        const val PREFERENCE_KEY = "prf_app_bubble_notification"
     }
 }
 // LINT.ThenChange(AppBubbleNotificationSettings.java, BubblePreferenceController.java)

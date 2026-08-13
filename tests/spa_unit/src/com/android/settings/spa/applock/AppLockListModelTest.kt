@@ -202,6 +202,33 @@ class AppLockListModelTest {
     }
 
     @Test
+    fun filter_lockedAtTop_stateUnchanged_returnsSameRecordInstance() = runTest {
+        val app =
+            ApplicationInfo().apply {
+                packageName = "com.test"
+                isAppLockSupported = true
+                isAppLockEnabled = false
+            }
+        val record =
+            AppLockRecord(
+                app = app,
+                label = app.packageName,
+                controller = mock(),
+                lastTimeUsed = 0L,
+            )
+        val recordListFlow = flowOf(listOf(record))
+
+        val initialList =
+            model.filter(flowOf(0), SpinnerItem.LockedAtTop.ordinal, recordListFlow).first()
+
+        // Filter call when option remains LockedAtTop and state is unchanged.
+        val updatedList =
+            model.filter(flowOf(0), SpinnerItem.LockedAtTop.ordinal, recordListFlow).first()
+
+        assertThat(updatedList[0]).isSameInstanceAs(initialList[0])
+    }
+
+    @Test
     fun filter_recentAllOptions_doNotReloadAppLockEnabledInitiallySnapshot() = runTest {
         val app =
             ApplicationInfo().apply {

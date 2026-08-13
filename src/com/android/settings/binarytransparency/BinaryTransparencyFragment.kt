@@ -145,7 +145,6 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         private const val FOOTER_PREFERENCE_KEY = "abt_footer_preference_key"
 
         const val CERTIFIED_BUILD_KEY = "abt_official_certified_build_preference_group"
-        const val BUILD_PREVALENCE_KEY = "abt_build_prevalence_preference_group"
         const val BOOTLOADER_LOCKED_KEY = "abt_bootloader_locked_preference_group"
         const val BOOT_STATE_KEY = "abt_boot_state_preference_group"
     }
