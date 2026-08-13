@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"إعادة التشغيل"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"إلغاء"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"‏وضع Bluetooth LE Audio"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"الخيارات المتقدمة"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"‏إظهار خيار تفعيل LE Audio أو إيقافه في تفاصيل الجهاز"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"‏استبعاد القائمة المسموح بها لتطبيق Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"‏استخدِم تطبيق LE Audio تلقائيًا حتى إذا لم يتم التأكّد من توافق الجهاز الملحق مع معايير القائمة المسموح بها."</string>
@@ -2222,7 +2221,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"السماح بعرض مفتاح التحكّم في لوحة المفاتيح على شريط التنقّل، عند اختيار حقل إدخال"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"تطبيقات لوحة المفاتيح"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"إعدادات اللغة والتطبيقات في <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"أساليب الإدخال، تطبيقات لوحة المفاتيح، لغات لوحة المفاتيح، تخطيطات لوحة المفاتيح"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"تطبيقات لوحة المفاتيح المتاحة"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"الخيارات"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"تسهيل الاستخدام"</string>
@@ -2526,10 +2525,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"‏MAP لفلترة سجلّ التتبع لواجهة تحكم مضيف البلوتوث"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"ضبط وضع الفلترة (إيقاف البلوتوث ثم تفعيله لتصبح التغييرات سارية)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"لتغيير هذا الخيار، يجب ضبط وضع سجلّ التتبع لواجهة تحكم مضيف البلوتوث على \"تم تفعيل الفلترة\""</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"فرض اكتشاف الخدمات"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"‏يمكنك تسجيل قاعدة بيانات GATT في سجلّات عبر شبكة غير سلكيّة"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"هو قارئ شاشة مُصمَّم في الأساس للأشخاص الذين يعانون فقدان البصر أو ضعفه."</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"يمكنك النقر على عناصر على شاشتك لتتم قراءتها بصوت عالٍ"</string>
@@ -3810,10 +3807,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"‏بلوتوث وAndroid Auto ووضع القيادة"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"‏البلوتوث وAndroid Auto وNFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"‏بلوتوث وAndroid Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"التفاعل الآلي مع الشاشة"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"‏‫%1$s،‏ %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"الجهاز والملحقات"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"لوحة لمس، لوحة مفاتيح، شاشة، صوت، طباعة"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"السطوع، اللون، المظهر الداكن، شاشة القفل، نص"</string>
@@ -6063,6 +6058,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"هل تريد السماح بالوصول إلى جهات الاتصال وسجلّ المكالمات؟"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"يريد جهاز يتضمّن بلوتوث، اسمه <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>، الوصول إلى جهات الاتصال وسجلّ المكالمات. يتضمن ذلك الوصول إلى بيانات عن المكالمات الواردة والصادرة.\n\nلم يتم ربطك بالجهاز <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> في السابق."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"السطوع"</string>
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"سطوع الشاشة الداخلية"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"قفل الشاشة"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"المظهر"</string>
     <string name="category_name_color" msgid="937514550918977151">"اللون"</string>
@@ -6475,10 +6471,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"التطبيقات المحظورة (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"تطبيقات بقيود على الاستخدام (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"جميع التطبيقات"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"ما مِن تطبيقات محظورة"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"ما مِن تطبيقات بحدود زمنية"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{دقيقة واحدة}zero{‫# دقيقة}two{دقيقتان}few{‫# دقائق}many{‫# دقيقة}other{‫# دقيقة}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{ساعة واحدة}zero{‫# ساعة}two{ساعتان}few{‫# ساعات}many{‫# ساعة}other{‫# ساعة}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"‫<xliff:g id="HOURS">%1$s</xliff:g>: <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6705,28 +6699,30 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"الأحدث، الشاشة الرئيسية، رجوع"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ميزة \"فتح القفل تلقائيًا\" غير متاحة"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏يجب إعداد قفل الشاشة لاستخدام ميزة \"حماية شريحة SIM\" مع ميزة \"فتح القفل تلقائيًا\". وسيظل بإمكانك استخدام ميزة \"فتح القفل يدويًا\" لحماية شريحة SIM."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"بث صوتي"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"إضافة صورة"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"قناة خاصة"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"عند تفعيل هذا الإعداد، سيُطلب من المستخدمين إدخال كلمة مرور"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"اسم البث"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"بث صوتي"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"كلمة المرور"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"ميكروفون الجهاز"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"ميكروفون سلكي"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"جارٍ البث"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"يجب أن يكون طول كلمة المرور بين ٤ و١٦ حرفًا، وأن تتضمّن أحرفًا وأرقامًا ورموزًا فقط"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"بدء"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"إنهاء"</string>
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"بدء البث"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"إيقاف البث"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"كتم الصوت"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"إعادة الصوت"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"عرض كلمة المرور"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"البلوتوث غير مفعّل"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"تعذّر اختيار صورة"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"لن يدير التطبيق \"<xliff:g id="APP_NAME">%1$s</xliff:g>\"‏ \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\" بعد الآن"</string>
     <string name="associated_device_title" msgid="705288637627531284">"الأجهزة المصاحبة"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"يمكنك التحكّم في ميزات مثل \"التفاعل الآلي مع الشاشة\""</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"\"التفاعل الآلي مع الشاشة\" من خلال جهاز آخر"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"السماح بـ \"الأتمتة بالذكاء الاصطناعي\" وفقًا للسياق"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"المساعدة الاستباقية"</string>

@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Käynnistä uudelleen"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Peru"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Bluetooth LE Audio ‑tila"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Lisäasetukset"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Näytä LE Audio ‑valitsin laitetiedoissa"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Ohita Bluetooth LE Audio ‑sallitut"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Käytä oletuksena LE Audiota, vaikka LE Audio ‑lisälaitteen ei olisi vahvistettu täyttävän sallitut-listan kriteerejä."</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Salli näppäimistön vaihtopainikkeen näkyminen navigointipalkissa, kun syötekenttä on valittu"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Näppäimistösovellukset"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Kieli- ja sovellusasetukset: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Käytettävät näppäimistösovellukset"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Vaihtoehdot"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Saavutettavuus"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetoothin HCI-tarkkailulokin suodatus: MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Aseta suodatus. (Laita Bluetooth pois päältä ja uudelleen päälle, jotta muutokset tulevat voimaan.)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Valitse Bluetoothin HCI-tarkkailulokin tilaksi \"Enabled Filtered\", jotta voit muuttaa tätä"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Pakota palvelun löytyminen"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Tallenna GATT-tietokanta OTA-lokeihin"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Näytönlukuohjelma ensisijaisesti näkövammaisille ja heikkonäköisille"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Napauta kohteita näytöllä, niin ne luetaan ääneen"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, ajotila"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automaatio"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Laite ja lisävarusteet"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Kosketuslevy, näppäimistö, näyttö, ääni, tulostus"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Kirkkaus, väri, tumma teema, lukitusnäyttö, teksti"</string>
@@ -4029,7 +4025,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Oma"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Laita päälle nyt"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Laita pois päältä"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Salli tila <xliff:g id="MODE">%1$s</xliff:g>"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Salli <xliff:g id="MODE">%1$s</xliff:g>-tila"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Tilaa ei löytynyt"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Keskeytysten rajoittaminen"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Estä keskeytykset ja häiriöt"</string>
@@ -4941,7 +4937,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"Ylläpidä yhteystietoja"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"yhteystiedot, ihmiset, osoitekirja"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Salli pääsy kaikkien yhteystietojen ylläpitoa varten"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Salli sovelluksen lukea, muokata ja poistaa kaikkia yhteystietoja tällä laitteella, mukaan lukien yhdistetyillä tallennuslaitteilla. Sovellus voi myös päästä yhteyshenkilöiden tietoihin, jotka on saatu eri sovelluksista. Jos lupa myönnetään, sovellus voi käyttää yhteystietoja milloin tahansa."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Salli sovelluksen lukea, muokata ja poistaa kaikkia yhteystietoja tällä laitteella, mukaan lukien yhdistetyillä tallennuslaitteilla. Sovellus voi myös päästä yhteyshenkilöiden tietoihin, jotka on saatu eri sovelluksista. Jos lupa myönnetään, sovellus voi päästä yhteystietoihin milloin tahansa."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Salli pääsy tiedostojen ylläpitoa varten"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Salli sovelluksen lukea, muokata ja poistaa kaikkia tiedostoja tällä laitteella ja yhdistetyillä tallennuslaitteilla. Jos sallit tämän, sovelluksella on pääsy tiedostoihin ilman, että sinulle ilmoitetaan asiasta erikseen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Voi päästä kaikkiin tiedostoihin"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Sallitaanko pääsy yhteystietoihin ja puhelulokiin?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Bluetooth-laite, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, pyytää pääsyä yhteystietoihisi ja puhelulokiisi. Tämä sisältää datan saapuvista ja lähtevistä puheluista.\n\n<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> ei ole ennen ollut yhteydessä laitteeseesi."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Kirkkaus"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Lukitusnäyttö"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Ulkoasu"</string>
     <string name="category_name_color" msgid="937514550918977151">"Väri"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Estetty (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Rajoituksia (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Kaikki sovellukset"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Ei estettyjä sovelluksia"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Ei aikarajoituksia sisältäviä sovelluksia"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Viimeaikaiset, etusivu, takaisin."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automaattinen lukituksen avaus ei ole saatavilla"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM-suojauksen käyttö automaattisella lukituksen avauksella edellyttää näytön lukitusta. Voit yhä suojata SIM-kortin manuaalisella lukituksen avauksella."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Lisää kuva"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Yksityinen kanava"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Jos laitat tämän päälle, käyttäjien on lisättävä salasana"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Lähetyksen nimi"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Salasana"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Laitteen mikrofoni"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Langallinen mikrofoni"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Lähettää"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Salasanassa on oltava 4–16 merkkiä, ja siinä voi olla vain kirjaimia, numeroita ja symboleita"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Aloita"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Lopeta"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Mykistä"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Poista mykistys"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Näytä salasana"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth pois päältä"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Kuvan valinta epäonnistui"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Sovellus <xliff:g id="APP_NAME">%1$s</xliff:g> ei enää hallinnoi tiliä <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Kumppanilaitteet"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Ohjaa ominaisuuksia, kuten näytön automaatiota"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Laitteidenvälinen näytön automaatio"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Salli sisällön mukainen tekoälyautomaatio"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiivinen avustus"</string>

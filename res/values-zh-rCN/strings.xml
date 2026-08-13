@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"重启"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"取消"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"蓝牙 LE 音频模式"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"高级"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"在“设备详细信息”中显示 LE 音频切换开关"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"绕过蓝牙 LE 音频许可名单"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"默认使用 LE 音频，即使 LE 音频外围设备尚未通过验证，不符合列入许可名单的条件，也是如此。"</string>
@@ -394,8 +393,8 @@
     <string name="keywords_time_feedback" msgid="929965356597294030">"反馈, 错误, 时间, 区域, 时区, feedback, bug, time, zone, timezone"</string>
     <string name="lock_after_timeout" msgid="8682769000437403444">"自动熄屏多久后锁定"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"空闲 <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>后"</string>
-    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"超时后立即锁定（“<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>”让屏幕保持解锁状态时除外）"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"自动熄屏 <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>后（“<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>”让屏幕保持解锁状态时除外）"</string>
+    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"超时后立即锁定（除非因“<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>”而保持解锁状态）"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"自动熄屏 <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>后（除非因“<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>”而保持解锁状态）"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"添加锁屏界面上显示的文字"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"无"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"例如，小明的 Android 设备。"</string>
@@ -421,9 +420,9 @@
     <string name="safety_center_summary" msgid="3554867379951053869">"应用安全性、设备锁定、权限"</string>
     <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"已添加面孔"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"需要设置"</string>
-    <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"添加面孔"</string>
+    <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"添加人脸"</string>
     <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"面孔"</string>
-    <string name="security_settings_face_profile_preference_title_new" msgid="685550153608106166">"使用面孔解锁工作资料"</string>
+    <string name="security_settings_face_profile_preference_title_new" msgid="685550153608106166">"人脸（工作资料）"</string>
     <string name="private_space_face_unlock_title_new" msgid="2079622608951402509">"使用面孔解锁私密空间"</string>
     <string name="security_settings_face_enroll_education_title_unlock_disabled" msgid="8810954233979716906">"使用您的面孔进行身份验证"</string>
     <string name="security_settings_face_enroll_education_message" msgid="4308030157487176799"></string>
@@ -458,7 +457,7 @@
     <string name="security_settings_face_enroll_done" msgid="3048687969498187442">"完成"</string>
     <string name="security_settings_face_enroll_must_re_enroll_subtitle" msgid="3584740139535177961">"提升该功能的安全性和效果"</string>
     <string name="security_settings_face_description" msgid="4978624729863151372"></string>
-    <string name="security_settings_face_settings_face_category" msgid="60058016983772899">"面孔"</string>
+    <string name="security_settings_face_settings_face_category" msgid="60058016983772899">"人脸"</string>
     <string name="security_settings_face_settings_use_face_to_category" msgid="3349153603335284583">"刷脸执行以下操作："</string>
     <string name="security_settings_face_settings_require_attention" msgid="4395309855914391104">"需要睁开双眼"</string>
     <string name="security_settings_face_settings_gaze" msgid="7539766717836085281"></string>
@@ -466,14 +465,14 @@
     <string name="security_settings_face_settings_require_confirmation" msgid="6603039421004198334">"一律需要确认"</string>
     <string name="security_settings_face_settings_remove_face_model" msgid="812920481303980846">"删除脸部模型"</string>
     <string name="security_settings_face_settings_remove_dialog_title" msgid="2899669764446232715">"要删除脸部模型吗？"</string>
-    <string name="security_settings_face_add" msgid="3118249538477856897">"添加面孔"</string>
+    <string name="security_settings_face_add" msgid="3118249538477856897">"添加人脸"</string>
     <string name="security_settings_fingerprint" msgid="6387775386189204201">"指纹"</string>
     <string name="security_settings_fingerprint_title" msgid="7564944192711394896">"指纹"</string>
     <string name="security_settings_category_use_fingerprint" msgid="4273932435979772330">"使用指纹执行以下操作："</string>
     <string name="security_settings_fingerprint_preference_title" msgid="2484965173528415458">"指纹"</string>
     <string name="security_settings_fingerprint_settings_preferences_category" msgid="8975029409126780752">"使用指纹解锁时"</string>
-    <string name="security_settings_work_fingerprint_preference_title" msgid="2076006873519745979">"工作资料指纹"</string>
-    <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"使用指纹解锁工作资料"</string>
+    <string name="security_settings_work_fingerprint_preference_title" msgid="2076006873519745979">"指纹（工作资料）"</string>
+    <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"指纹（工作资料）"</string>
     <string name="fingerprint_check_enrolled_title" msgid="1007921571704991108">"查看已注册的指纹"</string>
     <string name="fingerprint_add_title" msgid="1837610443487902050">"添加指纹"</string>
     <string name="security_settings_fingerprint_preference_summary" msgid="8486134175759676037">"{count,plural, =1{已添加指纹}other{已添加 # 个指纹}}"</string>
@@ -2038,7 +2037,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"显示资料解锁图案"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"点按时振动"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"按下电源按钮后即刻锁定"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"“<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>”让屏幕保持解锁状态时除外"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"除非因“<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>”而保持解锁状态"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"设置解锁图案"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"更改解锁图案"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"如何绘制解锁图案"</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"选中输入框时，允许在导航栏中显示键盘切换按钮"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"键盘应用"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>的语言和应用设置"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"可用的键盘应用"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"选项"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"无障碍功能"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"蓝牙 HCI 信息收集日志过滤 MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"设置过滤模式。（停用并启用蓝牙，使更改生效）"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"将蓝牙 HCI 信息收集日志模式设为“已启用‘已过滤’”，以更改此选项"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"强制服务发现"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"在空中日志中捕获 GATT 数据库"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"主要适用于盲人和视力不佳者的屏幕阅读器"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"点按屏幕上的内容即可让系统大声朗读出来"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"蓝牙、Android Auto、驾车模式"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"蓝牙、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"蓝牙、Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"自动化操作"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s，%2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"设备和配件"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"触控板、键盘、显示屏、声音、打印"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"亮度、颜色、深色主题、锁屏、文本"</string>
@@ -4628,7 +4624,7 @@
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"没有任何信息。"</string>
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 保护机制认证"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已认证"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未经认证"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未认证"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"此设备已通过 Android 兼容性测试，可以安全地运行 Google 和 Play 商店的应用。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"您的设备未获得 Play 保护机制认证，可能无法有效抵御安全威胁。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"详细了解 Play 保护机制认证"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"要允许访问通讯录和通话记录吗？"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"蓝牙设备“<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>”想要访问您的通讯录和通话记录，包括有关来电和去电的数据。\n\n您之前没有连接过“<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>”。"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"亮度"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"锁定显示屏"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"外观"</string>
     <string name="category_name_color" msgid="937514550918977151">"颜色"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"已屏蔽（<xliff:g id="COUNT">%1$d</xliff:g> 个）"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"有限制（<xliff:g id="COUNT">%1$d</xliff:g> 个）"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"所有应用"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"没有被屏蔽的应用"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"没有任何应用有使用时间限制"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# 分钟}other{# 分钟}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# 小时}other{# 小时}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近、主屏幕、返回。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自动解锁功能不可用"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必须设置屏锁，才能使用支持自动解锁的 SIM 卡保护功能。您仍可通过手动解锁来保护您的 SIM 卡。"</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"语音广播"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"添加图片"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私密频道"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"开启此设置后，用户将需要输入密码"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"广播名称"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"语音广播"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"密码"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"设备麦克风"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"有线麦克风"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"正在广播"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"您的密码必须包含 4–16 个字符，并且只能使用字母、数字和符号"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"开始"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"结束"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"静音"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"取消静音"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"显示密码"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"蓝牙已关闭"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"图片选择失败"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”将不再管理“<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”"</string>
     <string name="associated_device_title" msgid="705288637627531284">"配套设备"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"控制屏幕自动化操作等功能"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"跨设备屏幕自动化操作"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"允许使用场景感知型 AI 自动化功能"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"主动协助"</string>

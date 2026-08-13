@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"रिस्टार्ट गर्नुहोस्"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"रद्द गर्नुहोस्"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"ब्लुटुथ लो इनर्जी अडियो मोड"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"उन्नत"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"डिभाइसको विवरणमा LE अडियोको टगल देखाउनुहोस्"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"ब्लुटुथ लो इनर्जी अडियोको श्वेतसूची बाइपास गर्नुहोस्"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"LE अडियो पेरिफरलले श्वेतसूचीको मापदण्ड पूरा गर्छ भन्ने कुरा पुष्टि नगरिए तापनि LE अडियो डिफल्ट रूपमा प्रयोग गर्नुहोस्।"</string>
@@ -2222,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"कुनै इन्पुट फिल्ड चयन गरिएका बेला नेभिगेसन बारमा किबोर्ड बदल्ने बटन देखाउने अनुमति दिनुहोस्"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"किबोर्ड एपहरू"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> का भाषा तथा एपसम्बन्धी सेटिङ"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"उपलब्ध किबोर्ड एपहरू"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"विकल्पहरू"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"एक्सेसिबिलिटी सुविधा"</string>
@@ -2526,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"ब्लुटुथ HCI स्नुप लग फिल्टरिङ MAP"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"फिल्टर गर्ने मोड सेट गर्नुहोस्। (परिवर्तनहरू लागू गर्न ब्लुटुथ अफ गरी फेरि अन गर्नुहोस्)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"यो विकल्प बद‌ल्न ब्लुटुथ HCI स्नुप लग मोड सेट गरी \"अन गरिएको\" र \"फिल्टर गरिएको\" बनाउनुहोस्"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"सेवा खोज्ने प्रक्रिया जबरजस्ती सुरु गर्नुहोस्"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"ताररहित लगमा GATT डेटाबेस क्याप्चर गर्नुहोस्"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"विशेष गरी दृष्टिविहीन र आँखा कम देख्ने मान्छेहरूका लागि उपयोगी स्क्रिन रिडर"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"ठुलो आवाजमा सुन्न आफ्नो स्क्रिनमा भएका वस्तुहरूमा ट्याप गर्नुहोस्"</string>
@@ -3810,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ब्लुटुथ, Android Auto, ड्राइभिङ मोड"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ब्लुटुथ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ब्लुटुथ, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"अटोमेसन"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"डिभाइस तथा एक्सेसरीहरू"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"टचप्याड, किबोर्ड, डिस्प्ले, साउन्ड, प्रिन्ट"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ब्राइटनेस, रङ, अँध्यारो थिम, लक स्क्रिन, टेक्स्ट"</string>
@@ -6059,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"यस यन्त्रलाई तपाईंका कन्ट्याक्टहरू र कल लग एक्सेस गर्न हो?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"ब्लुटुथ चल्ने <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> नामक डिभाइस तपाईंका कन्ट्याक्टहरू र कल लग एक्सेस गर्न चाहन्छ। कल लगमा तपाईंका आगमन तथा बहिर्गमन कलसम्बन्धी डेटा समावेश हुन्छ।\n\nतपाईंले यसअघि आफ्नो डिभाइस <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> सँग कनेक्ट गर्नुभएको छैन।"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"ब्राइटनेस"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"लक डिस्प्ले"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"स्वरूप"</string>
     <string name="category_name_color" msgid="937514550918977151">"रङ"</string>
@@ -6471,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ब्लक गरिएका (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"सीमा तोकिएका (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"सबै एपहरू"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"कुनै पनि एप ब्लक गरिएको छैन"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"कुनै पनि एपमा समयको सीमा तोकिएको छैन"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# मिनेट}other{# मिनेट}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# घण्टा}other{# घण्टा}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6678,8 +6674,8 @@
     <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"सिरानमा लक गरिएको छ"</string>
     <string name="app_lock_sort_recent" msgid="2988692809366120111">"हालसालैका"</string>
     <string name="app_lock_sort_all" msgid="5855051070079773694">"सबै"</string>
-    <string name="app_lock_locked_header" msgid="1308536486038625082">"लक गरिएको छ"</string>
-    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"लक गरिएको छैन"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"लक गरिएका"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"लक गरिएका"</string>
     <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"आफ्ना एपहरू अनधिकृत रूपमा एक्सेस हुनबाट तुरुन्तै रोक्नुहोस्"</string>
     <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"एप लकले तपाईंको PIN प्रयोग गरी तपाईंका एपहरू सुरक्षित राख्छ"</string>
     <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"एप लकले तपाईंको प्याटर्न प्रयोग गरी तपाईंका एपहरू सुरक्षित राख्छ"</string>
@@ -6701,28 +6697,32 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"हालसालैका, होम, पछाडि।"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"स्वतः अनलक गर्ने सुविधा उपलब्ध छैन"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"स्वतः अनलक हुने SIM को सुरक्षा प्रयोग गर्न स्क्रिन लक सेटअप गर्नु पर्ने हुन्छ। तपाईं आफ्नो SIM सुरक्षित राख्न म्यानुअल अनलक प्रयोग गर्न भने सक्नुहुन्छ।"</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"फोटो हाल्नुहोस्"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"निजी च्यानल"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"तपाईंले यो सुविधा अन गर्नुभयो भने प्रयोगकर्ताहरूले पासवर्ड हाल्नु पर्ने हुन्छ"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ब्रोडकास्टको नाम"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"पासवर्ड"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"डिभाइसको माइक"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"तारयुक्त माइक"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"ब्रोडकास्ट गरिँदै छ"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"तपाईंको पासवर्डमा अनिवार्य रूपमा ४ देखि १६ वर्ण हुनु पर्छ र त्यसमा अक्षर, अङ्क र सङ्केतहरू मात्र प्रयोग गरिनु पर्छ"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"सुरु गर्नुहोस्"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"अन्त्य गर्नुहोस्"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"म्युट गर्नुहोस्"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"अनम्युट गर्नुहोस्"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"पासवर्ड देखाउनुहोस्"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ब्लुटुथ अफ छ"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"फोटो चयन गर्न सकिएन"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> एपले अबदेखि <xliff:g id="DEVICE_NAME">%2$s</xliff:g> व्यवस्थापन गर्ने छैन"</string>
     <string name="associated_device_title" msgid="705288637627531284">"सहयोगी डिभाइसहरू"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"स्क्रिन अटोमेसन जस्ता सुविधाहरू नियन्त्रण गर्नुहोस्"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"क्रस-डिभाइस स्क्रिन अटोमेसन"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"सन्दर्भ बुझ्ने AI अटोमेसनलाई अनुमति दिनुहोस्"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"प्रोएक्टिभ एसिस्टेन्स"</string>

@@ -72,8 +72,7 @@
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth-i"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Aktivizo automatikisht nesër"</string>
     <string name="bluetooth_screen_auto_on_summary" msgid="1490150818921417875">"Nëse çaktivizon Bluetooth-in, ai aktivizohet sërish nesër"</string>
-    <!-- no translation found for bluetooth_screen_nearby_devices_group_title (8586587576939898937) -->
-    <skip />
+    <string name="bluetooth_screen_nearby_devices_group_title" msgid="8586587576939898937">"Pajisja e disponueshme në afërsi"</string>
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"Çifto anën e djathtë"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"Çifto anën e majtë"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"Çifto anën tjetër"</string>
@@ -160,8 +159,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"Kërkesë për qasje në mesazhe"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"E dukshme si \"<xliff:g id="DEVICE_NAME">^1</xliff:g>\" për pajisjet e tjera"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Aktivizo Bluetooth-in për t\'u lidhur me pajisje të tjera."</string>
-    <!-- no translation found for bluetooth_previously_connected_devices_off (6157044452496723671) -->
-    <skip />
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Aktivizo Bluetooth-in për të parë të gjitha pajisjet e ruajtura"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Pajisjet e tua"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Çifto pajisjen e re"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Çaktivizo shkarkimin e harduerit të Bluetooth A2DP"</string>
@@ -171,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Rinis"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Anulo"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Modaliteti i Bluetooth LE Audio"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Të përparuara"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Shfaq çelësin për LE Audio te \"Detajet e pajisjes\""</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Anashkalo \"Listën e lejimeve\" të Bluetooth LE Audio"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Përdor LE Audio si parazgjedhje edhe nëse LE Audio periferike nuk është verifikuar se i ka plotësuar kriteret e \"Listës së lejimeve\"."</string>
@@ -843,16 +840,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Motivi"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"Kodi PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Fjalëkalimi"</string>
-    <!-- no translation found for unlock_disable_frp_warning_title (3046246176796242924) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_screen_lock (7298291567480397045) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face (7647540083442037801) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_fingerprint (5488612664896646879) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (2323894579488547221) -->
-    <skip />
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Të hiqet kyçja e ekranit?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Nëse heq kyçjen e ekranit, të dhënat e tua nuk do të mbrohen nëse pajisja jote humbet ose vidhet.\n\nVeçoritë dhe aplikacionet që kërkojnë vërtetimin, si p.sh. mbrojtja nga vjedhja, portofoli yt ose pagesa pa kontakt, mund të mos funksionojnë siç duhet."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Nëse heq kyçjen e ekranit, \"Shkyçja me fytyrë\" do të çaktivizohet. Të dhënat e tua nuk do të mbrohen nëse pajisja jote humbet ose vidhet.\n\nVeçoritë dhe aplikacionet që kërkojnë vërtetimin, si p.sh. mbrojtja nga vjedhja, portofoli yt ose pagesa pa kontakt, mund të mos funksionojnë siç duhet."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Nëse heq kyçjen e ekranit, \"Shkyçja me gjurmën e gishtit\" do të çaktivizohet. Të dhënat e tua nuk do të mbrohen nëse pajisja jote humbet ose vidhet.\n\nVeçoritë dhe aplikacionet që kërkojnë vërtetimin, si p.sh. mbrojtja nga vjedhja, portofoli yt ose pagesa pa kontakt, mund të mos funksionojnë siç duhet."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Nëse heq kyçjen e ekranit, \"Shkyçja me fytyrë\" dhe \"Shkyçja me gjurmën e gishtit\" do të çaktivizohen. Të dhënat e tua nuk do të mbrohen nëse pajisja jote humbet ose vidhet.\n\nVeçoritë dhe aplikacionet që kërkojnë vërtetimin, si p.sh. mbrojtja nga vjedhja, portofoli yt ose pagesa pa kontakt, mund të mos funksionojnë siç duhet."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Të hiqet mbrojtja e profilit?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Veçoritë e mbrojtjes së pajisjes nuk do të funksionojnë pa kyçjen tënde të ekranit."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Veçoritë e mbrojtjes së pajisjes nuk do të funksionojnë pa kyçjen tënde të ekranit.<xliff:g id="EMPTY_LINE">
@@ -2229,7 +2221,8 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Lejo që butoni i ndërruesit të tastierës të shfaqet në shiritin e navigimit kur zgjidhet një fushë hyrjeje"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Aplikacionet e tastierës"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Cilësimet e gjuhës dhe aplikacionit për <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
+    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
+    <skip />
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Apl. e disponueshme të tastierës"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Opsionet"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Qasshmëria"</string>
@@ -2533,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Filtrimi i hartës së identifikimit të përgjimit të Bluetooth HCI"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Cakto modalitetin e filtrimit. (Çaktivizo dhe aktivizo Bluetooth që ndryshimet të zbatohen)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Cakto modalitetin e identifikimit të përgjimit të Bluetooth HCI në filtrim aktiv për ta ndryshuar"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Detyro zbulimin e shërbimit"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Regjistro bazën e të dhënave të GATT në evidencat përmes valëve"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Një lexues i ekranit kryesisht për personat e verbër dhe me shikim të dobët"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Trokit artikujt në ekran për t\'i dëgjuar të lexuar me zë të lartë"</string>
@@ -3290,110 +3281,60 @@
     <string name="cellular_security_summary" msgid="1893770670709928113">"Lloji i rrjetit, enkriptimi, kontrollet e njoftimeve"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Këto cilësime ndihmojnë për t\'i mbrojtur telefonatat, mesazhet dhe të dhënat e tua nga rrjetet e papërditësuara ose të paenkriptuara që mund të të ekspozojnë ndaj mbikëqyrjes ose vjedhjes së të dhënave."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Siguria e rrjetit celular"</string>
-    <!-- no translation found for cellular_security_notifications (5788068169040491186) -->
-    <skip />
+    <string name="cellular_security_notifications" msgid="5788068169040491186">"Njoftimet dhe siguria"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Njoftimet e rrjetit"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Merr njoftime kur pajisja jote lidhet me një rrjet të paenkriptuar ose kur një rrjet regjistron ID-në unike të pajisjes ose të kartës SIM"</string>
-    <!-- no translation found for cellular_security_2G_network_generation_header (4567150840947599522) -->
-    <skip />
+    <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Gjenerimet e rrjeteve"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Mbrojtja ndaj rrjetit 2G shmang rrjetet 2G, të cilat janë më pak të sigurta. Kjo mund të kufizojë lidhshmërinë në disa vende. 2G lejohet gjithmonë për telefonatat e urgjencës, por telefonatat mund të mos lidhen nëse po udhëton me roaming në nivel ndërkombëtar."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Mbrojtja ndaj rrjetit 2G"</string>
-    <!-- no translation found for cellular_security_information_item_summary (8413962576606891572) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_title (8594965787760153833) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_summary (4509390039150928988) -->
-    <skip />
-    <!-- no translation found for security_timeline_event_time_sim_name (6475530387969028537) -->
-    <skip />
-    <!-- no translation found for cellular_security_information_title (2597573792789527526) -->
-    <skip />
-    <!-- no translation found for cellular_security_information_summary (7479436427999943285) -->
-    <skip />
-    <!-- no translation found for cellular_2g_encryption_title (2033965801156695973) -->
-    <skip />
-    <!-- no translation found for cellular_3g_encryption_title (2756530714732644261) -->
-    <skip />
-    <!-- no translation found for cellular_4g_encryption_title (8013893044420881557) -->
-    <skip />
-    <!-- no translation found for cellular_5g_encryption_title (8594212560093019339) -->
-    <skip />
-    <!-- no translation found for call_sms_encryption_title (7256542653650698571) -->
-    <skip />
-    <!-- no translation found for data_encryption_title (4266397614929675619) -->
-    <skip />
-    <!-- no translation found for call_initiation_encryption_title (7526724816571961508) -->
-    <skip />
-    <!-- no translation found for call_data_encryption_title (3706805816419381138) -->
-    <skip />
-    <!-- no translation found for emergency_call_initiation_encryption_title (1780569654336811782) -->
-    <skip />
-    <!-- no translation found for emergency_call_data_encryption_title (2035288226756445953) -->
-    <skip />
-    <!-- no translation found for data_authentication_encryption_title (207829004187122085) -->
-    <skip />
-    <!-- no translation found for data_transfer_encryption_title (2336551072624947713) -->
-    <skip />
-    <!-- no translation found for cellular_encryption_verification_summary (4916390237933984470) -->
-    <skip />
-    <!-- no translation found for encryption_algorithm_not_available (3925880660694926592) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_title (5329076488708840820) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (6667274870984773178) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (1362321308603984055) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (7553950117635925538) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (4158634197517812940) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (8903798935235320383) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (7505840276844055859) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (2116622097201651417) -->
-    <skip />
-    <!-- no translation found for cellular_security_unencrypted_network (4283240969663664762) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade (8981604947754622656) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (829102031110233672) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (8741583069110774571) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (6747570627089698136) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (8478800203499675673) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (6568431129662290601) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (9081603564931217475) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (7943366674738765966) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (6591775999121344004) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (5809789504619334822) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (2875379948001563034) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (6778672729273291459) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (5344225416995270079) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (416068750320364494) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_mitigated (1432891364950443293) -->
-    <skip />
-    <!-- no translation found for network_security_alert_format (3230879994172589137) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_no_results_found (3030275710309504505) -->
-    <skip />
-    <!-- no translation found for today (4745902324209127449) -->
-    <skip />
-    <!-- no translation found for yesterday (1333394122332676491) -->
-    <skip />
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"Karta SIM %1$s"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Kronologjia e sigurisë e kartës SIM"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Shiko listën e detajuar të ngjarjeve të sigurisë për kartat e tua SIM"</string>
+    <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Informacionet e sigurisë të <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ky është një përmbledhje e shifrave të enkriptimit për lidhjen aktuale nëpërmjet kësaj karte SIM. Nëse nuk është krijuar asnjëherë një lidhje duke përdorur një gjenerim të caktuar rrjeti, shifrat mund të mungojnë."</string>
+    <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Enkriptimi në 2G"</string>
+    <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Enkriptimi në 3G"</string>
+    <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Enkriptimi në 4G"</string>
+    <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"Enkriptimi në 5G"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Telefonata dhe mesazhe SMS (CS)"</string>
+    <string name="data_encryption_title" msgid="4266397614929675619">"Të dhënat (PS)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Nisja e telefonatës (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Të dhënat e telefonatës (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Nisja e telefonatës së urgjencës (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Të dhënat e telefonatës së urgjencës (RTP)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"Vërtetimi i të dhënave (NAS)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transferimi i të dhënave (AS)"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Shifra: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerifikimi: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Nuk ka"</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Kronologjia e sigurisë e kartës SIM"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Më poshtë janë të gjitha ngjarjet e sigurisë që ka zbuluar modemi yt celular. Mund t\'i filtrosh ngjarjet sipas kartës SIM, nëse ke disa karta SIM të instaluara dhe aktive."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Të gjitha kartat SIM"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Regjistrim i panjohur"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"Numri IMSI i regjistruar"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"Numri IMEI i regjistruar"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"Numri SUCI i regjistruar"</string>
+    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Lidhur me rrjetin e enkriptuar"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Lidhur me një rrjet të paenkriptuar"</string>
+    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Sulm me ulje të nivelit"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Sulmi me ulje të nivelit në 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Sulmi me ulje të nivelit në 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Sulmi me ulje të nivelit në 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Sulm me bllokim të dhënash"</string>
+    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"Sulm DoS"</string>
+    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Një stacion i rremë baze"</string>
+    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Sulm me bllokim"</string>
+    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Sulm me gjurmim vendndodhjeje"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Mesazh SMS i pavërtetuar"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Mesazh urgjence i pavërtetuar"</string>
+    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"nuk zbulohet më."</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"është zbuluar."</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"është zbuluar dhe bllokuar."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"është zbuluar dhe është zvogëluar."</string>
+    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Nuk u gjet asnjë rezultat"</string>
+    <string name="today" msgid="4745902324209127449">"Sot"</string>
+    <string name="yesterday" msgid="1333394122332676491">"Dje"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Enkriptimi"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Gjeneratat e rrjeteve"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Mund të konfigurosh çdo kartë të instaluar SIM për t\'u lidhur vetëm me rrjetet që mbështesin 3G, 4G dhe 5G. Karta SIM nuk do të lidhet me rrjete më të vjetra dhe të pasigurta 2G. Ky cilësim mund të kufizojë lidhjen tënde në rast se rrjeti i vetëm i disponueshëm është 2G. Në rast urgjence, mund të përdoret 2G."</string>
@@ -3858,8 +3799,7 @@
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, zona e qasjes për internet"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Pajisjet e lidhura"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth-i, çiftimi"</string>
-    <!-- no translation found for connected_devices_dashboard_desktop_summary (1469743321159687426) -->
-    <skip />
+    <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Transmetimi, printimi, ndarja, shërbimet e pajisjeve të ndërlidhura"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, modaliteti \"me makinë\", NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, modaliteti \"me makinë\""</string>
     <string name="connected_devices_dashboard_no_driving_mode_summary" msgid="7155882619333726331">"Bluetooth, NFC"</string>
@@ -3868,10 +3808,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, modaliteti \"me makinë\""</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automatizimi"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Pajisja dhe aksesorët"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Blloku me prekje, tastiera, ekrani, tingulli, printimi"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti"</string>
@@ -5065,16 +5003,11 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Lejo modifikimin e cilësimeve të sistemit"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Kjo leje e lejon një aplikacion të modifikojë cilësimet e sistemit."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Lejo nga ky burim"</string>
-    <!-- no translation found for install_other_apps_summary (6008229173681761523) -->
-    <skip />
-    <!-- no translation found for external_source_always_allow (8295755876016144844) -->
-    <skip />
-    <!-- no translation found for external_source_ask_every_time (3903100749829747758) -->
-    <skip />
-    <!-- no translation found for in_call_restricted_summary (714598201326562213) -->
-    <skip />
-    <!-- no translation found for install_apps_from_unknown_sources_warning (8425189713089905714) -->
-    <skip />
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Lejo që ky aplikacion të instalojë aplikacione të tjera"</string>
+    <string name="external_source_always_allow" msgid="8295755876016144844">"Lejo gjithmonë"</string>
+    <string name="external_source_ask_every_time" msgid="3903100749829747758">"Pyet çdo herë"</string>
+    <string name="in_call_restricted_summary" msgid="714598201326562213">"Këto cilësime nuk mund të ndryshohen gjatë një telefonate aktive."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Lejimi i këtij burimi për të instaluar aplikacione mund të vendosë pajisjen dhe të dhënat e tua në rrezik."</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Rrotullo dy herë për kamerën"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Hap aplikacionin e kamerës duke rrotulluar kyçin e dorës dy herë"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Madhësia e paraqitjes"</string>
@@ -5287,10 +5220,8 @@
     <string name="premium_sms_warning" msgid="2192300872411073324">"Mesazhet SMS premium mund të kushtojnë dhe do të rritin faturat e operatorit tënd celular. Nëse e aktivizon lejen për një aplikacion, do të mund të dërgosh mesazhe SMS premium me atë aplikacion."</string>
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS premium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Joaktiv"</string>
-    <!-- no translation found for bluetooth_pair_to_connect (8996443442578117734) -->
-    <skip />
-    <!-- no translation found for top_level_bluetooth_device_summary_multiple (1431973726419335778) -->
-    <skip />
+    <string name="bluetooth_pair_to_connect" msgid="8996443442578117734">"Çifto për të lidhur"</string>
+    <string name="top_level_bluetooth_device_summary_multiple" msgid="1431973726419335778">"{device_name} dhe {count,plural, =1{1 pajisje tjetër}other{# pajisje të tjera}}"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Lidhur me <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Pajisja \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" është lidhur"</string>
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Pajisja \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" është shkëputur"</string>
@@ -6124,6 +6055,8 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Të lejohet qasja te kontaktet dhe evidenca e telefonatave?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Një pajisje me Bluetooth, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, kërkon të ketë qasje te kontaktet dhe evidenca e telefonatave. Kjo përfshin të dhënat në lidhje me telefonatat hyrëse dhe dalëse.\n\nNuk je lidhur me <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> më parë."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Ndriçimi"</string>
+    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
+    <skip />
     <string name="category_name_lock_display" msgid="8310402558217129670">"Ekrani i kyçjes"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Paraqitja"</string>
     <string name="category_name_color" msgid="937514550918977151">"Ngjyra"</string>
@@ -6189,8 +6122,7 @@
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"Të harrohet <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"Harro"</string>
     <string name="virtual_device_companion_app_category" msgid="2795042145688252495">"Lidhja menaxhohet nga"</string>
-    <!-- no translation found for virtual_device_list_title (5409452081935694327) -->
-    <skip />
+    <string name="virtual_device_list_title" msgid="5409452081935694327">"Pajisjet virtuale"</string>
     <string name="uwb_settings_title" msgid="8578498712312002231">"Brezi ultra i gjerë (UWB)"</string>
     <string name="uwb_settings_summary" msgid="3074271396764672268">"Ndihmon për të identifikuar pozicionin e përafërt të pajisjeve në afërsi që kanë UWB"</string>
     <string name="uwb_settings_summary_airplane_mode" msgid="1328864888135086484">"Çaktivizo \"Modalitetin e aeroplanit\" për të përdorur UWB."</string>
@@ -6537,10 +6469,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bllokuar (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Me kufij (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Të gjitha aplikacionet"</string>
-    <!-- no translation found for supervision_manage_all_apps_no_blocked_apps (7518655314729087804) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_no_apps_with_limits (6456364109166723069) -->
-    <skip />
+    <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Nuk ka aplikacione të bllokuara"</string>
+    <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Nuk ka aplikacione me kufij për kohën"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min.}other{# min.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# orë}other{# orë}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> e <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
@@ -6551,10 +6481,8 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Pa kufi kohor"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Cakto kufirin kohor (OO:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
-    <!-- no translation found for supervision_time_picker_hours_content_description (1000278892601902559) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_content_description (2404060487138633030) -->
-    <skip />
+    <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# orë; rrëshqit shpejt lart ose poshtë për të rregulluar vlerën e orëve}other{# orë; rrëshqit shpejt lart ose poshtë për të rregulluar vlerën e orëve}}"</string>
+    <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minutë; rrëshqit shpejt lart ose poshtë për të rregulluar vlerën e minutave}other{# minuta; rrëshqit shpejt lart ose poshtë për të rregulluar vlerën e minutave}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detajet e aplikacionit"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Ndryshimet në këto cilësime të aplikacioneve zbatohen vetëm për këtë pajisje"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Aplikacionet e sistemit janë gjithmonë të disponueshme dhe nuk mund të kenë kufij kohorë ose të bllokohen"</string>
@@ -6769,57 +6697,47 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Të fundit, ekrani bazë, prapa."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Shkyçja automatike nuk ofrohet"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Kërkohet një kyçje ekrani për të përdorur mbrojtjen e kartës SIM me shkyçjen automatike. Mund të përdorësh përsëri shkyçjen manuale për të mbrojtur kartën tënde SIM."</string>
-    <string name="auracast_mic_title" msgid="1208026661890683592">"Transmetimi i zërit"</string>
-    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Shto një imazh"</string>
+    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Kanal privat"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Aktivizimi i kësaj veçorie do t\'u kërkojë përdoruesve të futin një fjalëkalim"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Emri i transmetimit"</string>
-    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Transmetimi i zërit"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Fjalëkalimi"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Mikrofoni i pajisjes"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Mikrofon me tel"</string>
-    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Po transmetohet"</string>
+    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
+    <skip />
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Fjalëkalimi yt duhet të përfshijë 4-16 karaktere dhe të përdorë vetëm shkronja, numra dhe simbole"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Fillo"</string>
-    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Fundi"</string>
+    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
+    <skip />
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Çaktivizo audion"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Aktivizo audion"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Shfaq fjalëkalimin"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth-i joaktiv"</string>
-    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Zgjedhja e imazhit dështoi"</string>
+    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
+    <skip />
+    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
+    <skip />
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikacioni <xliff:g id="APP_NAME">%1$s</xliff:g> nuk do të menaxhojë më <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (705288637627531284) -->
-    <skip />
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (3515602289652448224) -->
-    <skip />
+    <string name="associated_device_title" msgid="705288637627531284">"Pajisjet shoqëruese"</string>
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Kontrollo veçoritë si automatizimi i ekranit"</string>
+    <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automatizimi i ekranit në pajisjet e ndërlidhura"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Lejo automatizimin me IA në varësi të kontekstit"</string>
-    <!-- no translation found for associated_device_proactive_assistance_title (2087322568845777424) -->
-    <skip />
+    <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Ndihma proaktive"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sinkronizo të dhënat e kontekstit për shërbime të personalizuara"</string>
-    <!-- no translation found for associated_device_manage_accesses_title (185138734709705127) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_title (9190750453405410217) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_title (7819107280644123039) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (2056089243791420868) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (7361588764900156173) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (7304958659413016130) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (1387608144785601090) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_summary (5157496917562790045) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer (7346258403308040487) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_footer_devices (7292300077718679660) -->
-    <skip />
-    <!-- no translation found for cross_device_screen_automation_footer (4312622993190534919) -->
-    <skip />
+    <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Pajisjet e tua"</string>
+    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Automat. i ekranit në pajis. e ndërlidh."</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Lejo qasjen nëse telefoni është shkyçur"</string>
+    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuta"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuta"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuta"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuta"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d minutë më parë"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Për sigurinë tënde, kjo pajisje pranon vetëm kërkesa për automatizimin e ekranit në pajisjet e ndërlidhura. Kjo siguron që pajisja jote të mbetet e mbrojtur kur nuk është në përdorim aktiv."</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Zbatohet për automjetet, televizorët dhe pajisjet e tjera pa vërtetim biometrik"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Automatizimi i ekranit në pajisjet e ndërlidhura të ndihmon të përfundosh detyrat në pajisjen tënde, edhe kur ajo është e kyçur.\nPër pajisjet pa vërtetim biometrik, si p.sh. disa televizorë dhe automjete, mund të kërkosh që pajisja jote të jetë e shkyçur. Për sigurinë tënde, mund ta "<annotation id="link">"ndryshosh kufirin kohor"</annotation>" në çdo kohë."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID-ja e transmetimit: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="5926510573885978621">"Transmetimi audio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Trokit për të dëgjuar Auracast në kufjet e vogla me LE Audio"</string>
@@ -6839,27 +6757,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Transmetimi audio përfundoi"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Ndihma proaktive"</string>
     <string name="personal_context_settings_summary" msgid="2245630093843987548">"\"Ndihma proaktive\" përdor atë që ndodhet në ekranin tënd, njoftimet e tua dhe informacionet nga aplikacionet që ti zgjedh për të të shfaqur sugjerime në momentin e duhur."</string>
-    <!-- no translation found for personal_context_settings_learn_more (2220394985177163989) -->
-    <skip />
+    <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Mëso më shumë rreth veçorive që përdorin \"Ndihmën proaktive\""</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Përdor \"Ndihmën proaktive\""</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Pajisja duhet të mbështesë \"Ndihmën proaktive\""</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"\"Ndihma proaktive\" nuk ofrohet në këtë pajisje"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6989971709658915140) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (4752064406886906643) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (2608806861948503807) -->
-    <skip />
-    <!-- no translation found for ras_store_details_title (6596931503438352871) -->
-    <skip />
-    <!-- no translation found for ras_store_details_summary (8900736891546561159) -->
-    <skip />
-    <!-- no translation found for ras_store_info_title (739588340286900622) -->
-    <skip />
-    <!-- no translation found for ras_store_info_summary (8665548671297148059) -->
-    <skip />
-    <!-- no translation found for ras_store_description_text (2322267269546801065) -->
-    <skip />
-    <!-- no translation found for ras_store_learn_more_text (5385508514493941614) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Aplikacionet e lidhura"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Zgjidh se cilat aplikacione mund të përdorë \"Ndihma proaktive\" për sugjerime"</string>
+    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Aplikacionet që mund të përdorë \"Ndihma proaktive\""</string>
+    <string name="ras_store_details_title" msgid="6596931503438352871">"Detajet e dyqanit"</string>
+    <string name="ras_store_details_summary" msgid="8900736891546561159">"Ky dyqan aplikacionesh është regjistruar me Android"</string>
+    <string name="ras_store_info_title" msgid="739588340286900622">"Informacionet e dyqanit"</string>
+    <string name="ras_store_info_summary" msgid="8665548671297148059">"Kushtet, politikat dhe mbështetja e dyqanit"</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Ky dyqan aplikacionesh është regjistruar me Android dhe mund të instalojë dhe të menaxhojë aplikacionet në pajisjen tënde. Çdo koment, shkarkim dhe përditësim i aplikacionit menaxhohet nga zhvilluesi."</string>
+    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Mëso më shumë"</string>
 </resources>
