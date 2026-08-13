@@ -18,6 +18,7 @@ package com.android.settings.appfunctions.executors
 import android.content.Context
 import android.content.res.Configuration
 import android.os.Build
+import android.os.Bundle
 import android.provider.Settings
 import androidx.fragment.app.Fragment
 import androidx.test.core.app.ApplicationProvider
@@ -33,11 +34,21 @@ import com.android.settingslib.graph.proto.PossibleValueProto
 import com.android.settingslib.graph.proto.PreferenceValueDescriptorProto
 import com.android.settingslib.graph.proto.PreferenceValueProto
 import com.android.settingslib.graph.proto.RangeValueProto
+import com.android.settingslib.metadata.FixedArrayMap
 import com.android.settingslib.metadata.IntroducedVersion
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
+import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.PersistentPreference
+import com.android.settingslib.metadata.PreferenceHierarchy
+import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.PreferenceScreenMetadata
+import com.android.settingslib.metadata.PreferenceScreenMetadataFactory
+import com.android.settingslib.metadata.PreferenceScreenMetadataParameterizedFactory
+import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.ValidatedKeyParameters
+import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -47,6 +58,7 @@ import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
 import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.testutils.GraphTestUtils
+import com.android.settingslib.testutils.GraphTestUtils.PreferenceConfig
 import com.android.settingslib.testutils.GraphTestUtils.PreferenceScreenConfig
 import com.android.settingslib.testutils.GraphTestUtils.createPersistentPreference
 import com.android.settingslib.testutils.GraphTestUtils.createScreen
@@ -56,6 +68,8 @@ import com.android.settingslib.testutils.GraphTestUtils.setRegistryFactories
 import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationDetail
 import com.google.common.truth.Truth.assertThat
 import java.util.Locale
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.test.runTest
 import org.junit.Before
 import org.junit.Test
@@ -1509,6 +1523,94 @@ class CatalystStateMetadataProviderExecutorTest {
                 it.msg.contains("Screen timed_out_metadata_screen took timed out")
             }
             assertThat(hasTimeoutLog).isTrue()
+        }
+
+    @Test
+    fun execute_parameterizedScreenDoesNotAcceptEmptyArguments_whenPrimaryNull_returnsEmptyMetadata() =
+        runTest {
+            val screenKey = "parameterized_no_empty_args_screen"
+            val schema = KeyParametersSchema {
+                parameter("param", "purpose", required = true, type = AnyString)
+            }
+            val factory = object : PreferenceScreenMetadataParameterizedFactory {
+                override val parametersSchema: KeyParametersSchema = schema
+                override fun create(context: Context, args: Bundle): PreferenceScreenMetadata {
+                    throw IllegalStateException("Should not be called")
+                }
+                override fun createWithKeyParameters(
+                    context: Context,
+                    keyParameters: ValidatedKeyParameters,
+                ): PreferenceScreenMetadata {
+                    keyParameters.getRequired("param")
+                    return createScreen(PreferenceScreenConfig(screenKey, purpose = R.string.preference_screen_purpose))
+                }
+                override fun parameters(context: Context) = emptyFlow<Bundle>()
+                override fun keyParameters(context: Context, apiContext: ApiContext) = emptyFlow<ValidatedKeyParameters>()
+                override fun acceptEmptyArguments(): Boolean = false
+                override fun create(context: Context) = throw IllegalStateException("Should not be called")
+            }
+
+            val testFactories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) { it.put(screenKey, factory) }
+            PreferenceScreenRegistry.apiPreferenceScreenFactories = testFactories
+            PreferenceScreenRegistry.uiPreferenceScreenFactories = testFactories
+
+            val executor = CatalystStateMetadataProviderExecutor(
+                buildConfig(screenKey, emptyList()),
+                context,
+                englishContext,
+                timeoutRunner,
+            )
+
+            val result = executor.execute(DeviceStateAppFunctionType.GET_METADATA)
+            assertThat(result.metadata).isEmpty()
+        }
+
+    @Test
+    fun execute_parameterizedScreenAcceptsEmptyArguments_whenPrimaryNull_buildsMetadata() =
+        runTest {
+            val screenKey = "parameterized_accepts_empty_args_screen"
+            val schema = KeyParametersSchema {
+                parameter("param", "purpose", required = false, type = AnyString)
+            }
+            val pref = createSimplePreference(PreferenceConfig(key = "pref_key", purpose = R.string.preference_purpose))
+            val factory = object : PreferenceScreenMetadataParameterizedFactory {
+                override val parametersSchema: KeyParametersSchema = schema
+                override fun create(context: Context, args: Bundle): PreferenceScreenMetadata {
+                    return create(context)
+                }
+                override fun createWithKeyParameters(
+                    context: Context,
+                    keyParameters: ValidatedKeyParameters,
+                ): PreferenceScreenMetadata {
+                    return object : PreferenceScreenMetadata {
+                        override fun fragmentClass() = null
+                        override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
+                            preferenceHierarchy(context) { +pref }
+                        override val key = screenKey
+                        override val purpose = R.string.preference_screen_purpose
+                    }
+                }
+                override fun parameters(context: Context) = emptyFlow<Bundle>()
+                override fun keyParameters(context: Context, apiContext: ApiContext) = emptyFlow<ValidatedKeyParameters>()
+                override fun acceptEmptyArguments(): Boolean = true
+                override fun create(context: Context) = createWithKeyParameters(context, schema.prepareEmpty())
+            }
+
+            val testFactories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) { it.put(screenKey, factory) }
+            PreferenceScreenRegistry.apiPreferenceScreenFactories = testFactories
+            PreferenceScreenRegistry.uiPreferenceScreenFactories = testFactories
+
+            val executor = CatalystStateMetadataProviderExecutor(
+                buildConfig(screenKey, listOf("pref_key")),
+                context,
+                englishContext,
+                timeoutRunner,
+            )
+
+            val result = executor.execute(DeviceStateAppFunctionType.GET_METADATA)
+            assertThat(result.metadata).hasSize(1)
+            assertThat(result.metadata[0].deviceStateItemsMetadata).hasSize(1)
+            assertThat(result.metadata[0].deviceStateItemsMetadata[0].key).isEqualTo("$screenKey/pref_key")
         }
 
     private class FakeScreenTimeoutRunner(private val resultToReturn: ScreenTimeoutResult<*>) :
