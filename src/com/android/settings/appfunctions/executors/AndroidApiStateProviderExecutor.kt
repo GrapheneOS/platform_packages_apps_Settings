@@ -25,6 +25,7 @@ import com.android.settings.appfunctions.stateprovidersources.DeviceStateSource
 import com.android.settings.appfunctions.stateprovidersources.ManagedProfileStateSource
 import com.android.settings.appfunctions.stateprovidersources.MobileDataUsageStateSource
 import com.android.settings.appfunctions.stateprovidersources.MobileNetworkStateSource
+import com.android.settings.appfunctions.stateprovidersources.NotificationsStateSource
 import com.android.settings.appfunctions.stateprovidersources.RecentAppsStateSource
 import com.android.settings.appfunctions.stateprovidersources.SharedDeviceStateData
 import kotlin.time.Duration.Companion.seconds
@@ -50,6 +51,7 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
             ManagedProfileStateSource(),
             MobileDataUsageStateSource(),
             MobileNetworkStateSource(),
+            NotificationsStateSource(),
             RecentAppsStateSource(),
         )
 

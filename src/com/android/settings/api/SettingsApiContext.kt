@@ -16,13 +16,10 @@
 
 package com.android.settings.api
 
-import android.app.usage.UsageEvents
-import android.app.usage.UsageStatsManager
 import android.content.Context
 import com.android.settings.fuelgauge.batteryusage.BatteryUtilsRepository
 import com.android.settings.fuelgauge.batteryusage.FuelGaugeInternalApi
 import com.android.settingslib.datastore.ApiContext
-import java.util.concurrent.TimeUnit
 
 /** A [ApiContext] implementation for Settings, which uses a Android [Context] */
 class SettingsApiContext
@@ -34,34 +31,6 @@ constructor(
     val batteryUtils: BatteryUtilsRepository = BatteryUtilsRepository(context),
 ) : ApiContext {
     override fun getString(resId: Int): String = context.getString(resId)
-
-    val lastNotificationTimesCache =
-        ApiCache("getLastNotificationTimes") { queryLastNotificationTimes(context) }
-
-    companion object {
-        private val LAST_NOTIFICATION_TIME_CUTOFF_MS = TimeUnit.DAYS.toMillis(7)
-
-        private fun queryLastNotificationTimes(context: Context): Map<String, Long> {
-            val usageStatsManager =
-                context.getSystemService(UsageStatsManager::class.java) ?: return emptyMap()
-            val now = System.currentTimeMillis()
-            val startTimeMs = now - LAST_NOTIFICATION_TIME_CUTOFF_MS
-            val events = usageStatsManager.queryEvents(startTimeMs, now)
-            val map = mutableMapOf<String, Long>()
-            val event = UsageEvents.Event()
-            while (events.getNextEvent(event)) {
-                if (event.eventType == UsageEvents.Event.NOTIFICATION_INTERRUPTION) {
-                    val pkg = event.packageName
-                    val time = event.timeStamp
-                    val maxTime = map[pkg] ?: 0L
-                    if (time > maxTime) {
-                        map[pkg] = time
-                    }
-                }
-            }
-            return map
-        }
-    }
 }
 
 fun ApiContext.asSettings() = this as SettingsApiContext
