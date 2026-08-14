@@ -30,6 +30,9 @@ import kotlinx.coroutines.runBlocking
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.doThrow
+import org.mockito.kotlin.never
+import org.mockito.kotlin.verify
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
@@ -291,6 +294,64 @@ class SimOnboardingServiceTest {
 
         assertThat(simOnboardingService.userSelectedSubInfoList).hasSize(1)
         assertThat(simOnboardingService.userSelectedSubInfoList[0].subscriptionId).isEqualTo(SUB_ID_1)
+    }
+
+    @Test
+    fun handleTogglePsimAction_canDisableAndTargetSubNotNull_enablePsim() {
+        mockSubscriptionManager.stub {
+            on { canDisablePhysicalSubscription() } doReturn true
+        }
+        simOnboardingService.initData(SUB_ID_1, context, {})
+        simOnboardingService.targetSubInfo = SUB_INFO_1
+
+        simOnboardingService.handleTogglePsimAction()
+
+        verify(mockSubscriptionManager).setUiccApplicationsEnabled(SUB_INFO_1.subscriptionId, true)
+    }
+
+    @Test
+    fun handleTogglePsimAction_setUiccApplicationsEnabledThrowsSecurityException_catchesException() {
+        mockSubscriptionManager.stub {
+            on { canDisablePhysicalSubscription() } doReturn true
+            on {
+                setUiccApplicationsEnabled(SUB_INFO_1.subscriptionId, true)
+            } doThrow SecurityException("Physical SIM disallowed by policy")
+        }
+        simOnboardingService.initData(SUB_ID_1, context, {})
+        simOnboardingService.targetSubInfo = SUB_INFO_1
+
+        // Verify no crash/exception is propagated when SecurityException is thrown
+        simOnboardingService.handleTogglePsimAction()
+
+        verify(mockSubscriptionManager).setUiccApplicationsEnabled(SUB_INFO_1.subscriptionId, true)
+    }
+
+    @Test
+    fun handleTogglePsimAction_cannotDisablePhysicalSubscription_doesNotEnablePsim() {
+        mockSubscriptionManager.stub {
+            on { canDisablePhysicalSubscription() } doReturn false
+        }
+        simOnboardingService.initData(SUB_ID_1, context, {})
+        simOnboardingService.targetSubInfo = SUB_INFO_1
+
+        simOnboardingService.handleTogglePsimAction()
+
+        verify(mockSubscriptionManager, never())
+            .setUiccApplicationsEnabled(SUB_INFO_1.subscriptionId, true)
+    }
+
+    @Test
+    fun handleTogglePsimAction_targetSubNull_doesNotEnablePsim() {
+        mockSubscriptionManager.stub {
+            on { canDisablePhysicalSubscription() } doReturn true
+        }
+        simOnboardingService.initData(SUB_ID_1, context, {})
+        simOnboardingService.targetSubInfo = null
+
+        simOnboardingService.handleTogglePsimAction()
+
+        verify(mockSubscriptionManager, never())
+            .setUiccApplicationsEnabled(SUB_INFO_1.subscriptionId, true)
     }
 
     private companion object {

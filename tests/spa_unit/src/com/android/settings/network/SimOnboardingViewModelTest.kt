@@ -17,6 +17,13 @@
 package com.android.settings.network
 
 import android.app.Application
+import android.content.Context
+import android.telephony.SubscriptionManager
+import org.mockito.kotlin.doAnswer
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.doThrow
+import org.mockito.kotlin.spy
+import org.mockito.kotlin.verify
 import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
@@ -85,6 +92,31 @@ class SimOnboardingViewModelTest {
         viewModel.saveSimOnboardingResult(mockService)
 
         assertThat(viewModel.shouldSkipOnboarding(mockService)).isTrue()
+    }
+
+    @Test
+    fun switchRemovableSimAfterSlotReady_setUiccApplicationsEnabledThrowsSecurityException_catchesException() {
+        lateinit var mockSubManager: SubscriptionManager
+        mockSubManager = mock<SubscriptionManager> {
+            on { createForAllUserProfiles() } doAnswer { mockSubManager }
+            on { canDisablePhysicalSubscription() } doReturn true
+            on {
+                setUiccApplicationsEnabled(SUB_ID_1, true)
+            } doThrow SecurityException("Physical SIM disallowed by device policy")
+        }
+        val context: Context = spy(ApplicationProvider.getApplicationContext()) {
+            on { getSystemService(SubscriptionManager::class.java) } doReturn mockSubManager
+        }
+        val vm = SimOnboardingViewModel(context as Application)
+        vm.startSimSwitching(SUB_INFO_1, null)
+
+        val method =
+            SimOnboardingViewModel::class.java.getDeclaredMethod("switchRemovableSimAfterSlotReady")
+        method.isAccessible = true
+        // Should not throw SecurityException
+        method.invoke(vm)
+
+        verify(mockSubManager).setUiccApplicationsEnabled(SUB_ID_1, true)
     }
 
     private companion object {
