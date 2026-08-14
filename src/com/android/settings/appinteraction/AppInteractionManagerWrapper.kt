@@ -26,11 +26,13 @@ import kotlinx.coroutines.withContext
  * final. This class can be mocked out instead.
  */
 interface AppInteractionManagerWrapper {
-    /** Returns {@code true} when the packageName is a valid agent */
-    suspend fun isValidAgent(packageName: String): Boolean
-
-    /** Returns {@code false} when the packageName is a valid agent */
-    suspend fun isValidTarget(packageName: String): Boolean
+    /**
+     * Returns the number of target apps that this agent is allowed to access.
+     *
+     * @return `null` if the specified package is not a valid agent app, or an integer (>= 0)
+     *   representing the number of allowed target apps if it is a valid agent.
+     */
+    suspend fun getAllowedTargetAppsCount(packageName: String): Int?
 }
 
 /** [AppInteractionManagerWrapper] helper class implementation */
@@ -39,22 +41,18 @@ class AppInteractionManagerWrapperImpl(context: Context) : AppInteractionManager
     private val appInteractionManager =
         context.getSystemService(Context.APP_INTERACTION_SERVICE) as AppInteractionManager?
 
-    override suspend fun isValidAgent(packageName: String): Boolean =
+    override suspend fun getAllowedTargetAppsCount(packageName: String): Int? =
         withContext(Dispatchers.IO) {
             if (!isAppInteractionAccessEnabled) {
-                return@withContext false
+                return@withContext null
             }
 
-            return@withContext appInteractionManager?.interactorPackageNames?.contains(packageName)
-                ?: false
-        }
+            val targetFlags =
+                appInteractionManager?.getInteractorAccessFlags(packageName)
+                    ?: return@withContext null
 
-    override suspend fun isValidTarget(packageName: String): Boolean =
-        withContext(Dispatchers.IO) {
-            if (!isAppInteractionAccessEnabled) {
-                return@withContext false
+            return@withContext targetFlags.values.count {
+                AppInteractionAccessUtil.isAppInteractionAccessStateAllowed(it)
             }
-
-            return@withContext appInteractionManager?.getTargetAccessFlags(packageName) != null
         }
 }

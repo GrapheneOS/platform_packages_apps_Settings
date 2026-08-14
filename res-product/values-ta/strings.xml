@@ -760,12 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"கட்டுப்பாடற்ற மொபைல் மற்றும் கட்டண நெட்வொர்க் வைஃபை டேட்டா"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"அன்லாக் செய்ததும், கடைசியாகப் பயன்படுத்திய திரைக்குச் செல்லும். பூட்டுத்திரையில் அறிவிப்புகள் தோன்றாது. அவற்றைப் பார்க்க மேலிருந்து கீழே ஸ்வைப் செய்க."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"அன்லாக் செய்ததும், கடைசியாகப் பயன்படுத்திய திரைக்குச் செல்லும். லாக் ஸ்கிரீனில் அறிவிப்புகள் காட்டப்படாது."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <!-- no translation found for user_add_user_button_done (4288771682387180576) -->
-    <skip />
-    <!-- no translation found for user_add_user_button_next (4342040361248882773) -->
-    <skip />
 </resources>

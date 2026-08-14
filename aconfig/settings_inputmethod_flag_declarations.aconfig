@@ -13,7 +13,7 @@ flag {
 
 flag {
   name: "enable_input_device_indexable_provider"
-  namespace: "settings_ui"
+  namespace: "android_settings"
   description: "Enables SearchIndexablesProvider architecture for input devices in Settings and disables legacy InputDeviceResultTask in SettingsIntelligence."
   bug: "498505741"
   metadata {

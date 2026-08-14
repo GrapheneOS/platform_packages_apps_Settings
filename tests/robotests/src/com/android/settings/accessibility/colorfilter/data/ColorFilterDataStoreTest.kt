@@ -17,6 +17,8 @@
 package com.android.settings.accessibility.colorfilter.data
 
 import android.content.Context
+import android.graphics.Color
+import android.hardware.display.ColorDisplayManager
 import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
@@ -31,8 +33,20 @@ import org.robolectric.RobolectricTestRunner
 @RunWith(RobolectricTestRunner::class)
 class ColorFilterDataStoreTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
+
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private val dataStore = ColorFilterDataStore(appContext)
+    private val defaultColor: Int by lazy {
+        ColorDisplayManager.getDefaultColorFilterColor(appContext)
+    }
+    private val defaultIntensity: Int by lazy {
+        ColorDisplayManager.getDefaultColorFilterIntensity(appContext)
+    }
+    private val defaultHue: Int by lazy {
+        val hsv = FloatArray(3)
+        Color.colorToHSV(defaultColor or ColorFilterDataStore.MASK_OPAQUE_ALPHA, hsv)
+        Math.round(hsv[0])
+    }
 
     @Test
     fun resourceArrays_haveSameSize() {
@@ -58,11 +72,11 @@ class ColorFilterDataStoreTest {
     }
 
     @Test
-    fun getValue_baseColorZero_returnsFalseForModes() {
+    fun getValue_baseColorZero_returnsDefaultColorMode() {
         setSecureColorFilter(buildColorFilterValue(0, TEST_INTENSITY_MID))
 
         val isBlue = dataStore.getValue(KEY_MODE_BLUE, Boolean::class.javaObjectType)
-        assertThat(isBlue).isFalse()
+        assertThat(isBlue).isTrue()
 
         val isRose = dataStore.getValue(KEY_MODE_ROSE, Boolean::class.javaObjectType)
         assertThat(isRose).isFalse()
@@ -244,8 +258,7 @@ class ColorFilterDataStoreTest {
                 ColorFilterDataStore.KEY_COLOR_FILTER,
                 -1,
             )
-        assertThat(getStoredIntensity(storedValue))
-            .isEqualTo(ColorFilterDataStore.DEFAULT_INTENSITY)
+        assertThat(getStoredIntensity(storedValue)).isEqualTo(defaultIntensity)
     }
 
     @Test
@@ -264,7 +277,7 @@ class ColorFilterDataStoreTest {
             )
         assertThat(storedValue and ColorFilterDataStore.MASK_RGB_COLOR).isEqualTo(0x0000ff)
         val hue = dataStore.getValue(ColorFilterDataStore.PREF_KEY_HUE, Int::class.javaObjectType)
-        assertThat(hue).isEqualTo(240)
+        assertThat(hue).isEqualTo(defaultHue)
     }
 
     @Test

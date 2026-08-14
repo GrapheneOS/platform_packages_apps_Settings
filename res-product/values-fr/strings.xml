@@ -673,7 +673,7 @@
     <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"Déverrouillage avec le visage"</string>
     <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"Déverr. par reconnaissance faciale pour le travail"</string>
     <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"Déverrouillage avec le visage pour le travail"</string>
-    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"Comment configurer le déverr. par reco. faciale"</string>
+    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"Configurez la reconnaissance faciale"</string>
     <string name="security_settings_face_enroll_education_title" product="desktop" msgid="8858193013681141921">"Comment configurer le déverrouillage avec le visage"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="default" msgid="3901871844780048667">"Configurer le déverr. par reconnaissance faciale"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Configurer le déverrouillage avec le visage"</string>
@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Données mobiles et données Wi-Fi facturées à l\'usage illimitées"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Après le déverrouillage, accédez directement au dernier écran utilisé. Pour voir les notifications, balayez vers le bas."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Après le déverrouillage, vous accéderez directement au dernier écran utilisé. Aucune notification sur l\'écran de verrouillage."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Configurer"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Configurer"</string>
 </resources>

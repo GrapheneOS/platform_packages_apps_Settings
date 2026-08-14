@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Məhdudlaşdırılmayan mobil və sayğaclı Wi-Fi datası"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Kiliddən çıxarıb, son istifadə edilən ekrana keçin. Kilid ekranında bildiriş görünməyəcək. Görmək üçün yuxarıdan aşağı sürüşdürün."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Kiliddən çıxardıqdan sonra birbaşa sonuncu istifadə edilmiş ekrana keçin. Bildirişlər kilid ekranında görünməyəcək."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Elə indi ayarlayın"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Elə indi ayarlayın"</string>
 </resources>

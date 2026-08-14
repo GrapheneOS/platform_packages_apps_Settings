@@ -25,9 +25,10 @@ import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.preference.Preference
-import com.android.settings.appinteraction.AppInteractionAccessUtil
+import com.android.settings.R
 import com.android.settings.appinteraction.AppInteractionManagerWrapper
 import com.android.settings.appinteraction.AppInteractionManagerWrapperImpl
+import com.android.settingslib.utils.StringUtil
 import kotlinx.coroutines.launch
 
 /** A PreferenceController handling the logic for Agent access settings. */
@@ -47,17 +48,24 @@ class ManageAgentAppInteractionAccessPreferenceController(context: Context, key:
     }
 
     @VisibleForTesting
-    suspend fun updateAvailability(appFunctionManagerWrapper: AppInteractionManagerWrapper) {
-        availabilityStatus =
-            if (
-                AppInteractionAccessUtil.isAppInteractionAccessEnabled(mContext) &&
-                    appFunctionManagerWrapper.isValidAgent(mAppEntry.info.packageName)
-            ) {
-                AVAILABLE
-            } else {
-                CONDITIONALLY_UNAVAILABLE
+    suspend fun updateAvailability(appInteractionManagerWrapper: AppInteractionManagerWrapper) {
+        val allowedTargetCount =
+            appInteractionManagerWrapper.getAllowedTargetAppsCount(mAppEntry.info.packageName)
+        if (allowedTargetCount != null) {
+            availabilityStatus = AVAILABLE
+            mPreference?.let {
+                it.isVisible = true
+                it.summary =
+                    StringUtil.getIcuPluralsString(
+                        mContext,
+                        allowedTargetCount,
+                        R.string.manage_agent_app_interaction_access_settings_summary,
+                    )
             }
-        mPreference?.isVisible = availabilityStatus == AVAILABLE
+        } else {
+            availabilityStatus = CONDITIONALLY_UNAVAILABLE
+            mPreference?.isVisible = false
+        }
     }
 
     override fun handlePreferenceTreeClick(preference: Preference?): Boolean {
@@ -71,7 +79,10 @@ class ManageAgentAppInteractionAccessPreferenceController(context: Context, key:
     private fun startManageAppInteractionAccessActivity() {
         val intent =
             Intent(AppInteractionManager.ACTION_MANAGE_INTERACTOR_ACCESS)
-                .putExtra(Intent.EXTRA_PACKAGE_NAME, mAppEntry.info.packageName)
+                .putExtra(
+                    AppInteractionManager.EXTRA_INTERACTOR_PACKAGE_NAME,
+                    mAppEntry.info.packageName,
+                )
         mContext.startActivityAsUser(intent, UserHandle.getUserHandleForUid(mAppEntry.info.uid))
     }
 }

@@ -70,7 +70,7 @@ class ActionTimeoutSettingsScreenTest {
     @Test
     fun screenTitle_returnsCorrectStringResId() {
         assertThat(preferenceScreenCreator.screenTitle)
-            .isEqualTo(R.string.accessibility_control_timeout_preference_title)
+            .isEqualTo(R.string.accessibility_setting_item_control_timeout_title)
     }
 
     @Test

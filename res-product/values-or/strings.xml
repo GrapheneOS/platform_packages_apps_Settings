@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"ଅପ୍ରତିବନ୍ଧିତ ମୋବାଇଲ ଏବଂ ମିଟର୍ଡ ୱାଇ-ଫାଇ ଡାଟା"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"ଅନଲକ କରିବା ପରେ, ସିଧାସଳଖ ଗତ ଥର ବ୍ୟବହାର କରାଯାଇଥିବା ସ୍କ୍ରିନକୁ ଯାଆନ୍ତୁ। ଲକ ସ୍କ୍ରିନରେ ବିଜ୍ଞପ୍ତି ଦେଖାଯିବ ନାହିଁ। ସେଗୁଡ଼ିକ ଦେଖିବାକୁ ଉପରୁ ତଳକୁ ସ୍ୱାଇପ କରନ୍ତୁ।"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"ଅନଲକ କରିବା ପରେ, ସିଧାସଳଖ ଗତ ଥର ବ୍ୟବହାର କରାଯାଇଥିବା ସ୍କ୍ରିନକୁ ଯାଆନ୍ତୁ। ଲକ ସ୍କ୍ରିନରେ ବିଜ୍ଞପ୍ତି ଦେଖାଯିବ ନାହିଁ।"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"ବର୍ତ୍ତମାନ ସେଟ ଅପ କରନ୍ତୁ"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"ବର୍ତ୍ତମାନ ସେଟ ଅପ କରନ୍ତୁ"</string>
 </resources>

@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"ကန့်သတ်မဲ့ မိုဘိုင်းနှင့် အခပေး Wi-Fi ဒေတာ"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"ဖုန်းဖွင့်ပြီးလျှင် နောက်ဆုံးသုံးခဲ့သောစခရင်သို့ သွားပါ။ လော့ခ်မျက်နှာပြင်တွင် အကြောင်းကြားချက် မပြပါ။ ၎င်းတို့ကို မြင်ရရန် အောက်သို့ပွတ်ဆွဲပါ။"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"လော့ခ်ဖွင့်ပြီးနောက် နောက်ဆုံးသုံးခဲ့သော စခရင်သို့ တိုက်ရိုက်သွားမည်။ လော့ခ်စခရင်တွင် အကြောင်းကြားချက်များ ပြမည်မဟုတ်ပါ။"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"ယခု စနစ်ထည့်သွင်းရန်"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"ယခု စနစ်ထည့်သွင်းရန်"</string>
 </resources>

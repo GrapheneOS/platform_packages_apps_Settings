@@ -50,9 +50,6 @@ open class ActionTimeoutSettingsScreen(context: Context) :
     override val title: Int
         get() = R.string.accessibility_setting_item_control_timeout_title
 
-    override val screenTitle: Int
-        get() = R.string.accessibility_control_timeout_preference_title
-
     override val keywords: Int
         get() = R.string.keywords_accessibility_timeout
 

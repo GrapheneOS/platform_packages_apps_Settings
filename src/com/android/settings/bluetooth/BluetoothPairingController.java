@@ -20,7 +20,6 @@ import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothProfile;
 import android.content.Context;
 import android.content.Intent;
-import android.media.AudioManager;
 import android.os.UserHandle;
 import android.text.Editable;
 import android.util.Log;
@@ -146,8 +145,8 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
         }
 
         if (Flags.showUserSelectionDeviceTypePairingDialog()) {
-            AudioManager audioManager = mContext.getSystemService(AudioManager.class);
-            if (!audioManager.isBluetoothAudioDeviceCategoryFixed(mDevice.getAddress())) {
+            if (isUnknownCod(mDevice.getBluetoothClass())
+                    && mDevice.getLeAppearance() == BluetoothDevice.LE_APPEARANCE_UNKNOWN) {
                 showDeviceTypeInfoDialog(mDevice);
             }
         }
@@ -492,6 +491,14 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
             default:
                 Log.e(TAG, "Incorrect pairing type received");
         }
+    }
+
+    private boolean isUnknownCod(BluetoothClass bluetoothClass) {
+        return bluetoothClass == null
+                || bluetoothClass.getMajorDeviceClass()
+                        == BluetoothClass.Device.Major.UNCATEGORIZED
+                || bluetoothClass.getMajorDeviceClass()
+                        == BluetoothClass.Device.Major.MISC;
     }
 
     private void showDeviceTypeInfoDialog(BluetoothDevice device) {

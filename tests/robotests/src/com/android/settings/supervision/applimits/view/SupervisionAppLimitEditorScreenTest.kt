@@ -274,6 +274,7 @@ class SupervisionAppLimitEditorScreenTest {
 
     @Test
     fun onCreate_restoresPolicyFromArguments() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
         val restoredPolicy =
             PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_BLOCKED).build()
         testFragment.arguments?.putParcelable(
@@ -333,6 +334,7 @@ class SupervisionAppLimitEditorScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     fun onResume_finishesIfSessionExpired() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
         // We don't start a session, so session will be inactive.
         preferenceScreenCreator.onCreate(mockLifeCycleContext)
 

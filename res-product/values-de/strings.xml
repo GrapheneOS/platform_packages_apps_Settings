@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Unbegrenzte mobile Daten und kostenpflichtige WLAN-Verbindungen"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Nach dem Entsperren wird direkt der zuletzt genutzte Bildschirm angezeigt. Um Benachrichtigungen zu sehen, wische von oben nach unten."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Nach der Entsperrung wird direkt der letzte Bildschirm angezeigt. Der Sperrbildschirm zeigt keine Benachrichtigungen."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Jetzt einrichten"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Jetzt einrichten"</string>
 </resources>

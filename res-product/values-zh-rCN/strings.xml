@@ -672,7 +672,7 @@
     <string name="security_settings_face_preference_title" product="default" msgid="1088234386271687481">"人脸解锁"</string>
     <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"刷脸解锁"</string>
     <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"用于工作资料的人脸解锁功能"</string>
-    <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"用于工作资料的刷脸解锁"</string>
+    <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"使用人脸（工作资料）解锁"</string>
     <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"如何设置人脸解锁"</string>
     <string name="security_settings_face_enroll_education_title" product="desktop" msgid="8858193013681141921">"如何设置刷脸解锁"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="default" msgid="3901871844780048667">"设置人脸解锁"</string>
@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"不受限地使用移动数据网络和按流量计费的 WLAN 网络"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"解锁后直接进入上次使用的界面。锁屏状态下不会显示通知。从屏幕顶部向下滑动可查看通知。"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"解锁后直接进入上次使用的页面。锁屏状态下不会显示通知。"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"立即设置"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"立即设置"</string>
 </resources>
