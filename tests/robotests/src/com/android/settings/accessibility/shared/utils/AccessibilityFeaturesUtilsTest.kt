@@ -24,6 +24,7 @@ import android.content.pm.ActivityInfo
 import android.content.pm.ApplicationInfo
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
+import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_FILTER_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
@@ -67,6 +68,17 @@ class AccessibilityFeaturesUtilsTest {
         val feature = COLOR_INVERSION_COMPONENT_NAME.flattenToString()
         val expectedName =
             appContext.getString(R.string.accessibility_display_inversion_preference_title)
+
+        val actualName = getAccessibilityFeatureName(appContext, feature)
+
+        assertThat(actualName).isEqualTo(expectedName)
+    }
+
+    @Test
+    fun getAccessibilityFeatureName_colorFilterFeature_returnsCorrectName() {
+        val feature = COLOR_FILTER_COMPONENT_NAME.flattenToString()
+        val expectedName =
+            appContext.getString(R.string.accessibility_display_color_filter_preference_title)
 
         val actualName = getAccessibilityFeatureName(appContext, feature)
 

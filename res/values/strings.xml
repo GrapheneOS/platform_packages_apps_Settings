@@ -15584,6 +15584,8 @@
     <string name="accessibility_color_filter_about_title" translatable="false">About color filter</string>
     <!-- Accessibility content description for the 'Learn more' link/footer related to the color filter settings. [CHAR_LIMIT=NONE] -->
     <string name="accessibility_color_filter_footer_learn_more_content_description" translatable="false">Learn more about color filter</string>
+    <!-- Title for accessibility shortcut preference for color filter. [CHAR LIMIT=60] -->
+    <string name="accessibility_color_filter_shortcut_title" translatable="false">Color filter shortcut</string>
     <!-- Representing daltonizer (color correction) feature is turned on -->
     <string name="daltonizer_state_on">On</string>
     <!-- Representing daltonizer (color correction) feature is turned off -->
