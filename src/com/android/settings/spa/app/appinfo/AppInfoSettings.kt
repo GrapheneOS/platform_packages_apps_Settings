@@ -163,8 +163,6 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
             AppAllServicesPreference(app)
             AppNotificationPreference(app)
             AppPermissionPreference(app)
-            ManageTargetAppInteractionAccessPreference(app)
-            ManageAgentAppInteractionAccessPreference(app)
             AppStoragePreference(app)
             InstantAppDomainsPreference(app)
             AppDataUsagePreference(app)
@@ -202,6 +200,7 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
         }
 
         Category(title = stringResource(R.string.advanced_apps)) {
+            ManageAgentAppInteractionAccessPreference(app)
             if (android.companion.virtualdevice.flags.Flags.computerControlAccess()) {
                 ComputerControlAutomationAppListProvider.InfoPageEntryItem(app)
             }

@@ -84,7 +84,7 @@ import java.util.List;
  * For non-system applications, there is no option to clear data. Instead there is an option to
  * uninstall the application.
  */
-// Lint.IfChange
+// LINT.IfChange
 public class AppInfoDashboardFragment extends DashboardFragment
         implements ApplicationsState.Callbacks,
         ButtonActionDialogFragment.AppButtonsDialogListener {
@@ -178,7 +178,6 @@ public class AppInfoDashboardFragment extends DashboardFragment
         use(AppPermissionPreferenceController.class).setParentFragment(this);
         use(AppPermissionPreferenceController.class).setPackageName(packageName);
         use(ManageAgentAppInteractionAccessPreferenceController.class).setParentFragment(this);
-        use(ManageTargetAppInteractionAccessPreferenceController.class).setParentFragment(this);
         use(AppSettingPreferenceController.class)
                 .setPackageName(packageName)
                 .setParentFragment(this);
@@ -891,4 +890,4 @@ public class AppInfoDashboardFragment extends DashboardFragment
     };
 
 }
-// Lint.ThenChange(AppInfoScreenApiFirst.kt, HibernationSwitchPreferenceController.java)
+// LINT.ThenChange(AppInfoScreenApiFirst.kt, HibernationSwitchPreferenceController.java)

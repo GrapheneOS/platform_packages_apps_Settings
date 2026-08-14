@@ -15,6 +15,7 @@
  */
 package com.android.settings.appinteraction
 
+import android.app.AppInteractionManager
 import android.content.Context
 import android.content.pm.PackageManager
 import android.os.UserManager
@@ -31,4 +32,17 @@ object AppInteractionAccessUtil {
             !packageManager.hasSystemFeature(PackageManager.FEATURE_LEANBACK) &&
             !packageManager.hasSystemFeature(PackageManager.FEATURE_WATCH)
     }
+
+    fun isAppInteractionAccessStateAllowed(accessFlag: Int): Boolean =
+        when {
+            (accessFlag and AppInteractionManager.ACCESS_FLAG_OTHER_GRANTED) != 0 -> true
+            (accessFlag and AppInteractionManager.ACCESS_FLAG_OTHER_REVOKED) != 0 -> false
+            (accessFlag and AppInteractionManager.ACCESS_FLAG_USER_GRANTED) != 0 -> true
+            (accessFlag and AppInteractionManager.ACCESS_FLAG_USER_REVOKED) != 0 -> false
+            else ->
+                (accessFlag and
+                    (AppInteractionManager.ACCESS_FLAG_PREGRANTED or
+                        AppInteractionManager.ACCESS_FLAG_UPGRADE_GRANTED or
+                        AppInteractionManager.ACCESS_FLAG_COMPAT_GRANTED)) != 0
+        }
 }

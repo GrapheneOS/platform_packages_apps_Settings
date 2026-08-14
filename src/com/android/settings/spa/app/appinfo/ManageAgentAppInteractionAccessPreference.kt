@@ -30,6 +30,7 @@ import com.android.settings.appinteraction.AppInteractionManagerWrapperImpl
 import com.android.settingslib.spa.widget.preference.Preference
 import com.android.settingslib.spa.widget.preference.PreferenceModel
 import com.android.settingslib.spaprivileged.model.app.userHandle
+import com.android.settingslib.utils.StringUtil
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
@@ -37,21 +38,29 @@ import kotlinx.coroutines.flow.flowOn
 @Composable
 fun ManageAgentAppInteractionAccessPreference(app: ApplicationInfo) {
     val context = LocalContext.current
-    val isAvailable =
-        remember {
+    val wrapper = remember(context) { AppInteractionManagerWrapperImpl(context) }
+    val allowedCountFlow =
+        remember(app.packageName, context, wrapper) {
                 flow {
-                        emit(
-                            AppInteractionAccessUtil.isAppInteractionAccessEnabled(context) &&
-                                AppInteractionManagerWrapperImpl(context)
-                                    .isValidAgent(app.packageName)
-                        )
+                        if (!AppInteractionAccessUtil.isAppInteractionAccessEnabled(context)) {
+                            emit(null)
+                        } else {
+                            emit(wrapper.getAllowedTargetAppsCount(app.packageName))
+                        }
                     }
                     .flowOn(Dispatchers.Default)
             }
-            .collectAsStateWithLifecycle(initialValue = false)
-    if (!isAvailable.value) return
+            .collectAsStateWithLifecycle(initialValue = null)
 
-    val summary = stringResource(R.string.manage_agent_app_interaction_access_settings_summary)
+    val allowedCount = allowedCountFlow.value
+    if (allowedCount == null) return
+
+    val summary =
+        StringUtil.getIcuPluralsString(
+            context,
+            allowedCount,
+            R.string.manage_agent_app_interaction_access_settings_summary,
+        )
     Preference(
         object : PreferenceModel {
             override val title =
@@ -65,6 +74,6 @@ fun ManageAgentAppInteractionAccessPreference(app: ApplicationInfo) {
 private fun startManageAppInteractionAccessActivity(context: Context, app: ApplicationInfo) {
     val intent =
         Intent(AppInteractionManager.ACTION_MANAGE_INTERACTOR_ACCESS)
-            .putExtra(Intent.EXTRA_PACKAGE_NAME, app.packageName)
+            .putExtra(AppInteractionManager.EXTRA_INTERACTOR_PACKAGE_NAME, app.packageName)
     context.startActivityAsUser(intent, app.userHandle)
 }
