@@ -6262,7 +6262,7 @@
         <![CDATA[
         <b>To get started</b><br/>
         {0,number,integer}. Go to accessibility settings<br/>
-        {1,number,integer}. Select a feature and tap the shortcut<br/>
+        {1,number,integer}. Select a feature and select the shortcut<br/>
         {2,number,integer}. Choose the button to access the feature<br/>
         ]]>
     </string>
