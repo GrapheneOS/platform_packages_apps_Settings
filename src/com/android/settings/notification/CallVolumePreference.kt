@@ -39,11 +39,11 @@ import com.android.settingslib.datastore.and
 import com.android.settingslib.metadata.IntRangeValuePreference
 import com.android.settingslib.metadata.MUSTPASS
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceIconProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 
 // LINT.IfChange
@@ -73,16 +73,18 @@ class CallVolumePreference(private val audioHelper: AudioHelper) :
 
     override fun getIcon(context: Context) = R.drawable.ic_local_phone_24_lib
 
-    override val availabilityDescription = "The device must support configuring call volume in Settings and not be a single volume device."
+    override val availabilityDescription =
+        "The device must support configuring call volume in Settings and not be a single volume device."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.resources.getBoolean(R.bool.config_show_call_volume) && !audioHelper.isSingleVolume
 
-    override fun getEnabledDescription(): String = "This setting must not be restricted by a device administrator."
+    override fun getEnabledDescription(): String =
+        "This setting must not be restricted by a device administrator."
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override fun isEnabled(context: Context) = super<PreferenceRestrictionMixin>.isEnabled(context)
 

@@ -45,7 +45,7 @@ import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferenceHierarchy
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.widget.MainSwitchPreferenceBinding
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
@@ -128,7 +128,7 @@ private constructor(
 
     override val availabilityDescription = "The app must be enabled."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context) = appInfo != null
 

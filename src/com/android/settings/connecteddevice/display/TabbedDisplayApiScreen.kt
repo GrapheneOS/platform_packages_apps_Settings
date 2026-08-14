@@ -21,10 +21,10 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 @ProvidePreferenceScreen(TabbedDisplayApiScreen.KEY, parameterized = true)
@@ -72,7 +72,7 @@ class TabbedDisplayApiScreen :
             } else {
                 Custom(
                     R.string.external_display_connected_unavailable,
-                    stability = PreconditionStability.UNSTABLE,
+                    stability = Stability.UNSTABLE,
                 )
             }
         }

@@ -46,7 +46,7 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
@@ -56,12 +56,14 @@ open class ScreensaverScreen(private val context: Context) :
     AbstractKeyedDataObservable<String>(),
     PreferenceAvailabilityProvider,
     PreferenceSummaryProvider {
-    override fun tags(context: Context) = arrayOf(
-        APP_FUNCTION_UNCATEGORIZED,
-        // exclude this screen from api result since it doesn't contain any relevant data, and we
-        // have data in api_screensaver screen
-        UI_ONLY_PREFERENCE
-    )
+    override fun tags(context: Context) =
+        arrayOf(
+            APP_FUNCTION_UNCATEGORIZED,
+            // exclude this screen from api result since it doesn't contain any relevant data, and
+            // we
+            // have data in api_screensaver screen
+            UI_ONLY_PREFERENCE,
+        )
 
     private var dreamBackend: DreamBackend = DreamBackend.getInstance(context)
     private var settingsStore: KeyValueStore = SettingsSecureStore.get(context)
@@ -161,7 +163,7 @@ open class ScreensaverScreen(private val context: Context) :
     override val availabilityDescription =
         "The device must not be in demo mode (unless dreams are enabled in demo mode), dreams must be supported on the device, and either the user must be the 'dock' user or dreams must be supported on all users for this device."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context) = Utils.areDreamsAvailableToCurrentUser(context)
 
@@ -222,9 +224,10 @@ open class ScreensaverScreen(private val context: Context) :
         fun dreamOffBedtime(context: Context): CharSequence
     }
 
-    class ScreensaverScreenPreference(
-        private val screenMetadata : ScreensaverScreen
-    ) : PreferenceMetadata, PreferenceSummaryProvider, PreferenceAvailabilityProvider,
+    class ScreensaverScreenPreference(private val screenMetadata: ScreensaverScreen) :
+        PreferenceMetadata,
+        PreferenceSummaryProvider,
+        PreferenceAvailabilityProvider,
         PersistentPreference<String> {
         override val key: String
             get() = "screensaver_preference"

@@ -27,10 +27,10 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
@@ -85,7 +85,7 @@ class MobileNetworkListScreenApi :
                 permissions(READ_PHONE_STATE)
                 precondition(R.string.get_primary_sim_calls_precondition) {
                     if (subscriptionRepository.activeSubscriptionIdList.isNotEmpty()) Allowed
-                    else Custom("No active SIMs found", stability = PreconditionStability.UNSTABLE)
+                    else Custom("No active SIMs found", stability = Stability.UNSTABLE)
                 }
 
                 execute { subscriptionRepository.defaultVoiceSubscriptionId }
@@ -95,11 +95,7 @@ class MobileNetworkListScreenApi :
                 precondition(R.string.set_primary_sim_calls_precondition) {
                     val activeSubNum = subscriptionRepository.activeSubscriptionIdList.size
                     if (activeSubNum > 1) Allowed
-                    else
-                        Custom(
-                            "Device doesn't have multiple SIMs",
-                            stability = PreconditionStability.UNSTABLE,
-                        )
+                    else Custom("Device doesn't have multiple SIMs", stability = Stability.UNSTABLE)
                 }
 
                 execute { value ->
@@ -133,7 +129,7 @@ class MobileNetworkListScreenApi :
                 permissions(READ_PHONE_STATE)
                 precondition(R.string.get_primary_sim_texts_precondition) {
                     if (subscriptionRepository.activeSubscriptionIdList.isNotEmpty()) Allowed
-                    else Custom("No active SIMs found", stability = PreconditionStability.UNSTABLE)
+                    else Custom("No active SIMs found", stability = Stability.UNSTABLE)
                 }
 
                 execute { subscriptionRepository.defaultSmsSubscriptionId }
@@ -143,11 +139,7 @@ class MobileNetworkListScreenApi :
                 precondition(R.string.set_primary_sim_texts_precondition) {
                     val activeSubNum = subscriptionRepository.activeSubscriptionIdList.size
                     if (activeSubNum > 1) Allowed
-                    else
-                        Custom(
-                            "Device doesn't have multiple SIMs",
-                            stability = PreconditionStability.UNSTABLE,
-                        )
+                    else Custom("Device doesn't have multiple SIMs", stability = Stability.UNSTABLE)
                 }
 
                 execute { value ->
@@ -181,7 +173,7 @@ class MobileNetworkListScreenApi :
                 permissions(READ_PHONE_STATE)
                 precondition(R.string.get_primary_sim_mobile_data_precondition) {
                     if (subscriptionRepository.activeSubscriptionIdList.isNotEmpty()) Allowed
-                    else Custom("No active SIMs found", stability = PreconditionStability.UNSTABLE)
+                    else Custom("No active SIMs found", stability = Stability.UNSTABLE)
                 }
 
                 execute { subscriptionRepository.defaultDataSubscriptionId }
@@ -191,11 +183,7 @@ class MobileNetworkListScreenApi :
                 precondition(R.string.set_primary_sim_mobile_data_precondition) {
                     val activeSubNum = subscriptionRepository.activeSubscriptionIdList.size
                     if (activeSubNum > 1) Allowed
-                    else
-                        Custom(
-                            "Device doesn't have multiple SIMs",
-                            stability = PreconditionStability.UNSTABLE,
-                        )
+                    else Custom("Device doesn't have multiple SIMs", stability = Stability.UNSTABLE)
                 }
 
                 execute { value ->

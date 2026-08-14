@@ -27,13 +27,12 @@ import com.android.settings.Settings.VibrationIntensitySettingsActivity
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
-import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.Stability
+import kotlinx.coroutines.CoroutineScope
 
 /** Accessibility settings for vibration intensities. */
 // TODO(b/368360218): investigate if we still need this screen once we finish the migration.
@@ -61,7 +60,7 @@ open class VibrationIntensityScreen : PreferenceScreenMixin, PreferenceAvailabil
     override val availabilityDescription =
         "The device must have a vibrator and support at least two vibration intensity levels."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.hasVibrator && context.getSupportedVibrationIntensityLevels() > 1

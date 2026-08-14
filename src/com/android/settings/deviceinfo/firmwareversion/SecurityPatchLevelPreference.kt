@@ -26,9 +26,9 @@ import com.android.settingslib.DeviceInfoUtils
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 
 // LINT.IfChange
@@ -54,10 +54,9 @@ class SecurityPatchLevelPreference :
         Intent(Intent.ACTION_VIEW)
             .setData(Uri.parse("https://source.android.com/docs/security/bulletin/"))
 
-    override val availabilityDescription =
-        "The device must have a security patch level."
+    override val availabilityDescription = "The device must have a security patch level."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) = context.getPatch().isNotEmpty()
 

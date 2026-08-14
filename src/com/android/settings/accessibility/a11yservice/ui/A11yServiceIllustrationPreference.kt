@@ -16,7 +16,6 @@
 
 package com.android.settings.accessibility.a11yservice.ui
 
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.ContentResolver
 import android.content.Context
@@ -25,13 +24,14 @@ import com.android.settings.R
 import com.android.settings.accessibility.extensions.getFeatureName
 import com.android.settings.accessibility.shared.ui.ImageUriPreference
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 class A11yServiceIllustrationPreference(private val serviceInfo: AccessibilityServiceInfo) :
     ImageUriPreference() {
 
     override val availabilityDescription = UI_ONLY_PREFERENCE
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 

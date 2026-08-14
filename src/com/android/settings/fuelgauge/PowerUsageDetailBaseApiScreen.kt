@@ -23,14 +23,13 @@ import com.android.settings.fuelgauge.batteryusage.FuelGaugeInternalApi
 import com.android.settings.fuelgauge.batteryusage.asBattery
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.multiusers.ManagementScope
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.ApiPreconditions
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlin.reflect.KClass
-import kotlinx.coroutines.runBlocking
 
 /** Base class for per-app api-screen that has the precondition about battery optimization mode. */
 open class PowerUsageDetailBaseApiScreen(key: String, fragment: KClass<out Fragment>) :
@@ -61,7 +60,7 @@ open class PowerUsageDetailBaseApiScreen(key: String, fragment: KClass<out Fragm
                         R.string.manager_battery_usage_footer_limited,
                         context.getString(R.string.manager_battery_usage_optimized_only),
                     ),
-                    stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                    stability = Stability.STABLE_UNTIL_APK_UPDATE,
                 )
             }
             run {
@@ -73,7 +72,7 @@ open class PowerUsageDetailBaseApiScreen(key: String, fragment: KClass<out Fragm
                         R.string.manager_battery_usage_footer_limited,
                         context.getString(R.string.manager_battery_usage_unrestricted_only),
                     ),
-                    stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                    stability = Stability.STABLE_UNTIL_APK_UPDATE,
                 )
             }
 

@@ -31,20 +31,19 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.Stability
+import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
 @ProvidePreferenceScreen(SystemNavigationGestureScreen.KEY)
 class SystemNavigationGestureScreen :
     PreferenceScreenMixin, PreferenceAvailabilityProvider, PreferenceSummaryProvider {
     override fun tags(context: Context) = arrayOf(APP_FUNCTION_UNCATEGORIZED)
-
 
     override val key: String
         get() = KEY
@@ -64,17 +63,18 @@ class SystemNavigationGestureScreen :
     override fun fragmentClass() = SystemNavigationGestureSettings::class.java
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
-        preferenceHierarchy(context) { +SystemNavigationGestureScreenPreference(this@SystemNavigationGestureScreen) }
+        preferenceHierarchy(context) {
+            +SystemNavigationGestureScreenPreference(this@SystemNavigationGestureScreen)
+        }
 
     override fun hasCompleteHierarchy() = false
 
     override val keywords: Int
         get() = R.string.keywords_system_navigation
 
-    override val availabilityDescription =
-        "The device must support the swipe up gesture."
+    override val availabilityDescription = "The device must support the swipe up gesture."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) = context.isGestureAvailable()
 
@@ -116,12 +116,16 @@ class SystemNavigationGestureScreen :
         NAV_BAR_MODE_2BUTTON == resources.getInteger(InternalR.integer.config_navBarInteractionMode)
 
     class SystemNavigationGestureScreenPreference(
-        private val screenMetadata : SystemNavigationGestureScreen
-    ) : PreferenceMetadata, PreferenceSummaryProvider, PreferenceAvailabilityProvider, PersistentPreference<String> {
-        override val key : String
+        private val screenMetadata: SystemNavigationGestureScreen
+    ) :
+        PreferenceMetadata,
+        PreferenceSummaryProvider,
+        PreferenceAvailabilityProvider,
+        PersistentPreference<String> {
+        override val key: String
             get() = "gesture_system_navigation_input_summary_preference"
 
-        override val purpose : Int
+        override val purpose: Int
             get() = screenMetadata.purpose
 
         override val supportsWrite: Boolean
@@ -135,15 +139,16 @@ class SystemNavigationGestureScreen :
 
         override val indexable = false
 
-        override fun isEnabled(context: Context) : Boolean = screenMetadata.isEnabled(context)
+        override fun isEnabled(context: Context): Boolean = screenMetadata.isEnabled(context)
 
-        override fun getSummary(context: Context) : CharSequence? = screenMetadata.getSummary(context)
+        override fun getSummary(context: Context): CharSequence? =
+            screenMetadata.getSummary(context)
 
         override val availabilityDescription = screenMetadata.availabilityDescription
 
         override fun getAvailabilityStability() = screenMetadata.getAvailabilityStability()
 
-        override fun isAvailable(context: Context) : Boolean = screenMetadata.isAvailable(context)
+        override fun isAvailable(context: Context): Boolean = screenMetadata.isAvailable(context)
     }
 
     companion object {

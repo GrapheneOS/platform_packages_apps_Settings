@@ -34,12 +34,12 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.multiusers.PreferenceTarget
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
@@ -59,7 +59,7 @@ class ContentProtectionScreenApi :
             } else {
                 Custom(
                     R.string.content_protection_unsupported,
-                    stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                    stability = Stability.STABLE_UNTIL_APK_UPDATE,
                 )
             }
         }
@@ -81,7 +81,7 @@ class ContentProtectionScreenApi :
                     // as it may depend on the work profile policy of the primary user.
                     Custom(
                         R.string.content_protection_switch_unsupported,
-                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
                     )
                 }
             }
