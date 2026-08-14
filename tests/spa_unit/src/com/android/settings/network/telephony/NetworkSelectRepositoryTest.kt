@@ -32,7 +32,6 @@ import com.android.settings.testutils.runTestWithDispatcher
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
@@ -67,9 +66,7 @@ class NetworkSelectRepositoryTest {
     }
 
     private val mockSatelliteManager =
-        mock<SatelliteManager> {
-            on { getAllSatellitePlmns() } doReturn SatellitePlmns
-        }
+        mock<SatelliteManager> { on { getAllSatellitePlmns() } doReturn SatellitePlmns }
 
     private var mockCarrierConfigManager = mock<CarrierConfigManager>()
 
@@ -219,7 +216,7 @@ class NetworkSelectRepositoryTest {
     }
 
     @Test
-    fun launchWaitForRegistrationChange_success() = runTestWithDispatcher {
+    fun launchWaitForRegistrationChange_alreadyInManual_samePlmn_success() = runTestWithDispatcher {
         var successResult: Boolean? = null
         val job =
             repository.launchWaitForRegistrationChange(testLifecycleOwner, "00101") {
@@ -233,6 +230,7 @@ class NetworkSelectRepositoryTest {
             advanceUntilIdle()
             callbackAttempts++
         }
+
         assertThat(telephonyCallback).isNotNull()
 
         val testNri = createTestNetworkRegistrationInfo("001", "01", isRegistered = true)
@@ -251,12 +249,83 @@ class NetworkSelectRepositoryTest {
         (telephonyCallback as TelephonyCallback.ServiceStateListener).onServiceStateChanged(
             serviceState
         )
+        advanceUntilIdle()
         var attempts = 0
         while (successResult == null && attempts < 50) {
             Thread.sleep(10)
             advanceUntilIdle()
             attempts++
         }
+
+        assertThat(successResult).isTrue()
+    }
+
+    @Test
+    fun launchWaitForRegistrationChange_autoToManual_samePlmn_success() = runTestWithDispatcher {
+        var successResult: Boolean? = null
+        val job =
+            repository.launchWaitForRegistrationChange(testLifecycleOwner, "00101") {
+                successResult = it
+            }
+
+        advanceUntilIdle()
+        var callbackAttempts = 0
+        while (telephonyCallback == null && callbackAttempts < 50) {
+            Thread.sleep(10)
+            advanceUntilIdle()
+            callbackAttempts++
+        }
+
+        assertThat(telephonyCallback).isNotNull()
+
+        val testNri = createTestNetworkRegistrationInfo("001", "01", isRegistered = true)
+
+        // Initial callback: device is camped on the PLMN but still in auto selection mode
+        val autoServiceState =
+            mock<ServiceState> {
+                on { getIsManualSelection() } doReturn false
+                on {
+                    getNetworkRegistrationInfoListForTransportType(
+                        AccessNetworkConstants.TRANSPORT_TYPE_WWAN
+                    )
+                } doReturn listOf(testNri)
+            }
+        (telephonyCallback as TelephonyCallback.ServiceStateListener).onServiceStateChanged(
+            autoServiceState
+        )
+        advanceUntilIdle()
+        // Repository should not report success yet because the mode is not manual
+        var attemptsForAuto = 0
+        while (successResult == null && attemptsForAuto < 50) {
+            Thread.sleep(10)
+            advanceUntilIdle()
+            attemptsForAuto++
+        }
+
+        assertThat(successResult).isNull()
+
+        // Subsequent callback: device transitions to manual selection mode on the same PLMN
+        val manualServiceState =
+            mock<ServiceState> {
+                on { getIsManualSelection() } doReturn true
+                on {
+                    getNetworkRegistrationInfoListForTransportType(
+                        AccessNetworkConstants.TRANSPORT_TYPE_WWAN
+                    )
+                } doReturn listOf(testNri)
+            }
+        (telephonyCallback as TelephonyCallback.ServiceStateListener).onServiceStateChanged(
+            manualServiceState
+        )
+
+        advanceUntilIdle()
+        var attemptsForManual = 0
+        while (successResult == null && attemptsForManual < 50) {
+            Thread.sleep(10)
+            advanceUntilIdle()
+            attemptsForManual++
+        }
+
         assertThat(successResult).isTrue()
     }
 

@@ -91,8 +91,8 @@ public class NetworkSelectSettings extends DashboardFragment {
     // blocks until camping finishes, meaning the final registration event should already be
     // reported by RIL completion. However, because Telephony Binder callbacks execute on
     // separate threads, we provide a 1-second grace window to absorb any transient event
-    // delivery sequencing delays/races.
-    private static final long REGISTRATION_GRACE_PERIOD_MS = 1000;
+    // delivery sequencing delays/races or polling events to the HAL.
+    private static final long REGISTRATION_GRACE_PERIOD_MS = 10000;
 
     private static final String PREF_KEY_NETWORK_OPERATORS = "network_operators_preference";
 
