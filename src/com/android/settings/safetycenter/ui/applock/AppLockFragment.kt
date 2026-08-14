@@ -353,10 +353,12 @@ class AppLockFragment : DashboardFragment() {
      *
      * This displays a promotion banner directing the user to add face or fingerprint unlock.
      */
+    // TODO(b/546160911): Update the title to be more granular depending on the available
+    // biometrics on the device.
     private fun showBiometricPromoBanner() {
         logDebug("showBiometricPromoBanner: showing promotion about missing biometrics")
         val banner = bannerPreference ?: return
-        banner.setTitle(R.string.app_lock_promote_biometrics_banner_title)
+        banner.setTitle(R.string.app_lock_promote_biometrics_banner_title_fp_face)
         banner.setSummary(R.string.app_lock_promote_biometrics_banner_summary)
         banner.setAttentionLevel(BannerMessagePreference.AttentionLevel.LOW)
         banner.setPositiveButtonText(R.string.app_lock_promote_biometrics_banner_positive_button)

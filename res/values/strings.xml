@@ -16581,8 +16581,12 @@
     <string name="app_lock_missing_lskf_banner_summary">Before setting up app lock, first add a PIN, pattern, or password to your device</string>
     <!-- Label for the positive button on the warning banner to set up a screen lock. [CHAR LIMIT=30] -->
     <string name="app_lock_missing_lskf_banner_positive_button">Add screen lock</string>
-    <!-- Title of the promotion banner displayed to enroll biometrics for App Lock. [CHAR LIMIT=NONE] -->
-    <string name="app_lock_promote_biometrics_banner_title">Add Fingerprint or Face Unlock</string>
+    <!-- Title of the promotion banner displayed to enroll fingerprint or face biometrics for App Lock. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_promote_biometrics_banner_title_fp_face">Add Fingerprint or Face Unlock</string>
+    <!-- Title of the promotion banner displayed to enroll fingerprint biometrics for App Lock. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_promote_biometrics_banner_title_fp">Add Fingerprint Unlock</string>
+    <!-- Title of the promotion banner displayed to enroll face biometrics for App Lock. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_promote_biometrics_banner_title_face">Add Face Unlock</string>
     <!-- Message on the promotion banner explaining the benefits of enrolling biometrics. [CHAR LIMIT=NONE] -->
     <string name="app_lock_promote_biometrics_banner_summary">Access your locked apps safely and quickly</string>
     <!-- Label for the positive action button on the promotion banner to enroll biometrics. [CHAR LIMIT=30] -->

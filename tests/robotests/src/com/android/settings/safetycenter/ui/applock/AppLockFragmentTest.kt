@@ -1411,7 +1411,9 @@ class AppLockFragmentTest {
         ShadowLooper.idleMainLooper()
 
         assertThat(banner.title)
-            .isEqualTo(application.getString(R.string.app_lock_promote_biometrics_banner_title))
+            .isEqualTo(
+                application.getString(R.string.app_lock_promote_biometrics_banner_title_fp_face)
+            )
 
         // Verify both buttons are displayed for the promotion.
         val positiveButtonText =
