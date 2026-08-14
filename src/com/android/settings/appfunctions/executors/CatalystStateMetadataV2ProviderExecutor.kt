@@ -16,36 +16,35 @@
 
 package com.android.settings.appfunctions.executors
 
-import android.app.Application
 import android.app.appsearch.GenericDocument
 import android.content.Context
-import android.util.Log
+import android.content.pm.ApplicationInfo
 import android.os.Binder
+import android.provider.Settings.Global
+import android.util.Log
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateMetadataProviderExecutorResult
 import com.android.settings.appfunctions.utils.buildDescriptionParagraph
 import com.android.settingslib.graph.BasicType
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
-import com.android.settingslib.graph.LocalCatalystV2Provider
-import com.android.settingslib.graph.SetPreferencesRequest
-import com.android.settingslib.graph.GetScreensRequest
-import com.android.settingslib.graph.getAppFunctionLaunchIntent
-import com.android.settingslib.graph.ParametersMap
-import com.android.settingslib.graph.Parameter
-import com.android.settingslib.graph.PreferenceState
-import com.android.settingslib.graph.ScreenDefinition
-import com.android.settingslib.graph.TypeSpecState
 import com.android.settingslib.graph.GetFilter
-import com.android.settingslib.graph.PreconditionState
+import com.android.settingslib.graph.GetScreensRequest
+import com.android.settingslib.graph.LocalCatalystV2Provider
+import com.android.settingslib.graph.Parameter
+import com.android.settingslib.graph.ParametersMap
 import com.android.settingslib.graph.PreconditionInstance
-import com.android.settingslib.graph.PreconditionRelation
-import com.android.settingslib.graph.PreferenceRelation
+import com.android.settingslib.graph.PreconditionState
 import com.android.settingslib.graph.PreferenceDefinition
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.graph.PreferenceRelation
+import com.android.settingslib.graph.ScreenDefinition
+import com.android.settingslib.graph.SetPreferencesRequest
+import com.android.settingslib.graph.TypeSpecState
+import com.android.settingslib.graph.getAppFunctionLaunchIntent
 import com.android.settingslib.graph.proto.PreconditionStability
 import com.android.settingslib.ipc.ApiPermissionChecker
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemMetadata
 import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationDetail
 import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationType
@@ -56,19 +55,19 @@ import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.supervisorScope
 
 /**
- * A [DeviceStateExecutor] that provides device state metadata information for Settings
- * using Catalyst V2 API.
+ * A [DeviceStateExecutor] that provides device state metadata information for Settings using
+ * Catalyst V2 API.
  */
-class CatalystStateMetadataV2ProviderExecutor(
-    private val context: Context,
-) : DeviceStateExecutor {
+class CatalystStateMetadataV2ProviderExecutor(private val context: Context) : DeviceStateExecutor {
 
-    //this is running in appfunctions so no further permission check is needed
-    private val provider: CatalystV2Provider = LocalCatalystV2Provider(
-        application = context.applicationContext as Application,
-        readPermissionChecker = ApiPermissionChecker.alwaysAllow<Any>(),
-        setPreferencesPermissionChecker = ApiPermissionChecker.alwaysAllow<SetPreferencesRequest>()
-    )
+    // this is running in appfunctions so no further permission check is needed
+    private val provider: CatalystV2Provider =
+        LocalCatalystV2Provider(
+            context = context,
+            readPermissionChecker = ApiPermissionChecker.alwaysAllow<Any>(),
+            setPreferencesPermissionChecker =
+                ApiPermissionChecker.alwaysAllow<SetPreferencesRequest>(),
+        )
 
     override suspend fun execute(
         appFunctionType: DeviceStateAppFunctionType,
@@ -76,98 +75,115 @@ class CatalystStateMetadataV2ProviderExecutor(
     ): DeviceStateExecutorResult {
         Log.d(TAG, "execute called for $appFunctionType")
 
-        val request = GetScreensRequest(
-            includeFilters = emptySet(),
-            excludeFilters = setOf(
-                GetFilter(
-                    key = null,
-                    tag = PreferencesApiScreen.APP_FUNCTION_NONE
-                )
-            ),
-            includeDynamicData = true,
-            includePreferences = true,
-            includeTypeSpecs = true,
-            includePreconditions = true,
-            ignorePageLimit = true
-        )
+        val request =
+            GetScreensRequest(
+                includeFilters = emptySet(),
+                excludeFilters =
+                    setOf(GetFilter(key = null, tag = PreferencesApiScreen.APP_FUNCTION_NONE)),
+                includeDynamicData = true,
+                includePreferences = true,
+                includeTypeSpecs = true,
+                includePreconditions = true,
+                ignorePageLimit = true,
+            )
         val response = provider.getScreens(request, Binder.getCallingPid(), Binder.getCallingUid())
         Log.d(TAG, "getScreens returned ${response.screens.size} screens")
         val allScreens = response.screens
         val allPreferences = response.preferences.associateBy { it.definition.key }
         val allTypeSpecs = response.typeSpecs.associateBy { it.definition.typeSpecKey }
-        val preconditionStates = response.preconditions.associateBy { it.definition.preconditionKey ?: "" }
+        val preconditionStates =
+            response.preconditions.associateBy { it.definition.preconditionKey ?: "" }
 
         val perScreenDeviceStatesList = supervisorScope {
-            allScreens.map { screenResponse ->
-                async {
-                    val definition = screenResponse.definition
-                    val screenKey = definition.key
+            allScreens
+                .map { screenResponse ->
+                    async {
+                        val definition = screenResponse.definition
+                        val screenKey = definition.key
 
-                    val deviceStateItemMetadataList = mutableListOf<DeviceStateItemMetadata>()
+                        val deviceStateItemMetadataList = mutableListOf<DeviceStateItemMetadata>()
 
-                    for (element in definition.elements) {
-                        if (element is PreferenceRelation) {
-                            val prefKey = element.key
-                            val prefState = allPreferences[prefKey] ?: continue
-                            val prefDef = prefState.definition
+                        for (element in definition.elements) {
+                            if (element is PreferenceRelation) {
+                                val prefKey = element.key
+                                val prefState = allPreferences[prefKey] ?: continue
+                                val prefDef = prefState.definition
 
-                            val sensitivityLevel = prefDef.sensitivity.toSensitivity()
+                                val sensitivityLevel = prefDef.sensitivity.toSensitivity()
 
-                            val writable = !prefDef.isReadOnly
+                                val writable = !prefDef.isReadOnly
 
-                            val typeSpecKey = prefDef.type.typeSpecKey
-                            val typeSpecState = typeSpecKey?.let { allTypeSpecs[it] }
-                            val possibleValues = typeSpecState?.let { formatPossibleValues(prefKey, prefDef, it) }
+                                val typeSpecKey = prefDef.type.typeSpecKey
+                                val typeSpecState = typeSpecKey?.let { allTypeSpecs[it] }
+                                val possibleValues = typeSpecState?.let {
+                                    formatPossibleValues(prefKey, prefDef, it)
+                                }
 
-                            val hintText = buildHintText(definition, prefDef, preconditionStates)
+                                val hintText =
+                                    buildHintText(definition, prefDef, preconditionStates)
 
-                            deviceStateItemMetadataList.add(
-                                DeviceStateItemMetadata(
-                                    key = "$screenKey/$prefKey",
-                                    purpose = prefDef.purpose,
-                                    name = null,
-                                    sensitivity = sensitivityLevel,
-                                    writable = writable,
-                                    possibleValues = possibleValues,
-                                    hintText = hintText
+                                deviceStateItemMetadataList.add(
+                                    DeviceStateItemMetadata(
+                                        key = "$screenKey/$prefKey",
+                                        purpose = prefDef.purpose,
+                                        name = null,
+                                        sensitivity = sensitivityLevel,
+                                        writable = writable,
+                                        possibleValues = possibleValues,
+                                        hintText = hintText,
+                                    )
                                 )
-                            )
+                            }
                         }
-                    }
 
-                    val description = buildScreenDescription(definition, preconditionStates)
-                    val itemizationTypesList = definition.params?.params?.values?.map { it.type.typeSpecKey } ?: emptyList()
+                        val description = buildScreenDescription(definition, preconditionStates)
+                        val itemizationTypesList =
+                            definition.params?.params?.values?.map { it.type.typeSpecKey }
+                                ?: emptyList()
 
-                    val isParameterized = definition.params != null
-                    //appfunction response uses ITEMIZATION_PLACEHOLDER instead of the direct parameter
-                    val parametersMap = if (isParameterized) {
-                        ParametersMap.of(
-                            mapOf(
-                                "placeholder" to Parameter.ofValue(BasicValue.ofString(CatalystStateGetterExecutor.ITEMIZATION_PLACEHOLDER))
-                            )
+                        val isParameterized = definition.params != null
+                        // appfunction response uses ITEMIZATION_PLACEHOLDER instead of the direct
+                        // parameter
+                        val parametersMap =
+                            if (isParameterized) {
+                                ParametersMap.of(
+                                    mapOf(
+                                        "placeholder" to
+                                            Parameter.ofValue(
+                                                BasicValue.ofString(
+                                                    CatalystStateGetterExecutor
+                                                        .ITEMIZATION_PLACEHOLDER
+                                                )
+                                            )
+                                    )
+                                )
+                            } else {
+                                null
+                            }
+                        val launchingIntent = getAppFunctionLaunchIntent(screenKey, parametersMap)
+
+                        PerScreenMetadata(
+                            description = description,
+                            deviceStateItemsMetadata = deviceStateItemMetadataList,
+                            intentUri = launchingIntent,
+                            itemizationTypes = itemizationTypesList,
                         )
-                    } else {
-                        null
                     }
-                    val launchingIntent = getAppFunctionLaunchIntent(screenKey, parametersMap)
-
-                    PerScreenMetadata(
-                        description = description,
-                        deviceStateItemsMetadata = deviceStateItemMetadataList,
-                        intentUri = launchingIntent,
-                        itemizationTypes = itemizationTypesList
-                    )
                 }
-            }.awaitAll()
+                .awaitAll()
         }
 
-        val topLevelItemizationTypes = allTypeSpecs.values.map { mapTypeSpecToItemizationType(it) }.toSet()
+        val topLevelItemizationTypes =
+            allTypeSpecs.values.map { mapTypeSpecToItemizationType(it) }.toSet()
 
-        Log.d(TAG, "Returning ${perScreenDeviceStatesList.size} screens metadata and ${topLevelItemizationTypes.size} itemization types")
+        Log.d(
+            TAG,
+            "Returning ${perScreenDeviceStatesList.size} screens metadata and ${topLevelItemizationTypes.size} itemization types",
+        )
         return DeviceStateMetadataProviderExecutorResult(
             metadata = perScreenDeviceStatesList,
             itemizationTypes = topLevelItemizationTypes,
-            hintText = ITEMIZATION_HINT_TEXT
+            hintText = ITEMIZATION_HINT_TEXT,
         )
     }
 
@@ -181,38 +197,40 @@ class CatalystStateMetadataV2ProviderExecutor(
 
             return values.joinToString(separator = ", ") { describedValue ->
                 val valStr = describedValue.value.toValueString()
-                val desc = describedValue.descriptor
-                    ?: optionsMap[valStr]?.value?.getStringValueOrNull()
-                    ?: valStr
+                val desc =
+                    describedValue.descriptor
+                        ?: optionsMap[valStr]?.value?.getStringValueOrNull()
+                        ?: valStr
                 "$valStr ($desc)"
             }
         } else {
-            val typeStr = when (definition.type) {
-                BasicType.BOOLEAN -> "BOOL"
-                BasicType.INT -> {
-                    val restrictions = definition.intRestrictions
-                    if (restrictions != null) {
-                        val filterList = mutableListOf<String>()
-                        if (restrictions.min != Int.MIN_VALUE) {
-                            filterList.add("min=${restrictions.min}")
+            val typeStr =
+                when (definition.type) {
+                    BasicType.BOOLEAN -> "BOOL"
+                    BasicType.INT -> {
+                        val restrictions = definition.intRestrictions
+                        if (restrictions != null) {
+                            val filterList = mutableListOf<String>()
+                            if (restrictions.min != Int.MIN_VALUE) {
+                                filterList.add("min=${restrictions.min}")
+                            }
+                            if (restrictions.max != Int.MAX_VALUE) {
+                                filterList.add("max=${restrictions.max}")
+                            }
+                            if (restrictions.step > 1) {
+                                filterList.add("step=${restrictions.step}")
+                            }
+                            val filterStr = filterList.joinToString(", ")
+                            if (filterStr.isEmpty()) "INTEGER" else "INTEGER($filterStr)"
+                        } else {
+                            "INTEGER"
                         }
-                        if (restrictions.max != Int.MAX_VALUE) {
-                            filterList.add("max=${restrictions.max}")
-                        }
-                        if (restrictions.step > 1) {
-                            filterList.add("step=${restrictions.step}")
-                        }
-                        val filterStr = filterList.joinToString(", ")
-                        if (filterStr.isEmpty()) "INTEGER" else "INTEGER($filterStr)"
-                    } else {
-                        "INTEGER"
                     }
+                    BasicType.DOUBLE -> "FLOAT" // Map double to FLOAT for LLM
+                    BasicType.LONG -> "LONG"
+                    BasicType.STRING -> "STRING"
+                    else -> ""
                 }
-                BasicType.DOUBLE -> "FLOAT" // Map double to FLOAT for LLM
-                BasicType.LONG -> "LONG"
-                BasicType.STRING -> "STRING"
-                else -> ""
-            }
             return typeStr
         }
     }
@@ -220,7 +238,7 @@ class CatalystStateMetadataV2ProviderExecutor(
     private fun formatPossibleValues(
         prefKey: String,
         prefDef: PreferenceDefinition,
-        typeSpecState: TypeSpecState
+        typeSpecState: TypeSpecState,
     ): String? {
         val typeSpecKey = prefDef.type.typeSpecKey
         return if (typeSpecKey != prefKey) {
@@ -238,34 +256,37 @@ class CatalystStateMetadataV2ProviderExecutor(
     private fun buildHintText(
         screenDef: ScreenDefinition,
         prefDef: PreferenceDefinition,
-        preconditionStates: Map<String, PreconditionState>
+        preconditionStates: Map<String, PreconditionState>,
     ): String? {
         val list = mutableListOf<String>()
 
         // 1. Access preconditions (screen level + preference level)
         val accessRelations = screenDef.preconditions + prefDef.accessPreconditions
-        val accessDescriptions = accessRelations
-            .map { it.preconditionKey }
-            .mapNotNull { preconditionStates[it]?.definition?.description }
-            .filter { it.isNotEmpty() }
+        val accessDescriptions =
+            accessRelations
+                .map { it.preconditionKey }
+                .mapNotNull { preconditionStates[it]?.definition?.description }
+                .filter { it.isNotEmpty() }
         if (accessDescriptions.isNotEmpty()) {
             list.add("Preconditions to accessing: ${accessDescriptions.joinToString(", ")}.")
         }
 
         // 2. Get preconditions
-        val getDescriptions = prefDef.getPreconditions
-            .map { it.preconditionKey }
-            .mapNotNull { preconditionStates[it]?.definition?.description }
-            .filter { it.isNotEmpty() }
+        val getDescriptions =
+            prefDef.getPreconditions
+                .map { it.preconditionKey }
+                .mapNotNull { preconditionStates[it]?.definition?.description }
+                .filter { it.isNotEmpty() }
         if (getDescriptions.isNotEmpty()) {
             list.add("Preconditions to getting: ${getDescriptions.joinToString(", ")}.")
         }
 
         // 3. Set preconditions
-        val setDescriptions = prefDef.writePreconditions
-            .map { it.preconditionKey }
-            .mapNotNull { preconditionStates[it]?.definition?.description }
-            .filter { it.isNotEmpty() }
+        val setDescriptions =
+            prefDef.writePreconditions
+                .map { it.preconditionKey }
+                .mapNotNull { preconditionStates[it]?.definition?.description }
+                .filter { it.isNotEmpty() }
         if (setDescriptions.isNotEmpty()) {
             list.add("Preconditions to setting: ${setDescriptions.joinToString(", ")}.")
         }
@@ -276,36 +297,51 @@ class CatalystStateMetadataV2ProviderExecutor(
         }
 
         // 5. Stable access failures
-        val firstStableAccessFailure = accessRelations
-            .map { it.preconditionKey }
-            .mapNotNull { preconditionStates[it] }
-            .flatMap { it.instances ?: emptySet<PreconditionInstance>() }
-            .firstOrNull { !it.allowed && it.stabilityLevel == PreconditionStability.STABLE_UNTIL_APK_UPDATE.number }
-            ?.disallowedReason
-            ?.takeIf { it.isNotEmpty() }
+        val firstStableAccessFailure =
+            accessRelations
+                .map { it.preconditionKey }
+                .mapNotNull { preconditionStates[it] }
+                .flatMap { it.instances ?: emptySet<PreconditionInstance>() }
+                .firstOrNull {
+                    !it.allowed &&
+                        it.stabilityLevel == PreconditionStability.STABLE_UNTIL_APK_UPDATE.number
+                }
+                ?.disallowedReason
+                ?.takeIf { it.isNotEmpty() }
         if (firstStableAccessFailure != null) {
-            list.add("This is permanently unavailable on this device due to: $firstStableAccessFailure.")
+            list.add(
+                "This is permanently unavailable on this device due to: $firstStableAccessFailure."
+            )
         }
 
         // 6. Stable set failures
-        val setRelations = screenDef.preconditions + prefDef.accessPreconditions + prefDef.writePreconditions
-        val firstStableSetFailure = setRelations
-            .map { it.preconditionKey }
-            .mapNotNull { preconditionStates[it] }
-            .flatMap { it.instances ?: emptySet<PreconditionInstance>() }
-            .firstOrNull { !it.allowed && it.stabilityLevel == PreconditionStability.STABLE_UNTIL_APK_UPDATE.number }
-            ?.disallowedReason
-            ?.takeIf { it.isNotEmpty() }
+        val setRelations =
+            screenDef.preconditions + prefDef.accessPreconditions + prefDef.writePreconditions
+        val firstStableSetFailure =
+            setRelations
+                .map { it.preconditionKey }
+                .mapNotNull { preconditionStates[it] }
+                .flatMap { it.instances ?: emptySet<PreconditionInstance>() }
+                .firstOrNull {
+                    !it.allowed &&
+                        it.stabilityLevel == PreconditionStability.STABLE_UNTIL_APK_UPDATE.number
+                }
+                ?.disallowedReason
+                ?.takeIf { it.isNotEmpty() }
         if (firstStableSetFailure != null) {
-            list.add("Setting this preference is permanently unavailable on this device due to: $firstStableSetFailure.")
+            list.add(
+                "Setting this preference is permanently unavailable on this device due to: $firstStableSetFailure."
+            )
         }
 
-        return buildDescriptionParagraph(*list.toTypedArray(), separator = "\n").takeIf { it.isNotEmpty() }
+        return buildDescriptionParagraph(*list.toTypedArray(), separator = "\n").takeIf {
+            it.isNotEmpty()
+        }
     }
 
     private fun buildScreenDescription(
         screenDef: ScreenDefinition,
-        preconditionStates: Map<String, PreconditionState>
+        preconditionStates: Map<String, PreconditionState>,
     ): String {
         val list = mutableListOf<String>()
         if (shouldIncludeScreenKey()) {
@@ -314,45 +350,56 @@ class CatalystStateMetadataV2ProviderExecutor(
         if (screenDef.purpose.isNotEmpty()) {
             list.add(screenDef.purpose)
         }
-        
+
         val accessRelations = screenDef.preconditions
-        val accessDescriptions = accessRelations
-            .map { it.preconditionKey }
-            .mapNotNull { preconditionStates[it]?.definition?.description }
-            .filter { it.isNotEmpty() }
+        val accessDescriptions =
+            accessRelations
+                .map { it.preconditionKey }
+                .mapNotNull { preconditionStates[it]?.definition?.description }
+                .filter { it.isNotEmpty() }
         if (accessDescriptions.isNotEmpty()) {
             list.add("Preconditions to accessing: ${accessDescriptions.joinToString(", ")}.")
         }
-        
-        val accessPrecondStates = accessRelations
-            .map { it.preconditionKey }
-            .mapNotNull { preconditionStates[it] }
-        val stableAccessFailures = accessPrecondStates
-            .mapNotNull { precondState ->
-                val instances = precondState.instances ?: emptySet()
-                if (instances.isEmpty()) {
-                    null
-                } else {
-                    val failures = instances.filter { !it.allowed && it.stabilityLevel == PreconditionStability.STABLE_UNTIL_APK_UPDATE.number }
-                    if (failures.size == instances.size) {
-                        failures.mapNotNull { it.disallowedReason }.firstOrNull { it.isNotEmpty() }
-                    } else {
+
+        val accessPrecondStates =
+            accessRelations.map { it.preconditionKey }.mapNotNull { preconditionStates[it] }
+        val stableAccessFailures =
+            accessPrecondStates
+                .mapNotNull { precondState ->
+                    val instances = precondState.instances ?: emptySet()
+                    if (instances.isEmpty()) {
                         null
+                    } else {
+                        val failures = instances.filter {
+                            !it.allowed &&
+                                it.stabilityLevel ==
+                                    PreconditionStability.STABLE_UNTIL_APK_UPDATE.number
+                        }
+                        if (failures.size == instances.size) {
+                            failures
+                                .mapNotNull { it.disallowedReason }
+                                .firstOrNull { it.isNotEmpty() }
+                        } else {
+                            null
+                        }
                     }
                 }
-            }
-            .toSet()
+                .toSet()
         if (stableAccessFailures.isNotEmpty()) {
-            list.add("This is permanently unavailable on this device due to: ${stableAccessFailures.joinToString(", ")}.")
+            list.add(
+                "This is permanently unavailable on this device due to: ${stableAccessFailures.joinToString(", ")}."
+            )
         }
-        
+
         return buildDescriptionParagraph(*list.toTypedArray())
     }
 
     private fun shouldIncludeScreenKey(): Boolean {
-        val isDebuggable = (context.applicationContext.applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0
+        val isDebuggable =
+            (context.applicationContext.applicationInfo.flags and
+                ApplicationInfo.FLAG_DEBUGGABLE) != 0
         return isDebuggable &&
-            android.provider.Settings.Global.getInt(
+            Global.getInt(
                 context.contentResolver,
                 "com.android.settings.APP_FUNCTION_INCLUDE_SCREEN_KEY_IN_DESCRIPTION",
                 0,
@@ -371,9 +418,10 @@ class CatalystStateMetadataV2ProviderExecutor(
 
             values?.forEach { describedValue ->
                 val valStr = describedValue.value.toValueString()
-                val desc = describedValue.descriptor
-                    ?: optionsMap?.get(valStr)?.value?.getStringValueOrNull()
-                    ?: valStr
+                val desc =
+                    describedValue.descriptor
+                        ?: optionsMap?.get(valStr)?.value?.getStringValueOrNull()
+                        ?: valStr
                 valuesList.add(ItemizationDetail(key = valStr, value = desc))
             }
         }
@@ -381,7 +429,7 @@ class CatalystStateMetadataV2ProviderExecutor(
         return ItemizationType(
             key = definition.typeSpecKey,
             hintText = definition.description.ifEmpty { null },
-            values = valuesList
+            values = valuesList,
         )
     }
 
@@ -402,7 +450,8 @@ class CatalystStateMetadataV2ProviderExecutor(
 
     companion object {
         private const val TAG = "CatalystStateMetadataV2ProviderExecutor"
-        internal const val ITEMIZATION_HINT_TEXT = "When an intentUri includes '%24itemization', that must be replaced by an actual itemization value before launching."
+        internal const val ITEMIZATION_HINT_TEXT =
+            "When an intentUri includes '%24itemization', that must be replaced by an actual itemization value before launching."
     }
 }
 

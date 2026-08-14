@@ -59,7 +59,6 @@ import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateI
 import com.google.android.appfunctions.schema.common.v1.devicestate.LocalizedString
 import com.google.android.appfunctions.schema.common.v1.devicestate.PerScreenDeviceStates
 import java.util.concurrent.ConcurrentHashMap
-import kotlin.time.Duration
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
@@ -101,11 +100,10 @@ constructor(
                 )
             val perScreenTimeoutMs =
                 Global.getLong(
-                        context.contentResolver,
-                        SETTING_PER_SCREEN_TIMEOUT_MS,
-                        DEFAULT_PER_SCREEN_TIMEOUT_MS,
-                    )
-                    .milliseconds
+                    context.contentResolver,
+                    SETTING_PER_SCREEN_TIMEOUT_MS,
+                    DEFAULT_PER_SCREEN_TIMEOUT_MS,
+                )
             val maxExecutionTimeMs =
                 Global.getLong(
                         context.contentResolver,
@@ -189,7 +187,7 @@ constructor(
     private suspend fun processScreenKey(
         screenKey: String,
         appFunctionType: DeviceStateAppFunctionType,
-        perScreenTimeoutMs: Duration,
+        perScreenTimeoutMs: Long,
         semaphore: Semaphore,
         shouldIncludeScreenKey: Boolean,
         logAppFunctionTime: Boolean,
@@ -201,7 +199,7 @@ constructor(
                 val startTime = SystemClock.elapsedRealtime()
                 try {
                     val result =
-                        timeoutRunner.runWithTimeout(perScreenTimeoutMs) {
+                        timeoutRunner.runWithTimeout(perScreenTimeoutMs.milliseconds) {
                             processScreenKeyInternal(
                                 screenKey,
                                 appFunctionType,
@@ -233,7 +231,7 @@ constructor(
 
     private fun handleScreenTimeoutResult(
         screenKey: String,
-        perScreenTimeoutMs: Duration,
+        perScreenTimeoutMs: Long,
         result: ScreenTimeoutResult<List<PerScreenDeviceStates>?>,
         logAppFunctionTime: Boolean,
         timeLogs: ConcurrentHashMap<String, Long>,
@@ -243,7 +241,7 @@ constructor(
             is ScreenTimeoutResult.TimedOut -> {
                 Log.e(
                     TAG,
-                    "Timed out building screen: $screenKey, with timeout $perScreenTimeoutMs",
+                    "Timed out building screen: $screenKey, with timeout ${perScreenTimeoutMs}ms",
                 )
                 if (logAppFunctionTime) {
                     timeLogs[screenKey] = -1L
@@ -395,8 +393,8 @@ constructor(
 
     private suspend fun PreferenceMetadata.getHint() =
         listOfNotNull(
-                resolvedAccessAndGetPreconditionsAsString(context, apiContext),
-                resolvedSetPreconditionsAsString(context, apiContext),
+                resolvedAccessAndGetPreconditionsAsString(englishContext, apiContext),
+                resolvedSetPreconditionsAsString(englishContext, apiContext),
             )
             .joinToString(". ")
 
