@@ -53,6 +53,7 @@ import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.Shadows;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
 
@@ -272,5 +273,103 @@ public class BluetoothPairingControllerTest {
             profileId = BluetoothProfile.LE_AUDIO;
         }
         when(mLocalBluetoothProfile.getProfileId()).thenReturn(profileId);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    public void onDialogPositiveClick_flagEnabled_nullBtClass_showsDeviceTypeDialog() {
+        when(mBluetoothDevice.getBluetoothClass()).thenReturn(null);
+        when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
+
+        mBluetoothPairingController.onDialogPositiveClick(null);
+
+        Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
+                .getNextStartedActivity();
+        assertThat(nextIntent).isNotNull();
+        assertThat(nextIntent.getComponent().getClassName())
+                .isEqualTo(BluetoothPairingDeviceInfoDialog.class.getName());
+        assertThat(nextIntent.getAction())
+                .isEqualTo("android.bluetooth.device.action.DEVICE_TYPE");
+        assertThat((BluetoothDevice) nextIntent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE))
+                .isEqualTo(mBluetoothDevice);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    public void onDialogPositiveClick_flagEnabled_uncategorizedBtClass_showsDeviceTypeDialog() {
+        when(mBluetoothDevice.getBluetoothClass())
+                .thenReturn(createBtClass(BluetoothClass.Device.Major.UNCATEGORIZED));
+        when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
+
+        mBluetoothPairingController.onDialogPositiveClick(null);
+
+        Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
+                .getNextStartedActivity();
+        assertThat(nextIntent).isNotNull();
+        assertThat(nextIntent.getComponent().getClassName())
+                .isEqualTo(BluetoothPairingDeviceInfoDialog.class.getName());
+        assertThat(nextIntent.getAction())
+                .isEqualTo("android.bluetooth.device.action.DEVICE_TYPE");
+        assertThat((BluetoothDevice) nextIntent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE))
+                .isEqualTo(mBluetoothDevice);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    public void onDialogPositiveClick_flagEnabled_miscBtClass_showsDeviceTypeDialog() {
+        when(mBluetoothDevice.getBluetoothClass())
+                .thenReturn(createBtClass(BluetoothClass.Device.Major.MISC));
+        when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
+
+        mBluetoothPairingController.onDialogPositiveClick(null);
+
+        Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
+                .getNextStartedActivity();
+        assertThat(nextIntent).isNotNull();
+        assertThat(nextIntent.getComponent().getClassName())
+                .isEqualTo(BluetoothPairingDeviceInfoDialog.class.getName());
+        assertThat(nextIntent.getAction())
+                .isEqualTo("android.bluetooth.device.action.DEVICE_TYPE");
+        assertThat((BluetoothDevice) nextIntent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE))
+                .isEqualTo(mBluetoothDevice);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    public void onDialogPositiveClick_flagEnabled_knownBtClass_doesNotShowDeviceTypeDialog() {
+        when(mBluetoothDevice.getBluetoothClass()).thenReturn(mBluetoothClass);
+        when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
+
+        mBluetoothPairingController.onDialogPositiveClick(null);
+
+        Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
+                .getNextStartedActivity();
+        assertThat(nextIntent).isNull();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    public void onDialogPositiveClick_flagEnabled_knownLeAppearance_doesNotShowDeviceTypeDialog() {
+        when(mBluetoothDevice.getBluetoothClass()).thenReturn(null);
+        when(mBluetoothDevice.getLeAppearance()).thenReturn(1);
+
+        mBluetoothPairingController.onDialogPositiveClick(null);
+
+        Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
+                .getNextStartedActivity();
+        assertThat(nextIntent).isNull();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    public void onDialogPositiveClick_flagDisabled_doesNotShowDeviceTypeDialog() {
+        when(mBluetoothDevice.getBluetoothClass()).thenReturn(null);
+        when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
+
+        mBluetoothPairingController.onDialogPositiveClick(null);
+
+        Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
+                .getNextStartedActivity();
+        assertThat(nextIntent).isNull();
     }
 }
