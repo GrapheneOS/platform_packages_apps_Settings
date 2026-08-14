@@ -738,7 +738,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Dialog pops back up indicating error state and invalid format hint
-                    onView(withText(R.string.sim_invalid_pin_hint))
+                    onView(withText(R.string.invalid_sim_pin_length_hint))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withText(R.string.turn_off_manual_sim_pin_title))
@@ -847,7 +847,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Invalid format hint should be visible
-                    onView(withText(R.string.sim_invalid_pin_hint))
+                    onView(withText(R.string.invalid_sim_pin_length_hint))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     assertManualOnlyToggle(fragment, /* expectedState= */ false);

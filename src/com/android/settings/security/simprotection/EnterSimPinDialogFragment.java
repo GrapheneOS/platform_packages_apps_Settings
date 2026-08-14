@@ -136,7 +136,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     static EnterSimPinDialogFragment newEnterCurrentPinToTurnOffWithHint(String requestKey) {
         return createFragmentWithArgs(
                 R.string.turn_off_manual_sim_pin_title,
-                R.string.sim_invalid_pin_hint,
+                R.string.invalid_sim_pin_length_hint,
                 R.string.enter_current_sim_pin_hint,
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
@@ -188,7 +188,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     static EnterSimPinDialogFragment newEnterCurrentPinWithHint(String requestKey) {
         return createFragmentWithArgs(
                 R.string.provide_current_sim_pin_title,
-                R.string.sim_invalid_pin_hint,
+                R.string.invalid_sim_pin_length_hint,
                 R.string.enter_current_sim_pin_hint,
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
@@ -245,7 +245,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     static EnterSimPinDialogFragment newEnterCurrentPinToAutomaticWithHint(String requestKey) {
         return createFragmentWithArgs(
                 R.string.change_to_automatic_unlock_title,
-                R.string.sim_invalid_pin_hint,
+                R.string.invalid_sim_pin_length_hint,
                 R.string.sim_enter_pin,
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
@@ -297,7 +297,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     static EnterSimPinDialogFragment newChangeCurrentPinWithHint(String requestKey) {
         return createFragmentWithArgs(
                 R.string.sim_pin_change,
-                R.string.sim_invalid_pin_hint,
+                R.string.invalid_sim_pin_length_hint,
                 R.string.enter_current_sim_pin_hint_when_changing,
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
@@ -345,7 +345,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     static EnterSimPinDialogFragment newEnterNewPinWithHint(String requestKey) {
         return createFragmentWithArgs(
                 R.string.provide_new_sim_pin_title,
-                R.string.sim_invalid_pin_hint,
+                R.string.invalid_sim_pin_length_hint,
                 R.string.enter_new_sim_pin_hint,
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
@@ -392,7 +392,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     static EnterSimPinDialogFragment newConfirmNewPinInstanceWithHint(String requestKey) {
         return createFragmentWithArgs(
                 R.string.confirm_new_sim_pin_title,
-                R.string.sim_invalid_pin_hint,
+                R.string.invalid_sim_pin_length_hint,
                 R.string.confirm_enter_new_sim_pin_hint,
                 R.string.sim_enter_confirm,
                 /* attemptsRemaining= */ 0,
