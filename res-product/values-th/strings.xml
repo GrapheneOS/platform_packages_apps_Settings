@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"อินเทอร์เน็ตมือถือแบบไม่จำกัดและอินเทอร์เน็ตจาก Wi-Fi แบบไม่จำกัดปริมาณ"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"ไปยังหน้าจอที่ใช้ล่าสุดโดยตรงหลังจากปลดล็อกแล้ว การแจ้งเตือนจะไม่แสดงบนหน้าจอล็อก ปัดลงจากด้านบนเพื่อดูการแจ้งเตือนเหล่านี้"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"ไปยังหน้าจอที่ใช้ล่าสุดโดยตรงหลังจากปลดล็อกแล้ว การแจ้งเตือนจะไม่แสดงบนหน้าจอล็อก"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"ตั้งค่าเลย"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"ตั้งค่าเลย"</string>
 </resources>

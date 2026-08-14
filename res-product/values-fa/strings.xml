@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"‏دسترسی نامحدود به داده تلفن همراه و داده Wi-Fi با حجم محدود"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"پس‌از قفل‌گشایی، آخرین صفحه استفاده‌شده باز می‌شود. اعلان‌ها در صفحه قفل نشان داده نمی‌شود. برای دیدن آن‌ها، از بالای صفحه تند به‌پایین بکشید."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"پس‌از باز کردن قفل دستگاه، مستقیماً به آخرین صفحه استفاده‌شده هدایت می‌شوید. اعلان‌ها در صفحه قفل نشان داده نخواهند شد."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"راه‌اندازی کردن"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"راه‌اندازی کردن"</string>
 </resources>

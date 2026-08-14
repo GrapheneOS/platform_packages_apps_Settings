@@ -760,12 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"ទិន្នន័យទូរសព្ទចល័ត និងទិន្នន័យ Wi-Fi ផ្អែកតាមទិន្នន័យដែលប្រើដែលគ្មានដែនកំណត់"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"ចូលទៅអេក្រង់ដែលបានប្រើចុងក្រោយតែម្ដង បន្ទាប់ពីដោះសោ។ ការជូនដំណឹងនឹងមិនបង្ហាញនៅលើអេក្រង់ចាក់សោទេ។ សូមអូសពីលើចុះក្រោម ដើម្បីមើលការជូនដំណឹងទាំងនេះ។"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"ចូលទៅអេក្រង់ដែលបានប្រើចុងក្រោយតែម្ដង បន្ទាប់ពីដោះសោ។ ការជូនដំណឹងនឹងមិនបង្ហាញនៅលើអេក្រង់ចាក់សោទេ។"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <!-- no translation found for user_add_user_button_done (4288771682387180576) -->
-    <skip />
-    <!-- no translation found for user_add_user_button_next (4342040361248882773) -->
-    <skip />
 </resources>

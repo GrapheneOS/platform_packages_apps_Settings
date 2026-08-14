@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Date mobile și date de rețea Wi-Fi contorizată nelimitate"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"După deblocare, accesează ultimul ecran folosit. Notificările nu vor apărea pe ecranul de blocare. Glisează în jos din partea de sus ca să le vezi."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"După deblocare, accesează direct ultimul ecran folosit. Notificările nu vor apărea pe ecranul de blocare."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Configurează acum"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Configurează acum"</string>
 </resources>

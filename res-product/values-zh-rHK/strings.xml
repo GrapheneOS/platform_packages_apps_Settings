@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"無限流動數據和按用量收費 Wi-Fi 數據"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"解鎖後直接前往上次使用的畫面。通知不會在上鎖畫面上顯示。從頂部向下滑動，即可查看通知。"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"解鎖後直接前往上次使用的畫面。通知不會在上鎖畫面上顯示。"</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"立即設定"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"立即設定"</string>
 </resources>

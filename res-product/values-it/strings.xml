@@ -760,10 +760,4 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Dati mobili e Wi-Fi a consumo senza limitazioni"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Dopo lo sblocco, vai direttamente all\'ultima schermata usata. Le notifiche non compaiono nella schermata di blocco. Scorri verso il basso per vederle"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Dopo lo sblocco, vai direttamente all\'ultima schermata usata. Le notifiche non compaiono nella schermata di blocco."</string>
-    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
-    <skip />
-    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
-    <skip />
-    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Configura ora"</string>
-    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Configura ora"</string>
 </resources>
