@@ -19,6 +19,7 @@ package com.android.settings.accessibility.colorfilter.ui
 import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.app.Application
 import android.content.Context
+import android.hardware.display.ColorDisplayManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -44,6 +45,9 @@ class ColorFilterApiScreenTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
     @get:Rule val setFlagsRule = SetFlagsRule()
     private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val defaultIntensity by lazy {
+        ColorDisplayManager.getDefaultColorFilterIntensity(appContext)
+    }
     private val shadowApplication = shadowOf(appContext as Application)
     private val preferenceScreenCreator = ColorFilterApiScreen()
     private val tester = ApiTester(preferenceScreenCreator)
@@ -149,7 +153,7 @@ class ColorFilterApiScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
     fun setIntensity_flagOn_updatesDataStore() {
-        val testIntensity = ColorFilterDataStore.DEFAULT_INTENSITY + 10
+        val testIntensity = defaultIntensity + 10
         tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_INTENSITY, testIntensity)
 
         val retrievedIntensity = tester.get<Int>(ColorFilterApiScreen.KEY_COLOR_FILTER_INTENSITY)
@@ -163,7 +167,7 @@ class ColorFilterApiScreenTest {
     @DisableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
     fun setIntensity_flagOff_throwsFailedFlagCheckException() {
         assertThrows(FailedFlagCheckException::class.java) {
-            val testIntensity = ColorFilterDataStore.DEFAULT_INTENSITY + 10
+            val testIntensity = defaultIntensity + 10
             tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_INTENSITY, testIntensity)
         }
     }
