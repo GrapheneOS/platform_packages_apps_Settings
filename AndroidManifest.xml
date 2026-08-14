@@ -6632,6 +6632,22 @@
                 android:exported="false">
         </activity>
 
+        <!-- Auracast Quick Settings Tile Service -->
+        <service
+            android:name="com.android.settings.bluetooth.quicksettings.audiostream.AuracastTileService"
+            android:label="@string/auracast_audio_stream"
+            android:icon="@drawable/ic_bt_le_audio_sharing"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:featureFlag="com.android.settings.flags.leaudio_auracast_eap_qstile"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TILE_CATEGORY"
+                android:value="android.service.quicksettings.CATEGORY_CONNECTIVITY" />
+        </service>
+
         <service
             android:name=".appfunctions.DeviceStateAppFunctionService"
             android:permission="android.permission.BIND_APP_FUNCTION_SERVICE"

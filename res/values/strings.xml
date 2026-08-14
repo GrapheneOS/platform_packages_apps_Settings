@@ -16715,7 +16715,7 @@
     <!-- Fallback broadcast name format with ID for the Auracast Quick Settings tile [CHAR LIMIT=30] -->
     <string name="auracast_broadcast_with_id">Broadcast ID: <xliff:g id="broadcast_id" example="123">%1$d</xliff:g></string>
     <!-- Title for the Auracast audio streams section [CHAR LIMIT=30] -->
-    <string name="auracast_audio_stream">Audio Stream</string>
+    <string name="auracast_audio_stream">Audio streams</string>
     <!-- Description instructing the user to tap to listen to Auracast on LE Audio earbuds [CHAR LIMIT=60] -->
     <string name="auracast_tap_to_listen">Tap to listen to Auracast on LE Audio earbuds</string>
     <!-- Status message shown when no Auracast audio streams are found nearby [CHAR LIMIT=45] -->
@@ -16736,6 +16736,8 @@
     <string name="auracast_qs_tile_listening_to">Listening to <xliff:g id="stream_name" example="Google TV">%1$s</xliff:g></string>
     <!-- Subtitle for the Auracast Quick Settings tile when listening to an unnamed stream [CHAR LIMIT=30] -->
     <string name="auracast_qs_tile_listening">Listening</string>
+    <!-- Subtitle for the Auracast Quick Settings tile when audio sharing is not supported by the device [CHAR LIMIT=80] -->
+    <string name="auracast_audio_sharing_not_supported">This device does not support audio sharing</string>
     <!-- Error message shown when the user is unable to launch the settings page [CHAR LIMIT=45] -->
     <string name="auracast_could_not_launch_settings">Could not launch settings</string>
     <!-- Error message shown when an error occurs [CHAR LIMIT=30] -->

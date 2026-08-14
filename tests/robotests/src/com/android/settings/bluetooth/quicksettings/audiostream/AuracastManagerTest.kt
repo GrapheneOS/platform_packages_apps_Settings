@@ -354,6 +354,65 @@ class AuracastManagerTest {
         assertThat(manager.failedPasswordSource.value).isNull()
     }
 
+    @Test
+    fun getSyncedStreamName_hasProgramInfo_returnsProgramInfo() {
+        val TEST_STREAM_NAME = "Test-Stream"
+        val sink = mock(BluetoothDevice::class.java)
+        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
+        val contentMetadata = mock(BluetoothLeAudioContentMetadata::class.java)
+        whenever(contentMetadata.programInfo).thenReturn(TEST_STREAM_NAME)
+
+        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
+        whenever(state.bisSyncState).thenReturn(listOf(1L))
+        whenever(state.subgroupMetadata).thenReturn(listOf(contentMetadata))
+
+        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
+        whenever(assistant.getAllSources(sink)).thenReturn(listOf(state))
+
+        manager.rebindIfActive()
+
+        assertThat(manager.getSyncedStreamName()).isEqualTo(TEST_STREAM_NAME)
+    }
+
+    @Test
+    fun getSyncedStreamName_noProgramInfo_hasScanMetadataBroadcastName_returnsBroadcastName() {
+        val TEST_BROADCAST_NAME = "Broadcast-Name"
+        val sink = mock(BluetoothDevice::class.java)
+        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
+
+        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
+        whenever(state.bisSyncState).thenReturn(listOf(1L))
+        whenever(state.subgroupMetadata).thenReturn(emptyList())
+
+        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
+        whenever(assistant.getAllSources(sink)).thenReturn(listOf(state))
+
+        manager.rebindIfActive()
+
+        val scanMetadata = mockMetadata(TEST_BROADCAST_ID_1, broadcastName = TEST_BROADCAST_NAME)
+        val callback = captureCallback()
+        callback.onSourceFound(scanMetadata)
+
+        assertThat(manager.getSyncedStreamName()).isEqualTo(TEST_BROADCAST_NAME)
+    }
+
+    @Test
+    fun getSyncedStreamName_noProgramInfo_noScanMetadataBroadcastName_returnsNull() {
+        val sink = mock(BluetoothDevice::class.java)
+        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
+
+        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
+        whenever(state.bisSyncState).thenReturn(listOf(1L))
+        whenever(state.subgroupMetadata).thenReturn(emptyList())
+
+        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
+        whenever(assistant.getAllSources(sink)).thenReturn(listOf(state))
+
+        manager.rebindIfActive()
+
+        assertThat(manager.getSyncedStreamName()).isEqualTo(null)
+    }
+
     class OrderRuleProxy(private val rule: MockitoRule) : org.junit.rules.MethodRule {
         override fun apply(
             base: org.junit.runners.model.Statement,
