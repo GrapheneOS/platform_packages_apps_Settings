@@ -25,7 +25,7 @@ import android.bluetooth.BluetoothLeBroadcastMetadata
 import android.bluetooth.BluetoothLeBroadcastReceiveState
 import android.content.Context
 import android.util.Log
-import com.android.settings.R
+import androidx.annotation.VisibleForTesting
 import com.android.settings.bluetooth.Utils
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant
 import java.nio.charset.StandardCharsets
@@ -476,8 +476,14 @@ class AuracastManager private constructor(private val context: Context) {
                     src.subgroupMetadata
                         .mapNotNull { it.programInfo }
                         .firstOrNull { it.isNotEmpty() }
-                return programInfo
-                    ?: context.getString(R.string.auracast_broadcast_with_id, src.broadcastId)
+                if (programInfo != null) {
+                    return programInfo
+                }
+                val scanMetadata = _foundSources.value.find { it.broadcastId == src.broadcastId }
+                val broadcastName = scanMetadata?.broadcastName
+                if (!broadcastName.isNullOrEmpty()) {
+                    return broadcastName
+                }
             }
         }
         return null
@@ -525,5 +531,10 @@ class AuracastManager private constructor(private val context: Context) {
                 ?: synchronized(this) {
                     instance ?: AuracastManager(context.applicationContext).also { instance = it }
                 }
+
+        @VisibleForTesting
+        fun setInstanceForTesting(manager: AuracastManager?) {
+            instance = manager
+        }
     }
 }

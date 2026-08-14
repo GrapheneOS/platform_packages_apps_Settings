@@ -23,6 +23,7 @@ import android.os.Bundle
 import android.provider.Settings
 import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
+import com.android.settings.bluetooth.quicksettings.audiostream.AuracastTileService
 import com.android.settings.bluetooth.quicksettings.auracast_mic.AuracastMicTileService
 import com.android.settings.core.SubSettingLauncher
 import com.android.settings.development.AdbWirelessDebuggingFragment
@@ -31,6 +32,7 @@ import com.android.settings.development.qstile.AdbWirelessDebuggingDevelopmentTi
 import com.android.settings.network.telephony.satellite.quicksettings.SatelliteLandingPageActivity
 import com.android.settings.network.telephony.satellite.quicksettings.SatelliteTileService
 import com.android.settings.network.telephony.satellite.quicksettings.SatelliteUtils
+import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory
 
 /** A gateway activity for handling long-press actions on Quick Settings tiles. */
@@ -77,6 +79,19 @@ class QSTileLongPressGatewayActivity : AppCompatActivity() {
                 startActivity(intent)
                 finish()
                 return
+            }
+            AuracastTileService::class.java.name -> {
+                if (Flags.leaudioAuracastEapQstile()) {
+                    Log.d(TAG, "Long press from AuracastTileService, opening audio streams settings")
+                    val intent =
+                        Intent(AuracastTileService.BLUETOOTH_AUDIO_STREAMS_SETTINGS_ACTION).apply {
+                            setPackage(packageName)
+                            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                        }
+                    startActivity(intent)
+                    finish()
+                    return
+                }
             }
         }
 
