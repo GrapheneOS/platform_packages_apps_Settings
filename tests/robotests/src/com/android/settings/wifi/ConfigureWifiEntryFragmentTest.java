@@ -81,48 +81,6 @@ public class ConfigureWifiEntryFragmentTest {
         mConfigureWifiEntryFragment.mNetworkDetailsTracker = mNetworkDetailsTracker;
     }
 
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
-    public void onCreateView_canOnlyAutoConnect_showsFooterView() {
-        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(true);
-        setupFragment();
-
-        View rootView = mConfigureWifiEntryFragment.getView();
-        View footerView = rootView.findViewById(R.id.wifi_footer);
-        assertThat(footerView).isNotNull();
-        assertThat(footerView.getVisibility()).isEqualTo(View.VISIBLE);
-
-        TextView footerMessageView = footerView.findViewById(R.id.wifi_footer_message);
-        assertThat(footerMessageView).isNotNull();
-        assertThat(footerMessageView.getText().toString())
-                .isEqualTo(ApplicationProvider.getApplicationContext().getString(
-                        R.string.wifi_auto_connect_policy_message));
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
-    public void onCreateView_notCanOnlyAutoConnect_flagEnabled_hidesFooterView() {
-        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(false);
-        setupFragment();
-
-        View rootView = mConfigureWifiEntryFragment.getView();
-        View footerView = rootView.findViewById(R.id.wifi_footer);
-        assertThat(footerView).isNotNull();
-        assertThat(footerView.getVisibility()).isEqualTo(View.GONE);
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
-    public void onCreateView_canOnlyAutoConnect_flagDisabled_hidesFooterView() {
-        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(true);
-        setupFragment();
-
-        View rootView = mConfigureWifiEntryFragment.getView();
-        View footerView = rootView.findViewById(R.id.wifi_footer);
-        assertThat(footerView).isNotNull();
-        assertThat(footerView.getVisibility()).isEqualTo(View.GONE);
-    }
-
     @Ignore
     @Test
     public void getMetricsCategory_shouldReturnConfigureNetwork() {

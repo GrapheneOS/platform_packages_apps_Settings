@@ -1797,32 +1797,6 @@ public class WifiDetailPreferenceController2Test {
         verify(mMockButtonsPref).setButton3Visible(false);
     }
 
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
-    public void testConnectButton_canOnlyAutoConnect_shouldInvisible() {
-        setUpForDisconnectedNetwork();
-        when(mMockWifiEntry.getLevel()).thenReturn(WifiEntry.WIFI_LEVEL_MAX);
-        when(mMockWifiEntry.canConnect()).thenReturn(true);
-        when(mMockWifiEntry.canOnlyAutoConnect()).thenReturn(true);
-
-        displayAndResume();
-
-        verify(mMockButtonsPref).setButton3Visible(false);
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
-    public void testConnectButton_canOnlyAutoConnect_flagDisabled_shouldVisible() {
-        setUpForDisconnectedNetwork();
-        when(mMockWifiEntry.getLevel()).thenReturn(WifiEntry.WIFI_LEVEL_MAX);
-        when(mMockWifiEntry.canConnect()).thenReturn(true);
-        when(mMockWifiEntry.canOnlyAutoConnect()).thenReturn(true);
-
-        displayAndResume();
-
-        verify(mMockButtonsPref).setButton3Visible(true);
-    }
-
     private void setUpForToast() {
         Resources res = mContext.getResources();
         when(mMockActivity.getResources()).thenReturn(res);

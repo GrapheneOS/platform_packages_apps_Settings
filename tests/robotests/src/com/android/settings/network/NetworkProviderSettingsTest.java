@@ -399,26 +399,6 @@ public class NetworkProviderSettingsTest {
     }
 
     @Test
-    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
-    public void onCreateContextMenu_canOnlyAutoConnect_flagEnabled_hidesConnectMenu() {
-        when(mWifiEntry.canConnect()).thenReturn(true);
-        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(true);
-        createContextMenu();
-
-        verify(mContextMenu, never()).add(anyInt(), eq(MENU_ID_CONNECT), anyInt(), anyInt());
-    }
-
-    @Test
-    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
-    public void onCreateContextMenu_canOnlyAutoConnect_flagDisabled_showsConnectMenu() {
-        when(mWifiEntry.canConnect()).thenReturn(true);
-        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(true);
-        createContextMenu();
-
-        verify(mContextMenu).add(anyInt(), eq(MENU_ID_CONNECT), anyInt(), anyInt());
-    }
-
-    @Test
     @DisableFlags({com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER,
             com.android.settings.connectivity.Flags.FLAG_WIFI_MULTIUSER})
     public void onCreateContextMenu_canShare_shouldHaveShareMenuForConnectedWifiEntry() {

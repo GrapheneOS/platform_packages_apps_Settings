@@ -2732,8 +2732,6 @@
     <string name="wifi_auto_connect_title">Auto\u2011connect</string>
     <!-- Hint for Wi-Fi Auto-connect [CHAR LIMIT=NONE]  -->
     <string name="wifi_auto_connect_summary">Allow connection to this network when in range</string>
-    <!-- Message shown when Wi-Fi network selection is restricted by IT policy [CHAR LIMIT=200] -->
-    <string name="wifi_auto_connect_policy_message" translatable="false">This device is provisioned by IT policy. Some networks are blocked. IT policy dictates which saved networks to connect to.</string>
     <!-- Label for "Use a QR code to add a device to this network" [CHAR LIMIT=50]  -->
     <string name="wifi_dpp_add_device">Add device</string>
     <!-- Hint for "Add device" [CHAR LIMIT=NONE]  -->

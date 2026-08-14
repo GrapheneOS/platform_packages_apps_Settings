@@ -146,14 +146,6 @@ public class ConfigureWifiEntryFragment extends InstrumentedFragment implements 
             actionBar.setDisplayShowHomeEnabled(false);
         }
 
-        if (com.android.settings.flags.Flags.enableWifiCommercialNetworking()
-                && mWifiEntry != null && mWifiEntry.canOnlyAutoConnect()) {
-            final View footerView = rootView.findViewById(R.id.wifi_footer);
-            if (footerView != null) {
-                footerView.setVisibility(View.VISIBLE);
-            }
-        }
-
         // Resize the layout when keyboard opens.
         getActivity().getWindow().setSoftInputMode(
                 WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
