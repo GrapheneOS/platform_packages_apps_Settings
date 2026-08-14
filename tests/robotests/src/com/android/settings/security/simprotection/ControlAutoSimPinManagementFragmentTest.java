@@ -521,7 +521,7 @@ public class ControlAutoSimPinManagementFragmentTest {
 
                     // Dialog should dismiss immediately because SIM is blocked
                     Fragment dialog =
-                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
+                            fragment.getChildFragmentManager().findFragmentByTag("PinDialog");
                     assertThat(dialog).isNull();
                 });
     }
@@ -681,7 +681,7 @@ public class ControlAutoSimPinManagementFragmentTest {
 
                     // Verify no PIN dialog is shown on biometric failure
                     Fragment dialog =
-                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
+                            fragment.getChildFragmentManager().findFragmentByTag("PinDialog");
                     assertThat(dialog).isNull();
                 });
     }

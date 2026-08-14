@@ -444,7 +444,7 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
     private void showPinEntryDialog(EnterSimPinDialogFragment df) {
         if (mFragment != null) {
-            df.showNow(mFragment.getChildFragmentManager(), "CurrentPin");
+            df.showNow(mFragment.getChildFragmentManager(), "PinDialog");
         }
     }
 
