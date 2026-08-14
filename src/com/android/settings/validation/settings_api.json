@@ -1387,6 +1387,18 @@
       ]
     },
     {
+      "screenKey": "security_settings_fingerprint",
+      "purpose": "Allows users to set up and manage fingerprint unlock settings, such as unlocking the device, authenticating within apps, and managing fingerprint models.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "permissions": [],
+      "preconditions": [
+        "Disabled by admin",
+        "Fingerprint hardware must be detected on the device.",
+        "Fingerprint is not supported for this user profile."
+      ]
+    },
+    {
       "screenKey": "sim_lock_settings",
       "purpose": "Allows users to manage the SIM card lock settings, including enabling or disabling the SIM PIN and changing the PIN code.",
       "parameters": [],

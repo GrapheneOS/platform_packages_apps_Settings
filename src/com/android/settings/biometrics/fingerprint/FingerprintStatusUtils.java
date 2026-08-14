@@ -24,6 +24,7 @@ import android.hardware.biometrics.BiometricAuthenticator;
 import android.hardware.fingerprint.FingerprintManager;
 import android.os.UserManager;
 
+import androidx.annotation.Keep;
 import androidx.annotation.Nullable;
 
 import com.android.settings.R;
@@ -33,9 +34,9 @@ import com.android.settings.flags.Flags;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.utils.StringUtil;
-import androidx.annotation.Keep;
 
 /** Utilities for fingerprint details shared between Security Settings and Safety Center. */
+// LINT.IfChange
 @Keep
 public class FingerprintStatusUtils {
 
@@ -156,3 +157,4 @@ public class FingerprintStatusUtils {
                 != null;
     }
 }
+// LINT.ThenChange(FingerprintSettingsApiScreen.kt)
