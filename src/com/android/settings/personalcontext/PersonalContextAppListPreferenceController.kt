@@ -46,7 +46,7 @@ class PersonalContextAppListPreferenceController(context: Context, key: String) 
 
     fun rebuild() {
         session.rebuild(
-            ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER,
+            ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER_NOT_QUIET,
             ApplicationsState.ALPHA_COMPARATOR,
         )
     }
