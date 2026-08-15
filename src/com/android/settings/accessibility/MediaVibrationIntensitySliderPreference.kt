@@ -20,7 +20,7 @@ import android.os.VibrationAttributes
 import android.provider.Settings
 import com.android.settings.R
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 /** Accessibility settings for media vibration, as a slider. */
 // LINT.IfChange
@@ -37,10 +37,9 @@ class MediaVibrationIntensitySliderPreference(context: Context) :
     override val keywords: Int
         get() = R.string.keywords_media_vibration
 
-    override val availabilityDescription =
-        "The device must support media vibration settings."
+    override val availabilityDescription = "The device must support media vibration settings."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) = context.isMediaVibrationPreferenceSupported()
 

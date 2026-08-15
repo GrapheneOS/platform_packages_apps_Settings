@@ -22,10 +22,10 @@ import com.android.settings.R
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 
 // LINT.IfChange
@@ -56,7 +56,7 @@ class HardwareVersionPreference :
     override val availabilityDescription =
         "The device must support showing the device model and must declare a device revision."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.resources.getBoolean(R.bool.config_show_device_model) &&
@@ -70,7 +70,6 @@ class HardwareVersionPreference :
 
     override val sensitivityLevel
         get() = SensitivityLevel.NO_SENSITIVITY
-
 
     companion object {
         const val KEY = "hardware_info_device_revision"

@@ -33,7 +33,6 @@ import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
@@ -41,8 +40,9 @@ import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.Stability
+import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
 @ProvidePreferenceScreen(ColorModeScreen.KEY)
@@ -82,7 +82,7 @@ open class ColorModeScreen :
     override val availabilityDescription =
         "The device must be color managed and not have accessibility transforms enabled."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         val colorManager = context.getSystemService(ColorDisplayManager::class.java) ?: return false
@@ -118,9 +118,9 @@ open class ColorModeScreen :
         private val screenMetadata : ColorModeScreen
     ) : PreferenceMetadata, PreferenceSummaryProvider, PreferenceAvailabilityProvider, PersistentPreference<String> {
         override val key : String
-            get() = "color_mode_preference"
+            get() = "prf_selected_color_mode"
 
-        override val purpose : Int
+        override val purpose: Int
             get() = screenMetadata.purpose
 
         override fun tags(context: Context) = arrayOf(METADATA_IN_UI)
@@ -134,15 +134,16 @@ open class ColorModeScreen :
 
         override val indexable = false
 
-        override fun isEnabled(context: Context) : Boolean = screenMetadata.isEnabled(context)
+        override fun isEnabled(context: Context): Boolean = screenMetadata.isEnabled(context)
 
-        override fun getSummary(context: Context) : CharSequence? = screenMetadata.getSummary(context)
+        override fun getSummary(context: Context): CharSequence? =
+            screenMetadata.getSummary(context)
 
         override val availabilityDescription = screenMetadata.availabilityDescription
 
         override fun getAvailabilityStability() = screenMetadata.getAvailabilityStability()
 
-        override fun isAvailable(context: Context) : Boolean = screenMetadata.isAvailable(context)
+        override fun isAvailable(context: Context): Boolean = screenMetadata.isAvailable(context)
 
         override val sensitivityLevel
             get() = SensitivityLevel.NO_SENSITIVITY

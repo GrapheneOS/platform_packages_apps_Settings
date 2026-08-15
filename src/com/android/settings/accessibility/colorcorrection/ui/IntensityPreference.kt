@@ -35,7 +35,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.widget.SliderPreference
 import com.android.settingslib.widget.SliderPreferenceBinding
 import java.text.NumberFormat
@@ -94,11 +94,11 @@ class IntensityPreference(context: Context) :
 
     override fun getEnabledDescription(): String = CONDITION_DESCRIPTION
 
-    override fun getEnabledStability() = PreconditionStability.UNSTABLE
+    override fun getEnabledStability() = Stability.UNSTABLE
 
     override val availabilityDescription = CONDITION_DESCRIPTION
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         if (!Flags.improveColorCorrectionNonDesktop()) {

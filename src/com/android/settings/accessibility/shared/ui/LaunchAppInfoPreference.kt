@@ -22,9 +22,9 @@ import androidx.core.net.toUri
 import com.android.settings.R
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 /**
  * Preference that launches the app info page for a given package name.
@@ -57,7 +57,7 @@ class LaunchAppInfoPreference(
 
     override val availabilityDescription = UI_ONLY_PREFERENCE
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean {
         return !context.isInSetupWizard() && intent(context) != null

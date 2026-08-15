@@ -90,7 +90,7 @@ fun SupervisionTimePicker(
             modifier
                 .fillMaxWidth()
                 .background(MaterialTheme.colorScheme.surfaceBright)
-                .padding(24.dp),
+                .padding(start = 24.dp, top = 24.dp, end = 24.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
     ) {
@@ -131,7 +131,7 @@ private fun TimePickerColumn(
         ScrollField(
             state = state,
             contentDescription = contentDescription,
-            modifier = Modifier.fillMaxWidth().height(120.dp).disallowParentIntercept(),
+            modifier = Modifier.fillMaxWidth().height(130.dp).disallowParentIntercept(),
             colors =
                 ScrollFieldDefaults.colors(
                     containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -157,7 +157,7 @@ private fun TimePickerColumn(
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,
         )
-        Spacer(modifier = Modifier.height(21.dp))
+        Spacer(modifier = Modifier.height(11.dp))
     }
 }
 

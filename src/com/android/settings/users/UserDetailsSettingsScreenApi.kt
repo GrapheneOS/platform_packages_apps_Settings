@@ -32,11 +32,11 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
@@ -128,7 +128,7 @@ class UserDetailsSettingsScreenApi :
                 if (!userManager.isAdminUser) {
                     return@precondition Custom(
                         R.string.user_details_setting_unavailable_user_not_admin,
-                        stability = PreconditionStability.UNSTABLE,
+                        stability = Stability.UNSTABLE,
                     )
                 }
 
@@ -144,7 +144,7 @@ class UserDetailsSettingsScreenApi :
                 ) {
                     Custom(
                         R.string.user_details_setting_unavailable_for_selected_user,
-                        stability = PreconditionStability.UNSTABLE,
+                        stability = Stability.UNSTABLE,
                     )
                 } else {
                     Allowed
@@ -204,7 +204,7 @@ class UserDetailsSettingsScreenApi :
                 if (!userManager.isAdminUser()) {
                     return@precondition Custom(
                         R.string.user_details_setting_unavailable_user_not_admin,
-                        stability = PreconditionStability.UNSTABLE,
+                        stability = Stability.UNSTABLE,
                     )
                 }
 
@@ -223,7 +223,7 @@ class UserDetailsSettingsScreenApi :
                 ) {
                     Custom(
                         R.string.user_details_setting_unavailable_for_selected_user,
-                        stability = PreconditionStability.UNSTABLE,
+                        stability = Stability.UNSTABLE,
                     )
                 } else {
                     Allowed

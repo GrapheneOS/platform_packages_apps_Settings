@@ -31,12 +31,12 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.multiusers.ManagementScope
 import com.android.settingslib.metadata.preferencesapi.multiusers.PreferenceTarget
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.spaprivileged.framework.common.asUser
 import com.android.settingslib.spaprivileged.framework.common.permissionControllerManager
@@ -139,7 +139,7 @@ class AppInfoScreenApiFirst :
                 if (!isFeatureEnabled) {
                     Custom(
                         R.string.app_hibernation_available_hardware_unsupported,
-                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
                     )
                 } else {
                     Allowed
@@ -151,15 +151,9 @@ class AppInfoScreenApiFirst :
                     getCachedAppInfo(context, parameters.getRequired(PARAM_PACKAGE), context.userId)
 
                 if (appInfo == null) {
-                    Custom(
-                        R.string.app_unavailable,
-                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
-                    )
+                    Custom(R.string.app_unavailable, stability = Stability.STABLE_UNTIL_APK_UPDATE)
                 } else if (appInfo.isArchived) {
-                    Custom(
-                        R.string.app_archived_invalid_state,
-                        stability = PreconditionStability.UNSTABLE,
-                    )
+                    Custom(R.string.app_archived_invalid_state, stability = Stability.UNSTABLE)
                 } else {
                     Allowed
                 }
@@ -185,7 +179,7 @@ class AppInfoScreenApiFirst :
                     val appInfo =
                         getCachedAppInfo(context, parameters.getRequired(PARAM_PACKAGE), userId)
                     if (appInfo == null) {
-                        Custom(R.string.app_unavailable, stability = PreconditionStability.UNSTABLE)
+                        Custom(R.string.app_unavailable, stability = Stability.UNSTABLE)
                     } else {
                         val isEligible =
                             kotlinx.coroutines.runBlocking {
@@ -196,7 +190,7 @@ class AppInfoScreenApiFirst :
                             Custom(
                                 R.string
                                     .installed_app_detail_manage_app_unused_precondition_exempt_app,
-                                stability = PreconditionStability.UNSTABLE,
+                                stability = Stability.UNSTABLE,
                             )
                         } else {
                             Allowed

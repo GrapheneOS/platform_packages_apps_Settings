@@ -27,7 +27,7 @@ import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 class FollowKeyboardSwitchPreference :
     SwitchPreference(
@@ -59,7 +59,7 @@ class FollowKeyboardSwitchPreference :
     override val availabilityDescription =
         "The device must not be during setup and must have a keyboard connected."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         return !context.isInSetupWizard() && InputPeripheralsSettingsUtils.isHardKeyboard()

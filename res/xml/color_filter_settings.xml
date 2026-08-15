@@ -42,6 +42,16 @@
             settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterIntensityPreferenceController"/>
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="general_categories"
+        android:title="@string/accessibility_screen_option">
+
+        <com.android.settings.accessibility.ShortcutPreference
+            android:key="color_filter_shortcut_key"
+            android:title="@string/accessibility_color_filter_shortcut_title"
+            settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterShortcutPreferenceController"/>
+    </PreferenceCategory>
+
     <com.android.settings.accessibility.AccessibilityFooterPreference
         android:key="color_filter_footer"
         settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterFooterPreferenceController"/>

@@ -28,10 +28,10 @@ import com.android.settingslib.datastore.KeyValueStoreDelegate
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.MUSTPASS_SET
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.SwitchPreferenceBinding
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -58,7 +58,7 @@ class TouchSoundPreference(context: Context) :
 
     override val availabilityDescription = "The device must support configuring touch sounds."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.resources.getBoolean(R.bool.config_show_touch_sounds)
@@ -95,15 +95,14 @@ internal class TouchSoundStorage(private val context: Context) : KeyValueStoreDe
         super.setValue(key, valueType, value)
         val isChecked = getBoolean(key)
         job?.cancel()
-        job =
-            coroutineScope.launch {
-                val audioManager = context.getSystemService(AudioManager::class.java)!!
-                if (isChecked == true) {
-                    audioManager.loadSoundEffects()
-                } else {
-                    audioManager.unloadSoundEffects()
-                }
+        job = coroutineScope.launch {
+            val audioManager = context.getSystemService(AudioManager::class.java)!!
+            if (isChecked == true) {
+                audioManager.loadSoundEffects()
+            } else {
+                audioManager.unloadSoundEffects()
             }
+        }
     }
 }
 // LINT.ThenChange(TouchSoundPreferenceController.java)

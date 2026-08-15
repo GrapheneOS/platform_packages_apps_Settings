@@ -21,12 +21,12 @@ import com.android.settings.core.BasePreferenceController
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledForUser
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 /**
  * API definition for the App Lock Settings screen. This class exposes the screen to the Settings
@@ -65,7 +65,7 @@ class AppLockApiScreen :
                     else ->
                         Custom(
                             R.string.app_lock_settings_screen_precondition_unsupported,
-                            stability = PreconditionStability.UNSTABLE,
+                            stability = Stability.UNSTABLE,
                         )
                 }
             }

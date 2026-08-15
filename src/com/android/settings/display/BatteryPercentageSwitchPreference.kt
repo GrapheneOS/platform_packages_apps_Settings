@@ -30,7 +30,7 @@ import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.Stability
 
 // LINT.IfChange
 class BatteryPercentageSwitchPreference :
@@ -54,7 +54,7 @@ class BatteryPercentageSwitchPreference :
     override val availabilityDescription =
         "The device must have a battery present and the device must support making the battery percentage setting available."
 
-    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+    override fun getAvailabilityStability() = Stability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean =
         Utils.isBatteryPresent(context) &&

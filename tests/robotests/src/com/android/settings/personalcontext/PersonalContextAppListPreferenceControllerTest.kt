@@ -98,7 +98,11 @@ class PersonalContextAppListPreferenceControllerTest {
     fun onResume_resumesSessionAndRebuilds() {
         controller.onResume()
         verify(session).onResume()
-        verify(session).rebuild(any(), any())
+        verify(session)
+            .rebuild(
+                ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER_NOT_QUIET,
+                ApplicationsState.ALPHA_COMPARATOR,
+            )
     }
 
     @Test
@@ -116,7 +120,21 @@ class PersonalContextAppListPreferenceControllerTest {
     @Test
     fun onPackageListChanged_rebuildsSession() {
         controller.onPackageListChanged()
-        verify(session).rebuild(any(), any())
+        verify(session)
+            .rebuild(
+                ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER_NOT_QUIET,
+                ApplicationsState.ALPHA_COMPARATOR,
+            )
+    }
+
+    @Test
+    fun rebuild_usesFilterDownloadedAndLauncherNotQuiet() {
+        controller.rebuild()
+        verify(session)
+            .rebuild(
+                ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER_NOT_QUIET,
+                ApplicationsState.ALPHA_COMPARATOR,
+            )
     }
 
     @Test

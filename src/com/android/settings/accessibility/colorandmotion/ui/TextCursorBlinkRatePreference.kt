@@ -25,9 +25,9 @@ import com.android.settings.accessibility.colorandmotion.data.TextCursorBlinkRat
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.IntRangeValuePreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ReadWritePermit
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.widget.SliderPreference
 import com.android.settingslib.widget.SliderPreferenceBinding
 
@@ -106,10 +106,9 @@ class TextCursorBlinkRatePreference(context: Context) :
         ReadWritePermit.Companion.ALLOW
 
     override val supportsWrite = true
-    override val availabilityDescription =
-        "The device must have text cursor blinking user setting."
+    override val availabilityDescription = "The device must have text cursor blinking user setting."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean {
         return true

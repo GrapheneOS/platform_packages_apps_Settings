@@ -20,10 +20,10 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 @ProvidePreferenceScreen(PhysicalKeyboardApiScreen.KEY)
@@ -41,10 +41,7 @@ class PhysicalKeyboardApiScreen :
             if (PhysicalKeyboardFragment.getHardKeyboards(context).isNotEmpty()) {
                 Allowed
             } else {
-                Custom(
-                    R.string.physical_keyboard_settings_unsupported,
-                    PreconditionStability.UNSTABLE,
-                )
+                Custom(R.string.physical_keyboard_settings_unsupported, Stability.UNSTABLE)
             }
         }
     }

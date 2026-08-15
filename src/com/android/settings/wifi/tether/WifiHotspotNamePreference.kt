@@ -39,12 +39,12 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -58,7 +58,8 @@ class WifiHotspotNamePreference(
     context: Context,
     private val scope: CoroutineScope,
     private val wifiHotspotStore: KeyValueStore,
-) : PersistentPreference<String>,
+) :
+    PersistentPreference<String>,
     PreferenceMetadata,
     PreferenceAvailabilityProvider,
     PreferenceBinding,
@@ -83,12 +84,12 @@ class WifiHotspotNamePreference(
 
     override val availabilityDescription = "The device must support wifi hotspot."
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override fun getAvailabilityStability() = Stability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         WifiUtils.canShowWifiHotspot(context) &&
-                TetherUtil.isTetherAvailable(context) &&
-                !Utils.isMonkeyRunning()
+            TetherUtil.isTetherAvailable(context) &&
+            !Utils.isMonkeyRunning()
 
     override val supportsWrite = false
 
@@ -114,10 +115,11 @@ class WifiHotspotNamePreference(
                     text = it
                 }
             }
-        } ?: run {
-            Log.e(TAG, "Unexpected preference type: ${preference.javaClass.simpleName}")
-            return
         }
+            ?: run {
+                Log.e(TAG, "Unexpected preference type: ${preference.javaClass.simpleName}")
+                return
+            }
     }
 
     override fun onCreate(context: PreferenceLifecycleContext) {
@@ -142,7 +144,7 @@ class WifiHotspotNamePreference(
 
         featureFactory.metricsFeatureProvider.action(
             preference.context,
-            SettingsEnums.ACTION_SETTINGS_CHANGE_WIFI_HOTSPOT_NAME
+            SettingsEnums.ACTION_SETTINGS_CHANGE_WIFI_HOTSPOT_NAME,
         )
         scope.launch { updateConfig(preference.context) }
         return true
@@ -178,11 +180,12 @@ class WifiHotspotNamePreference(
                 return@withContext
             }
 
-            val intent = WifiDppUtils.getHotspotConfiguratorIntentOrNull(
-                context,
-                context.wifiManager,
-                context.wifiSoftApConfig
-            )
+            val intent =
+                WifiDppUtils.getHotspotConfiguratorIntentOrNull(
+                    context,
+                    context.wifiManager,
+                    context.wifiSoftApConfig,
+                )
             if (intent == null) {
                 preference.setButtonVisible(false)
                 return@withContext
@@ -202,7 +205,7 @@ class WifiHotspotNamePreference(
                 SettingsEnums.ACTION_SETTINGS_SHARE_WIFI_HOTSPOT_QR_CODE,
                 SettingsEnums.SETTINGS_WIFI_DPP_CONFIGURATOR,
                 /* key */ null,
-                /* value */ Int.MIN_VALUE
+                /* value */ Int.MIN_VALUE,
             )
             context.startActivity(intent)
         }
