@@ -57,7 +57,8 @@ class SettingsApiGeneratorTest {
         fakeFeatureFactory.mUsbFeatureProvider = mockUsbProvider
 
         val mockWifiProvider = fakeFeatureFactory.mWifiFeatureProvider
-        val mockDataUsageRepository = mock(com.android.settings.wifi.repository.DataUsageRepository::class.java)
+        val mockDataUsageRepository =
+            mock(com.android.settings.wifi.repository.DataUsageRepository::class.java)
         doReturn(mockDataUsageRepository).`when`(mockWifiProvider).dataUsageRepository
     }
 
@@ -71,10 +72,11 @@ class SettingsApiGeneratorTest {
         println(generatedJson)
         println("END_JSON_PAYLOAD")
 
-        val possiblePaths = listOf(
-            "src/com/android/settings/validation/settings_api.json",
-            "packages/apps/Settings/src/com/android/settings/validation/settings_api.json"
-        )
+        val possiblePaths =
+            listOf(
+                "src/com/android/settings/validation/settings_api.json",
+                "packages/apps/Settings/src/com/android/settings/validation/settings_api.json",
+            )
         var existingFile: File? = null
         for (path in possiblePaths) {
             val file = File(path)
@@ -95,10 +97,10 @@ class SettingsApiGeneratorTest {
 
         if (existingJson != normalizedGeneratedJson) {
             assertWithMessage(
-                "Failure: Settings Platform API definitions are out of sync. " +
-                    "Please run ./generate_settings_api_json.sh locally to update settings_api.json and amend your commit. " +
-                    "For instructions on how to fix this, see: packages/apps/Settings/src/com/android/settings/validation/README.md"
-            )
+                    "Failure: Settings Platform API definitions are out of sync. " +
+                        "Please run ./generate_settings_api_json.sh locally to update settings_api.json and amend your commit. " +
+                        "For instructions on how to fix this, see: packages/apps/Settings/src/com/android/settings/validation/README.md"
+                )
                 .that(normalizedGeneratedJson)
                 .isEqualTo(existingJson)
         }
@@ -121,14 +123,18 @@ class SettingsApiGeneratorTest {
             if (screenMetadata != null && screenMetadata is PreferencesApiScreen) {
                 // Map Screen
                 val parameters =
-                    screenMetadata.parametersSchema?.getParameters()?.values?.map { def ->
-                        ApiParamContract(
-                            name = def.name,
-                            type = def.type.getKey(),
-                            purpose = resolveString(def.purpose),
-                            required = def.required,
-                        )
-                    }?.sortedBy { it.name } ?: emptyList()
+                    screenMetadata.parametersSchema
+                        ?.getParameters()
+                        ?.values
+                        ?.map { def ->
+                            ApiParamContract(
+                                name = def.name,
+                                type = def.type.getKey(),
+                                purpose = resolveString(def.purpose),
+                                required = def.required,
+                            )
+                        }
+                        ?.sortedBy { it.name } ?: emptyList()
                 val sensitivity = mapSensitivity(screenMetadata.sensitivityLevel)
                 val permissions =
                     screenMetadata.screenPermissions?.toFlatStringList() ?: emptyList()
@@ -153,14 +159,19 @@ class SettingsApiGeneratorTest {
                     val prefType = normalizeTypeKey(preference.type.getKey())
                     val prefPurpose = resolveString(preference.purpose)
                     val prefParameters =
-                        preference.getParametersSchema()?.getParameters()?.values?.map { def ->
-                            ApiParamContract(
-                                name = def.name,
-                                type = normalizeTypeKey(def.type.getKey()),
-                                purpose = resolveString(def.purpose),
-                                required = def.required,
-                            )
-                        }?.sortedBy { it.name } ?: emptyList()
+                        preference
+                            .getParametersSchema()
+                            ?.getParameters()
+                            ?.values
+                            ?.map { def ->
+                                ApiParamContract(
+                                    name = def.name,
+                                    type = normalizeTypeKey(def.type.getKey()),
+                                    purpose = resolveString(def.purpose),
+                                    required = def.required,
+                                )
+                            }
+                            ?.sortedBy { it.name } ?: emptyList()
                     val prefSensitivity = mapSensitivity(preference.sensitivityLevel)
 
                     // Get Config
@@ -201,6 +212,8 @@ class SettingsApiGeneratorTest {
                             sensitivity = prefSensitivity,
                             get = getContract,
                             set = setContract,
+                            introducedVersion =
+                                preference.introducedVersion.takeIf { it.isNotEmpty() },
                         )
                     )
                 }
@@ -259,5 +272,41 @@ class SettingsApiGeneratorTest {
         }
         this.forEach { extract(it) }
         return list.distinct().sorted()
+    }
+
+    @Test
+    fun testApiPreferenceContractSerialization_omitsNullFields() {
+        val contract =
+            ApiPreferenceContract(
+                screenKey = "test_screen",
+                prefKey = "test_pref",
+                type = "Boolean",
+                purpose = "Test Purpose",
+                parameters = emptyList(),
+                sensitivity = "none",
+                get = ApiAccessContract(emptyList(), emptyList()),
+                set = null,
+                introducedVersion = null,
+            )
+        val json = jsonConfig.encodeToString(contract)
+        assertThat(json).doesNotContain("introducedVersion")
+    }
+
+    @Test
+    fun testApiPreferenceContractSerialization_includesNonNullFields() {
+        val contract =
+            ApiPreferenceContract(
+                screenKey = "test_screen",
+                prefKey = "test_pref",
+                type = "Boolean",
+                purpose = "Test Purpose",
+                parameters = emptyList(),
+                sensitivity = "none",
+                get = ApiAccessContract(emptyList(), emptyList()),
+                set = null,
+                introducedVersion = "api_37",
+            )
+        val json = jsonConfig.encodeToString(contract)
+        assertThat(json).contains("\"introducedVersion\": \"api_37\"")
     }
 }

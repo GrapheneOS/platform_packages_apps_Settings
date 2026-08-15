@@ -1868,7 +1868,8 @@
         "preconditions": [
           "The device must be configured to allow the specific app to change background power consumption mode."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "advanced_power_usage_detail",
@@ -1888,7 +1889,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "advanced_power_usage_detail",
@@ -1908,7 +1910,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "advanced_power_usage_detail",
@@ -1928,7 +1931,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "all_app_list_screen",
@@ -1943,7 +1947,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "all_app_list_screen",
@@ -1958,7 +1963,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "all_app_list_screen",
@@ -1973,7 +1979,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_accessibility_control_timeout_preference_fragment",
@@ -1991,7 +1998,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_adaptive_connectivity",
@@ -2007,7 +2015,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_adaptive_connectivity",
@@ -2023,7 +2032,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_app_data_usage_screen",
@@ -2048,7 +2058,8 @@
         "preconditions": [
           "Whether the app can use mobile data in the background"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_app_data_usage_screen",
@@ -2076,7 +2087,8 @@
           "Unrestricted mobile data usage requires background data to be enabled first",
           "Whether the app can use mobile data without restrictions when Data Saver is on"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_app_storage_settings",
@@ -2096,7 +2108,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_app_storage_settings",
@@ -2116,7 +2129,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_app_storage_settings",
@@ -2136,7 +2150,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_app_storage_settings",
@@ -2156,7 +2171,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_auto_brightness_entry",
@@ -2178,7 +2194,8 @@
         "preconditions": [
           "This device must support auto-brightness and must not be disallowed by a device administrator."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_battery_usage_summary",
@@ -2193,7 +2210,8 @@
           "The device must support showing battery usage in settings."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_billing_preference_catalyst",
@@ -2222,7 +2240,8 @@
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_billing_preference_catalyst",
@@ -2251,7 +2270,8 @@
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_billing_preference_catalyst",
@@ -2280,7 +2300,8 @@
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_billing_preference_catalyst",
@@ -2309,7 +2330,8 @@
           "android.permission.READ_PHONE_STATE"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_bluetooth_switchbar_screen",
@@ -2329,7 +2351,8 @@
         "preconditions": [
           "The device hardware and bluetooth adapter must support Bluetooth and Auto-on."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_bubble_notification_settings_screen",
@@ -2351,7 +2374,8 @@
         "preconditions": [
           "The device must support Bubbles."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_button_navigation_settings_page",
@@ -2369,7 +2393,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_color_filter_settings",
@@ -2387,7 +2412,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_color_filter_settings",
@@ -2405,7 +2431,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_color_filter_settings",
@@ -2423,7 +2450,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_color_mode_settings",
@@ -2443,7 +2471,8 @@
         "preconditions": [
           "The device must support color mode configuration"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_configure_network_settings",
@@ -2470,7 +2499,8 @@
           "This setting is only available on devices that support WEP networks.",
           "You cannot turn off this setting while connected to a WEP network."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_configure_network_settings",
@@ -2489,7 +2519,8 @@
           "android.permission.NETWORK_SETUP_WIZARD"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_connection_preferences",
@@ -2514,7 +2545,8 @@
           "Ultra-wideband must not be restricted for the current user.",
           "Ultra-wideband settings cannot be changed during airplane mode."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_daltonizer_preference",
@@ -2536,7 +2568,8 @@
         "preconditions": [
           "Color correction must be on."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_dark_ui_mode",
@@ -2561,7 +2594,8 @@
           "Battery Saver must be off.",
           "The device must be configured to use a custom dark theme schedule."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_dark_ui_mode",
@@ -2579,7 +2613,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_dark_ui_mode",
@@ -2604,7 +2639,8 @@
           "Battery Saver must be off.",
           "The device must be configured to use a custom dark theme schedule."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2622,7 +2658,8 @@
           "android.permission.WRITE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2642,7 +2679,8 @@
           "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2662,7 +2700,8 @@
           "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2684,7 +2723,8 @@
         "preconditions": [
           "Automatic date and time detection must be disabled"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2709,7 +2749,8 @@
           "Requires automatic time zone detection to be enabled.",
           "Requires location time zone detection to be supported."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2731,7 +2772,8 @@
         "preconditions": [
           "Automatic date and time detection must be disabled"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2755,7 +2797,8 @@
         "preconditions": [
           "Requires time zone change notifications to be supported and automatic time zone detection to be enabled."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2770,7 +2813,8 @@
           "Requires time zone offset change notifications to be supported."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2794,7 +2838,8 @@
         "preconditions": [
           "Requires time zone offset change notifications to be supported."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
@@ -2817,7 +2862,8 @@
           "Automatic time zone detection must be disabled",
           "Requires a valid time zone ID."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_device_model",
@@ -2830,7 +2876,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_device_model",
@@ -2845,7 +2892,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_display_settings_screen",
@@ -2869,7 +2917,8 @@
           "The current default screen must be a built-in display to support brightness level control.",
           "The device must support top-level display settings."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_double_tap_power_screen",
@@ -2895,7 +2944,8 @@
           "The double press power action must be enabled.",
           "The wallet service must be available."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_installed_app_detail_settings_screen",
@@ -2925,7 +2975,8 @@
           "The app must be installed and must not be archived.",
           "The app must not be a critical system app."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_language_and_region_settings",
@@ -2941,7 +2992,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_manage_accounts_screen",
@@ -2954,7 +3006,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_mobile_network_list",
@@ -2978,7 +3031,8 @@
         "preconditions": [
           "The device must have multiple active SIMs to select a primary calls preference."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_mobile_network_list",
@@ -3002,7 +3056,8 @@
         "preconditions": [
           "The device must have multiple active SIMs to select a primary mobile data preference."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_mobile_network_list",
@@ -3026,7 +3081,8 @@
         "preconditions": [
           "The device must have multiple active SIMs to select a primary texts preference."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_mobile_network_pref_screen",
@@ -3053,7 +3109,8 @@
         "preconditions": [
           "A secondary SIM must be inserted and the device must have mobile data capability."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_mobile_network_pref_screen",
@@ -3082,7 +3139,8 @@
           "Data roaming must not be restricted by work policy.",
           "The carrier must allow manual roaming configuration."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
@@ -3095,7 +3153,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
@@ -3124,7 +3183,8 @@
           "The device must support showing and editing the device name.",
           "Valid device name is required. A valid name is any non-whitespace string between 1 and 16 characters."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
@@ -3137,7 +3197,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_nfc_and_payment_screen",
@@ -3159,7 +3220,8 @@
         "preconditions": [
           "The device must have near field communication(NFC) capability."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_nfc_and_payment_screen",
@@ -3183,7 +3245,8 @@
           "The device must have an NFC adapter that supports Secure NFC.",
           "The device must support the require device unlock for NFC payments feature."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_night_display",
@@ -3208,7 +3271,8 @@
           "Device location must be enabled for automatic activation based on sunset and sunrise times.",
           "The device must support the Night Light feature."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_night_display",
@@ -3230,7 +3294,8 @@
         "preconditions": [
           "The device must support the Night Light feature."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_night_display",
@@ -3254,7 +3319,8 @@
           "Night Light must be set to activate automatically at custom times.",
           "The device must support the Night Light feature."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_night_display",
@@ -3278,7 +3344,8 @@
           "Night Light must be set to activate automatically at custom times.",
           "The device must support the Night Light feature."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_night_display",
@@ -3302,7 +3369,8 @@
           "Night Light must be enabled.",
           "The device must support the Night Light feature."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_personal_context_settings",
@@ -3324,7 +3392,8 @@
         "preconditions": [
           "The device must support Proactive Assistance"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_power_usage_summary_screen",
@@ -3339,7 +3408,8 @@
           "The device must support showing the top level battery category in settings."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_power_usage_summary_screen",
@@ -3354,7 +3424,8 @@
           "The device must support showing the top level battery category in settings."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_power_usage_summary_screen",
@@ -3370,7 +3441,8 @@
           "The device must support showing the top level battery category in settings."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_power_usage_summary_screen",
@@ -3386,7 +3458,8 @@
           "The device must support showing the top level battery category in settings."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_power_usage_summary_screen",
@@ -3402,7 +3475,8 @@
           "The device should be charging and the charger and charging strategy are able to estimate the remaining time."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_screen_timeout",
@@ -3425,7 +3499,8 @@
           "The selected screen timeout must not exceed the maximum allowed screen timeout.",
           "User restriction 'no_config_screen_timeout' must not be set."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_screensaver",
@@ -3445,7 +3520,8 @@
         "preconditions": [
           "The device must support screen saver."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_screensaver",
@@ -3465,7 +3541,8 @@
         "preconditions": [
           "The device must support low light mode for screen saver."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_screensaver",
@@ -3485,7 +3562,8 @@
         "preconditions": [
           "The device must support configuring when to start screen saver."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3505,7 +3583,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3525,7 +3604,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3547,7 +3627,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3569,7 +3650,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3593,7 +3675,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3613,7 +3696,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3633,7 +3717,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3653,7 +3738,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3673,7 +3759,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sim_status",
@@ -3693,7 +3780,8 @@
         "permissions": [],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sound_screen",
@@ -3710,7 +3798,8 @@
           "The device must not be in an ongoing call."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_sound_screen",
@@ -3732,7 +3821,8 @@
           "The IT admin's Lock Task Mode policy must allow showing system information in the status bar.",
           "This device must have a vibration motor."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_tether_settings",
@@ -3750,7 +3840,8 @@
           "android.permission.TETHER_PRIVILEGED"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_tether_settings",
@@ -3768,7 +3859,8 @@
           "android.permission.TETHER_PRIVILEGED"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_top_level_system",
@@ -3786,7 +3878,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "app_bubble_notification_settings",
@@ -3815,7 +3908,8 @@
           "Bubbles need to be enabled on the device.",
           "The device must support Bubbles."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "app_notifications",
@@ -3842,7 +3936,8 @@
           "android.permission.STATUS_BAR_SERVICE"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "app_notifications",
@@ -3869,7 +3964,8 @@
         "preconditions": [
           "This device must support notification badging."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "associated_device_details_screen",
@@ -3896,7 +3992,8 @@
         "preconditions": [
           "The associated device must have requested the proactive assistance trust type."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "associated_device_details_screen",
@@ -3923,7 +4020,8 @@
         "preconditions": [
           "The associated device must have requested the screen automation trust type."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "battery_info_screen",
@@ -3938,7 +4036,8 @@
           "The battery settings provider must provide the battery information feature."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "battery_info_screen",
@@ -3953,7 +4052,8 @@
           "The battery settings provider must provide the battery information feature."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "battery_info_screen",
@@ -3968,7 +4068,8 @@
           "The battery settings provider must provide the battery information feature."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "color_contrast_screen",
@@ -3984,7 +4085,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "configure_notification_settings",
@@ -4004,7 +4106,8 @@
         "preconditions": [
           "A default notification assistant must be configured."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "configure_notification_settings",
@@ -4024,7 +4127,8 @@
         "preconditions": [
           "This device must support notification badging."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "configure_notification_settings",
@@ -4040,7 +4144,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "configure_notification_settings",
@@ -4060,7 +4165,8 @@
         "preconditions": [
           "The user must support toggling the hiding of silent notifications in the status bar."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "content_protection_preference_subpage",
@@ -4085,7 +4191,8 @@
           "The device must support changing Content Protection settings.",
           "User needs to be an admin user."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "double_tap_screen",
@@ -4107,7 +4214,8 @@
         "preconditions": [
           "The device must have a double-tap sensor."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "double_twist_gesture_screen",
@@ -4130,7 +4238,8 @@
           "The device must have a Double Twist sensor.",
           "UserManager must be available. This is the case for most devices in most circumstances."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "gesture_navigation_settings_page",
@@ -4148,7 +4257,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "gesture_navigation_settings_page",
@@ -4166,7 +4276,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "gesture_navigation_settings_page",
@@ -4184,7 +4295,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "gesture_swipe_down_fingerprint_screen",
@@ -4206,7 +4318,8 @@
         "preconditions": [
           "The device must have the fingerprint hardware."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "hdr_brightness_detail",
@@ -4230,7 +4343,8 @@
           "High Dynamic Range (HDR) brightness must be enabled.",
           "The device must have a display that supports High Dynamic Range (HDR)."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "hdr_brightness_detail",
@@ -4252,7 +4366,8 @@
         "preconditions": [
           "The device must have a display that supports High Dynamic Range (HDR)."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "hearing_device_control",
@@ -4285,7 +4400,8 @@
         "preconditions": [
           "The hearing device must be connected and support ambient volume control."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "hearing_device_control",
@@ -4319,7 +4435,8 @@
           "The hearing device must be connected and support preset control.",
           "The selected preset must be one of the available programs supported by the hearing device."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "key_system_region_picker_page",
@@ -4335,7 +4452,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "keyboard_settings_screen",
@@ -4351,7 +4469,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "launch_by_default",
@@ -4382,7 +4501,8 @@
           "The \"app domain verification state\" must be available. This represents whether the app is configured to handle App Links for specific domains and the user's preference for those links.",
           "The app must be installed and enabled, and must not be an instant app or a browser app."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "lock_screen_notifications",
@@ -4400,7 +4520,8 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "long_press_power_pref_screen",
@@ -4420,7 +4541,8 @@
         "preconditions": [
           "Requires that long pressing the power button can be configured for Assistant"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "long_press_power_pref_screen",
@@ -4444,7 +4566,8 @@
           "Requires that long pressing the power button can be configured for Assistant",
           "The device must support multiple long press power durations."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "managed_profile_settings_screen",
@@ -4467,7 +4590,8 @@
           "The device must have a work profile.",
           "Whether the functionality of work apps showing up in search is available or not."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "managed_profile_settings_screen",
@@ -4487,7 +4611,8 @@
         "preconditions": [
           "The device must have a work profile."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "more_security_privacy_settings",
@@ -4509,7 +4634,8 @@
           "The device must support content capture",
           "The feature must not be disabled by enterprise restrictions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "more_security_privacy_settings",
@@ -4525,7 +4651,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "more_security_privacy_settings",
@@ -4541,7 +4668,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "mouse_keys_main_page",
@@ -4563,7 +4691,8 @@
         "preconditions": [
           "Physical keyboard must be attached."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "mouse_keys_main_page",
@@ -4585,7 +4714,8 @@
         "preconditions": [
           "Physical keyboard must be attached."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "mouse_keys_main_page",
@@ -4607,7 +4737,8 @@
         "preconditions": [
           "Physical keyboard must be attached."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "mouse_keys_main_page",
@@ -4629,7 +4760,8 @@
         "preconditions": [
           "Physical keyboard must be attached."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "mouse_keys_main_page",
@@ -4651,7 +4783,8 @@
         "preconditions": [
           "Physical keyboard must be attached."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "notification_cooldown_screen",
@@ -4669,7 +4802,8 @@
           "android.permission.WRITE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "notification_history_screen",
@@ -4685,7 +4819,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "one_handed_preference_screen",
@@ -4705,7 +4840,8 @@
         "preconditions": [
           "This device must support One-handed mode."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "one_handed_preference_screen",
@@ -4725,7 +4861,8 @@
         "preconditions": [
           "This device must support One-handed mode."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "one_handed_preference_screen",
@@ -4745,7 +4882,8 @@
         "preconditions": [
           "This device must support One-handed mode."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "pickup_gesture_screen",
@@ -4767,7 +4905,8 @@
         "preconditions": [
           "The device must have a pickup gesture sensor that is recognized by the system's Ambient Display configuration."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "power_background_usage_detail",
@@ -4794,7 +4933,8 @@
         "preconditions": [
           "The device must be configured to allow the specific app to change background power consumption mode."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "print_service_settings",
@@ -4819,7 +4959,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "privacy_controls_screen",
@@ -4841,7 +4982,8 @@
           "The device must support the camera sensor toggle.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "privacy_controls_screen",
@@ -4863,7 +5005,8 @@
           "The device must support the microphone sensor toggle.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "privacy_controls_screen",
@@ -4883,7 +5026,8 @@
         "preconditions": [
           "There must be safety information made available for this screen from on-device safety sources."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "privacy_controls_screen",
@@ -4905,7 +5049,8 @@
           "The device must not support split show passwords settings.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "privacy_controls_screen",
@@ -4927,7 +5072,8 @@
           "The device must support split show passwords settings.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "privacy_controls_screen",
@@ -4949,7 +5095,8 @@
           "The device must support split show passwords settings.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "regional_preference_first_day_of_week",
@@ -4965,7 +5112,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "regional_preference_measurement_system",
@@ -4981,7 +5129,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "regional_preference_numbering_system",
@@ -5008,7 +5157,8 @@
         "preconditions": [
           "At least one language in the user's language list must have a numbering system, such as Arabic."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "regional_preference_temperature",
@@ -5024,7 +5174,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "repeat_keys_main_page",
@@ -5046,7 +5197,8 @@
         "preconditions": [
           "Physical keyboard must be attached."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "repeat_keys_main_page",
@@ -5068,7 +5220,8 @@
         "preconditions": [
           "Physical keyboard must be attached."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "repeat_keys_main_page",
@@ -5090,7 +5243,8 @@
         "preconditions": [
           "Physical keyboard must be attached."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "saved_networks",
@@ -5105,7 +5259,8 @@
           "User must not be guest and there must be at least a saved network available."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "scr_gesture_double_tap_screen_to_sleep",
@@ -5127,7 +5282,8 @@
         "preconditions": [
           "The device must support double tap to sleep via system resource configs."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "screen_pinning_settings",
@@ -5142,7 +5298,8 @@
           "Screen pinning must be supported by the device configuration."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "screen_pinning_settings",
@@ -5158,7 +5315,8 @@
           "Screen pinning must be supported by the device configuration."
         ]
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "screen_resolution",
@@ -5180,7 +5338,8 @@
         "preconditions": [
           "The device must support screen resolution configuration."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "smart_auto_rotate_pref_screen",
@@ -5198,7 +5357,8 @@
           "android.permission.WRITE_SETTINGS"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "sound_work_screen",
@@ -5220,7 +5380,8 @@
           "The device must have a work profile.",
           "This device must use multiple volume streams (for ringtones, notifications, alarms)."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "spatial_audio_screen",
@@ -5242,7 +5403,8 @@
           "The device must have a spatializer.",
           "The device must have a speaker which supports spacial audio."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "spatial_audio_screen",
@@ -5264,7 +5426,8 @@
           "The device must have a spatializer.",
           "The device must support wired headphones."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "status_bar_settings_notification_screen",
@@ -5284,7 +5447,8 @@
         "preconditions": [
           "Restricted by Lock Task Mode policy"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "status_bar_settings_system_screen",
@@ -5304,7 +5468,8 @@
         "preconditions": [
           "The IT admin's Lock Task Mode policy must allow showing system information in the status bar."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "status_bar_settings_system_screen",
@@ -5324,7 +5489,8 @@
         "preconditions": [
           "The IT admin's Lock Task Mode policy must allow showing system information in the status bar."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "status_bar_settings_system_screen",
@@ -5344,7 +5510,8 @@
         "preconditions": [
           "Requires that the Agent Task feature be supported by the device."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "stylus_usi_details_api_screen",
@@ -5371,7 +5538,8 @@
         "preconditions": [
           "Requires the current system input method (keyboard) to support stylus handwriting."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "stylus_usi_details_api_screen",
@@ -5394,7 +5562,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "system_navigation_gesture_settings_page",
@@ -5410,7 +5579,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "tap_screen_gesture",
@@ -5432,7 +5602,8 @@
         "preconditions": [
           "The device must support a tap sensor for Ambient Display configuration."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "terms_of_address",
@@ -5452,7 +5623,8 @@
         "preconditions": [
           "The default system language should be either any French locale (except for fr-CA) or one of the pseudo-locales (en-XA or ar-XB)."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "text_to_speech_settings",
@@ -5468,7 +5640,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "text_to_speech_settings",
@@ -5484,7 +5657,8 @@
       "set": {
         "permissions": [],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "usb_details_fragment",
@@ -5506,7 +5680,8 @@
           "The USB must be connected.",
           "The hardware must support power role switching."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "usb_details_fragment",
@@ -5526,7 +5701,8 @@
         "preconditions": [
           "The USB must be connected and set to File Transfer (MTP) or PTP mode."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "user_details_settings_screen",
@@ -5564,7 +5740,8 @@
           "The device must support voice calling.",
           "User details for the current user must be enabled."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "user_details_settings_screen",
@@ -5604,7 +5781,8 @@
           "The device must support multiple users.",
           "User details for the current user must be enabled."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "user_settings_screen",
@@ -5630,7 +5808,8 @@
           "The current user must be an administrator.",
           "The device configuration must allow adding users from the lock screen."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "user_settings_screen",
@@ -5663,7 +5842,8 @@
           "Requires multiuser configuration to be enabled.",
           "The current user must not be a guest user."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "user_settings_screen",
@@ -5691,7 +5871,8 @@
           "Only full users who are not guests can modify their user name.",
           "Requires multiuser configuration to be enabled."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "user_settings_screen",
@@ -5719,7 +5900,8 @@
           "The current user must be an administrator.",
           "The device must support telephony features."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "user_settings_screen",
@@ -5743,7 +5925,8 @@
           "The current user must be an administrator.",
           "The device must support changing the guest user's ephemeral state."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "wifi_always_scanning_screen",
@@ -5766,7 +5949,8 @@
           "The user must not be restricted from changing location settings by a device owner or a profile owner.",
           "This setting is only available on devices that support WiFi scanning."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "wifi_details_settings",
@@ -5797,7 +5981,8 @@
           "android.permission.OVERRIDE_WIFI_CONFIG"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "wifi_details_settings",
@@ -5820,7 +6005,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "wifi_details_settings",
@@ -5843,7 +6029,8 @@
         ],
         "preconditions": []
       },
-      "set": null
+      "set": null,
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "wifi_privacy_screen",
@@ -5875,7 +6062,8 @@
           "android.permission.NETWORK_STACK"
         ],
         "preconditions": []
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_calls_screen",
@@ -5902,7 +6090,8 @@
         "preconditions": [
           "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_calls_screen",
@@ -5930,7 +6119,8 @@
           "Cannot change 'repeat callers' if all calls are allowed",
           "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
@@ -5957,7 +6147,8 @@
         "preconditions": [
           "In order to edit its display settings, the mode must be enabled"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
@@ -5984,7 +6175,8 @@
         "preconditions": [
           "In order to edit its display settings, the mode must be enabled"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
@@ -6011,7 +6203,8 @@
         "preconditions": [
           "In order to edit its display settings, the mode must be enabled"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
@@ -6038,7 +6231,8 @@
         "preconditions": [
           "In order to edit its display settings, the mode must be enabled"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
@@ -6065,7 +6259,8 @@
         "preconditions": [
           "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
@@ -6092,7 +6287,8 @@
         "preconditions": [
           "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
@@ -6119,7 +6315,8 @@
         "preconditions": [
           "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
@@ -6146,7 +6343,8 @@
         "preconditions": [
           "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
@@ -6173,7 +6371,8 @@
         "preconditions": [
           "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
@@ -6200,7 +6399,8 @@
         "preconditions": [
           "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
@@ -6227,7 +6427,8 @@
         "preconditions": [
           "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
@@ -6254,7 +6455,8 @@
         "preconditions": [
           "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
@@ -6281,7 +6483,8 @@
         "preconditions": [
           "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_screen",
@@ -6310,7 +6513,8 @@
         "preconditions": [
           "This setting is specific to the Do Not Disturb mode and cannot be configured for any other modes."
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     },
     {
       "screenKey": "zen_mode_screen",
@@ -6335,7 +6539,8 @@
         "preconditions": [
           "To be activated, a mode must be enabled. Moreover, not all modes can be activated manually, but any active mode can be deactivated"
         ]
-      }
+      },
+      "introducedVersion": "api_37"
     }
   ]
 }
