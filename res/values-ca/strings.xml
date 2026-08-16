@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Mostra segons la configuració de navegació del ratolí tàctil i de la pantalla integrada"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Posa en pausa l\'animació de cicle de text d\'ajuda"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Mantén premut i arrossega per reorganitzar les pantalles"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Toca per mostrar les fletxes de navegació"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Toca les fletxes per reorganitzar les pantalles"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Selecciona per mostrar les fletxes de navegació"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Selecciona les fletxes per reorganitzar les pantalles"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Duplica la pantalla integrada"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Vols utilitzar la nova configuració?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Si la pantalla no funciona com vols, pots tornar a la configuració anterior"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Estalvi de pantalla"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"estalvi de pantalla"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"No disponible; el mode d\'hora de dormir està activat"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"No està disponible en aquest dispositiu"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Utilitza l\'estalvi de pantalla"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Mentre es carrega o està acoblat a la base"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Amb el dispositiu acoblat i carregant-se"</string>
@@ -2376,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Aplicacions recents"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notificacions"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Configuració ràpida"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Presa de notes"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Notes"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Mostra/Amaga l\'escriptori"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Tria una drecera per a l’<xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"extrem inferior esquerre"</string>
@@ -2670,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Més informació sobre els gestos i el botó d\'accessibilitat"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"S\'està utilitzant el botó d\'accessibilitat. El gest no està disponible amb la navegació amb 3 botons."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Accedeix ràpidament a les funcions d\'accessibilitat"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Per començar&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Ves a la configuració d\'accessibilitat.&lt;br/&gt; {1,number,integer}. Selecciona una funció i toca la drecera.&lt;br/&gt; {2,number,integer}. Tria el botó per accedir a la funció.&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Ubicació"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Flotant sobre altres aplicacions"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Barra de navegació"</string>
@@ -2729,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 segons"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minut"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minuts"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Temps per fer l\'acció (temps d\'espera)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Sobre el temps per fer l\'acció (temps d\'espera d\'accessibilitat)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Més informació sobre el temps per fer l\'acció (temps d\'espera d\'accessibilitat)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Temps per fer l\'acció"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Aquesta preferència de temps no s\'admet en totes les aplicacions"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Tria durant quant de temps vols que es mostrin els missatges temporals que et demanen que duguis a terme una acció"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Retard de Mantén premut"</string>
@@ -3530,6 +3534,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Certificat de servidor IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Mostra opcions avançades"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Nom d\'usuari (opcional)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Contrasenya (opcional)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Nom d\'usuari*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Contrasenya*"</string>
@@ -3992,6 +3998,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Sons i vibracions del sistema"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"So del perfil de treball"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Subtítols instantanis"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Subtitula trucades, vídeos i altres continguts multimèdia"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Activat / Subtitula trucades, vídeos i altres continguts multimèdia"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Desactivat / Subtitula trucades, vídeos i altres continguts multimèdia"</string>
@@ -4743,10 +4750,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Revisa les aplicacions que han canviat la manera en què poden compartir les teves dades d\'ubicació"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agents que poden accedir a informació o actuar en aplicacions"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Accés a les aplicacions"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Permet que aquest agent accedeixi a informació o actuï en aplicacions"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Accés d\'agent"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agents que poden accedir a informació i actuar per tu en aquesta aplicació"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Suprimeix"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Permet el registre de dades"</string>
@@ -4922,6 +4929,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"És possible que la bateria s\'exhaureixi més ràpidament. L\'aplicació ja no té restringit l\'ús de la bateria en segon pla."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Es recomana per allargar la bateria"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Cap"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Encara que es desactivin les dades d\'ús de l\'aplicació, l\'administrador podrà continuar fent el seguiment de l\'ús de dades de les aplicacions del teu perfil de treball"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Mostra sobre altres aplicacions"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Mostra sobre altres aplicacions"</string>
@@ -6479,8 +6488,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"S\'ha esgotat el temps"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Aquesta aplicació ara està bloquejada en aquest dispositiu. No es pot veure ni utilitzar."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Sense límit de temps"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Defineix un límit de temps (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# hora; llisca cap amunt o cap avall per ajustar el valor de les hores}other{# hores; llisca cap amunt o cap avall per ajustar el valor de les hores}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minut; llisca cap amunt o cap avall per ajustar el valor dels minuts}other{# minuts; llisca cap amunt o cap avall per ajustar el valor dels minuts}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detalls de l\'aplicació"</string>
@@ -6667,7 +6680,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Cal un bloqueig de pantalla"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Abans de configurar el bloqueig d\'aplicacions, afegeix un PIN, un patró o una contrasenya al dispositiu"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Activa el bloqueig de pantalla"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Afegeix Desbloqueig amb empremta digital o Desbloqueig facial"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Accedeix a les aplicacions bloquejades de manera segura i ràpida"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Afegeix"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"No, gràcies"</string>
@@ -6697,29 +6715,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Inici i Enrere."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"El desbloqueig automàtic no està disponible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Cal un bloqueig de pantalla per utilitzar la protecció de la SIM amb desbloqueig automàtic. Tot i així, pots utilitzar el desbloqueig manual per protegir la SIM."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Difusió de missatges de veu"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privat"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Si actives aquesta opció, els usuaris hauran d\'introduir una contrasenya"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Nom de la difusió"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Contrasenya"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Micròfon del dispositiu"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Micròfon amb cable"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Difusió de missatges de veu"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"La contrasenya ha de tenir entre 4 i 16 caràcters i només pot contenir lletres, números i símbols"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Inicia la difusió"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Atura la difusió"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Silencia"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Deixa de silenciar"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Mostra la contrasenya"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desactivat"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Estàs difonent la teva veu"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Els oients poden sentir l\'àudio capturat pel micròfon del telèfon, però no les teves trucades"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"L\'aplicació <xliff:g id="APP_NAME">%1$s</xliff:g> deixarà de gestionar <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Dispositius complementaris"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Controla funcions com ara l\'automatització de la pantalla"</string>
@@ -6728,18 +6740,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Assistència proactiva"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincronitza les dades contextuals per obtenir serveis personalitzats"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Els teus dispositius"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Automatització de la pantalla multidispositiu"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automatització de la pantalla multidispositiu"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Permet l\'accés si el telèfon s\'ha desbloquejat"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuts"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuts"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuts"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuts"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"Fa %1$d minut"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Per a la teva seguretat, aquest dispositiu només accepta sol·licituds d\'automatització de pantalla multidispositiu. D\'aquesta manera, el dispositiu es manté protegit quan no l\'estàs utilitzant."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Fa %1$d minuts"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Per a la teva seguretat, aquest dispositiu només accepta sol·licituds d\'automatització de pantalla multidispositiu en funció de la durada que triïs. D\'aquesta manera, el dispositiu es manté protegit quan no l\'estàs utilitzant."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"S\'aplica a vehicles, televisors i altres dispositius sense autenticació biomètrica"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"L\'automatització de pantalla multidispositiu t\'ajuda a completar tasques al dispositiu fins i tot quan està bloquejat.\nEn el cas dels dispositius sense autenticació biomètrica, com ara alguns televisors i vehicles, pots requerir que el dispositiu estigui desbloquejat. Per a la teva seguretat, pots "<annotation id="link">"canviar el límit de temps"</annotation>" en qualsevol moment."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Identificador de l\'emissió: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Flux d\'àudio"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Toca per escoltar Auracast amb auriculars LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"No hi ha cap flux d\'àudio a prop"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Contrasenya"</string>
@@ -6750,6 +6763,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth desactivat"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"S\'està escoltant <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"S\'està escoltant"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"No s\'ha pogut obrir la configuració"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Error"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"S\'ha afegit un flux d\'àudio"</string>

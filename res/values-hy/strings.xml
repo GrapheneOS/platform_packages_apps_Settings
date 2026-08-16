@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Ցուցադրել՝ հիմնվելով հպահարթակի և ներկառուցված էկրանի նավիգացիայի կարգավորումների վրա"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Դադարեցնել հուշումներով շարժանկարը"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Պահեք և քաշեք՝ էկրանները վերադասավորելու համար"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Հպեք՝ նավիգացիայի սլաքները ցուցադրելու համար"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Հպեք սլաքներին՝ էկրանները վերադասավորելու համար"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Ընտրեք՝ նավիգացիայի սլաքները ցուցադրելու համար"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Ընտրեք սլաքները՝ էկրանները վերադասավորելու համար"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Հայելապատճենել ներկառուցված էկրանը"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Օգտագործե՞լ նոր կարգավորումները"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Եթե էկրանի նոր կարգավորումները ձեզ դուր չեն գալիս, կարող եք վերադառնալ նախորդներին"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Էկրանապահ"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"էկրանապահ"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Անհասանելի է, քանի որ քնի ռեժիմը միացված է"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Հասանելի չէ այս սարքում"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Օգտագործել էկրանապահ"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Լիցքավորման ընթացքում կամ դոկ-կայանում"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Երբ դոկ-կայանում է և լիցքավորվում է"</string>
@@ -1556,7 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM քարտի պաշտպանություն"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM Lock կողպում"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM քարտի պաշտպանություն"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"Դուք կարող եք պաշտպանել ձեր SIM քարտը՝ պահանջելով PIN կոդ՝ այն ապակողպելու համար, երբ այն հեռացվի այս սարքից"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Պաշտպանեք SIM քարտը PIN կոդով, որը պետք է մուտքագրել, եթե քարտը հանվի այս սարքից"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM քարտը հնարավոր չէ հեռացնել այս սարքից"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Եթե ձեր SIM քարտը պաշտպանեք PIN կոդով, այն կկողպվի վերագործարկելիս, սարքի գործարանային կարգավորումները վերականգնելիս, ինչպես նաև քարտը սարքից հանելու դեպքում։ Ըստ կանխադրման՝ ձեր սարքն ավտոմատ կապակողպի ձեր SIM քարտը, երբ ապակողպեք սարքը։\n\nԿարող եք նաև ձեռքով ապակողպել SIM քարտը՝ մուտքագրելով PIN կոդ։ Ձեռքով պաշտպանությունը հասանելի է նաև eSIM քարտերի համար։\n\nԱրտակարգ իրավիճակների ծառայություններին զանգելու հնարավորությունը հասանելի է, նույնիսկ եթե ձեր SIM քարտը կողպված է։"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Կողպել SIM քարտը"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Թույլատրել ստեղնաշարի փոխանջատիչի կոճակի ցուցադրումը նավիգացիայի գոտում, երբ մուտքագրման դաշտ է ընտրված"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Ստեղնաշար-հավելվածներ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Լեզվի և հավելվածների կարգավորումներ <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> ստեղնաշարերի համար"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"ներածման եղանակներ, ստեղնաշար-հավելվածներ, ստեղնաշարի լեզուներ, ստեղների շարվածքներ"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Հասանելի ստեղնաշար-հավելվածներ"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Տարբերակներ"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Հատուկ գործառույթներ"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Վերջին օգտագործած հավելվածները"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Ծանուցումներ"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Արագ կարգավորումներ"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Նշումների ստեղծում"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Նշումներ"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Ցույց տալ կամ թաքցնել աշխատասեղանը"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Ընտրեք դյուրանցում հետևյալի համար՝ <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ներքևի ձախ անկյուն"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Իմացեք ավելին «Հատուկ գործառույթներ» կոճակի և ժեստի մասին"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"«Հատուկ գործառույթներ» կոճակի օգտագործում։ Ժեստը հասանելի չէ եռակոճակ նավիգացիայի դեպքում։"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Արագ բացեք հատուկ գործառույթները"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Սկսելու համար՝&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Անցեք հատուկ գործառույթների կարգավորումներ&lt;br/&gt; {1,number,integer}. Ընտրեք գործառույթ և հպեք դյուրանցմանը&lt;br/&gt; {2,number,integer}. Ընտրեք կոճակը, որով պետք է միացվի գործառույթը&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Վայրը"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Ցուցադրվում է այլ հավելվածների վրա"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Նավիգացիայի գոտի"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 վայրկյան"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 րոպե"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 րոպե"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Գործողություն կատարելու սպասման ժամանակը"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Գործողություն կատարելու սպասման ժամանակը"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Իմացեք ավելին գործողություն կատարելու սպասման ժամանակի մասին"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Գործողություն կատարելու ժամանակը"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Ժամանակի այս կարգավորումը ոչ բոլոր հավելվածներում է աջակցվում"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Ընտրեք, թե որքան ժամանակ է ձեզ անհրաժեշտ ավտոմատ անհետացող հաղորդագրությունների հետ կապված գործողություն կատարելու համար"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Սեղմելու և պահելու հապաղումը"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec սերվերի հավաստագիր"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Ցույց տալ լրացուցիչ ընտրանքները"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Օգտանուն (պարտադիր չէ)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Գաղտնաբառ (պարտադիր չէ)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Օգտանուն*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Գաղտնաբառ*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Համակարգի ձայներ և թրթռոցներ"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Աշխատանքային պրոֆիլի ձայն"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Կենդանի ենթագրեր"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Ստանալ ենթագրեր զանգերի, տեսանյութերի և այլ մեդիա բովանդակության համար"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Միացված է / Ստանալ ենթագրեր զանգերի, տեսանյութերի և այլ մեդիա բովանդակության համար"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Անջատված է / Ստանալ ենթագրեր զանգերի, տեսանյութերի և այլ մեդիա բովանդակության համար"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Ստուգեք հավելվածների ցանկը, որոնք փոխել են ձեր տեղադրության տվյալներով կիսվելու եղանակը"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Գործակալներ"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Գործակալներ, որոնց հասանելի են տեղեկություններ, կամ որոնք կարող են գործողություններ անել հավելվածներում"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Հասանելիություն հավելվածների համար"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Հասանելի դարձրեք տեղեկությունները գործակալներին կամ թույլատրեք նրանց գործողություններ անել հավելվածներում"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Հասանելիություն գործակալների համար"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Գործակալներ, որոնց հասանելի են տեղեկություններ, կամ որոնք կարող են գործողություններ անել այս հավելվածում"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Ջնջել"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Թույլատրել տվյալների գրանցումը"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Մարտկոցը կարող է ավելի արագ նստել: Մարտկոցը ֆոնային ռեժիմում օգտագործելու սահմանափակումը կհանվի:"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Խորհուրդ է տրվում մարտկոցի աշխատանքի ժամանակը երկարացնելու համար"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Ոչ մեկը"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Այս հավելվածի համար հավելվածի օգտագործման տվյալների անջատումը չի խանգարում ձեր ադմինիստրատորին հետևել ձեր աշխատանքային պրոֆիլի հավելվածների տվյալների օգտագործմանը։"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Ցուցադրում այլ հավելվածների վրայից"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Ցուցադրում այլ հավելվածների վրայից"</string>
@@ -4937,7 +4945,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"Կառավարել կոնտակտները"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"կոնտակտներ, մարդիկ, հասցեագիրք"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Թույլատրել բոլոր կոնտակտների կառավարումը"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Դուք կարող եք թույլատրել այս հավելվածին կարդալ, փոփոխել և ջնջել այս սարքի կամ միացված կրիչների բոլոր կոնտակտները։ Հավելվածը կարող է նաև օգտագործել կապված մարդկանց մասին տեղեկությունները, որոնք տրամադրվել են հավելվածների կողմից։ Եթե տրամադրեք թույլտվությունը, հավելվածը ցանկացած ժամանակ կկարողանա օգտագործել կոնտակտների մասին տվյալները։"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Դուք կարող եք թույլատրել այս հավելվածին կարդալ, փոփոխել և ջնջել սարքի կամ միացված կրիչների բոլոր կոնտակտները։ Հավելվածը կարող է նաև օգտագործել կապված մարդկանց մասին տեղեկությունները, որոնք տրամադրվել են հավելվածների կողմից։ Եթե տրամադրեք թույլտվությունը, հավելվածը ցանկացած ժամանակ կկարողանա օգտագործել կոնտակտների մասին տվյալները։"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Բոլոր ֆայլերը կառավարելու թույլտվություն տալ"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Դուք կարող եք թույլատրել այս հավելվածին կարդալ, փոփոխել և ջնջել այս սարքի կամ միացված կրիչների բոլոր ֆայլերը։ Եթե թույլատրեք, հավելվածը կկարողանա օգտվել ֆայյլերից առանց ձեր իմացության։"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Հասանելիություն ունեն բոլոր ֆայլերին"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Հասանելի դարձնե՞լ կոնտակտներն ու զանգերի մատյանը"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Bluetooth սարքին (<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>) անհրաժեշտ է, որ հասանելի դարձնեք ձեր կոնտակտները և զանգերի մատյանը, որը ներառում է մուտքային և ելքային զանգերի մասին տվյալներ։\n\nԴուք նախկինում չեք միացել այս սարքին (<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>):"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Պայծառություն"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Սարքի էկրանի պայծառությունը"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Էկրանի կողպում"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Տեսք"</string>
     <string name="category_name_color" msgid="937514550918977151">"Գույն"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Ժամանակը սպառվել է"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Հավելվածն այժմ արգելափակված է այս սարքում։ Այն հնարավոր չէ տեսնել կամ օգտագործել։"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Չունի ժամանակային սահմանափակում"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Նշեք ժամանակի սահմանաչափը (ԺԺ:ՐՐ)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# ժամ։ Մատը սահեցրեք վերև կամ ներքև՝ ժամերի արժեքը կարգավորելու համար։}one{# ժամ։ Մատը սահեցրեք վերև կամ ներքև՝ ժամերի արժեքը փոփոխելու համար։}other{# ժամ։ Մատը սահեցրեք վերև կամ ներքև՝ ժամերի արժեքը փոփոխելու համար։}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# րոպե։ Մատը սահեցրեք վերև կամ ներքև՝ րոպեների արժեքը փոփոխելու համար։}one{# րոպե։ Մատը սահեցրեք վերև կամ ներքև՝ րոպեների արժեքը փոփոխելու համար։}other{# րոպե։ Մատը սահեցրեք վերև կամ ներքև՝ րոպեների արժեքը փոփոխելու համար։}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Հավելվածի մասին"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Պահանջվում է էկրանի կողպում"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Նախքան հավելվածների կողպումը կարգավորելը նախ ավելացրեք PIN կոդ, նախշ կամ գաղտնաբառ ձեր սարքում"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Ավելացնել էկրանի կողպում"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Ավելացրեք մատնահետքով կամ դեմքով ապակողպում"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Ապահով և արագ բացեք ձեր կողպված հավելվածները"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Ավելացնել"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Ոչ, շնորհակալություն"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Վերջինները, Գլխավոր էջ, Հետ։"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Ավտոմատ ապակողպումն անհասանելի է"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM քարտի պաշտպանությունն ավտոմատ ապակողպման հետ օգտագործելու համար պահանջվում է էկրանի կողպում։ Դուք նախկինի պես կարող եք օգտագործել ձեռքով ապակողպումը՝ ձեր SIM քարտը պաշտպանելու համար։"</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Ձայնային հեռարձակում"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Մասնավոր ալիք"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Եթե միացնեք այս կարգավորումը, օգտատերերից կպահանջվի գաղտնաբառ մուտքագրել"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Հեռարձակման անվանումը"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Գաղտնաբառ"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Սարքի խոսափող"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Լարով միացվող խոսափող"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Ձայնային հեռարձակում"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Ձեր գաղտնաբառը պետք է պարունակի 4-ից 16 նիշ, ընդ որում՝ դրանք պետք է լինեն միայն տառեր, թվեր և նշաններ"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Սկսել հեռարձակումը"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Դադարեցնել հեռարձակումը"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Անջատել ձայնը"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Միացնել ձայնը"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Ցույց տալ գաղտնաբառը"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth-ն անջատված է"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Դուք հեռարձակում եք ձեր ձայնը"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Ունկնդիրները կարող են լսել ձեր հեռախոսի խոսափողով ձայնագրված աուդիոն, բայց ոչ ձեր զանգերը"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածն այլևս չի կառավարի <xliff:g id="DEVICE_NAME">%2$s</xliff:g> սարքը"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Ուղեկցող սարքեր"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Կառավարեք գործառույթները, օրինակ՝ էկրանի ավտոմատացումը"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Խելացի օգնություն"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Համաժամացնել համատեքստի տվյալները"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Ձեր սարքերը"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Էկրանի ավտոմատացում մի քանի սարքում"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Էկրանի ավտոմատացում մի քանի սարքում"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Հասանելի դարձնել, եթե հեռախոսն ապակողպված է"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 րոպե"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 րոպե"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 րոպե"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 րոպե"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d րոպե առաջ"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Անվտանգության նկատառումներից ելնելով՝ այս սարքն ընդունում է միայն մի քանի սարքում էկրանի ավտոմատացման հայտեր։ Դա թույլ է տալիս պաշտպանել սարքը, երբ այն ակտիվորեն չի օգտագործվում։"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d րոպե առաջ"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Անվտանգության նկատառումներից ելնելով՝ այս սարքն ընդունում է միայն մի քանի սարքում էկրանի ավտոմատացման հայտեր՝ ձեր ընտրած տևողության հիման վրա։ Դա թույլ է տալիս պաշտպանել սարքը, երբ այն ակտիվորեն չի օգտագործվում։"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Կիրառվում է այն մեքենաների, հեռուստացույցների և սարքերի համար, որոնք կենսաչափական իսկորոշում չունեն"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Միաժամանակ մի քանի սարքում էկրանի ավտոմատացումը օգնում է ձեզ կատարել առաջադրանքներ ձեր սարքում, նույնիսկ երբ այն կողպված է։\nՍարքերի համար, որոնք չունեն կենսաչափական իսկորոշում, օրինակ՝ որոշ հեռուստացույցներ և մեքենաներ, կարող եք պահանջել, որ ձեր սարքն ապակողպված լինի։ Անվտանգության նկատառումներից ելնելով՝ դուք ցանկացած ժամանակ կարող եք "<annotation id="link">"փոխել ժամանակի սահմանաչափը"</annotation>"։"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Հեռարձակման ID՝ <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Աուդիո հոսք"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Հպեք՝ LE Audio ականջակալներով Auracast լսելու համար"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Մոտակայքում աուդիո հոսքեր չկան"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Գաղտնաբառ"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth-ն անջատված է"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Այժմ նվագարկվում է «<xliff:g id="STREAM_NAME">%1$s</xliff:g>» սթրիմը"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Նվագարկում"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Չհաջողվեց գործարկել կարգավորումները"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Սխալ"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Աուդիո հոսքն ավելացվեց"</string>

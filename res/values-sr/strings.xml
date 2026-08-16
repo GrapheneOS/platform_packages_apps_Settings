@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Приказуј на основу подешавања навигације за додирну таблу и уграђени екран"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Паузирајте анимацију ротирања текста са сугестијама"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Задржите и превуците да бисте променили распоред екрана"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Додирните да бисте приказали стрелице за навигацију"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Додирните стрелице да бисте променили распоред екрана"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Изаберите да бисте приказали стрелице за навигацију"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Изаберите стрелице да бисте променили распоред екрана"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Пресликај уграђени екран"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Желите да користите нова подешавања?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Ако екран не ради онако како желите, можете да га вратите на претходна подешавања"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Чувар екрана"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"чувар екрана"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Недоступно је јер је режим за спавање укључен"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Није доступно на овом уређају"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Користи чувар екрана"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Током пуњења или на базној станици"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Док је на базној станици и пуни се"</string>
@@ -2376,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Недавне апликације"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Обавештења"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Брза подешавања"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Прављење бележака"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Напомене"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Прикажи/сакриј рачунар"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Одаберите пречицу за <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"доњи леви угао"</string>
@@ -2529,7 +2530,7 @@
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Снимите GATT базу података у евиденцијама преноса преко мреже"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Читач екрана првенствено намењен слепим и слабовидим особама"</string>
-    <string name="select_to_speak_summary" msgid="1995285446766920925">"Додирните ставке на екрану да бисте их чули"</string>
+    <string name="select_to_speak_summary" msgid="1995285446766920925">"Ако желите да чујете садржај ставке на екрану, додирните је"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Подешавања титла"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"О подешавањима титла"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"Сазнајте више о подешавањима титла"</string>
@@ -2670,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Сазнајте више о дугмету и покрету Приступачност"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Коришћење дугмета Приступачност. Покрет није доступан уз навигацију помоћу 3 дугмета."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Брзо приступајте функцијама приступачности"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Да бисте започели&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Идите у подешавања приступачности&lt;br/&gt; {1,number,integer}. Изаберите функцију и додирните пречицу&lt;br/&gt; {2,number,integer}. Одаберите дугме које ћете користити за приступ тој функцији&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Локација"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Плута преко других апликација"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Трака за навигацију"</string>
@@ -2729,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 секунди"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 минут"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 минута"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Период за реаговање (временско ограничење за приступачност)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"О периоду за реаговање (временско ограничење за приступачност)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Сазнајте више о периоду за реаговање (временско ограничење за приступачност)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Време за реаговање"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Неке апликације не подржавају ова подешавања времена"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Одаберите колико дуго ће се приказивати поруке које траже да реагујете"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Трајање додира и задржавањa"</string>
@@ -3528,6 +3532,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec сертификат сервера"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Прикажи напредне опције"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Корисничко име (опционално)"</string>
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP идентитет (опционално)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Лозинка (опционално)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Корисничко име*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Лозинка*"</string>
@@ -3990,6 +3995,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Звукови и вибрације система"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Звук за пословни профил"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Титл уживо"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Титлови за позиве, видео снимке и друге медије"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Укључено / Tитл за позиве, видео снимке и друге медије"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Искључено / Tитл за позиве, видео снимке и друге медије"</string>
@@ -4741,10 +4747,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Прегледајте апликације које су промениле начин на који могу да деле податке о локацији"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенти"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Агенти који могу да приступају информацијама или предузимају радње у апликацијама"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Приступ апликацијама"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Дозволите овом агенту да приступа информацијама или предузима радње у апликацијама"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Приступ агента"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Агенти који могу да приступају информацијама или предузимају радње у овој апликацији"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Приватно рачунско језгро"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Избриши"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Дозволи евидентирање података"</string>
@@ -4920,6 +4926,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Батерија може брже да се испразни. Апликацијама више неће бити забрањено коришћење батерије у позадини."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Препоручено за дуже трајање батерије"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Ништа"</string>
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Ништа"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Искључивање података о коришћењу апликације не спречава администратора да прати потрошњу података за апликације на пословном профилу"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Приказ преко других апликација"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Приказ преко других апликација"</string>
@@ -6478,8 +6485,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Време је истекло"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ова апликација је сада блокирана на овом уређају. Не може да се види или користи."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Без временског ограничења"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Подеси временско ограничење (сс:мм)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Подешавање временског ограничења"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Сати"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Минути"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# сат: превуците нагоре или надоле да бисте прилагодили вредност сата}one{# сат: превуците нагоре или надоле да бисте прилагодили вредност сата}few{# сата: превуците нагоре или надоле да бисте прилагодили вредност сата}other{# сати: превуците нагоре или надоле да бисте прилагодили вредност сата}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# минут: превуците нагоре или надоле да бисте прилагодили вредност минута}one{# минут: превуците нагоре или надоле да бисте прилагодили вредност минута}few{# минута: превуците нагоре или надоле да бисте прилагодили вредност минута}other{# минута: превуците нагоре или надоле да бисте прилагодили вредност минута}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Детаљи о апликацији"</string>
@@ -6638,7 +6646,7 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Дозволи апликацији да приступа уређајима за унос"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Дозволите овој апликацији да мења понашање улазних уређаја. Ако то дозволите, она може да мења тастере или дугмад како би обављала опасне радње без вашег знања."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"тастатура, миш, периферни уређај, прилагођавање"</string>
-    <string name="app_lock_page_title" msgid="5740278745481856170">"Закључавање апликација"</string>
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Закључавање апликације"</string>
     <string name="app_lock_page_summary" msgid="783594747523700805">"Брзо закључајте апликације да бисте спречили неовлашћени приступ"</string>
     <string name="app_lock_search_terms" msgid="3290640182320591839">"закључавање апликација, закључај апликације, безбедне апликације"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Ради ваше безбедности, само ви можете да приступите закључаној апликацији помоћу PIN-а"</string>
@@ -6666,7 +6674,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Откључавање екрана је неопходно"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Пре него што подесите закључавање апликација, прво додајте PIN, шаблон или лозинку на уређај"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Додај закључавање екрана"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Додајте откључавање отиском прста или лицем"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Безбедно и брзо приступајте закључаним апликацијама"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Додај"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Не, хвала"</string>
@@ -6696,16 +6709,14 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Недавно, Почетак, Назад."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Аутоматско откључавање није доступно"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Закључавање екрана је обавезно за коришћење заштите SIM-а са аутоматским откључавањем. И даље можете да користите ручно откључавање да бисте заштитили SIM."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Емитовање гласа"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Приватан канал"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Ако укључите ово, корисници ће морати да унесу лозинку"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Назив емитовања"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Лозинка"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Микрофон уређаја"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Жичани микрофон"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Емитовање гласа"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Лозинка мора да садржи 4–16 знакова и може да садржи само слова, бројеве и симболе"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Почни емитовање"</string>
     <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Заустави емитовање"</string>
@@ -6713,10 +6724,8 @@
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Укључи звук"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Прикажи лозинку"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth је искључен"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Емитујете свој глас"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Слушаоци могу да чују звук који је снимио микрофон телефона, али не и позиве"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Апликација <xliff:g id="APP_NAME">%1$s</xliff:g> више неће управљати уређајем <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Пратећи уређаји"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Контролишите функције као што је аутоматизација екрана"</string>
@@ -6725,18 +6734,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Проактивна помоћ"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Синхронизујте контекст за персонализоване услуге"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Ваши уређаји"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Аутоматизација екрана на више уређаја"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Аутоматизација екрана на више уређаја"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Дозволи приступ ако је телефон био откључан"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 минута"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 минута"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 минута"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 минута"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"Пре %1$d минут"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Ради ваше безбедности, овај уређај прихвата само захтеве за аутоматизацију екрана на више уређаја. То обезбеђује да уређај остане заштићен када се не користи активно."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Пре %1$d минута"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Ради безбедности, овај уређај прихвата захтеве за аутоматизацију екрана на више уређаја само током трајања које одаберете. То обезбеђује да уређај остане заштићен када се не користи активно."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Важи за возила, телевизоре и друге уређаје без биометријске потврде идентитета"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Аутоматизација екрана на више уређаја помаже вам да обављате задатке на уређају чак и када је закључан.\nЗа уређаје без биометријске потврде идентитета, попут неких телевизора и возила, можете да захтевате да уређај буде откључан. Ради безбедности, у сваком тренутку можете да "<annotation id="link">"промените временско ограничење"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ИД емитовања: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Аудио стрим"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Додирните да бисте слушали Auracast на LE Audio слушалицама"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Нема аудио стримова у близини"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Лозинка"</string>
@@ -6747,6 +6757,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth је искључен"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Слуша се <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Слуша се"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Покретање подешавања није успело"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Грешка"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Аудио стрим је додат"</string>

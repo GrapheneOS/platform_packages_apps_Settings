@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"根据触控板和内置显示屏导航设置显示"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"暂停提示文字循环动画"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"按住并拖动即可重新排列显示屏"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"点按即可显示导航箭头"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"点按箭头即可重新排列显示屏"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"选择即可显示导航箭头"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"选择箭头即可重新排列显示屏"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"镜像显示内置显示屏上的内容"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"使用新设置？"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"如果显示效果不符合您的预期，您可以恢复到之前的设置"</string>
@@ -1376,7 +1376,7 @@
     <string name="wifi_calling_mode_wifi_only_summary" msgid="3155660680014892641">"通过 WLAN 进行通话。如果 WLAN 连接中断，通话将会结束。"</string>
     <string name="wifi_calling_off_explanation" msgid="6295526820826322895">"开启“WLAN 通话”功能后，您的手机可根据偏好设置并视信号强弱来选择通过 WLAN 网络或运营商网络来进行通话。开启此功能之前，请先向您的运营商咨询收费情况及其他详情。<xliff:g id="ADDITIONAL_TEXT">%1$s</xliff:g>"</string>
     <string name="wifi_calling_off_explanation_2" msgid="3487475808574416183"></string>
-    <string name="emergency_address_title" msgid="8102786488994263815">"紧急联系地址"</string>
+    <string name="emergency_address_title" msgid="8102786488994263815">"紧急救援地址"</string>
     <string name="emergency_address_summary" msgid="3022628750270626473">"当您通过 WLAN 网络拨打紧急呼救电话时，系统会判定您位于这个位置"</string>
     <string name="private_dns_title" msgid="1180823690693258572">"主机名"</string>
     <string name="private_dns_field_require" msgid="2318400923953435586">"此字段是必填字段"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"屏保"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"屏保"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"睡眠模式开启时无法使用"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"在此设备上不可用"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"启用屏保"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"充电或插入基座时"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"插入基座充电时"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"选中输入框时，允许在导航栏中显示键盘切换按钮"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"键盘应用"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>的语言和应用设置"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"输入法, 键盘应用, 键盘语言, 键盘布局"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"可用的键盘应用"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"选项"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"无障碍功能"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"最近用过的应用"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"通知"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"快捷设置"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"记事"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"笔记"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"显示/隐藏桌面"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"选择<xliff:g id="CORNER">%1$s</xliff:g>的快捷方式"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"左下角"</string>
@@ -2599,7 +2599,7 @@
     <string name="accessibility_text_reading_conversation_message_1" msgid="7883952203831957831">"周末有安排了吗？"</string>
     <string name="accessibility_text_reading_conversation_message_2" msgid="8112160435318635856">"打算去海滩游玩。要一起来吗？"</string>
     <string name="accessibility_screen_option" msgid="8465307075278878145">"选项"</string>
-    <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"在屏幕上放大"</string>
+    <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"放大屏幕内容"</string>
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"点按三次即可放大屏幕"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"点按按钮即可放大"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"快速放大屏幕，更清晰地查看内容"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"详细了解“无障碍”按钮和无障碍功能启动手势"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"请使用“无障碍”按钮。该手势不能与“三按钮”导航搭配使用。"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"快速使用无障碍功能"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;操作步骤&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 前往无障碍设置&lt;br/&gt; {1,number,integer}. 选择一项功能并点按相应快捷方式&lt;br/&gt; {2,number,integer}. 选择要用来执行此功能的按钮&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"位置"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"悬浮在其他应用上"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"导航栏"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 秒"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 分钟"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 分钟"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"等待操作的时长（无障碍功能超时）"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"关于等待操作的时长（无障碍功能超时）"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"详细了解等待操作的时长（无障碍功能超时）"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"等待操作的时长"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"某些应用可能不支持这项时限偏好设置"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"选择临时操作提醒的显示时长"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"长按延迟时间"</string>
@@ -3291,7 +3294,7 @@
     <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM 卡安全时间轴"</string>
     <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"查看 SIM 卡安全性事件的详细列表"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>安全信息。"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>安全信息"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"这是通过此 SIM 卡建立的当前连接所用加密算法的概览。如果从未建立过使用特定网络级别的连接，则可能缺少加密算法。"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G 加密"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G 加密"</string>
@@ -3317,9 +3320,9 @@
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"已连接到加密网络"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"已连接到未加密网络"</string>
     <string name="network_security_alert_downgrade" msgid="8981604947754622656">"降级攻击"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"降级到 2G 攻击"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"降级到 3G 攻击"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"降级到 4G 攻击"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G 降级攻击"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G 降级攻击"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G 降级攻击"</string>
     <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"囚禁攻击"</string>
     <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS 攻击"</string>
     <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"伪基站"</string>
@@ -3328,9 +3331,9 @@
     <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"未经身份验证的短信"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"未经身份验证的紧急消息"</string>
     <string name="network_security_alert_not_detected" msgid="6778672729273291459">"已无法再检测到。"</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"已检测到。"</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"已检测到并加以屏蔽。"</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"已检测到并加以缓解。"</string>
+    <string name="network_security_alert_detected" msgid="5344225416995270079">"已被检测到。"</string>
+    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"已被检测到并加以屏蔽。"</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"已被检测到并加以缓解。"</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
     <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"未找到任何结果"</string>
     <string name="today" msgid="4745902324209127449">"今天"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec 服务器证书"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"显示高级选项"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"用户名（选填）"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"密码（选填）"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"用户名*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"密码*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"系统提示音和振动"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"工作资料提示音"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"实时字幕"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s，%2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"为通话、视频和其他媒体内容生成字幕"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"已开启 / 为通话、视频和其他媒体内容生成字幕"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"已关闭/为通话、视频和其他媒体内容生成字幕"</string>
@@ -4175,7 +4181,7 @@
     <string name="notification_intelligence_title" msgid="5107908098658839413">"通知智能功能"</string>
     <string name="notification_intelligence_summary" msgid="2166340448797352206">"摘要、整理助手和其他 AI 功能"</string>
     <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"摘要、整理助手和其他 AI 功能"</string>
-    <string name="notification_intelligence_switch" msgid="5706026906607197337">"使用通知智能功能"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"启用通知智能功能"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"通知整理助手"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"将通知归为一组并突出显示"</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"将优先级较低的通知归为一组，并突出显示紧急通知"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"查看改变了位置数据共享方式的应用"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"智能体"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"可在应用中访问信息或执行操作的智能体"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"应用访问权限"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"允许此智能体在应用中访问信息或执行操作"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"智能体访问权限"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"可在此应用中访问信息或执行操作的智能体"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"删除"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"允许开启数据日志记录"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"电池电量可能会更快耗尽。系统将不再限制应用在后台使用电量。"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"建议选择此项以延长电池续航时间"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"无"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"即使关闭此应用的应用使用情况数据访问权限，管理员仍可跟踪工作资料中的应用使用情况数据"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"显示在其他应用的上层"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"显示在其他应用的上层"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"要允许访问通讯录和通话记录吗？"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"蓝牙设备“<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>”想要访问您的通讯录和通话记录，包括有关来电和去电的数据。\n\n您之前没有连接过“<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>”。"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"亮度"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"内屏亮度"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"锁定显示屏"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"外观"</string>
     <string name="category_name_color" msgid="937514550918977151">"颜色"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"时间到"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"此应用现已在此设备上被屏蔽，因此无法查看或使用。"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"没有时间限制"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"设置时间限制 (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# 小时，向上或向下滑动可调整小时值}other{# 小时，向上或向下滑动可调整小时值}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# 分钟，向上或向下滑动可调整分钟值}other{# 分钟，向上或向下滑动可调整分钟值}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"应用详细信息"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"需要设置屏锁"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"在设置应用锁之前，请先为设备添加 PIN 码、解锁图案或密码"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"添加屏锁"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"设置指纹或人脸解锁"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"安全快速地访问已锁定的应用"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"添加"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"不用了"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近、主屏幕、返回。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自动解锁功能不可用"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必须设置屏锁，才能使用支持自动解锁的 SIM 卡保护功能。您仍可通过手动解锁来保护您的 SIM 卡。"</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"语音广播"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私密频道"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"开启此设置后，用户将需要输入密码"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"广播名称"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"密码"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"设备麦克风"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"有线麦克风"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"语音广播"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"您的密码必须包含 4–16 个字符，并且只能使用字母、数字和符号"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"开始广播"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"停止广播"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"静音"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"取消静音"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"显示密码"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"蓝牙已关闭"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"您正在广播语音"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"收听者可以听到您的手机麦克风捕获的音频，但听不到您的通话"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”将不再管理“<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”"</string>
     <string name="associated_device_title" msgid="705288637627531284">"配套设备"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"控制屏幕自动化操作等功能"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"主动协助"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"同步场景数据以提供个性化服务"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"您的设备"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"跨设备屏幕自动化操作"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"跨设备屏幕自动化操作"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"允许在手机处于解锁状态时访问"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 分钟"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 分钟"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 分钟"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 分钟"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d 分钟前"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"为保障您的安全，此设备仅接受跨设备屏幕自动化操作请求。这可确保您的设备在不使用时仍受到保护。"</string>
-    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"适用于车辆、电视和其他不支持生物识别验证的设备"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"跨设备屏幕自动化操作可协助您在设备处于锁定状态时也能完成任务。\n对于电视和车辆等不支持生物识别验证的设备，您可以设置为要求设备必须处于解锁状态。为了安全起见，您可以随时"<annotation id="link">"更改时间限制"</annotation>"。"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分钟前"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"为保障您的安全，此设备仅在您选择的时长内接受跨设备屏幕自动化操作请求。这可确保您的设备在不使用时仍受到保护。"</string>
+    <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"适用于汽车、电视和其他不支持生物识别验证的设备"</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"跨设备屏幕自动化操作可协助您在设备处于锁定状态时处理各种任务。\n对于电视和汽车等不支持生物识别验证的设备，您可以设置为要求设备必须处于解锁状态。为了安全起见，您可以随时"<annotation id="link">"更改时间限制"</annotation>"。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"广播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"音频串流"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"点按即可在 LE 音频耳机上收听 Auracast"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"附近没有音频串流"</string>
     <string name="auracast_password" msgid="3575326031431054652">"密码"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"蓝牙已关闭"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"正在收听<xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"正在收听"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"无法启动设置"</string>
     <string name="auracast_error" msgid="4710924875107357346">"错误"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"音频串流已添加"</string>

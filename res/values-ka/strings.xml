@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"ჩვენება ტრეკპედისა და ჩაშენებული ეკრანის ნავიგაციის პარამეტრების მიხედვით"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"მინიშნების ტექსტის ციკლური ანიმაციის დაპაუზება"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"ჩავლებით გადაიტანეთ ეკრანების თანმიმდევრობის გადასაწყობად"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"შეეხეთ ნავიგაციის ისრების საჩვენებლად"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"შეეხეთ ისრებს ეკრანების გადასაწყობად"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"აირჩიეთ ნავიგაციის ისრების საჩვენებლად"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"აირჩიეთ ისრები ეკრანების გადასაწყობად"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"ჩაშენებული ეკრანის არეკვლა"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"გსურთ ახალი პარამეტრების გამოყენება?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"თუ თქვენი ეკრანი არ მუშაობს ისე, როგორც გსურთ, შეგიძლიათ დაუბრუნდეთ წინა პარამეტრებს"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"ეკრანმზოგი"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"ეკრანმზოგი"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"მიუწვდომელია, რადგან ჩართულია ძილის დროის რეჟიმი"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"ამ მოწყობილობაზე მიუწვდომელია"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"ეკრანმზოგის გამოყენება"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"დატენვისას ან სანამ ჩამაგრებულია"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"დამაგრებისა და დატენვისას"</string>
@@ -2376,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"ბოლოდროინდელი აპები"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"შეტყობინებები"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"სწრაფი პარამეტრები"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"ჩანიშვნა"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"ჩანიშვნები"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"დესკტოპის ჩახედვა/ჩახედვის გაუქმება"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"აირჩიეთ მალსახმობი <xliff:g id="CORNER">%1$s</xliff:g>-ისთვის"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ქვედა მარცხენა კუთხე"</string>
@@ -2670,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"შეიტყვეთ მეტი მარტივი წვდომის ღილაკისა და ჟესტის შესახებ"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"მარტივი წვდომის ღილაკის გამოყენებისას. ჟესტი არ არის ხელმისაწვდომი 3-ღილაკიანი ნავიგაციით."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"სწრაფად შეძელით მარტივი წვდომის ფუნქციების გამოყენება"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;დასაწყებად&lt;/b&gt;&lt;br/&gt; {0,number,integer}. გადადით წვდომის პარამეტრებზე&lt;br/&gt; {1,number,integer}. აირჩიეთ ფუნქცია და შეეხეთ მალსახმობს&lt;br/&gt; {2,number,integer}. აირჩიეთ ღილაკი, რომელსაც ამ ფუნქციაზე წვდომისთვის გამოიყენებთ&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"მდებარეობა"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"სხვა აპებზე ლივლივი"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"ნავიგაციის ზოლი"</string>
@@ -2729,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 წამი"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 წუთი"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 წუთი"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"მოქმედების დრო (მისაწვდომობის ლოდინის დრო)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"მოქმედების დროის (მისაწვდომობის ლოდინის დრო) შესახებ"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"შეიტყვეთ მეტი მოქმედების დროის (მისაწვდომობის ლოდინის დრო) შესახებ"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"ქმედების შესრულების დრო"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"დროის ამ პარამეტრს არ აქვს ყველა აპის მხარდაჭერა"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"აირჩიეთ, რა დროის განმავლობაში გამოჩნდეს დროებითი შეტყობინებები, რომლებიც გთხოვთ მოქმედების შესრულებას"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"შეხება და დაყოვნება"</string>
@@ -3528,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec სერვერის სერტიფიკატი"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"დამატებითი პარამეტრების ჩვენება"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"მომხმარებლის სახელი (არასავალდებულო)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"პაროლი (არასავალდებულო)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"მომხმარებლის სახელი*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"პაროლი*"</string>
@@ -3990,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"სისტემური ხმები და ვიბრაციები"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"სამსახურის პროფილის ხმა"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"პირდაპირი სუბტიტრები"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"მიიღეთ ზარების, ვიდეოების და სხვა მედიის სუბტიტრები"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"ჩართული / მიიღეთ ზარების, ვიდეოების და სხვა მედიის სუბტიტრები"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"გამორთული / მიიღეთ ზარების, ვიდეოების და სხვა მედიის სუბტიტრები"</string>
@@ -4741,10 +4748,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"აპების გადახედვა, რომლებშიც შეიცვალა თქვენი მდებარეობის მონაცემების გაზიარების მეთოდი"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"აგენტები"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"აგენტები, რომლებსაც შეუძლიათ ინფორმაციაზე წვდომა ან მოქმედება აპებში"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"აპზე წვდომა"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"მიეცით ამ აგენტს ინფორმაციაზე წვდომის ან აპებში მოქმედებების შესრულების ნებართვა"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"აგენტის წვდომა"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"აგენტები, რომლებსაც შეუძლიათ ინფორმაციაზე წვდომა ან ამ აპში მოქმედება"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"ავტომატიზაცია"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{დაშვებულია 0 აპი}=1{დაშვებულია 1 აპი}other{დაშვებულია # აპი}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"წაშლა"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"მონაცემთა აღრიცხვის დაშვება"</string>
@@ -4920,6 +4925,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"თქვენი ბატარეა შეიძლება უფრო სწრაფად დაცალოს. აპი აღარ იქნება შეზღუდული ფონურ რეჟიმში ბატარეის მოხმარებისგან."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"რეკომენდებულია ბატარეის მუშაობის დროის გასახანგრძლივებლად"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"არაფერი"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"ამ აპისთვის აპის გამოყენების მონაცემების გამორთვა ხელს არ უშლის თქვენს ადმინისტრატორს, აღრიცხოს მონაცემთა მოხმარება თქვენს სამსახურის პროფილში არსებული აპებისთვის"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"სხვა აპების ზემოდან გამოჩენა"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"სხვა აპების ზემოდან გამოჩენა"</string>
@@ -6477,8 +6484,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"დრო ამოიწურა"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ეს აპი ახლა დაბლოკილია ამ მოწყობილობაზე. მისი ნახვა ან გამოყენება შეუძლებელია."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"არ გააჩნია დროის ლიმიტი"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"დროის ლიმიტის დაყენება (სთ:წთ)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# საათი, გადაფურცლეთ ზემოთ ან ქვემოთ საათების მნიშვნელობის დასარეგულირებლად}other{# საათი, გადაფურცლეთ ზემოთ ან ქვემოთ საათების მნიშვნელობის დასარეგულირებლად}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# წუთი, გადაფურცლეთ ზემოთ ან ქვემოთ წუთების მნიშვნელობის დასარეგულირებლად}other{# წუთი, გადაფურცლეთ ზემოთ ან ქვემოთ, რათა დაარეგულიროთ წუთების მნიშვნელობა}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"აპის შესახებ"</string>
@@ -6665,7 +6676,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"საჭიროა ეკრანის დაბლოკვა"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"აპის დაბლოკვის დაყენებამდე ჯერ დაამატეთ PIN-კოდი, ნიმუში ან პაროლი თქვენს მოწყობილობას"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"ეკრანის დაბლოკვის დამატება"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"თითის ანაბეჭდით ან სახით განბლოკვის დამატება"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"მიიღეთ წვდომა თქვენს დაბლოკილ აპებზე უსაფრთხოდ და სწრაფად"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"დამატება"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"არა, გმადლობთ"</string>
@@ -6695,29 +6711,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ბოლოდროინდელი, მთავარი, უკან."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ავტომატური განბლოკვა მიუწვდომელია"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM-ის დაცვის ავტომატური განბლოკვით გამოსაყენებლად საჭიროა ეკრანის დაბლოკვა. SIM-ის დასაცავად კვლავ შეგიძლიათ ხელით განბლოკვის გამოყენება."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"ხმოვანი ტრანსლაცია"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"პირადი არხი"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"ამ ფუნქციის ჩართვის შემთხვევაში, მომხმარებლებს პაროლის შეყვანა დასჭირდებათ"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ტრანსლაციის სახელი"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"პაროლი"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"მოწყობილობის მიკროფონი"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"სადენიანი მიკროფონი"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"ხმოვანი ტრანსლაცია"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"თქვენი პაროლი უნდა შეიცავდეს 4-16 სიმბოლოს და გამოყენებული იყოს მხოლოდ ასოები, ციფრები და სიმბოლოები"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"ტრანსლაციის დაწყება"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"ტრანსლაციის შეწყვეტა"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"დადუმება"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"დადუმების მოხსნა"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"პაროლის ჩვენება"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth გამორთულია"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"მიმდინარეობს თქვენი ხმის ტრანსლირება"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"მსმენელებს შეუძლიათ თქვენი ტელეფონის მიკროფონიდან ჩაწერილი ხმის მოსმენა, თუმცა ეს არ ეხება თქვენს ზარებს"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"აპი <xliff:g id="APP_NAME">%1$s</xliff:g> აღარ მართავს <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-ს"</string>
     <string name="associated_device_title" msgid="705288637627531284">"თანმხლები მოწყობილობები"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"მართეთ ისეთი ფუნქციები, როგორიცაა ეკრანის ავტომატიზაცია"</string>
@@ -6726,18 +6736,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"პროაქტიური დახმარება"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"კონტექსტის მონაცემების სინქრ. პერს. სერვისებისთვის"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"თქვენი მოწყობილობები"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"მოწყობილობათშორისი ეკრანის ავტომატიზაცია"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"მოწყობილობათშორისი ეკრანის ავტომატიზაცია"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"წვდომის დაშვება, თუ ტელეფონი განბლოკილია"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 წუთი"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 წუთი"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 წუთი"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 წუთი"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d წუთის წინ"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"თქვენი უსაფრთხოებისთვის ეს მოწყობილობა მხოლოდ მოწყობილობათშორისი ეკრანის ავტომატიზაციის მოთხოვნებს იღებს. ეს უზრუნველყოფს, რომ თქვენი მოწყობილობა დაცული იყოს, როდესაც მას აქტიურად არ იყენებთ."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d წუთის წინ"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"უსაფრთხოებისთვის ეს მოწყობილობა მხოლოდ მოწყობილობათშორისი ეკრანის ავტომატიზაციის მოთხოვნებს იღებს თქვენ მიერ არჩეული ხანგრძლივობის საფუძველზე. ეს უზრუნველყოფს, რომ თქვენი მოწყობილობა დაცული იყოს, როდესაც მას აქტიურად არ იყენებთ."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ვრცელდება ავტომობილებზე, ტელევიზორებსა და სხვა მოწყობილობებზე, რომლებსაც არ აქვთ ბიომეტრიული ავტორიზაცია"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"მოწყობილობათშორისი ეკრანის ავტომატიზაცია გეხმარებათ ამოცანების შესრულებაში თქვენს მოწყობილობაზე მაშინაც კი, როცა ის ჩაკეტილია.\nმოწყობილობებისთვის, რომლებსაც არ აქვთ ბიომეტრიული ავტორიზაცია, როგორიცაა ზოგიერთი ტელევიზორი და ავტომობილი, შეგიძლიათ მოითხოვოთ თქვენი მოწყობილობის განბლოკვა. უსაფრთხოებისთვის, ნებისმიერ დროს შეგიძლიათ "<annotation id="link">"შეცვალოთ დროის ლიმიტი"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"მაუწყებლობის ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"აუდიონაკადი"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"შეეხეთ LE-აუდიო ყურსაცვამებში Auracast-ის მოსასმენად"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"ახლომახლო აუდიონაკადები არ არის"</string>
     <string name="auracast_password" msgid="3575326031431054652">"პაროლი"</string>
@@ -6748,6 +6759,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth გამორთულია"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"თქვენ უსმენთ <xliff:g id="STREAM_NAME">%1$s</xliff:g>-ს"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"მიმდინარეობს მოსმენა"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"პარამეტრების გაშვება ვერ მოხერხდა"</string>
     <string name="auracast_error" msgid="4710924875107357346">"შეცდომა"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"აუდიონაკადი დაემატა"</string>

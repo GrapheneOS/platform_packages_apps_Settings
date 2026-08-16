@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Hiển thị dựa trên chế độ cài đặt điều hướng bằng bàn di chuột và màn hình tích hợp"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Tạm dừng ảnh động luân phiên của văn bản gợi ý"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Giữ và kéo để sắp xếp lại màn hình"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Nhấn để hiện mũi tên điều hướng"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Nhấn vào mũi tên để sắp xếp lại vị trí màn hình"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Chọn để hiện mũi tên di chuyển"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Chọn mũi tên để sắp xếp lại vị trí màn hình"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Phản chiếu màn hình tích hợp"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Sử dụng chế độ cài đặt mới?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Nếu màn hình không hoạt động như bạn mong muốn, bạn có thể quay lại các chế độ cài đặt trước đây"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Trình bảo vệ màn hình"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"trình bảo vệ màn hình"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Không dùng được vì chế độ giờ đi ngủ đang bật"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Không dùng được trên thiết bị này"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Sử dụng trình bảo vệ màn hình"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Trong khi sạc hoặc gắn vào đế sạc"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Khi gắn vào đế và đang sạc"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Cho phép hiện nút chuyển bàn phím trên thanh điều hướng khi chọn một trường nhập dữ liệu"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Ứng dụng bàn phím"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Chế độ cài đặt ngôn ngữ và ứng dụng cho <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"phương thức nhập, ứng dụng bàn phím, ngôn ngữ bàn phím, bố cục bàn phím"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Ứng dụng bàn phím sẵn có"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Tuỳ chọn"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Hỗ trợ tiếp cận"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Ứng dụng gần đây"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Thông báo"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Cài đặt nhanh"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Ghi chú"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Ghi chú"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Xem nhanh/ẩn nhanh màn hình"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Chọn một lối tắt cho <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"góc dưới cùng bên trái"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Tìm hiểu thêm về cử chỉ và nút hỗ trợ tiếp cận"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Sử dụng nút hỗ trợ tiếp cận. Bạn không thể sử dụng cử chỉ này với chế độ điều hướng bằng 3 nút."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Truy cập nhanh vào bộ tính năng hỗ trợ tiếp cận"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Cách bắt đầu&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Mở chế độ cài đặt hỗ trợ tiếp cận&lt;br/&gt; {1,number,integer}. Chọn một tính năng rồi nhấn vào lối tắt&lt;br/&gt; {2,number,integer}. Chọn nút để sử dụng tính năng đó&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Vị trí"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Nổi trên các ứng dụng khác"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Thanh điều hướng"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 giây"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 phút"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 phút"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Thời gian thực hiện hành động (Thời gian chờ của tính năng Hỗ trợ tiếp cận)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Giới thiệu về thời gian hành động (thời gian chờ của tính năng Hỗ trợ tiếp cận)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Tìm hiểu thêm về thời gian hành động (thời gian chờ của tính năng Hỗ trợ tiếp cận)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Thời gian thực hiện hành động"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Không phải ứng dụng nào cũng hỗ trợ tuỳ chọn hiển thị thời gian này"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Chọn khoảng thời gian hiện thông báo tạm thời yêu cầu bạn hành động"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Thời gian chờ cho cử chỉ chạm và giữ"</string>
@@ -2857,7 +2860,7 @@
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Âm thanh sẽ phát qua loa của thiết bị"</string>
     <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"Âm thanh sẽ phát qua thiết bị trợ thính và loa của thiết bị"</string>
     <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"Lối tắt cho thiết bị trợ thính"</string>
-    <string name="accessibility_hac_mode_title" msgid="2037950424429555652">"Khả năng tương thích với thiết bị trợ thính"</string>
+    <string name="accessibility_hac_mode_title" msgid="2037950424429555652">"Tương thích với thiết bị trợ thính"</string>
     <string name="accessibility_hac_mode_summary" msgid="5198760061256669067">"Cải thiện khả năng tương thích với các cuộn dây cảm ứng và giảm tiếng ồn không mong muốn"</string>
     <string name="hac_disclaimer_message" msgid="5279579026956312543"></string>
     <string name="accessibility_hearing_device_about_title" msgid="7883758309646288250">"Giới thiệu về thiết bị nghe"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Chứng chỉ máy chủ IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Hiện tuỳ chọn nâng cao"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Tên người dùng (không bắt buộc)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Mật khẩu (không bắt buộc)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Tên người dùng*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Mật khẩu*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Tín hiệu rung và âm thanh hệ thống"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Âm thanh của hồ sơ công việc"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Phụ đề trực tiếp"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Tạo phụ đề cho cuộc gọi, video và nội dung nghe nhìn khác"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Bật/Tạo phụ đề cho cuộc gọi, video và nội dung nghe nhìn khác"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Đang tắt / Tạo phụ đề cho cuộc gọi, video và nội dung nghe nhìn khác"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Xem xét những ứng dụng đã thay đổi cách mà chúng có thể chia sẻ dữ liệu vị trí của bạn"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Tác nhân"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Tác nhân có thể truy cập vào thông tin hoặc thực hiện thao tác trong ứng dụng"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Quyền truy cập của ứng dụng"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Cho phép tác nhân này truy cập vào thông tin hoặc thực hiện thao tác trong ứng dụng"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Quyền truy cập của tác nhân"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Tác nhân có thể truy cập vào thông tin hoặc thực hiện thao tác trong ứng dụng này"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Lõi điện toán riêng tư"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Xoá"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Cho phép ghi nhật ký dữ liệu"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Pin của bạn có thể hết nhanh hơn. Ứng dụng sẽ không còn bị hạn chế sử dụng pin ở chế độ nền nữa."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Được khuyến nghị để có thời lượng pin lâu hơn"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Không có"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Dù bạn không cho phép ứng dụng này truy cập dữ liệu sử dụng ứng dụng nữa, thì quản trị viên vẫn theo dõi được mức sử dụng dữ liệu của các ứng dụng trong hồ sơ công việc của bạn"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Hiện trên các ứng dụng khác"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Hiện trên các ứng dụng khác"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Cho phép truy cập vào danh bạ và nhật ký cuộc gọi?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Thiết bị Bluetooth <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> muốn truy cập vào danh bạ và nhật ký cuộc gọi của bạn, trong đó có cả dữ liệu về cuộc gọi đi và cuộc gọi đến.\n\nBạn chưa từng kết nối với <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Độ sáng"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Độ sáng màn hình bên trong"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Màn hình khóa"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Giao diện"</string>
     <string name="category_name_color" msgid="937514550918977151">"Màu"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Hết giờ"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ứng dụng này hiện đã bị chặn trên thiết bị này, nên bạn không thể xem hoặc sử dụng."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Không có giới hạn thời gian"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Đặt giới hạn thời gian (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# giờ, vuốt lên hoặc vuốt xuống để điều chỉnh giá trị số giờ}other{# giờ, vuốt lên hoặc vuốt xuống để điều chỉnh giá trị số giờ}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# phút, vuốt lên hoặc vuốt xuống để điều chỉnh giá trị số phút}other{# phút, vuốt lên hoặc vuốt xuống để điều chỉnh giá trị số phút}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Chi tiết ứng dụng"</string>
@@ -6659,7 +6670,7 @@
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Tìm hiểu thêm về tính năng khoá ứng dụng"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Nếu đang dùng chung thiết bị, bạn cũng có thể ẩn các ứng dụng nhạy cảm bằng một khoá riêng"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Cách ẩn các ứng dụng nhạy cảm"</string>
-    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"Dùng không gian riêng tư để ẩn ứng dụng ngay cả khi dùng chung thiết bị"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"Dùng không gian riêng tư để ẩn các ứng dụng ngay cả khi dùng chung thiết bị"</string>
     <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"Tạo một không gian ẩn trên thiết bị của bạn với khoá riêng cho các ứng dụng nhạy cảm mà chỉ bạn mới có thể xem và truy cập"</string>
     <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"Chuyển đến phần Cài đặt"</string>
     <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"Tôi hiểu"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Cần có phương thức khoá màn hình"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Trước khi thiết lập tính năng khoá ứng dụng, hãy thêm mã PIN, hình mở khoá hoặc mật khẩu vào thiết bị của bạn"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Thêm phương thức khoá màn hình"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Thêm vân tay hoặc tính năng Mở khoá bằng khuôn mặt"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Truy cập an toàn và nhanh chóng vào các ứng dụng đã khoá"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Thêm"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Không, cảm ơn"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Gần đây, Màn hình chính, Quay lại."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Không dùng được tính năng tự động mở khoá"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Bạn cần thiết lập phương thức khoá màn hình để sử dụng tính năng bảo vệ SIM bằng cách tự động mở khoá. Bạn vẫn có thể dùng tính năng mở khoá thủ công để bảo vệ SIM."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Truyền phát giọng nói"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Kênh riêng tư"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Nếu bật chế độ này, người dùng sẽ phải nhập mật khẩu"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Tên thiết bị truyền"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Mật khẩu"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Micrô của thiết bị"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Micrô có dây"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Truyền phát giọng nói"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Mật khẩu của bạn phải có từ 4 đến 16 ký tự và chỉ được sử dụng chữ cái, số và ký hiệu"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Bắt đầu truyền phát"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Dừng truyền phát"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Tắt tiếng"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Bật tiếng"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Hiện mật khẩu"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth đang tắt"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Bạn đang truyền phát giọng nói"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Người nghe có thể nghe thấy âm thanh mà micrô trên điện thoại của bạn thu được nhưng không nghe được các cuộc gọi của bạn"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Ứng dụng <xliff:g id="APP_NAME">%1$s</xliff:g> sẽ không quản lý <xliff:g id="DEVICE_NAME">%2$s</xliff:g> nữa"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Thiết bị đồng hành"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Kiểm soát các tính năng như tự động thao tác trên màn hình"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Trợ giúp chủ động"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Đồng bộ hoá dữ liệu bối cảnh cho dịch vụ phù hợp"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Thiết bị của bạn"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Tự động thao tác trên màn hình của nhiều thiết bị"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Tự động thao tác trên màn hình của nhiều thiết bị"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Cho phép truy cập nếu điện thoại đã mở khoá"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 phút"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 phút"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 phút"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 phút"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d phút trước"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Để đảm bảo an toàn cho bạn, thiết bị này chỉ chấp nhận các yêu cầu tự động thao tác trên màn hình của nhiều thiết bị. Điều này giúp đảm bảo thiết bị của bạn vẫn được bảo vệ khi không sử dụng."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d phút trước"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Để đảm bảo an toàn, thiết bị này chỉ chấp nhận các yêu cầu tự động thao tác trên màn hình của nhiều thiết bị dựa trên khoảng thời gian bạn chọn. Điều này giúp đảm bảo thiết bị của bạn vẫn được bảo vệ khi không sử dụng."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Áp dụng cho xe, TV và các thiết bị khác không có tính năng xác thực bằng sinh trắc học"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Tính năng tự động thao tác trên màn hình của nhiều thiết bị giúp bạn hoàn thành các nhiệm vụ trên thiết bị ngay cả khi thiết bị ở trạng thái khoá.\nĐối với những thiết bị không có tính năng xác thực bằng sinh trắc học như một số loại TV và xe, bạn có thể yêu cầu mở khoá thiết bị. Để đảm bảo an toàn cho bạn, bạn có thể "<annotation id="link">"thay đổi giới hạn thời gian"</annotation>" bất cứ lúc nào."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Mã truyền tin: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Luồng âm thanh"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Nhấn để nghe Auracast trên tai nghe Âm thanh năng lượng thấp"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Không có luồng âm thanh nào ở gần"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Mật khẩu"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth đang tắt"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Đang nghe <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Đang nghe"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Không mở được trang cài đặt"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Lỗi"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Đã thêm luồng âm thanh"</string>

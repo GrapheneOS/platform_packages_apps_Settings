@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Показувати на основі налаштувань навігації за допомогою сенсорної панелі й вбудованого дисплея"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Призупинити анімацію циклічного показу підказок"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Щоб змінити порядок екранів, утримуйте й перетягуйте їх"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Натисніть, щоб показати стрілки навігації"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Щоб змінити порядок екранів, натискайте стрілки"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Виберіть, щоб показати стрілки навігації"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Щоб змінити порядок екранів, натискайте стрілки"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Дублювати вбудований дисплей"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Використовувати нові налаштування?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Якщо екран працюватиме не так, як вам потрібно, ви зможете відновити попередні налаштування"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Заставка"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"заставка"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Недоступно в нічному режимі"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Недоступно на цьому пристрої"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Використовувати заставку"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Під час заряджання чи в док-станції"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"У док-станції і під час заряджання"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Показувати кнопку перемикача клавіатури на панелі навігації, коли вибрано поле введення"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Додатки клавіатури"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Налаштування мови й додатків: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"методи введення, додатки клавіатури, мови клавіатури, розкладки клавіатури"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Доступні додатки клавіатури"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Опції"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Доступність"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Нещодавні додатки"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Сповіщення"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Швидкі налаштування"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Створення нотаток"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Примітки"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Показати/приховати робочий стіл"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Виберіть швидку команду: <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"лівий нижній кут"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Докладніше про кнопку й жест спеціальних можливостей"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Використання кнопки спеціальних можливостей. Жест недоступний при навігації трьома кнопками."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Швидкий доступ до функцій доступності"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Щоб почати:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Відкрийте налаштування функцій доступності.&lt;br/&gt; {1,number,integer}. Виберіть потрібну функцію й натисніть швидку команду.&lt;br/&gt; {2,number,integer}. Виберіть кнопку для доступу до функції.&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Розташування"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Плаває поверх інших додатків"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Панель навігації"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 секунд"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 хвилина"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 хвилини"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Час очікування для функцій доступності"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Про час очікування для функцій доступності"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Докладніше про час очікування для функцій доступності"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Час на виконання дії"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Це налаштування часу підтримують не всі додатки"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Виберіть, як довго показувати тимчасові повідомлення із закликом до дії"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Затримка натискання й утримування"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Сертифікат сервера IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Показати розширені параметри"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Ім’я користувача (необов’язково)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Пароль (необов’язково)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Ім’я користувача*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Пароль*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Системні звуки й вібрація"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Звук у робочому профілі"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Живі субтитри"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Відображати субтитри для дзвінків, відео й інших медіафайлів"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Увімкнено / Відображати субтитри для дзвінків, відео й інших медіафайлів"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Вимкнено / Відображати субтитри для дзвінків, відео й інших медіафайлів"</string>
@@ -4232,7 +4238,7 @@
     <string name="lock_screen_notifications_summary_show" msgid="6540443483088311328">"Показувати весь вміст сповіщень"</string>
     <string name="lock_screen_notifications_summary_hide" msgid="7837303171531166789">"Приховувати приватну інформацію до розблокування"</string>
     <string name="lock_screen_notifications_summary_disable" msgid="3388290397947365744">"Узагалі не показувати сповіщення"</string>
-    <string name="lock_screen_notifications_interstitial_message" msgid="6326229471276829730">"Що має відображатися на заблокованому екрані?"</string>
+    <string name="lock_screen_notifications_interstitial_message" msgid="6326229471276829730">"Що відображати на заблокованому екрані?"</string>
     <string name="lock_screen_notifications_interstitial_title" msgid="1360388192096354315">"Заблокований екран"</string>
     <string name="lock_screen_notifications_summary_show_profile" msgid="8373401288962523946">"Показувати весь вміст робочих сповіщень"</string>
     <string name="lock_screen_notifications_summary_hide_profile" msgid="2183455323048921579">"Ховати конфіденційний робочий вміст"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Перегляньте додатки, які змінили спосіб передавання ваших геоданих"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенти"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Агенти, які можуть отримувати доступ до інформації або виконувати дії в додатках"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Доступ до додатків"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Дозвольте цьому агенту отримувати доступ до інформації або виконувати дії в додатках"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Доступ агентів"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Агенти, які можуть отримувати доступ до інформації або виконувати дії в цьому додатку"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Видалити"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Дозволити реєстрацію даних"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Акумулятор може розряджатися швидше. Додаток зможе використовувати його у фоновому режимі."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Рекомендується для економії заряду акумулятора"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Немає"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Якщо вимкнути дані про використання для цього додатка, адміністратор усе одно зможе відстежувати використання трафіку у вашому робочому профілі"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Показувати поверх додатків"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Показувати поверх інших додатків"</string>
@@ -6057,8 +6065,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Дозволити доступ до контактів і журналу викликів?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Пристрій із Bluetooth (<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>) хоче отримати доступ до ваших контактів і журналу викликів, зокрема даних про вхідні й вихідні дзвінки.\n\nВи ще не підключалися до пристрою \"<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>\"."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Яскравість"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Яскравість внутрішнього дисплея"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Блокування екрана"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Вигляд"</string>
     <string name="category_name_color" msgid="937514550918977151">"Колір"</string>
@@ -6481,8 +6488,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Ліміт вичерпано"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Цей додаток тепер заблоковано на цьому пристрої. Його не можна побачити й використовувати."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Немає обмежень за часом"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Установити обмеження за часом (ГГ:ХХ)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# година – проведіть пальцем угору або вниз, щоб змінити це значення}one{# година – проведіть пальцем угору або вниз, щоб змінити це значення}few{# години – проведіть пальцем угору або вниз, щоб змінити це значення}many{# годин – проведіть пальцем угору або вниз, щоб змінити це значення}other{# години – проведіть пальцем угору або вниз, щоб змінити це значення}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# хвилина – проведіть пальцем угору або вниз, щоб змінити це значення}one{# хвилина – проведіть пальцем угору або вниз, щоб змінити це значення}few{# хвилини – проведіть пальцем угору або вниз, щоб змінити це значення}many{# хвилин – проведіть пальцем угору або вниз, щоб змінити це значення}other{# хвилини – проведіть пальцем угору або вниз, щоб змінити це значення}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Про додаток"</string>
@@ -6669,7 +6680,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Увімкніть блокування екрана"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Перш ніж налаштувати блокування доступу до додатків, додайте на пристрій PIN-код, ключ або пароль."</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Додати блокування екрана"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Додайте відбиток пальця або фейс-контроль"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Швидко й безпечно отримуйте доступ до заблокованих додатків"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Додати"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Ні, дякую"</string>
@@ -6699,29 +6715,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"\"Нещодавні\", \"Головний екран\", \"Назад\"."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматичне розблокування недоступне"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Щоб використовувати автоматичне розблокування SIM-карти, налаштуйте блокування екрана. Ви можете й надалі захищати SIM-карту за допомогою розблокування вручну."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Голосова трансляція"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Приватний канал"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Якщо ввімкнути цей параметр, користувачам потрібно буде вводити пароль"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Назва трансляції"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Пароль"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Мікрофон пристрою"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Мікрофон із дротовим живленням"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Голосова трансляція"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Пароль має містити від 4 до 16 символів і включати лише літери, цифри й спеціальні символи"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Розпочати трансляцію"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Припинити трансляцію"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Вимкнути звук"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Увімкнути звук"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Показати пароль"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth вимкнено"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Ви транслюєте свій голос"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Слухачі можуть чути звук, записаний мікрофоном телефона, але не ваші дзвінки"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Додаток <xliff:g id="APP_NAME">%1$s</xliff:g> більше не керуватиме пристроєм \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\""</string>
     <string name="associated_device_title" msgid="705288637627531284">"Додаткові пристрої"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Керуйте такими функціями, як автоматичні дії"</string>
@@ -6730,18 +6740,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Проактивна допомога"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Синхронізуйте контекстні дані для персоналізованих сервісів"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Ваші пристрої"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Автоматичні дії для кількох пристроїв"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Автоматичні дії для кількох пристроїв"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Дозволити доступ, якщо телефон було розблоковано"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 хвилин"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 хвилин"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 хвилин"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 хвилин"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d хв тому"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"З міркувань безпеки цей пристрій приймає лише запити на автоматичні дії для кількох пристроїв. Таким чином, ваш пристрій залишатиметься захищеним, коли ним не користуються в активному режимі."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%d хв тому"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"З міркувань безпеки цей пристрій приймає запити на автоматичні дії для кількох пристроїв лише протягом вибраного періоду. Таким чином, ваш пристрій залишатиметься захищеним, коли ним не користуються в активному режимі."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Це стосується транспортних засобів, телевізорів і інших пристроїв без біометричної автентифікації"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Функція автоматичних дій для кількох пристроїв дає змогу виконувати завдання на пристрої, навіть коли його заблоковано.\nДля пристроїв без біометричної автентифікації (наприклад, деяких телевізорів і транспортних засобів) можна ввімкнути вимогу розблокування. З міркувань безпеки ви можете будь-коли "<annotation id="link">"змінити обмеження часу роботи"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Ідентифікатор трансляції: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Аудіопотік"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Натисніть, щоб слухати Auracast у навушниках LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Немає аудіопотоків поблизу"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Пароль"</string>
@@ -6752,6 +6763,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth вимкнено"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Прослуховування \"<xliff:g id="STREAM_NAME">%1$s</xliff:g>\""</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Прослуховування"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Не вдалося відкрити налаштування"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Помилка"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Аудіопотік додано"</string>

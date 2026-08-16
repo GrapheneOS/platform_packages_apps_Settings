@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Show based on trackpad and built-in display navigation settings"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pause hint text cycling animation"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Hold and drag to rearrange displays"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Tap to show navigation arrows"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Tap arrows to rearrange displays"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Select to show navigation arrows"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Select arrows to rearrange displays"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Mirror built-in display"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Use new settings?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"If your display isn’t working as you’d like, you can revert to your previous settings"</string>
@@ -1507,7 +1507,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Screen saver"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"screensaver"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Unavailable because bedtime mode is on"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Not available on this device"</string>
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Not available right now"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Use screen saver"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"While charging or docked"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"While docked and charging"</string>
@@ -2376,7 +2376,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Recent apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notifications"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Quick settings"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Note-taking"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Notes"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Peek/unpeek desktop"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Choose a shortcut for the <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"bottom-left corner"</string>
@@ -2670,7 +2670,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Learn more about accessibility button &amp; gesture"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Using the accessibility button. The gesture isn\'t available with three-button navigation"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Quickly access accessibility features"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;To get started&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Go to accessibility settings&lt;br/&gt; {1,number,integer}. Select a feature and tap the shortcut&lt;br/&gt; {2,number,integer}. Choose the button to access the feature&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Location"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Floating over other apps"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Navigation bar"</string>
@@ -2729,10 +2730,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 seconds"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minute"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minutes"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Time to take action (Accessibility timeout)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"About time to take action (Accessibility timeout)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Learn more about time to take action (Accessibility timeout)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Time to take action"</string>
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Time to take action"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"About time to take action"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Learn more about time to take action"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"This timing preference isn’t supported by all apps"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Choose how long to show temporary messages that ask you to take action"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Touch and hold delay"</string>
@@ -3528,6 +3528,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec server certificate"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Show advanced options"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Username (optional)"</string>
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP identity (optional)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Password (optional)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Username*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Password*"</string>
@@ -3990,6 +3991,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"System sounds &amp; vibrations"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Work profile sound"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Live Caption"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Get captions for calls, videos, and other media"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"On / Get captions for calls, videos, and other media"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Off / Get captions for calls, videos, and other media"</string>
@@ -4741,10 +4743,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Review apps that changed the way they may share your location data"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agents that can access info or take actions in apps"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"App access"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Allow this agent to access info or take actions in apps"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Agent access"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agents that can access info or take actions in this app"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automation"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apps allowed}=1{1 app allowed}other{# apps allowed}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Delete"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Allow data logging"</string>
@@ -4920,6 +4920,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"May drain your battery more quickly. App will no longer be restricted from using background battery."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Recommended for better battery life"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"None"</string>
+    <string name="service_list_preference_none" msgid="1337176615428513517">"None"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Turning off app usage data for this app doesn\'t prevent your admin from tracking data usage for apps in your work profile"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Display over other apps"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Display over other apps"</string>
@@ -6477,8 +6478,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Time’s up"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"This app is now blocked on this device. It can’t be seen or used."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"No time limit"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Set time limit (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Set time limit"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Hours"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minutes"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# hour swipe up or swipe down to adjust the hours value}other{# hours swipe up or swipe down to adjust the hours value}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minute swipe up or swipe down to adjust the minutes value}other{# minutes swipe up or swipe down to adjust the minutes value}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App details"</string>
@@ -6665,7 +6667,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Screen lock needed"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Before setting up app lock, first add a PIN, pattern, or password to your device"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Add screen lock"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Add Fingerprint or Face Unlock"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Access your locked apps safely and quickly"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Add"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"No thanks"</string>
@@ -6720,18 +6727,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive Assistance"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sync context data for personalized services"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Your devices"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Cross device screen automation"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Cross-device screen automation"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Allow access if phone was unlocked"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minutes"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minutes"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minutes"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minutes"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d minute ago"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"For your security, this device only accepts cross-device screen automation requests. This ensures that your device remains protected when not in active use."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minutes ago"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"For security, this device only accepts cross-device screen automation requests based on the duration you choose. This ensures that your device remains protected when not in active use."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Applies to vehicles, TVs, and other devices without biometric authentication"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Cross-device screen automation helps you complete tasks on your device even when it\'s locked.\nFor devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can "<annotation id="link">"change the time limit"</annotation>" anytime."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Audio Stream"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tap to listen to Auracast on LE Audio earbuds"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"No audio streams nearby"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Password"</string>
@@ -6742,6 +6750,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth is off"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Listening to <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Listening"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Could not launch settings"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Error"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Audio stream added"</string>
