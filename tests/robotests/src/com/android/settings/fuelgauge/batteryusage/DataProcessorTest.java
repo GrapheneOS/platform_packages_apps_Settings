@@ -584,8 +584,12 @@ public final class DataProcessorTest {
         result = DataProcessor.generateAppUsagePeriodMap(
                 mContext, hourlyBatteryLevelsPerDay, eventList, new ArrayList<>());
 
-        // On top events must combine with instance events.
-        assertThat(result.get(/* dailyIndex= */0).get(/* hourlyIndex= */0)).isNull();
+        // Orphaned ON_TOP events now correctly generate synthetic usage periods.
+        periods = result.get(/* dailyIndex= */0).get(/* hourlyIndex= */0)
+                .get(/* UserId= */ 1L).get(packageName);
+        assertThat(periods).hasSize(1);
+        assertAppUsagePeriod(
+                periods.get(0), endTimeMs - DURATION_FOR_UNMATCHED_EVENT, endTimeMs);
 
         // Case4: On top event after a period.
         eventList = new ArrayList<>();
