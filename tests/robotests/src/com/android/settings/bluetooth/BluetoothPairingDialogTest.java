@@ -171,11 +171,20 @@ public class BluetoothPairingDialogTest {
 
     @Test
     public void dialogDisplaysPairCodeOnDisplayPasskeyVariant() {
-        // set the dialog variant to display passkey
-        when(controller.getDialogType())
-                .thenReturn(BluetoothPairingController.DISPLAY_PASSKEY_DIALOG);
+        displayPairingKeyVariantTest(BluetoothPairingController.DISPLAY_PASSKEY_DIALOG);
+    }
 
-        // ensure that the controller returns good values to indicate a passkey needs to be shown
+    @Test
+    public void dialogDisplaysPinOnDisplayPinVariant() {
+        displayPairingKeyVariantTest(BluetoothPairingController.DISPLAY_PIN_DIALOG);
+    }
+
+    private void displayPairingKeyVariantTest(int dialogType) {
+        // set the dialog variant
+        when(controller.getDialogType()).thenReturn(dialogType);
+
+        // ensure that the controller returns good values to indicate
+        // that a passkey/pin needs to be shown
         when(controller.isDisplayPairingKeyVariant()).thenReturn(true);
         when(controller.hasPairingContent()).thenReturn(true);
         when(controller.getPairingContent()).thenReturn(FILLER);
@@ -186,13 +195,19 @@ public class BluetoothPairingDialogTest {
         // get the relevant views
         View messagePairing = frag.getmDialog().findViewById(R.id.pairing_code_message);
         TextView pairingViewContent = frag.getmDialog().findViewById(R.id.pairing_subhead);
-        TextView pairingViewCaption = frag.getmDialog().findViewById(R.id.pairing_caption);
 
-        // check that the relevant views are visible and that the passkey is shown
+        // check that the relevant views are visible and that the passkey/pin content is shown
         assertThat(messagePairing.getVisibility()).isEqualTo(View.VISIBLE);
-        assertThat(pairingViewCaption.getVisibility()).isEqualTo(View.VISIBLE);
         assertThat(pairingViewContent.getVisibility()).isEqualTo(View.VISIBLE);
         assertThat(TextUtils.equals(FILLER, pairingViewContent.getText())).isTrue();
+
+        if (dialogType == BluetoothPairingController.DISPLAY_PASSKEY_DIALOG) {
+            TextView pairingViewCaption = frag.getmDialog().findViewById(R.id.pairing_caption);
+            assertThat(pairingViewCaption.getVisibility()).isEqualTo(View.VISIBLE);
+            verify(controller, times(1)).onPasskeyDisplayPairingAccepted();
+        } else if (dialogType == BluetoothPairingController.DISPLAY_PIN_DIALOG) {
+            verify(controller, times(1)).onPinDialogDisplayed();
+        }
     }
 
     @Test(expected = IllegalStateException.class)

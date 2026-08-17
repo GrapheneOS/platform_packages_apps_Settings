@@ -53,6 +53,7 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
     public static final int USER_ENTRY_DIALOG = 0;
     public static final int CONFIRMATION_DIALOG = 1;
     public static final int DISPLAY_PASSKEY_DIALOG = 2;
+    public static final int DISPLAY_PIN_DIALOG = 3;
 
     private static final int BLUETOOTH_PIN_MAX_LENGTH = 16;
     private static final int BLUETOOTH_PASSKEY_MAX_LENGTH = 6;
@@ -176,8 +177,10 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
                 return CONFIRMATION_DIALOG;
 
             case BluetoothDevice.PAIRING_VARIANT_DISPLAY_PASSKEY:
-            case BluetoothDevice.PAIRING_VARIANT_DISPLAY_PIN:
                 return DISPLAY_PASSKEY_DIALOG;
+
+            case BluetoothDevice.PAIRING_VARIANT_DISPLAY_PIN:
+                return DISPLAY_PIN_DIALOG;
 
             default:
                 return INVALID_DIALOG_TYPE;
@@ -363,16 +366,19 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
     }
 
     /**
-     * A method used by the dialogfragment to notify the controller that the dialog has been
-     * displayed for bluetooth device types that just care about it being displayed.
+     * A method used by the dialogfragment for the BluetoothDevice.PAIRING_VARIANT_DISPLAY_PASSKEY
+     * type to indicate that pairing has been accepted.
      */
-    protected void notifyDialogDisplayed() {
-        // send an OK to the framework, indicating that the dialog has been displayed.
-        if (mType == BluetoothDevice.PAIRING_VARIANT_DISPLAY_PASSKEY) {
-            mDevice.setPairingConfirmation(true);
-        } else if (mType == BluetoothDevice.PAIRING_VARIANT_DISPLAY_PIN) {
-            mDevice.setPin(mPasskeyFormatted);
-        }
+    protected void onPasskeyDisplayPairingAccepted() {
+        mDevice.setPairingConfirmation(true);
+    }
+
+    /**
+     * A method used by the dialogfragment for the BluetoothDevice.PAIRING_VARIANT_DISPLAY_PIN type
+     * to indicate that PIN has been displayed.
+     */
+    protected void onPinDialogDisplayed() {
+        mDevice.setPin(mPasskeyFormatted);
     }
 
     /**

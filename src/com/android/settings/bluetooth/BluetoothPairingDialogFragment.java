@@ -94,7 +94,10 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
          * orientation change. */
         boolean shouldCancelPairing =
                 !mPositiveClicked && !getActivity().isChangingConfigurations();
-        if (mPairingController.getDialogType() != BluetoothPairingController.DISPLAY_PASSKEY_DIALOG
+        int dialogType = mPairingController.getDialogType();
+
+        if (dialogType != BluetoothPairingController.DISPLAY_PASSKEY_DIALOG
+                && dialogType != BluetoothPairingController.DISPLAY_PIN_DIALOG
                 && shouldCancelPairing) {
             mPairingController.onCancel();
         }
@@ -195,7 +198,10 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
                 dialog = createConsentDialog();
                 break;
             case BluetoothPairingController.DISPLAY_PASSKEY_DIALOG:
-                dialog = createDisplayPasskeyOrPinDialog();
+                dialog = createDisplayPasskeyDialog();
+                break;
+            case BluetoothPairingController.DISPLAY_PIN_DIALOG:
+                dialog = createDisplayPinDialog();
                 break;
             default:
                 dialog = null;
@@ -332,17 +338,33 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
     }
 
     /**
-     * Creates a dialog that informs users of a pairing request and shows them the passkey/pin
+     * Creates a dialog that informs users of a pairing request and shows them the passkey
      * of the device.
      */
-    private AlertDialog createDisplayPasskeyOrPinDialog() {
+    private AlertDialog createDisplayPasskeyDialog() {
         mBuilder.setTitle(getString(R.string.bluetooth_pairing_request,
                 mPairingController.getDeviceName()));
         mBuilder.setView(createView());
         AlertDialog dialog = mBuilder.create();
 
         // Tell the controller the dialog has been created.
-        mPairingController.notifyDialogDisplayed();
+        mPairingController.onPasskeyDisplayPairingAccepted();
+
+        return dialog;
+    }
+
+    /**
+     * Creates a dialog that informs users of a pairing request and shows them the pin of the
+     * device.
+     */
+    private AlertDialog createDisplayPinDialog() {
+        mBuilder.setTitle(
+                getString(R.string.bluetooth_pairing_request, mPairingController.getDeviceName()));
+        mBuilder.setView(createView());
+        AlertDialog dialog = mBuilder.create();
+
+        // Tell the controller the dialog has been created.
+        mPairingController.onPinDialogDisplayed();
 
         return dialog;
     }
