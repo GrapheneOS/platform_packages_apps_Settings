@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"트랙패드 및 내장 디스플레이 탐색 설정에 따라 표시"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"힌트 텍스트 반복 애니메이션 일시중지"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"길게 터치한 후 드래그하여 디스플레이 재정렬"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"탭하여 탐색 화살표 표시"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"화살표를 탭하여 디스플레이 재정렬"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"선택하여 탐색 화살표 표시"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"화살표를 선택하여 디스플레이 재정렬"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"내장 디스플레이 미러링"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"새 설정을 사용하시겠습니까?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"디스플레이가 원하는 대로 작동하지 않으면 이전 설정으로 되돌릴 수 있습니다."</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"화면 보호기"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"화면 보호기"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"취침 모드가 켜져 있으므로 사용할 수 없습니다."</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"이 기기에서는 사용할 수 없습니다."</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"화면 보호기 사용"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"충전 또는 도킹하는 동안"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"도킹 및 충전 중"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"입력란이 선택되면 탐색 메뉴에 키보드 전환 버튼이 표시되도록 허용"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"키보드 앱"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>의 언어 및 앱 설정"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"입력 방법, 키보드 앱, 키보드 언어, 키보드 레이아웃"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"사용 가능한 키보드 앱"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"옵션"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"접근성"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"최근 앱"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"알림"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"빠른 설정"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"메모 작성"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"메모"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"데스크톱 보기/숨기기"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>의 바로가기를 선택하세요"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"왼쪽 하단 모서리"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"접근성 버튼 및 동작에 관해 자세히 알아보기"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"접근성 버튼을 사용하세요. 3버튼 탐색에서는 동작을 사용할 수 없습니다."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"접근성 기능에 빠르게 액세스"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;시작 방법&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 접근성 설정으로 이동합니다.&lt;br/&gt; {1,number,integer}. 기능을 선택하고 바로가기를 탭합니다.&lt;br/&gt; {2,number,integer}. 기능에 액세스하는 데 사용할 버튼을 선택합니다.&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"위치"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"다른 앱 위에 플로팅"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"탐색 메뉴"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30초"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1분"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2분"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"행동을 취할 시간(접근성 기능 시간 제한)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"행동을 취할 시간(접근성 기능 시간 제한) 정보"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"행동을 취할 시간(접근성 기능 시간 제한)에 관해 자세히 알아보기"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"행동을 취할 시간"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"시간 환경설정은 앱에 따라 지원되지 않을 수도 있습니다."</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"행동을 취하도록 요청하는 메시지가 표시되는 시간을 선택합니다."</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"길게 터치 지연"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec 서버 인증서"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"고급 옵션 표시"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"사용자 이름(선택사항)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"비밀번호(선택사항)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"사용자 이름*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"비밀번호*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"시스템 소리 및 진동"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"직장 프로필 소리"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"실시간 자막"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"통화, 동영상, 기타 미디어의 자막을 생성합니다."</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"사용 설정/통화, 동영상 및 기타 미디어 자막 생성"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"사용 안함/통화, 동영상 및 기타 미디어 자막 생성"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"위치 데이터 공유 방법을 변경했을 수 있는 앱을 검토합니다."</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"에이전트"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"앱에서 정보에 액세스하거나 작업을 실행할 수 있는 에이전트"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"앱 액세스"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"이 에이전트가 앱에서 정보에 액세스하거나 작업을 실행하도록 허용"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"에이전트의 액세스 권한"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"이 앱에서 정보에 액세스하거나 작업을 실행할 수 있는 에이전트"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"프라이빗 컴퓨트 코어"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"삭제"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"데이터 로깅 허용"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"배터리가 더 빨리 소진될 수 있습니다. 앱의 백그라운드 배터리 사용이 더 이상 제한되지 않습니다."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"배터리 수명을 늘리려면 선택하세요."</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"없음"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"이 앱의 앱 사용 데이터를 사용 중지해도 관리자가 직장 프로필에 있는 앱의 데이터 사용을 추적할 수 있습니다."</string>
     <string name="draw_overlay" msgid="7902083260500573027">"다른 앱 위에 표시"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"다른 앱 위에 표시"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"연락처와 통화 기록 액세스를 허용하시겠습니까?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"블루투스 기기 <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>에서 연락처와 통화 기록에 액세스하려고 합니다. 여기에는 수신 전화와 발신 전화에 관한 데이터도 포함됩니다.\n\n전에는 <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>에 연결한 적이 없습니다."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"밝기"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"내부 디스플레이 밝기"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"잠금 디스플레이"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"디자인"</string>
     <string name="category_name_color" msgid="937514550918977151">"색상"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"사용 시간 만료"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"이제 이 기기에서 이 앱이 차단되었습니다. 앱이 표시되거나 사용될 수 없습니다."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"시간 제한 없음"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"시간 제한 설정(HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{#시간 위 또는 아래로 스와이프하여 시간 값을 조정하세요.}other{#시간 위 또는 아래로 스와이프하여 시간 값을 조정하세요.}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{#분 위 또는 아래로 스와이프하여 분 값을 조정하세요.}other{#분 위 또는 아래로 스와이프하여 분 값을 조정하세요.}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"앱 세부정보"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"화면 잠금 필요"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"앱 잠금을 설정하기 전에 먼저 기기에 PIN, 패턴 또는 비밀번호를 추가하세요"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"화면 잠금 추가"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"지문 또는 얼굴 인식 잠금 해제 추가"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"잠긴 앱에 안전하고 빠르게 액세스하세요"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"추가"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"나중에"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"최근 항목, 홈, 뒤로"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"자동 잠금 해제를 사용할 수 없음"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"자동 잠금 해제를 통해 SIM을 보호하려면 화면 잠금이 필요합니다. 수동 잠금 해제를 사용하여 SIM을 보호할 수 있습니다."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"음성 방송"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"비공개 채널"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"이 기능을 사용 설정하면 사용자가 비밀번호를 입력해야 합니다."</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"브로드캐스트 이름"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"비밀번호"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"기기 마이크"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"유선 마이크"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"음성 방송"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"비밀번호는 4~16자(영문 기준)여야 하며 문자, 숫자, 기호만 사용해야 합니다."</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"브로드캐스트 시작"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"브로드캐스트 중지"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"음소거"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"음소거 해제"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"비밀번호 표시"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"블루투스 사용 안함"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"음성 방송 중입니다"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"청취자는 휴대전화 마이크로 수집된 오디오는 들을 수 있지만 통화는 들을 수 없습니다."</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> 애플리케이션에서 더 이상 <xliff:g id="DEVICE_NAME">%2$s</xliff:g> 기기를 관리하지 않습니다"</string>
     <string name="associated_device_title" msgid="705288637627531284">"컴패니언 기기"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"화면 자동화와 같은 기능 제어"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"능동적 지원"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"개인 맞춤형 서비스를 위한 컨텍스트 데이터 동기화"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"내 기기"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"교차 기기 화면 자동화"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"교차 기기 화면 자동화"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"휴대전화가 잠금 해제된 경우 액세스 허용"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5분"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10분"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30분"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60분"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d분 전"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"보안을 위해 이 기기는 교차 기기 화면 자동화 요청만 수락합니다. 이를 통해 기기를 사용하지 않을 때도 기기가 보호됩니다."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d분 전"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"보안을 위해 이 기기는 선택한 기간을 기준으로 교차 기기 화면 자동화 요청만 수락합니다. 이를 통해 기기를 사용하지 않을 때도 기기가 보호됩니다."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"생체 인식 인증을 지원하지 않는 차량, TV, 기타 기기에 적용됩니다."</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"교차 기기 화면 자동화를 사용하면 기기가 잠겨 있을 때도 기기에서 작업을 완료할 수 있습니다.\n일부 TV 및 차량과 같이 생체 인식 인증을 지원하지 않는 기기의 경우 기기 잠금 해제를 요구할 수 있습니다. 보안을 위해 언제든지 "<annotation id="link">"시간 제한을 변경"</annotation>"할 수 있습니다."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"브로드캐스트 ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"오디오 스트림"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE 오디오 이어폰으로 Auracast를 들으려면 탭하세요."</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"주변에 오디오 스트림 없음"</string>
     <string name="auracast_password" msgid="3575326031431054652">"비밀번호"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"블루투스가 사용 중지됨"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> 듣는 중"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"듣는 중"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"설정을 실행할 수 없습니다."</string>
     <string name="auracast_error" msgid="4710924875107357346">"오류"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"오디오 스트림 추가됨"</string>

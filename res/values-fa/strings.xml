@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"براساس تنظیمات پیمایش نمایشگر داخلی و پد لمسی نشان داده می‌شوند"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"توقف موقت پویانمایی چرخش نوشتار راهنمایی"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"برای تغییر دادن ترتیب نمایشگرها، نگه دارید و بکشید"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"برای نشان دادن پیکان‌های پیمایش، تک‌ضرب بزنید"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"برای تغییر دادن ترتیب نمایشگرها، روی پیکان‌ها تک‌ضرب بزنید"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"برای نشان دادن پیکان‌های پیمایش، انتخاب کنید"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"برای تغییر دادن ترتیب نمایشگرها، پیکان‌ها را انتخاب کنید"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"آینه‌سازی نمایشگر داخلی"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"از تنظیمات جدید استفاده شود؟"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"اگر نمایشگر طبق انتظار کار نمی‌کند، می‌توانید به تنظیمات قبلی برگردید"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"محافظ صفحه"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"محافظ صفحه‌نمایش"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"دردسترس نیست زیرا «حالت وقت خواب» روشن است"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"در این دستگاه دردسترس نیست"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"استفاده از محافظ صفحه"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"هنگام شارژ یا اتصال به پایه"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"هنگام اتصال به پایه و شارژ"</string>
@@ -1911,7 +1912,7 @@
     <string name="location_time_zone_detection_location_is_off_dialog_ok_button" msgid="2685647335717750297">"تنظیمات مکان"</string>
     <string name="location_time_zone_provider_fix_dialog_ok_button" msgid="9026666001835079126">"تصحیح شود"</string>
     <string name="location_time_zone_detection_location_is_off_dialog_cancel_button" msgid="3968729678789071154">"لغو"</string>
-    <string name="location_time_zone_detection_auto_is_off" msgid="4785540862935730060">"وقتی منطقه زمانی خودکار خاموش باشد، دردسترس نیست"</string>
+    <string name="location_time_zone_detection_auto_is_off" msgid="4785540862935730060">"هنگام خاموش بودن منطقه زمانی خودکار، دردسترس نیست"</string>
     <string name="location_time_zone_detection_not_applicable" msgid="6757964612836952714">"تشخیص منطقه زمانی بااستفاده از مکان غیرفعال است"</string>
     <string name="location_time_zone_detection_not_supported" msgid="3251181656388306501">"تشخیص منطقه زمانی بااستفاده از مکان پشتیبانی نمی‌شود"</string>
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"تغییر تشخیص منطقه زمانی بااستفاده از مکان مجاز نیست"</string>
@@ -2376,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"برنامه‌های اخیر"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"اعلان‌ها"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"تنظیمات فوری"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"یادداشت‌برداری"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"یادداشت‌ها"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"نمایش موقت/ بازگردانی نمای پیشین میزکار"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"میان‌بری برای <xliff:g id="CORNER">%1$s</xliff:g> انتخاب کنید"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"گوشه پایین چپ"</string>
@@ -2672,7 +2673,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"درباره دکمه دسترس‌پذیری و اشاره بیشتر بدانید"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"درحال استفاده از دکمه دسترس‌پذیری هستید. اشاره موردنظر با پیمایش ۳دکمه‌ای دردسترس نیست."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"دسترسی سریع به ویژگی‌های دسترس‌پذیری"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"‏&lt;b&gt;برای شروع کردن&lt;/b&gt;&lt;br/&gt; {0,number,integer}. به تنظیمات دسترس‌پذیری بروید&lt;br/&gt; {1,number,integer}. یک ویژگی را انتخاب کنید و روی میان‌بر تک‌ضرب بزنید&lt;br/&gt; {2,number,integer}. برای دسترسی به آن ویژگی، دکمه را انتخاب کنید&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"مکان"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"شناور روی برنامه‌های دیگر"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"نوار پیمایش"</string>
@@ -2731,10 +2733,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"۳۰ ثانیه"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"۱ دقیقه"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"۲ دقیقه"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"زمان اقدام کردن (درنگ دسترس‌پذیری)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"درباره زمان اقدام کردن (درنگ دسترس‌پذیری)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"درباره زمان اقدام کردن (درنگ دسترس‌پذیری) بیشتر بدانید"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"زمان لازم برای اقدام"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"همه برنامه‌ها از این اولویت زمان‌بندی پشتیبانی نمی‌کنند"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"انتخاب کنید پیام‌های موقتی که از شما می‌خواهند اقدامی بکنید چه‌مدت نمایش داده شوند"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"تأخیر لمس کردن و نگه داشتن"</string>
@@ -3530,6 +3534,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"‏گواهی سرور IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"نمایش گزینه‌های پیشرفته"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"نام کاربری (اختیاری)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"گذرواژه (اختیاری)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"نام کاربری*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"گذرواژه*"</string>
@@ -3992,6 +3998,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"صداها و لرزش‌های سیستم"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"صدای نمایه کاری"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"زیرنویس زنده ناشنوایان"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"‏‫%1$s،‏ %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"دریافت زیرنویس برای تماس‌ها، ویدیوها و سایر رسانه‌ها"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"روشن / دریافت زیرنویس برای تماس‌ها، ویدیوها و سایر رسانه‌ها"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"خاموش / دریافت زیرنویس برای تماس‌ها، ویدیوها و سایر رسانه‌ها"</string>
@@ -4743,10 +4750,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"برنامه‌هایی که روش هم‌رسانی داده‌های مکان شما را تغییر داده‌اند مرور کنید"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"عامل‌ها"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"عامل‌ها می‌توانند در برنامه‌ها اقدام انجام دهند یا به اطلاعات دسترسی داشته باشند"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"دسترسی برنامه"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"به این عامل اجازه دهید به اطلاعات دسترسی پیدا کند یا در برنامه‌ها اقداماتی انجام دهد."</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"دست‌یابی عامل"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"عامل‌هایی که می‌توانند به اطلاعات این برنامه دست بیابند یا اقداماتی انجام دهند."</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"هسته رایانش خصوصی"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"حذف"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"اجازه دادن به «گزارش‌گیری داده»"</string>
@@ -4922,6 +4929,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"ممکن است باتری شما را سریع‌تر خالی کند. استفاده از باتری پس‌زمینه توسط برنامه دیگر محدود نخواهد شد."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"برای ماندگاری بیشتر باتری توصیه می‌شود"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"خالی"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"خاموش کردن داده‌های مصرف برنامه برای این برنامه، مانع از ردیابی سرپرست از میزان مصرف داده برنامه‌ها در نمایه کاری‌تان نمی‌شود"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"نمایش روی سایر برنامه‌ها"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"نمایش روی سایر برنامه‌ها"</string>
@@ -6479,8 +6488,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"وقت تمام است"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"این برنامه اکنون در این دستگاه مسدود شده است. امکان دیدن یا استفاده کردن از آن وجود ندارد."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"بدون محدودیت زمانی"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"تنظیم حد زمانی (ساعت:دقیقه)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}one{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}other{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}one{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}other{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"جزئیات برنامه"</string>
@@ -6643,7 +6656,7 @@
     <string name="app_lock_page_summary" msgid="783594747523700805">"برای جلوگیری از دسترسی غیرمجاز، برنامه‌ها سریع قفل می‌شوند"</string>
     <string name="app_lock_search_terms" msgid="3290640182320591839">"قفل برنامه، قفل کردن برنامه‌ها، ایمن‌سازی برنامه‌ها"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"برای حفظ امنیت شما، فقط خودتان می‌توانید با پین به برنامه قفل‌شده دسترسی داشته باشید"</string>
-    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"برای حفظ امنیت شما، فقط خودتان می‌توانید با الگو به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"برای حفظ امنیت شما، فقط خودتان می‌توانید با الگو به برنامه قفل‌شده دست یابید"</string>
     <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"برای امنیت شما، فقط خودتان می‌توانید با گذرواژه به برنامه قفل‌شده دسترسی داشته باشید"</string>
     <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با اثر انگشت» یا پین به برنامه قفل‌شده دسترسی داشته باشید"</string>
     <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با اثر انگشت» یا الگو به برنامه قفل‌شده دسترسی داشته باشید"</string>
@@ -6667,8 +6680,13 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"قفل صفحه لازم است"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"قبل‌از راه‌اندازی قفل برنامه، ابتدا پین، الگو، یا گذرواژه‌ای به دستگاهتان اضافه کنید"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"افزودن قفل صفحه"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"افزودن «اثر انگشت» یا «قفل‌گشایی با چهره»"</string>
-    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"به‌صورت ایمن و سریع به برنامه‌های قفل‌شده‌تان دسترسی داشته باشید"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"به‌صورت ایمن و به‌سرعت به برنامه‌های قفل‌شده‌تان دست یابید"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"افزودن"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"نه متشکرم"</string>
     <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"قفل‌شده در بالا"</string>
@@ -6697,29 +6715,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"موارد اخیر، صفحه اصلی، برگشتن."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"قفل‌گشایی خودکار ممکن نیست"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"برای استفاده از «محافظت از سیم‌کارت» با قفل‌گشایی خودکار، داشتن قفل صفحه الزامی است. برای محافظت از سیم‌کارت خود، همچنان می‌توانید قفل آن را به‌صورت دستی باز کنید."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"همه‌فرستی صدا"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"کانال خصوصی"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"با روشن کردن این گزینه، کاربران باید گذرواژه وارد کنند"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"نام همه‌فرستی"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"گذرواژه"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"میکروفون دستگاه"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"میکروفون سیمی"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"درحال همه‌فرستی صدا"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"گذرواژه شما باید شامل ۴ تا ۱۶ نویسه باشد و فقط از حروف، اعداد، و نمادها در آن استفاده شود"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"شروع همه‌فرستی"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"توقف همه‌فرستی"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"صامت کردن"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"صدادار کردن"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"نشان دادن گذرواژه"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"بلوتوث خاموش"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"درحال همه‌فرستی کردن صدایتان هستید"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"شنوندگان می‌توانند صدای ضبط‌شده با میکروفون تلفنتان را بشنوند اما نمی‌توانند صدای تماس‌هایتان را بشنوند"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"برنامه <xliff:g id="APP_NAME">%1$s</xliff:g> دیگر <xliff:g id="DEVICE_NAME">%2$s</xliff:g> را مدیریت نخواهد کرد"</string>
     <string name="associated_device_title" msgid="705288637627531284">"دستگاه‌های همپا"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"ویژگی‌هایی مثل «خودکارسازی صفحه» را کنترل کنید"</string>
@@ -6728,18 +6740,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"دستیاری پیش‌کنشی"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"همگام‌سازی داده‌های بافت برای سرویس‌های شخصی‌سازی‌شده"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"دستگاه‌های شما"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"خودکارسازی صفحه بین‌دستگاهی"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"خودکارسازی صفحه بین‌دستگاهی"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"اگر قفل تلفن باز بود، اجازه دسترسی داده شود"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"‫۵ دقیقه"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"‏۱۰ دقیقه"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"‫۳۰ دقیقه"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"‫۶۰ دقیقه"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"‏‫%1$d دقیقه قبل"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"برای حفظ امنیت شما، این دستگاه فقط درخواست‌های «خودکارسازی صفحه بین‌دستگاهی» را می‌پذیرد. این کار تضمین می‌کند که دستگاهتان وقتی که درحال استفاده فعال نیست محافظت‌شده باقی بماند."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"‏‫%1$d دقیقه قبل"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"برای حفظ امنیت شما، این دستگاه فقط درخواست‌های «خودکارسازی صفحه بین‌دستگاهی» را براساس مدت انتخابی شما می‌پذیرد. این کار تضمین می‌کند که دستگاهتان وقتی که درحال استفاده فعال نیست محافظت‌شده باقی بماند."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"برای خودروها، تلویزیون‌ها، و سایر دستگاه‌های فاقد اصالت‌سنجی زیست‌سنجشی اعمال می‌شود"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"«خودکارسازی صفحه بین‌دستگاهی» به شما کمک می‌کند تکالیفتان را در دستگاهتان، حتی زمانی که قفل است، انجام دهید.\nبرای دستگاه‌های فاقد اصالت‌سنجی زیست‌سنجشی، مثل برخی‌از تلویزیون‌ها و خودروها، می‌توانید باز کردن قفل دستگاه را الزامی کنید. برای امنیت خودتان، می‌توانید "<annotation id="link">"حد زمانی را همیشه تغییر دهید"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"شناسه همه‌فرستی: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"جاری‌سازی صوتی"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"‏برای گوش دادن به Auracast در هدفون‌های توگوشی LE Audio، تک‌ضرب بزنید"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"هیچ جاری‌سازی صوتی در این اطراف پیدا نشد"</string>
     <string name="auracast_password" msgid="3575326031431054652">"گذرواژه"</string>
@@ -6750,6 +6763,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"بلوتوث خاموش است"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"درحال گوش کردن به <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"درحال گوش کردن"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"تنظیمات اجرایی نشد"</string>
     <string name="auracast_error" msgid="4710924875107357346">"خطا"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"جاری‌سازی صوتی اضافه شد"</string>

@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Wys op grond van stuurpaneel- en ingeboude skermnavigasie-instellings"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Onderbreek fietsry-animasie se wenktenks"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Hou en sleep om skerms te herrangskik"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Tik om navigasiepyle te wys"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Tik op die pyle om die skerms te herrangskik"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Kies om navigasiepyle te wys"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Kies pyle om skerms te herrangskik"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Sinkroniseer ingeboude skerm wedersyds"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Gebruik nuwe instellings?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"As jou skerm nie werk soos jy dit wil hê nie, kan jy dit terugstel na jou vorige instellings"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Sluimerskerm"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"sluimerskerm"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Nie beskikbaar nie omdat slaaptydmodus aan is"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Nie op hierdie toestel beskikbaar nie"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Gebruik sluimerskerm"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Terwyl dit laai of gedok is"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Terwyl dit gedok is en laai"</string>
@@ -1944,7 +1945,7 @@
     <string name="settings_license_activity_title" msgid="7832071619364734914">"Derdepartylisensies"</string>
     <string name="settings_license_activity_unavailable" msgid="9014803774391134570">"Daar was \'n probleem om lisensies te loods."</string>
     <string name="settings_license_activity_loading" msgid="1653151990366578827">"Laai tans…"</string>
-    <string name="settings_safetylegal_activity_loading" msgid="1757860124583063395">"Laai tans…"</string>
+    <string name="settings_safetylegal_activity_loading" msgid="1757860124583063395">"Laai tans …"</string>
     <string name="lockpassword_choose_your_password_header" msgid="2407205113298094824">"Stel ’n wagwoord"</string>
     <string name="lockpassword_choose_your_profile_password_header" msgid="7038997227611893312">"Stel ’n werkwagwoord"</string>
     <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"Stel ’n PIN"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Laat toe dat die sleutelbordwisselaarknoppie in die navigasiebalk gewys word wanneer ’n invoerveld gekies is"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Sleutelbordapps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Taal- en appinstellings vir <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"invoermetodes, sleutelbordapps, sleutelbordtale, sleutelborduitlegte"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Beskikbare sleutelbordapps"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Opsies"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Toeganklikheid"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Onlangse apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Kennisgewings"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Kitsinstellings"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Neem notas"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Notas"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Koekeloer/ontkoekeloer rekenaar"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Kies ’n kortpad vir die <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"onderste linkerhoek"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Kom meer te wete oor toeganklikheidknoppie en -gebaar"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Gebruik tans toeganklikheidsknoppie. Die gebaar is nie beskikbaar met 3-knoppienavigasie nie."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Kry vinnig toegang tot toeganklikheidskenmerke"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Om te begin&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Gaan na toeganklikheidsinstellings&lt;br/&gt; {1,number,integer}. Kies ’n kenmerk en tik op die kortpad&lt;br/&gt; {2,number,integer}. Kies die knoppie om toegang tot die kenmerk te kry&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Ligging"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Sweef oor ander apps"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Navigasiebalk"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 sekondes"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minuut"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minute"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Tyd vir Aksie (toeganklikheiduittelling)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Meer oor Tyd vir Aksie (toeganklikheiduittelling)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Meer inligting oor Tyd vir Aksie (toeganklikheiduittelling)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Tyd vir Aksie"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Nie alle apps steun hierdie tydsduurvoorkeur nie"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Kies hoe lank om tydelike boodskappe te wys wat jou vra om iets te doen"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Raak-en-hou-vertraging"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec-bedienersertifikaat"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Wys gevorderde opsies"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Gebruikernaam (opsioneel)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Wagwoord (opsioneel)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Gebruikernaam*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Wagwoord*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Stelselklanke en -vibrasies"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Werkprofielklank"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Intydse Onderskrifte"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Kry onderskrifte vir oproepe, video’s en ander media"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Aan / Kry onderskrifte vir oproepe, video’s en ander media"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Af / Kry onderskrifte vir oproepe, video’s en ander media"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Gaan apps na wat die manier waarop hulle jou liggingdata kan deel, verander het"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agente"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agente wat in apps toegang tot inligting kan kry of handelinge kan uitvoer"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Apptoegang"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Laat hierdie agent toe om in apps toegang tot inligting te kry of handelinge uit te voer"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Agenttoegang"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agente wat in hierdie app toegang tot inligting kan kry of handelinge kan uitvoer"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Vee uit"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Laat datavaslegging toe"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Sal jou battery dalk vinniger laat afloop. App sal nie meer beperk word om agtergrondbattery te gebruik nie."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Aanbeveel vir beter batterylewe"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Geen"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"As jy appgebruiksdata vir hierdie app afskakel, verhoed dit nie jou administrateur om datagebruik vir apps in jou werkprofiel na te spoor nie"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Wys bo-oor ander apps"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Wys bo-oor ander apps"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Gee toegang tot kontakte en oproeprekord?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"\'n Bluetooth-toestel, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, wil toegang tot jou kontakte en oproeprekord hê. Dit sluit data oor inkomende en uitgaande oproepe in.\n\nJy het nog nooit aan <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> gekoppel nie."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Helderheid"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Helderheid van interne skerm"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Sluit skerm"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Voorkoms"</string>
     <string name="category_name_color" msgid="937514550918977151">"Kleur"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Tyd is verby"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Hierdie app is nou op hierdie toestel geblokkeer. Dit kan nie gesien of gebruik word nie."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Geen tydlimiet nie"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Stel tydlimiet (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# uur; swiep op of swiep af om die uurwaarde te verstel}other{# uur; swiep op of swiep af om die uurwaarde te verstel}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuut; swiep op of swiep af om die minutewaarde te verstel}other{# minute; swiep op of swiep af om die minutewaarde te verstel}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Appbesonderhede"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Skermslot word benodig"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Voeg eers ’n PIN, patroon of wagwoord by jou toestel voordat jy appslot opstel"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Voeg skermslot by"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Voeg Vingerafdruk of Gesigslot by"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Kry veilig en vinnig toegang tot jou geslote apps"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Voeg by"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Nee, dankie"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Onlangs, Tuis, Terug."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Outomatiese ontsluiting is onbeskikbaar"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"’n Skermslot word vereis om SIM-beskerming met outomatiese ontsluiting te gebruik. Jy kan steeds handmatige ontsluiting gebruik om jou SIM te beskerm."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Stemuitsending"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privaat kanaal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"As jy dit aanskakel, sal gebruikers ’n wagwoord moet invoer"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Uitsendingnaam"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Wagwoord"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Toestelmikrofoon"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Bedrade mikrofoon"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Stemuitsending"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Jou wagwoord moet 4-16 karakters bevat en net letters, syfers en simbole gebruik"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Begin uitsending"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Stop uitsending"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Demp"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Ontdemp"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Wys wagwoord"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth af"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Jy saai tans jou stem uit"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Luisteraars kan oudio hoor wat deur jou foon se mikrofoon vasgevang word, maar nie jou oproepe nie"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"App <xliff:g id="APP_NAME">%1$s</xliff:g> sal nie meer <xliff:g id="DEVICE_NAME">%2$s</xliff:g> bestuur nie"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Metgeseltoestelle"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Beheer kenmerke soos skermoutomatisering"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiewe Bystand"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sinkroniseer konteksdata vir gepersonaliseerde dienste"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Jou toestelle"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Kruistoestelskermoutomatisering"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Kruistoestelskermoutomatisering"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Laat toegang toe as foon ontsluit was"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minute"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minute"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minute"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minute"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d minuut gelede"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Hierdie toestel aanvaar vir jou sekuriteit slegs versoeke vir kruistoestelskermoutomatisering. Dit verseker dat jou toestel beskerm bly wanneer dit nie aktief gebruik word nie."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minute gelede"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Hierdie toestel aanvaar vir sekuriteitdoeleindes versoeke om kruistoestelskermoutomatisering slegs op grond van die tydsduur wat jy kies. Dit verseker dat jou toestel beskerm bly wanneer dit nie aktief gebruik word nie."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Is van toepassing op voertuie, TV’s en ander toestelle sonder biometriese stawing"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Kruistoestelskermoutomatisering help jou om take op jou toestel te voltooi, selfs wanneer dit gesluit is.\nVir toestelle sonder biometriese stawing, soos sommige TV’s en voertuie, kan jy vereis dat jou toestel ontsluit word. Jy kan vir jou sekuriteit enige tyd "<annotation id="link">"die tydlimiet verander"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Uitsending-ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Oudiostroom"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tik om na Auracast op LE-oudio-oorfoonknoppies te luister"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Geen oudiostrome in die omtrek nie"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Wagwoord"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth is af"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Luister tans na <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Luister tans"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Kon nie instellings begin nie"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Fout"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Oudiostroom is bygevoeg"</string>

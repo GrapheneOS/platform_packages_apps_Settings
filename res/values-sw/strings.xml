@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Onyesha kulingana na mipangilio ya usogezaji kwenye padi ya kusogeza na skrini iliyojumuishwa"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Sitisha uhuishaji wa maandishi ya kidokezo yanayozunguka"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Shikilia na uburute ili upange skrini zako upya"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Gusa ili uonyeshe vishale vya usogezaji"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Gusa vishale ili upange skrini upya"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Chagua ili uonyeshe vishale vya usogezaji"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Chagua vishale ili upange skrini upya"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Akisi skrini ya kifaa"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Ungependa kutumia mipangilio mpya?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Unaweza kurejesha utumie mipangilio yako ya awali ikiwa skrini yako haifanyi kazi unavyopenda"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Taswira ya skrini"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"taswira ya skrini"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Haipatikani kwa sababu umewasha hali ya wakati umelala"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Haipatikani kwenye kifaa hiki"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Tumia taswira ya skrini"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Wakati imeunganishwa na kifaa kingine au inapochaji"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Ikiwa imepachikwa na inachaji"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Ruhusu kitufe cha kubadili kibodi kionyeshwe kwenye upau wa kuanzia, sehemu ya kuingiza data ikiteuliwa"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Programu za kibodi"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Mipangilio ya lugha na programu ya <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"mbinu za kuingiza data, programu za kibodi, lugha za kibodi, mipangilio ya kibodi"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Programu za kibodi zinazopatikana"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Chaguo"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Ufikivu"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Programu za karibuni"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Arifa"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Mipangilio ya haraka"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Kuandika madokezo"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Madokezo"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Kuchungulia/kuacha kuchungulia eneokazi"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Chagua njia ya mkato ya <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"kona ya chini kushoto"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Pata maelezo zaidi kuhusu ishara na kitufe cha zana za ufikivu"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Kutumia kitufe cha zana za ufikivu. Miguso haipatikani kwenye usogezaji kwa kutumia vitufe 3."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Fikia vipengele vya ufikivu haraka"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Ili uanze&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Nenda kwenye mipangilio ya ufikivu&lt;br/&gt; {1,number,integer}. Teua kipengele kisha uguse njia ya mkato&lt;br/&gt; {2,number,integer}. Chagua kitufe ili ufikie kipengele&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Mahali"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Kuelea juu ya programu nyingine"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Upau wa kuanzia"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"Sekunde 30"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"Dakika 1"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"Dakika 2"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Muda wa hatua (kuisha kwa muda wa ufikivu)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Kuhusu muda wa kuchukua hatua (Kuisha kwa muda wa ufikivu)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Pata maelezo zaidi kuhusu muda wa kuchukua hatua (Kuisha kwa muda wa ufikivu)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Wakati wa kuchukua hatua"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Mapendeleo haya ya kuweka muda hayatumiki katika programu zote"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Chagua muda ambao ungependa kuonyesha ujumbe wa muda unaokuomba uchukue hatua"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Muda wa kugusa na kushikilia"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Cheti cha seva cha IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Onyesha chaguo za kina"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Jina la mtumiaji (si lazima)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Nenosiri (si lazima)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Jina la mtumiaji*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Nenosiri*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Sauti na mitetemo ya mfumo"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Sauti ya wasifu wa kazini"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Manukuu Papo Hapo"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Pata manukuu ya simu, video na maudhui mengine"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Imewashwa / Pata manukuu ya simu, video na maudhui mengine"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Imezimwa / Pata manukuu ya simu, video na maudhui mengine"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Kagua programu zilizobadilisha jinsi zinavyoweza kuruhusu ufikiaji wa data ya mahali ulipo"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Mifumo tekelezi"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Mifumo tekelezi inayoweza kufikia maelezo na kutekeleza vitendo kwenye programu"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Ufikiaji wa programu"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Ruhusu mfumo huu tekelezi ufikie maelezo na utekeleze vitendo kwenye programu"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Ruhusa za ufikiaji za mifumo tekelezi"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Mifumo tekelezi inayoweza kufikia maelezo na kutekeleza vitendo kwenye programu hii"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Futa"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Kuruhusu uwekaji wa kumbukumbu ya data"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Huenda ikamaliza chaji ya betri yako haraka zaidi. Programu haitazuiwa tena kutumia betri chinichini."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Imependekezwa kwa muda bora wa matumizi ya betri"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Hamna"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Kuzima data ya matumizi ya programu hii hakutamzuia msimamizi wako kufuatilia matumizi ya data katika programu zilizo kwenye wasifu wako wa kazini"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Onyesha juu ya programu zingine"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Kuonyeshwa juu ya programu zingine"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Ungependa kuruhusu kifaa kifikie anwani na kumbukumbu za simu?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Kifaa chenye Bluetooth, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, kinataka kufikia anwani na kumbukumbu za simu. Hii ni pamoja na data kuhusu simu unazopigiwa na unazopiga.\n\nHujawahi kuunganisha kwenye <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Ung’aavu"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Ung\'aavu wa skrini ya ndani"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Skrini iliyofungwa"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Mwonekano"</string>
     <string name="category_name_color" msgid="937514550918977151">"Rangi"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Muda umekwisha"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Sasa programu hii imezuiwa kwenye kifaa hiki. Huwezi kuiona wala kuitumia."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Hakuna kikomo cha muda"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Weka kikomo cha muda (SAA:DAK)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{Telezesha kidole juu au chini hadi saa # ili urekebishe thamani ya saa}other{Telezesha kidole juu au chini hadi saa # ili urekebishe thamani ya saa}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{Telezesha kidole juu au chini hadi dakika # ili urekebishe thamani ya dakika}other{Telezesha kidole juu au chini hadi dakika # ili urekebishe thamani ya dakika}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Maelezo ya programu"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Unatakiwa kuweka mbinu ya kufunga skrini"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Kabla ya kuweka mipangilio ya kufunga programu, kwanza weka PIN, mchoro au nenosiri kwenye kifaa chako"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Weka mbinu ya kufunga skrini"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Weka mipangilio ya Kufungua kwa Uso au Alama ya Kidole"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Fikia programu zako zilizofungwa kwa njia salama na ya haraka"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Weka"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Hapana"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Vipengee vya Hivi Majuzi, Mwanzo, Nyuma."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Kipengele cha kufungua kiotomatiki hakipatikani"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Unahitaji kuweka mbinu ya kufunga skrini ili utumie ulinzi wa SIM ukiwa na kipengele cha kufungua kiotomatiki. Bado unaweza kutumia mbinu ya kufungua mwenyewe ili kulinda SIM yako."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Kusambaza sauti"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Chaneli ya faragha"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Kuwasha kipengele hiki kutahitaji watumiaji waweke nenosiri"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Jina la Arifa"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Nenosiri"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Maikrofoni ya Kifaa"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Maikrofoni Inayotumia Waya"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Inasambaza sauti"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Nenosiri lako ni sharti liwe na herufi 4 hadi 16 na litumie herufi, namba na alama pekee"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Anza kutangaza"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Acha kutangaza"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Zima sauti"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Rejesha sauti"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Onyesha nenosiri"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth imezimwa"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Sauti yako inarekodiwa na kusambazwa"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Wasikilizaji wanaweza kusikia sauti iliyorekodiwa na maikrofoni ya simu yako lakini hawawezi kusikia mazungumzo yako ya simu"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Programu ya <xliff:g id="APP_NAME">%1$s</xliff:g> haitadhibiti <xliff:g id="DEVICE_NAME">%2$s</xliff:g> tena"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Vifaa Vinavyotumiwa Pamoja"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Kudhibiti vipengele kama vile mfumo otomatiki wa skrini"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Usaidizi Unaojituma"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sawazisha data ya muktadha ili upate huduma zilizowekewa mapendeleo"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Vifaa vyako"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Mfumo otomatiki wa skrini kwa kifaa cha kwingine"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Mfumo otomatiki wa skrini kwenye kifaa kilichounganishwa kwingine"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Ruhusu ufikiaji ikiwa simu imefunguliwa"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"Dakika 5"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"Dakika 10"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"Dakika 30"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"Dakika 60"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"Dakika %1$d iliyopita"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Kwa usalama wako, kifaa hiki kinakubali tu maombi ya mfumo otomatiki wa skrini kwenye vifaa vilivyounganishwa kwingine. Hii inahakikisha kuwa kifaa chako kinalindwa wakati hakitumiki."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Dakika %1$d zilizopita"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Ili kuimarisha usalama, kifaa hiki kinakubali tu maombi ya mfumo otomatiki wa skrini kwenye vifaa vilivyounganishwa kwingine kulingana na muda unaochagua. Hatua hii huhakikisha kuwa kifaa chako kinalindwa hata wakati hakina shughuli."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Inatumika kwenye magari, televisheni na vifaa vingine visivyo na uthibitishaji wa kibayometriki"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Mfumo otomatiki wa skrini kwenye kifaa kilichounganishwa kwingine hukusaidia kukamilisha majukumu katika kifaa chako hata kikiwa kimefungwa.\nKwa vifaa visivyo na uthibitishaji wa kibayometriki kama vile baadhi ya televisheni na magari, unaweza kuhitaji kifaa chako kifunguliwe. Kwa usalama wako, unaweza "<annotation id="link">"kubadilisha kikomo cha muda"</annotation>" wakati wowote."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Kitambulisho cha Arifa: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Mtiririko wa Maudhui ya Sauti"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Gusa ili usikilize Auracast kwenye vifaa vya sauti vya masikioni vya LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Hakuna mitiririko ya maudhui ya sauti karibu"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Nenosiri"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth imezimwa"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Inasikiliza <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Inasikiliza"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Imeshindwa kuwasha mipangilio"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Hitilafu"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Umeweka mtiririko wa maudhui ya sauti"</string>

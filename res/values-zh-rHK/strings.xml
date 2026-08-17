@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"根據觸控板和內置顯示屏導覽設定顯示"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"暫停提示文字循環動畫"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"按住並拖曳即可重新安排顯示屏位置"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"輕按便可顯示導覽箭咀"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"輕按箭咀便可重新排列顯示屏"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"選取以顯示導覽箭咀"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"選取箭咀以重新排列顯示屏"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"鏡像內置顯示屏"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"要使用新設定嗎？"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"如顯示畫面不如預期，你可還原至先前的設定"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"螢幕保護程式"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"螢幕保護程式"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"睡眠模式開啟時無法使用"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"不適用於此裝置"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"使用螢幕保護程式"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"充電或放上插座時"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"放上插座充電時"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"在選取輸入欄位時，允許在導覽列中顯示鍵盤切換按鈕"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"鍵盤應用程式"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>的語言和應用程式設定"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"輸入方法、鍵盤應用程式、鍵盤語言、鍵盤配置"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"可用的鍵盤應用程式"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"選項"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"無障礙功能"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"最近使用的應用程式"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"通知"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"快速設定"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"寫筆記"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"筆記"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"預覽/取消預覽桌面"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"選擇<xliff:g id="CORNER">%1$s</xliff:g>的捷徑"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"左下角"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"進一步了解無障礙功能按鈕同手勢"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"請使用無障礙功能按鈕。手勢無法與三按鈕導覽配搭使用。"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"快速使用無障礙功能"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;請按照下列步驟開始使用：&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 前往「無障礙設定」&lt;br/&gt; {1,number,integer}. 選取功能並輕按捷徑&lt;br/&gt; {2,number,integer}. 選擇要用來執行該功能的按鈕&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"位置"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"在其他應用程式之上浮動顯示"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"導覽列"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 秒"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 分鐘"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 分鐘"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"等待操作時長 (無障礙功能逾時)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"關於操作執行時間 (無障礙功能逾時)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"進一步瞭解等待操作的時長 (無障礙功能逾時)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"等待操作時長"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"部分應用程式可能不支援這項時間偏好設定"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"選擇提示你執行操作的暫時訊息顯示時間"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"長按延遲時間"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec 伺服器憑證"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"顯示進階選項"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"使用者名稱 (選填)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"密碼 (選填)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"使用者名稱*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"密碼*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"系統音效和震動"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"工作設定檔音效"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"即時字幕"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s，%2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"取得通話、影片和其他媒體的字幕"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"開/取得通話、影片和其他媒體的字幕"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"關閉/取得通話、影片和其他媒體的字幕"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"查看已變更位置資料分享方式的應用程式"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"代理程式"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"可以在應用程式存取資訊並採取行動的代理程式"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"應用程式存取權"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"允許此代理程式在應用程式存取資訊並採取行動"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"代理程式存取權"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"可以在此應用程式存取資訊並採取行動的代理程式"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"刪除"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"允許資料記錄"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"這可能會加速耗電。系統將不再限制應用程式的背景耗電量。"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"建議用於延長電池使用時間"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"無"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"即使停用此應用程式的應用程式使用情況資料，管理員仍可追蹤工作設定檔中應用程式的數據用量"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"在其他應用程式上面顯示"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"在其他應用程式上面顯示"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"要允許存取聯絡人和通話記錄嗎？"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"藍牙裝置「<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>」想存取你的聯絡人資料和通話記錄，包括來電和撥出電話的資料。\n\n你從未連接「<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>」。"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"光暗度"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"內部顯示屏亮度"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"鎖定螢幕"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"外觀"</string>
     <string name="category_name_color" msgid="937514550918977151">"顏色"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"時間已到"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"這個應用程式已在此裝置上封鎖，因此無法查看或使用。"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"沒有時限"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"設定時間限制 (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# 小時，向上或向下滑動即可調整小時值}other{# 小時，向上或向下滑動即可調整小時值}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# 分鐘，向上或向下滑動即可調整分鐘數值}other{# 分鐘，向上或向下滑動即可調整分鐘數值}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"應用程式詳細資料"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"必須開啟螢幕鎖定功能"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"設定應用程式鎖定前，請先為裝置新增 PIN、圖案或密碼"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"新增螢幕鎖定方式"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"新增「指紋解鎖」或「面孔解鎖」"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"安全快速地存取已上鎖的應用程式"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"新增"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"不用了，謝謝"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近使用、主畫面、返回。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"無法使用自動解鎖功能"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必須啟用螢幕鎖定，才能使用具備自動解鎖功能的 SIM 卡保護功能。你仍可透過手動解鎖來保護 SIM 卡。"</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"語音廣播"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私人頻道"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"開啟此設定後，使用者將需要輸入密碼"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"廣播名稱"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"密碼"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"裝置麥克風"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"有線麥克風"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"語音廣播"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"密碼必須包含 4 至 16 個字元，只可使用字母、數字和符號"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"開始廣播"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"停止廣播"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"靜音"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"取消靜音"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"顯示密碼"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"藍牙已關閉"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"你正在廣播語音"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"收聽者可以聽到你的手機麥克風擷取的音訊，但無法聽到你的通話內容"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」應用程式將不再管理「<xliff:g id="DEVICE_NAME">%2$s</xliff:g>」"</string>
     <string name="associated_device_title" msgid="705288637627531284">"配對裝置"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"控制螢幕自動化操作等功能"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"主動協助"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"同步處理背景資料以提供個人化服務"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"你的裝置"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"跨裝置螢幕自動化操作"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"跨裝置螢幕自動化操作"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"手機解鎖時允許存取"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 分鐘"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 分鐘"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 分鐘"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 分鐘"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d 分鐘前"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"為安全起見，此裝置僅接受跨裝置螢幕自動化操作要求。這可確保裝置在不使用時仍受到保護。"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分鐘前"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"為安全起見，此裝置僅會在你所選的時段內，接受跨裝置螢幕自動化操作要求。這可確保裝置在不使用時仍受到保護。"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"適用於車輛、電視和其他不支援生物識別認證的裝置"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"跨裝置螢幕自動化操作可協助你在裝置鎖定時完成工作。\n對於沒有生物識別認證功能的裝置 (例如部分電視和車輛)，你可以要求裝置必須先解鎖。為安全起見，你可隨時"<annotation id="link">"變更時限"</annotation>"。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"廣播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"音訊串流"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"輕按即可透過 LE Audio 耳塞收聽 Auracast"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"附近沒有音訊串流"</string>
     <string name="auracast_password" msgid="3575326031431054652">"密碼"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"藍牙已關閉"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"正在收聽 <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"正在收聽"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"無法啟動設定"</string>
     <string name="auracast_error" msgid="4710924875107357346">"錯誤"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"已新增音訊串流"</string>

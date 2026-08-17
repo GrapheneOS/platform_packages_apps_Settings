@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Zobrazovať na základe nastavení navigácie trackpadu a vstavanej obrazovky"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pozastaviť animáciu striedania textu hintingu"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Usporiadanie obrazoviek zmeníte pridržaním a presunutím"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Klepnutím zobrazíte šípky navigácie"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Klepnutím na šípky zmeníte usporiadanie obrazoviek"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Výberom zobrazíte šípky navigácie"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Výberom šípok zmeníte usporiadanie obrazoviek"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Zrkadliť vstavanú obrazovku"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Chcete použiť nové nastavenia?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Ak obrazovka nefunguje tak, ako chcete, môžete sa vrátiť k predchádzajúcim nastaveniam"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Šetrič obrazovky"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"šetrič obrazovky"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Nedostupné, pretože je zapnutý režim večierky"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"V tomto zariadení nie je k dispozícii"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Používať šetrič obrazovky"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Pri nabíjaní alebo v doku"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"V doku alebo pri nabíjaní"</string>
@@ -2220,14 +2221,13 @@
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Zobrazovať tlačidlo prepínača klávesnice"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Povoliť zobrazovanie tlačidla prepínača klávesnice na navigačnom paneli, keď je vybrané vstupné pole"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Klávesnicové aplikácie"</string>
-    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Nastavenia jazyka a aplikácií pre klávesnicu <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Jazykové a iné nastavenia pre <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"metódy vstupu, klávesnicové aplikácie, jazyky klávesnice, rozloženia klávesnice"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Dostupné klávesnicové aplikácie"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Možnosti"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Dostupnosť"</string>
     <string name="physical_keyboard_title" msgid="6597340453841961909">"Fyzické klávesnice"</string>
-    <string name="physical_keyboard_summary" msgid="2751015358747795398">"Nastavenia hardvéru pre klávesnicu <xliff:g id="PHYSICAL_KEYBOARDS_LIST">%1$s</xliff:g>"</string>
+    <string name="physical_keyboard_summary" msgid="2751015358747795398">"Hardvérové nastavenia pre <xliff:g id="PHYSICAL_KEYBOARDS_LIST">%1$s</xliff:g>"</string>
     <string name="physical_keyboard_layout_picker_title" msgid="6538070154297781081">"Výber rozloženia"</string>
     <string name="bounce_keys" msgid="7419450970351743904">"Opakované stlačenia"</string>
     <string name="bounce_keys_summary" msgid="8890925059943636911">"Ignorovať rýchle opakované stlačenia rovnakého klávesa"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Nedávne aplikácie"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Upozornenia"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Rýchle nastavenia"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Poznámky"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Poznámky"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Zobraziť alebo skryť pracovnú plochu"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Vyberte skratku pre <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ľavý dolný roh"</string>
@@ -2545,7 +2545,7 @@
     <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Posúvať obrazovku plynule s pohybom myši pri používaní zväčšenia na celú obrazovku"</string>
     <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Posúvať obrazovku a myš udržiavať v jej strede pri používaní zväčšenia na celú obrazovku"</string>
     <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Posúvať obrazovku, keď sa myš dotkne jej okraja pri používaní zväčšenia na celú obrazovku"</string>
-    <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Sledovať zadávanie"</string>
+    <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Sledovať písanie"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Lupa sleduje zadávaný text"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Sledovať označenia klávesnice"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_summary" msgid="2379353603675828805">"Lupa sleduje označenú položku, keď sa pohybujete pomocou klávesnice"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Ďalšie informácie o tlačidle dostupnosti a geste"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Používa sa tlačidlo dostupnosti. Pri trojtlačidlovej navigácii nie je gesto k dispozícii."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Rýchly prístup k funkciám dostupnosti"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Ak chcete začať:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Prejdite do nastavení dostupnosti.&lt;br/&gt; {1,number,integer}. Vyberte funkciu a klepnite na odkaz.&lt;br/&gt; {2,number,integer}. Vyberte tlačidlo na prístup k danej funkcii.&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Poloha"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Plávajúce nad ostatnými aplikáciami"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Navigačný panel"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 sekúnd"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minúta"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minúty"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Čas na reakciu (časový limit dostupnosti)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Čas na reakciu (časový limit dostupnosti)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Ďalšie informácie o čase na reakciu (časovom limite dostupnosti)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Čas na reakciu"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Táto predvoľba času nie je podporovaná všetkými aplikáciami."</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Vyberte, ako dlho sa majú zobrazovať dočasné správy s výzvami na akciu"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Oneskorenie pridržania"</string>
@@ -3287,7 +3290,7 @@
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Generácie sietí"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Ochrana v sieti 2G blokuje siete 2G, ktoré sú menej zabezpečené. Na niektorých miestach môže byť preto pripojenie obmedzené. Sieť 2G je vždy povolená pre tiesňové volania, ale hovory sa nemusia spojiť pri medzinárodnom roamingu."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Ochrana v sieti 2G"</string>
-    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
+    <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"%1$s. SIM"</string>
     <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Časová os zabezpečenia SIM karty"</string>
     <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Pozrite si podrobný zoznam bezpečnostných udalostí týkajúcich sa vašim SIM kariet"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Certifikát servera IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Zobraziť rozšírené možnosti"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Používateľské meno (nepovinné)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Heslo (nepovinné)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Používateľské meno*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Heslo*"</string>
@@ -3787,7 +3792,7 @@
     <string name="color_orange" msgid="216547825489739010">"Oranžová"</string>
     <string name="color_purple" msgid="6603701972079904843">"Purpurová"</string>
     <string name="sim_status_title" msgid="6188770698037109774">"Stav SIM karty"</string>
-    <string name="sim_status_title_sim_slot" msgid="8727408941064901486">"Stav SIM karty %1$d"</string>
+    <string name="sim_status_title_sim_slot" msgid="8727408941064901486">"Stav %1$d. SIM"</string>
     <string name="sim_signal_strength" msgid="6351052821700294501">"<xliff:g id="DBM">%1$d</xliff:g> dBm <xliff:g id="ASU">%2$d</xliff:g> asu"</string>
     <string name="sim_notification_title" msgid="6839556577405929262">"SIM karty boli vymenené"</string>
     <string name="sim_notification_summary" msgid="5593339846307029991">"Klepnutím prejdete do Nastavení"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Zvuk a vibrácie systému"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Zvuk pracovného profilu"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Živý prepis"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Získavajte titulky hovorov, videí a ďalších médií"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Zapnuté / Získavajte titulky hovorov, videí a ďalších médií"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Vypnuté / Získavajte titulky hovorov, videí a ďalších médií"</string>
@@ -4425,7 +4431,7 @@
     <string name="zen_schedule_rule_type_name" msgid="8071428540221112090">"Čas"</string>
     <string name="zen_event_rule_type_name" msgid="1921166617081971754">"Udalosť"</string>
     <string name="zen_mode_event_rule_calendar" msgid="6279460374929508907">"Počas udalostí"</string>
-    <string name="zen_mode_event_rule_calendar_any" msgid="5152139705998281205">"Ľubovoľný kalendár"</string>
+    <string name="zen_mode_event_rule_calendar_any" msgid="5152139705998281205">"Všetky kalendáre"</string>
     <string name="zen_mode_event_rule_reply" msgid="6099405414361340225">"V prípade odpovede"</string>
     <string name="zen_mode_event_rule_reply_any_except_no" msgid="4672746760505346596">"Áno, Možno alebo Bez odpovede"</string>
     <string name="zen_mode_event_rule_reply_yes_or_maybe" msgid="6584448788100186574">"Áno alebo Možno"</string>
@@ -4563,7 +4569,7 @@
     <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"Tento režim sa môže v závislosti od nastavení zapnúť automaticky."</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"Zapnúť"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"Nastavte režim, ktorý bude fungovať podľa pravidelného plánu"</string>
-    <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"Nastavte režim tak, aby boli synchronizované udalosti v kalendári a odpovede na pozvánky"</string>
+    <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"Môžete si režim nastaviť na synchronizáciu s udalosťami v kalendári a odpoveďami na pozvánky"</string>
     <string name="zen_mode_blurb_bedtime" msgid="6155075956151013457">"Vytvorte si upokojujúci postup pred spánkom. Nastavte budíky, stmavte obrazovku a zablokujte upozornenia."</string>
     <string name="zen_mode_blurb_driving" msgid="1316054379000667305">"Sústreďte sa počas jazdy na cestu a nenechajte sa vyrušovať"</string>
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Zablokujte v zariadení všetko, čo vás môže rozptyľovať a vyrušovať, čím zlepšíte mieru sústredenia"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Skontrolujte aplikácie, ktoré zmenili spôsob zdieľania vašich údajov o polohe"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenty"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenty, ktoré majú prístup k informáciám alebo môžu vykonávať akcie v aplikáciách"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Prístup k aplikáciám"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Povoľte tomuto agentovi prístup k informáciám alebo vykonávanie akcií v aplikáciách"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Prístup agenta"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agenty, ktoré majú prístup k informáciám alebo môžu vykonávať akcie v tejto aplikácii"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Odstrániť"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Povoliť zapisovanie údajov"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Batéria sa môže vybíjať rýchlejšie. Aplikácie už nebudú mať obmedzené používanie batérie na pozadí."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Odporúčajú sa na predĺženie výdrže batérie"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Žiadna"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Deaktivovaním údajov o používaní aplikácie pre túto aplikáciu nezabránite správcovi v sledovaní údajov o spotrebe dát pre aplikácie vo vašom pracovnom profile"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Zobrazenie cez iné aplikácie"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Zobrazenie cez iné aplikácie"</string>
@@ -5289,7 +5297,7 @@
     <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Bezpečnosť a tieseň"</string>
     <string name="emergency_dashboard_summary" msgid="401033951074039302">"Pomoc v tiesni, zdravotné údaje, upozornenia"</string>
     <string name="edge_to_edge_navigation_title" msgid="714427081306043819">"Navigácia gestami"</string>
-    <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Na plochu prejdete potiahnutím z dolnej časti obrazovky smerom nahor. A­plikácie prepnete potiahnutím zdola nahor, podržaním a následným uvoľnením. Vrátite sa potiahnutím z ľavého alebo pravého okraja."</string>
+    <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Na plochu prejdete potiahnutím z dolnej časti obrazovky smerom nahor. A­plikácie prepnete po­tia­hnu­tím zdola nahor, podržaním a následným uvoľnením. Vrátite sa potiahnutím z ľavého alebo pravého okraja."</string>
     <string name="legacy_navigation_title" msgid="7877402855994423727">"Trojtlačidlová navigácia"</string>
     <string name="legacy_navigation_summary" msgid="5905301067778326433">"Na návrat späť, zobrazenie plochy a prepínanie aplikácií slúžia tlačidlá v dolnej časti obrazovky."</string>
     <string name="nav_tutorial_button_description" msgid="7195363082216233970">"Spustite návod na navigáciu gestami."</string>
@@ -6057,8 +6065,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Chcete povoliť prístup ku kontaktom a zoznamu hovorov?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Zariadenie <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> s rozhraním Bluetooth vyžaduje prístup k vašim kontaktom a zoznamu hovorov. Zahŕňa to údaje o prichádzajúcich a odchádzajúcich hovoroch.\n\nK zariadeniu <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> ste sa predtým nikdy nepripojili."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Jas"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Jas vnútornej obrazovky"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Uzamknutie obrazovky"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Vzhľad"</string>
     <string name="category_name_color" msgid="937514550918977151">"Farba"</string>
@@ -6176,7 +6183,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Iné"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Hodinky"</string>
-    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Výber typu zariadenia"</string>
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Vyberte typ zariadenia"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Výber typu zariadenia pomáha smerovať zvuk, keď je pripojených viacero zariadení"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limit rýchlosti sťahovania v sieti"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Nakonfigurujte limit rýchlosti sťahovania v sieti, ktorý sa bude vzťahovať na všetky siete umožňujúce pripojenie k internetu."</string>
@@ -6481,8 +6488,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Čas vypršal"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Táto aplikácia je teraz v tomto zariadení blokovaná. Nedá sa zobraziť ani použiť."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Bez časového limitu"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Nastaviť časový limit (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# hodina, potiahnutím nahor alebo nadol upravíte hodnotu hodín}few{# hodiny, potiahnutím nahor alebo nadol upravíte hodnotu hodín}many{# hodiny, potiahnutím nahor alebo nadol upravíte hodnotu hodín}other{# hodín, potiahnutím nahor alebo nadol upravíte hodnotu hodín}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minúta, potiahnutím nahor alebo nadol upravíte hodnotu minút}few{# minúty, potiahnutím nahor alebo nadol upravíte hodnotu minút}many{# minúty, potiahnutím nahor alebo nadol upravíte hodnotu minút}other{# minút, potiahnutím nahor alebo nadol upravíte hodnotu minút}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Podrobnosti o aplikácii"</string>
@@ -6669,7 +6680,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Vyžaduje sa zámka obrazovky"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Pred nastavením zámky aplikácií najprv pridajte do zariadenia PIN, vzor alebo heslo"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Pridať zámku obrazovky"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Pridajte odomknutie odtlačkom prsta alebo odomknutie tvárou"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Získajte bezpečný a rýchly prístup k uzamknutým aplikáciám"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Pridať"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Nie, ďakujem"</string>
@@ -6699,29 +6715,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nedávne, Plocha, Späť."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatické odomykanie nie je k dispozícii"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Ak chcete používať ochranu SIM karty s automatickým odomykaním, musíte mať zámku obrazovky. SIM kartu môžete naďalej chrániť manuálnym odomykaním."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Hlasové vysielanie"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Súkromný kanál"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Ak túto možnosť zapnete, od používateľov sa bude vyžadovať zadanie hesla"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Názov vysielania"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Heslo"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Mikrofón zariadenia"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Káblový mikrofón"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Hlasové vysielanie"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Heslo musí mať 4 až 16 znakov a môže obsahovať iba písmená, číslice a symboly"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Spustiť vysielanie"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Zastaviť vysielanie"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Vypnúť zvuk"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Zapnúť zvuk"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Zobraziť heslo"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Rozhranie Bluetooth je vypnuté"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Vysielate svoj hlas"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Poslucháči počujú zvuk zaznamenaný mikrofónom vášho telefónu, ale nie vaše hovory"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikácia <xliff:g id="APP_NAME">%1$s</xliff:g> už nebude spravovať zariadenie <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Sprievodné zariadenia"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Ovládajte funkcie, ako je automatizácia obrazovky"</string>
@@ -6730,18 +6740,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktívna pomoc"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synchronizujte kontextové dáta pre prispôs. služby"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Vaše zariadenia"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Automatizácia obrazovky pre viacero zariadení"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automatizácia obrazovky pre viacero zariadení"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Povoliť prístup, keď bol telefón odomknutý"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minút"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minút"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minút"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minút"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"Pred %1$d minútou"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Z bezpečnostných dôvodov toto zariadenie prijíma iba žiadosti o automatizáciu obrazovky pre viacero zariadení. Zariadenie tak zostane chránené, keď ho aktívne nepoužívate."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Pred %d minútami"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Z bezpečnostných dôvodov toto zariadenie prijíma iba žiadosti o automatizáciu obrazovky pre viacero zariadení na základe trvania, ktoré vyberiete. Zariadenie tak zostane chránené, keď ho aktívne nepoužívate."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Vzťahuje sa na vozidlá, televízory a ďalšie zariadenia bez biometrického overenia"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Automatizácia obrazovky pre viacero zariadení vám pomáha dokončovať úlohy v zariadení, aj keď je uzamknuté.\nV prípade zariadení bez biometrického overenia, ako sú niektoré televízory a vozidlá, môžete vyžadovať, aby bolo zariadenie odomknuté. Z bezpečnostných dôvodov môžete "<annotation id="link">"časový limit kedykoľvek zmeniť"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Identifikátor vysielania: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Zvukový stream"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Klepnutím si vypočujte stream podporujúci Auracast v slúchadlách do uší s technológiou LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Žiadne zvukové streamy v okolí"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Heslo"</string>
@@ -6752,6 +6763,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Rozhranie Bluetooth je vypnuté"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Počúvate stream <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Počúvam"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Nastavenia sa nepodarilo spustiť"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Chyba"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Bol pridaný zvukový stream"</string>
