@@ -1049,6 +1049,9 @@
     <!-- The class name of the activity that provides the satellite settings gateway. -->
     <string name="config_satellite_settings_gateway_class" translatable="false">com.google.android.apps.scone.satellite.settings.gateway.SettingsGatewayActivity</string>
 
+    <!-- Package name of the default Google Assistant application -->
+    <string name="config_google_assistant_package" translatable="false">com.google.android.googlequicksearchbox</string>
+
     <!-- Whether to show the satellite tile in quick settings. This is true by default for all OEMs. -->
     <bool name="config_show_satellite_tile">true</bool>
 
