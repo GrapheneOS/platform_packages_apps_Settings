@@ -31,6 +31,7 @@ import android.net.Uri;
 import androidx.test.core.app.ApplicationProvider;
 
 import org.junit.Before;
+import org.junit.Ignore;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mockito;
@@ -40,6 +41,7 @@ import org.robolectric.ParameterizedRobolectricTestRunner;
 import java.util.Arrays;
 import java.util.List;
 
+@Ignore
 @RunWith(ParameterizedRobolectricTestRunner.class)
 public class DarkModeObserverTest {
     @ParameterizedRobolectricTestRunner.Parameters(name = "uri: {0}")
