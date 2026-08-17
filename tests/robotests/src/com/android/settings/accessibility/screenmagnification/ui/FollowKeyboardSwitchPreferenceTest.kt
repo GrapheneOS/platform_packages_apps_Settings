@@ -18,28 +18,42 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.content.Intent
+import android.hardware.input.InputManager
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.activity.ComponentActivity
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.Flags
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.inflateViewHolder
 import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_SETUP_FLOW
 import com.google.common.truth.Truth.assertThat
 import com.google.testing.junit.testparameterinjector.TestParameters
+import java.util.concurrent.TimeUnit
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.any
+import org.mockito.kotlin.argumentCaptor
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
+import org.mockito.kotlin.reset
+import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.android.controller.ActivityController
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowLooper
 
 @Config(shadows = [ShadowInputDevice::class])
 @RunWith(RobolectricTestParameterInjector::class)
@@ -49,6 +63,7 @@ class FollowKeyboardSwitchPreferenceTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val preference = FollowKeyboardSwitchPreference()
+    private val mockInputManager: InputManager = mock()
 
     @Test
     fun key() {
@@ -141,6 +156,54 @@ class FollowKeyboardSwitchPreferenceTest {
         assertIsAvailable(inSetupWizard, hasHardwareKeyboard, expectedAvailable)
     }
 
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_inputDeviceAdded_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        ShadowLooper.idleMainLooper(1, TimeUnit.SECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_multipleInputDeviceChanges_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        listener.onInputDeviceChanged(1)
+        ShadowLooper.idleMainLooper(500, TimeUnit.MILLISECONDS)
+        listener.onInputDeviceRemoved(1)
+        ShadowLooper.idleMainLooper(1000, TimeUnit.MILLISECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_flagOff_neverRegisterInputDeviceListener() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+
+        preference.onStart(mockLifecycleContext)
+
+        verify(mockInputManager, never()).registerInputDeviceListener(any(), any())
+    }
+
     private fun assertIsAvailable(
         inSetupWizard: Boolean,
         hasHardwareKeyboard: Boolean,
@@ -172,6 +235,10 @@ class FollowKeyboardSwitchPreferenceTest {
         } else {
             ShadowInputDevice.reset()
         }
+    }
+
+    private fun createMockLifecycleContext(): PreferenceLifecycleContext = mock {
+        on { getSystemService(InputManager::class.java) } doReturn mockInputManager
     }
 
     private fun createFollowKeyboardWidget(): SwitchPreferenceCompat =
