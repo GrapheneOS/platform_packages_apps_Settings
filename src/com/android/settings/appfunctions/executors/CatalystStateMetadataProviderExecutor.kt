@@ -45,7 +45,6 @@ import com.android.settingslib.metadata.PreferenceHierarchyNode
 import com.android.settingslib.metadata.PreferenceScreenMetadata
 import com.android.settingslib.metadata.PreferenceScreenMetadataParameterizedFactory
 import com.android.settingslib.metadata.PreferenceScreenRegistry
-import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.accessPreconditionsAsString
 import com.android.settingslib.metadata.getPreconditionsAsString
 import com.android.settingslib.metadata.getPreferencePurpose
@@ -65,9 +64,7 @@ import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateI
 import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationDetail
 import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationType
 import com.google.android.appfunctions.schema.common.v1.devicestate.PerScreenMetadata
-import com.google.android.appfunctions.schema.common.v1.devicestate.Sensitivity
 import java.util.concurrent.ConcurrentHashMap
-import kotlin.time.Duration
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
@@ -146,7 +143,7 @@ constructor(
                                             }
                                         handleScreenTimeoutResult(
                                             screenKey,
-                                            perScreenTimeoutMs,
+                                            perScreenTimeoutMs.inWholeMilliseconds,
                                             result,
                                             logAppFunctionTime,
                                             timeLogs,
@@ -513,7 +510,7 @@ constructor(
 
     private fun handleScreenTimeoutResult(
         screenKey: String,
-        perScreenTimeoutMs: Duration,
+        perScreenTimeoutMs: Long,
         result: ScreenTimeoutResult<DeviceStateMetadataProviderExecutorResult?>,
         logAppFunctionTime: Boolean,
         timeLogs: ConcurrentHashMap<String, Long>,
@@ -523,7 +520,7 @@ constructor(
             is ScreenTimeoutResult.TimedOut -> {
                 Log.e(
                     TAG,
-                    "Timed out building screen: $screenKey, with timeout $perScreenTimeoutMs",
+                    "Timed out building screen: $screenKey, with timeout ${perScreenTimeoutMs}ms",
                 )
                 if (logAppFunctionTime) {
                     timeLogs[screenKey] = -1L
