@@ -21,6 +21,8 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
+import android.bluetooth.BluetoothLeBroadcastSubgroup;
+import org.robolectric.shadows.ShadowLooper;
 import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
@@ -101,6 +103,94 @@ public class AudioStreamPreferenceTest {
         p.setAudioStreamMetadata(metadata);
 
         assertThat(p.getAudioStreamMetadata()).isEqualTo(metadata);
+    }
+
+    @Test
+    public void setAudioStreamMetadata_syncedState_shouldUpdateSummary() {
+        AudioStreamPreference p =
+                AudioStreamPreference.fromMetadata(
+                        mContext, mBluetoothLeBroadcastMetadata, SourceOriginForLogging.UNKNOWN);
+        p.setAudioStreamState(AudioStreamState.SYNCED);
+
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastName()).thenReturn("New Broadcast Name");
+        BluetoothLeBroadcastSubgroup subgroup = mock(BluetoothLeBroadcastSubgroup.class);
+        BluetoothLeAudioContentMetadata contentMetadata =
+                mock(BluetoothLeAudioContentMetadata.class);
+        when(contentMetadata.getProgramInfo()).thenReturn("New Program Info");
+        when(subgroup.getContentMetadata()).thenReturn(contentMetadata);
+        when(metadata.getSubgroups()).thenReturn(Collections.singletonList(subgroup));
+
+        p.setAudioStreamMetadata(metadata);
+
+        ShadowLooper.idleMainLooper();
+
+        assertThat(p.getSummary().toString()).isEqualTo("New Program Info");
+    }
+
+    @Test
+    public void setAudioStreamMetadata_syncedState_programInfoMatchesTitle_shouldSetEmptySummary() {
+        AudioStreamPreference p =
+                AudioStreamPreference.fromMetadata(
+                        mContext, mBluetoothLeBroadcastMetadata, SourceOriginForLogging.UNKNOWN);
+        p.setAudioStreamState(AudioStreamState.SYNCED);
+
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastName()).thenReturn("Same Name");
+        BluetoothLeBroadcastSubgroup subgroup = mock(BluetoothLeBroadcastSubgroup.class);
+        BluetoothLeAudioContentMetadata contentMetadata =
+                mock(BluetoothLeAudioContentMetadata.class);
+        when(contentMetadata.getProgramInfo()).thenReturn("Same Name");
+        when(subgroup.getContentMetadata()).thenReturn(contentMetadata);
+        when(metadata.getSubgroups()).thenReturn(Collections.singletonList(subgroup));
+
+        p.setAudioStreamMetadata(metadata);
+
+        ShadowLooper.idleMainLooper();
+
+        assertThat(p.getSummary().toString()).isEmpty();
+    }
+
+    @Test
+    public void setAudioStreamMetadata_syncedState_emptyProgramInfo_shouldSetEmptySummary() {
+        AudioStreamPreference p =
+                AudioStreamPreference.fromMetadata(
+                        mContext, mBluetoothLeBroadcastMetadata, SourceOriginForLogging.UNKNOWN);
+        p.setAudioStreamState(AudioStreamState.SYNCED);
+
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastName()).thenReturn("Broadcast Name");
+        when(metadata.getSubgroups()).thenReturn(Collections.emptyList());
+
+        p.setAudioStreamMetadata(metadata);
+
+        ShadowLooper.idleMainLooper();
+
+        assertThat(p.getSummary().toString()).isEmpty();
+    }
+
+    @Test
+    public void setAudioStreamMetadata_notSyncedState_shouldNotUpdateSummary() {
+        AudioStreamPreference p =
+                AudioStreamPreference.fromMetadata(
+                        mContext, mBluetoothLeBroadcastMetadata, SourceOriginForLogging.UNKNOWN);
+        p.setAudioStreamState(AudioStreamState.SOURCE_ADDED);
+        p.setSummary("Existing Summary");
+
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastName()).thenReturn("New Broadcast Name");
+        BluetoothLeBroadcastSubgroup subgroup = mock(BluetoothLeBroadcastSubgroup.class);
+        BluetoothLeAudioContentMetadata contentMetadata =
+                mock(BluetoothLeAudioContentMetadata.class);
+        when(contentMetadata.getProgramInfo()).thenReturn("New Program Info");
+        when(subgroup.getContentMetadata()).thenReturn(contentMetadata);
+        when(metadata.getSubgroups()).thenReturn(Collections.singletonList(subgroup));
+
+        p.setAudioStreamMetadata(metadata);
+
+        ShadowLooper.idleMainLooper();
+
+        assertThat(p.getSummary().toString()).isEqualTo("Existing Summary");
     }
 
     @Test

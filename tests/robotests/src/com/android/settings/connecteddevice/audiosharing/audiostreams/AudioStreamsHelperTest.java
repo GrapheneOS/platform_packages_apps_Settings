@@ -355,6 +355,64 @@ public class AudioStreamsHelperTest {
     }
 
     @Test
+    public void getProgramInfo_metadataHasProgramInfo_returnsProgramInfo() {
+        BluetoothLeBroadcastChannel channel =
+                new BluetoothLeBroadcastChannel.Builder()
+                        .setChannelIndex(1)
+                        .setSelected(true)
+                        .setCodecMetadata(new BluetoothLeAudioCodecConfigMetadata.Builder().build())
+                        .build();
+        BluetoothLeAudioContentMetadata contentMetadata =
+                new BluetoothLeAudioContentMetadata.Builder()
+                        .setProgramInfo("Metadata Program Info")
+                        .build();
+        BluetoothLeBroadcastSubgroup subgroup =
+                new BluetoothLeBroadcastSubgroup.Builder()
+                        .setCodecId(42)
+                        .setCodecSpecificConfig(
+                                new BluetoothLeAudioCodecConfigMetadata.Builder().build())
+                        .setContentMetadata(contentMetadata)
+                        .addChannel(channel)
+                        .build();
+        BluetoothLeBroadcastMetadata metadata =
+                new BluetoothLeBroadcastMetadata.Builder()
+                        .setSourceDevice(mSourceDevice, BluetoothDevice.ADDRESS_TYPE_RANDOM)
+                        .addSubgroup(subgroup)
+                        .build();
+
+        String programInfo = AudioStreamsHelper.getProgramInfo(metadata);
+        assertThat(programInfo).isEqualTo("Metadata Program Info");
+    }
+
+    @Test
+    public void getProgramInfo_metadataNoProgramInfo_returnsNull() {
+        BluetoothLeBroadcastChannel channel =
+                new BluetoothLeBroadcastChannel.Builder()
+                        .setChannelIndex(1)
+                        .setSelected(true)
+                        .setCodecMetadata(new BluetoothLeAudioCodecConfigMetadata.Builder().build())
+                        .build();
+        BluetoothLeAudioContentMetadata contentMetadata =
+                new BluetoothLeAudioContentMetadata.Builder().build();
+        BluetoothLeBroadcastSubgroup subgroup =
+                new BluetoothLeBroadcastSubgroup.Builder()
+                        .setCodecId(42)
+                        .setCodecSpecificConfig(
+                                new BluetoothLeAudioCodecConfigMetadata.Builder().build())
+                        .setContentMetadata(contentMetadata)
+                        .addChannel(channel)
+                        .build();
+        BluetoothLeBroadcastMetadata metadata =
+                new BluetoothLeBroadcastMetadata.Builder()
+                        .setSourceDevice(mSourceDevice, BluetoothDevice.ADDRESS_TYPE_RANDOM)
+                        .addSubgroup(subgroup)
+                        .build();
+
+        String programInfo = AudioStreamsHelper.getProgramInfo(metadata);
+        assertThat(programInfo).isNull();
+    }
+
+    @Test
     public void startMediaService_noDevice_doNothing() {
         mHelper.startMediaService(mContext, BROADCAST_ID_1, BROADCAST_NAME);
 

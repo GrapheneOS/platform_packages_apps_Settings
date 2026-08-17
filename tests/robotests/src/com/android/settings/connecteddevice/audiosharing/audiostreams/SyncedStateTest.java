@@ -73,6 +73,7 @@ public class SyncedStateTest {
     private static final String BROADCAST_TITLE = "title";
     @Mock private AudioStreamsProgressCategoryController mMockController;
     @Mock private AudioStreamPreference mMockPreference;
+    @Mock private AudioStreamsHelper mMockHelper;
     @Mock private BluetoothLeBroadcastMetadata mMockMetadata;
     private Context mMockContext;
     private SyncedState mInstance;
@@ -211,5 +212,57 @@ public class SyncedStateTest {
                 .isEqualTo(mMockContext.getString(R.string.find_broadcast_password_dialog_title));
 
         dialog.cancel();
+    }
+
+    @Test
+    public void testGetDynamicSummary_nullSource_returnsNull() {
+        // Verifies that getDynamicSummary returns null when preference metadata is null.
+        when(mMockPreference.getAudioStreamMetadata()).thenReturn(null);
+
+        CharSequence summary = mInstance.getDynamicSummary(mMockPreference, mMockHelper);
+
+        assertThat(summary).isNull();
+    }
+
+    @Test
+    public void testGetDynamicSummary_emptyProgramInfo_returnsNull() {
+        // Verifies that getDynamicSummary returns null when metadata contains no program info.
+        when(mMockPreference.getAudioStreamMetadata()).thenReturn(mMockMetadata);
+
+        CharSequence summary = mInstance.getDynamicSummary(mMockPreference, mMockHelper);
+
+        assertThat(summary).isNull();
+    }
+
+    @Test
+    public void testGetDynamicSummary_programInfoEqualsTitle_returnsNull() {
+        // Verifies that getDynamicSummary returns null when program info matches preference title.
+        BluetoothLeBroadcastMetadata metadata =
+                BluetoothLeBroadcastMetadataExt.INSTANCE.convertToBroadcastMetadata(
+                        ENCRYPTED_METADATA);
+        when(mMockPreference.getAudioStreamMetadata()).thenReturn(metadata);
+        String programInfo = AudioStreamsHelper.getProgramInfo(metadata);
+        when(mMockPreference.getTitle()).thenReturn(programInfo);
+
+        CharSequence summary = mInstance.getDynamicSummary(mMockPreference, mMockHelper);
+
+        assertThat(summary).isNull();
+    }
+
+    @Test
+    public void testGetDynamicSummary_programInfoDifferentFromTitle_returnsProgramInfo() {
+        // Verifies that getDynamicSummary returns program info when it differs from
+        // preference title.
+        BluetoothLeBroadcastMetadata metadata =
+                BluetoothLeBroadcastMetadataExt.INSTANCE.convertToBroadcastMetadata(
+                        ENCRYPTED_METADATA);
+        when(mMockPreference.getAudioStreamMetadata()).thenReturn(metadata);
+        when(mMockPreference.getTitle()).thenReturn("Different Title");
+
+        CharSequence summary = mInstance.getDynamicSummary(mMockPreference, mMockHelper);
+
+        String programInfo = AudioStreamsHelper.getProgramInfo(metadata);
+        assertThat(summary).isNotNull();
+        assertThat(summary.toString()).isEqualTo(programInfo);
     }
 }
