@@ -45,8 +45,6 @@ import com.android.settings.R;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.flags.Flags;
 
-import com.google.android.material.progressindicator.CircularProgressIndicator;
-
 /**
  * A dialogFragment used by {@link BluetoothPairingDialog} to create an appropriately styled dialog
  * for the bluetooth device.
@@ -127,23 +125,6 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
     protected void onDeclineButtonClicked() {
         mPairingController.onDialogNegativeClick(this);
         mPairingDialogActivity.dismiss();
-    }
-
-    protected void onPassKeyOrPinDialogAcceptButtonClicked(View view) {
-        CircularProgressIndicator progressBar =
-                view.findViewById(R.id.positive_button_progress_bar);
-        progressBar.setVisibility(View.VISIBLE);
-        TextView positiveText = view.findViewById(R.id.positive_button_text);
-        positiveText.setVisibility(View.GONE);
-        TextView positivePairingText = view.findViewById(R.id.positive_button_pairing_text);
-        positivePairingText.setVisibility(View.VISIBLE);
-
-        // Update the container's content description to reflect the new state ("Pairing...").
-        ConstraintLayout positiveContainer = view.findViewById(R.id.positive_button_container);
-        positiveContainer.setContentDescription(positivePairingText.getText());
-
-        // Tell the controller the dialog has been created.
-        mPairingController.notifyDialogDisplayed();
     }
 
     @Override
@@ -360,10 +341,8 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
         mBuilder.setView(createView());
         AlertDialog dialog = mBuilder.create();
 
-        if (!Flags.addProgressBarToThePositiveButtonInPasskeyOrPingDialog()) {
-            // Tell the controller the dialog has been created.
-            mPairingController.notifyDialogDisplayed();
-        }
+        // Tell the controller the dialog has been created.
+        mPairingController.notifyDialogDisplayed();
 
         return dialog;
     }
@@ -419,10 +398,6 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
         negativeButton.setOnClickListener(v -> onDeclineButtonClicked());
         if (mPairingController.getDialogType() == BluetoothPairingController.CONFIRMATION_DIALOG) {
             setupPositiveButton(view, v -> onAcceptButtonClicked());
-        } else if (mPairingController.getDialogType()
-                == BluetoothPairingController.DISPLAY_PASSKEY_DIALOG
-                && Flags.addProgressBarToThePositiveButtonInPasskeyOrPingDialog()) {
-            setupPositiveButton(view, v -> onPassKeyOrPinDialogAcceptButtonClicked(view));
         }
 
         return view;
