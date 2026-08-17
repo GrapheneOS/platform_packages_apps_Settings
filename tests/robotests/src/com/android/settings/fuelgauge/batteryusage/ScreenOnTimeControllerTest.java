@@ -83,6 +83,18 @@ public final class ScreenOnTimeControllerTest {
     }
 
     @Test
+    public void handleScreenOnTimeUpdated_controllerDisabled_hideAllPreference() {
+        Resources resources = mContext.getResources();
+        doReturn(false).when(resources).getBoolean(
+                R.bool.config_enable_screen_time_on_battery_usage);
+        mScreenOnTimeController.handleScreenOnTimeUpdated(10000L, "Friday 12:00 - now",
+                "Friday 12:00 to now");
+
+        verify(mRootPreference).setVisible(false);
+        verify(mScreenOnTimeTextPreference).setVisible(false);
+    }
+
+    @Test
     public void showCategoryTitle_null_sinceLastFullCharge() {
         mScreenOnTimeController.showCategoryTitle(null, null);
 

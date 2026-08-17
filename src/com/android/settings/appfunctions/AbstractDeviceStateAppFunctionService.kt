@@ -95,7 +95,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                 applicationContext,
                 englishContext,
             ),
-            AndroidApiStateProviderExecutor(applicationContext),
+            AndroidApiStateProviderExecutor(englishContext),
         )
     }
     val deviceStateProviderAggregator by lazy {
@@ -103,33 +103,31 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
     }
 
     open val deviceStateItemProviderExecutors: List<DeviceStateExecutor> by lazy {
-        listOf(CatalystStateGetterExecutor(applicationContext))
+        listOf(CatalystStateGetterExecutor(englishContext))
     }
     val deviceStateItemProviderAggregator by lazy {
         DeviceStateItemProviderAggregator(deviceStateItemProviderExecutors)
     }
 
     open val deviceStateScreenProviderExecutors: List<DeviceStateExecutor> by lazy {
-        listOf(CatalystStateGetterExecutor(applicationContext))
+        listOf(CatalystStateGetterExecutor(englishContext))
     }
     val deviceStateScreenProviderAggregator by lazy {
         DeviceStateScreenProviderAggregator(deviceStateScreenProviderExecutors)
     }
 
     open val deviceStateMetadataProviderExecutors: List<DeviceStateExecutor> by lazy {
-        val catalystMetadataExecutor = if (Flags.catalystSchema26q4()) {
-            CatalystStateMetadataV2ProviderExecutor(applicationContext)
-        } else {
-            CatalystStateMetadataProviderExecutor(
-                getSettingsCatalystConfig(),
-                applicationContext,
-                englishContext,
-            )
-        }
-        listOf(
-            catalystMetadataExecutor,
-            AndroidApiStateMetadataProviderExecutor(applicationContext),
-        )
+        val catalystMetadataExecutor =
+            if (Flags.catalystSchema26q4()) {
+                CatalystStateMetadataV2ProviderExecutor(englishContext)
+            } else {
+                CatalystStateMetadataProviderExecutor(
+                    getSettingsCatalystConfig(),
+                    applicationContext,
+                    englishContext,
+                )
+            }
+        listOf(catalystMetadataExecutor, AndroidApiStateMetadataProviderExecutor(englishContext))
     }
     val deviceStateMetadataProviderAggregator by lazy {
         DeviceStateMetadataProviderAggregator(deviceStateMetadataProviderExecutors)

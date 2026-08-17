@@ -211,6 +211,20 @@ public final class TouchpadThreeFingerTapUtils {
      */
     public static CharSequence getDefaultAssistantTitle(
             @NonNull Context context, @NonNull PackageManager packageManager) {
+        String flattened = Settings.Secure.getString(
+                context.getContentResolver(), Settings.Secure.ASSISTANT);
+        if (flattened != null) {
+            ComponentName componentName = ComponentName.unflattenFromString(flattened);
+            String googleAssistantPackage = context.getString(
+                    R.string.config_google_assistant_package);
+            // If the default assistant is the Google app, we use the "Launch Assistant" string
+            // (launch_gemini) to avoid the "Launch Google" vs "Launch Gemini" ambiguity.
+            if (componentName != null && googleAssistantPackage.equals(
+                    componentName.getPackageName())) {
+                return context.getString(R.string.three_finger_tap_launch_gemini);
+            }
+        }
+
         CharSequence assistantName = getAssistantName(context.getContentResolver(), packageManager);
         // Use the generic name if we can't get the default assistant's label
         if (assistantName == null) {

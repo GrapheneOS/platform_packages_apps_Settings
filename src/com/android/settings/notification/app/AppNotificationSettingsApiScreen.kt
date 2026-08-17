@@ -16,9 +16,11 @@
 
 package com.android.settings.notification.app
 
+import android.Manifest.permission.PACKAGE_USAGE_STATS
 import android.Manifest.permission.STATUS_BAR_SERVICE
 import android.content.Context
 import android.content.pm.PackageManager
+import android.icu.text.RelativeDateTimeFormatter
 import android.os.Bundle
 import com.android.settings.R
 import com.android.settings.applications.AppInfoBase.ARG_PACKAGE_NAME
@@ -26,6 +28,8 @@ import com.android.settings.applications.InstalledPackageName
 import com.android.settings.applications.PackageParameterizedScreenFactory
 import com.android.settings.flags.Flags
 import com.android.settings.notification.NotificationBackend
+import com.android.settings.notification.NotificationInternalApi
+import com.android.settings.notification.asNotification
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFactory
@@ -33,12 +37,17 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
+import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
+import com.android.settingslib.metadata.preferencesapi.types.AnyString
+import com.android.settingslib.utils.StringUtil
 import kotlinx.coroutines.flow.Flow
 
+@OptIn(NotificationInternalApi::class)
 @ProvidePreferenceScreen(AppNotificationSettingsApiScreen.KEY, parameterized = true)
 class AppNotificationSettingsApiScreen :
     PreferencesApiScreen(
@@ -105,8 +114,11 @@ class AppNotificationSettingsApiScreen :
                     context.resources.getBoolean(
                         com.android.internal.R.bool.config_notificationBadging
                     )
-                if (supported) Allowed
-                else DisabledByDeviceConfiguration(R.string.notification_badging_unsupported)
+                if (supported) {
+                    Allowed
+                } else {
+                    DisabledByDeviceConfiguration(R.string.notification_badging_unsupported)
+                }
             }
 
             get {
@@ -120,6 +132,53 @@ class AppNotificationSettingsApiScreen :
                 execute { value ->
                     val appData = getAppData(context, parameters)
                     backend.setShowBadge(appData.pkg, appData.uid, value)
+                }
+            }
+        }
+
+        preference(
+            key = "prf_last_notification_time",
+            purpose = R.string.app_last_notification_time_purpose,
+            type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+
+            get {
+                permissions(PACKAGE_USAGE_STATS)
+                precondition(R.string.app_last_notification_time_purpose) {
+                    val appData = getAppData(context, parameters)
+                    val lastNotificationTimes =
+                        apiContext.asNotification().lastNotificationTimes.get()
+                    val hasNotifications = lastNotificationTimes.containsKey(appData.pkg)
+                    if (hasNotifications) {
+                        Allowed
+                    } else {
+                        Custom(
+                            R.string.app_last_notification_time_purpose,
+                            stability = Stability.UNSTABLE,
+                        )
+                    }
+                }
+
+                execute {
+                    val appData = getAppData(context, parameters)
+                    val lastNotificationTimes =
+                        apiContext.asNotification().lastNotificationTimes.get()
+                    val lastNotificationTimeMs = lastNotificationTimes[appData.pkg] ?: 0L
+                    if (lastNotificationTimeMs == 0L) {
+                        ""
+                    } else {
+                        val nowMs = System.currentTimeMillis()
+                        val lastNotificationTimeAgoMs = nowMs - lastNotificationTimeMs
+                        StringUtil.formatRelativeTime(
+                                context,
+                                lastNotificationTimeAgoMs.toDouble(),
+                                true, // withSeconds
+                                RelativeDateTimeFormatter.Style.LONG,
+                            )
+                            .toString()
+                    }
                 }
             }
         }

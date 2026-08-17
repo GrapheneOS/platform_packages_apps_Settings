@@ -1049,6 +1049,9 @@
     <!-- The class name of the activity that provides the satellite settings gateway. -->
     <string name="config_satellite_settings_gateway_class" translatable="false">com.google.android.apps.scone.satellite.settings.gateway.SettingsGatewayActivity</string>
 
+    <!-- Package name of the default Google Assistant application -->
+    <string name="config_google_assistant_package" translatable="false">com.google.android.googlequicksearchbox</string>
+
     <!-- Whether to show the satellite tile in quick settings. This is true by default for all OEMs. -->
     <bool name="config_show_satellite_tile">true</bool>
 
@@ -1156,4 +1159,6 @@
     <!-- Whether to show the Firmware updates category and Available updates preference on desktop devices. -->
     <bool name="config_enable_desktop_firmware_updates">true</bool>
 
+    <!-- Whether to show the total screen time in Battery Usage. Enabled by default. -->
+    <bool name="config_enable_screen_time_on_battery_usage">true</bool>
 </resources>

@@ -230,7 +230,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
         if (df == null || mFragment == null) {
             return;
         }
-        df.showNow(mFragment.getChildFragmentManager(), "CurrentPin");
+        df.showNow(mFragment.getChildFragmentManager(), "PinDialog");
     }
 
     @NonNull

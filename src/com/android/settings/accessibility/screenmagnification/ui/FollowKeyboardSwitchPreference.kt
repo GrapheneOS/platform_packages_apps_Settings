@@ -17,13 +17,19 @@
 package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
+import android.hardware.input.InputManager
+import android.os.Handler
+import android.os.Looper
 import android.provider.Settings
 import com.android.settings.R
+import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
@@ -36,7 +42,33 @@ class FollowKeyboardSwitchPreference :
         R.string.accessibility_screen_magnification_follow_keyboard_title,
         R.string.accessibility_screen_magnification_follow_keyboard_summary,
     ),
-    PreferenceAvailabilityProvider {
+    PreferenceAvailabilityProvider,
+    PreferenceLifecycleProvider {
+    private var mInputDeviceListener: InputDeviceListener? = null
+
+    override fun onStart(context: PreferenceLifecycleContext) {
+        super.onStart(context)
+        if (Flags.enableMagnificationPreferenceDynamicUpdateViaInputListener()) {
+            val inputDeviceListener = InputDeviceListener(context, KEY)
+            mInputDeviceListener = inputDeviceListener
+            context
+                .getSystemService(InputManager::class.java)
+                ?.registerInputDeviceListener(inputDeviceListener, Handler(Looper.getMainLooper()))
+        }
+    }
+
+    override fun onStop(context: PreferenceLifecycleContext) {
+        super.onStop(context)
+        if (Flags.enableMagnificationPreferenceDynamicUpdateViaInputListener()) {
+            mInputDeviceListener?.let {
+                context
+                    .getSystemService(InputManager::class.java)
+                    ?.unregisterInputDeviceListener(it)
+                it.cancelPendingUpdates()
+                mInputDeviceListener = null
+            }
+        }
+    }
 
     override fun storage(context: Context): KeyValueStore = context.dataStore
 

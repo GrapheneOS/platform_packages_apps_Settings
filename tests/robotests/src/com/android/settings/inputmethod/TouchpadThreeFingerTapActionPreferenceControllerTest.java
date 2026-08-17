@@ -38,6 +38,7 @@ import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.ContentResolver;
 import android.content.Context;
+import android.provider.Settings;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.ApplicationInfo;
@@ -280,5 +281,23 @@ public class TouchpadThreeFingerTapActionPreferenceControllerTest {
             throw new RuntimeException(e);
         }
         assertEquals(expected, mController.getSummary().toString());
+    }
+
+    @Test
+    public void getDefaultAssistantTitle_whenGoogleAppAssistant_returnsLaunchGeminiString() {
+        Context context = ApplicationProvider.getApplicationContext();
+        String googleAssistantPackage = context.getString(
+                com.android.settings.R.string.config_google_assistant_package);
+        ComponentName assistantComponent =
+                new ComponentName(googleAssistantPackage, "dummyService");
+        Settings.Secure.putString(context.getContentResolver(), Settings.Secure.ASSISTANT,
+                assistantComponent.flattenToString());
+
+        CharSequence title = TouchpadThreeFingerTapUtils.getDefaultAssistantTitle(
+                context, mMockPackageManager);
+        CharSequence expected = context.getString(
+                com.android.settings.R.string.three_finger_tap_launch_gemini);
+
+        assertThat(title.toString()).isEqualTo(expected.toString());
     }
 }

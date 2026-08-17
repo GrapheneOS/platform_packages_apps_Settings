@@ -3740,6 +3740,8 @@
     <string name="provide_new_sim_pin_title">Set a new SIM PIN</string>
     <!-- Dialog for entering the SIM PIN, text. [CHAR LIMIT=NONE] -->
     <string name="provide_new_sim_pin">SIM PIN must be 4 to 8 digits</string>
+    <!-- Summary showing the hint about the SIM PIN length when invalid SIM PIN is entered. [CHAR LIMIT=NONE] -->
+    <string name="invalid_sim_pin_length_hint">SIM PIN must be 4 to 8 digits</string>
     <!-- Dialog for confirming the SIM PIN, title. [CHAR LIMIT=NONE] -->
     <string name="confirm_new_sim_pin_title">Re-enter your SIM PIN</string>
     <!-- Error message shown to the user if the confirmed PIN does not match the new PIN entered. [CHAR LIMIT=NONE] -->

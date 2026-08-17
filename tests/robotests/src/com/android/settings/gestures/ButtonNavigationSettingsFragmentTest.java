@@ -23,7 +23,6 @@ import static org.robolectric.Shadows.shadowOf;
 
 import android.content.Context;
 import android.content.pm.PackageInfo;
-import android.platform.test.annotations.RequiresFlagsEnabled;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 
@@ -49,7 +48,6 @@ public class ButtonNavigationSettingsFragmentTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(com.android.settings.flags.Flags.FLAG_CATALYST_SETTINGS_SEARCH)
     public void searchIndexer_getResources_isNull() {
         assertThat(ButtonNavigationSettingsFragment.SEARCH_INDEX_DATA_PROVIDER
                 .getXmlResourcesToIndex(mContext, true)).isNull();

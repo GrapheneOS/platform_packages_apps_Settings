@@ -424,7 +424,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Should display invalid PIN hint and remain on current PIN step
-                    onView(withText(R.string.sim_invalid_pin_hint))
+                    onView(withText(R.string.invalid_sim_pin_length_hint))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withText(R.string.sim_pin_change))
@@ -521,7 +521,7 @@ public class ControlAutoSimPinManagementFragmentTest {
 
                     // Dialog should dismiss immediately because SIM is blocked
                     Fragment dialog =
-                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
+                            fragment.getChildFragmentManager().findFragmentByTag("PinDialog");
                     assertThat(dialog).isNull();
                 });
     }
@@ -681,7 +681,7 @@ public class ControlAutoSimPinManagementFragmentTest {
 
                     // Verify no PIN dialog is shown on biometric failure
                     Fragment dialog =
-                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
+                            fragment.getChildFragmentManager().findFragmentByTag("PinDialog");
                     assertThat(dialog).isNull();
                 });
     }
@@ -911,7 +911,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Verify invalid format hint is shown
-                    onView(withText(R.string.sim_invalid_pin_hint))
+                    onView(withText(R.string.invalid_sim_pin_length_hint))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
 

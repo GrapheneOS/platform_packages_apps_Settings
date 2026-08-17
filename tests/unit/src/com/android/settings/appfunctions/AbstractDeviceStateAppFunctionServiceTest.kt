@@ -29,6 +29,7 @@ import com.android.settings.appfunctions.executors.DeviceStateExecutor
 import com.android.settings.metrics.toMetricsId
 import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
 import com.google.common.truth.Truth.assertThat
+import java.util.Locale
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.runBlocking
@@ -388,6 +389,28 @@ class AbstractDeviceStateAppFunctionServiceTest {
 
         val result2 = executeFunction(request)
         assertThat(result2.response).isNotNull()
+    }
+
+    @Test
+    fun englishContext_hasUSLocale() {
+        val defaultService =
+            object : AbstractDeviceStateAppFunctionService() {
+                override val metricsLogger: AppFunctionMetricsLoggerInterface
+                    get() = mockMetricsLogger
+
+                fun getTestEnglishContext(): Context = englishContext
+
+                init {
+                    attachBaseContext(ApplicationProvider.getApplicationContext<Context>())
+                    onCreate()
+                }
+            }
+        val englishConfig = defaultService.getTestEnglishContext().resources.configuration
+        assertThat(englishConfig.locales[0]).isEqualTo(Locale.US)
+        assertThat(defaultService.deviceStateMetadataProviderExecutors).isNotEmpty()
+        assertThat(defaultService.deviceStateItemProviderExecutors).isNotEmpty()
+        assertThat(defaultService.deviceStateScreenProviderExecutors).isNotEmpty()
+        assertThat(defaultService.deviceStateProviderExecutors).isNotEmpty()
     }
 
     private fun createRequest(functionId: String): ExecuteAppFunctionRequest {

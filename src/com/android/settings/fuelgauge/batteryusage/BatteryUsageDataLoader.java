@@ -96,17 +96,20 @@ public final class BatteryUsageDataLoader {
                 sFakeAppUsageEventsSupplier != null
                         ? sFakeAppUsageEventsSupplier.get()
                         : DataProcessor.getAppUsageEvents(context, userIdsSeries);
-        if (appUsageEvents == null) {
-            Log.w(TAG, "loadAppUsageData() returns null");
-            return;
-        }
         final List<AppUsageEvent> appUsageEventList =
-                sFakeUsageEventsListSupplier != null
-                        ? sFakeUsageEventsListSupplier.get()
-                        : DataProcessor.generateAppUsageEventListFromUsageEvents(
-                                context, appUsageEvents);
-        if (appUsageEventList == null || appUsageEventList.isEmpty()) {
-            Log.w(TAG, "loadAppUsageData() returns null or empty content");
+                DataProcessor.getCurrentAppOnTopEvents(context);
+        if (appUsageEvents != null) {
+            final List<AppUsageEvent> convertedEvents =
+                    sFakeUsageEventsListSupplier != null
+                            ? sFakeUsageEventsListSupplier.get()
+                            : DataProcessor.generateAppUsageEventListFromUsageEvents(
+                                    context, appUsageEvents);
+            if (convertedEvents != null) {
+                appUsageEventList.addAll(convertedEvents);
+            }
+        }
+        if (appUsageEventList.isEmpty()) {
+            Log.w(TAG, "loadAppUsageData() returns empty content");
             return;
         }
         final long elapsedTime = System.currentTimeMillis() - start;

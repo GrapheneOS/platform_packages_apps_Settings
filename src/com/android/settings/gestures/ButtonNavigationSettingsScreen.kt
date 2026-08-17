@@ -84,10 +84,7 @@ class ButtonNavigationSettingsScreen : PreferenceScreenMixin {
             title = R.string.button_navigation_settings_order_title,
         ) {
         override val keywords: Int
-            get() =
-                if (com.android.settings.flags.Flags.catalystSettingsSearch())
-                    R.string.keywords_button_navigation_settings_order
-                else 0
+            get() = R.string.keywords_button_navigation_settings_order
     }
 }
 // LINT.ThenChange(ButtonNavigationSettingsFragment.java, ButtonNavigationSettingsApiScreen.kt)
