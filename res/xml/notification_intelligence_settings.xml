@@ -30,6 +30,7 @@
         settings:searchable="false"
         android:selectable="false"
         app:lottie_cacheComposition="false"
+        settings:lottie_rawRes="@drawable/notification_intelligence_static"
         settings:dynamicColor="true"/>
 
     <PreferenceCategory
