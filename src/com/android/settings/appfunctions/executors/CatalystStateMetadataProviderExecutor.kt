@@ -323,13 +323,13 @@ constructor(
         val types = mutableMapOf<String, ItemizationType>()
         hierarchy.values.flatten().forEach { node ->
             (node.metadata as? ApiPreference<*, *>)?.let {
-                types[it.type.toItemizationType(context, apiContext).key] =
-                    it.type.toItemizationType(context, apiContext)
+                types[it.type.toItemizationType(englishContext, apiContext).key] =
+                    it.type.toItemizationType(englishContext, apiContext)
             }
         }
         hierarchy.keys.forEach { screenMetaData ->
             screenMetaData.keyParametersSchema?.getParameters()?.values?.forEach { param ->
-                val itemizationType = param.type.toItemizationType(context, apiContext)
+                val itemizationType = param.type.toItemizationType(englishContext, apiContext)
                 types[itemizationType.key] = itemizationType
             }
         }
@@ -352,7 +352,7 @@ constructor(
             val metadataProto =
                 try {
                     metadata.toProto(
-                        context,
+                        englishContext,
                         apiContext,
                         Binder.getCallingPid(),
                         Binder.getCallingUid(),
@@ -388,12 +388,12 @@ constructor(
             // the separator
             val hintText =
                 buildDescriptionParagraph(
-                    metadata.accessPreconditionsAsString(context),
-                    metadata.getPreconditionsAsString(context),
-                    metadata.setPreconditionsAsString(context),
-                    metadata.setWarningAsString(context),
-                    metadata.stableAccessPreconditionFailuresAsString(context, apiContext),
-                    metadata.stableSetPreconditionFailuresAsString(context, apiContext),
+                    metadata.accessPreconditionsAsString(englishContext),
+                    metadata.getPreconditionsAsString(englishContext),
+                    metadata.setPreconditionsAsString(englishContext),
+                    metadata.setWarningAsString(englishContext),
+                    metadata.stableAccessPreconditionFailuresAsString(englishContext, apiContext),
+                    metadata.stableSetPreconditionFailuresAsString(englishContext, apiContext),
                     separator = "\n",
                 )
             deviceStateItemMetadataList.add(
@@ -460,10 +460,13 @@ constructor(
                     // some text referring to that specific parameter which could confuse the
                     // agent.
                     if (isParameterized) ""
-                    else screenMetaData.getPreferenceScreenTitle(context)?.toString() ?: "",
-                    screenMetaData.getPreferencePurpose(context),
-                    screenMetaData.accessPreconditionsAsString(context),
-                    screenMetaData.stableAccessPreconditionFailuresAsString(context, apiContext),
+                    else screenMetaData.getPreferenceScreenTitle(englishContext)?.toString() ?: "",
+                    screenMetaData.getPreferencePurpose(englishContext),
+                    screenMetaData.accessPreconditionsAsString(englishContext),
+                    screenMetaData.stableAccessPreconditionFailuresAsString(
+                        englishContext,
+                        apiContext,
+                    ),
                 ),
             deviceStateItemsMetadata = deviceStateItemMetadataList,
             intentUri = launchingIntent,

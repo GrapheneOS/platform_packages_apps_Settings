@@ -393,8 +393,8 @@ constructor(
 
     private suspend fun PreferenceMetadata.getHint() =
         listOfNotNull(
-                resolvedAccessAndGetPreconditionsAsString(context, apiContext),
-                resolvedSetPreconditionsAsString(context, apiContext),
+                resolvedAccessAndGetPreconditionsAsString(englishContext, apiContext),
+                resolvedSetPreconditionsAsString(englishContext, apiContext),
             )
             .joinToString(". ")
 
