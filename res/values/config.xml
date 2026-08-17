@@ -1156,4 +1156,6 @@
     <!-- Whether to show the Firmware updates category and Available updates preference on desktop devices. -->
     <bool name="config_enable_desktop_firmware_updates">true</bool>
 
+    <!-- Whether to show the total screen time in Battery Usage. Enabled by default. -->
+    <bool name="config_enable_screen_time_on_battery_usage">true</bool>
 </resources>
