@@ -424,7 +424,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Should display invalid PIN hint and remain on current PIN step
-                    onView(withText(R.string.sim_invalid_pin_hint))
+                    onView(withText(R.string.invalid_sim_pin_length_hint))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withText(R.string.sim_pin_change))
@@ -911,7 +911,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Verify invalid format hint is shown
-                    onView(withText(R.string.sim_invalid_pin_hint))
+                    onView(withText(R.string.invalid_sim_pin_length_hint))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
 
