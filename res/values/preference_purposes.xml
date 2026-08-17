@@ -344,6 +344,8 @@
     <string name="accessibility_magnification_follow_typing_enabled_purpose" translatable="false">Whether the magnifier automatically follows the text cursor while typing</string>
     <string name="accessibility_magnification_joystick_enabled_purpose" translatable="false">accessibility_magnification_joystick_enabled</string>
     <string name="accessibility_magnification_magnify_nav_and_ime_purpose" translatable="false">Whether to zoom into the on-screen keyboard when using magnification</string>
+    <string name="accessibility_magnification_show_panel_button_purpose" translatable="false">Shows a button to quickly switch magnification settings</string>
+    <string name="accessibility_magnification_allow_diagonal_panning_purpose" translatable="false">Allow panning the magnified area in diagonal directions</string>
     <string name="accessibility_single_finger_panning_enabled_purpose" translatable="false">accessibility_single_finger_panning_enabled</string>
     <string name="magnification_preference_screen_animated_image_purpose" translatable="false">animated_image</string>
     <string name="magnification_preference_screen_html_description_purpose" translatable="false">html_description</string>

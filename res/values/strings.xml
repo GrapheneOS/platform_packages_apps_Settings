@@ -5932,17 +5932,17 @@
     <string name="accessibility_screen_magnification_follow_keyboard_title">Follow keyboard focus</string>
     <!-- Title for focus following keyboard focus preference for magnification. [CHAR LIMIT=none] -->
     <string name="accessibility_screen_magnification_follow_keyboard_summary">The magnifier follows the focused item as you navigate with your keyboard</string>
-    <!-- Title for accessibility magnifier preference allowing the magnification of the keyboard. [CHAR LIMIT=60] -->
+    <!-- Title for accessibility magnification preference allowing the magnification of the keyboard. [CHAR LIMIT=60] -->
     <string name="accessibility_screen_magnification_nav_ime_title">Magnify keyboard</string>
-    <!-- Summary for accessibility magnifier preference allowing the magnification of the keyboard. [CHAR LIMIT=none] -->
+    <!-- Summary for accessibility magnification preference allowing the magnification of the keyboard. [CHAR LIMIT=none] -->
     <string name="accessibility_screen_magnification_nav_ime_summary">Zoom into the keyboard to see emojis and letters when using full-screen magnification</string>
-    <!-- Summary for accessibility magnifier preference allowing the magnification of the keyboard. [CHAR LIMIT=none] -->
+    <!-- Summary for accessibility magnification preference allowing the magnification of the keyboard. [CHAR LIMIT=none] -->
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary">Unavailable while only magnifying part of the screen</string>
-    <!-- Title for accessibility magnifier preference where the magnifier never turns off while switching apps. [CHAR LIMIT=60] -->
+    <!-- Title for accessibility magnification preference where the magnifier never turns off while switching apps. [CHAR LIMIT=60] -->
     <string name="accessibility_screen_magnification_always_on_title">Keep on while switching apps</string>
-    <!-- Summary for accessibility magnifier preference where the magnifier never turns off while switching apps. [CHAR LIMIT=none] -->
+    <!-- Summary for accessibility magnification preference where the magnifier never turns off while switching apps. [CHAR LIMIT=none] -->
     <string name="accessibility_screen_magnification_always_on_summary">The magnifier stays on and zooms out when you switch apps</string>
-    <!-- Summary for accessibility magnifier preference where the always on toggle is unavailable while partial-only capability. [CHAR LIMIT=none] -->
+    <!-- Summary for accessibility magnification preference where the always on toggle is unavailable while partial-only capability. [CHAR LIMIT=none] -->
     <string name="accessibility_screen_magnification_always_on_unavailable_summary">Unavailable while only magnifying part of the screen</string>
     <!-- Title for accessibility on-screen joystick controller preference that controls magnification position. [CHAR LIMIT=35] -->
     <string name="accessibility_screen_magnification_joystick_title">Joystick</string>
@@ -5954,14 +5954,14 @@
     <string name="accessibility_screen_magnification_footer_learn_more_content_description">Learn more about magnification</string>
     <!-- Title for the accessibility preference screen to edit magnification area. [CHAR LIMIT=35] -->
     <string name="accessibility_magnification_mode_title">Magnification type</string>
-    <!-- Title for the accessibility magnifier preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=NONE] -->
+    <!-- Title for the accessibility magnification preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=NONE] -->
     <string name="accessibility_screen_magnification_show_panel_button_title">Show floating settings panel</string>
-    <!-- Purpose text for the accessibility magnifier preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=NONE] -->
-    <string name="accessibility_screen_magnification_show_panel_button_purpose">Shows a button to quickly switch magnification settings</string>
-    <!-- Summary for the accessibility magnifier preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=NONE] -->
+    <!-- Summary for the accessibility magnification preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=NONE] -->
     <string name="accessibility_screen_magnification_show_panel_button_summary">Show panel on top of content you are magnifying</string>
-    <!-- Summary for the accessibility magnifier preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=none] -->
+    <!-- Summary for the accessibility magnification preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=none] -->
     <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary">Unavailable while only magnifying part of the screen</string>
+    <!-- Title for the accessibility magnification preference to allow diagonal panning movement during window magnification mode. [DO NOT TRANSLATE] -->
+    <string name="accessibility_screen_magnification_allow_diagonal_panning_title" translatable="false">Allow diagonal panning</string>
     <!-- Message for the accessibility preference screen to edit magnification area dialog. [CHAR LIMIT=none] -->
     <string name="accessibility_magnification_area_settings_message">Magnify your full screen, a specific area, or switch between both options</string>
     <!-- Summary for the accessibility preference screen to edit full screen. [CHAR LIMIT=none] -->
