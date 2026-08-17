@@ -210,9 +210,19 @@ class AppFunctionMetricsLoggerTest {
                 callingPackageUid: Int,
                 latencyMillis: Long,
                 errorCode: Int,
+                preferenceKey: IntArray,
+                rawPreferenceKey: Array<String>,
             ) {
                 writtenEvents.add(
-                    LoggedEvent(atomId, functionId, callingPackageUid, latencyMillis, errorCode)
+                    LoggedEvent(
+                        atomId,
+                        functionId,
+                        callingPackageUid,
+                        latencyMillis,
+                        errorCode,
+                        preferenceKey,
+                        rawPreferenceKey,
+                    )
                 )
             }
 
@@ -232,5 +242,7 @@ class AppFunctionMetricsLoggerTest {
         val callingPackageUid: Int,
         val latencyMillis: Long,
         val errorCode: Int,
+        val preferenceKey: IntArray,
+        val rawPreferenceKey: Array<String>,
     )
 }

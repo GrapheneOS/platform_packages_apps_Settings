@@ -29,6 +29,7 @@ class AppFunctionMetricsLogger : AppFunctionMetricsLoggerInterface {
         callingPackage: String,
         latencyMs: Long,
         context: Context,
+        keys: List<String>,
     ) {
         val callingPackageUid = getCallingPackageUid(callingPackage, context)
         SettingsStatsLog.write(
@@ -37,6 +38,8 @@ class AppFunctionMetricsLogger : AppFunctionMetricsLoggerInterface {
             callingPackageUid,
             latencyMs,
             0, /* errorCode */
+            intArrayOf(),
+            emptyArray(),
         )
     }
 
@@ -45,6 +48,7 @@ class AppFunctionMetricsLogger : AppFunctionMetricsLoggerInterface {
         errorCode: Int,
         context: Context,
         functionType: Int?,
+        keys: List<String>,
     ) {
         val callingPackageUid = getCallingPackageUid(callingPackage, context)
         SettingsStatsLog.write(
@@ -53,6 +57,8 @@ class AppFunctionMetricsLogger : AppFunctionMetricsLoggerInterface {
             callingPackageUid,
             0, /* latencyMillis */
             errorCode,
+            intArrayOf(),
+            emptyArray(),
         )
     }
 
