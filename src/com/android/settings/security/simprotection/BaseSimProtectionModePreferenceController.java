@@ -194,7 +194,7 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
 
     private void showPinEntryDialog(EnterSimPinDialogFragment df) {
         if (mFragment != null) {
-            df.showNow(mFragment.getChildFragmentManager(), "CurrentPin");
+            df.showNow(mFragment.getChildFragmentManager(), "PinDialog");
         }
     }
 
