@@ -32,7 +32,10 @@ class ComputerControlAutomationPreferenceController(context: Context, key: Strin
     override fun getAvailabilityStatus(): Int {
         val hasFeature = mContext.packageManager.hasSystemFeature(FEATURE_COMPUTER_CONTROL)
         return if (
-            android.companion.virtualdevice.flags.Flags.computerControlAccess() && hasFeature
+            android.companion.virtualdevice.flags.Flags.computerControlAccess() &&
+                !(android.companion.virtualdevice.flags.Flags.computerControlConsentMigration() &&
+                    android.permission.flags.Flags.appInteractionAccessControlEnabled()) &&
+                hasFeature
         ) {
             AVAILABLE
         } else {
