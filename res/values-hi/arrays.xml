@@ -359,6 +359,18 @@
     <item msgid="4434319706635379779">"महत्वपूर्ण"</item>
     <item msgid="7582717864806562725">"?"</item>
   </string-array>
+    <!-- no translation found for color_filter_mode_names:0 (1371062195801038277) -->
+    <!-- no translation found for color_filter_mode_names:1 (7792834706388041802) -->
+    <!-- no translation found for color_filter_mode_names:2 (710093418454350037) -->
+    <!-- no translation found for color_filter_mode_names:3 (4347003279048256009) -->
+    <!-- no translation found for color_filter_mode_names:4 (2293045810894991691) -->
+    <!-- no translation found for color_filter_mode_names:5 (1393142365909723022) -->
+    <!-- no translation found for color_filter_mode_names:6 (5546598954430463173) -->
+    <!-- no translation found for color_filter_mode_names:7 (3716097892711020352) -->
+    <!-- no translation found for color_filter_mode_names:8 (6618536013969104962) -->
+    <!-- no translation found for color_filter_mode_names:9 (5019653854182523737) -->
+    <!-- no translation found for color_filter_mode_names:10 (5977136319777335159) -->
+    <!-- no translation found for color_filter_mode_names:11 (8063449413018889012) -->
   <string-array name="color_picker">
     <item msgid="7216413848731287689">"सायन"</item>
     <item msgid="5661027589207588703">"नीला"</item>
