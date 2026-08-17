@@ -97,7 +97,10 @@ fun Context.getSecurityAlgorithmName(@SecurityAlgorithm algorithm: Int): String 
  * @return A relative date string (e.g., "Today", "Yesterday") or a formatted absolute date string.
  * @receiver [Context] Used to retrieve localized string resources for "Today" and "Yesterday".
  */
-fun Context.getRelativeDateTitle(timestampMillis: Long, dateTimeFormat: String): String {
+fun Context.getRelativeDateTitle(
+    timestampMillis: Long,
+    dateTimeFormatter: DateTimeFormatter,
+): String {
     val zoneId = ZoneId.systemDefault()
     val targetDate = Instant.ofEpochMilli(timestampMillis).atZone(zoneId).toLocalDate()
 
@@ -108,17 +111,15 @@ fun Context.getRelativeDateTitle(timestampMillis: Long, dateTimeFormat: String):
         today -> resources.getString(R.string.today)
         yesterday -> resources.getString(R.string.yesterday)
         else -> {
-            timestampMillis.formatWith(
-                DateTimeFormatter.ofPattern(dateTimeFormat, Locale.getDefault())
-            )
+            timestampMillis.formatDateTimeDefault(dateTimeFormatter)
         }
     }
 }
 
 /** Groups security timelines by date string and sorts groups/items descending. */
-fun List<CellularSecurityTimeline>.groupByDateDescending(
-    dateFormatGroup: String
-): Map<String, List<CellularSecurityTimeline>> {
+fun List<CellularSecurityTimeline>.groupByDateDescending():
+    Map<String, List<CellularSecurityTimeline>> {
+    val dateFormatGroup = "yyyyMMdd"
     val formatter = DateTimeFormatter.ofPattern(dateFormatGroup)
 
     return this.sortedByDescending { it.timestampMillis }
@@ -131,4 +132,12 @@ fun Long.formatWith(formatter: DateTimeFormatter): String {
         .atZone(ZoneId.systemDefault())
         .toLocalDateTime()
         .format(formatter)
+}
+
+/** Formats a timestamp in milliseconds using the given DateTimeFormatter. */
+fun Long.formatDateTimeDefault(dateTimeFormatter: DateTimeFormatter): String {
+    val instant = Instant.ofEpochMilli(this)
+    val formatter =
+        dateTimeFormatter.withZone(ZoneId.systemDefault()).withLocale(Locale.getDefault())
+    return formatter.format(instant)
 }

@@ -20,8 +20,9 @@
 
     <com.android.settingslib.widget.TopIntroPreference
         android:key="cellular_security_prefs_top_intro"
-        android:title="@string/cellular_security_timeline_summary" />
-    <Preference
+        android:title="@string/cellular_security_timeline_summary"
+        app:controller="com.android.settings.network.telephony.cellularsecurity.SecurityTimelineSummaryController" />
+    <com.android.settingslib.widget.BulletPreference
         android:key="sim_name"
         app:controller="com.android.settings.network.telephony.cellularsecurity.SimNamePreferenceController" />
     <com.android.settingslib.widget.SettingsSpinnerPreference
@@ -31,8 +32,8 @@
         android:key="security_timeline_category"
         app:controller="com.android.settings.network.telephony.cellularsecurity.SecurityTimelineCategoryController" />
     <com.android.settingslib.widget.ZeroStatePreference
+        android:icon="@drawable/ic_no_events"
         android:key="zero_state_preference"
-        android:src="@drawable/ic_history"
-        android:title="@string/cellular_security_timeline_no_results_found"
+        android:title="@string/cellular_security_no_events_detected"
         app:controller="com.android.settings.network.telephony.cellularsecurity.SecurityTimelineZeroStatePreferenceController" />
 </PreferenceScreen>

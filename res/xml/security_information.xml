@@ -27,8 +27,8 @@
         android:key="security_info_preference_category"
         app:controller="com.android.settings.network.telephony.cellularsecurity.SecurityInfoPreferenceCategoryController" />
     <com.android.settingslib.widget.ZeroStatePreference
+        android:icon="@drawable/ic_no_events"
         android:key="zero_state_preference"
-        android:src="@drawable/ic_history"
-        android:title="@string/cellular_security_timeline_no_results_found"
+        android:title="@string/cellular_security_no_events_detected"
         app:controller="com.android.settings.network.telephony.cellularsecurity.SecurityInfoZeroStatePreferenceController" />
 </PreferenceScreen>

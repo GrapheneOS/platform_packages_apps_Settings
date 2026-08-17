@@ -38,8 +38,8 @@
         <Preference
             android:fragment="com.android.settings.network.telephony.cellularsecurity.SecurityTimelineFragment"
             android:key="security_timeline"
-            android:summary="@string/cellular_security_security_timeline_summary"
-            android:title="@string/cellular_security_security_timeline_title"
+            android:summary="@string/network_security_item_timeline_summary"
+            android:title="@string/cellular_security_timeline_title"
             settings:controller="com.android.settings.network.telephony.cellularsecurity.CellularSecurityAlgorithmController" />
     </PreferenceCategory>
     <PreferenceCategory

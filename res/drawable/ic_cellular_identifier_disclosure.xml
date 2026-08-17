@@ -14,13 +14,12 @@
     limitations under the License.
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="40dp"
-    android:height="40dp"
-    android:viewportWidth="40"
-    android:viewportHeight="40"
-    android:tint="?attr/colorControlNormal">
-
-  <path
-      android:fillColor="@android:color/white"
-      android:pathData="M20,25L24,21L22.6,19.6L21,21.15V17H19V21.15L17.4,19.6L16,21L20,25ZM12,30V16L18,10H28V30H12ZM14,28H26V12H18.85L14,16.85V28ZM14,28H18.85H26H14Z" />
+    android:width="24dp"
+    android:height="24dp"
+    android:tint="?android:attr/colorControlNormal"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,17L16,13L14.6,11.6L13,13.15V9H11V13.15L9.4,11.6L8,13L12,17ZM4,22V8L10,2H20V22H4ZM6,20H18V4H10.85L6,8.85V20ZM6,20H10.85H18H6Z" />
 </vector>
