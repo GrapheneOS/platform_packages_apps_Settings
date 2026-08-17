@@ -45,6 +45,13 @@ public interface BiometricsFeatureProvider {
      */
     default void clearSnoozeState() {}
 
+    /**
+     * Clears the current snooze period state after a warning has resurfaced,
+     * so that {@link #isSnoozeExpired()} returns {@code false} until the next dismissal,
+     * while preserving the historical dismissal count.
+     */
+    default void clearCurrentSnoozeState() {}
+
     /** Notifies that the action of an issue is launched */
     void notifySafetyIssueActionLaunched();
 

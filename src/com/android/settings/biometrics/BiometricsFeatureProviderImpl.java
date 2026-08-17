@@ -69,6 +69,14 @@ public class BiometricsFeatureProviderImpl implements BiometricsFeatureProvider 
     }
 
     @Override
+    public void clearCurrentSnoozeState() {
+        if (!Flags.biometricsNudge()) {
+            return;
+        }
+        mController.clearCurrentSnoozeState();
+    }
+
+    @Override
     public void notifySafetyIssueActionLaunched() {
     }
 
