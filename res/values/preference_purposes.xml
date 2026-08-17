@@ -1066,6 +1066,7 @@
     <string name="contacts_search_preference_availability" translatable="false">Whether the functionality of work apps showing up in search is available or not.</string>
     <string name="contacts_search_set_precondition" translatable="false">Requirements for toggling whether work apps show up in personal apps search.</string>
     <string name="auto_rotate_preference_purpose" translatable="false">Whether automatic screen rotation is enabled.</string>
+    <string name="face_based_auto_rotate_preference_purpose" translatable="false">Whether camera-based face detection screen rotation is enabled.</string>
     <string name="gesture_double_tap_screen_to_sleep_screen_purpose" translatable="false">Allows the user to locate the double tap to sleep gesture settings page.</string>
     <string name="gesture_double_tap_screen_to_sleep_switch_purpose" translatable="false">Allows the user to enable or disable the feature that turns the screen off when double tapping an empty space on the lock screen or home screen.</string>
 
