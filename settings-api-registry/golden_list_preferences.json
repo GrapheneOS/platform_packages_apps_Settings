@@ -22,857 +22,696 @@
   },
   {
     "preference_key": "accessibility_autoclick_cursor_area_size",
-    "file_name": "AutoclickScreen.kt",
     "screen_key": "autoclick_preference",
+    "file_name": "AutoclickCursorAreaSizePreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "accessibility_autoclick_ignore_minor_cursor_movement",
-    "file_name": "AutoclickScreen.kt",
+    "preference_key": "accessibility_autoclick_delay",
     "screen_key": "autoclick_preference",
+    "file_name": "AutoclickDelayPreference.kt",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "accessibility_autoclick_enabled",
+    "screen_key": "autoclick_preference",
+    "file_name": "AutoclickMainSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "accessibility_autoclick_ignore_minor_cursor_movement",
+    "screen_key": "autoclick_preference",
+    "file_name": "AutoclickIgnoreMinorCursorMovementPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "accessibility_autoclick_revert_to_left_click",
-    "file_name": "AutoclickScreen.kt",
     "screen_key": "autoclick_preference",
+    "file_name": "AutoclickRevertToLeftClickPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "accessibility_button_mode",
-    "file_name": "ButtonShortcutSettingScreen.kt",
     "screen_key": "accessibility_button_preference",
+    "file_name": "ButtonLocationPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "accessibility_captioning_enabled",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_preference_screen",
+    "file_name": "CaptioningMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "accessibility_captioning_locale",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_more_options",
+    "file_name": "CaptionLocalePreference.kt",
     "writable": true,
     "type": "string"
   },
   {
-    "preference_key": "accessibility_control_timeout",
-    "file_name": "ActionTimeoutApiScreen.kt",
-    "screen_key": "api_accessibility_control_timeout_preference_fragment",
-    "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "accessibility_control_timeout_10secs",
-    "file_name": "ActionTimeoutSettingsScreen.kt",
-    "screen_key": "accessibility_control_timeout_preference_fragment",
+    "preference_key": "accessibility_display_daltonizer_enabled",
+    "screen_key": "daltonizer_preference",
+    "file_name": "ColorCorrectionMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "accessibility_control_timeout_1min",
-    "file_name": "ActionTimeoutSettingsScreen.kt",
-    "screen_key": "accessibility_control_timeout_preference_fragment",
+    "preference_key": "accessibility_display_daltonizer_saturation_level",
+    "screen_key": "daltonizer_preference",
+    "file_name": "IntensityPreference.kt",
     "writable": true,
-    "type": "boolean"
+    "type": "integer"
   },
   {
-    "preference_key": "accessibility_control_timeout_2mins",
-    "file_name": "ActionTimeoutSettingsScreen.kt",
-    "screen_key": "accessibility_control_timeout_preference_fragment",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "accessibility_control_timeout_30secs",
-    "file_name": "ActionTimeoutSettingsScreen.kt",
-    "screen_key": "accessibility_control_timeout_preference_fragment",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "accessibility_control_timeout_default",
-    "file_name": "ActionTimeoutSettingsScreen.kt",
-    "screen_key": "accessibility_control_timeout_preference_fragment",
+    "preference_key": "accessibility_display_inversion_enabled",
+    "screen_key": "toggle_inversion_preference",
+    "file_name": "ColorInversionMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "accessibility_floating_menu_fade_enabled",
-    "file_name": "ButtonShortcutSettingScreen.kt",
     "screen_key": "accessibility_button_preference",
+    "file_name": "FloatingMenuFadePreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "accessibility_floating_menu_opacity",
-    "file_name": "ButtonShortcutSettingScreen.kt",
     "screen_key": "accessibility_button_preference",
+    "file_name": "FloatingMenuTransparencyPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "accessibility_floating_menu_size",
-    "file_name": "ButtonShortcutSettingScreen.kt",
     "screen_key": "accessibility_button_preference",
+    "file_name": "ButtonSizePreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "accessibility_magnification_joystick_enabled",
-    "file_name": "MagnificationScreen.kt",
+    "preference_key": "accessibility_magnification_always_on_enabled",
     "screen_key": "magnification_preference_screen",
+    "file_name": "AlwaysOnSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "accessibility_magnification_capability",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "MagnificationModePreference.kt",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "accessibility_magnification_cursor_following_mode",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "CursorFollowingPreference.kt",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "accessibility_magnification_follow_keyboard_enabled",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "FollowKeyboardSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "accessibility_magnification_follow_typing_enabled",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "FollowTypingSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "accessibility_magnification_joystick_enabled",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "JoystickSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "accessibility_magnification_magnify_nav_and_ime",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "MagnifyKeyboardSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "accessibility_magnification_panel_button_enabled",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "ShowPanelButtonSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "accessibility_shortcut_on_lock_screen",
+    "screen_key": "accessibility_shortcuts_preference_screen",
+    "file_name": "VolumeKeysShortcutLockScreenPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "accessibility_single_finger_panning_enabled",
-    "file_name": "MagnificationScreen.kt",
     "screen_key": "magnification_preference_screen",
+    "file_name": "OneFingerPanningSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "accessibility_text_cursor_blink_interval_ms",
-    "file_name": "ColorAndMotionScreen.kt",
     "screen_key": "accessibility_color_and_motion",
+    "file_name": "TextCursorBlinkRatePreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "accounts_and_backup_accounts_category",
-    "file_name": "AccountsAndBackupScreen.kt",
-    "screen_key": "top_level_accounts_and_backup",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "accounts_and_backup_backup_category",
-    "file_name": "AccountsAndBackupScreen.kt",
-    "screen_key": "top_level_accounts_and_backup",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "active_supervision_apps_group",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
+    "preference_key": "adaptive_sleep",
+    "screen_key": "screen_timeout",
+    "file_name": "AdaptiveSleepPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "airplane_mode_on",
-    "file_name": "NetworkDashboardScreen.kt",
     "screen_key": "network_provider_and_internet_screen",
+    "file_name": "AirplaneModeTogglePreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "airplane_mode_sync",
-    "file_name": "AirplaneModeSettingsScreen.kt",
     "screen_key": "airplane_mode_settings",
+    "file_name": "AirplaneModeSyncPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "alarm_vibration_intensity",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "AlarmVibrationIntensitySliderPreference.kt",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "alarm_volume",
+    "screen_key": "sound_screen",
+    "file_name": "AlarmVolumePreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "ambient_display_always_on_key",
-    "file_name": "AmbientDisplayAlwaysOnPreferenceScreen.kt",
-    "screen_key": "scr_always_on_display",
+    "screen_key": "ambient_display_always_on_screen",
+    "file_name": "AmbientDisplayMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "ambient_volume",
-    "file_name": "HearingDeviceControlApiScreen.kt",
-    "screen_key": "hearing_device_control",
+    "preference_key": "animator_duration_scale",
+    "screen_key": "accessibility_color_and_motion",
+    "file_name": "RemoveAnimationsPreference.kt",
     "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "aoc_footer",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "apn_and_protection_container",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "app_bubble_setting",
-    "file_name": "AppBubbleNotificationSettingsApiScreen.kt",
-    "screen_key": "app_bubble_notification_settings",
-    "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "app_store_filters_footer",
-    "file_name": "SupervisionAppStoreFiltersScreen.kt",
-    "screen_key": "supervision_app_store_filters",
-    "writable": false,
-    "type": "-"
+    "type": "boolean"
   },
   {
     "preference_key": "apply_ramping_ringer",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "RampingRingerVibrationSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "auto_brightness_entry_preference",
-    "file_name": "AutoBrightnessScreen.kt",
-    "screen_key": "scr_adaptive_brightness",
+    "preference_key": "assistant_volume",
+    "screen_key": "sound_screen",
+    "file_name": "AssistantVolumePreference.kt",
     "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "autoclick_shortcut_preference",
-    "file_name": "AutoclickScreen.kt",
-    "screen_key": "autoclick_preference",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "available_parent_supervision_apps_group",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "available_supervision_apps_group",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "background_usage_allowability_switch",
-    "file_name": "PowerBackgroundUsageDetailScreen.kt",
-    "screen_key": "power_background_usage_detail",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "basic_battery_saver",
-    "file_name": "BatterySaverScreen.kt",
-    "screen_key": "battery_saver_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "battery_header",
-    "file_name": "PowerUsageSummaryScreen.kt",
-    "screen_key": "power_usage_summary_screen",
-    "writable": false,
     "type": "integer"
   },
   {
-    "preference_key": "battery_percentage",
-    "file_name": "StatusBarSettingsSystemApiScreen.kt",
-    "screen_key": "status_bar_settings_system_screen",
+    "preference_key": "autoclick_shortcut_preference",
+    "screen_key": "autoclick_preference",
+    "file_name": "AutoClickShortcutPreference.kt",
     "writable": true,
     "type": "boolean"
+  },
+  {
+    "preference_key": "base_band",
+    "screen_key": "firmware_version",
+    "file_name": "BasebandVersionPreference.kt",
+    "writable": false,
+    "type": "string"
   },
   {
     "preference_key": "battery_saver",
-    "file_name": "BatterySaverScreen.kt",
     "screen_key": "battery_saver_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "bluetooth_auto_on_settings_toggle",
-    "file_name": "BluetoothDashboardScreenApi.kt",
-    "screen_key": "api_bluetooth_switchbar_screen",
+    "file_name": "BatterySaverPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "bluetooth_screen_bt_pair_rename_devices",
-    "file_name": "BluetoothDashboardScreen.kt",
     "screen_key": "bluetooth_switchbar_screen",
+    "file_name": "BluetoothDeviceRenamePreference.kt",
     "writable": false,
     "type": "string"
   },
   {
     "preference_key": "brightness",
-    "file_name": "DisplayScreen.kt",
     "screen_key": "display_settings_screen",
+    "file_name": "BrightnessLevelPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "button_order",
-    "file_name": "ButtonNavigationSettingsApiScreen.kt",
-    "screen_key": "api_button_navigation_settings_page",
+    "preference_key": "call_volume",
+    "screen_key": "sound_screen",
+    "file_name": "CallVolumePreference.kt",
     "writable": true,
-    "type": "-"
+    "type": "integer"
   },
   {
-    "preference_key": "button_order_group",
-    "file_name": "ButtonNavigationSettingsScreen.kt",
-    "screen_key": "button_navigation_settings_page",
-    "writable": false,
-    "type": "-"
+    "preference_key": "camera_flash_notification",
+    "screen_key": "flash_notifications",
+    "file_name": "CameraFlashSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "captioning_background_color",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionBackgroundColorPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "captioning_background_opacity",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionBackgroundOpacityPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "captioning_edge_color",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionEdgeColorPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "captioning_edge_type",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionEdgeTypePreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "captioning_font_size",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionFontSizePreference.kt",
     "writable": true,
     "type": "string"
   },
   {
     "preference_key": "captioning_foreground_color",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionTextColorPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "captioning_foreground_opacity",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionTextOpacityPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "captioning_preset",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionStylePreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "captioning_typeface",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionFontFamilyPreference.kt",
     "writable": true,
     "type": "string"
   },
   {
     "preference_key": "captioning_window_color",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionWindowColorPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "captioning_window_opacity",
-    "file_name": "CaptioningScreens.kt",
     "screen_key": "captioning_appearance",
+    "file_name": "CaptionWindowOpacityPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "configure_network_settings_preference",
-    "file_name": "ConfigureWifiScreen.kt",
-    "screen_key": "configure_network_settings",
-    "writable": false,
-    "type": "string"
+    "preference_key": "charging_sounds_enabled",
+    "screen_key": "sound_screen",
+    "file_name": "ChargingSoundPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
-    "preference_key": "conversations_preference",
-    "file_name": "ConversationListScreen.kt",
-    "screen_key": "conversations",
-    "writable": false,
-    "type": "string"
+    "preference_key": "color_inversion_shortcut_key",
+    "screen_key": "toggle_inversion_preference",
+    "file_name": "AccessibilityShortcutPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
-    "preference_key": "copyright",
-    "file_name": "LegalSettingsScreen.kt",
-    "screen_key": "legal_information",
-    "writable": false,
-    "type": "-"
+    "preference_key": "daltonizer_shortcut_key",
+    "screen_key": "daltonizer_preference",
+    "file_name": "AccessibilityShortcutPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
-    "preference_key": "data_usage_summary_preference",
-    "file_name": "DataUsageListScreen.kt",
-    "screen_key": "data_usage_summary",
-    "writable": false,
-    "type": "string"
+    "preference_key": "dark_ui_activated",
+    "screen_key": "dark_ui_mode",
+    "file_name": "DarkModeMainSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
-    "preference_key": "date_time_settings_preference",
-    "file_name": "DateTimeSettingsScreen.kt",
-    "screen_key": "date_time_settings",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "desktop_os_version",
-    "file_name": "FirmwareVersionScreen.kt",
-    "screen_key": "firmware_version",
-    "writable": false,
+    "preference_key": "dark_ui_auto_mode",
+    "screen_key": "dark_ui_mode",
+    "file_name": "DarkModeSchedulePreference.kt",
+    "writable": true,
     "type": "string"
   },
   {
     "preference_key": "device_state_interact_across_profiles_settings_switch",
-    "file_name": "InteractAcrossProfilesAppDetailScreen.kt",
     "screen_key": "special_access_interact_across_profiles_app_detail",
-    "writable": "False",
-    "type": "boolean"
-  },
-  {
-    "preference_key": "device_state_notification_access_alerting_preference",
-    "file_name": "AppInfoNotificationAccessScreen.kt",
-    "screen_key": "device_state_app_info_notification_access",
+    "file_name": "InteractAcrossProfilesMainSwitch.kt",
     "writable": false,
     "type": "boolean"
   },
   {
-    "preference_key": "device_state_notification_access_approval_preference",
-    "file_name": "AppInfoNotificationAccessScreen.kt",
-    "screen_key": "device_state_app_info_notification_access",
-    "writable": false,
+    "preference_key": "disable_window_blurs",
+    "screen_key": "accessibility_color_and_motion",
+    "file_name": "BlurSwitchPreference.kt",
+    "writable": true,
     "type": "boolean"
-  },
-  {
-    "preference_key": "device_state_notification_access_conversations_preference",
-    "file_name": "AppInfoNotificationAccessScreen.kt",
-    "screen_key": "device_state_app_info_notification_access",
-    "writable": false,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "device_state_notification_access_ongoing_preference",
-    "file_name": "AppInfoNotificationAccessScreen.kt",
-    "screen_key": "device_state_app_info_notification_access",
-    "writable": false,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "device_state_notification_access_silent_preference",
-    "file_name": "AppInfoNotificationAccessScreen.kt",
-    "screen_key": "device_state_app_info_notification_access",
-    "writable": false,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "display_category",
-    "file_name": "AccessibilityScreen.kt",
-    "screen_key": "top_level_accessibility",
-    "writable": false,
-    "type": "-"
   },
   {
     "preference_key": "display_size",
-    "file_name": "TextReadingScreen.kt",
     "screen_key": "text_reading_options",
+    "file_name": "DisplaySizePreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "eid_info",
-    "file_name": "MyDeviceInfoScreen.kt",
-    "screen_key": "my_device_info_pref_screen",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "enabled_networks_key",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "enabled_state_container",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "extreme_battery_saver",
-    "file_name": "BatterySaverScreen.kt",
-    "screen_key": "battery_saver_screen",
+    "preference_key": "dock_sounds_enabled",
+    "screen_key": "sound_screen",
+    "file_name": "DockingSoundPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "flash_notifications_preference",
-    "file_name": "FlashNotificationsScreen.kt",
-    "screen_key": "flash_notifications",
-    "writable": false,
-    "type": "string"
+    "preference_key": "double_tap_power_button_gesture_enabled",
+    "screen_key": "gesture_double_tap_power_input_summary",
+    "file_name": "DoubleTapPowerMainSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "dtmf_tone",
+    "screen_key": "sound_screen",
+    "file_name": "DialPadTonePreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "enable_bluetooth_tethering",
+    "screen_key": "tether_settings",
+    "file_name": "BluetoothTetherSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "enable_wifi_wakeup",
+    "screen_key": "configure_network_settings",
+    "file_name": "WifiWakeupSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "font_size",
-    "file_name": "TextReadingScreen.kt",
     "screen_key": "text_reading_options",
+    "file_name": "FontSizePreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "font_weight_adjustment",
-    "file_name": "TextReadingScreen.kt",
     "screen_key": "text_reading_options",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "gesture_double_power_tap_app",
-    "file_name": "DoubleTapPowerApiFirstScreen.kt",
-    "screen_key": "api_double_tap_power_screen",
-    "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "gesture_system_navigation_input_summary_preference",
-    "file_name": "SystemNavigationGestureScreen.kt",
-    "screen_key": "gesture_system_navigation_input_summary",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "global_bubbles_toggle",
-    "file_name": "BubbleNotificationSettingsApiScreen.kt",
-    "screen_key": "api_bubble_notification_settings_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "handwriting_switch",
-    "file_name": "StylusUsiDetailsApiScreen.kt",
-    "screen_key": "stylus_usi_details_api_screen",
+    "file_name": "BoldTextPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "haptic_feedback_intensity",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "TouchVibrationIntensitySliderPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
+    "preference_key": "hardware_info_device_model",
+    "screen_key": "device_model",
+    "file_name": "DeviceModelPreference.kt",
+    "writable": false,
+    "type": "string"
+  },
+  {
+    "preference_key": "hardware_info_device_revision",
+    "screen_key": "device_model",
+    "file_name": "HardwareVersionPreference.kt",
+    "writable": false,
+    "type": "string"
+  },
+  {
     "preference_key": "hearing_aid",
-    "file_name": "HearingDevicesScreen.kt",
     "screen_key": "hearing_devices",
+    "file_name": "HearingAidCompatibilitySwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "hearing_aids_shortcut_preference",
-    "file_name": "HearingDevicesScreen.kt",
     "screen_key": "hearing_devices",
+    "file_name": "HearingDeviceShortcutPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "hearing_device_media_routing",
-    "file_name": "HearingDevicesScreen.kt",
     "screen_key": "hearing_devices",
+    "file_name": "HearingDeviceAudioRoutingSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "hearing_device_notification_routing",
-    "file_name": "HearingDevicesScreen.kt",
     "screen_key": "hearing_devices",
+    "file_name": "HearingDeviceAudioRoutingSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "hearing_device_ringtone_alarm_routing",
-    "file_name": "HearingDevicesScreen.kt",
     "screen_key": "hearing_devices",
+    "file_name": "HearingDeviceAudioRoutingSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "high_text_contrast_enabled",
-    "file_name": "TextReadingScreen.kt",
     "screen_key": "text_reading_options",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "ignore_button",
-    "file_name": "StylusUsiDetailsApiScreen.kt",
-    "screen_key": "stylus_usi_details_api_screen",
+    "file_name": "OutlineTextPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "imei_info1",
-    "file_name": "MyDeviceInfoScreen.kt",
     "screen_key": "my_device_info_pref_screen",
+    "file_name": "ImeiPreference.kt",
     "writable": false,
     "type": "string"
   },
   {
-    "preference_key": "imei_info2",
-    "file_name": "MyDeviceInfoScreen.kt",
-    "screen_key": "my_device_info_pref_screen",
-    "writable": false,
-    "type": "string"
+    "preference_key": "incall_power_button_behavior",
+    "screen_key": "system_controls_preference_screen",
+    "file_name": "PowerButtonEndsCallPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
-    "preference_key": "installed_apps_group",
-    "file_name": "SupervisionManageAllAppsScreen.kt",
-    "screen_key": "supervision_manage_all_apps",
+    "preference_key": "kernel_version",
+    "screen_key": "firmware_version",
+    "file_name": "KernelVersionPreference.kt",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
     "preference_key": "keyboard_vibration_enabled",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "KeyboardVibrationSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "keyboard_vibration_intensity",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "KeyboardVibrationIntensitySliderPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "legal_source_code",
-    "file_name": "LegalSettingsScreen.kt",
-    "screen_key": "legal_information",
+    "preference_key": "location_main_switch",
+    "screen_key": "location_settings",
+    "file_name": "LocationMainSwitch.kt",
     "writable": false,
-    "type": "-"
+    "type": "boolean"
   },
   {
-    "preference_key": "license",
-    "file_name": "LegalSettingsScreen.kt",
-    "screen_key": "legal_information",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "lockscreen_from_display_settings_preference",
-    "file_name": "LockScreenPreferenceScreen.kt",
-    "screen_key": "scr_lockscreen_from_display_settings",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "measurement_system_item_preference",
-    "file_name": "MeasurementSystemApiFirstScreen.kt",
-    "screen_key": "regional_preference_measurement_system",
+    "preference_key": "lockscreen_sounds_enabled",
+    "screen_key": "sound_screen",
+    "file_name": "ScreenLockSoundPreference.kt",
     "writable": true,
-    "type": "-"
+    "type": "boolean"
+  },
+  {
+    "preference_key": "long_press_timeout",
+    "screen_key": "tap_assistance_preference_screen",
+    "file_name": "LongPressTimeoutPreference.kt",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "magnification_shortcut_preference",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "AccessibilityShortcutPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "master_mono",
+    "screen_key": "audio_adjustment_preference_screen",
+    "file_name": "MonoAudioPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "media_controls_lock_screen",
-    "file_name": "MediaControlsScreen.kt",
     "screen_key": "media_controls",
+    "file_name": "MediaControlsLockscreenSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "media_vibration_intensity",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "MediaVibrationIntensitySliderPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "mobile_network_spn",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
-    "writable": false,
-    "type": "string"
+    "preference_key": "media_volume",
+    "screen_key": "sound_screen",
+    "file_name": "MediaVolumePreference.kt",
+    "writable": true,
+    "type": "integer"
   },
   {
-    "preference_key": "mobile_network_state",
-    "file_name": "SimStatusApiScreen.kt",
-    "screen_key": "api_sim_status",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "mute_icon",
-    "file_name": "StatusBarSettingsSystemApiScreen.kt",
-    "screen_key": "status_bar_settings_system_screen",
+    "preference_key": "mobile_data",
+    "screen_key": "mobile_network_list",
+    "file_name": "MobileDataPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "navbar_order_preference_default",
-    "file_name": "ButtonNavigationSettingsScreen.kt",
-    "screen_key": "button_navigation_settings_page",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "navbar_order_preference_reverse",
-    "file_name": "ButtonNavigationSettingsScreen.kt",
-    "screen_key": "button_navigation_settings_page",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "network_mode_imei_info",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
+    "preference_key": "module_version",
+    "screen_key": "firmware_version",
+    "file_name": "MainlineModuleVersionPreference.kt",
     "writable": false,
     "type": "string"
   },
   {
-    "preference_key": "network_provider",
-    "file_name": "SimStatusApiScreen.kt",
-    "screen_key": "api_sim_status",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "nfc_and_payment_settings_preference",
-    "file_name": "NfcAndPaymentScreen.kt",
-    "screen_key": "nfc_and_payment_settings",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "night_display_preference",
-    "file_name": "NightDisplayScreen.kt",
-    "screen_key": "night_display",
+    "preference_key": "notification_sound_enabled",
+    "screen_key": "sound_screen",
+    "file_name": "NotificationSoundEnabledPreference.kt",
     "writable": true,
     "type": "boolean"
-  },
-  {
-    "preference_key": "notification_bubbles_preference",
-    "file_name": "BubbleNotificationScreen.kt",
-    "screen_key": "notification_bubbles",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "notification_icons_status",
-    "file_name": "StatusBarSettingsNotificationApiScreen.kt",
-    "screen_key": "status_bar_settings_notification_screen",
-    "writable": true,
-    "type": "-"
   },
   {
     "preference_key": "notification_vibration_intensity",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "NotificationVibrationIntensitySliderPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "numbering_system_preference",
-    "file_name": "NumberingSystemLocaleListApiFirstScreen.kt",
-    "screen_key": "regional_preference_numbering_system",
+    "preference_key": "notification_volume",
+    "screen_key": "sound_screen",
+    "file_name": "NotificationVolumePreference.kt",
     "writable": true,
-    "type": "-"
+    "type": "integer"
   },
   {
-    "preference_key": "parent_app",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
+    "preference_key": "os_build_number",
+    "screen_key": "firmware_version",
+    "file_name": "SimpleBuildNumberPreference.kt",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
-    "preference_key": "phone_number",
-    "file_name": "SimStatusApiScreen.kt",
-    "screen_key": "api_sim_status",
+    "preference_key": "os_firmware_version",
+    "screen_key": "firmware_version",
+    "file_name": "FirmwareVersionDetailPreference.kt",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
-    "preference_key": "pin_management_group",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "preset",
-    "file_name": "HearingDeviceControlApiScreen.kt",
-    "screen_key": "hearing_device_control",
+    "preference_key": "peak_refresh_rate",
+    "screen_key": "display_settings_screen",
+    "file_name": "PeakRefreshRateSwitchPreference.kt",
     "writable": true,
-    "type": "-"
+    "type": "boolean"
   },
   {
     "preference_key": "prf_24_hour_data",
     "file_name": "DateTimeSettingsApiScreen.kt",
     "screen_key": "api_date_time_settings",
     "writable": true,
-    "type": "string"
+    "type": "selector"
   },
   {
-    "preference_key": "prf_accessibility_autoclick_delay",
-    "file_name": "AutoclickScreen.kt",
-    "screen_key": "autoclick_preference",
+    "preference_key": "prf_accessibility_control_timeout",
+    "file_name": "ActionTimeoutApiScreen.kt",
+    "screen_key": "api_accessibility_control_timeout_preference_fragment",
     "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "prf_accessibility_autoclick_enabled",
-    "file_name": "AutoclickScreen.kt",
-    "screen_key": "autoclick_preference",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_accessibility_shortcut_on_lockscreen_enabled",
-    "file_name": "ShortcutsSettingsScreen.kt",
-    "screen_key": "accessibility_shortcuts_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_adaptive_battery_enabled",
-    "file_name": "AdaptiveBatteryScreen.kt",
-    "screen_key": "adaptive_battery_entry",
-    "writable": true,
-    "type": "boolean"
+    "type": "enum<ActionTimeoutOption>"
   },
   {
     "preference_key": "prf_adaptive_brightness_enabled",
@@ -896,39 +735,11 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_adaptive_haptics_enabled",
-    "file_name": "AdaptiveVibrationScreen.kt",
-    "screen_key": "adaptive_vibration_settings",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_adaptive_timeout_enabled",
-    "file_name": "ScreenTimeoutScreen.kt",
-    "screen_key": "screen_timeout",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_adaptive_touch_sensitivity_enabled",
-    "file_name": "TouchSensitivityScreen.kt",
-    "screen_key": "scr_touch_sensitivity",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
     "preference_key": "prf_add_users_when_locked_enabled",
     "file_name": "UserSettingsScreenApi.kt",
     "screen_key": "user_settings_screen",
     "writable": true,
     "type": "boolean"
-  },
-  {
-    "preference_key": "prf_alarm_volume",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
-    "type": "integer"
   },
   {
     "preference_key": "prf_allow_app_notification_enabled",
@@ -959,25 +770,32 @@
     "type": "boolean"
   },
   {
+    "preference_key": "prf_app_bubble_notification",
+    "file_name": "AppBubbleNotificationSettingsApiScreen.kt",
+    "screen_key": "app_bubble_notification_settings",
+    "writable": true,
+    "type": "enum<BubbleOption>"
+  },
+  {
     "preference_key": "prf_app_launch_mode_selector",
     "file_name": "AppLaunchApiScreen.kt",
     "screen_key": "launch_by_default",
     "writable": true,
-    "type": "-"
+    "type": "enum<AppLaunchMode>"
   },
   {
     "preference_key": "prf_app_name_list",
     "file_name": "AllAppListApiScreen.kt",
     "screen_key": "all_app_list_screen",
     "writable": false,
-    "type": "-"
+    "type": "enum<getCachedOptions>"
   },
   {
     "preference_key": "prf_app_size_value",
     "file_name": "AppStorageSettingsScreenApi.kt",
     "screen_key": "api_app_storage_settings",
     "writable": false,
-    "type": "-"
+    "type": "integer"
   },
   {
     "preference_key": "prf_app_unrestricted_mobile_data_enabled",
@@ -991,28 +809,7 @@
     "file_name": "AllAppListApiScreen.kt",
     "screen_key": "all_app_list_screen",
     "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_apps_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_assistant_volume",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "prf_audio_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
+    "type": "enum<getCachedOptions>"
   },
   {
     "preference_key": "prf_auto_connect_enabled",
@@ -1057,18 +854,11 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_base_band",
-    "file_name": "FirmwareVersionScreen.kt",
-    "screen_key": "firmware_version",
-    "writable": false,
-    "type": "string"
-  },
-  {
     "preference_key": "prf_battery_info_cycle_count_value",
     "file_name": "BatteryInfoApiScreen.kt",
     "screen_key": "battery_info_screen",
     "writable": false,
-    "type": "-"
+    "type": "integer"
   },
   {
     "preference_key": "prf_battery_info_first_use_date_data",
@@ -1092,30 +882,30 @@
     "type": "integer"
   },
   {
+    "preference_key": "prf_battery_percentage_enabled",
+    "file_name": "StatusBarSettingsSystemApiScreen.kt",
+    "screen_key": "status_bar_settings_system_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
     "preference_key": "prf_battery_saver_mode",
     "file_name": "BatterySaverGoogleApiScreen.kt",
     "screen_key": "api_battery_saver_screen",
     "writable": true,
-    "type": "-"
+    "type": "enum<BatterySaverType>"
   },
   {
     "preference_key": "prf_battery_status_value",
     "file_name": "PowerUsageSummaryApiScreen.kt",
     "screen_key": "api_power_usage_summary_screen",
     "writable": false,
-    "type": "-"
+    "type": "enum<BatteryStatusType>"
   },
   {
-    "preference_key": "prf_bluetooth_enabled",
-    "file_name": "BluetoothDashboardScreen.kt",
-    "screen_key": "bluetooth_switchbar_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_bluetooth_tethering_enabled",
-    "file_name": "TetherScreen.kt",
-    "screen_key": "tether_settings",
+    "preference_key": "prf_bluetooth_auto_on_enabled",
+    "file_name": "BluetoothDashboardScreenApi.kt",
+    "screen_key": "api_bluetooth_switchbar_screen",
     "writable": true,
     "type": "boolean"
   },
@@ -1131,110 +921,47 @@
     "file_name": "MyDeviceInfoApiFirstScreen.kt",
     "screen_key": "api_my_device_info_pref_screen",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
     "preference_key": "prf_cache_size_value",
     "file_name": "AppStorageSettingsScreenApi.kt",
     "screen_key": "api_app_storage_settings",
     "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_call_volume",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
     "type": "integer"
-  },
-  {
-    "preference_key": "prf_camera_flash_notification_enabled",
-    "file_name": "FlashNotificationsScreen.kt",
-    "screen_key": "flash_notifications",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_charging_sounds_enabled",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
-    "type": "boolean"
   },
   {
     "preference_key": "prf_color_contrast_selector",
     "file_name": "ColorContrastApiScreen.kt",
     "screen_key": "color_contrast_screen",
     "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_color_correction_enabled",
-    "file_name": "ColorCorrectionScreen.kt",
-    "screen_key": "daltonizer_preference",
-    "writable": true,
-    "type": "boolean"
+    "type": "enum<ContrastLevelApiWithRes>"
   },
   {
     "preference_key": "prf_color_correction_mode_selector",
     "file_name": "ColorCorrectionApiFirstScreen.kt",
     "screen_key": "api_daltonizer_preference",
     "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_color_correction_saturation",
-    "file_name": "ColorCorrectionScreen.kt",
-    "screen_key": "daltonizer_preference",
-    "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "prf_color_correction_shortcut_enabled",
-    "file_name": "ColorCorrectionScreen.kt",
-    "screen_key": "daltonizer_preference",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_color_inversion_enabled",
-    "file_name": "ColorInversionScreen.kt",
-    "screen_key": "toggle_inversion_preference",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_color_inversion_shortcut_enabled",
-    "file_name": "ColorInversionScreen.kt",
-    "screen_key": "toggle_inversion_preference",
-    "writable": true,
-    "type": "boolean"
+    "type": "enum<DaltonizerMode>"
   },
   {
     "preference_key": "prf_color_mode_selector",
     "file_name": "ColorModeApiScreen.kt",
     "screen_key": "api_color_mode_settings",
     "writable": true,
-    "type": "-"
+    "type": "selector"
+  },
+  {
+    "preference_key": "prf_contacts_search_enabled",
+    "file_name": "ManagedProfileApiScreen.kt",
+    "screen_key": "managed_profile_settings_screen",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_content_capture_enabled",
     "file_name": "MoreSecurityPrivacyScreenApi.kt",
     "screen_key": "more_security_privacy_settings",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_dark_theme_auto_mode",
-    "file_name": "DarkModeScreen.kt",
-    "screen_key": "scr_dark_ui_mode",
-    "writable": true,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_dark_theme_enabled",
-    "file_name": "DarkModeScreen.kt",
-    "screen_key": "scr_dark_ui_mode",
     "writable": true,
     "type": "boolean"
   },
@@ -1250,7 +977,7 @@
     "file_name": "DarkModeApiFirstScreen.kt",
     "screen_key": "api_dark_ui_mode",
     "writable": true,
-    "type": "-"
+    "type": "enum<DarkThemeMode>"
   },
   {
     "preference_key": "prf_dark_theme_start_time_data",
@@ -1264,7 +991,7 @@
     "file_name": "BillingCycleScreenApi.kt",
     "screen_key": "api_billing_preference_catalyst",
     "writable": true,
-    "type": "-"
+    "type": "string"
   },
   {
     "preference_key": "prf_data_limit_enabled",
@@ -1272,6 +999,13 @@
     "screen_key": "api_billing_preference_catalyst",
     "writable": true,
     "type": "boolean"
+  },
+  {
+    "preference_key": "prf_data_network_type",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "enum<SimNetworkType>"
   },
   {
     "preference_key": "prf_data_roaming_enabled",
@@ -1285,14 +1019,14 @@
     "file_name": "AppStorageSettingsScreenApi.kt",
     "screen_key": "api_app_storage_settings",
     "writable": false,
-    "type": "-"
+    "type": "integer"
   },
   {
     "preference_key": "prf_data_warning_bytes",
     "file_name": "BillingCycleScreenApi.kt",
     "screen_key": "api_billing_preference_catalyst",
     "writable": true,
-    "type": "-"
+    "type": "string"
   },
   {
     "preference_key": "prf_data_warning_enabled",
@@ -1313,70 +1047,42 @@
     "file_name": "RegionPickerApiFirstScreen.kt",
     "screen_key": "key_system_region_picker_page",
     "writable": true,
-    "type": "-"
+    "type": "selector"
   },
   {
     "preference_key": "prf_default_system_language_selector",
     "file_name": "LanguageAndRegionApiFirstScreen.kt",
     "screen_key": "api_language_and_region_settings",
     "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_device_model",
-    "file_name": "HardwareInfoScreen.kt",
-    "screen_key": "device_model",
-    "writable": false,
-    "type": "string"
+    "type": "selector"
   },
   {
     "preference_key": "prf_device_name_data",
     "file_name": "MyDeviceInfoApiFirstScreen.kt",
     "screen_key": "api_my_device_info_pref_screen",
     "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_device_revision",
-    "file_name": "HardwareInfoScreen.kt",
-    "screen_key": "device_model",
-    "writable": false,
     "type": "string"
-  },
-  {
-    "preference_key": "prf_dial_pad_tones_enabled",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
-    "type": "boolean"
   },
   {
     "preference_key": "prf_dnd_duration_selector",
     "file_name": "ZenModeApiScreen.kt",
     "screen_key": "zen_mode_screen",
     "writable": true,
-    "type": "-"
+    "type": "enum<DurationType>"
   },
   {
-    "preference_key": "prf_dock_sounds_enabled",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
+    "preference_key": "prf_double_power_tap_app",
+    "file_name": "DoubleTapPowerApiFirstScreen.kt",
+    "screen_key": "api_double_tap_power_screen",
     "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_documents_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
+    "type": "enum<PowerButtonLaunchApp>"
   },
   {
     "preference_key": "prf_edit_user_name_data",
     "file_name": "UserSettingsScreenApi.kt",
     "screen_key": "user_settings_screen",
     "writable": true,
-    "type": "-"
+    "type": "string"
   },
   {
     "preference_key": "prf_ethernet_tethering_enabled",
@@ -1390,49 +1096,14 @@
     "file_name": "PowerUsageSummaryApiScreen.kt",
     "screen_key": "api_power_usage_summary_screen",
     "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_extra_dim_enabled",
-    "file_name": "ExtraDimScreen.kt",
-    "screen_key": "reduce_bright_colors_preference",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_extra_dim_level",
-    "file_name": "ExtraDimScreen.kt",
-    "screen_key": "reduce_bright_colors_preference",
-    "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "prf_extra_dim_persist_across_reboots_enabled",
-    "file_name": "ExtraDimScreen.kt",
-    "screen_key": "reduce_bright_colors_preference",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_extra_dim_shortcut_enabled",
-    "file_name": "ExtraDimScreen.kt",
-    "screen_key": "reduce_bright_colors_preference",
-    "writable": true,
-    "type": "boolean"
+    "type": "string"
   },
   {
     "preference_key": "prf_first_day_of_week_selector",
     "file_name": "FirstDayOfWeekApiFirstScreen.kt",
     "screen_key": "regional_preference_first_day_of_week",
     "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_games_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
+    "type": "enum<FirstDayOfWeekOptions>"
   },
   {
     "preference_key": "prf_gesture_double_tap_screen_enabled",
@@ -1474,7 +1145,7 @@
     "file_name": "OneHandedApiScreen.kt",
     "screen_key": "one_handed_preference_screen",
     "writable": true,
-    "type": "-"
+    "type": "enum<SwipeDownState>"
   },
   {
     "preference_key": "prf_gesture_one_handed_shortcuts_enabled",
@@ -1519,6 +1190,13 @@
     "type": "boolean"
   },
   {
+    "preference_key": "prf_handwriting_enabled",
+    "file_name": "StylusUsiDetailsApiScreen.kt",
+    "screen_key": "stylus_usi_details_api_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
     "preference_key": "prf_hdr_brightness_boost_level",
     "file_name": "HdrBrightnessApiScreen.kt",
     "screen_key": "hdr_brightness_detail",
@@ -1533,11 +1211,32 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_images_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
+    "preference_key": "prf_hearing_device_ambient_volume",
+    "file_name": "HearingDeviceControlApiScreen.kt",
+    "screen_key": "hearing_device_control",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "prf_hearing_device_preset",
+    "file_name": "HearingDeviceControlApiScreen.kt",
+    "screen_key": "hearing_device_control",
+    "writable": true,
+    "type": "selector"
+  },
+  {
+    "preference_key": "prf_iccid",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
     "writable": false,
-    "type": "string"
+    "type": "integer"
+  },
+  {
+    "preference_key": "prf_ignore_physical_button_enabled",
+    "file_name": "StylusUsiDetailsApiScreen.kt",
+    "screen_key": "stylus_usi_details_api_screen",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_ime_switcher_button_in_navbar_enabled",
@@ -1554,60 +1253,32 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_kernel_version",
-    "file_name": "FirmwareVersionScreen.kt",
-    "screen_key": "firmware_version",
-    "writable": false,
-    "type": "string"
-  },
-  {
     "preference_key": "prf_key_primary_sim_calls",
     "file_name": "MobileNetworkListScreenApi.kt",
     "screen_key": "api_mobile_network_list",
     "writable": true,
-    "type": "integer"
+    "type": "enum<subscriptionOptions>"
   },
   {
     "preference_key": "prf_key_primary_sim_mobile_data",
     "file_name": "MobileNetworkListScreenApi.kt",
     "screen_key": "api_mobile_network_list",
     "writable": true,
-    "type": "integer"
+    "type": "selector"
   },
   {
     "preference_key": "prf_key_primary_sim_texts",
     "file_name": "MobileNetworkListScreenApi.kt",
     "screen_key": "api_mobile_network_list",
     "writable": true,
-    "type": "integer"
+    "type": "selector"
   },
   {
-    "preference_key": "prf_light_animation_enabled",
-    "file_name": "LightAnimationsSettingsScreen.kt",
-    "screen_key": "light_animations_settings",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_light_animation_favorite_calls_enabled",
-    "file_name": "LightAnimationsSettingsScreen.kt",
-    "screen_key": "light_animations_settings",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_light_animation_feedback_enabled",
-    "file_name": "LightAnimationsSettingsScreen.kt",
-    "screen_key": "light_animations_settings",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_location_enabled",
-    "file_name": "LocationScreen.kt",
-    "screen_key": "location_settings",
+    "preference_key": "prf_last_notification_time",
+    "file_name": "AppNotificationSettingsApiScreen.kt",
+    "screen_key": "app_notifications",
     "writable": false,
-    "type": "boolean"
+    "type": "string"
   },
   {
     "preference_key": "prf_location_time_zone_enabled",
@@ -1624,109 +1295,32 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_lockscreen_sounds_enabled",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_long_press_timeout",
-    "file_name": "TimingControlsScreen.kt",
-    "screen_key": "tap_assistance_preference_screen",
-    "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "prf_low_power_mode_reminder_enabled",
-    "file_name": "BatterySaverScheduleScreen.kt",
-    "screen_key": "battery_saver_schedule",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_magnification_always_on_enabled",
-    "file_name": "MagnificationScreen.kt",
-    "screen_key": "magnification_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_magnification_cursor_mode",
-    "file_name": "MagnificationScreen.kt",
-    "screen_key": "magnification_preference_screen",
-    "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "prf_magnification_follow_keyboard_enabled",
-    "file_name": "MagnificationScreen.kt",
-    "screen_key": "magnification_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_magnification_follow_typing_enabled",
-    "file_name": "MagnificationScreen.kt",
-    "screen_key": "magnification_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_magnification_magnify_nav_and_ime_enabled",
-    "file_name": "MagnificationScreen.kt",
-    "screen_key": "magnification_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_magnification_mode",
-    "file_name": "MagnificationScreen.kt",
-    "screen_key": "magnification_preference_screen",
-    "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "prf_magnification_shortcut_enabled",
-    "file_name": "MagnificationScreen.kt",
-    "screen_key": "magnification_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_magnification_show_panel_button_enabled",
-    "file_name": "MagnificationScreen.kt",
-    "screen_key": "magnification_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
     "preference_key": "prf_manufactured_year_data",
     "file_name": "HardwareInfoApiScreen.kt",
     "screen_key": "api_device_model",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
-    "preference_key": "prf_media_output_data",
+    "preference_key": "prf_measurement_system",
+    "file_name": "MeasurementSystemApiFirstScreen.kt",
+    "screen_key": "regional_preference_measurement_system",
+    "writable": true,
+    "type": "enum<MeasurementSystemOptions>"
+  },
+  {
+    "preference_key": "prf_media_output",
     "file_name": "SoundApiScreen.kt",
     "screen_key": "api_sound_screen",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
-    "preference_key": "prf_media_volume",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "prf_mobile_data_enabled",
-    "file_name": "MobileNetworkListScreen.kt",
-    "screen_key": "scr_mobile_network_list",
-    "writable": true,
-    "type": "boolean"
+    "preference_key": "prf_mobile_network_state",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "enum<SimDataState>"
   },
   {
     "preference_key": "prf_modes_effect_dark_theme_enabled",
@@ -1753,20 +1347,6 @@
     "preference_key": "prf_modes_effect_keep_screen_dark_enabled",
     "file_name": "ZenModeDisplayApiScreen.kt",
     "screen_key": "zen_mode_display_settings_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_module_version",
-    "file_name": "FirmwareVersionScreen.kt",
-    "screen_key": "firmware_version",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_mono_audio_enabled",
-    "file_name": "AudioAdjustmentScreen.kt",
-    "screen_key": "audio_adjustment_preference_screen",
     "writable": true,
     "type": "boolean"
   },
@@ -1806,6 +1386,27 @@
     "type": "boolean"
   },
   {
+    "preference_key": "prf_mute_icon_enabled",
+    "file_name": "StatusBarSettingsSystemApiScreen.kt",
+    "screen_key": "status_bar_settings_system_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "prf_navigation_button_order",
+    "file_name": "ButtonNavigationSettingsApiScreen.kt",
+    "screen_key": "api_button_navigation_settings_page",
+    "writable": true,
+    "type": "enum<ButtonNavigationOrder>"
+  },
+  {
+    "preference_key": "prf_network_provider",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "string"
+  },
+  {
     "preference_key": "prf_nfc_enabled",
     "file_name": "NfcAndPaymentApiScreen.kt",
     "screen_key": "api_nfc_and_payment_screen",
@@ -1817,7 +1418,7 @@
     "file_name": "NightDisplayApiScreen.kt",
     "screen_key": "api_night_display",
     "writable": true,
-    "type": "-"
+    "type": "enum"
   },
   {
     "preference_key": "prf_night_display_enabled",
@@ -1848,13 +1449,6 @@
     "type": "integer"
   },
   {
-    "preference_key": "prf_non_carrier_data_usage",
-    "file_name": "NetworkProviderScreen.kt",
-    "screen_key": "internet_settings",
-    "writable": false,
-    "type": "string"
-  },
-  {
     "preference_key": "prf_notification_assistant_enabled",
     "file_name": "ConfigureNotificationSettingsApiScreen.kt",
     "screen_key": "configure_notification_settings",
@@ -1865,6 +1459,13 @@
     "preference_key": "prf_notification_badging_enabled",
     "file_name": "ConfigureNotificationSettingsApiScreen.kt",
     "screen_key": "configure_notification_settings",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "prf_notification_bubbles_enabled",
+    "file_name": "BubbleNotificationSettingsApiScreen.kt",
+    "screen_key": "api_bubble_notification_settings_screen",
     "writable": true,
     "type": "boolean"
   },
@@ -1883,16 +1484,9 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_notification_sound_enabled",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_notification_volume",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
+    "preference_key": "prf_notification_icons_status",
+    "file_name": "StatusBarSettingsNotificationApiScreen.kt",
+    "screen_key": "status_bar_settings_notification_screen",
     "writable": true,
     "type": "integer"
   },
@@ -1904,53 +1498,39 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_os_build_number",
-    "file_name": "FirmwareVersionScreen.kt",
-    "screen_key": "firmware_version",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_os_firmware_version",
-    "file_name": "FirmwareVersionScreen.kt",
-    "screen_key": "firmware_version",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_other_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
+    "preference_key": "prf_numbering_system",
+    "file_name": "NumberingSystemLocaleListApiFirstScreen.kt",
+    "screen_key": "regional_preference_numbering_system",
+    "writable": true,
+    "type": "selector"
   },
   {
     "preference_key": "prf_package_name_list",
     "file_name": "AllAppListApiScreen.kt",
     "screen_key": "all_app_list_screen",
     "writable": false,
-    "type": "-"
+    "type": "enum<getCachedOptions>"
   },
   {
-    "preference_key": "prf_peak_refresh_rate_enabled",
-    "file_name": "DisplayScreen.kt",
-    "screen_key": "display_settings_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_personal_context_main_switch",
+    "preference_key": "prf_personal_context_enabled",
     "file_name": "PersonalContextSettingsApiScreen.kt",
     "screen_key": "api_personal_context_settings",
     "writable": true,
     "type": "boolean"
   },
   {
+    "preference_key": "prf_phone_number",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "string"
+  },
+  {
     "preference_key": "prf_plugged_status_value",
     "file_name": "PowerUsageSummaryApiScreen.kt",
     "screen_key": "api_power_usage_summary_screen",
     "writable": false,
-    "type": "-"
+    "type": "enum<PluggedStatusType>"
   },
   {
     "preference_key": "prf_polite_notification_enabled",
@@ -1960,53 +1540,25 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_power_button_double_press_enabled",
-    "file_name": "DoubleTapPowerScreen.kt",
-    "screen_key": "gesture_double_tap_power_input_summary",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_power_button_ends_call_enabled",
-    "file_name": "SystemControlsScreen.kt",
-    "screen_key": "system_controls_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
     "preference_key": "prf_power_button_long_press_selector",
     "file_name": "PowerMenuSettingsScreenApi.kt",
     "screen_key": "long_press_power_pref_screen",
     "writable": true,
-    "type": "-"
+    "type": "enum<LongPressPowerActions>"
   },
   {
     "preference_key": "prf_power_button_long_press_sensitivity_level",
     "file_name": "PowerMenuSettingsScreenApi.kt",
     "screen_key": "long_press_power_pref_screen",
     "writable": true,
-    "type": "-"
+    "type": "selector"
   },
   {
-    "preference_key": "prf_primary_call_sim",
-    "file_name": "MobileNetworkListScreen.kt",
-    "screen_key": "scr_mobile_network_list",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_primary_data_sim",
-    "file_name": "MobileNetworkListScreen.kt",
-    "screen_key": "scr_mobile_network_list",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_primary_texts_sim",
-    "file_name": "MobileNetworkListScreen.kt",
-    "screen_key": "scr_mobile_network_list",
-    "writable": false,
-    "type": "string"
+    "preference_key": "prf_print_service_enabled",
+    "file_name": "PrintServiceApiScreen.kt",
+    "screen_key": "print_service_settings",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_privacy_camera_extensions_fallback_enabled",
@@ -2023,20 +1575,6 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_reduce_window_blurs_enabled",
-    "file_name": "ColorAndMotionScreen.kt",
-    "screen_key": "accessibility_color_and_motion",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_remove_animations_enabled",
-    "file_name": "ColorAndMotionScreen.kt",
-    "screen_key": "accessibility_color_and_motion",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
     "preference_key": "prf_remove_guest_on_exit_enabled",
     "file_name": "UserSettingsScreenApi.kt",
     "screen_key": "user_settings_screen",
@@ -2044,39 +1582,46 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_ring_volume",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
+    "preference_key": "prf_repeat_keys_delay",
+    "file_name": "KeyboardRepeatKeysApiScreen.kt",
+    "screen_key": "repeat_keys_main_page",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "prf_screen_attention_enabled",
-    "file_name": "ScreenTimeoutScreen.kt",
-    "screen_key": "screen_timeout",
+    "preference_key": "prf_repeat_keys_enabled",
+    "file_name": "KeyboardRepeatKeysApiScreen.kt",
+    "screen_key": "repeat_keys_main_page",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "prf_screen_flash_notification_enabled",
-    "file_name": "FlashNotificationsScreen.kt",
-    "screen_key": "flash_notifications",
+    "preference_key": "prf_repeat_keys_timeout",
+    "file_name": "KeyboardRepeatKeysApiScreen.kt",
+    "screen_key": "repeat_keys_main_page",
     "writable": true,
-    "type": "boolean"
+    "type": "integer"
+  },
+  {
+    "preference_key": "prf_roaming_enabled",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "integer"
   },
   {
     "preference_key": "prf_screen_on_time_since_last_full_charge_value",
     "file_name": "PowerUsageAdvancedApiScreen.kt",
     "screen_key": "api_battery_usage_summary",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
     "preference_key": "prf_screen_resolution_selector",
     "file_name": "ScreenResolutionApiScreen.kt",
     "screen_key": "screen_resolution",
     "writable": true,
-    "type": "-"
+    "type": "enum<ScreenResolutionOption>"
   },
   {
     "preference_key": "prf_screen_saver_enabled",
@@ -2097,14 +1642,21 @@
     "file_name": "DreamSettingsApiScreen.kt",
     "screen_key": "api_screensaver",
     "writable": true,
-    "type": "-"
+    "type": "selector"
   },
   {
     "preference_key": "prf_screen_timeout_selector",
     "file_name": "ScreenTimeoutApiScreen.kt",
     "screen_key": "api_screen_timeout",
     "writable": true,
-    "type": "-"
+    "type": "enum<ScreenTimeoutOption>"
+  },
+  {
+    "preference_key": "prf_search_gesture_press_hold_enabled",
+    "file_name": "SystemDashboardApiScreen.kt",
+    "screen_key": "api_top_level_system",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_secure_nfc_enabled",
@@ -2114,32 +1666,18 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_security_patch",
-    "file_name": "FirmwareVersionScreen.kt",
-    "screen_key": "firmware_version",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_selected_color_mode",
-    "file_name": "ColorModeScreen.kt",
-    "screen_key": "color_mode",
-    "writable": false,
-    "type": "string"
-  },
-  {
     "preference_key": "prf_serial_number_data",
     "file_name": "HardwareInfoApiScreen.kt",
     "screen_key": "api_device_model",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
-    "preference_key": "prf_service_shortcut_enabled",
-    "file_name": "A11yServiceScreen.kt",
-    "screen_key": "a11y_service_detail_screen",
-    "writable": true,
-    "type": "boolean"
+    "preference_key": "prf_service_state",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "enum<SimServiceState>"
   },
   {
     "preference_key": "prf_show_snooze_options_enabled",
@@ -2147,6 +1685,20 @@
     "screen_key": "configure_notification_settings",
     "writable": true,
     "type": "boolean"
+  },
+  {
+    "preference_key": "prf_signal_strength_asu",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "integer"
+  },
+  {
+    "preference_key": "prf_signal_strength_dbm",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "integer"
   },
   {
     "preference_key": "prf_silent_icons_enabled",
@@ -2174,7 +1726,14 @@
     "file_name": "WifiDetailsScreenApi.kt",
     "screen_key": "wifi_details_settings",
     "writable": false,
-    "type": "-"
+    "type": "string"
+  },
+  {
+    "preference_key": "prf_status_bar_agent_icon_enabled",
+    "file_name": "StatusBarSettingsSystemApiScreen.kt",
+    "screen_key": "status_bar_settings_system_screen",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_swipe_corner_for_assistant_enabled",
@@ -2188,42 +1747,21 @@
     "file_name": "SystemNavigationGestureSettingsApiScreen.kt",
     "screen_key": "system_navigation_gesture_settings_page",
     "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_system_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_tap_and_click_sounds_enabled",
-    "file_name": "SoundScreen.kt",
-    "screen_key": "sound_screen",
-    "writable": true,
-    "type": "boolean"
+    "type": "enum<NavigationModeOption>"
   },
   {
     "preference_key": "prf_temperature_unit_selector",
     "file_name": "TemperatureUnitApiFirstScreen.kt",
     "screen_key": "regional_preference_temperature",
     "writable": true,
-    "type": "-"
-  },
-  {
-    "preference_key": "prf_temporary_files_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
+    "type": "enum<TemperatureUnitOptions>"
   },
   {
     "preference_key": "prf_terms_of_address_selector",
     "file_name": "TermsOfAddressApiFirstScreen.kt",
     "screen_key": "terms_of_address",
     "writable": true,
-    "type": "-"
+    "type": "selector"
   },
   {
     "preference_key": "prf_time_data",
@@ -2237,7 +1775,7 @@
     "file_name": "PowerUsageSummaryApiScreen.kt",
     "screen_key": "api_power_usage_summary_screen",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
     "preference_key": "prf_time_zone_change_notifications_enabled",
@@ -2265,35 +1803,28 @@
     "file_name": "DateTimeSettingsApiScreen.kt",
     "screen_key": "api_date_time_settings",
     "writable": true,
-    "type": "string"
+    "type": "selector"
   },
   {
     "preference_key": "prf_total_size_value",
     "file_name": "AppStorageSettingsScreenApi.kt",
     "screen_key": "api_app_storage_settings",
     "writable": false,
-    "type": "-"
+    "type": "integer"
   },
   {
-    "preference_key": "prf_total_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_touch_sensitivity_enabled",
-    "file_name": "TouchSensitivityScreen.kt",
-    "screen_key": "scr_touch_sensitivity",
+    "preference_key": "prf_trust_proactive_assistance_enabled",
+    "file_name": "AssociatedDeviceDetailsApiFirstScreen.kt",
+    "screen_key": "associated_device_details_screen",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "prf_trash_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
-    "writable": false,
-    "type": "string"
+    "preference_key": "prf_trust_screen_automation_enabled",
+    "file_name": "AssociatedDeviceDetailsApiFirstScreen.kt",
+    "screen_key": "associated_device_details_screen",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_tts_pitch_rate_level",
@@ -2310,6 +1841,13 @@
     "type": "integer"
   },
   {
+    "preference_key": "prf_ultra_wideband_enabled",
+    "file_name": "AdvancedConnectedDeviceApiScreen.kt",
+    "screen_key": "api_connection_preferences",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
     "preference_key": "prf_unused_apps_enabled",
     "file_name": "AppInfoScreenApiFirst.kt",
     "screen_key": "api_installed_app_detail_settings_screen",
@@ -2321,7 +1859,14 @@
     "file_name": "MyDeviceInfoApiFirstScreen.kt",
     "screen_key": "api_my_device_info_pref_screen",
     "writable": false,
-    "type": "-"
+    "type": "string"
+  },
+  {
+    "preference_key": "prf_usb_details_power_role_enabled",
+    "file_name": "UsbDetailsApiScreen.kt",
+    "screen_key": "usb_details_fragment",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_usb_tethering_enabled",
@@ -2331,32 +1876,25 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_use_data_saver_enabled",
-    "file_name": "DataSaverScreen.kt",
-    "screen_key": "scr_data_saver",
+    "preference_key": "prf_usb_transcode_files_enabled",
+    "file_name": "UsbDetailsApiScreen.kt",
+    "screen_key": "usb_details_fragment",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "prf_use_service_enabled",
-    "file_name": "A11yServiceScreen.kt",
-    "screen_key": "a11y_service_detail_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_use_wifi_hotspot_enabled",
-    "file_name": "WifiHotspotScreen.kt",
-    "screen_key": "scr_wifi_tether",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_used_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
+    "preference_key": "prf_use_app_pinning_enabled",
+    "file_name": "ScreenPinningScreenApi.kt",
+    "screen_key": "screen_pinning_settings",
     "writable": false,
-    "type": "string"
+    "type": "boolean"
+  },
+  {
+    "preference_key": "prf_use_screen_lock_enabled",
+    "file_name": "ScreenPinningScreenApi.kt",
+    "screen_key": "screen_pinning_settings",
+    "writable": false,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_user_calling_enabled",
@@ -2387,51 +1925,37 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_videos_storage",
-    "file_name": "StoragePreferenceScreen.kt",
-    "screen_key": "storage_dashboard_fragment",
+    "preference_key": "prf_voice_network_type",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
     "writable": false,
-    "type": "string"
+    "type": "enum<SimNetworkType>"
   },
   {
-    "preference_key": "prf_web_content_filters_browser_filter_enabled",
-    "file_name": "SupervisionWebContentFiltersScreen.kt",
-    "screen_key": "supervision_web_content_filters",
+    "preference_key": "prf_wifi_privacy_send_device_name_enabled",
+    "file_name": "WifiPrivacyScreenApi.kt",
+    "screen_key": "wifi_privacy_screen",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "prf_web_content_filters_search_filter_enabled",
-    "file_name": "SupervisionWebContentFiltersScreen.kt",
-    "screen_key": "supervision_web_content_filters",
+    "preference_key": "prf_wifi_scanning_enabled",
+    "file_name": "WifiScanningApiScreen.kt",
+    "screen_key": "wifi_always_scanning_screen",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "prf_wifi_enabled",
-    "file_name": "NetworkProviderScreen.kt",
-    "screen_key": "internet_settings",
+    "preference_key": "prf_work_mode_enabled",
+    "file_name": "ManagedProfileApiScreen.kt",
+    "screen_key": "managed_profile_settings_screen",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "prf_wifi_hotspot_auto_turn_off",
-    "file_name": "WifiHotspotScreen.kt",
-    "screen_key": "scr_wifi_tether",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_wifi_hotspot_name",
-    "file_name": "WifiHotspotScreen.kt",
-    "screen_key": "scr_wifi_tether",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_wifi_wakeup_enabled",
-    "file_name": "ConfigureWifiScreen.kt",
-    "screen_key": "configure_network_settings",
+    "preference_key": "prf_work_use_personal_sounds_enabled",
+    "file_name": "SoundWorkProfileSoundsApiScreen.kt",
+    "screen_key": "sound_work_screen",
     "writable": true,
     "type": "boolean"
   },
@@ -2447,7 +1971,7 @@
     "file_name": "ZenModeCallsApiScreen.kt",
     "screen_key": "zen_mode_calls_screen",
     "writable": true,
-    "type": "-"
+    "type": "enum<CallerType>"
   },
   {
     "preference_key": "prf_zen_mode_calendar_events_enabled",
@@ -2520,79 +2044,44 @@
     "type": "boolean"
   },
   {
-    "preference_key": "privacy_camera_toggle",
-    "file_name": "PrivacyControlsScreenApi.kt",
-    "screen_key": "privacy_controls_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "privacy_mic_toggle",
-    "file_name": "PrivacyControlsScreenApi.kt",
-    "screen_key": "privacy_controls_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "promo_footer",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
-  },
-  {
     "preference_key": "qs_media_resumption",
-    "file_name": "MediaControlsScreen.kt",
     "screen_key": "media_controls",
+    "file_name": "MediaControlsSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "repeat_keys_delay_preference",
-    "file_name": "KeyboardRepeatKeysApiScreen.kt",
-    "screen_key": "repeat_keys_main_page",
+    "preference_key": "reduce_bright_colors_level",
+    "screen_key": "reduce_bright_colors_preference",
+    "file_name": "IntensityPreference.kt",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "repeat_keys_main_switch",
-    "file_name": "KeyboardRepeatKeysApiScreen.kt",
-    "screen_key": "repeat_keys_main_page",
+    "preference_key": "reduce_bright_colors_persist_across_reboots",
+    "screen_key": "reduce_bright_colors_preference",
+    "file_name": "PersistentAfterRestartsPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "repeat_keys_timeout_preference",
-    "file_name": "KeyboardRepeatKeysApiScreen.kt",
-    "screen_key": "repeat_keys_main_page",
+    "preference_key": "reduce_bright_colors_shortcut",
+    "screen_key": "reduce_bright_colors_preference",
+    "file_name": "AccessibilityShortcutPreference.kt",
     "writable": true,
-    "type": "integer"
+    "type": "boolean"
   },
   {
-    "preference_key": "reverse_charging_detail_footer",
-    "file_name": "ReverseChargingScreen.kt",
-    "screen_key": "reverse_charging",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "reverse_charging_illustration",
-    "file_name": "ReverseChargingScreen.kt",
-    "screen_key": "reverse_charging",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "reverse_charging_summary",
-    "file_name": "ReverseChargingScreen.kt",
-    "screen_key": "reverse_charging",
-    "writable": false,
-    "type": "-"
+    "preference_key": "reduce_bright_colors_switch",
+    "screen_key": "reduce_bright_colors_preference",
+    "file_name": "ExtraDimMainSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "ring_vibration_intensity",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "RingVibrationIntensitySliderPreference.kt",
     "writable": true,
     "type": "integer"
   },
@@ -2601,433 +2090,286 @@
     "file_name": "SavedAccessPointsWifiApiScreen.kt",
     "screen_key": "saved_networks",
     "writable": false,
-    "type": "-"
+    "type": "list"
   },
   {
-    "preference_key": "screensaver_preference",
-    "file_name": "ScreensaverScreen.kt",
-    "screen_key": "screensaver",
+    "preference_key": "screen_flash_notification",
+    "screen_key": "flash_notifications",
+    "file_name": "ScreenFlashSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "security_key",
+    "screen_key": "firmware_version",
+    "file_name": "SecurityPatchLevelPreference.kt",
     "writable": false,
     "type": "string"
   },
   {
-    "preference_key": "search_gesture_press_hold",
-    "file_name": "SystemDashboardApiScreen.kt",
-    "screen_key": "api_top_level_system",
+    "preference_key": "separate_ring_volume",
+    "screen_key": "sound_screen",
+    "file_name": "SeparateRingVolumePreference.kt",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "sound_effects_enabled",
+    "screen_key": "sound_screen",
+    "file_name": "TouchSoundPreference.kt",
     "writable": true,
     "type": "boolean"
-  },
-  {
-    "preference_key": "shortcut_preference_key",
-    "file_name": "A11yActivityScreen.kt",
-    "screen_key": "a11y_activity_detail_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "show_clip_access_notification",
-    "file_name": "PrivacyControlsScreenApi.kt",
-    "screen_key": "privacy_controls_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "show_password",
-    "file_name": "PrivacyControlsScreenApi.kt",
-    "screen_key": "privacy_controls_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "show_secrets_physical",
-    "file_name": "PrivacyControlsScreenApi.kt",
-    "screen_key": "privacy_controls_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "show_secrets_touch",
-    "file_name": "PrivacyControlsScreenApi.kt",
-    "screen_key": "privacy_controls_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "sim_ringtone_info",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "software_update_settings_v2_preference",
-    "file_name": "SoftwareUpdateScreen.kt",
-    "screen_key": "software_update_settings_v2",
-    "writable": false,
-    "type": "string"
   },
   {
     "preference_key": "special_access_all_files_access_app_detail_access_switch",
-    "file_name": "AllFilesAccessAppDetailScreen.kt",
     "screen_key": "special_access_all_files_access_app_detail",
+    "file_name": "SpecialAccessSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "special_access_draw_overlay_app_detail_access_switch",
-    "file_name": "DisplayOverOtherAppsAppDetailScreen.kt",
     "screen_key": "special_access_draw_overlay_app_detail",
+    "file_name": "SpecialAccessSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "special_access_full_screen_notifications_app_detail_access_switch",
-    "file_name": "FullScreenNotificationsAppDetailScreen.kt",
     "screen_key": "special_access_full_screen_notifications_app_detail",
+    "file_name": "SpecialAccessSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "special_access_install_unknown_apps_app_detail_access_switch",
-    "file_name": "InstallUnknownAppsAppDetailScreen.kt",
     "screen_key": "special_access_install_unknown_apps_app_detail",
+    "file_name": "SpecialAccessSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "special_access_manage_write_settings_app_detail_access_switch",
-    "file_name": "ManageWriteSettingsAppDetailScreen.kt",
     "screen_key": "special_access_manage_write_settings_app_detail",
+    "file_name": "SpecialAccessSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "special_access_picture_in_picture_app_detail_access_switch",
-    "file_name": "PictureInPictureAppDetailScreen.kt",
     "screen_key": "special_access_picture_in_picture_app_detail",
+    "file_name": "SpecialAccessSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "special_access_write_system_preferences_app_detail_access_switch",
-    "file_name": "WriteSystemPreferencesAppDetailScreen.kt",
     "screen_key": "special_access_write_system_preferences_app_detail",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "status_bar_agent_icon",
-    "file_name": "StatusBarSettingsSystemApiScreen.kt",
-    "screen_key": "status_bar_settings_system_screen",
+    "file_name": "SpecialAccessSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "status_bar_show_battery_percent",
-    "file_name": "PowerUsageSummaryScreen.kt",
     "screen_key": "power_usage_summary_screen",
+    "file_name": "BatteryPercentageSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "status_header",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
+    "preference_key": "supervision_app_limit_editor_allow_switch_key",
+    "screen_key": "supervision_app_limit_editor",
+    "file_name": "SupervisionAppLimitEditorAllowSwitchPreference.kt",
+    "writable": false,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "supervision_app_limit_editor_app_blocked_text_key",
+    "screen_key": "supervision_app_limit_editor",
+    "file_name": "SupervisionAppLimitEditorAppBlockedTextPreference.kt",
     "writable": false,
     "type": "string"
   },
   {
-    "preference_key": "supervision_app_limit_editor_allow_switch_key",
-    "file_name": "SupervisionAppLimitEditorScreen.kt",
-    "screen_key": "supervision_app_limit_editor",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "supervision_app_limit_editor_app_blocked_text_key",
-    "file_name": "SupervisionAppLimitEditorScreen.kt",
-    "screen_key": "supervision_app_limit_editor",
-    "writable": false,
-    "type": "-"
-  },
-  {
     "preference_key": "supervision_app_limit_editor_app_details_key",
-    "file_name": "SupervisionAppLimitEditorScreen.kt",
     "screen_key": "supervision_app_limit_editor",
+    "file_name": "SupervisionAppLimitEditorAppDetailsPreference.kt",
     "writable": false,
-    "type": "-"
+    "type": "string"
   },
   {
-    "preference_key": "supervision_app_limit_editor_intro_preference_key",
-    "file_name": "SupervisionAppLimitEditorScreen.kt",
+    "preference_key": "supervision_app_limit_editor_no_limit_key",
     "screen_key": "supervision_app_limit_editor",
+    "file_name": "SupervisionAppLimitEditorNoLimitPreference.kt",
     "writable": false,
-    "type": "-"
+    "type": "selector"
   },
   {
-    "preference_key": "supervision_app_store_filters_group",
-    "file_name": "SupervisionAppStoreFiltersScreen.kt",
-    "screen_key": "supervision_app_store_filters",
+    "preference_key": "supervision_app_limit_editor_set_limit_key",
+    "screen_key": "supervision_app_limit_editor",
+    "file_name": "SupervisionAppLimitEditorSetLimitPreference.kt",
     "writable": false,
-    "type": "-"
+    "type": "selector"
   },
   {
-    "preference_key": "supervision_app_store_filters_intro",
-    "file_name": "SupervisionAppStoreFiltersScreen.kt",
-    "screen_key": "supervision_app_store_filters",
+    "preference_key": "supervision_app_limit_editor_time_picker_key",
+    "screen_key": "supervision_app_limit_editor",
+    "file_name": "SupervisionAppLimitEditorTimePickerPreference.kt",
     "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "supervision_features_group_1",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "supervision_features_group_2",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
+    "type": "integer"
   },
   {
     "preference_key": "supervision_manage_all_apps_filter_preference",
-    "file_name": "SupervisionManageAllAppsScreen.kt",
     "screen_key": "supervision_manage_all_apps",
+    "file_name": "SupervisionManageAllAppsFilterSpinnerPreference.kt",
     "writable": false,
-    "type": "-"
+    "type": "selector"
   },
   {
     "preference_key": "supervision_manage_all_apps_sort_preference",
-    "file_name": "SupervisionManageAllAppsScreen.kt",
     "screen_key": "supervision_manage_all_apps",
+    "file_name": "SupervisionManageAllAppsSortSpinnerPreference.kt",
     "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "supervision_pin_recovery_banner",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "supervision_set_up_pin",
-    "file_name": "SupervisionDashboardScreen.kt",
-    "screen_key": "top_level_supervision",
-    "writable": false,
-    "type": "-"
+    "type": "selector"
   },
   {
     "preference_key": "supervision_setup_recovery",
-    "file_name": "SupervisionPinManagementScreen.kt",
-    "screen_key": "scr_supervision_pin_management",
+    "screen_key": "supervision_pin_management",
+    "file_name": "SupervisionSetupRecoveryPreference.kt",
     "writable": false,
     "type": "string"
   },
   {
     "preference_key": "supervision_update_recovery_email",
-    "file_name": "SupervisionPinManagementScreen.kt",
-    "screen_key": "scr_supervision_pin_management",
+    "screen_key": "supervision_pin_management",
+    "file_name": "SupervisionUpdateRecoveryEmailPreference.kt",
     "writable": false,
     "type": "string"
   },
   {
-    "preference_key": "supported_apps_group",
-    "file_name": "SupervisionWebContentFiltersSearchSupportedAppsScreen.kt",
-    "screen_key": "supervision_web_content_filters_search_supported_apps",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "terms",
-    "file_name": "LegalSettingsScreen.kt",
-    "screen_key": "legal_information",
-    "writable": false,
-    "type": "-"
-  },
-  {
     "preference_key": "toggle_alarm_vibration_intensity",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "AlarmVibrationIntensitySwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "toggle_apply_ramping_ringer",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "RampingRingerVibrationSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "toggle_haptic_feedback_intensity",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "TouchVibrationIntensitySwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "toggle_keyboard_vibration_enabled",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "KeyboardVibrationSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "toggle_keyboard_vibration_intensity",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "KeyboardVibrationIntensitySwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "toggle_media_vibration_intensity",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "MediaVibrationIntensitySwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "toggle_notification_vibration_intensity",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "NotificationVibrationIntensitySwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "toggle_ring_vibration_intensity",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "RingVibrationIntensitySwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "toggle_vibrate_on",
-    "file_name": "VibrationScreen.kt",
     "screen_key": "vibration_screen",
+    "file_name": "VibrationMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "top_level_priority_modes_preference",
-    "file_name": "ZenModesListScreen.kt",
-    "screen_key": "top_level_priority_modes",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "trust_proactive_assistance",
-    "file_name": "AssociatedDeviceDetailsApiFirstScreen.kt",
-    "screen_key": "associated_device_details_screen",
+    "preference_key": "use_bluetooth",
+    "screen_key": "bluetooth_switchbar_screen",
+    "file_name": "BluetoothPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "trust_screen_automation",
-    "file_name": "AssociatedDeviceDetailsApiFirstScreen.kt",
-    "screen_key": "associated_device_details_screen",
+    "preference_key": "use_data_saver",
+    "screen_key": "restrict_background_parent_entry",
+    "file_name": "DataSaverMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "usb_details_power_role",
-    "file_name": "UsbDetailsApiScreen.kt",
-    "screen_key": "usb_details_fragment",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "usb_transcode_files",
-    "file_name": "UsbDetailsApiScreen.kt",
-    "screen_key": "usb_details_fragment",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "use_app_pinning",
-    "file_name": "ScreenPinningScreenApi.kt",
-    "screen_key": "screen_pinning_settings",
-    "writable": false,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "use_screen_lock",
-    "file_name": "ScreenPinningScreenApi.kt",
-    "screen_key": "screen_pinning_settings",
-    "writable": false,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "use_sim_switch_catalyst",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
-    "writable": false,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "uwb_settings",
-    "file_name": "AdvancedConnectedDeviceApiScreen.kt",
-    "screen_key": "api_connection_preferences",
+    "preference_key": "use_wifi_hotspot",
+    "screen_key": "wifi_tether",
+    "file_name": "WifiHotspotMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "vibrate_on",
-    "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "file_name": "VibrationMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "wallpaper_attributions",
-    "file_name": "LegalSettingsScreen.kt",
-    "screen_key": "legal_information",
-    "writable": false,
-    "type": "-"
+    "preference_key": "web_content_filters_browser_filter",
+    "screen_key": "supervision_web_content_filters",
+    "file_name": "SupervisionSafeSitesSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
-    "preference_key": "web_content_filters_footer",
-    "file_name": "SupervisionWebContentFiltersSearchSupportedAppsScreen.kt",
-    "screen_key": "supervision_web_content_filters_search_supported_apps",
-    "writable": false,
-    "type": "-"
-  },
-  {
-    "preference_key": "webview_license",
-    "file_name": "LegalSettingsScreen.kt",
-    "screen_key": "legal_information",
-    "writable": false,
-    "type": "-"
+    "preference_key": "web_content_filters_search_filter",
+    "screen_key": "supervision_web_content_filters",
+    "file_name": "SupervisionSafeSearchSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "wifi_calling_switch",
-    "file_name": "WifiCallingScreen.kt",
     "screen_key": "wifi_calling",
+    "file_name": "WifiCallingMainSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "wifi_display_settings_preference",
-    "file_name": "WifiDisplayScreen.kt",
-    "screen_key": "wifi_display_settings",
+    "preference_key": "wifi_tether_auto_turn_off",
+    "screen_key": "wifi_tether",
+    "file_name": "WifiHotspotAutoOffSwitchPreference.kt",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "wifi_tether_network_name",
+    "screen_key": "wifi_tether",
+    "file_name": "WifiHotspotNamePreference.kt",
     "writable": false,
     "type": "string"
-  },
-  {
-    "preference_key": "wifi_scanning",
-    "file_name": "WifiScanningApiScreen.kt",
-    "screen_key": "wifi_always_scanning_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "work_use_personal_sounds",
-    "file_name": "SoundWorkProfileSoundsApiScreen.kt",
-    "screen_key": "sound_work_screen",
-    "writable": true,
-    "type": "boolean"
   }
 ]
