@@ -30,7 +30,9 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
 import com.android.settings.SettingsLaunchpadActivityTest.Companion.preconditionsAreMet
 import com.android.settings.core.PreferenceScreenMixin
+import com.android.settings.search.SearchFeatureProviderImpl
 import com.android.settings.spa.SpaActivity
+import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
@@ -96,6 +98,7 @@ class SettingsLaunchpadActivityTest {
     }
 
     private lateinit var context: Context
+    private lateinit var featureFactory: FakeFeatureFactory
     private lateinit var fakeFactory: FakeParameterizedFactory
     private lateinit var fakeApiFactory: PreferenceScreenMetadataFactory
     private lateinit var fakeApiWithPermissionsFactory: PreferenceScreenMetadataFactory
@@ -284,6 +287,8 @@ class SettingsLaunchpadActivityTest {
     fun setUp() {
         MockitoAnnotations.initMocks(this)
         context = ApplicationProvider.getApplicationContext()
+        featureFactory = FakeFeatureFactory.setupForTest()
+        featureFactory.searchFeatureProvider = SearchFeatureProviderImpl()
         clearAllStartedActivities()
         currentGrantedPermissions.clear()
         GraphTestUtils.setRegistryApiContextGenerator { ctx: Context ->
@@ -388,6 +393,26 @@ class SettingsLaunchpadActivityTest {
 
         assertThat(activity.isFinishing).isTrue()
         assertThat(getNextStartedActivity(activity)).isNull()
+    }
+
+    @Test
+    fun onCreate_verifiedSearchCaller_shouldSucceed() {
+        val intent =
+            Intent(context, SettingsLaunchpadActivity::class.java).apply {
+                putExtra(EXTRA_SCREEN_KEY, TEST_SCREEN_KEY)
+            }
+
+        val controller = setupActivity(intent)
+        val activity = controller.get()
+        activity.launchedFromPackageToReturn =
+            featureFactory.searchFeatureProvider.getSettingsIntelligencePkgName(context)
+        activity.launchedFromUidToReturn = 10123
+        currentGrantedPermissions.clear()
+
+        controller.create()
+
+        assertThat(activity.isFinishing).isTrue()
+        assertThat(getNextStartedActivity(activity)).isNotNull()
     }
 
     @Test
