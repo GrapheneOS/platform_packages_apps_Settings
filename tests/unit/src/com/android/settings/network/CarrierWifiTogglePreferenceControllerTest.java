@@ -61,7 +61,6 @@ public class CarrierWifiTogglePreferenceControllerTest {
     private CarrierWifiTogglePreferenceController mController;
     private PreferenceScreen mScreen;
     private Preference mTogglePreference;
-    private Preference mNetworkPreference;
 
     @Before
     public void setUp() {
@@ -84,11 +83,6 @@ public class CarrierWifiTogglePreferenceControllerTest {
         mTogglePreference.setKey(
                 CarrierWifiTogglePreferenceController.CARRIER_WIFI_TOGGLE_PREF_KEY);
         mScreen.addPreference(mTogglePreference);
-        mNetworkPreference = new Preference(mContext);
-        mNetworkPreference.setKey(
-                CarrierWifiTogglePreferenceController.CARRIER_WIFI_NETWORK_PREF_KEY);
-        mScreen.addPreference(mNetworkPreference);
-        mController.mCarrierNetworkPreference = mNetworkPreference;
     }
 
     @Test
@@ -134,101 +128,24 @@ public class CarrierWifiTogglePreferenceControllerTest {
     }
 
     @Test
-    public void displayPreference_carrierNetworkActive_showCarrierNetwork() {
-        doReturn(true).when(mWifiPickerTrackerHelper).isCarrierNetworkActive();
-        doReturn(SSID).when(mWifiPickerTrackerHelper).getCarrierNetworkSsid();
-
-        mController.displayPreference(mScreen);
-
-        assertThat(mController.mCarrierNetworkPreference).isEqualTo(mNetworkPreference);
-        assertThat(mNetworkPreference.isVisible()).isTrue();
-        assertThat(mNetworkPreference.getSummary()).isEqualTo(SSID);
-    }
-
-    @Test
-    public void displayPreference_carrierNetworkInactive_hideCarrierNetwork() {
-        doReturn(false).when(mWifiPickerTrackerHelper).isCarrierNetworkActive();
-
-        mController.displayPreference(mScreen);
-
-        assertThat(mController.mCarrierNetworkPreference).isEqualTo(mNetworkPreference);
-        assertThat(mNetworkPreference.isVisible()).isFalse();
-    }
-
-    @Test
-    public void onWifiStateChanged_carrierNetworkActive_shouldSetSummary() {
-        doReturn(true).when(mWifiPickerTrackerHelper).isCarrierNetworkActive();
-        doReturn(SSID).when(mWifiPickerTrackerHelper).getCarrierNetworkSsid();
-        mNetworkPreference.setVisible(false);
-        mNetworkPreference.setSummary(null);
-
-        mController.onWifiEntriesChanged();
-
-        assertThat(mNetworkPreference.isVisible()).isEqualTo(true);
-        assertThat(mNetworkPreference.getSummary()).isEqualTo(SSID);
-    }
-
-    @Test
-    public void onWifiStateChanged_carrierNetworkInactive_shouldHideNetwork() {
-        doReturn(false).when(mWifiPickerTrackerHelper).isCarrierNetworkActive();
-        mNetworkPreference.setVisible(true);
-
-        mController.onWifiEntriesChanged();
-
-        assertThat(mNetworkPreference.isVisible()).isEqualTo(false);
-    }
-
-    @Test
-    public void onWifiEntriesChanged_carrierNetworkActive_shouldSetSummary() {
-        doReturn(true).when(mWifiPickerTrackerHelper).isCarrierNetworkActive();
-        doReturn(SSID).when(mWifiPickerTrackerHelper).getCarrierNetworkSsid();
-        mNetworkPreference.setVisible(false);
-        mNetworkPreference.setSummary(null);
-
-        mController.onWifiEntriesChanged();
-
-        assertThat(mNetworkPreference.isVisible()).isEqualTo(true);
-        assertThat(mNetworkPreference.getSummary()).isEqualTo(SSID);
-    }
-
-    @Test
-    public void onWifiEntriesChanged_carrierNetworkInactive_shouldHideNetwork() {
-        doReturn(false).when(mWifiPickerTrackerHelper).isCarrierNetworkActive();
-        mNetworkPreference.setVisible(true);
-
-        mController.onWifiEntriesChanged();
-
-        assertThat(mNetworkPreference.isVisible()).isEqualTo(false);
-    }
-
-    @Test
     public void displayPreference_isAirplaneModeOn_setEnableFalse() {
         doReturn(true).when(mWifiPickerTrackerHelper).isCarrierNetworkActive();
-        doReturn(SSID).when(mWifiPickerTrackerHelper).getCarrierNetworkSsid();
 
         mController.notifyAirplaneModeChanged(true);
         mController.displayPreference(mScreen);
         mController.updateState(mTogglePreference);
 
-        assertThat(mController.mCarrierNetworkPreference).isEqualTo(mNetworkPreference);
-        assertThat(mNetworkPreference.isVisible()).isTrue();
-        assertThat(mNetworkPreference.isEnabled()).isFalse();
         assertThat(mTogglePreference.isEnabled()).isFalse();
     }
 
     @Test
     public void displayPreference_isAirplaneModeOff_setEnableTrue() {
         doReturn(true).when(mWifiPickerTrackerHelper).isCarrierNetworkActive();
-        doReturn(SSID).when(mWifiPickerTrackerHelper).getCarrierNetworkSsid();
 
         mController.notifyAirplaneModeChanged(false);
         mController.displayPreference(mScreen);
         mController.updateState(mTogglePreference);
 
-        assertThat(mController.mCarrierNetworkPreference).isEqualTo(mNetworkPreference);
-        assertThat(mNetworkPreference.isVisible()).isTrue();
-        assertThat(mNetworkPreference.isEnabled()).isTrue();
         assertThat(mTogglePreference.isEnabled()).isTrue();
-
     }
 }
