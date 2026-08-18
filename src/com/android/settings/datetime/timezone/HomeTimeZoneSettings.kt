@@ -229,7 +229,7 @@ open class HomeTimeZoneSettings :
 
         val intent = Intent(Intent.ACTION_HOME_TIME_ZONE_CHANGED)
         intent.putExtra(Intent.EXTRA_HOME_TIME_ZONE_ID, tzId)
-        requireContext().sendBroadcast(intent)
+        requireContext().sendBroadcast(intent, android.Manifest.permission.READ_HOME_TIME_ZONE)
 
         if (tzId.isNullOrEmpty()) {
             updateUi()
