@@ -7707,16 +7707,12 @@
     <string name="cellular_security_timeline_summary">Security events detected on your mobile network connections.</string>
     <!-- Spinner label to indicate to show all sims for cellular security information. [CHAR LIMIT=30] -->
     <string name="cellular_security_timeline_all_sim">All SIMs</string>
-    <!-- Cellular identifier suspicious unknown[CHAR LIMIT=NONE]-->
-    <string name="cellular_identifier_suspicious_unknown_recording">Suspicious unknown recording</string>
     <!-- Cellular identifier suspicious imsi[CHAR LIMIT=NONE]-->
     <string name="cellular_identifier_suspicious_imsi_recording">Suspicious IMSI recording</string>
     <!-- Cellular identifier suspicious imei[CHAR LIMIT=NONE]-->
     <string name="cellular_identifier_suspicious_imei_recording">Suspicious IMEI recording</string>
     <!-- Cellular identifier suspicious suci[CHAR LIMIT=NONE]-->
     <string name="cellular_identifier_suspicious_suci_recording">Suspicious SUCI recording</string>
-    <!-- Cellular identifier unknown[CHAR LIMIT=NONE]-->
-    <string name="cellular_identifier_unknown_recorded">Unknown recorded</string>
     <!-- Cellular identifier imsi[CHAR LIMIT=NONE]-->
     <string name="cellular_identifier_imsi_recorded">IMSI recorded</string>
     <!-- Cellular identifier imei[CHAR LIMIT=NONE]-->
