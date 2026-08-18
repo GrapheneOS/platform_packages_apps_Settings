@@ -100,24 +100,25 @@ public class ControlAutoSimPinManagementFragmentTest {
     private ShadowKeyguardManager mShadowKeyguardManager;
     private ShadowCarrierConfigManager mShadowCarrierConfigManager;
     private CustomShadowTelephonyManager mShadowTelephonyManager;
+    private Application mApplication;
 
     @Before
     public void setUp() {
-        Application application = ApplicationProvider.getApplicationContext();
+        mApplication = ApplicationProvider.getApplicationContext();
 
-        KeyguardManager keyguardManager = application.getSystemService(KeyguardManager.class);
+        KeyguardManager keyguardManager = mApplication.getSystemService(KeyguardManager.class);
         mShadowKeyguardManager = Shadow.extract(keyguardManager);
         mShadowKeyguardManager.setIsDeviceSecure(true);
 
         SubscriptionManager subscriptionManager =
-                application.getSystemService(SubscriptionManager.class);
+                mApplication.getSystemService(SubscriptionManager.class);
         mShadowSubscriptionManager = Shadow.extract(subscriptionManager);
 
         CarrierConfigManager carrierConfigManager =
-                application.getSystemService(CarrierConfigManager.class);
+                mApplication.getSystemService(CarrierConfigManager.class);
         mShadowCarrierConfigManager = Shadow.extract(carrierConfigManager);
 
-        TelephonyManager telephonyManager = application.getSystemService(TelephonyManager.class);
+        TelephonyManager telephonyManager = mApplication.getSystemService(TelephonyManager.class);
         mShadowTelephonyManager = Shadow.extract(telephonyManager);
 
         setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false);
@@ -398,8 +399,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     // Verify success toast
                     assertThat(ShadowToast.getTextOfLatestToast())
                             .isEqualTo(
-                                    ApplicationProvider.getApplicationContext()
-                                            .getString(R.string.sim_change_succeeded));
+                                    mApplication.getString(R.string.sim_change_succeeded));
                 });
     }
 
@@ -424,7 +424,8 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Should display invalid PIN hint and remain on current PIN step
-                    onView(withText(R.string.invalid_sim_pin_length_hint))
+                    onView(withSubstring(
+                                    mApplication.getString(R.string.invalid_sim_pin_length_hint)))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withText(R.string.sim_pin_change))
@@ -1031,7 +1032,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     // Shows fallback dialog message
-                    onView(withText(R.string.enter_sim_pin_to_continue_message))
+                    onView(withSubstring(
+                                    mApplication.getString(
+                                                    R.string.enter_sim_pin_to_continue_message)))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                 });
@@ -1057,7 +1060,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     // Shows fallback dialog message
-                    onView(withText(R.string.enter_sim_pin_to_continue_message))
+                    onView(withSubstring(
+                                    mApplication.getString(
+                                                    R.string.enter_sim_pin_to_continue_message)))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                 });

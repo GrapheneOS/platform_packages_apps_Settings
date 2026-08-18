@@ -21,12 +21,15 @@ import android.content.Context;
 import android.content.DialogInterface;
 import android.os.Bundle;
 import android.text.SpannableString;
+import android.text.SpannableStringBuilder;
 import android.text.Spanned;
 import android.text.style.ForegroundColorSpan;
+import android.text.method.LinkMovementMethod;
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.EditText;
+import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -49,6 +52,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     private static final String KEY_HINT = "dialog_hint";
     private static final String KEY_POSITIVE_BUTTON = "positive_button";
     private static final String KEY_IS_ERROR = "is_error";
+    private static final String KEY_SHOW_HELP_LINK = "show_help_link";
 
     /** Bundle key for returning the entered PIN. */
     public static final String BUNDLE_KEY_PIN = "entered_pin";
@@ -75,6 +79,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 positiveButtonResource,
                 /* attemptsRemaining= */ 0,
                 /* isError= */ false,
+                /* showHelpLink= */ false,
                 requestKey);
     }
 
@@ -85,6 +90,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
             @Nullable Integer positiveButtonResource,
             int attemptsRemaining,
             boolean isError,
+            boolean showHelpLink,
             @Nullable String requestKey) {
         Bundle args = new Bundle();
         args.putInt(KEY_TITLE, dialogTitleResource);
@@ -99,6 +105,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         }
         args.putInt(KEY_REMAINING_ATTEMPTS, attemptsRemaining);
         args.putBoolean(KEY_IS_ERROR, isError);
+        args.putBoolean(KEY_SHOW_HELP_LINK, showHelpLink);
         if (requestKey != null) {
             args.putString(KEY_REQUEST_KEY, requestKey);
         }
@@ -124,6 +131,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 attemptsRemaining,
                 /* isError= */ false,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -141,6 +149,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
                 /* isError= */ true,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -159,6 +168,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 numAttemptsRemaining,
                 /* isError= */ true,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -177,6 +187,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 attemptsRemaining,
                 /* isError= */ false,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -193,6 +204,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
                 /* isError= */ true,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -211,6 +223,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 numAttemptsRemaining,
                 /* isError= */ true,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -233,6 +246,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 attemptsRemaining,
                 /* isError= */ false,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -250,6 +264,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
                 /* isError= */ true,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -268,6 +283,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 numAttemptsRemaining,
                 /* isError= */ true,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -286,6 +302,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 attemptsRemaining,
                 /* isError= */ false,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -302,6 +319,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
                 /* isError= */ true,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -320,6 +338,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 numAttemptsRemaining,
                 /* isError= */ true,
+                /* showHelpLink= */ true,
                 requestKey);
     }
 
@@ -350,6 +369,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_continue,
                 /* attemptsRemaining= */ 0,
                 /* isError= */ true,
+                /* showHelpLink= */ false,
                 requestKey);
     }
 
@@ -381,6 +401,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_confirm,
                 /* attemptsRemaining= */ 0,
                 /* isError= */ true,
+                /* showHelpLink= */ false,
                 requestKey);
     }
 
@@ -397,6 +418,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_enter_confirm,
                 /* attemptsRemaining= */ 0,
                 /* isError= */ true,
+                /* showHelpLink= */ false,
                 requestKey);
     }
 
@@ -408,6 +430,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         int attemptsRemaining = args.getInt(KEY_REMAINING_ATTEMPTS);
         int positiveButtonResource = args.getInt(KEY_POSITIVE_BUTTON);
         boolean isError = args.getBoolean(KEY_IS_ERROR, false);
+        boolean showHelpLink = args.getBoolean(KEY_SHOW_HELP_LINK, false);
 
         AlertDialog.Builder builder =
                 new AlertDialog.Builder(getActivity())
@@ -430,17 +453,30 @@ public class EnterSimPinDialogFragment extends DialogFragment {
             pinInput.setHint(hintResource);
         }
 
-        if (dialogMessageResource != 0) {
-            builder.setMessage(
-                    getDialogMessage(
-                            builder.getContext(),
-                            dialogMessageResource,
-                            attemptsRemaining,
-                            isError));
+        if (showHelpLink || dialogMessageResource != 0) {
+            CharSequence message = getDialogMessage(
+                    builder.getContext(),
+                    dialogMessageResource,
+                    attemptsRemaining,
+                    isError,
+                    showHelpLink);
+            builder.setMessage(message);
         }
 
         builder.setView(customView);
         return builder.create();
+    }
+
+    @Override
+    public void onStart() {
+        super.onStart();
+        if (getDialog() == null) {
+            return;
+        }
+        TextView messageView = getDialog().findViewById(android.R.id.message);
+        if (messageView != null) {
+            messageView.setMovementMethod(LinkMovementMethod.getInstance());
+        }
     }
 
     @Override
@@ -487,29 +523,45 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     }
 
     private CharSequence getDialogMessage(
-            Context context, int dialogMessageResource, int attemptsRemaining, boolean isError) {
-        CharSequence messageText;
-        if (attemptsRemaining <= 0) {
-            // A value of 0 or negative represents a fallback state where the attempts remaining
-            // are unknown or locked. The factory ensures a non-plural resource ID was injected.
-            messageText = context.getString(dialogMessageResource);
-        } else {
-            messageText =
-                    StringUtil.getIcuPluralsString(
-                            context, attemptsRemaining, dialogMessageResource);
+            Context context,
+            int dialogMessageResource,
+            int attemptsRemaining,
+            boolean isError,
+            boolean showHelpLink) {
+        SpannableStringBuilder builder = new SpannableStringBuilder();
+        if (showHelpLink) {
+            builder.append(context.getText(R.string.where_to_find_sim_pin));
+            if (dialogMessageResource != 0) {
+                builder.append("\n\n");
+            }
         }
 
-        if (isError) {
-            SpannableString spannable = new SpannableString(messageText);
-            int colorError = Utils.getColorErrorDefaultColor(context);
-            spannable.setSpan(
-                    new ForegroundColorSpan(colorError),
-                    0,
-                    messageText.length(),
-                    Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-            return spannable;
+        if (dialogMessageResource != 0) {
+            CharSequence messageText;
+            if (attemptsRemaining <= 0) {
+                // A value of 0 or negative represents a fallback state where the attempts remaining
+                // are unknown or locked. The factory ensures a non-plural resource ID was injected.
+                messageText = context.getString(dialogMessageResource);
+            } else {
+                messageText =
+                        StringUtil.getIcuPluralsString(
+                                context, attemptsRemaining, dialogMessageResource);
+            }
+
+            if (isError) {
+                SpannableString spannable = new SpannableString(messageText);
+                int colorError = Utils.getColorErrorDefaultColor(context);
+                spannable.setSpan(
+                        new ForegroundColorSpan(colorError),
+                        0,
+                        messageText.length(),
+                        Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                builder.append(spannable);
+            } else {
+                builder.append(messageText);
+            }
         }
 
-        return messageText;
+        return builder;
     }
 }

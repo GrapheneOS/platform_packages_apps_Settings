@@ -3716,6 +3716,8 @@
     <string name="sim_protection_mode_lskf_required">Lockscreen required for automatic SIM protection, manual only available now</string>
     <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=60] -->
     <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM protection</string>
+    <!-- Help link text for finding current SIM PIN [CHAR LIMIT=NONE] -->
+    <string name="where_to_find_sim_pin"><a href="https://support.google.com/android?p=protect_sim">Where to find your SIM PIN</a></string>
     <!-- Enrollment into automatic SIM PIN management dialog or manual SIM PIN, text. [CHAR LIMIT=NONE] -->
     <string name="provide_current_sim_pin">Enter your current SIM PIN to continue</string>
     <!-- Unenrollment from manual SIM PIN dialog, title. [CHAR LIMIT=60] -->
