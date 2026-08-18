@@ -855,7 +855,7 @@
     <string name="wifi_allow_wep_networks_purpose" translatable="false">Allows the device to connect to legacy Wi-Fi networks using the insecure WEP security protocol.</string>
     <string name="wifi_scanning_screen_purpose" translatable="false">Allow the user to configure whether apps and services can scan for Wi-Fi networks at any time, even when Wi-Fi is off, to improve location-based features.</string>
     <string name="wifi_scanning_purpose" translatable="false">Let apps use Wi-Fi for more accurate location detection, even when Wi-Fi is off.</string>
-    <string name="privacy_controls_screen_purpose" translatable="false">Allows users to manage privacy-related controls like camera and microphone access, and view location data sharing updates. This includes the ability to manage activity controls, location access, appfunction access, health connect settings, and more.</string>
+    <string name="privacy_controls_screen_purpose" translatable="false">Allows users to manage privacy-related controls like camera and microphone access, and view location data sharing updates. This includes the ability to manage activity controls, location access, health connect settings, and more.</string>
     <string name="privacy_camera_toggle_purpose" translatable="false">Controls whether apps can access the device camera.</string>
     <string name="privacy_mic_toggle_purpose" translatable="false">Controls whether apps can access the device microphone.</string>
     <string name="show_clip_access_notification_purpose" translatable="false">Controls whether a notification is shown when an app accesses the clipboard.</string>
@@ -863,7 +863,6 @@
     <string name="show_secrets_touch_purpose" translatable="false">Controls whether password characters are shown briefly as you type them on a touch screen.</string>
     <string name="show_secrets_physical_purpose" translatable="false">Controls whether password characters are shown briefly as you type them on a physical keyboard.</string>
     <string name="health_connect_purpose" translatable="false">Links to Health Connect settings to manage health and fitness data sharing.</string>
-    <string name="app_function_access_purpose" translatable="false">Links to App Function Access settings to manage app interaction with system functions.</string>
     <string name="location_data_sharing_updates_purpose" translatable="false">Links to updates about how apps share location data.</string>
     <string name="privacy_location_access_purpose" translatable="false">Links to general location settings.</string>
     <!-- Privacy controls screen end -->

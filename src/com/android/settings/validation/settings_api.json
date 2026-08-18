@@ -1227,7 +1227,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "purpose": "Allows users to manage privacy-related controls like camera and microphone access, and view location data sharing updates. This includes the ability to manage activity controls, location access, appfunction access, health connect settings, and more.",
+      "purpose": "Allows users to manage privacy-related controls like camera and microphone access, and view location data sharing updates. This includes the ability to manage activity controls, location access, health connect settings, and more.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "permissions": [],

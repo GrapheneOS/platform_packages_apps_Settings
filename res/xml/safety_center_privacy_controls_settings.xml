@@ -43,13 +43,6 @@
         android:order="25" />
 
     <com.android.settingslib.safetycenter.SafetySourcePreference
-        android:key="app_function_access"
-        settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
-        settings:safetySource="AndroidAppFunctionAccess"
-        settings:profile="personal_profile"
-        android:order="30" />
-
-    <com.android.settingslib.safetycenter.SafetySourcePreference
         android:key="location_data_sharing_updates"
         settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"
         settings:keywords="@string/safety_center_app_data_sharing_updates_search_terms"
