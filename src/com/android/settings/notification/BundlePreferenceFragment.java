@@ -94,5 +94,19 @@ public class BundlePreferenceFragment extends DashboardFragment {
                     return backend.isNotificationBundlingSupported()
                             && !nmContextualDisplayLaunch();
                 }
+
+                @Override
+                public List<String> getNonIndexableKeys(Context context) {
+                    // Both BundlePreferenceFragment (legacy fallback) and
+                    // IntelligenceBundlePreferenceFragment (modern sub-page) share
+                    // R.xml.bundle_notifications_settings. When this page is disabled,
+                    // the modern IntelligenceBundlePreferenceFragment is actively hosting
+                    // the XML. Returning an empty list prevents suppressing the modern
+                    // screen's preference keys in search.
+                    if (!isPageSearchEnabled(context)) {
+                        return new ArrayList<>();
+                    }
+                    return super.getNonIndexableKeys(context);
+                }
             };
 }

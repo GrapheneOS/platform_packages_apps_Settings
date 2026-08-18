@@ -32,7 +32,7 @@
         settings:dynamicColor="true"/>
 
     <com.android.settingslib.widget.MainSwitchPreference
-        android:key="global_pref"
+        android:key="notification_system_highlight_global_pref"
         android:title="@string/notification_system_highlight_rule_title"
         settings:controller="com.android.settings.notification.SystemHighlightPreferenceController"/>
 

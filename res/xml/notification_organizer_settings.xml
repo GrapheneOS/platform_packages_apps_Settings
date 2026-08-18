@@ -37,7 +37,7 @@
         android:key="enabled_settings">
 
         <com.android.settingslib.widget.MainSwitchPreference
-            android:key="global_pref"
+            android:key="notification_organizer_global_pref"
             android:persistent="false"
             android:title="@string/notification_organizer_switch"
             settings:controller="com.android.settings.notification.OrganizerSwitchPreferenceController"/>
@@ -51,7 +51,7 @@
 
         <com.android.settingslib.PrimarySwitchPreference
             android:fragment="com.android.settings.notification.IntelligenceBundlePreferenceFragment"
-            android:key="bundle_notifications_preference"
+            android:key="notification_organizer_bundle_preference"
             android:persistent="false"
             android:title="@string/notification_bundle_rule_title"
             settings:controller="com.android.settings.notification.IntelligenceOrganizerBundlePreferenceController"/>
