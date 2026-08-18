@@ -28,8 +28,10 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.server.accessibility.Flags as A11yFlags
 import com.android.settings.flags.Flags
+import com.android.settingslib.catalyst.flags.Flags as CatalystFlags
 import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.CannotSetException
 import com.android.settings.testutils2.FailedFlagCheckException
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.MissingPermissionException
@@ -48,7 +50,8 @@ import org.robolectric.annotation.Config
 class MouseKeysApiScreenTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
-    private val tester = ApiTester(MouseKeysApiScreen())
+    private val tester = ApiTester(MouseKeysApiScreen(), MouseKeysApi())
+    private val mouseKeysApiTester = ApiTester(MouseKeysApi())
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val shadowApplication = shadowOf(context as Application)
 
@@ -65,12 +68,40 @@ class MouseKeysApiScreenTest {
     }
 
     @Test
-    @EnableFlags(A11yFlags.FLAG_ENABLE_MOUSE_KEY_ENHANCEMENT, Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    fun get_noKeyboard_throwsCustomException() {
+    @EnableFlags(
+        A11yFlags.FLAG_ENABLE_MOUSE_KEY_ENHANCEMENT,
+        Flags.FLAG_CATALYST_MIGRATION_26Q3,
+    )
+    @DisableFlags(CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2)
+    fun get_noKeyboard_pre27q2_throwsCustomException() {
         ShadowInputDevice.reset()
         assertFailsWith<FailedPreconditionException> {
             tester.get<Boolean>(MouseKeysApiScreen.KEY_MOUSE_KEYS_MAIN_SWITCH)
         }
+    }
+
+    @Test
+    @EnableFlags(
+        A11yFlags.FLAG_ENABLE_MOUSE_KEY_ENHANCEMENT,
+        Flags.FLAG_CATALYST_MIGRATION_26Q3,
+        CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2,
+    )
+    fun get_noKeyboard_throwsPreconditionException() {
+        ShadowInputDevice.reset()
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<Boolean>(MouseKeysApiScreen.KEY_MOUSE_KEYS_MAIN_SWITCH)
+        }
+    }
+
+    @Test
+    @EnableFlags(
+        A11yFlags.FLAG_ENABLE_MOUSE_KEY_ENHANCEMENT,
+        Flags.FLAG_CATALYST_MIGRATION_26Q3,
+        CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2,
+    )
+    fun get_keyboardAttached_succeeds() {
+        InputSettings.setAccessibilityMouseKeysEnabled(context, false)
+        assertThat(tester.get<Boolean>(MouseKeysApiScreen.KEY_MOUSE_KEYS_MAIN_SWITCH)).isFalse()
     }
 
     @Test
@@ -218,6 +249,53 @@ class MouseKeysApiScreenTest {
                 tester.get<Boolean>(MouseKeysApiScreen.KEY_MOUSE_KEYS_USE_PRIMARY_KEY_PREFERENCE)
             )
             .isTrue()
+    }
+
+    @Test
+    @EnableFlags(CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2)
+    fun mouseKeysApi_getScreen_flagEnabled_isNotNull() {
+        assertThat(mouseKeysApiTester.getScreen()).isNotNull()
+    }
+
+    @Test
+    @DisableFlags(CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2)
+    fun mouseKeysApi_getScreen_flagDisabled_isNull() {
+        assertThat(mouseKeysApiTester.getScreen()).isNull()
+    }
+
+    @Test
+    @DisableFlags(CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2)
+    fun physicalKeyboardAttached_get_flagDisabled_throwsFailedFlagCheckException() {
+        assertFailsWith<FailedFlagCheckException> {
+            mouseKeysApiTester.get<Boolean>(MouseKeysApi.KEY_PHYSICAL_KEYBOARD_ATTACHED)
+        }
+    }
+
+    @Test
+    @EnableFlags(CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2)
+    fun physicalKeyboardAttached_get_keyboardAttached_returnsTrue() {
+        assertThat(
+                mouseKeysApiTester.get<Boolean>(MouseKeysApi.KEY_PHYSICAL_KEYBOARD_ATTACHED)
+            )
+            .isTrue()
+    }
+
+    @Test
+    @EnableFlags(CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2)
+    fun physicalKeyboardAttached_get_noKeyboardAttached_returnsFalse() {
+        ShadowInputDevice.reset()
+        assertThat(
+                mouseKeysApiTester.get<Boolean>(MouseKeysApi.KEY_PHYSICAL_KEYBOARD_ATTACHED)
+            )
+            .isFalse()
+    }
+
+    @Test
+    @EnableFlags(CatalystFlags.FLAG_SETTINGS_CATALYST_API_27Q2)
+    fun physicalKeyboardAttached_set_throwsCannotSetException() {
+        assertFailsWith<CannotSetException> {
+            mouseKeysApiTester.set(MouseKeysApi.KEY_PHYSICAL_KEYBOARD_ATTACHED, true)
+        }
     }
 
     companion object {
