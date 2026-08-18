@@ -212,4 +212,17 @@ class DeviceDashboardFragmentTest {
         val icon = printPreference?.icon
         assertThat(Shadows.shadowOf(icon).createdFromResId).isEqualTo(R.drawable.ic_settings_print)
     }
+
+    @Test
+    fun usbPreference_shouldBeConfiguredCorrectly() {
+        val usbPreference = fragment.findPreference<Preference>("usb_device_settings")
+        assertThat(usbPreference).isNotNull()
+        assertThat(usbPreference?.fragment)
+            .isEqualTo("com.android.settings.connecteddevice.usb.UsbDetailsFragment")
+        assertThat(usbPreference?.title).isEqualTo(fragment.context?.getString(R.string.usb_pref))
+        assertThat(usbPreference?.summary)
+            .isEqualTo(fragment.context?.getString(R.string.disconnected))
+        val icon = usbPreference?.icon
+        assertThat(Shadows.shadowOf(icon).createdFromResId).isEqualTo(R.drawable.ic_usb)
+    }
 }
