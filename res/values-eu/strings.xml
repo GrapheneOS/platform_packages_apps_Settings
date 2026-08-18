@@ -169,8 +169,7 @@
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"Berrabiarazi"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"Utzi"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"Kontsumo txikiko Bluetooth bidezko audioaren modua"</string>
-    <!-- no translation found for bluetooth_advanced_category (3178746758038028908) -->
-    <skip />
+    <string name="bluetooth_advanced_category" msgid="3178746758038028908">"Aurreratuak"</string>
     <string name="bluetooth_show_leaudio_device_details" msgid="3306637862550475370">"Erakutsi kontsumo txikiko audioaren etengailua gailuaren xehetasunetan"</string>
     <string name="bluetooth_bypass_leaudio_allowlist" msgid="7392319491894565552">"Ez aplikatu kontsumo txikiko Bluetooth bidezko audioaren baimendutakoen zerrenda"</string>
     <string name="bluetooth_bypass_leaudio_allowlist_summary" msgid="8999245286359656738">"Erabili kontsumo txikiko audioa modu lehenetsian, hura darabilen gailu periferikoak baimendutakoen zerrendako irizpideak betetzen dituen egiaztatu ez bada ere."</string>
@@ -1024,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Erakutsi ukipen-panelaren eta pantaila integratuaren nabigazio-ezarpenetan oinarrituta"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pausatu aholku-testuaren animazio-zikloa"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Pantailak berrantolatzeko, eduki itzazu sakatuta eta arrasta itzazu"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Nabigazio-geziak erakusteko, sakatu hau"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Pantailak berrantolatzeko, sakatu geziak"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Nabigazio-geziak erakusteko, hautatu blokeak"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Pantailak berrantolatzeko, hautatu geziak"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Islatu pantaila integratua"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Ezarpen berriak erabili nahi dituzu?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Pantailak behar bezala funtzionatzen ez badu, aurreko ezarpenak erabil ditzakezu berriro"</string>
@@ -1508,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Pantaila-babeslea"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"pantailarako babeslea"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Ez dago erabilgarri, lotara joateko modua aktibatuta dagoelako"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Ez dago erabilgarri gailu honetan"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Erabili pantaila-babeslea"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Kargatzen ari denean edo oinarrian dagoenean"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Oinarrian kargatzen ari denean"</string>
@@ -2222,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Eman teklatu-aldatzailearen botoia nabigazio-barran erakusteko baimena idazketa-eremu bat hautatuta dagoenean"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Teklatu-aplikazioak"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> zerbitzuen hizkuntza- eta aplikazio-ezarpenak"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"idazketa-metodoak, teklatu-aplikazioak, teklatuaren hizkuntzak, teklatuaren diseinuak"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Erabilgarri dauden teklatu-aplikazioak"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Aukerak"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Erabilerraztasuna"</string>
@@ -2378,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Azkenaldiko aplikazioak"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Jakinarazpenak"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Ezarpen bizkorrak"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Oharrak idaztea"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Oharrak"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Erakutsi/Ezkutatu une batez mahaigaina"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Aukeratu lasterbide bat honetarako: <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"beheko ezkerreko izkina"</string>
@@ -2527,10 +2526,8 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"Bluetooth HCI miatze-erregistroaren MAP bidezko iragazketa"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"Ezarri iragazteko modua. (Aldaketak aplikatzeko, desgaitu eta gaitu Bluetootha)."</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Ezarri Bluetooth HCI miatze-erregistroaren modua Gaituta edo Iragazita gisa aukera aldatzeko"</string>
-    <!-- no translation found for bt_force_service_discovery_title (4035113413487236062) -->
-    <skip />
-    <!-- no translation found for bt_force_service_discovery_summary (6978752955602579845) -->
-    <skip />
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Behartu zerbitzuaren aurkikuntza"</string>
+    <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Sortu GATT datu-basearen erregistroak OTA erregistroetan"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Pantaila-irakurgailua, ikusmen-arazoak dituztenentzat"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Sakatu pantailako elementuak eta zer diren entzungo duzu"</string>
@@ -2674,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Lortu informazio gehiago Erabilerraztasuna botoiari eta keinuari buruz"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Erabili erabilerraztasun-botoia. Keinuak ez du funtzionatzen 3 botoiko nabigazioarekin."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Atzitu bizkor erabilerraztasun-eginbideak"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Hasteko:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Joan erabilerraztasun-ezarpenetara.&lt;br/&gt; {1,number,integer}. Hautatu eginbide bat eta sakatu lasterbidea.&lt;br/&gt; {2,number,integer}. Aukeratu eginbidea atzitzeko erabili nahi duzun botoia.&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Kokapena"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Beste aplikazio batzuen gainean"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Nabigazio-barra"</string>
@@ -2733,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 segundo"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minutu"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minutu"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Zerbait egiteko denbora (erabilerraztasuna)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Zerbait egiteko denborari buruz (erabilerraztasunaren denbora-muga)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Lortu informazio gehiago zerbait egiteko denborari buruz (erabilerraztasunaren denbora-muga)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Zerbait egiteko denbora"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Aplikazio guztiek ez dute onartzen denboraren hobespen hau"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Aukeratu zenbat denboraz erakutsi behar diren zerbait egiteko eskatzen duten aldi baterako mezuak"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Sakatuta edukitzearen atzerapena"</string>
@@ -3532,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec zerbitzari-ziurtagiria"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Erakutsi aukera aurreratuak"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Erabiltzaile-izena (aukerakoa)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Pasahitza (aukerakoa)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Erabiltzaile-izena*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Pasahitza*"</string>
@@ -3811,10 +3813,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetootha, Android Auto, gidatze modua"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetootha, Android Auto, NFCa"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetootha, Android Auto"</string>
-    <!-- no translation found for automation (4149709009727746346) -->
-    <skip />
-    <!-- no translation found for connection_preferences_summary_with_automation (1061091552320119075) -->
-    <skip />
+    <string name="automation" msgid="4149709009727746346">"automatizazioa"</string>
+    <string name="connection_preferences_summary_with_automation" msgid="1061091552320119075">"%1$s, %2$s"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Gailua eta osagarriak"</string>
     <string name="device_dashboard_summary" msgid="5428306106584549650">"Ukipen-panela, teklatua, pantaila, soinua, inprimatzea"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Argitasuna, kolorea, gai iluna, pantaila blokeatua, testua"</string>
@@ -3996,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Sistemaren soinuak eta dardarak"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Laneko profilaren soinua"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Istanteko azpitituluak"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Lortu dei, bideo eta bestelako multimedia-edukien azpitituluak"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Aktibatuta / Lortu dei, bideo eta bestelako multimedia-edukien azpitituluak"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Desaktibatuta / Lortu dei, bideo eta bestelako multimedia-edukien azpitituluak"</string>
@@ -4747,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Berrikusi kokapen-datuak partekatzeko modua aldatu duten aplikazioak"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenteak"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Informazioa atzi dezaketen edo aplikazioetan ekintzak egin ditzaketen agenteak"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Aplikazioen sarbidea"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Eman aplikazioetako informazioa atzitzeko edo ekintzak gauzatzeko baimena agente honi"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Agenteen sarbidea"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Aplikazioan informazioa atzi dezaketen edo ekintzak egin ditzaketen agenteak"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Ezabatu"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Eman datuak erregistratzeko baimena"</string>
@@ -4926,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Baliteke bateria bizkorrago agortzea. Aurrerantzean, atzeko planoan erabili ahalko du aplikazioak bateria."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Bateriak luzeago irauteko gomendatzen da"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Bat ere ez"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Aplikazio honen erabilera-datuak atzitzeko aukera desaktibatu arren, administratzaileak aplikazioen datu-erabileraren jarraipena egiten jarraitu ahal izango du zure laneko profilean"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Bistaratu aplikazioen gainean"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Bistaratu beste aplikazioen gainean"</string>
@@ -6060,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Kontaktuak eta deien historia erabiltzeko baimena eman nahi diozu?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Bluetooth bidezko gailu batek (<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>) zure kontaktuak eta deien erregistroa atzitu nahi ditu. Sarrerako eta irteerako deiei buruzko datuak hartzen dira barnean.\n\nEz zara inoiz konektatu <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> gailura."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Distira"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Barneko pantailaren argitasuna"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Pantaila blokeatua"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Itxura"</string>
     <string name="category_name_color" msgid="937514550918977151">"Kolorea"</string>
@@ -6484,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Agortu da denbora"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Orain, aplikazio hau blokeatuta dago gailu honetan. Ezin da ikusi, ezta erabili ere."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Ez du denbora-mugarik"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Ezarri denbora-muga (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# ordu pasatu hatza gora edo behera orduen balioa doitzeko}other{# ordu pasatu hatza gora edo behera orduen balioa doitzeko}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minutu pasatu hatza gora edo behera minutuen balioa doitzeko}other{# minutu pasatu hatza gora edo behera minutuen balioa doitzeko}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Aplikazioaren xehetasunak"</string>
@@ -6672,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Pantailaren blokeoa konfiguratu behar da"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Aplikazioen blokeoa konfiguratu aurretik, gehitu PIN, eredu edo pasahitz bat gailuan"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Gehitu pantailaren blokeoa"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Gehitu hatz-marka edo aurpegi bidez desblokeatzeko eginbidea"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Atzitu blokeatutako aplikazioak modu seguruan eta bizkor"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Gehitu"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Ez, eskerrik asko"</string>
@@ -6702,50 +6713,44 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Azkenaldikoak, Orri nagusia, Atzera."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Desblokeo automatikoa ez dago erabilgarri"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Pantailaren blokeo bat behar da SIMaren babesa desblokeo automatikoarekin erabiltzeko. SIMa babesteko, eskuz desblokeatzeko aukera erabil dezakezu, halere."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Ahots-igorpena"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Kanal pribatua"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Hau aktibatuz gero, erabiltzaileek pasahitz bat idatzi beharko dute"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Igorpenaren izena"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Pasahitza"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Gailuaren mikrofonoa"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Mikrofono kableduna"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Ahots-igorpena"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Pasahitzak 4-16 karaktere eduki behar ditu, eta hizkiak, zenbakiak eta ikurrak soilik erabil daitezke"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Hasi igorpena"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Gelditu igorpena"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Desaktibatu audioa"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Aktibatu audioa"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Erakutsi pasahitza"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetootha desaktibatuta dago"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Zure ahotsa igortzen ari zara"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Entzuleek telefonoaren mikrofonoak grabatutako audioa entzun dezakete, baina ez zure deiak"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> aplikazioak <xliff:g id="DEVICE_NAME">%2$s</xliff:g> kudeatzeari utziko dio"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Gailu osagarriak"</string>
-    <!-- no translation found for associated_devices_summary (4286726434566736766) -->
-    <skip />
+    <string name="associated_devices_summary" msgid="4286726434566736766">"Kontrolatu pantailaren automatizazioa eta antzeko eginbideak"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Gailuarteko pantailaren automatizazioa"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Baimendu testuinguruaren araberako AA bidezko automatizazioa"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Laguntza proaktiboa"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sinkronizatu testuinguru-datuak zerbitzu pertsonalizatuak lortzeko"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Zure gailuak"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Gailuarteko pantailaren automatizazioa"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Gailuarteko pantailaren automatizazioa"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Eman baimena telefonoa desblokeatuta badago"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minutu"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minutu"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minutu"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minutu"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"Duela %1$d minutu"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Segurtasuna bermatzeko, gailuarteko pantailaren automatizazioaren eskaerak soilik onartzen dira gailu honetan. Horrela, gailua babestuta egongo da aktiboki erabiltzen ez duzunean."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Duela %1$d minutu"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Segurtasuna bermatzeko, gailuarteko pantailaren automatizazioaren eskaerak soilik onartzen dira gailu honetan, zuk aukeratutako iraupenean oinarrituta. Horrela, gailua babestuta egongo da aktiboki erabiltzen ez duzunean."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Autentifikazio biometrikorik ez duten ibilgailuetan, telebistetan eta bestelako gailuetan aplikatzen da"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Gailuarteko pantailaren automatizazioari esker, gailuan zereginak osatu ahalko dituzu blokeatuta egon arren.\nAutentifikazio biometrikorik ez duten gailuetan (adibidez, telebista eta ibilgailu batzuetan), gailua desblokeatuta egotea eska dezakezu. Segurtasuna bermatzeko, "<annotation id="link">"denbora-muga alda dezakezu"</annotation>" nahi duzunean."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Igorpen-identifikatzailea: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Zuzeneko audio-igorpena"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Sakatu hau Auracast kontsumo txikiko audioa darabilten aurikularretan entzuteko"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Ez dago zuzeneko audio-igorpenik inguruan"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Pasahitza"</string>
@@ -6756,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetootha desaktibatuta dago"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> entzuten"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Entzuten"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Ezin izan da abiarazi ezarpenen orria"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Errorea"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Gehitu da zuzeneko audio-igorpena"</string>

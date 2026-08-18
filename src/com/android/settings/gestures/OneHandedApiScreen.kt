@@ -21,6 +21,7 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
@@ -81,6 +82,7 @@ class OneHandedApiScreen :
                         otherPreferenceScreenKey = KEY,
                         otherPreferenceKey = "gesture_one_handed_mode_enabled_main_switch",
                         reason = R.string.one_handed_mode_shortcut_switch_disabled,
+                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
                     )
                 }
             }
@@ -110,12 +112,14 @@ class OneHandedApiScreen :
                             otherPreferenceScreenKey = "gesture_settings_screen",
                             otherPreferenceKey = "gesture_system_navigation_input_summary",
                             reason = R.string.one_handed_mode_swipe_down_disabled_3_button,
+                            stability = Stability.STABLE_UNTIL_APK_UPDATE,
                         )
                     } else {
                         InvalidPreference(
                             otherPreferenceScreenKey = KEY,
                             otherPreferenceKey = "gesture_one_handed_mode_enabled_main_switch",
                             reason = R.string.one_handed_mode_shortcut_switch_disabled,
+                            stability = Stability.STABLE_UNTIL_APK_UPDATE,
                         )
                     }
                 }

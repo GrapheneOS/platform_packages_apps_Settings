@@ -84,7 +84,7 @@
         <SwitchPreferenceCompat
             android:key="search_gesture_press_hold"
             android:title="@string/search_gesture_feature_title"
-            android:summary="@string/search_gesture_feature_summary"
+            android:summary="@string/search_gesture_feature_summary_desktop"
             android:icon="@drawable/ic_gesture_24px"
             settings:controller="com.android.settings.gestures.NavigationSettingsContextualSearchController" />
     </PreferenceCategory>

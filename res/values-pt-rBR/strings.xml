@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Mostrar botões com base nas configurações de navegação do trackpad e da tela integrada"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pausar a animação de texto de dica"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Pressione e arraste para reorganizar as telas"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Toque para mostrar as setas de navegação"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Toque nas setas para reorganizar as telas"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Selecione para mostrar as setas de navegação"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Selecione as setas para reorganizar as telas"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Espelhar tela integrada"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Usar novas configurações?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Se a tela não estiver funcionando como você quer, é possível reverter para as configurações anteriores"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Protetor de tela"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"protetor de tela"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Indisponível durante o modo Hora de Dormir"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Indisponível neste dispositivo"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Usar o protetor de tela"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Ao carregar ou quando encaixado na base"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Ao carregar na base"</string>
@@ -1556,7 +1557,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"Proteção do chip"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Bloqueio do chip"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Proteção do chip"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"Para proteger o chip caso ele seja removido deste dispositivo, solicite a digitação de um PIN para desbloqueá-lo"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Para proteger o chip caso ele seja removido deste dispositivo, solicite um PIN para desbloqueá-lo"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Não é possível remover o eSIM deste dispositivo"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Quando você ativa a proteção com PIN, o chip é bloqueado ao reiniciar, fazer a redefinição de fábrica ou remover o chip do dispositivo. Por padrão, o chip é desbloqueado de modo automático quando você desbloqueia o dispositivo.\n\nVocê também pode escolher o desbloqueio manual do chip por meio da digitação do PIN. Essa proteção manual também está disponível para eSIMs.\n\nÉ possível fazer chamadas de emergência mesmo com o chip bloqueado."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear chip"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Permitir que o botão do seletor de teclado apareça na barra de navegação quando um campo de entrada for selecionado"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Apps de teclado"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Configurações de idioma e de app para <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"métodos de entrada, apps de teclado, idiomas do teclado, layouts do teclado"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Apps de teclado disponíveis"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Opções"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Acessibilidade"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Apps recentes"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notificações"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Configurações Rápidas"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Anotações"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Notas"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Mostrar/ocultar área de trabalho"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Escolha um atalho para o <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"canto inferior esquerdo"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Saiba mais sobre o botão e o gesto de acessibilidade"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Como usar o botão de acessibilidade. O gesto não está disponível na navegação com três botões."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Acessar rapidamente os recursos de acessibilidade"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Para começar&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Abra as configurações de acessibilidade&lt;br/&gt; {1,number,integer}. Selecione um recurso e toque no atalho&lt;br/&gt; {2,number,integer}. Escolha o botão para acessar o recurso&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Localização"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Flutuando sobre outros apps"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Barra de navegação"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 segundos"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minuto"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minutos"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Tempo para agir (tempo limite de acessibilidade)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Sobre o tempo para agir (tempo limite de acessibilidade)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Saiba mais sobre o tempo para agir (tempo limite de acessibilidade)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Tempo para agir"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Nem todos os apps oferecem suporte a esta preferência"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Escolha por quanto tempo mostrar mensagens temporárias que solicitam uma ação"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Atraso ao tocar e pressionar"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Certificado de servidor IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Mostrar opções avançadas"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Nome de usuário (opcional)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Senha (opcional)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Nome de usuário*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Senha*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Sons e vibrações do sistema"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Som do perfil de trabalho"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Legenda instantânea"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Ver legendas em ligações, vídeos e outras mídias"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Ativado / Ver legendas em ligações, vídeos e outras mídias"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Recurso desativado / Veja legendas em ligações, vídeos e outras mídias"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Revise os apps que mudaram a forma como podem compartilhar seus dados de local"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agentes"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agentes que podem acessar informações ou realizar ações em apps"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Acesso do app"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Permitir que este agente acesse informações ou realize ações em apps"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Acesso do agente"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agentes que podem acessar informações ou realizar ações neste app"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Excluir"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Permitir a geração de registros de dados"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Isso pode esgotar a bateria mais rapidamente. A restrição do uso de bateria em segundo plano não se aplicará mais ao app."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Recomendado para maior duração da bateria."</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Nenhum"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Desativar os dados de uso deste app não impede que o administrador rastreie o uso de dados dos apps no seu perfil de trabalho."</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Sobrepor a outros apps"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Sobrepor a outros apps"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Permitir acesso aos contatos e ao registro de chamadas?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Um dispositivo Bluetooth (<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>) quer acessar seus contatos e seu registro de chamadas. Isso inclui dados sobre chamadas recebidas e realizadas.\n\nVocê nunca se conectou a <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Brilho"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Brilho da tela interna"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Tela de bloqueio"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Aparência"</string>
     <string name="category_name_color" msgid="937514550918977151">"Cor"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Tempo esgotado"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Esse app foi bloqueado no dispositivo. Ele não pode ser visto nem usado."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Sem limite de tempo"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Definir limite de tempo (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# hora: deslize para cima ou para baixo para ajustar o valor das horas}one{# hora: deslize para cima ou para baixo para ajustar o valor das horas}other{# horas: deslize para cima ou para baixo para ajustar o valor das horas}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuto: deslize para cima ou para baixo para ajustar o valor dos minutos}one{# minuto: deslize para cima ou para baixo para ajustar o valor dos minutos}other{# minutos: deslize para cima ou para baixo para ajustar o valor dos minutos}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detalhes do app"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Bloqueio de tela necessário"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Antes de configurar o bloqueio de app, adicione um PIN, um padrão ou uma senha ao seu dispositivo"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Adicionar bloqueio de tela"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Adicionar desbloqueio facial ou por impressão digital"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Acesse seus apps bloqueados com segurança e rapidez"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Adicionar"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Agora não"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recentes, Início, Voltar."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"O desbloqueio automático não está disponível"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"É necessário ter um bloqueio de tela para usar a proteção do chip com desbloqueio automático. Você ainda pode usar o desbloqueio manual para proteger o chip."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Transmissão de voz"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privado"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Se ativarem o recurso, os usuários precisarão digitar uma senha"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Nome da transmissão"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Senha"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Microfone do dispositivo"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Microfone com fio"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Transmissão de voz"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"A senha precisa ter de 4 a 16 caracteres e conter apenas letras, números e símbolos"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Iniciar transmissão"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Parar transmissão"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Desativar som"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Ativar som"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Mostrar senha"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desativado"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Você está transmitindo sua voz"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Ouvintes podem escutar o áudio capturado pelo microfone do celular, mas não suas ligações"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"O aplicativo <xliff:g id="APP_NAME">%1$s</xliff:g> não vai mais gerenciar o <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Dispositivos complementares"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Recursos de controle, como automação de tela"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Assistência Proativa"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincronizar dados de contexto em serviços personalizados"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Seus dispositivos"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Automação de tela entre dispositivos"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automação de tela entre dispositivos"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Permitir acesso se o celular estiver desbloqueado"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minutos"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minutos"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minutos"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minutos"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"Há %1$d minuto"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Por motivos de segurança, este dispositivo só aceita solicitações de automação de tela entre dispositivos. Isso garante que o dispositivo permaneça protegido quando não estiver em uso."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minutos atrás"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Por motivos de segurança, este dispositivo só aceita solicitações de automação de tela entre dispositivos com base na duração escolhida. Isso garante que o dispositivo permaneça protegido quando não estiver em uso."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Válido para veículos, TVs e outros dispositivos sem autenticação biométrica"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"A automação de tela entre dispositivos ajuda a concluir tarefas no equipamento, mesmo quando ele está bloqueado.\nPara dispositivos sem autenticação biométrica, como algumas TVs e veículos, é possível exigir que eles sejam desbloqueados. Para sua segurança, você pode "<annotation id="link">"mudar o limite de tempo"</annotation>" quando quiser."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID da transmissão: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Stream de áudio"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Toque para ouvir o Auracast em fones de ouvido LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Nenhum stream de áudio por perto"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Senha"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth desativado"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Ouvindo <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Ouvindo"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Não foi possível abrir as configurações"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Erro"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Stream de áudio adicionado"</string>

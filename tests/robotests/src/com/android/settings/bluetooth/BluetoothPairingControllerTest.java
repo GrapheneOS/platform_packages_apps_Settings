@@ -19,6 +19,7 @@ import static android.bluetooth.BluetoothDevice.PAIRING_VARIANT_CONSENT;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -133,6 +134,27 @@ public class BluetoothPairingControllerTest {
         mBluetoothPairingController.onDialogPositiveClick(null);
 
         verify(mBluetoothDevice).setPhonebookAccessPermission(BluetoothDevice.ACCESS_ALLOWED);
+    }
+
+    @Test
+    public void onPasskeyDisplayPairingAccepted_setsPairingConfirmationOnDevice() {
+        mBluetoothPairingController.onPasskeyDisplayPairingAccepted();
+
+        verify(mBluetoothDevice).setPairingConfirmation(true);
+    }
+
+    @Test
+    public void onPinDialogDisplayed_setsPinOnDevice() {
+        final Intent intent = new Intent();
+        intent.putExtra(BluetoothDevice.EXTRA_DEVICE, mBluetoothDevice);
+        intent.putExtra(BluetoothDevice.EXTRA_PAIRING_VARIANT,
+                BluetoothDevice.PAIRING_VARIANT_DISPLAY_PIN);
+        intent.putExtra(BluetoothDevice.EXTRA_PAIRING_KEY, 1234);
+        mBluetoothPairingController = new BluetoothPairingController(intent, mContext);
+
+        mBluetoothPairingController.onPinDialogDisplayed();
+
+        verify(mBluetoothDevice).setPin("1234");
     }
 
     @Test

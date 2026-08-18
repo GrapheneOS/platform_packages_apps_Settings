@@ -2093,7 +2093,7 @@
     {
       "screenKey": "api_app_storage_settings",
       "prefKey": "prf_app_size_value",
-      "type": "AnyInt",
+      "type": "AnyInt:kilobytes",
       "purpose": "The size of the application's core code and executable files).",
       "parameters": [
         {
@@ -2114,7 +2114,7 @@
     {
       "screenKey": "api_app_storage_settings",
       "prefKey": "prf_cache_size_value",
-      "type": "AnyInt",
+      "type": "AnyInt:kilobytes",
       "purpose": "The size of the temporary cache files created by the application.",
       "parameters": [
         {
@@ -2135,7 +2135,7 @@
     {
       "screenKey": "api_app_storage_settings",
       "prefKey": "prf_data_size_value",
-      "type": "AnyInt",
+      "type": "AnyInt:kilobytes",
       "purpose": "The size of the user data and settings stored by the application.",
       "parameters": [
         {
@@ -2156,7 +2156,7 @@
     {
       "screenKey": "api_app_storage_settings",
       "prefKey": "prf_total_size_value",
-      "type": "AnyInt",
+      "type": "AnyInt:kilobytes",
       "purpose": "The total storage space consumed by the application (including code, data, and cache).",
       "parameters": [
         {
@@ -5110,14 +5110,14 @@
       "get": {
         "permissions": [],
         "preconditions": [
-          "The device must support split show passwords settings.",
+          "Device must support split show passwords settings.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
       },
       "set": {
         "permissions": [],
         "preconditions": [
-          "The device must support split show passwords settings.",
+          "Device must support split show passwords settings.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
       },

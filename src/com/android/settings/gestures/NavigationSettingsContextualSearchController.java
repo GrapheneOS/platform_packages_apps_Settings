@@ -22,8 +22,11 @@ import android.content.Context;
 import android.provider.Settings;
 
 import androidx.annotation.NonNull;
+import androidx.preference.Preference;
 
+import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
+import com.android.settings.utils.DesktopSettingsUtils;
 
 /**
  * Configures behaviour of Contextual Search setting.
@@ -33,6 +36,20 @@ public class NavigationSettingsContextualSearchController extends TogglePreferen
     public NavigationSettingsContextualSearchController(@NonNull Context context,
             @NonNull String preferenceKey) {
         super(context, preferenceKey);
+    }
+
+    @Override
+    public CharSequence getSummary() {
+        if (DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(mContext)) {
+            return mContext.getText(R.string.search_gesture_feature_summary_desktop);
+        }
+        return mContext.getText(R.string.search_gesture_feature_summary);
+    }
+
+    @Override
+    public void updateState(Preference preference) {
+        super.updateState(preference);
+        refreshSummary(preference);
     }
 
     @Override

@@ -197,7 +197,7 @@ class PrivacyControlsScreenApi :
             flag { Flags.catalystMigration26q4() }
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            precondition("The device must support split show passwords settings.") {
+            precondition("Device must support split show passwords settings.") {
                 if (
                     !CompatChanges.isChangeEnabled(
                         ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL

@@ -840,11 +840,11 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Графический ключ"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN-код"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Пароль"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Удалить блокировку экрана?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Если вы удалите блокировку экрана, ваши данные не будут защищены в случае потери или кражи устройства.\n\nФункции и приложения, для использования которых требуется аутентификация, например защита от кражи, кошелек и бесконтактная оплата, могут работать неправильно."</string>
-    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Если вы удалите блокировку экрана, фейсконтроль будет отключен. В случае потери или кражи устройства ваши данные не будут защищены.\n\nФункции и приложения, для использования которых требуется аутентификация, например защита от кражи, кошелек и бесконтактная оплата, могут работать неправильно."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Если вы удалите блокировку экрана, разблокировка по отпечатку пальца будет отключена. В случае потери или кражи устройства ваши данные не будут защищены.\n\nФункции и приложения, для использования которых требуется аутентификация, например защита от кражи, кошелек и бесконтактная оплата, могут работать неправильно."</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Если вы удалите блокировку экрана, фейсконтроль и разблокировка по отпечатку пальца будут отключены. В случае потери или кражи устройства ваши данные не будут защищены.\n\nФункции и приложения, для использования которых требуется аутентификация, например защита от кражи, кошелек или бесконтактная оплата, могут работать неправильно."</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Отключить блокировку экрана?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Если вы это сделаете, ваши данные не будут защищены в случае потери или кражи устройства.\n\nФункции и приложения, для использования которых требуется аутентификация, например защита от кражи, кошелек и бесконтактная оплата, могут работать неправильно."</string>
+    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Если вы это сделаете, фейсконтроль будет отключен. В случае потери или кражи устройства ваши данные не будут защищены.\n\nФункции и приложения, для использования которых требуется аутентификация, например защита от кражи, кошелек и бесконтактная оплата, могут работать неправильно."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Если вы это сделаете, разблокировка по отпечатку пальца будет отключена. В случае потери или кражи устройства ваши данные не будут защищены.\n\nФункции и приложения, для использования которых требуется аутентификация, например защита от кражи, кошелек и бесконтактная оплата, могут работать неправильно."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Если вы это сделаете, фейсконтроль и разблокировка по отпечатку пальца будут отключены. В случае потери или кражи устройства ваши данные не будут защищены.\n\nФункции и приложения, для использования которых требуется аутентификация, например защита от кражи, кошелек или бесконтактная оплата, могут работать неправильно."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Отключить защиту профиля?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Без блокировки экрана не будет работать защита устройства."</string>
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Без блокировки экрана не будет работать защита устройства.<xliff:g id="EMPTY_LINE">
@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Показывать в зависимости от настроек навигации сенсорной панели и встроенного экрана"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Приостановить анимацию с подсказками"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Чтобы изменить расположение экранов, перетащите их."</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Нажмите, чтобы показать стрелки навигации."</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Чтобы изменить расположение экранов, нажимайте на стрелки."</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Выберите, чтобы увидеть стрелки навигации"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Чтобы изменить расположение экранов, нажимайте на стрелки"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Дублировать встроенный экран"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Использовать новые настройки?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Если вам не нравятся новые настройки экрана, вы можете вернуться к предыдущим."</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Заставка"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"заставка"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Недоступно в ночном режиме"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Недоступно на этом устройстве"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Заставка"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Во время зарядки и на док-станции"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"На док-станции и во время зарядки"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Когда курсор в поле ввода, на панели навигации будет кнопка смены клавиатуры"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Приложения-клавиатуры"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Язык и другие параметры приложений: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"способы ввода, приложения-клавиатуры, языки клавиатуры, раскладки"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Доступные приложения-клавиатуры"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Параметры"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Специальные возможности"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Недавние приложения"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Уведомления"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Быстрые настройки"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Создание заметок"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Заметки"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Показать или скрыть рабочий стол"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Выберите быструю команду: <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"левый нижний угол"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Подробнее о кнопке специальных возможностей и жесте…"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Используется кнопка специальных возможностей. При навигации тремя кнопками жест недоступен."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Быстрый доступ к специальным возможностям"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;С чего начать:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Откройте настройки специальных возможностей.&lt;br/&gt; {1,number,integer}. Выберите нужную функцию и нажмите на ее значок.&lt;br/&gt; {2,number,integer}. Назначьте кнопку для функции.&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Расположение"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Поверх других приложений"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"На панели навигации"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 секунд"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 минута"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 минуты"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Время на выполнение действия"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"О времени на выполнение действия"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Подробнее о времени на выполнение действия…"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Время на выполнение действия"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Этот параметр поддерживается не во всех приложениях."</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Укажите, как долго нужно показывать временные сообщения с предложением выполнить действие."</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Задержка при нажатии и удержании"</string>
@@ -3288,8 +3291,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Когда включена защита от сетей 2G, устройство не подключается к ним, поскольку они менее безопасны. В результате использование мобильных сетей в некоторых местах может быть ограничено. Сеть 2G всегда разрешена для экстренных вызовов, но в международном роуминге звонки могут быть недоступны."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Защита от сетей 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM-карта (%1$s)"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Хронология безопасности SIM-карты"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Посмотреть подробный список событий безопасности для ваших SIM-карт"</string>
+    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Хронология событий безопасности SIM-карты"</string>
+    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Подробный список событий безопасности для ваших SIM-карт"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>: информация о безопасности"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ниже представлен обзор шифров для текущего подключения через эту SIM-карту. Если вы никогда не подключались к сети определенного поколения, его шифров может здесь не быть."</string>
@@ -3299,21 +3302,21 @@
     <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"Шифрование 5G"</string>
     <string name="call_sms_encryption_title" msgid="7256542653650698571">"Звонки и SMS (CS)"</string>
     <string name="data_encryption_title" msgid="4266397614929675619">"Данные (PS)"</string>
-    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Установление звонка (SIP)"</string>
-    <string name="call_data_encryption_title" msgid="3706805816419381138">"Данные звонка (протокол RTP)"</string>
-    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Установление экстренного вызова (SIP)"</string>
-    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Данные экстренного вызова (протокол RTP)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Инициализация звонка (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Данные звонка (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Инициализация экстренного вызова (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Данные экстренного вызова (RTP)"</string>
     <string name="data_authentication_encryption_title" msgid="207829004187122085">"Аутентификация данных (NAS)"</string>
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Передача данных (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Шифр: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>.\nТип проверки: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>."</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"—"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Хронология безопасности SIM-карты"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Ниже перечислены все события безопасности, обнаруженные вашим мобильным модемом. Если у вас установлено и активно несколько SIM-карт, вы можете фильтровать события по SIM-карте."</string>
+    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Хронология событий безопасности SIM-карты"</string>
+    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Ниже перечислены все события безопасности, обнаруженные вашим мобильным модемом. Если у вас установлено и активно несколько SIM-карт, вы можете фильтровать события по ним."</string>
     <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Все SIM-карты"</string>
     <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Неизвестный идентификатор записан"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"Номер IMSI записан"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI-код записан"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"Идентификатор SUCI записан"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI записан"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI записан"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI записан"</string>
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Подключено к зашифрованной сети"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Подключено к незашифрованной сети"</string>
     <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Атака с понижением версии"</string>
@@ -3330,7 +3333,7 @@
     <string name="network_security_alert_not_detected" msgid="6778672729273291459">"больше не обнаруживается."</string>
     <string name="network_security_alert_detected" msgid="5344225416995270079">"обнаружено."</string>
     <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"обнаружено и заблокировано."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"обнаружено и предотвращено."</string>
+    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"обнаружено и устранено."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s: %2$s"</string>
     <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Ничего не найдено"</string>
     <string name="today" msgid="4745902324209127449">"Сегодня"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Сертификат сервера IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Дополнительные параметры"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Имя пользователя (необязательно)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Пароль (необязательно)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Имя пользователя*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Пароль*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Системные звуки и вибрация"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Звуки в рабочем профиле"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Автоматические субтитры"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Включить субтитры для звонков, видео и другого медиаконтента"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Включено/Субтитры для звонков, видео и другого медиаконтента"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Отключено/Субтитры для звонков, видео и другого медиаконтента"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Проверить приложения, в которых изменились разрешения на передачу геоданных"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенты"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Агенты, которые могут получать информацию или выполнять действия в приложениях"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Доступ к приложениям"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Разрешить этому агенту получать информацию или выполнять действия в приложениях"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Доступ агентов"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Агенты, которые могут получать информацию или выполнять действия в этом приложении"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Удалить"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Разрешить ведение журналов"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Батарея может разрядиться быстрее. Ограничение на использование батареи в фоновом режиме будет снято."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Рекомендуется для увеличения времени работы устройства от батареи."</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Нет"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Если вы закроете приложению доступ к статистике использования, администратор все равно сможет просматривать эти данные в вашем рабочем профиле."</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Поверх других приложений"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Поверх других приложений"</string>
@@ -6057,8 +6065,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Предоставить доступ к контактам и списку вызовов?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Устройство Bluetooth (<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>) запрашивает доступ к вашим контактам и списку вызовов, включая данные о входящих и исходящих звонках.\n\nЭто ваше первое подключение к устройству \"<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>\"."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Яркость"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Яркость встроенного дисплея"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Блокировка экрана"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Оформление"</string>
     <string name="category_name_color" msgid="937514550918977151">"Цвет"</string>
@@ -6481,8 +6488,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Время вышло"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Доступ к приложению теперь заблокирован на этом устройстве. Приложение нельзя увидеть или использовать."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Без ограничения по времени"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Установить ограничение по времени (ЧЧ:ММ)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# час. Чтобы изменить значение, проведите по экрану вверх или вниз.}one{# час. Чтобы изменить значение, проведите по экрану вверх или вниз.}few{# часа. Чтобы изменить значение, проведите по экрану вверх или вниз.}many{# часов. Чтобы изменить значение, проведите по экрану вверх или вниз.}other{# часа. Чтобы изменить значение, проведите по экрану вверх или вниз.}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# минута. Чтобы изменить значение, проведите по экрану вверх или вниз.}one{# минута. Чтобы изменить значение, проведите по экрану вверх или вниз.}few{# минуты. Чтобы изменить значение, проведите по экрану вверх или вниз.}many{# минут. Чтобы изменить значение, проведите по экрану вверх или вниз.}other{# минуты. Чтобы изменить значение, проведите по экрану вверх или вниз.}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"О приложении"</string>
@@ -6644,19 +6655,19 @@
     <string name="app_lock_page_title" msgid="5740278745481856170">"Блокировка приложений"</string>
     <string name="app_lock_page_summary" msgid="783594747523700805">"Быстро блокируйте приложения, чтобы предотвратить несанкционированный доступ"</string>
     <string name="app_lock_search_terms" msgid="3290640182320591839">"Блокировка приложений, заблокировать приложения, защитить приложения"</string>
-    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"В целях безопасности это приложение доступно только вам по PIN-коду"</string>
-    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"В целях безопасности это приложение доступно только вам по графическому ключу"</string>
-    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"В целях безопасности это приложение доступно только вам по паролю"</string>
-    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"В целях безопасности это приложение доступно только вам по отпечатку пальца или PIN-коду"</string>
-    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"В целях безопасности это приложение доступно только вам по отпечатку пальца или графическому ключу"</string>
-    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"В целях безопасности это приложение доступно только вам по отпечатку пальца или паролю"</string>
-    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"В целях безопасности это приложение доступно только вам по фейсконтролю или PIN-коду"</string>
-    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"В целях безопасности это приложение доступно только вам по фейсконтролю или графическому ключу"</string>
-    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"В целях безопасности это приложение доступно только вам по фейсконтролю или паролю"</string>
-    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"В целях безопасности это приложение доступно только вам по отпечатку пальца, фейсконтролю или PIN-коду"</string>
-    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"В целях безопасности это приложение доступно только вам по отпечатку пальца, фейсконтролю или графическому ключу"</string>
-    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"В целях безопасности это приложение доступно только вам по отпечатку пальца, фейсконтролю или паролю"</string>
-    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"В целях безопасности доступ к этому приложению можете получить только вы, используя биометрические данные или другой способ разблокировки экрана"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"В целях безопасности заблокированные приложения будут доступны только вам по PIN-коду"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"В целях безопасности заблокированные приложения будут доступны только вам по графическому ключу."</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"В целях безопасности заблокированные приложения будут доступны только вам по паролю"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"В целях безопасности заблокированные приложения будут доступны только вам по отпечатку пальца или PIN-коду"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"В целях безопасности заблокированные приложения будут доступны только вам по отпечатку пальца или графическому ключу"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"В целях безопасности заблокированные приложения будут доступны только вам по отпечатку пальца или паролю"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"В целях безопасности заблокированные приложения будут доступны только вам по фейсконтролю или PIN-коду"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"В целях безопасности заблокированные приложения будут доступны только вам по фейсконтролю или графическому ключу"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"В целях безопасности заблокированные приложения будут доступны только вам по фейсконтролю или паролю"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"В целях безопасности заблокированные приложения будут доступны только вам по отпечатку пальца, фейсконтролю или PIN-коду"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"В целях безопасности заблокированные приложения будут доступны только вам по отпечатку пальца, фейсконтролю или графическому ключу"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"В целях безопасности заблокированные приложения будут доступны только вам по отпечатку пальца, фейсконтролю или паролю"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"В целях безопасности доступ к заблокированному приложению можете получить только вы, используя биометрические данные или другой способ разблокировки экрана"</string>
     <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;О блокировке приложений&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Содержимое уведомлений будет скрыто.&lt;/li&gt;\n&lt;li&gt;Виджеты и ярлыки будут удалены.&lt;/li&gt;\n&lt;li&gt;У ИИ-агентов и сервисов останется доступ к заблокированным приложениям, если вы разрешили его ранее.&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Подробнее о блокировке приложений…"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Если вы пользуетесь устройством с кем-то ещё, то можете скрыть приложения с конфиденциальной информацией, установив для них отдельную блокировку."</string>
@@ -6669,7 +6680,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Включите блокировку экрана"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Чтобы настроить блокировку приложений, сначала установите на устройстве PIN-код, пароль или графический ключ."</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Включить блокировку экрана"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Добавьте отпечаток пальца или фейсконтроль"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Вы сможете использовать его для безопасного и быстрого доступа к заблокированным приложениям."</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Добавить"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Нет, спасибо"</string>
@@ -6692,36 +6708,30 @@
     <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Блокировка приложений защищает их с помощью отпечатка пальца, фейсконтроля или графического ключа."</string>
     <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Блокировка приложений защищает их с помощью отпечатка пальца, фейсконтроля или пароля."</string>
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Блокировка приложений защищает их с помощью биометрии или другого способа разблокировки экрана."</string>
-    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Настройки блокировки прилож."</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Настройки блокировки"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Безопасность SIM-карты"</string>
     <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Защитить SIM-карту PIN-кодом при извлечении из устройства"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Назад, Главный экран, Недавнее."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Недавнее, Главный экран, Назад."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматическая разблокировка недоступна"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Чтобы использовать автоматическую разблокировку SIM-карты, включите блокировку экрана. Вы по-прежнему можете настроить ручную разблокировку SIM-карты для усиления защиты."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Голосовая трансляция"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Частный канал"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Если включить этот параметр, пользователям понадобится вводить пароль"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Название трансляции"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Пароль"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Микрофон устройства"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Проводной микрофон"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Голосовая трансляция"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Пароль должен содержать от 4 до 16 знаков. Можно использовать только буквы, цифры и символы."</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Начать трансляцию"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Завершить трансляцию"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Отключить звук"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Включить звук"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Показать пароль"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth отключен"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Вы транслируете свой голос"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Пользователи будут слышать аудио, записанное микрофоном телефона, но не ваши звонки."</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Приложение \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" перестанет управлять устройством \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\"."</string>
     <string name="associated_device_title" msgid="705288637627531284">"Дополнительные устройства"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Управление такими функциями, как автоматические действия"</string>
@@ -6730,18 +6740,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Проактивная помощь"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Синх. контекст. данные для перс. сервисов"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Ваши устройства"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Автомат. действия (несколько устройств)"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Автодействия для нескольких устройств"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Разрешить доступ, если телефон разблокирован"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 минут"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 минут"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 минут"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 минут"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d мин. назад"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"В целях безопасности это устройство принимает только запросы на автоматизацию действий на нескольких устройствах. Это гарантирует, что устройство будет защищено, даже когда вы им не пользуетесь."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%d мин. назад"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"В целях безопасности это устройство принимает запросы на автоматизацию действий на нескольких устройствах только в течение выбранного вами периода. Благодаря этому устройство будет защищено, даже когда вы им не пользуетесь."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Относится к автомобилям, телевизорам и другим устройствам без биометрической аутентификации."</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Автоматические действия для нескольких устройств позволяют выполнять задачи на устройстве, даже когда оно заблокировано.\nДля устройств без биометрической аутентификации, например некоторых телевизоров и автомобилей, можно настроить обязательную разблокировку. В целях безопасности вы можете "<annotation id="link">"изменить ограничение по времени"</annotation>" в любой момент."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Идентификатор трансляции: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Аудиопоток"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Нажмите, чтобы слушать Auracast в наушниках LE Audio."</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Аудиопотоки поблизости не найдены"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Пароль"</string>
@@ -6752,6 +6763,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Функция Bluetooth отключена"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Сейчас воспроизводится \"<xliff:g id="STREAM_NAME">%1$s</xliff:g>\""</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Воспроизведение"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Не удалось запустить настройки."</string>
     <string name="auracast_error" msgid="4710924875107357346">"Ошибка."</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Аудиопоток добавлен."</string>
@@ -6770,6 +6783,6 @@
     <string name="ras_store_details_summary" msgid="8900736891546561159">"Этот магазин приложений зарегистрирован в Android"</string>
     <string name="ras_store_info_title" msgid="739588340286900622">"Информация о магазине"</string>
     <string name="ras_store_info_summary" msgid="8665548671297148059">"Условия, правила и служба поддержки магазина"</string>
-    <string name="ras_store_description_text" msgid="2322267269546801065">"Этот магазин приложений зарегистрирован в Android и может устанавливать приложения на ваше устройство и управлять ими. Отзывами о приложении, его скачиванием и обновлением управляет разработчик."</string>
+    <string name="ras_store_description_text" msgid="2322267269546801065">"Этот магазин приложений зарегистрирован в Android и может устанавливать приложения на ваше устройство и управлять ими. Отзывами, скачиванием и обновлением приложений управляет разработчик."</string>
     <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Подробнее…"</string>
 </resources>

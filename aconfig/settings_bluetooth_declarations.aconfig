@@ -62,13 +62,6 @@ flag {
 }
 
 flag {
-  name: "add_progress_bar_to_the_positive_button_in_passkey_or_ping_dialog"
-  namespace: "cross_device_experiences"
-  description: "Add a progress bar to the positive button in the passkey or PIN dialog"
-  bug: "347270238"
-}
-
-flag {
   name: "enable_dialog_for_user_initiated_android_auto_disconnect"
   namespace: "cross_device_experiences"
   description: "Show a confirmation dialog before disconnecting an Android Auto device from bluetooth."

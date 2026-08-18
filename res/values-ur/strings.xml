@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"ٹریک پیڈ اور بلٹ ان ڈسپلے نیویگیشن کی ترتیبات کی بنیاد پر دکھائیں"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"مددگار ٹیکسٹ سائیکلنگ اینیمیشن کو موقوف کریں"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"ڈسپلیز کو دوبارہ ترتیب دینے کے لیے دبائیں اور گھسیٹیں"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"نیویگیشن کے تیر کے نشانات دکھانے کیلئے تھپتھپائیں"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"ڈسپلیز کو دوبارہ ترتیب دینے کیلئے تیر کے نشانات پر تھپتھپائیں"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"نیویگیشن کے تیر کے نشانات دکھانے کے لیے منتخب کریں"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"ڈسپلیز کو دوبارہ ترتیب دینے کیلئے تیر کے نشانات منتخب کریں"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"پہلے سے شامل ڈسپلے کو مرر کریں"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"نئی ترتیبات استعمال کریں؟"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"اگر آپ کا ڈسپلے آپ کی مرضی کے مطابق کام نہیں کر رہا ہے تو آپ اپنی سابقہ ترتیبات پر واپس جا سکتے ہیں"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"اسکرین سیور"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"اسکرین سیور"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"دستیاب نہیں ہے کیونکہ بیڈ ٹائم موڈ آن ہے"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"اس آلہ پر دستیاب نہیں ہے"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"اسکرین سیور کا استعمال کریں"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"ڈاک سے منسلک یا چارج ہونے کے دوران"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"ڈاک اور چارج کرتے وقت"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ان پٹ فیلڈ منتخب ہونے پر، کی بورڈ سوئچر بٹن کو نیویگیشن بار میں دکھانے کی اجازت دیں"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"کی بورڈ ایپس"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"‫<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> کے لیے زبان اور ایپ کی ترتیبات"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"ان پٹ کے طریقے، کی بورڈ ایپس، کی بورڈ کی زبانیں، کی بورڈ لے آؤٹس"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"دستیاب کی بورڈ ایپس"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"اختیارات"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"ایکسیسبیلٹی"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"حالیہ ایپس"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"اطلاعات"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"فوری ترتیبات"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"نوٹ لکھنا"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"نوٹس"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ڈیسک ٹاپ کو پیک/ان پیک کریں"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"‫<xliff:g id="CORNER">%1$s</xliff:g> کے لیے ایک شارٹ کٹ منتخب کریں"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"نیچے دایاں کونا"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"ایکسیسبیلٹی بٹن اور اشارہ کے بارے میں مزید جانیں"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"ایکسیسبیلٹی بٹن کا استعمال کرنا۔ 3 بٹن والی نیویگیشن کے ساتھ اشارہ دستیاب نہیں ہوتا ہے۔"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"تیزی سے ایکسیسبیلٹی خصوصیات تک رسائی حاصل کریں"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"‏&lt;b&gt;شروع کرنے کے لیے&lt;/b&gt;&lt;br/&gt; {0,number,integer}. ایکسیسبیلٹی کی ترتیبات پر جائیں&lt;br/&gt; {1,number,integer}. ایک خصوصیت منتخب کریں اور شارٹ کٹ پر تھپتھپائیں&lt;br/&gt; {2,number,integer}. خصوصیت تک رسائی حاصل کرنے کے لیے بٹن کا انتخاب کریں&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"مقام"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"دیگر ایپس پر فلوٹ کر رہا ہے"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"نیویگیشن بار"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 سیکنڈ"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 منٹ"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 منٹ"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"کارروائی کرنے کا وقت (ایکسیسبیلٹی ٹائم آؤٹ)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"کارروائی کرنے کے وقت کے بارے میں (ایکسیسبیلٹی ٹائم آؤٹ)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"کارروائی کرنے کے وقت کے بارے میں مزید جانیں (ایکسیسبیلٹی ٹائم آؤٹ)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"کارروائی کرنے کا وقت"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"وقت کی اس ترجیح کو سبھی ایپس سپورٹ نہیں کرتی ہیں"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"ان عارضی پیغامات کو دکھانے کی مدت منتخب کریں جو آپ سے کارروائی کرنے کا مطالبہ کرتے ہیں"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"چھونے اور دبائے رکھنے کا وقفہ"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"‏IPSec سرور سرٹیفیکیٹ"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"جدید ترین اختیارات دکھائیں"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"صارف نام (اختیاری)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"پاس ورڈ (اختیاری)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"صارف نام*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"پاس ورڈ*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"سسٹم کی آوازیں اور وائبریشنز"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"دفتری پروفائل کی آواز"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"لائیو کیپشن"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"‫%1$s، %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"کالز، ویڈیوز اور دیگر میڈیا کے لیے کیپشنز حاصل کریں"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"آن ہے / کالز، ویڈیوز اور دیگر میڈیا کے لیے کیپشنز حاصل کریں"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"آف ہے / کالز، ویڈیوز اور دیگر میڈیا کے لیے کیپشنز حاصل کریں"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ان ایپس کا جائزہ لیں جنہوں نے آپ کے مقام کے ڈیٹا کے اشتراک کے اپنے ممکنہ طریقے کو تبدیل کر دیا"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ایجنٹس"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"وہ ایجنٹس جو ایپس میں معلومات تک رسائی حاصل کر سکتے ہیں یا کارروائیاں کر سکتے ہیں"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"ایپ تک رسائی"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"اس ایجنٹ کو ایپس میں معلومات تک رسائی حاصل کرنے یا کارروائیاں کرنے کی اجازت دیں"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"ایجنٹ تک رسائی"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"وہ ایجنٹس جو اس ایپ میں معلومات تک رسائی حاصل کر سکتے ہیں اور کارروائیاں کر سکتے ہیں"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"پرائیویٹ کمپیوٹر کور"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"حذف کریں"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"ڈیٹا لاگنگ کی اجازت دیں"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"ممکن ہے یہ آپ کی بیٹری مزید تیزی سے ختم کر دے۔ ایپ کو اب پس منظر میں بیٹری استعمال کرنے سے منع نہیں کیا جائے گا۔"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"بیٹری کی بہتر زندگی کیلئے مجوزہ"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"کوئی نہیں"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"اس ایپ کیلئے ایپ کے استعمال کے ڈیٹا کو آف کرنا آپ کے منتظم کو آپ کی دفتری پروفائل میں ایپس کیلئے ڈیٹا کے استعمال کو ٹریک کرنے سے نہیں روکتا ہے"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"دیگر ایپس پر ڈسپلے کریں"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"دیگر ایپس پر ڈسپلے کریں"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"رابطوں اور کال لاگ تک رسائی کی اجازت دیں؟"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> بلوٹوتھ آلہ آپ کے رابطوں اور کال لاگ تک رسائی حاص کرنا چاہتا ہے۔ اس میں اِن کمینگ اور آؤٹ گوئنگ کالز کا ڈیٹا شامل ہے۔\n\nآپ پہلے کبھی بھی <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> سے منسلک نہیں ہوئے ہیں۔"</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"چمکیلاپن"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"داخلی ڈسپلے کی چمک"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"مقفل ڈسپلے"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"ہیئت"</string>
     <string name="category_name_color" msgid="937514550918977151">"رنگ"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"وقت ختم ہو گیا"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"اس ایپ کو اب اس آلے پر بلاک کر دیا گیا ہے۔ اسے دیکھا یا استعمال نہیں کیا جا سکتا۔"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"وقت کی کوئی حد نہیں ہے"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"‏وقت کی حد سیٹ کریں (HH:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{گھنٹوں کی قدر کو ایڈجسٹ کرنے کے لیے # گھنٹے اوپر یا نیچے سوائپ کریں}other{گھنٹے کی قدر کو ایڈجسٹ کرنے کے لیے # گھنٹے اوپر یا نیچے سوائپ کریں}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{منٹ کی قدر کو ایڈجسٹ کرنے کے لیے # منٹ اوپر یا نیچے سوائپ کریں}other{منٹ کی قدر کو ایڈجسٹ کرنے کے لیے # منٹ اوپر یا نیچے سوائپ کریں}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ایپ کی تفصیلات"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"اسکرین لاک درکار ہے"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"‏ایپ لاک سیٹ اپ کرنے سے پہلے، اپنے آلے میں ایک PIN، پیٹرن یا پاس ورڈ شامل کریں"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"اسکرین لاک شامل کریں"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"فنگر پرنٹ یا فیس اَن لاک شامل کریں"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"اپنی مقفل ایپس تک محفوظ طریقے سے اور تیزی سے رسائی حاصل کریں"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"شامل کریں"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"نہیں شکریہ"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"حالیہ، ہوم، پیچھے جائیں۔"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"خودکار غیر مقفل کرنا دستیاب نہیں ہے"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏خودکار غیر مقفل کے ساتھ SIM پروٹیکشن استعمال کرنے کے لیے اسکرین لاک درکار ہے۔ آپ اب بھی اپنی SIM کی حفاظت کے لیے دستی غیر مقفل کا استعمال کر سکتے ہیں۔"</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"وائس براڈ کاسٹ"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"نجی چینل"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"اسے آن کرنے پر صارفین کو پاس ورڈ درج کرنے کی ضرورت ہوگی"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"براڈکاسٹ کا نام"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"پاس ورڈ"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"آلے کا مائیک"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"تار والا مائیک"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"وائس براڈ کاسٹ"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"‏آپ کا پاس ورڈ ‎4–16 حروف پر مشتمل ہونا چاہیے اور صرف حروف، نمبرز اور علامتیں استعمال کرنا چاہیے"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"براڈکاسٹ شروع کریں"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"براڈکاسٹ روکیں"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"خاموش کریں"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"آواز چالو کریں"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"پاس ورڈ دکھائیں"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"بلوٹوتھ آف ہے"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"آپ اپنی آواز براڈکاسٹ کر رہے ہیں"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"سننے والے آپ کے فون مائیک سے کیپچر کردہ آڈیو سن سکتے ہیں لیکن آپ کی کالز نہیں"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"ایپلیکیشن <xliff:g id="APP_NAME">%1$s</xliff:g> اب <xliff:g id="DEVICE_NAME">%2$s</xliff:g> کا نظم نہیں کرے گی"</string>
     <string name="associated_device_title" msgid="705288637627531284">"ساتھی آلات"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"اسکرین آٹومیشن جیسی کنٹرول کی خصوصیات"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"فعال معاونت"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ذاتی نوعیت کی سروسز کے لیے سیاق و سباق کے ڈیٹا کو مطابقت پذیر بنائیں"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"آپ کے آلات"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"کراس آلہ اسکرین آٹومیشن"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"کراس آلہ اسکرین آٹومیشن"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"اگر فون غیر مقفل تھا تو رسائی کی اجازت دیں"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"‫5 منٹ"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"‫10 منٹ"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"‫30 منٹ"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"‫60 منٹ"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"‏‫%1$d منٹ پہلے"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"آپ کی سیکیورٹی کے لیے، یہ آلہ صرف کراس آلہ اسکرین آٹومیشن کی درخواستوں کو قبول کرتا ہے۔ اس سے یہ یقینی بنتا ہے کہ آپ کا آلہ فعال استعمال میں نہ ہونے پر بھی محفوظ رہے۔"</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"‏‫%1$d منٹ پہلے"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"سیکیورٹی کے لیے، یہ آلہ صرف آپ کی منتخب کردہ مدت کی بنیاد پر کراس آلہ اسکرین آٹومیشن کی درخواستوں کو قبول کرتا ہے۔ اس سے یہ یقینی بنتا ہے کہ آپ کا آلہ فعال استعمال میں نہ ہونے پر بھی محفوظ رہے۔"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"‏بایو میٹرک تصدیق کے بغیر گاڑیوں، TVs اور دیگر آلات پر لاگو ہوتا ہے"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"‏کراس آلہ اسکرین آٹومیشن آپ کے آلے کے مقفل ہونے پر بھی اس پر ٹاسکس مکمل کرنے میں آپ کی مدد کرتی ہے۔\nبایو میٹرک تصدیق کے بغیر آلات جیسے کچھ TVs اور گاڑیوں کے لیے، آپ کو اپنے آلے کو غیر مقفل کرنے کی ضرورت پڑ سکتی ہے۔ اپنی سیکیورٹی کے لیے، آپ کسی بھی وقت "<annotation id="link">"وقت کی حد کو تبدیل"</annotation>" کر سکتے ہیں۔"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"‏براڈ کاسٹ ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"آڈیو سلسلہ"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"‏‫LE آڈیو ایئربڈز پر Auracast سننے کے لیے تھپتھپائیں"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"قریب میں کوئی آڈیو سلسلہ نہیں ہے"</string>
     <string name="auracast_password" msgid="3575326031431054652">"پاس ورڈ"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"بلوٹوتھ آف ہے"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"‫<xliff:g id="STREAM_NAME">%1$s</xliff:g> کو سنا جا رہا ہے"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"سنی جا رہی ہے"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"ترتیبات شروع نہیں ہو سکیں"</string>
     <string name="auracast_error" msgid="4710924875107357346">"خرابی"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"آڈیو سلسلہ شامل کیا گیا"</string>

@@ -1023,8 +1023,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Tonen op basis van de navigatie-instellingen voor de trackpad en het ingebouwde scherm"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Animatie voor hinttekst onderbreken"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Houd vast en sleep om schermen opnieuw te ordenen."</string>
-    <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Tik om navigatiepijlen te tonen"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Tik op de pijlen om schermen opnieuw te ordenen"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Selecteer om navigatiepijlen te tonen"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Selecteer de pijlen om schermen opnieuw te ordenen"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Ingebouwd scherm mirroren"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Nieuwe instellingen gebruiken?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Als je scherm niet werkt zoals je wilt, kun je teruggaan naar je vorige instellingen"</string>
@@ -1507,7 +1507,8 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Screensaver"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"screensaver"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Niet beschikbaar omdat de Bedtijdmodus aanstaat"</string>
-    <string name="screensaver_unavailable_due_to_mode" msgid="8515924546767264225">"Niet beschikbaar op dit apparaat"</string>
+    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
+    <skip />
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Screensaver gebruiken"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Tijdens opladen of docken"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Tijdens gedockt opladen"</string>
@@ -2221,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"De knop voor de toetsenbordkiezer tonen in de navigatiebalk als een invoerveld is geselecteerd"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Toetsenbord-apps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Taal- en app-instellingen voor <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"invoermethoden, toetsenbord-apps, toetsenbordtalen, toetsenbordindelingen"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Beschikbare toetsenbord-apps"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Opties"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Toegankelijkheid"</string>
@@ -2377,7 +2377,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Recente apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Meldingen"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Snelle instellingen"</string>
-    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Aantekenin­gen maken"</string>
+    <string name="action_corner_action_note_title" msgid="8107764649118431717">"Notities"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Bureaublad tonen/verbergen"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Kies een snelkoppeling voor de <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"linkerbenedenhoek"</string>
@@ -2671,7 +2671,8 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Meer informatie over de knop en het gebaar voor toegankelijkheid"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"De toegankelijkheidsknop gebruiken. Het gebaar is niet beschikbaar bij navigatie met 3 knoppen."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Krijg snel toegang tot toegankelijkheidsfuncties"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Zo ga je aan de slag:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Ga naar de toegankelijkheidsinstellingen&lt;br/&gt; {1,number,integer}. Kies een functie en tik op de snelkoppeling&lt;br/&gt; {2,number,integer}. Kies de knop waarmee je de functie wilt openen&lt;br/&gt;"</string>
+    <!-- no translation found for accessibility_button_description (379663909194004052) -->
+    <skip />
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Locatie"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Zwevend over andere apps"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Navigatiebalk"</string>
@@ -2730,10 +2731,12 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 seconden"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minuut"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minuten"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="1600516937989217899">"Tijd voor actie (time-out voor toegankelijkheid)"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="813588002683460837">"Over Tijd voor actie (time-out voor toegankelijkheid)"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="8118584413220542193">"Meer informatie over Tijd voor actie (time-out voor toegankelijkheid)"</string>
-    <string name="accessibility_control_timeout_preference_title" msgid="1443940538597464758">"Tijd voor actie"</string>
+    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
+    <skip />
+    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
+    <skip />
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"De ingestelde duur wordt niet door alle apps ondersteund"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Hoelang wil je tijdelijke berichten tonen waarin je wordt gevraagd iets te doen?"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Vertraging voor ingedrukt houden"</string>
@@ -3529,6 +3532,8 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec-servercertificaat"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Geavanceerde opties tonen"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Gebruikersnaam (optioneel)"</string>
+    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
+    <skip />
     <string name="vpn_password_optional" msgid="1255147723869461543">"Wachtwoord (optioneel)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Gebruikersnaam*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Wachtwoord*"</string>
@@ -3991,6 +3996,7 @@
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Systeemgeluiden en -trillingen"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Geluid voor werkprofiel"</string>
     <string name="live_caption_title" msgid="8617086825712756983">"Live ondertiteling"</string>
+    <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Ondertiteling voor doven en slechthorenden krijgen voor gesprekken, video\'s en andere media"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Aan/Krijg ondertiteling voor doven en slechthorenden voor gesprekken, video\'s en andere media"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Uit/Krijg ondertiteling voor doven en slechthorenden voor gesprekken, video\'s en andere media"</string>
@@ -4135,12 +4141,12 @@
     <string name="notification_history_open_notification" msgid="2655071846911258371">"melding openen"</string>
     <string name="snooze_options_title" msgid="2109795569568344617">"Snoozen van meldingen toestaan"</string>
     <string name="notification_badging_title" msgid="5469616894819568917">"Meldingsstipje op app-icoon"</string>
-    <string name="notification_bundles" msgid="496852738958148317">"Meldingsorganisator"</string>
+    <string name="notification_bundles" msgid="496852738958148317">"Meldingsorteerder"</string>
     <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Aanbiedingen, nieuwe functies en meer"</string>
     <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Topverhalen, redactionele artikelen en meer"</string>
     <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Likes, posts en meer"</string>
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Nieuwsbrieven, aanbevolen media en meer"</string>
-    <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Alle apps gebruiken op dit moment de meldingsorganisator"</string>
+    <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Alle apps gebruiken op dit moment de meldingsorteerder"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Beheren met AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusbalk"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Systeem- en meldingsiconen in de statusbalk beheren"</string>
@@ -4331,13 +4337,13 @@
     <string name="notification_polite_description" msgid="6137533404978878957">"Als je in korte tijd veel meldingen krijgt, wordt het volume op je apparaat lager gezet en worden meldingen geminimaliseerd gedurende maximaal één minuut. Dit is niet van invloed op gesprekken, wekkers en prioriteitsgesprekken. \n\nJe kunt meldingen die je tijdens de afkoelperiode krijgt, vinden door omlaag te swipen vanaf de bovenkant van het scherm."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Toepassen op werkprofielen"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Pas deze instelling toe op apps in werkprofielen"</string>
-    <string name="notification_bundle_title" msgid="6679586974995981433">"Meldingsorganisator"</string>
+    <string name="notification_bundle_title" msgid="6679586974995981433">"Meldingsorteerder"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"Bundel meldingen met lagere prioriteit en zet ze op stil"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"Meldingsorganisator gebruiken"</string>
     <string name="notification_bundle_description" msgid="4202633316211056848">"Kies welke typen meldingen je op stil wilt zetten en wilt bundelen om onderbrekingen te minimaliseren.\n\nDe organisator gebruikt AI op je apparaat, die soms fouten kan maken. Je meldingen worden nooit naar Google gestuurd."</string>
-    <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Meldingsorganisator"</string>
+    <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Meldingsorteerder"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Bundel meldingen met lagere prioriteit en zet ze op stil"</string>
-    <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Apps beheren voor meldingenbeheer"</string>
+    <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Apps beheren voor Meldingsorteerder"</string>
     <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Bundeluitbreiding"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatisch"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Altijd uitvouwen"</string>
@@ -4742,10 +4748,10 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Controleer de apps die de manier hebben veranderd waarop ze je locatiegegevens delen"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agents die toegang hebben tot informatie of acties kunnen uitvoeren in apps"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"App-toegang"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Sta toe dat deze agent toegang heeft tot informatie of acties kan uitvoeren in apps"</string>
-    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Toegang voor agent"</string>
-    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agents die toegang hebben tot informatie of acties kunnen uitvoeren in deze app"</string>
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
+    <skip />
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Verwijderen"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Gegevensregistratie toestaan"</string>
@@ -4921,6 +4927,8 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Hierdoor kan de batterij sneller leegraken. Batterijverbruik op de achtergrond door de app wordt niet meer beperkt."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Aanbevolen voor een langere accuduur"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Geen"</string>
+    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
+    <skip />
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Als je app-gebruiksgegevens uitzet voor deze app, wordt niet voorkomen dat je beheerder datagebruik voor apps in je werkprofiel bijhoudt"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Weergeven vóór andere apps"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Weergeven vóór andere apps"</string>
@@ -6055,8 +6063,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Toegang tot contacten en gesprekslijst toestaan?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Een bluetooth-apparaat (<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>) wil toegang tot je contacten en gesprekslijst. Dit omvat gegevens over inkomende en uitgaande gesprekken.\n\nJe hebt niet eerder verbinding gemaakt met <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Helderheid"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Interne schermhelderheid"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Schermvergrendeling"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Weergave"</string>
     <string name="category_name_color" msgid="937514550918977151">"Kleur"</string>
@@ -6479,8 +6486,12 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"De tijd is om"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Deze app is nu geblokkeerd op dit apparaat. De app is niet meer zichtbaar en kan niet worden gebruikt."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Geen tijdslimiet"</string>
-    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Tijdslimiet instellen (UU:MM)"</string>
-    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
+    <skip />
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# uur: swipe omhoog of omlaag om de uren aan te passen}other{# uur: swipe omhoog of omlaag om de uren aan te passen}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuut: swipe omhoog of omlaag om minuten aan te passen}other{# minuten: swipe omhoog of omlaag om de minuten aan te passen}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App-details"</string>
@@ -6667,7 +6678,12 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Schermvergrendeling nodig"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Voeg eerst een pincode, patroon of wachtwoord toe aan je apparaat voordat je app-vergrendeling instelt"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Schermvergrendeling toevoegen"</string>
-    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Ontgrendelen met vingerafdruk of via gezichtsherkenning toevoegen"</string>
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
+    <skip />
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Krijg snel en beveiligd toegang tot je vergrendelde apps"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Toevoegen"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Nee, bedankt"</string>
@@ -6697,29 +6713,23 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recent, Start, Terug."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisch ontgrendelen niet beschikbaar"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Er is een schermvergrendeling vereist om simkaartbeveiliging met automatisch ontgrendelen te gebruiken. Je kunt nog steeds handmatig ontgrendelen gebruiken om je simkaart te beveiligen."</string>
-    <!-- no translation found for auracast_mic_title (2015331236629572453) -->
-    <skip />
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Spraakuitzending"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privékanaal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Als je dit aanzet, moeten gebruikers een wachtwoord invoeren"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Naam van uitzending"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Wachtwoord"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Microfoon van apparaat"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Bedrade microfoon"</string>
-    <!-- no translation found for auracast_mic_umo_artist (2304334523582996257) -->
-    <skip />
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Spraakuitzending"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Je wachtwoord moet 4 tot 16 tekens bevatten en mag alleen letters, cijfers en symbolen bevatten"</string>
-    <!-- no translation found for auracast_mic_start_btn (2569000273311416630) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (8806096534358286380) -->
-    <skip />
+    <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Uitzending starten"</string>
+    <string name="auracast_mic_end_btn" msgid="8806096534358286380">"Uitzending stoppen"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Geluid uitzetten"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Geluid aanzetten"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Wachtwoord tonen"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth uit"</string>
-    <!-- no translation found for auracast_mic_notification_title (7370404619732622791) -->
-    <skip />
-    <!-- no translation found for auracast_mic_notification_content (8117137750526287056) -->
-    <skip />
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Je zendt je stem uit"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Luisteraars kunnen audio horen die is vastgelegd door de microfoon van je telefoon, maar niet je gesprekken"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"App <xliff:g id="APP_NAME">%1$s</xliff:g> beheert <xliff:g id="DEVICE_NAME">%2$s</xliff:g> niet meer"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Bijbehorende apparaten"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Functies zoals schermautomatisering beheren"</string>
@@ -6728,18 +6738,19 @@
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactieve ondersteuning"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Context synchroniseren voor persoonlijke services"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Je apparaten"</string>
-    <string name="cross_device_screen_automation_title" msgid="9190750453405410217">"Cross-device schermautomatisering"</string>
+    <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Cross-device schermautomatisering"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Toegang geven als de telefoon is ontgrendeld"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuten"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuten"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuten"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuten"</string>
-    <string name="device_access_since_last_unlock_summary" msgid="5157496917562790045">"%1$d minuut geleden"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7346258403308040487">"Voor je beveiliging accepteert dit apparaat alleen verzoeken voor cross-device schermautomatisering. Zo blijft je apparaat beschermd als je het niet actief gebruikt."</string>
+    <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minuten geleden"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Voor je beveiliging accepteert dit apparaat alleen verzoeken voor cross-device schermautomatisering op basis van de duur die je kiest. Zo blijft je apparaat beschermd als je het niet actief gebruikt."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Dit geldt voor voertuigen, tv\'s en andere apparaten zonder biometrische authenticatie"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Met cross-device schermautomatisering kun je taken op je apparaat uitvoeren, zelfs als het is vergrendeld.\nVoor apparaten zonder biometrische authenticatie, zoals sommige tv\'s en voertuigen, kun je vereisen dat je apparaat ontgrendeld moet zijn. Voor je beveiliging kun je de "<annotation id="link">"tijdslimiet wijzigen"</annotation>" wanneer je maar wilt."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Uitzending-ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <string name="auracast_audio_stream" msgid="5926510573885978621">"Audiostream"</string>
+    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
+    <skip />
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tik om naar Auracast te luisteren op LE Audio-oordopjes"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Geen audiostreams in de buurt"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Wachtwoord"</string>
@@ -6750,6 +6761,8 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth staat uit"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Luisteren naar <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Ik luister"</string>
+    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
+    <skip />
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Kan instellingen niet starten"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Fout"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Audiostream toegevoegd"</string>
