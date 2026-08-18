@@ -25,15 +25,15 @@ import androidx.appcompat.app.AlertDialog
 import com.android.settings.R
 import com.android.settings.core.SubSettingLauncher
 import com.android.settings.core.TogglePreferenceController
-import com.android.settings.wifi.WifiPickerTrackerHelper
-import com.android.settings.wifi.WifiUtils;
+import com.android.settings.wifi.WifiUtils
 import com.android.settings.wifi.details.WifiNetworkDetailsFragment
+import com.android.settings.wifi.helper.SavedWifiHelper
 import com.android.wifitrackerlib.WifiEntry
 
 class WifiSharedPreferenceController(
     context: Context,
     preferenceKey: String,
-    private val wifiPickerTrackerHelper: WifiPickerTrackerHelper,
+    private val savedWifiHelper: SavedWifiHelper,
     private val wifiEntry: WifiEntry,
 ) : TogglePreferenceController(context, preferenceKey) {
 
@@ -68,7 +68,7 @@ class WifiSharedPreferenceController(
 
     private fun showAlertDialog(
         matchingWifiEntry: WifiEntry,
-        matchingWifiConfiguration: WifiConfiguration
+        matchingWifiConfiguration: WifiConfiguration,
     ) {
         val ssid = matchingWifiEntry.ssid
         if (ssid.isNullOrEmpty()) {
@@ -89,7 +89,9 @@ class WifiSharedPreferenceController(
             .setPositiveButton(mContext.getString(R.string.wifi_conflict_dialog_switch)) {
                 dialog: DialogInterface,
                 which: Int ->
-                matchingWifiEntry.connect(null)
+                if (wifiEntry.connectedState == WifiEntry.CONNECTED_STATE_CONNECTED) {
+                    matchingWifiEntry.connect(null)
+                }
                 launchNetworkDetailsPage(mContext, key, metricsCategory)
                 (mContext as? android.app.Activity)?.finish()
             }
@@ -114,16 +116,16 @@ class WifiSharedPreferenceController(
     }
 
     private fun getMatchingWifiEntry(shared: Boolean): WifiEntry? {
-        val wifiPickerTracker = wifiPickerTrackerHelper.getWifiPickerTracker()
-        val matchingWifiEntry: WifiEntry? =
-            (wifiPickerTracker.wifiEntries +
-                    listOfNotNull(wifiPickerTracker.getConnectedWifiEntry()))
-                .stream()
-                .filter { entry: WifiEntry -> TextUtils.equals(wifiEntry.ssid, entry.ssid) }
-                .filter { entry: WifiEntry -> entry.getWifiConfiguration()?.shared == shared }
-                .findFirst()
-                .orElse(null)
+        val currentConfig = wifiEntry.getWifiConfiguration() ?: return null
+        val tempConfig = WifiConfiguration(currentConfig)
+        tempConfig.shared = shared
 
-        return matchingWifiEntry
+        val savedNetworkTracker = savedWifiHelper.savedNetworkTracker ?: return null
+        val savedEntries: List<WifiEntry> =
+            savedNetworkTracker.savedWifiEntries + savedNetworkTracker.subscriptionWifiEntries
+
+        return savedEntries.firstOrNull { entry: WifiEntry ->
+            TextUtils.equals(tempConfig.key, entry.getWifiConfiguration()?.key)
+        }
     }
 }
