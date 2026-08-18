@@ -16,23 +16,26 @@
 
 package com.android.settings.applications
 
-// import com.android.settingslib.metadata.ProvidePreferenceScreen
 import android.Manifest
 import android.content.Context
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
+import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
+import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 import com.android.settingslib.metadata.preferencesapi.types.TimeDuration
+import com.android.settingslib.metadata.preferencesapi.unsafe
 import kotlin.time.Duration.Companion.milliseconds
 
 // LINT.IfChange
-// @ProvidePreferenceScreen(RecentAppsApiScreen.KEY, parameterized = true)
+@ProvidePreferenceScreen(RecentAppsApiScreen.KEY, parameterized = true)
 open class RecentAppsApiScreen :
     PreferencesApiScreen(
         key = KEY,
@@ -49,13 +52,21 @@ open class RecentAppsApiScreen :
                 name = PARAM_PACKAGE,
                 purpose = R.string.recently_opened_apps_package_purpose,
                 required = true,
-                type = InstalledPackageName(excludeSystemApps = false),
+                type =
+                    GeneratedParameterType(
+                        R.string.recently_opened_apps_package_purpose,
+                        key = "RecentAppPackage",
+                    ) {
+                        getRecentAppsMap(context, RECENT_APP_COUNT).keys.map { pkg ->
+                            GeneratedValue(pkg.unsafe(), pkg.unsafe())
+                        }
+                    },
             )
         }
 
         permissions(Manifest.permission.PACKAGE_USAGE_STATS)
 
-        tags(APP_FUNCTION_NONE)
+        tags(APP_FUNCTION_APPS)
 
         precondition(R.string.recently_opened_apps_precondition) {
             val packageName = parameters.getRequired(PARAM_PACKAGE)
