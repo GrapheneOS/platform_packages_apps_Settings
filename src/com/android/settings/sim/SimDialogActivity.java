@@ -16,6 +16,8 @@
 
 package com.android.settings.sim;
 
+import static android.telephony.SubscriptionManager.PROFILE_CLASS_PROVISIONING;
+
 import android.app.Activity;
 import android.app.settings.SettingsEnums;
 import android.content.Intent;
@@ -25,6 +27,7 @@ import android.os.PersistableBundle;
 import android.telecom.PhoneAccountHandle;
 import android.telecom.TelecomManager;
 import android.telephony.CarrierConfigManager;
+import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.telephony.ims.ImsException;
@@ -35,6 +38,7 @@ import android.view.WindowManager;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentActivity;
 import androidx.fragment.app.FragmentManager;
@@ -92,7 +96,7 @@ public class SimDialogActivity extends FragmentActivity {
         }
 
         if (SettingsThemeHelper.isExpressiveTheme(this)) {
-            setTheme(R.style.Theme_SubSettings_Expressive);
+            setTheme(R.style.Theme_SubSettings_Expressive_Transparent);
         }
 
         SimDialogProhibitService.supportDismiss(this);
@@ -135,11 +139,21 @@ public class SimDialogActivity extends FragmentActivity {
             return;
         }
 
-        if (dialogType == PREFERRED_PICK
-                && getProgressState() == SubscriptionActionDialogActivity.PROGRESS_IS_SHOWING) {
-            Log.d(TAG, "Finish the sim dialog since the sim action dialog is showing the progress");
-            finish();
-            return;
+        if (dialogType == PREFERRED_PICK) {
+            if (getProgressState() == SubscriptionActionDialogActivity.PROGRESS_IS_SHOWING) {
+                Log.d(TAG,
+                        "Finish the sim dialog since the sim action dialog is showing the "
+                                + "progress");
+                finish();
+                return;
+            }
+            if (!isValidForPreferredPick()) {
+                Log.e(TAG,
+                        "Finish the sim dialog since SubscriptionInfo is null or other esim's "
+                                + "cases.");
+                finish();
+                return;
+            }
         }
 
         if (Flags.isDualSimOnboardingEnabled()
@@ -177,9 +191,6 @@ public class SimDialogActivity extends FragmentActivity {
                         true /* includeAskEveryTime */,
                         false /* isCancelItemShowed */);
             case PREFERRED_PICK:
-                if (!getIntent().hasExtra(PREFERRED_SIM)) {
-                    throw new IllegalArgumentException("Missing required extra " + PREFERRED_SIM);
-                }
                 return PreferredSimDialogFragment.newInstance();
             case SMS_PICK_FOR_MESSAGE:
                 return SimListDialogFragment.newInstance(dialogType, R.string.select_sim_for_sms,
@@ -190,6 +201,50 @@ public class SimDialogActivity extends FragmentActivity {
             default:
                 throw new IllegalArgumentException("Invalid dialog type " + dialogType + " sent.");
         }
+    }
+
+    private boolean isValidForPreferredPick() {
+        return isValidSubscriptionInfoForPreferredPick(
+                getPreferredSubscriptionWithExtraPreferredSim());
+    }
+
+    /**
+     * check if the SubscriptionInfo is valid for preferred pick
+     */
+    public boolean isValidSubscriptionInfoForPreferredPick(@Nullable SubscriptionInfo info) {
+        if (info == null) {
+            return false;
+        }
+
+        boolean isSpecialPurposeEsim = info.isEmbedded()
+                && (info.getProfileClass() == PROFILE_CLASS_PROVISIONING
+                || info.isOnlyNonTerrestrialNetwork());
+
+        return !isSpecialPurposeEsim;
+    }
+
+    /**
+     * get the SubscriptionInfo for the preferred sim with extra 'preferred_sim'
+     */
+    @Nullable
+    public SubscriptionInfo getPreferredSubscriptionWithExtraPreferredSim() {
+        if (!getIntent().hasExtra(PREFERRED_SIM)) {
+            Log.e(TAG, "Missing required extra " + PREFERRED_SIM);
+            return null;
+        }
+
+        final int slotId = getIntent().getIntExtra(SimDialogActivity.PREFERRED_SIM,
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        if (slotId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+            Log.e(TAG, "Invalid slotId: " + slotId);
+            return null;
+        }
+        final SubscriptionManager subscriptionManager = getApplicationContext().getSystemService(
+                SubscriptionManager.class);
+        if (subscriptionManager == null) {
+            return null;
+        }
+        return subscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(slotId);
     }
 
     private SimDialogFragment getDataPickDialogFragment() {
