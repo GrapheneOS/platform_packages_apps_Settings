@@ -1580,4 +1580,32 @@
     <!-- Configure lock screen: Summary for the option of unlocking directly to home. [CHAR LIMIT=150] -->
     <string name="lockscreen_bypass_summary" product="default">After unlocking, go directly to last used screen. Notifications won\u2019t show on lock screen. Swipe down from top to see them.</string>
     <string name="lockscreen_bypass_summary" product="desktop">After unlocking, go directly to last used screen. Notifications won\u2019t show on lock screen.</string>
+
+    <!-- Developer settings: Summary for allowing mock modem service. [CHAR LIMIT=NONE]-->
+    <string name="allow_mock_modem_summary" product="default">Allow this device to run Mock Modem service for instrumentation testing. Do not enable this during normal usage of the phone</string>
+    <string name="allow_mock_modem_summary" product="desktop">Allow this device to run Mock Modem service for instrumentation testing. Do not enable this during normal usage of the device</string>
+
+    <!-- Summary for satellite supported service with constrained data [CHAR_LIMIT=NONE] [SCREENSHOT=screen/4f3njzUdBXbZEAD] -->
+    <string name="summary_supported_service_with_constrained_data" product="default">You can text anyone, including emergency services, and use supported apps. Your phone will reconnect to a mobile network when available.</string>
+    <string name="summary_supported_service_with_constrained_data" product="desktop">You can text anyone, including emergency services, and use supported apps. Your device will reconnect to a mobile network when available.</string>
+
+    <!-- Summary for satellite supported service with unconstrained data [CHAR_LIMIT=NONE] [SCREENSHOT=screen/5CbaRmndawLqiJS] -->
+    <string name="summary_supported_service_with_unconstrained_data" product="default">You can text anyone, including emergency services, and use data for apps. Your phone will reconnect to a mobile network when available.</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="desktop">You can text anyone, including emergency services, and use data for apps. Your device will reconnect to a mobile network when available.</string>
+
+    <!-- Summary for satellite supported service without data supported [CHAR_LIMIT=NONE] [SCREENSHOT=screen/7sidqhHfwNNoacB] -->
+    <string name="summary_supported_service_without_data_supported" product="default">You can text anyone, including emergency services. Your phone will reconnect to a mobile network when available.</string>
+    <string name="summary_supported_service_without_data_supported" product="desktop">You can text anyone, including emergency services. Your device will reconnect to a mobile network when available.</string>
+
+    <!-- Summary for satellite supported service for NTN manual connection type. [CHAR_LIMIT=NONE] -->
+    <string name="summary_supported_service_for_manual_type" product="default">After your phone is connected, you can text anyone, including emergency services.</string>
+    <string name="summary_supported_service_for_manual_type" product="desktop">After your device is connected, you can text anyone, including emergency services.</string>
+
+    <!-- Category title for Satellite supported apps info  [CHAR LIMIT=60] -->
+    <string name="category_title_satellite_supported_apps" product="default">Supported apps on your phone</string>
+    <string name="category_title_satellite_supported_apps" product="desktop">Supported apps on your device</string>
+
+    <!-- Title for a page of apps list page with Satellite service supported.  [CHAR LIMIT=60] -->
+    <string name="title_satellite_supported_app_list_page" product="default">Supported apps on your phone</string>
+    <string name="title_satellite_supported_app_list_page" product="desktop">Supported apps on your device</string>
 </resources>
