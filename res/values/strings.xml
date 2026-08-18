@@ -15004,8 +15004,6 @@
     <string name="carrier_wifi_offload_title">W+ connections</string>
     <!-- Summary for merged carrier Wi-Fi offload toggle. [CHAR LIMIT=NONE] -->
     <string name="carrier_wifi_offload_summary">Allow Google Fi to use W+ networks to improve speed and coverage</string>
-    <!-- Title for merged carrier Wi-Fi network information. [CHAR LIMIT=NONE] -->
-    <string name="carrier_wifi_network_title">W+ network</string>
     <!-- Provider Model: title of SIM category -->
     <string name="sim_category_title">SIM</string>
     <!-- Provider Model: title of eSIM category. [CHAR LIMIT=50] -->
