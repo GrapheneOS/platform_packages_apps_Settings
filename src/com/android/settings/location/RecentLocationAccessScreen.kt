@@ -41,6 +41,7 @@ import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.utils.StringUtil
 import kotlinx.coroutines.CoroutineScope
 
+// LINT.IfChange
 @ProvidePreferenceScreen(RecentLocationAccessScreen.KEY)
 open class RecentLocationAccessScreen : PreferenceScreenMixin, PreferenceAvailabilityProvider {
     override fun tags(context: Context) =
@@ -136,3 +137,4 @@ private class LocationAccessAppPreference(
         return Bundle(1).apply { putString(Intent.EXTRA_PACKAGE_NAME, access.packageName) }
     }
 }
+// LINT.ThenChange(RecentLocationAccessSeeAllFragment.java, RecentLocationAccessScreenApi.kt)

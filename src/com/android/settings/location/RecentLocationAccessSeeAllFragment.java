@@ -31,6 +31,7 @@ import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.search.SearchIndexable;
 
 /** Dashboard Fragment to display all recent location access (apps), sorted by recency. */
+// LINT.IfChange
 @SearchIndexable
 public class RecentLocationAccessSeeAllFragment extends DashboardFragment {
     private static final String TAG = "RecentLocAccessSeeAll";
@@ -118,3 +119,4 @@ public class RecentLocationAccessSeeAllFragment extends DashboardFragment {
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
             new BaseSearchIndexProvider(R.xml.location_recent_access_see_all);
 }
+// LINT.ThenChange(RecentLocationAccessScreenApi.kt, RecentLocationAccessScreen.kt)
