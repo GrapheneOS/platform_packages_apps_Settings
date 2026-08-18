@@ -17,6 +17,7 @@
 package com.android.settings.safetycenter.ui.applock
 
 import android.content.Context
+import android.hardware.biometrics.BiometricEnrollmentStatus
 import android.hardware.biometrics.BiometricManager
 import android.hardware.biometrics.BiometricPrompt
 import android.os.CancellationSignal
@@ -56,4 +57,17 @@ object AppLockAuthHelper {
             status.strength == BiometricManager.Authenticators.BIOMETRIC_STRONG &&
             status.enrollmentCount > 0
     }
+
+    /**
+     * Returns whether the device hardware supports strong (Class 3) biometrics of the given type.
+     *
+     * Note: [BiometricManager.getEnrollmentStatus] reports sensor hardware presence and strength
+     * even when no biometrics are enrolled (count = 0). See
+     * [com.android.server.biometrics.AuthService.getEnrollmentStatusListInternal].
+     */
+    fun isStrongBiometricSupportedForType(
+        enrollmentStatus: Map<Int, BiometricEnrollmentStatus>?,
+        type: Int,
+    ): Boolean =
+        enrollmentStatus?.get(type)?.strength == BiometricManager.Authenticators.BIOMETRIC_STRONG
 }

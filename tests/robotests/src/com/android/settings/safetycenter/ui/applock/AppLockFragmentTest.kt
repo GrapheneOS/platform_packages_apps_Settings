@@ -160,6 +160,13 @@ class AppLockFragmentTest {
         // TODO(b/507668866): Update with ShadowBiometricManager with getEnrollmentStatus
         // implemented
         shadowOf(application).setSystemService(Context.BIOMETRIC_SERVICE, biometricManager)
+        whenever(biometricManager.enrollmentStatus).thenReturn(
+            mapOf(
+                BiometricManager.TYPE_FINGERPRINT to BiometricEnrollmentStatus(
+                    BiometricManager.Authenticators.BIOMETRIC_STRONG, /* enrollmentCount= */ 0),
+                BiometricManager.TYPE_FACE to BiometricEnrollmentStatus(
+                    BiometricManager.Authenticators.BIOMETRIC_STRONG, /* enrollmentCount= */ 0),
+            ))
 
         // TODO(b/507668866): Create a proper ShadowAppLockManager instead of manually
         //  mocking it here.
@@ -696,6 +703,103 @@ class AppLockFragmentTest {
             .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
 
         runTestPreAuthed { fragment -> fragment.assertBiometricPromoBanner(/* shown= */ true) }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_onlyFingerprintSupported_showsFpPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+        whenever(biometricManager.enrollmentStatus).thenReturn(
+            mapOf(BiometricManager.TYPE_FINGERPRINT to BiometricEnrollmentStatus(
+                BiometricManager.Authenticators.BIOMETRIC_STRONG, /* enrollmentCount= */ 0)))
+
+        runTestPreAuthed { fragment ->
+            fragment.assertBiometricPromoBanner(
+                /* shown= */ true,
+                expectedTitleRes = R.string.app_lock_promote_biometrics_banner_title_fp,
+            )
+        }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_onlyFaceSupported_showsFacePromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+        whenever(biometricManager.enrollmentStatus).thenReturn(
+            mapOf(BiometricManager.TYPE_FACE to BiometricEnrollmentStatus(
+                BiometricManager.Authenticators.BIOMETRIC_STRONG, /* enrollmentCount= */ 0)))
+
+        runTestPreAuthed { fragment ->
+            fragment.assertBiometricPromoBanner(
+                /* shown= */ true,
+                expectedTitleRes = R.string.app_lock_promote_biometrics_banner_title_face,
+            )
+        }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_bothFpAndFaceSupported_showsFpFacePromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+        whenever(biometricManager.enrollmentStatus).thenReturn(
+            mapOf(
+                BiometricManager.TYPE_FINGERPRINT to BiometricEnrollmentStatus(
+                    BiometricManager.Authenticators.BIOMETRIC_STRONG, /* enrollmentCount= */ 0),
+                BiometricManager.TYPE_FACE to BiometricEnrollmentStatus(
+                    BiometricManager.Authenticators.BIOMETRIC_STRONG, /* enrollmentCount= */ 0),
+            ))
+
+        runTestPreAuthed { fragment ->
+            fragment.assertBiometricPromoBanner(
+                /* shown= */ true,
+                expectedTitleRes = R.string.app_lock_promote_biometrics_banner_title_fp_face,
+            )
+        }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_fpStrongFaceWeak_showsFpPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+        whenever(biometricManager.enrollmentStatus).thenReturn(
+            mapOf(
+                BiometricManager.TYPE_FINGERPRINT to BiometricEnrollmentStatus(
+                    BiometricManager.Authenticators.BIOMETRIC_STRONG, /* enrollmentCount= */ 0),
+                BiometricManager.TYPE_FACE to BiometricEnrollmentStatus(
+                    BiometricManager.Authenticators.BIOMETRIC_CONVENIENCE,
+                    /* enrollmentCount= */ 0),
+            ))
+
+        runTestPreAuthed { fragment ->
+            fragment.assertBiometricPromoBanner(
+                /* shown= */ true,
+                expectedTitleRes = R.string.app_lock_promote_biometrics_banner_title_fp,
+            )
+        }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_neitherFpNorFaceSupported_hidesBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+        whenever(biometricManager.enrollmentStatus).thenReturn(emptyMap())
+
+        runTestPreAuthed { fragment -> fragment.assertBiometricPromoBanner(/* shown= */ false) }
     }
 
     @Test
@@ -1398,7 +1502,10 @@ class AppLockFragmentTest {
     }
 
     /** Asserts the state of the Biometric Promotion banner. */
-    private fun AppLockFragment.assertBiometricPromoBanner(shown: Boolean) {
+    private fun AppLockFragment.assertBiometricPromoBanner(
+        shown: Boolean,
+        expectedTitleRes: Int = R.string.app_lock_promote_biometrics_banner_title_fp_face,
+    ) {
         val banner = findBanner()
         assertNotNull(banner)
         if (!shown) {
@@ -1410,10 +1517,7 @@ class AppLockFragmentTest {
         scrollToPreference(AppLockFragment.KEY_APP_LOCK_BANNER)
         ShadowLooper.idleMainLooper()
 
-        assertThat(banner.title)
-            .isEqualTo(
-                application.getString(R.string.app_lock_promote_biometrics_banner_title_fp_face)
-            )
+        assertThat(banner.title).isEqualTo(application.getString(expectedTitleRes))
 
         // Verify both buttons are displayed for the promotion.
         val positiveButtonText =
