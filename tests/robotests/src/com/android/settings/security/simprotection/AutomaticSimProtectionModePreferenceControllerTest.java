@@ -202,12 +202,15 @@ public class AutomaticSimProtectionModePreferenceControllerTest
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
         assertThat(shadowDialog.getMessage().toString())
                 .isEqualTo(
-                        StringUtil.getIcuPluralsString(
-                                mContext, 3, R.string.enter_sim_pin_to_continue_attempts_left));
+                        mContext.getString(R.string.where_to_find_sim_pin)
+                                + "\n\n"
+                                + StringUtil.getIcuPluralsString(
+                                        mContext,
+                                        3,
+                                        R.string.enter_sim_pin_to_continue_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.change_to_automatic_unlock_title));
+                        mContext.getString(R.string.change_to_automatic_unlock_title));
     }
 
     private AlertDialog getLatestAlertDialog() {

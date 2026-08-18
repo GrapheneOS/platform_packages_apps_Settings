@@ -217,8 +217,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         assertThat(mController.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_protection_mode_protected_by_platform));
+                        mContext.getString(R.string.sim_protection_mode_protected_by_platform));
     }
 
     @Test
@@ -238,8 +237,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         assertThat(mController.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_protection_mode_manually_managed));
+                        mContext.getString(R.string.sim_protection_mode_manually_managed));
     }
 
     @Test
@@ -250,8 +248,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         assertThat(mController.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_choose_protection_mode_title));
+                        mContext.getString(R.string.sim_choose_protection_mode_title));
     }
 
     @Test
@@ -273,8 +270,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         assertThat(mSimPinTogglePreference.isChecked()).isTrue();
         assertThat(mSimPinTogglePreference.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_protection_mode_manually_managed));
+                        mContext.getString(R.string.sim_protection_mode_manually_managed));
     }
 
     @Test
@@ -292,13 +288,12 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         assertThat(mSimPinTogglePreference.isChecked()).isFalse();
         assertThat(mSimPinTogglePreference.getSummary().toString())
-                .isEqualTo(mContext.getResources().getString(R.string.sim_pin_enable_failed));
+                .isEqualTo(mContext.getString(R.string.sim_pin_enable_failed));
 
         mController.updateState(mSimPinTogglePreference);
         assertThat(mSimPinTogglePreference.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_choose_protection_mode_title));
+                        mContext.getString(R.string.sim_choose_protection_mode_title));
     }
 
     @Test
@@ -343,8 +338,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         assertThat(mSimPinTogglePreference.isChecked()).isFalse();
         assertThat(mSimPinTogglePreference.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_choose_protection_mode_title));
+                        mContext.getString(R.string.sim_choose_protection_mode_title));
     }
 
     @Test
@@ -364,13 +358,12 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         assertThat(mSimPinTogglePreference.isChecked()).isTrue();
         assertThat(mSimPinTogglePreference.getSummary().toString())
-                .isEqualTo(mContext.getResources().getString(R.string.sim_pin_disable_failed));
+                .isEqualTo(mContext.getString(R.string.sim_pin_disable_failed));
 
         mController.updateState(mSimPinTogglePreference);
         assertThat(mSimPinTogglePreference.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_protection_mode_manually_managed));
+                        mContext.getString(R.string.sim_protection_mode_manually_managed));
     }
 
     @Test
@@ -430,8 +423,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         mControllerForAutoPinManagement.updateState(mPrimarySwitchPreference);
         assertThat(mPrimarySwitchPreference.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_choose_protection_mode_title));
+                        mContext.getString(R.string.sim_choose_protection_mode_title));
     }
 
     @Test
@@ -483,9 +475,9 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage().toString()).isEqualTo(message);
+        assertThat(shadowDialog.getMessage().toString()).contains(message);
         assertThat(shadowDialog.getTitle().toString())
-                .isEqualTo(mContext.getResources().getString(titleResId));
+                .isEqualTo(mContext.getString(titleResId));
     }
 
     @Test
@@ -504,11 +496,13 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
         assertThat(shadowDialog.getMessage().toString())
                 .isEqualTo(
-                        StringUtil.getIcuPluralsString(
-                                mContext, 3, R.string.sim_pin_attempts_left));
+                        mContext.getString(R.string.where_to_find_sim_pin)
+                                + "\n\n"
+                                + StringUtil.getIcuPluralsString(
+                                        mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
-                        mContext.getResources().getString(R.string.provide_current_sim_pin_title));
+                        mContext.getString(R.string.provide_current_sim_pin_title));
     }
 
     @Test
@@ -530,11 +524,13 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
         assertThat(shadowDialog.getMessage().toString())
                 .isEqualTo(
-                        StringUtil.getIcuPluralsString(
-                                mContext, 3, R.string.sim_pin_attempts_left));
+                        mContext.getString(R.string.where_to_find_sim_pin)
+                                + "\n\n"
+                                + StringUtil.getIcuPluralsString(
+                                        mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
-                        mContext.getResources().getString(R.string.provide_current_sim_pin_title));
+                        mContext.getString(R.string.provide_current_sim_pin_title));
     }
 
     @Test
@@ -587,11 +583,13 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
         assertThat(shadowDialog.getMessage().toString())
                 .isEqualTo(
-                        StringUtil.getIcuPluralsString(
-                                mContext, 3, R.string.sim_pin_attempts_left));
+                        mContext.getString(R.string.where_to_find_sim_pin)
+                                + "\n\n"
+                                + StringUtil.getIcuPluralsString(
+                                        mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
-                        mContext.getResources().getString(R.string.turn_off_manual_sim_pin_title));
+                        mContext.getString(R.string.turn_off_manual_sim_pin_title));
     }
 
     @Test
@@ -604,8 +602,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         assertThat(mPrimarySwitchPreference.getSummary().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.sim_protection_mode_manually_managed));
+                        mContext.getString(R.string.sim_protection_mode_manually_managed));
     }
 
     @Test
