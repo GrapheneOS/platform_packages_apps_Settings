@@ -56,6 +56,7 @@ public class AddUserFromSignInPreferenceController extends TogglePreferenceContr
             // restriction set by an admin.
             restrictedSwitchPreference.checkRestrictionAndSetDisabled(
                     UserManager.DISALLOW_ADD_USER, user.id);
+            restrictedSwitchPreference.setSupervisionOverridable(false);
             if (restrictedSwitchPreference.isDisabledByAdmin()) {
                 return;
             }

@@ -144,6 +144,7 @@ public class AddGuestFromSignInPreferenceControllerTest {
         verify(preference)
                 .checkRestrictionAndSetDisabled(
                         UserManager.DISALLOW_ADD_USER, UserHandle.USER_SYSTEM);
+        verify(preference).setSupervisionOverridable(false);
         verify(preference).setEnabled(false);
         verify(preference).setChecked(false);
     }
@@ -163,6 +164,7 @@ public class AddGuestFromSignInPreferenceControllerTest {
         mController.updateState(preference);
 
         verify(preference).checkRestrictionAndSetDisabled(UserManager.DISALLOW_ADD_USER, 10);
+        verify(preference).setSupervisionOverridable(false);
         verify(preference, never()).setEnabled(false);
         verify(preference).setChecked(false);
     }
