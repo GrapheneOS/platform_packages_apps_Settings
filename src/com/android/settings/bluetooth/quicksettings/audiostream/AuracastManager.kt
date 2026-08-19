@@ -16,8 +16,6 @@
 
 package com.android.settings.bluetooth.quicksettings.audiostream
 
-import android.Manifest
-import android.annotation.RequiresPermission
 import android.annotation.SuppressLint
 import android.bluetooth.BluetoothDevice
 import android.bluetooth.BluetoothLeBroadcastAssistant
@@ -28,24 +26,8 @@ import android.util.Log
 import androidx.annotation.VisibleForTesting
 import com.android.settings.bluetooth.Utils
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant
-import java.nio.charset.StandardCharsets
-import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asSharedFlow
-
-/** Sealed interface representing state/connection events for Auracast streams. */
-sealed interface AuracastEvent {
-    /** Emitted when an audio stream is successfully added. */
-    data object StreamAdded : AuracastEvent
-
-    /** Emitted when an audio stream is stopped. */
-    data object StreamStopped : AuracastEvent
-
-    /** Emitted when an audio stream is ended. */
-    data object StreamEnded : AuracastEvent
-}
 
 class AuracastManager private constructor(private val context: Context) {
     /** Interface to synchronously observe synced state changes. */
@@ -56,15 +38,11 @@ class AuracastManager private constructor(private val context: Context) {
     private val callbacks = mutableSetOf<SyncedStateCallback>()
 
     fun registerCallback(callback: SyncedStateCallback) {
-        synchronized(callbacks) {
-            callbacks.add(callback)
-        }
+        synchronized(callbacks) { callbacks.add(callback) }
     }
 
     fun unregisterCallback(callback: SyncedStateCallback) {
-        synchronized(callbacks) {
-            callbacks.remove(callback)
-        }
+        synchronized(callbacks) { callbacks.remove(callback) }
     }
 
     private fun notifySyncedStateChanged() {
@@ -77,98 +55,30 @@ class AuracastManager private constructor(private val context: Context) {
     }
 
     private val assistant: LocalBluetoothLeBroadcastAssistant?
-        get() = getLeBroadcastAssistant()
-
-    private fun getLeBroadcastAssistant(): LocalBluetoothLeBroadcastAssistant? {
-        val btManager = Utils.getLocalBtManager(context) ?: return null
-        return btManager.profileManager?.leAudioBroadcastAssistantProfile
-    }
-
-    // True when the assistant is actively scanning for sources.
-    private var _isScanning = false
-
-    // List of all broadcast sources that are currently in range.
-    private val _foundSources = MutableStateFlow<List<BluetoothLeBroadcastMetadata>>(emptyList())
-    val foundSources: StateFlow<List<BluetoothLeBroadcastMetadata>> = _foundSources
+        get() = Utils.getLocalBtManager(context)?.profileManager?.leAudioBroadcastAssistantProfile
 
     // Map of the current sync states for all found sources, keyed by the sink/receive device.
     private val _syncedStates =
         MutableStateFlow<Map<BluetoothDevice, List<BluetoothLeBroadcastReceiveState>>>(emptyMap())
-    val syncedStates: StateFlow<Map<BluetoothDevice, List<BluetoothLeBroadcastReceiveState>>> = _syncedStates
-
-    // The source that most recently failed to connect due to an incorrect password, if any.
-    private val _failedPasswordSource = MutableStateFlow<BluetoothLeBroadcastMetadata?>(null)
-    val failedPasswordSource: StateFlow<BluetoothLeBroadcastMetadata?> = _failedPasswordSource
-
-    // True if any source has an incorrect password error.
-    // This is used to determine whether to show the password entry dialog for a given source.
-    private val _hasIncorrectPasswordError = MutableStateFlow(false)
-    val hasIncorrectPasswordError: StateFlow<Boolean> = _hasIncorrectPasswordError
-
-    // Data class for tracking pending sources to add to a sink.
-    private data class PendingSourceAdd(
-        val sourceId: Int,
-        val metadata: BluetoothLeBroadcastMetadata,
-    )
-
-    // Map of pending sources to add to a sink, keyed by the sink's address.
-    // These are encrypted sources that have not yet been added to the sink due to an incorrect
-    // password.
-    private val pendingAddMetadata = mutableMapOf<String, PendingSourceAdd>()
-
-    // Outflow of connection events like stream added, stopped, or ended.
-    private val _events = MutableSharedFlow<AuracastEvent>(extraBufferCapacity = 64)
-    val events: SharedFlow<AuracastEvent> = _events.asSharedFlow()
+    val syncedStates: StateFlow<Map<BluetoothDevice, List<BluetoothLeBroadcastReceiveState>>> =
+        _syncedStates
 
     // Connection tracking counters
     private var activeClients = 0
 
     private val assistantCallback =
         object : BluetoothLeBroadcastAssistant.Callback {
-            override fun onSearchStarted(reason: Int) {
-                _isScanning = true
-                Log.d(TAG, "onSearchStarted: reason=$reason, isScanning=$_isScanning")
-            }
+            override fun onSearchStarted(reason: Int) {}
 
-            override fun onSearchStartFailed(reason: Int) {
-                _isScanning = assistant?.isSearchInProgress ?: false
-                Log.e(TAG, "onSearchStartFailed: reason=$reason, isScanning=$_isScanning")
-            }
+            override fun onSearchStartFailed(reason: Int) {}
 
-            override fun onSearchStopped(reason: Int) {
-                _isScanning = false
-                Log.d(TAG, "onSearchStopped: reason=$reason, isScanning=$_isScanning")
-            }
+            override fun onSearchStopped(reason: Int) {}
 
-            override fun onSearchStopFailed(reason: Int) {
-                _isScanning = assistant?.isSearchInProgress ?: false
-                Log.e(TAG, "onSearchStopFailed: reason=$reason, isScanning=$_isScanning")
-            }
+            override fun onSearchStopFailed(reason: Int) {}
 
-            override fun onSourceFound(source: BluetoothLeBroadcastMetadata) {
-                Log.d(TAG, "onSourceFound: broadcastId=${source.broadcastId}")
-                val currentList = _foundSources.value.toMutableList()
-                val index = currentList.indexOfFirst { it.broadcastId == source.broadcastId }
-                if (index >= 0) {
-                    currentList[index] = source
-                } else {
-                    currentList.add(source)
-                }
-                // Sort by rssi signal strength descending
-                _foundSources.value = currentList.sortedByDescending { it.rssi }
-            }
+            override fun onSourceFound(source: BluetoothLeBroadcastMetadata) {}
 
-            override fun onSourceLost(broadcastId: Int) {
-                Log.d(TAG, "onSourceLost: broadcastId=$broadcastId")
-                val currentList = _foundSources.value.toMutableList()
-                currentList.removeAll { it.broadcastId == broadcastId }
-                _foundSources.value = currentList
-
-                val wasSynced = isAnySinkStreaming(broadcastId)
-                if (wasSynced) {
-                    _events.tryEmit(AuracastEvent.StreamEnded)
-                }
-            }
+            override fun onSourceLost(broadcastId: Int) {}
 
             override fun onReceiveStateChanged(
                 sink: BluetoothDevice,
@@ -176,130 +86,30 @@ class AuracastManager private constructor(private val context: Context) {
                 state: BluetoothLeBroadcastReceiveState,
             ) {
                 Log.d(TAG, "onReceiveStateChanged: sink=$sink, sourceId=$sourceId, state=$state")
-                val isStreamingNow = state.bisSyncState.any { isSyncedToBroadcastStream(it) }
-
-                val wasAnySinkStreaming = isAnySinkStreaming(state.broadcastId)
                 refreshSourceStates()
-                val isAnySinkStreamingNow = isAnySinkStreaming(state.broadcastId)
-
-                // Emit events for stream connection status changes
-                if (!wasAnySinkStreaming && isAnySinkStreamingNow) {
-                    _events.tryEmit(AuracastEvent.StreamAdded)
-                } else if (wasAnySinkStreaming && !isAnySinkStreamingNow) {
-                    _events.tryEmit(AuracastEvent.StreamStopped)
-                }
-
-                // Emit events for password entry errors
-                if (
-                    state.bigEncryptionState ==
-                        BluetoothLeBroadcastReceiveState.BIG_ENCRYPTION_STATE_BAD_CODE
-                ) {
-                    // pendingAddMetadata tracks sources that are in the process of being removed
-                    // and then added back to the sink after the password has been entered.
-                    // Here, only process bad code errors (for showing the password entry dialog) if
-                    // this sink is not in the middle of being re-added.
-                    if (!pendingAddMetadata.containsKey(sink.address)) {
-                        val failingSource =
-                            _foundSources.value.find { it.broadcastId == state.broadcastId }
-                        if (failingSource != null) {
-                            _hasIncorrectPasswordError.value = true
-                            _failedPasswordSource.value = failingSource
-                        }
-                    }
-                } else if (isStreamingNow) {
-                    // Dismiss the dialog and clear the error state once we successfully sync
-                    _hasIncorrectPasswordError.value = false
-                    _failedPasswordSource.value = null
-                }
             }
 
             override fun onSourceAdded(sink: BluetoothDevice, sourceId: Int, reason: Int) {
                 Log.d(TAG, "onSourceAdded: sink=$sink, sourceId=$sourceId")
                 refreshSourceStates()
-                _hasIncorrectPasswordError.value = false
-                _failedPasswordSource.value = null
             }
 
             override fun onSourceRemoved(sink: BluetoothDevice, sourceId: Int, reason: Int) {
                 Log.d(TAG, "onSourceRemoved: sink=$sink, sourceId=$sourceId")
-                val cachedState = _syncedStates.value[sink]?.find { it.sourceId == sourceId }
-                val wasSynced =
-                    cachedState?.bisSyncState?.any { isSyncedToBroadcastStream(it) } == true
-                val broadcastId = cachedState?.broadcastId
-
                 refreshSourceStates()
-
-                val isAnySinkStillSynced =
-                    if (broadcastId != null) {
-                        isAnySinkStreaming(broadcastId)
-                    } else {
-                        false
-                    }
-
-                if (wasSynced && !isAnySinkStillSynced) {
-                    _events.tryEmit(AuracastEvent.StreamEnded)
-                }
-
-                val pending = pendingAddMetadata[sink.address]
-                if (pending != null && pending.sourceId == sourceId) {
-                    pendingAddMetadata.remove(sink.address)
-                    try {
-                        Log.d(
-                            TAG,
-                            "Adding pending source after remove to sink $sink: " +
-                                "broadcastId=${pending.metadata.broadcastId}",
-                        )
-                        assistant?.addSource(sink, pending.metadata, true)
-                    } catch (e: IllegalStateException) {
-                        Log.e(TAG, "Failed to add source: callbacks not registered", e)
-                    } catch (e: RuntimeException) {
-                        Log.e(
-                            TAG,
-                            "Failed to add pending source ${pending.metadata.broadcastId}",
-                            e,
-                        )
-                    }
-                }
             }
 
             override fun onSourceAddFailed(
                 sink: BluetoothDevice,
                 source: BluetoothLeBroadcastMetadata,
                 reason: Int,
-            ) {
-                Log.e(
-                    TAG,
-                    "onSourceAddFailed: sink=$sink, sourceId=${source.broadcastId}, reason=$reason",
-                )
-                _hasIncorrectPasswordError.value = true
-            }
+            ) {}
 
-            override fun onSourceRemoveFailed(sink: BluetoothDevice, sourceId: Int, reason: Int) {
-                Log.e(TAG, "onSourceRemoveFailed: sink=$sink, sourceId=$sourceId, reason=$reason")
-                val pending = pendingAddMetadata[sink.address]
-                if (pending != null && pending.sourceId == sourceId) {
-                    pendingAddMetadata.remove(sink.address)
-                }
-            }
+            override fun onSourceRemoveFailed(sink: BluetoothDevice, sourceId: Int, reason: Int) {}
 
-            override fun onSourceModified(sink: BluetoothDevice, sourceId: Int, reason: Int) {
-                Log.d(TAG, "onSourceModified: sink=$sink, sourceId=$sourceId, reason=$reason")
-            }
+            override fun onSourceModified(sink: BluetoothDevice, sourceId: Int, reason: Int) {}
 
-            override fun onSourceModifyFailed(sink: BluetoothDevice, sourceId: Int, reason: Int) {
-                Log.e(TAG, "onSourceModifyFailed: sink=$sink, sourceId=$sourceId, reason=$reason")
-            }
-
-            private fun isAnySinkStreaming(broadcastId: Int): Boolean {
-                if (assistant == null) {
-                    return false
-                }
-
-                return _syncedStates.value.values.flatten().any {
-                    it.broadcastId == broadcastId &&
-                        it.bisSyncState.any { isSyncedToBroadcastStream(it) }
-                }
-            }
+            override fun onSourceModifyFailed(sink: BluetoothDevice, sourceId: Int, reason: Int) {}
         }
 
     @Synchronized
@@ -339,7 +149,6 @@ class AuracastManager private constructor(private val context: Context) {
     }
 
     private fun unbindProfileProxy() {
-        stopScan()
         val assistant = assistant
         if (assistant != null) {
             try {
@@ -348,143 +157,8 @@ class AuracastManager private constructor(private val context: Context) {
                 Log.e(TAG, "Failed to unregister assistant callback on unbind", e)
             }
         }
-        _isScanning = false
-        _foundSources.value = emptyList()
         _syncedStates.value = emptyMap()
         notifySyncedStateChanged()
-        _failedPasswordSource.value = null
-        _hasIncorrectPasswordError.value = false
-        pendingAddMetadata.clear()
-    }
-
-    @RequiresPermission(
-        allOf = [Manifest.permission.BLUETOOTH_SCAN, Manifest.permission.BLUETOOTH_PRIVILEGED]
-    )
-    fun startScan() {
-        val currentAssistant = assistant
-        if (currentAssistant == null) {
-            Log.w(TAG, "startScan: assistant is null")
-            return
-        }
-        try {
-            currentAssistant.startSearchingForSources(emptyList())
-        } catch (e: IllegalStateException) {
-            Log.e(TAG, "Failed to start scan: callbacks not registered", e)
-        } catch (e: RuntimeException) {
-            Log.e(TAG, "Unexpected Bluetooth runtime failure", e)
-        }
-    }
-
-    @RequiresPermission(
-        allOf = [Manifest.permission.BLUETOOTH_SCAN, Manifest.permission.BLUETOOTH_PRIVILEGED]
-    )
-    fun stopScan() {
-        val currentAssistant = assistant
-        if (currentAssistant == null) return
-        try {
-            if (currentAssistant.isSearchInProgress) {
-                currentAssistant.stopSearchingForSources()
-            }
-        } catch (e: IllegalStateException) {
-            Log.e(TAG, "Failed to stop scan: callbacks not registered", e)
-        } catch (e: RuntimeException) {
-            Log.e(TAG, "Unexpected Bluetooth runtime failure", e)
-        }
-    }
-
-    @RequiresPermission(
-        allOf = [Manifest.permission.BLUETOOTH_CONNECT, Manifest.permission.BLUETOOTH_PRIVILEGED]
-    )
-    fun addSource(source: BluetoothLeBroadcastMetadata, password: String? = null) {
-        // Clear password error state when attempting a new connection
-        _hasIncorrectPasswordError.value = false
-
-        val assistant = assistant ?: return
-        val finalSource =
-            if (!password.isNullOrBlank()) {
-                BluetoothLeBroadcastMetadata.Builder(source)
-                    .setBroadcastCode(password.toByteArray(StandardCharsets.UTF_8))
-                    .build()
-            } else {
-                source
-            }
-
-        val sinks = assistant.connectedDevices ?: emptyList()
-        if (sinks.isEmpty()) return
-
-        for (sink in sinks) {
-            val existingSources = assistant.getAllSources(sink) ?: emptyList()
-            val matchingSource = existingSources.find { it.broadcastId == source.broadcastId }
-            for (existing in existingSources) {
-                if (existing.broadcastId == source.broadcastId) {
-                    continue
-                }
-                try {
-                    Log.d(
-                        TAG,
-                        "Removing other existing source: sourceId=${existing.sourceId} for sink $sink",
-                    )
-                    assistant.removeSource(sink, existing.sourceId)
-                } catch (e: IllegalStateException) {
-                    Log.e(TAG, "Failed to remove source: callbacks not registered", e)
-                } catch (e: RuntimeException) {
-                    Log.e(TAG, "Failed to remove source ${existing.sourceId}", e)
-                }
-            }
-            if (matchingSource != null) {
-                try {
-                    Log.d(
-                        TAG,
-                        "Removing existing source: sourceId=${matchingSource.sourceId} for sink $sink",
-                    )
-                    pendingAddMetadata[sink.address] =
-                        PendingSourceAdd(matchingSource.sourceId, finalSource)
-                    assistant.removeSource(sink, matchingSource.sourceId)
-                } catch (e: IllegalStateException) {
-                    Log.e(TAG, "Failed to remove source: callbacks not registered", e)
-                    pendingAddMetadata.remove(sink.address)
-                } catch (e: RuntimeException) {
-                    Log.e(TAG, "Failed to remove source ${matchingSource.sourceId}", e)
-                    pendingAddMetadata.remove(sink.address)
-                }
-            } else {
-                try {
-                    Log.d(
-                        TAG,
-                        "Adding new source: broadcastId=${finalSource.broadcastId} to sink $sink",
-                    )
-                    assistant.addSource(sink, finalSource, true)
-                } catch (e: IllegalStateException) {
-                    Log.e(TAG, "Failed to add source: callbacks not registered", e)
-                } catch (e: RuntimeException) {
-                    Log.e(TAG, "Failed to add source ${finalSource.broadcastId}", e)
-                }
-            }
-        }
-    }
-
-    @RequiresPermission(
-        allOf = [Manifest.permission.BLUETOOTH_CONNECT, Manifest.permission.BLUETOOTH_PRIVILEGED]
-    )
-    fun removeSource(broadcastId: Int) {
-        pendingAddMetadata.values.removeAll { it.metadata.broadcastId == broadcastId }
-
-        val assistant = assistant ?: return
-        try {
-            val devices = assistant.connectedDevices ?: return
-            for (sink in devices) {
-                val existingState =
-                    assistant.getAllSources(sink)?.find { it.broadcastId == broadcastId }
-                if (existingState != null) {
-                    Log.d(TAG, "Removing source: sourceId=${existingState.sourceId} for sink $sink")
-                    assistant.removeSource(sink, existingState.sourceId)
-                }
-            }
-        } catch (e: IllegalStateException) {
-            Log.e(TAG, "Failed to remove source: callbacks not registered", e)
-        } catch (e: RuntimeException) {
-            Log.e(TAG, "Failed to remove source $broadcastId", e)
-        }
     }
 
     fun isSyncedToBroadcastStream(syncState: Long): Boolean {
@@ -505,13 +179,8 @@ class AuracastManager private constructor(private val context: Context) {
                     src.subgroupMetadata
                         .mapNotNull { it.programInfo }
                         .firstOrNull { it.isNotEmpty() }
-                if (programInfo != null) {
+                if (!programInfo.isNullOrEmpty()) {
                     return programInfo
-                }
-                val scanMetadata = _foundSources.value.find { it.broadcastId == src.broadcastId }
-                val broadcastName = scanMetadata?.broadcastName
-                if (!broadcastName.isNullOrEmpty()) {
-                    return broadcastName
                 }
             }
         }
@@ -536,17 +205,6 @@ class AuracastManager private constructor(private val context: Context) {
         }
         _syncedStates.value = currentStates
         notifySyncedStateChanged()
-    }
-
-    fun hasConnectedBuds(): Boolean {
-        val assistant = assistant ?: return false
-        val sinks = assistant.connectedDevices ?: emptyList()
-        return sinks.isNotEmpty()
-    }
-
-    fun clearPasswordError() {
-        _hasIncorrectPasswordError.value = false
-        _failedPasswordSource.value = null
     }
 
     companion object {
