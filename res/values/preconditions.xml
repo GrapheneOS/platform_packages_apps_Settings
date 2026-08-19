@@ -146,6 +146,7 @@
     <string name="require_cellular_encryption_set_preconditions" translatable="false">Cellular encryption settings cannot be changed while airplane mode is on.</string>
     <string name="enable_vo5g_preconditions" translatable="false">The device and carrier must support Voice over 5G (Vo5G / VoNR) and a valid SIM must be present.</string>
     <string name="enable_vo5g_set_preconditions" translatable="false">Voice over 5G settings cannot be changed while in a call or when airplane mode is on.</string>
+    <string name="enable_app_data_usage_list_preconditions" translatable="false">The device must support mobile data and a valid SIM must be present.</string>
     <string name="sensor_toggle_unsupported" translatable="false">This device does not support hardware toggles for this sensor.</string>
     <string name="safety_source_unavailable" translatable="false">These settings are not supported.</string>
     <string name="content_capture_unavailable" translatable="false">This feature is not available on your device or has been disabled by your administrator.</string>

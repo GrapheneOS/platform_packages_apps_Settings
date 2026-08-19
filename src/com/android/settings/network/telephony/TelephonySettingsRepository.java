@@ -20,6 +20,7 @@ import android.annotation.Nullable;
 import android.content.Context;
 import android.media.Ringtone;
 import android.media.RingtoneManager;
+import android.net.NetworkTemplate;
 import android.net.Uri;
 import android.os.PersistableBundle;
 import android.provider.DeviceConfig;
@@ -28,6 +29,7 @@ import android.telecom.PhoneAccountHandle;
 import android.telecom.TelecomManager;
 import android.telephony.CarrierConfigManager;
 import android.telephony.RadioAccessFamily;
+import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
@@ -35,8 +37,22 @@ import androidx.annotation.NonNull;
 
 import com.android.settings.R;
 import com.android.settings.Utils;
+import com.android.settings.datausage.DataUsageUtils;
+import com.android.settings.datausage.lib.AppDataUsageRepository;
+import com.android.settings.datausage.lib.DataUsageLib;
+import com.android.settings.datausage.lib.NetworkCycleDataRepository;
+import com.android.settings.datausage.lib.NetworkStatsRepository;
+import com.android.settings.datausage.lib.NetworkUsageData;
+import com.android.settingslib.AppItem;
+import com.android.settingslib.net.UidDetail;
+import com.android.settingslib.net.UidDetailProvider;
 
+import kotlin.Pair;
+
+import java.util.Collections;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Objects;
 
 /** A repository for Telephony feature with application context. */
@@ -273,6 +289,68 @@ public class TelephonySettingsRepository {
     public boolean isInCall() {
         TelecomManager telecomManager = mContext.getSystemService(TelecomManager.class);
         return telecomManager != null && telecomManager.isInCall();
+    }
+
+    /** Checks whether mobile data usage is available for the given subscription. */
+    public boolean isDataUsageAvailable(int subId) {
+        return SubscriptionManager.isUsableSubscriptionId(subId)
+                && DataUsageUtils.hasMobileData(mContext);
+    }
+
+    /**
+     * Gets the map of package name to data usage bytes in the current billing cycle for the given
+     * subscription id.
+     *
+     * @param subId The subscription id.
+     * @return Map of package name to usage bytes.
+     */
+    public Map<String, Long> getAppDataUsage(int subId) {
+        if (!isDataUsageAvailable(subId)) {
+            return Collections.emptyMap();
+        }
+        NetworkTemplate template = DataUsageLib.getMobileTemplate(mContext, subId);
+        if (template == null) {
+            return Collections.emptyMap();
+        }
+        NetworkCycleDataRepository cycleRepository = new NetworkCycleDataRepository(
+                mContext, template, new NetworkStatsRepository(mContext, template));
+        NetworkUsageData firstCycle = cycleRepository.loadFirstCycle();
+        long startTime = firstCycle != null ? firstCycle.getStartTime() : 0L;
+        long endTime = firstCycle != null ? firstCycle.getEndTime() : System.currentTimeMillis();
+
+        SubscriptionManager subscriptionManager =
+                mContext.getSystemService(SubscriptionManager.class);
+        Integer carrierId = null;
+        if (subscriptionManager != null && SubscriptionManager.isUsableSubscriptionId(subId)) {
+            SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subId);
+            if (info != null) {
+                carrierId = info.getCarrierId();
+            }
+        }
+
+        UidDetailProvider uidDetailProvider = new UidDetailProvider(mContext);
+        AppDataUsageRepository appDataUsageRepository = new AppDataUsageRepository(
+                mContext,
+                mContext.getUserId(),
+                template,
+                appItem -> {
+                    UidDetail detail = uidDetailProvider.getUidDetail(appItem.key, true);
+                    return detail != null ? detail.packageName : null;
+                });
+
+        List<Pair<AppItem, Integer>> appPercents =
+                appDataUsageRepository.getAppPercent(carrierId, startTime, endTime);
+        Map<String, Long> usageMap = new LinkedHashMap<>();
+        for (Pair<AppItem, Integer> pair : appPercents) {
+            AppItem appItem = pair.getFirst();
+            if (appItem != null && appItem.total > 0) {
+                UidDetail detail = uidDetailProvider.getUidDetail(appItem.key, true);
+                if (detail != null && detail.packageName != null && !detail.packageName.isEmpty()) {
+                    usageMap.put(detail.packageName, appItem.total);
+                }
+            }
+        }
+        return usageMap;
     }
 
     /**

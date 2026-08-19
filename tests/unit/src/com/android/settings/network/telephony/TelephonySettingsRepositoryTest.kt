@@ -369,6 +369,20 @@ class TelephonySettingsRepositoryTest {
         assertThat(repository.isInCall).isFalse()
     }
 
+    // --- App Data Usage Tests ---
+
+    @Test
+    fun isDataUsageAvailable_invalidSubId_returnsFalse() {
+        assertThat(repository.isDataUsageAvailable(SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+            .isFalse()
+    }
+
+    @Test
+    fun getAppDataUsage_unavailable_returnsEmptyMap() {
+        assertThat(repository.getAppDataUsage(SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+            .isEmpty()
+    }
+
     private companion object {
         const val SUB_ID = 1
     }

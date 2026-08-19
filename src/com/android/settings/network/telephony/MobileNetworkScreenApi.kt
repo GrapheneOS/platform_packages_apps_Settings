@@ -28,6 +28,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.RestrictedLockUtilsInternal
 import com.android.settingslib.WirelessUtils
+import com.android.settingslib.datastore.Permissions.Companion.allOf
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -42,6 +43,7 @@ import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
+import com.android.settingslib.metadata.preferencesapi.types.ListType
 import com.android.settingslib.metadata.preferencesapi.unsafe
 
 // LINT.IfChange
@@ -397,6 +399,44 @@ class MobileNetworkScreenApi :
                 }
             }
         }
+
+        // App data usage list preference
+        preference(
+            key = KEY_APP_DATA_USAGE_LIST,
+            purpose = R.string.mobile_network_app_data_usage_list_purpose,
+            type = ListType.withString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            precondition(R.string.enable_app_data_usage_list_preconditions) {
+                val subId =
+                    parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                        ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                if (!telephonyRepository.isDataUsageAvailable(subId)) {
+                    return@precondition Custom(
+                        "Mobile data usage is not available for this subscription",
+                        stability = Stability.UNSTABLE,
+                    )
+                }
+                Allowed
+            }
+            get {
+                permissions(
+                    allOf(
+                        Manifest.permission.READ_PHONE_STATE,
+                        Manifest.permission.PACKAGE_USAGE_STATS,
+                    )
+                )
+                execute {
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    telephonyRepository.getAppDataUsage(subId).map { (pkg, bytes) -> "$pkg:$bytes" }
+                }
+            }
+        }
     }
 
     companion object {
@@ -407,6 +447,7 @@ class MobileNetworkScreenApi :
         const val KEY_2G_NETWORK_PROTECTION = "prf_2g_network_protection_enabled"
         const val KEY_REQUIRE_CELLULAR_ENCRYPTION = "prf_require_cellular_encryption_enabled"
         const val KEY_VO5G = "prf_vo5g_enabled"
+        const val KEY_APP_DATA_USAGE_LIST = "prf_app_data_usage_list"
     }
 }
 // LINT.ThenChange(MobileNetworkSettings.java,
