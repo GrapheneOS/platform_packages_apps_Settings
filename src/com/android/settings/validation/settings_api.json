@@ -269,6 +269,16 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_device_state_all_recent_location_access",
+      "purpose": "Allows users to view a list of applications that have recently accessed the device's location.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Location must be enabled."
+      ]
+    },
+    {
       "screenKey": "api_display_settings_screen",
       "purpose": "Allows users to manage the display and touch settings of the device screen such as brightness, theme, color profiles, screen timeout, and screen refresh rate.",
       "parameters": [],

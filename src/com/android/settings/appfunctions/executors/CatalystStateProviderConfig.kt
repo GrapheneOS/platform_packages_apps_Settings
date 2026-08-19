@@ -187,6 +187,7 @@ import com.android.settings.location.LocationServicesScreen
 import com.android.settings.location.LocationServicesScreenApi
 import com.android.settings.location.LocationSettingsScreenApi
 import com.android.settings.location.RecentLocationAccessScreen
+import com.android.settings.location.RecentLocationAccessScreenApi
 import com.android.settings.location.WifiScanningApiScreen
 import com.android.settings.network.AdaptiveConnectivityApiScreen
 import com.android.settings.network.AdaptiveConnectivityScreen
@@ -1019,6 +1020,7 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = CellularSecurityScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = LocationSettingsScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = LocationServicesScreenApi.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = RecentLocationAccessScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DeviceFindersSubpageApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = TextToSpeechApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = EthernetScreen.KEY),
