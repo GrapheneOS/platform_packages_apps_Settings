@@ -29,10 +29,10 @@ import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateMetadataProviderExecutorResult
-import com.android.settings.appfunctions.executors.timeoutrunner.AsyncScreenTimeoutRunner
-import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutResult
-import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutRunner
 import com.android.settings.appfunctions.utils.buildDescriptionParagraph
+import com.android.settingslib.graph.AsyncScreenTimeoutRunner
+import com.android.settingslib.graph.ScreenTimeoutResult
+import com.android.settingslib.graph.ScreenTimeoutRunner
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.PreferenceGetterFlags
 import com.android.settingslib.graph.proto.PreferenceProto

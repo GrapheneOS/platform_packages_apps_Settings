@@ -240,4 +240,9 @@
     <string name="associated_device_screen_automation_unsupported" translatable="false">Screen automation is not supported for this associated device.</string>
     <string name="associated_device_proactive_assistance_preconditions" translatable="false">The associated device must have requested the proactive assistance trust type.</string>
     <string name="associated_device_proactive_assistance_unsupported" translatable="false">Proactive assistance is not supported for this associated device.</string>
+    <string name="smart_auto_rotate_precondition_hardware_unsupported" translatable="false">Face Detection requires device hardware support.</string>
+    <string name="smart_auto_rotate_precondition_rotation_locked" translatable="false">Face Detection requires auto-rotate to be turned on.</string>
+    <string name="smart_auto_rotate_precondition_battery_saver" translatable="false">Face Detection requires Battery Saver to be turned off.</string>
+    <string name="smart_auto_rotate_precondition_camera_locked" translatable="false">Face Detection requires camera access to be unlocked.</string>
+    <string name="smart_auto_rotate_precondition_no_permission" translatable="false">Face Detection requires camera permission.</string>
 </resources>

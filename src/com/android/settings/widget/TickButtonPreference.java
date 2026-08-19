@@ -62,6 +62,7 @@ public class TickButtonPreference extends TwoTargetPreference {
             mTickButton.setButtonDrawable(isSelected ? R.drawable.ic_check_24dp : 0);
         }
         mIsSelected = isSelected;
+        setSelectable(!isSelected);
     }
 
     /** Return selected state. */

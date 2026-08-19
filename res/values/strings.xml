@@ -3716,6 +3716,8 @@
     <string name="sim_protection_mode_lskf_required">Lockscreen required for automatic SIM protection, manual only available now</string>
     <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=60] -->
     <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM protection</string>
+    <!-- Help link text for finding current SIM PIN [CHAR LIMIT=NONE] -->
+    <string name="where_to_find_sim_pin"><a href="https://support.google.com/android?p=protect_sim">Where to find your SIM PIN</a></string>
     <!-- Enrollment into automatic SIM PIN management dialog or manual SIM PIN, text. [CHAR LIMIT=NONE] -->
     <string name="provide_current_sim_pin">Enter your current SIM PIN to continue</string>
     <!-- Unenrollment from manual SIM PIN dialog, title. [CHAR LIMIT=60] -->
@@ -9085,6 +9087,18 @@
     <string name="device_display_dashboard_summary_with_touch_external">Brightness, color, dark theme, lock screen, text, touch, connected display</string>
     <!-- Summary for Keyboard settings under Device dashboard [CHAR LIMIT=NONE]-->
     <string name="device_keyboard_settings_summary">Keyboard selection, tools</string>
+    <!-- Title for Firmware updates category [CHAR LIMIT=40]-->
+    <string name="firmware_updates_title">Firmware updates</string>
+    <!-- Title for Available updates preference [CHAR LIMIT=40]-->
+    <string name="available_updates_title">Available updates</string>
+
+    <!-- Summary for Available updates preference [CHAR LIMIT=40]-->
+    <string name="available_updates_summary">{count, plural,
+        =0      {No updates available}
+        =1      {# update available}
+        other   {# updates available}
+        }</string>
+
     <!-- Summary for Mouse settings under Device dashboard [CHAR LIMIT=NONE]-->
     <string name="device_mouse_settings_summary">Cursor speed, button customization, scrolling</string>
     <!-- Summary for Sound settings under Device dashboard [CHAR LIMIT=NONE]-->
@@ -15004,8 +15018,6 @@
     <string name="carrier_wifi_offload_title">W+ connections</string>
     <!-- Summary for merged carrier Wi-Fi offload toggle. [CHAR LIMIT=NONE] -->
     <string name="carrier_wifi_offload_summary">Allow Google Fi to use W+ networks to improve speed and coverage</string>
-    <!-- Title for merged carrier Wi-Fi network information. [CHAR LIMIT=NONE] -->
-    <string name="carrier_wifi_network_title">W+ network</string>
     <!-- Provider Model: title of SIM category -->
     <string name="sim_category_title">SIM</string>
     <!-- Provider Model: title of eSIM category. [CHAR LIMIT=50] -->
@@ -16809,16 +16821,14 @@
     <string name="personal_context_apps_category_title">Apps that Proactive Assistance can use</string>
 
     <!-- Registered App Store Settings UI -->
-    <!-- Title of the preference row in App Info settings that links to the store details screen, and also the screen title of the Store details screen itself. [CHAR_LIMIT=30] -->
+    <!-- Title of the preference row in App Info settings that links to the store details screen. [CHAR LIMIT=30] -->
     <string name="ras_store_details_title">Store details</string>
-    <!-- Summary/subtext shown under the "Store details" row in App Info settings. [CHAR_LIMIT=60] -->
-    <string name="ras_store_details_summary">This app store is registered with Android</string>
-    <!-- Title of the preference row in the Store details screen that links to the developer's website/terms. [CHAR_LIMIT=30] -->
-    <string name="ras_store_info_title">Store information</string>
-    <!-- Summary/subtext shown under the "Store information" row in the Store details screen. [CHAR_LIMIT=60] -->
-    <string name="ras_store_info_summary">Store terms, policies &amp; support</string>
-    <!-- Informational warning text shown in the footer of the Store details screen. [CHAR_LIMIT=NONE] -->
+    <!-- Summary/subtext shown under the "Store details" row in App Info settings. [CHAR LIMIT=60] -->
+    <string name="ras_store_details_summary">Store terms, policies &amp; support</string>
+    <!-- Informational warning text shown in the footer of App Info settings for registered app stores. [CHAR LIMIT=NONE] -->
     <string name="ras_store_description_text">This app store is registered with Android and can install and manage apps on your device. Any app reviews, downloads and updates are managed by the developer.</string>
-    <!-- Text for the hyperlink that opens a help page about registered app stores. [CHAR_LIMIT=20] -->
-    <string name="ras_store_learn_more_text">Learn more</string>
+    <!-- Learn more text shown on the footer link for registered app stores. [CHAR LIMIT=60] -->
+    <string name="ras_store_learn_more_text">Learn more about registered app stores</string>
+    <!-- URL for the registered app stores help page. [CHAR LIMIT=NONE] -->
+    <string name="ras_store_learn_more_url" translatable="false">https://support.google.com/android?p=registered_app_stores</string>
 </resources>

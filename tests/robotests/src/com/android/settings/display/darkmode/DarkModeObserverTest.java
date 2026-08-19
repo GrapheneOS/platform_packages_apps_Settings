@@ -44,30 +44,32 @@ import java.util.List;
 @Ignore
 @RunWith(ParameterizedRobolectricTestRunner.class)
 public class DarkModeObserverTest {
-    @ParameterizedRobolectricTestRunner.Parameters(name = "uri: {0}")
+    @ParameterizedRobolectricTestRunner.Parameters(name = "setting: {0}")
     public static List<Object[]> params() {
         return Arrays.asList(
-                new Object[]{getUriFor(UI_NIGHT_MODE)},
-                new Object[]{getUriFor(UI_NIGHT_MODE_CUSTOM_TYPE)},
-                new Object[]{getUriFor(DARK_THEME_CUSTOM_START_TIME)},
-                new Object[]{getUriFor(DARK_THEME_CUSTOM_END_TIME)});
+                new Object[]{UI_NIGHT_MODE},
+                new Object[]{UI_NIGHT_MODE_CUSTOM_TYPE},
+                new Object[]{DARK_THEME_CUSTOM_START_TIME},
+                new Object[]{DARK_THEME_CUSTOM_END_TIME});
     }
 
-    private final Uri mUri;
+    private final String mSettingName;
+    private Uri mUri;
 
     private Context mContext;
     private ContentObserver mContentObserver;
     private DarkModeObserver mDarkModeObserver;
     private Runnable mCallback;
 
-    public DarkModeObserverTest(Uri uri) {
-        mUri = uri;
+    public DarkModeObserverTest(String settingName) {
+        mSettingName = settingName;
     }
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         mContext = spy(ApplicationProvider.getApplicationContext());
+        mUri = getUriFor(mSettingName);
         mDarkModeObserver = new DarkModeObserver(mContext);
         mContentObserver = mDarkModeObserver.getContentObserver();
         mCallback = mock(Runnable.class);

@@ -171,6 +171,7 @@ public class AddUserFromSignInPreferenceControllerTest {
         mController.updateState(preference);
 
         verify(preference).checkRestrictionAndSetDisabled(UserManager.DISALLOW_ADD_USER, 10);
+        verify(preference).setSupervisionOverridable(false);
         verify(preference, org.mockito.Mockito.never()).setEnabled(false);
         verify(preference).setChecked(false);
     }

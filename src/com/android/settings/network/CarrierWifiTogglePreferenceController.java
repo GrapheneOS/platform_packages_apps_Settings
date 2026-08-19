@@ -36,13 +36,11 @@ public class CarrierWifiTogglePreferenceController extends TogglePreferenceContr
 
     private static final String TAG = "CarrierWifiTogglePreferenceController";
     protected static final String CARRIER_WIFI_TOGGLE_PREF_KEY = "carrier_wifi_toggle";
-    protected static final String CARRIER_WIFI_NETWORK_PREF_KEY = "carrier_wifi_network";
 
     protected final Context mContext;
     protected int mSubId;
     protected WifiPickerTrackerHelper mWifiPickerTrackerHelper;
     protected boolean mIsCarrierProvisionWifiEnabled;
-    protected Preference mCarrierNetworkPreference;
     protected Preference mCarrierNetworkTogglePreference;
     protected boolean mIsAirplaneModeOn = false;
 
@@ -83,9 +81,6 @@ public class CarrierWifiTogglePreferenceController extends TogglePreferenceContr
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
         mCarrierNetworkTogglePreference = screen.findPreference(CARRIER_WIFI_TOGGLE_PREF_KEY);
-        mCarrierNetworkPreference = screen.findPreference(CARRIER_WIFI_NETWORK_PREF_KEY);
-
-        updateCarrierNetworkPreference();
     }
 
     @Override
@@ -94,7 +89,6 @@ public class CarrierWifiTogglePreferenceController extends TogglePreferenceContr
         if (preference != null) {
             preference.setEnabled(!mIsAirplaneModeOn);
         }
-        updateCarrierNetworkPreference();
     }
 
     @Override
@@ -104,12 +98,12 @@ public class CarrierWifiTogglePreferenceController extends TogglePreferenceContr
 
     @Override
     public void onWifiStateChanged() {
-        updateCarrierNetworkPreference();
+        // Do nothing
     }
 
     @Override
     public void onWifiEntriesChanged() {
-        updateCarrierNetworkPreference();
+        // Do nothing
     }
 
     @Override
@@ -125,27 +119,6 @@ public class CarrierWifiTogglePreferenceController extends TogglePreferenceContr
     @Override
     public void notifyAirplaneModeChanged(boolean isAirplaneModeOn) {
         this.mIsAirplaneModeOn = isAirplaneModeOn;
-        updateCarrierNetworkPreference();
-    }
-
-    protected void updateCarrierNetworkPreference() {
-        if (mCarrierNetworkPreference == null) {
-            return;
-        }
-        if (getAvailabilityStatus() != AVAILABLE || !isCarrierNetworkActive()) {
-            mCarrierNetworkPreference.setVisible(false);
-            return;
-        }
-        mCarrierNetworkPreference.setVisible(true);
-        mCarrierNetworkPreference.setSummary(getCarrierNetworkSsid());
-        mCarrierNetworkPreference.setEnabled(!mIsAirplaneModeOn);
-    }
-
-    protected boolean isCarrierNetworkActive() {
-        if (mWifiPickerTrackerHelper == null) {
-            return false;
-        }
-        return mWifiPickerTrackerHelper.isCarrierNetworkActive();
     }
 
     protected String getCarrierNetworkSsid() {

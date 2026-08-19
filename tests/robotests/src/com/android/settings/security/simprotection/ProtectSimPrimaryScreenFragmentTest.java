@@ -93,24 +93,25 @@ public class ProtectSimPrimaryScreenFragmentTest {
     private ShadowKeyguardManager mShadowKeyguardManager;
     private ShadowCarrierConfigManager mShadowCarrierConfigManager;
     private CustomShadowTelephonyManager mShadowTelephonyManager;
+    private Application mApplication;
 
     @Before
     public void setUp() {
-        Application application = ApplicationProvider.getApplicationContext();
+        mApplication = ApplicationProvider.getApplicationContext();
 
-        KeyguardManager keyguardManager = application.getSystemService(KeyguardManager.class);
+        KeyguardManager keyguardManager = mApplication.getSystemService(KeyguardManager.class);
         mShadowKeyguardManager = Shadow.extract(keyguardManager);
         mShadowKeyguardManager.setIsDeviceSecure(true);
 
         SubscriptionManager subscriptionManager =
-                application.getSystemService(SubscriptionManager.class);
+                mApplication.getSystemService(SubscriptionManager.class);
         mShadowSubscriptionManager = Shadow.extract(subscriptionManager);
 
         CarrierConfigManager carrierConfigManager =
-                application.getSystemService(CarrierConfigManager.class);
+                mApplication.getSystemService(CarrierConfigManager.class);
         mShadowCarrierConfigManager = Shadow.extract(carrierConfigManager);
 
-        TelephonyManager telephonyManager = application.getSystemService(TelephonyManager.class);
+        TelephonyManager telephonyManager = mApplication.getSystemService(TelephonyManager.class);
         mShadowTelephonyManager = Shadow.extract(telephonyManager);
 
         setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false);
@@ -304,8 +305,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .perform(click());
 
                     // Verify the correct intent was launched via ScreenLockPreferenceDetailsUtils
-                    Application application = ApplicationProvider.getApplicationContext();
-                    Intent intent = shadowOf(application).getNextStartedActivity();
+                    Intent intent = shadowOf(mApplication).getNextStartedActivity();
                     assertThat(intent).isNotNull();
                     assertThat(intent.getStringExtra(":settings:show_fragment"))
                             .isEqualTo(SCREEN_LOCK_INTENT_EXTRA);
@@ -738,7 +738,10 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Dialog pops back up indicating error state and invalid format hint
-                    onView(withText(R.string.invalid_sim_pin_length_hint))
+                    onView(withSubstring(
+                                    ApplicationProvider.getApplicationContext()
+                                            .getString(
+                                                    R.string.invalid_sim_pin_length_hint)))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withText(R.string.turn_off_manual_sim_pin_title))
@@ -847,7 +850,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Invalid format hint should be visible
-                    onView(withText(R.string.invalid_sim_pin_length_hint))
+                    onView(withSubstring(
+                                    ApplicationProvider.getApplicationContext()
+                                            .getString(R.string.invalid_sim_pin_length_hint)))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     assertManualOnlyToggle(fragment, /* expectedState= */ false);

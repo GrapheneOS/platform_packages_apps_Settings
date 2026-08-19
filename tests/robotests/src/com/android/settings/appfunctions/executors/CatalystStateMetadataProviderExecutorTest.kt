@@ -23,9 +23,9 @@ import androidx.fragment.app.Fragment
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
-import com.android.settings.appfunctions.executors.timeoutrunner.CoroutineScreenTimeoutRunner
-import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutResult
-import com.android.settings.appfunctions.executors.timeoutrunner.ScreenTimeoutRunner
+import com.android.settingslib.graph.CoroutineScreenTimeoutRunner
+import com.android.settingslib.graph.ScreenTimeoutResult
+import com.android.settingslib.graph.ScreenTimeoutRunner
 import com.android.settings.testutils.appfunctions.CatalystConfigBuilder.buildConfig
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.proto.KeyParametersProto

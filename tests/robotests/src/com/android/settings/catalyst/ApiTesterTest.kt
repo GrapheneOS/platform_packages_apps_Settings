@@ -505,6 +505,52 @@ class ApiTesterTest {
         }
     }
 
+    class ScreenWithUnmappedPrecondition :
+        PreferencesApiScreen(
+            key = "ScreenWithUnmappedPrecondition",
+            topLevelSettingsCategory = Category.SYSTEM,
+            fragment = Fragment::class,
+            purpose = 0,
+        ) {
+        init {
+            flag { Flags.catalystMigration26q2() }
+            preference(
+                key = "preference_with_unmapped_precondition",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
+            ) {
+                precondition(
+                    R.string.preference_purpose,
+                    com.android.settingslib.metadata.preferencesapi.preconditions.preferenceValue(
+                        "unmapped_preference_key"
+                    ).isEqualTo("value"),
+                )
+                get { execute { "Hello" } }
+            }
+        }
+    }
+
+    class AdditionalScreenForUnmappedPrecondition :
+        PreferencesApiScreen(
+            key = "AdditionalScreenForUnmappedPrecondition",
+            topLevelSettingsCategory = Category.SYSTEM,
+            fragment = Fragment::class,
+            purpose = 0,
+        ) {
+        init {
+            flag { Flags.catalystMigration26q2() }
+            preference(
+                key = "unmapped_preference_key",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
+            ) {
+                get { execute { "value" } }
+            }
+        }
+    }
+
     val context: Application = ApplicationProvider.getApplicationContext()
     val tester = ApiTester(TestScreen())
     val testerFailingPermissions = ApiTester(FailingPermissionScreen())
@@ -1086,5 +1132,28 @@ class ApiTesterTest {
                 testerScreenWithDeviceStateTag.getPreferenceTags("preference_with_device_state_tag")
             )
             .containsExactly(APP_FUNCTION_BATTERY, "api-first", API_CINNAMON_BUN)
+    }
+
+    @Test
+    fun get_uninitialisedScreenInPrecondition_throwsIllegalStateException() {
+        val tester = ApiTester(ScreenWithUnmappedPrecondition())
+        val exception =
+            assertFailsWith<IllegalStateException> {
+                tester.get<String>("preference_with_unmapped_precondition")
+            }
+        assertThat(exception.message)
+            .contains("In tests using ApiTester, eager initialization of screens is disabled")
+        assertThat(exception.message)
+            .contains("as an additionalScreen to ApiTester")
+    }
+
+    @Test
+    fun get_additionalScreenInPrecondition_succeeds() {
+        val tester =
+            ApiTester(
+                ScreenWithUnmappedPrecondition(),
+                AdditionalScreenForUnmappedPrecondition(),
+            )
+        assertThat(tester.get<String>("preference_with_unmapped_precondition")).isEqualTo("Hello")
     }
 }

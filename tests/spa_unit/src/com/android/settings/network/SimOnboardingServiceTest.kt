@@ -31,39 +31,35 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.doThrow
-import org.mockito.kotlin.never
-import org.mockito.kotlin.verify
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
-
+import org.mockito.kotlin.verify
 
 @RunWith(AndroidJUnit4::class)
 class SimOnboardingServiceTest {
     val simOnboardingService = SimOnboardingService()
 
-    private val mockTelephonyManager = mock<TelephonyManager> {
-        on { activeModemCount } doReturn 2
-        on { isMultiSimSupported } doReturn TelephonyManager.MULTISIM_ALLOWED
-        on { uiccCardsInfo } doReturn mepUiccCardInfoList
-    }
-
-    private val mockSubscriptionManager = mock<SubscriptionManager> {
-            on { activeSubscriptionInfoList } doReturn listOf(
-                SUB_INFO_1,
-                SUB_INFO_2
-            )
-            on { availableSubscriptionInfoList } doReturn listOf(
-                SUB_INFO_1,
-                SUB_INFO_2,
-                SUB_INFO_3,
-            )
+    private val mockTelephonyManager =
+        mock<TelephonyManager> {
+            on { activeModemCount } doReturn 2
+            on { isMultiSimSupported } doReturn TelephonyManager.MULTISIM_ALLOWED
+            on { uiccCardsInfo } doReturn mepUiccCardInfoList
         }
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { getSystemService(SubscriptionManager::class.java) } doReturn mockSubscriptionManager
-        on { getSystemService(TelephonyManager::class.java) } doReturn mockTelephonyManager
-    }
+    private val mockSubscriptionManager =
+        mock<SubscriptionManager> {
+            on { activeSubscriptionInfoList } doReturn listOf(SUB_INFO_1, SUB_INFO_2)
+            on { availableSubscriptionInfoList } doReturn listOf(SUB_INFO_1, SUB_INFO_2, SUB_INFO_3)
+        }
+
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { getSystemService(SubscriptionManager::class.java) } doReturn
+                mockSubscriptionManager
+            on { getSystemService(TelephonyManager::class.java) } doReturn mockTelephonyManager
+        }
 
     @Test
     fun addItemForRenaming_addItemWithNewName_findItem() {
@@ -93,7 +89,7 @@ class SimOnboardingServiceTest {
     }
 
     @Test
-    fun isDsdsConditionSatisfied_isMultiSimEnabled_returnFalse(){
+    fun isDsdsConditionSatisfied_isMultiSimEnabled_returnFalse() {
         simOnboardingService.initData(SUB_ID_3, context, {})
 
         assertThat(simOnboardingService.isDsdsConditionSatisfied()).isFalse()
@@ -103,9 +99,7 @@ class SimOnboardingServiceTest {
     fun isDsdsConditionSatisfied_isNotMultiSimSupported_returnFalse() {
         mockTelephonyManager.stub {
             on { activeModemCount } doReturn 1
-            on {
-                isMultiSimSupported
-            } doReturn TelephonyManager.MULTISIM_NOT_SUPPORTED_BY_HARDWARE
+            on { isMultiSimSupported } doReturn TelephonyManager.MULTISIM_NOT_SUPPORTED_BY_HARDWARE
         }
         simOnboardingService.initData(SUB_ID_3, context, {})
 
@@ -114,9 +108,7 @@ class SimOnboardingServiceTest {
 
     @Test
     fun isDsdsConditionSatisfied_mepAndOneActiveSim_returnTrue() = runBlocking {
-        mockTelephonyManager.stub {
-            on { activeModemCount } doReturn 1
-        }
+        mockTelephonyManager.stub { on { activeModemCount } doReturn 1 }
         simOnboardingService.initData(SUB_ID_3, context, {})
         delay(100)
 
@@ -125,12 +117,8 @@ class SimOnboardingServiceTest {
 
     @Test
     fun isDsdsConditionSatisfied_mepAndNoActiveSim_returnFalse() = runBlocking {
-        mockTelephonyManager.stub {
-            on { activeModemCount } doReturn 1
-        }
-        mockSubscriptionManager.stub {
-            on { activeSubscriptionInfoList } doReturn listOf()
-        }
+        mockTelephonyManager.stub { on { activeModemCount } doReturn 1 }
+        mockSubscriptionManager.stub { on { activeSubscriptionInfoList } doReturn listOf() }
         simOnboardingService.initData(SUB_ID_3, context, {})
         delay(100)
 
@@ -155,9 +143,7 @@ class SimOnboardingServiceTest {
             on { getActiveModemCount() } doReturn 1
             on { uiccCardsInfo } doReturn noMepUiccCardInfoList
         }
-        mockSubscriptionManager.stub {
-            on { activeSubscriptionInfoList } doReturn listOf()
-        }
+        mockSubscriptionManager.stub { on { activeSubscriptionInfoList } doReturn listOf() }
         simOnboardingService.initData(SUB_ID_3, context, {})
         delay(100)
 
@@ -171,9 +157,7 @@ class SimOnboardingServiceTest {
             on { uiccCardsInfo } doReturn noMepUiccCardInfoList
         }
         mockSubscriptionManager.stub {
-            on { activeSubscriptionInfoList } doReturn listOf(
-                SUB_INFO_2
-            )
+            on { activeSubscriptionInfoList } doReturn listOf(SUB_INFO_2)
         }
         simOnboardingService.initData(SUB_ID_1, context, {})
         delay(100)
@@ -187,9 +171,7 @@ class SimOnboardingServiceTest {
             on { getActiveModemCount() } doReturn 1
             on { uiccCardsInfo } doReturn noMepUiccCardInfoList
         }
-        mockSubscriptionManager.stub {
-            on { activeSubscriptionInfoList } doReturn listOf()
-        }
+        mockSubscriptionManager.stub { on { activeSubscriptionInfoList } doReturn listOf() }
         simOnboardingService.initData(SUB_ID_1, context, {})
         delay(100)
 
@@ -198,10 +180,13 @@ class SimOnboardingServiceTest {
 
     @Test
     fun getSelectableSubscriptionInfoList_targetSubIsAlreadyInActiveListButDifferentObject_returnOneItem() {
-        val targetSubInfoWithSameId = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Different Name")
-        }.build()
+        val targetSubInfoWithSameId =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Different Name")
+                }
+                .build()
         simOnboardingService.activeSubInfoList = listOf(SUB_INFO_1)
         simOnboardingService.targetSubInfo = targetSubInfoWithSameId
 
@@ -213,14 +198,20 @@ class SimOnboardingServiceTest {
 
     @Test
     fun getRemovedSim_differentObjectInstancesWithSameId_returnsNull() {
-        val activeSubInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Active Sub")
-        }.build()
-        val selectedSubInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Selected Sub")
-        }.build()
+        val activeSubInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Active Sub")
+                }
+                .build()
+        val selectedSubInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Selected Sub")
+                }
+                .build()
         simOnboardingService.activeSubInfoList = listOf(activeSubInfo)
         simOnboardingService.userSelectedSubInfoList = mutableListOf(selectedSubInfo)
 
@@ -241,32 +232,45 @@ class SimOnboardingServiceTest {
 
     @Test
     fun addItemForSelectedSim_differentObjectInstanceWithSameId_doesNotDuplicate() {
-        val selectedSubInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Original")
-        }.build()
-        val duplicateSubInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Duplicate")
-        }.build()
+        val selectedSubInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Original")
+                }
+                .build()
+        val duplicateSubInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Duplicate")
+                }
+                .build()
         simOnboardingService.userSelectedSubInfoList = mutableListOf(selectedSubInfo)
 
         simOnboardingService.addItemForSelectedSim(duplicateSubInfo)
 
         assertThat(simOnboardingService.userSelectedSubInfoList).hasSize(1)
-        assertThat(simOnboardingService.userSelectedSubInfoList[0].subscriptionId).isEqualTo(SUB_ID_1)
+        assertThat(simOnboardingService.userSelectedSubInfoList[0].subscriptionId)
+            .isEqualTo(SUB_ID_1)
     }
 
     @Test
     fun removeItemForSelectedSim_differentObjectInstanceWithSameId_removesItem() {
-        val selectedSubInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Original")
-        }.build()
-        val removeSubInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Remove")
-        }.build()
+        val selectedSubInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Original")
+                }
+                .build()
+        val removeSubInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Remove")
+                }
+                .build()
         simOnboardingService.userSelectedSubInfoList = mutableListOf(selectedSubInfo)
 
         simOnboardingService.removeItemForSelectedSim(removeSubInfo)
@@ -276,32 +280,35 @@ class SimOnboardingServiceTest {
 
     @Test
     fun addCurrentItemForSelectedSim_differentObjectInstanceWithSameId_doesNotDuplicate() {
-        val activeSubInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Active")
-        }.build()
-        val selectedSubInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName("Selected")
-        }.build()
+        val activeSubInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Active")
+                }
+                .build()
+        val selectedSubInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName("Selected")
+                }
+                .build()
         simOnboardingService.activeSubInfoList = listOf(activeSubInfo)
         simOnboardingService.userSelectedSubInfoList = mutableListOf(selectedSubInfo)
-        mockTelephonyManager.stub {
-            on { activeModemCount } doReturn 2
-        }
+        mockTelephonyManager.stub { on { activeModemCount } doReturn 2 }
 
         simOnboardingService.addCurrentItemForSelectedSim()
 
         assertThat(simOnboardingService.userSelectedSubInfoList).hasSize(1)
-        assertThat(simOnboardingService.userSelectedSubInfoList[0].subscriptionId).isEqualTo(SUB_ID_1)
+        assertThat(simOnboardingService.userSelectedSubInfoList[0].subscriptionId)
+            .isEqualTo(SUB_ID_1)
     }
 
     @Test
     fun handleTogglePsimAction_canDisableAndTargetSubNotNull_enablePsim() {
-        mockSubscriptionManager.stub {
-            on { canDisablePhysicalSubscription() } doReturn true
-        }
-        simOnboardingService.initData(SUB_ID_1, context, {})
+        mockSubscriptionManager.stub { on { canDisablePhysicalSubscription() } doReturn true }
+        simOnboardingService.subscriptionManager = mockSubscriptionManager
         simOnboardingService.targetSubInfo = SUB_INFO_1
 
         simOnboardingService.handleTogglePsimAction()
@@ -313,11 +320,10 @@ class SimOnboardingServiceTest {
     fun handleTogglePsimAction_setUiccApplicationsEnabledThrowsSecurityException_catchesException() {
         mockSubscriptionManager.stub {
             on { canDisablePhysicalSubscription() } doReturn true
-            on {
-                setUiccApplicationsEnabled(SUB_INFO_1.subscriptionId, true)
-            } doThrow SecurityException("Physical SIM disallowed by policy")
+            on { setUiccApplicationsEnabled(SUB_INFO_1.subscriptionId, true) } doThrow
+                SecurityException("Physical SIM disallowed by policy")
         }
-        simOnboardingService.initData(SUB_ID_1, context, {})
+        simOnboardingService.subscriptionManager = mockSubscriptionManager
         simOnboardingService.targetSubInfo = SUB_INFO_1
 
         // Verify no crash/exception is propagated when SecurityException is thrown
@@ -328,10 +334,8 @@ class SimOnboardingServiceTest {
 
     @Test
     fun handleTogglePsimAction_cannotDisablePhysicalSubscription_doesNotEnablePsim() {
-        mockSubscriptionManager.stub {
-            on { canDisablePhysicalSubscription() } doReturn false
-        }
-        simOnboardingService.initData(SUB_ID_1, context, {})
+        mockSubscriptionManager.stub { on { canDisablePhysicalSubscription() } doReturn false }
+        simOnboardingService.subscriptionManager = mockSubscriptionManager
         simOnboardingService.targetSubInfo = SUB_INFO_1
 
         simOnboardingService.handleTogglePsimAction()
@@ -342,10 +346,8 @@ class SimOnboardingServiceTest {
 
     @Test
     fun handleTogglePsimAction_targetSubNull_doesNotEnablePsim() {
-        mockSubscriptionManager.stub {
-            on { canDisablePhysicalSubscription() } doReturn true
-        }
-        simOnboardingService.initData(SUB_ID_1, context, {})
+        mockSubscriptionManager.stub { on { canDisablePhysicalSubscription() } doReturn true }
+        simOnboardingService.subscriptionManager = mockSubscriptionManager
         simOnboardingService.targetSubInfo = null
 
         simOnboardingService.handleTogglePsimAction()
@@ -361,68 +363,78 @@ class SimOnboardingServiceTest {
         const val SUB_ID_4 = 4
         const val DISPLAY_NAME_1 = "Sub 1"
 
-        val SUB_INFO_1: SubscriptionInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_1)
-            setDisplayName(DISPLAY_NAME_1)
-        }.build()
+        val SUB_INFO_1: SubscriptionInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_1)
+                    setDisplayName(DISPLAY_NAME_1)
+                }
+                .build()
 
-        val SUB_INFO_2: SubscriptionInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_2)
-            setEmbedded(true)
-        }.build()
+        val SUB_INFO_2: SubscriptionInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_2)
+                    setEmbedded(true)
+                }
+                .build()
 
-        val SUB_INFO_3: SubscriptionInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_3)
-            setEmbedded(true)
-        }.build()
+        val SUB_INFO_3: SubscriptionInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_3)
+                    setEmbedded(true)
+                }
+                .build()
 
-        val SUB_INFO_4: SubscriptionInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_4)
-        }.build()
+        val SUB_INFO_4: SubscriptionInfo =
+            SubscriptionInfo.Builder().apply { setId(SUB_ID_4) }.build()
 
         private const val REMOVABLE_CARD_ID_1: Int = 25
         private const val REMOVABLE_CARD_ID_2: Int = 26
         private const val EUICC_CARD_ID_3: Int = 27
         private const val EUICC_CARD_ID_4: Int = 28
 
-        val noMepUiccCardInfoList: List<UiccCardInfo> = listOf(
-            createUiccCardInfo(
-                isEuicc = true,
-                cardId = EUICC_CARD_ID_3,
-                physicalSlotIndex = 0,
-                isRemovable = false,
-                isMultipleEnabledProfileSupported = false,
-                logicalSlotIndex = -1,
-                portIndex = -1
-            ),
-            createUiccCardInfo(
-                isEuicc = false,
-                cardId = REMOVABLE_CARD_ID_1,
-                physicalSlotIndex = 1,
-                isRemovable = true,
-                isMultipleEnabledProfileSupported = false,
-                logicalSlotIndex = -1,
-                portIndex = -1
+        val noMepUiccCardInfoList: List<UiccCardInfo> =
+            listOf(
+                createUiccCardInfo(
+                    isEuicc = true,
+                    cardId = EUICC_CARD_ID_3,
+                    physicalSlotIndex = 0,
+                    isRemovable = false,
+                    isMultipleEnabledProfileSupported = false,
+                    logicalSlotIndex = -1,
+                    portIndex = -1,
+                ),
+                createUiccCardInfo(
+                    isEuicc = false,
+                    cardId = REMOVABLE_CARD_ID_1,
+                    physicalSlotIndex = 1,
+                    isRemovable = true,
+                    isMultipleEnabledProfileSupported = false,
+                    logicalSlotIndex = -1,
+                    portIndex = -1,
+                ),
             )
-        )
-        val mepUiccCardInfoList: List<UiccCardInfo> = listOf(
-            createUiccCardInfo(
-                isEuicc = true,
-                cardId = EUICC_CARD_ID_3,
-                physicalSlotIndex = 0,
-                isRemovable = false,
-                logicalSlotIndex = -1,
-                portIndex = -1
-            ),
-            createUiccCardInfo(
-                isEuicc = false,
-                cardId = REMOVABLE_CARD_ID_1,
-                physicalSlotIndex = 1,
-                isRemovable = true,
-                logicalSlotIndex = -1,
-                portIndex = -1
+        val mepUiccCardInfoList: List<UiccCardInfo> =
+            listOf(
+                createUiccCardInfo(
+                    isEuicc = true,
+                    cardId = EUICC_CARD_ID_3,
+                    physicalSlotIndex = 0,
+                    isRemovable = false,
+                    logicalSlotIndex = -1,
+                    portIndex = -1,
+                ),
+                createUiccCardInfo(
+                    isEuicc = false,
+                    cardId = REMOVABLE_CARD_ID_1,
+                    physicalSlotIndex = 1,
+                    isRemovable = true,
+                    logicalSlotIndex = -1,
+                    portIndex = -1,
+                ),
             )
-        )
 
         private fun createUiccCardInfo(
             isEuicc: Boolean,
@@ -431,23 +443,23 @@ class SimOnboardingServiceTest {
             isRemovable: Boolean,
             logicalSlotIndex: Int,
             portIndex: Int,
-            isMultipleEnabledProfileSupported:Boolean = true,
+            isMultipleEnabledProfileSupported: Boolean = true,
         ): UiccCardInfo {
             return UiccCardInfo(
-                isEuicc,  /* isEuicc */
-                cardId,  /* cardId */
-                null,  /* eid */
-                physicalSlotIndex,  /* physicalSlotIndex */
-                isRemovable,  /* isRemovable */
-                isMultipleEnabledProfileSupported,  /* isMultipleEnabledProfileSupported */
+                isEuicc, /* isEuicc */
+                cardId, /* cardId */
+                null, /* eid */
+                physicalSlotIndex, /* physicalSlotIndex */
+                isRemovable, /* isRemovable */
+                isMultipleEnabledProfileSupported, /* isMultipleEnabledProfileSupported */
                 listOf(
                     UiccPortInfo(
-                        "123451234567890",  /* iccId */
-                        portIndex,  /* portIdx */
-                        logicalSlotIndex,  /* logicalSlotIdx */
-                        true /* isActive */
+                        "123451234567890", /* iccId */
+                        portIndex, /* portIdx */
+                        logicalSlotIndex, /* logicalSlotIdx */
+                        true, /* isActive */
                     )
-                )
+                ),
             )
         }
     }

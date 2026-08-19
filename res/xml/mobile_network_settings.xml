@@ -122,13 +122,6 @@
             android:summary="@string/carrier_wifi_offload_summary"
             settings:controller="com.android.settings.network.CarrierWifiTogglePreferenceController"/>
 
-        <Preference
-            android:key="carrier_wifi_network"
-            android:order="130"
-            android:title="@string/carrier_wifi_network_title"
-            android:selectable="false"
-            settings:searchable="false"/>
-
         <!-- Settings search is handled by MmsMessageSearchItem. -->
         <SwitchPreferenceCompat
             android:key="mms_message"
