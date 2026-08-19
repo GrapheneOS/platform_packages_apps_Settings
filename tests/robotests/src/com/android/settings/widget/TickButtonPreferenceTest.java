@@ -53,6 +53,7 @@ public class TickButtonPreferenceTest {
 
         assertThat(mPreference.isSelected()).isTrue();
         assertThat(mTickButton.isChecked()).isTrue();
+        assertThat(mPreference.isSelectable()).isFalse();
     }
 
     @Test
@@ -61,5 +62,6 @@ public class TickButtonPreferenceTest {
 
         assertThat(mPreference.isSelected()).isFalse();
         assertThat(mTickButton.isChecked()).isFalse();
+        assertThat(mPreference.isSelectable()).isTrue();
     }
 }
