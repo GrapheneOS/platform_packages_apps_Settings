@@ -9087,6 +9087,18 @@
     <string name="device_display_dashboard_summary_with_touch_external">Brightness, color, dark theme, lock screen, text, touch, connected display</string>
     <!-- Summary for Keyboard settings under Device dashboard [CHAR LIMIT=NONE]-->
     <string name="device_keyboard_settings_summary">Keyboard selection, tools</string>
+    <!-- Title for Firmware updates category [CHAR LIMIT=40]-->
+    <string name="firmware_updates_title">Firmware updates</string>
+    <!-- Title for Available updates preference [CHAR LIMIT=40]-->
+    <string name="available_updates_title">Available updates</string>
+
+    <!-- Summary for Available updates preference [CHAR LIMIT=40]-->
+    <string name="available_updates_summary">{count, plural,
+        =0      {No updates available}
+        =1      {# update available}
+        other   {# updates available}
+        }</string>
+
     <!-- Summary for Mouse settings under Device dashboard [CHAR LIMIT=NONE]-->
     <string name="device_mouse_settings_summary">Cursor speed, button customization, scrolling</string>
     <!-- Summary for Sound settings under Device dashboard [CHAR LIMIT=NONE]-->
