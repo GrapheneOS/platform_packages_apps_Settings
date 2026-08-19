@@ -16,6 +16,7 @@
 
 package com.android.settings.connecteddevice.audiosharing.audiostreams;
 
+import android.text.TextUtils;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
 import android.content.Context;
@@ -68,9 +69,22 @@ class AudioStreamPreference extends TwoTargetPreference {
             mAudioStream.setMetadata(metadata);
             // Update title based on the metadata
             String broadcastName = AudioStreamsHelper.getBroadcastName(metadata);
-            ThreadUtils.postOnMainThread(() -> setTitle(broadcastName));
+            ThreadUtils.postOnMainThread(() -> {
+                setTitle(broadcastName);
+                if (getAudioStreamState()
+                        == AudioStreamsProgressCategoryController.AudioStreamState.SYNCED) {
+                    String programInfo = AudioStreamsHelper.getProgramInfo(metadata);
+                    if (!TextUtils.isEmpty(programInfo)
+                            && !TextUtils.equals(programInfo, broadcastName)) {
+                        setSummary(programInfo);
+                    } else {
+                        setSummary("");
+                    }
+                }
+            });
         }
     }
+
 
     int getAudioStreamBroadcastId() {
         return mAudioStream != null ? mAudioStream.getBroadcastId() : -1;
