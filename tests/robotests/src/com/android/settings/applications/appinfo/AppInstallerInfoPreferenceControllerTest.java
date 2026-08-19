@@ -37,12 +37,16 @@ import android.content.pm.ModuleInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.preference.Preference;
 
 import com.android.settings.core.BasePreferenceController;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -52,6 +56,9 @@ import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
 public class AppInstallerInfoPreferenceControllerTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final String APK_PACKAGE_NAME = "Package1";
     private static final String APEX_PACKAGE_NAME = "Package2";
@@ -172,5 +179,41 @@ public class AppInstallerInfoPreferenceControllerTest {
             when(mPackageManager.getModuleInfo(packageName, 0 /* flags */)).thenThrow(
                     new PackageManager.NameNotFoundException());
         }
+    }
+
+    @Test
+    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void getAvailabilityStatus_rasFlagEnabled_isRas_shouldReturnDisabled()
+            throws PackageManager.NameNotFoundException {
+        when(mAppInfo.loadLabel(mPackageManager)).thenReturn("Label1");
+        mController.setPackageName(APK_PACKAGE_NAME);
+        when(mPackageManager.isQualifiedRegisteredAppStore(APK_PACKAGE_NAME)).thenReturn(true);
+
+        assertThat(mController.getAvailabilityStatus())
+                .isEqualTo(BasePreferenceController.DISABLED_FOR_USER);
+    }
+
+    @Test
+    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void getAvailabilityStatus_rasFlagEnabled_notRas_shouldReturnAvailable()
+            throws PackageManager.NameNotFoundException {
+        when(mAppInfo.loadLabel(mPackageManager)).thenReturn("Label1");
+        mController.setPackageName(APK_PACKAGE_NAME);
+        when(mPackageManager.isQualifiedRegisteredAppStore(APK_PACKAGE_NAME)).thenReturn(false);
+
+        assertThat(mController.getAvailabilityStatus())
+                .isEqualTo(BasePreferenceController.AVAILABLE);
+    }
+
+    @Test
+    @DisableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void getAvailabilityStatus_rasFlagDisabled_isRas_shouldReturnAvailable()
+            throws PackageManager.NameNotFoundException {
+        when(mAppInfo.loadLabel(mPackageManager)).thenReturn("Label1");
+        mController.setPackageName(APK_PACKAGE_NAME);
+        when(mPackageManager.isQualifiedRegisteredAppStore(APK_PACKAGE_NAME)).thenReturn(true);
+
+        assertThat(mController.getAvailabilityStatus())
+                .isEqualTo(BasePreferenceController.AVAILABLE);
     }
 }

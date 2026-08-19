@@ -18,11 +18,13 @@ package com.android.settings.spa.app.appinfo
 
 import android.app.Activity
 import android.app.settings.SettingsEnums
+import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.Build
 import android.os.Bundle
 import android.os.UserHandle
 import android.util.FeatureFlagUtils
+import androidx.annotation.VisibleForTesting
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -151,6 +153,8 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
         }
 
         val appInfoProvider = remember(packageInfo) { AppInfoProvider(packageInfo) }
+        val isRegisteredAppStore =
+            remember(app.packageName) { context.isRegisteredAppStore(app.packageName) }
         val isHibernationSwitchEnabledStateFlow = MutableStateFlow(false)
         val isContinueAcrossDevicesSwitchEnabledStateFlow = MutableStateFlow(false)
 
@@ -211,7 +215,9 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
             DisplayOverOtherAppsAppListProvider.InfoPageEntryItem(app)
             ModifySystemSettingsAppListProvider.InfoPageEntryItem(app)
             PictureInPictureListProvider.InfoPageEntryItem(app)
-            InstallUnknownAppsListProvider.InfoPageEntryItem(app)
+            if (!isRegisteredAppStore) {
+                InstallUnknownAppsListProvider.InfoPageEntryItem(app)
+            }
             InteractAcrossProfilesDetailsPreference(app)
             AlarmsAndRemindersAppListProvider.InfoPageEntryItem(app)
             WriteSystemPreferencesAppListProvider.InfoPageEntryItem(app)
@@ -219,13 +225,32 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
             UsageDataAppListProvider.InfoPageEntryItem(app)
         }
 
-        Category(title = stringResource(R.string.app_install_details_group_title)) {
-            AppInstallerInfoPreference(app)
-        }
+        AppInstallerInfoCategory(app, isRegisteredAppStore)
 
         appInfoProvider.FooterAppVersion()
+
+        if (isRegisteredAppStore) {
+            RegisteredAppStoreFooter()
+        }
     }
 }
 
 fun isArchivingEnabled() =
     Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM || Flags.appArchiving()
+
+@Composable
+@VisibleForTesting
+fun AppInstallerInfoCategory(app: ApplicationInfo, isRegisteredAppStore: Boolean) {
+    Category(title = stringResource(R.string.app_install_details_group_title)) {
+        if (isRegisteredAppStore) {
+            RegisteredAppStoreInfoPreference(app)
+        } else {
+            AppInstallerInfoPreference(app)
+        }
+    }
+}
+
+@VisibleForTesting
+fun Context.isRegisteredAppStore(packageName: String): Boolean =
+    android.permission.flags.Flags.registeredAppStore() &&
+        packageManager.isQualifiedRegisteredAppStore(packageName)

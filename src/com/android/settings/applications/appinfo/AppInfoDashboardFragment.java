@@ -168,7 +168,19 @@ public class AppInfoDashboardFragment extends DashboardFragment
                 use(AppInstallerInfoPreferenceController.class);
         installer.setPackageName(packageName);
         installer.setParentFragment(this);
-        use(AppInstallerPreferenceCategoryController.class).setChildren(Arrays.asList(installer));
+
+        if (android.permission.flags.Flags.registeredAppStore()) {
+            final RegisteredAppStoreDetailsPreferenceController registeredAppStore =
+                    use(RegisteredAppStoreDetailsPreferenceController.class);
+            registeredAppStore.setPackageName(packageName);
+
+            use(AppInstallerPreferenceCategoryController.class).setChildren(
+                    Arrays.asList(installer, registeredAppStore));
+            use(RegisteredAppStoreFooterPreferenceController.class).setPackageName(packageName);
+        } else {
+            use(AppInstallerPreferenceCategoryController.class).setChildren(
+                    Arrays.asList(installer));
+        }
         use(AppNotificationPreferenceController.class).setParentFragment(this);
 
         use(AppOpenByDefaultPreferenceController.class)
