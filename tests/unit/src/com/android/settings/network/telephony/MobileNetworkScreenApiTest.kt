@@ -31,6 +31,7 @@ import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.K
 import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_AUTO_DATA_SWITCHING
 import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_REQUIRE_CELLULAR_ENCRYPTION
 import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_ROAMING_SWITCHING
+import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_VO5G
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
@@ -382,6 +383,96 @@ class MobileNetworkScreenApiTest {
         apiTester.set(KEY_REQUIRE_CELLULAR_ENCRYPTION, true, parameters)
 
         verify(mockTelephonyRepository).setCellularEncryptionRequired(TEST_SUB_ID, true)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_vo5g_flag26Q4Disabled_throwsException() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+
+        assertThrows(Exception::class.java) { apiTester.get<Boolean>(KEY_VO5G, parameters) }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_vo5g_unsupportedOnDevice_throwsException() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+        mockTelephonyRepository.stub { on { isVo5gSupportedOnDevice(TEST_SUB_ID) } doReturn false }
+
+        assertThrows(Exception::class.java) { apiTester.get<Boolean>(KEY_VO5G, parameters) }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_vo5g_unavailable_throwsException() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+        mockTelephonyRepository.stub {
+            on { isVo5gSupportedOnDevice(TEST_SUB_ID) } doReturn true
+            on { isVo5gAvailable(TEST_SUB_ID) } doReturn false
+        }
+
+        assertThrows(Exception::class.java) { apiTester.get<Boolean>(KEY_VO5G, parameters) }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_vo5g_returnsRepositoryValue() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+        mockTelephonyRepository.stub {
+            on { isVo5gSupportedOnDevice(TEST_SUB_ID) } doReturn true
+            on { isVo5gAvailable(TEST_SUB_ID) } doReturn true
+            on { isVo5gEnabled(TEST_SUB_ID) } doReturn true
+        }
+
+        val result = apiTester.get<Boolean>(KEY_VO5G, parameters)
+
+        assertThat(result).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_vo5g_set_callsRepository() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+        mockTelephonyRepository.stub {
+            on { isVo5gSupportedOnDevice(TEST_SUB_ID) } doReturn true
+            on { isVo5gAvailable(TEST_SUB_ID) } doReturn true
+            on { isInCall() } doReturn false
+        }
+
+        apiTester.set(KEY_VO5G, true, parameters)
+
+        verify(mockTelephonyRepository).setVo5gEnabled(TEST_SUB_ID, true)
     }
 
     companion object {

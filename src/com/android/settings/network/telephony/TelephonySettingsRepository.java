@@ -21,10 +21,12 @@ import android.content.Context;
 import android.media.Ringtone;
 import android.media.RingtoneManager;
 import android.net.Uri;
+import android.os.PersistableBundle;
 import android.provider.DeviceConfig;
 import android.telecom.PhoneAccount;
 import android.telecom.PhoneAccountHandle;
 import android.telecom.TelecomManager;
+import android.telephony.CarrierConfigManager;
 import android.telephony.RadioAccessFamily;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
@@ -205,6 +207,72 @@ public class TelephonySettingsRepository {
         }
         return DeviceConfig.getBoolean(DeviceConfig.NAMESPACE_CELLULAR_SECURITY,
                 TelephonyManager.PROPERTY_ENABLE_NULL_CIPHER_TOGGLE, true);
+    }
+
+    /** Checks whether Voice over 5G (Vo5G / VoNR) is supported on this device hardware/radio. */
+    public boolean isVo5gSupportedOnDevice(int subId) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm == null) {
+            return false;
+        }
+        return (tm.getSupportedRadioAccessFamily() & TelephonyManager.NETWORK_TYPE_BITMASK_NR) > 0;
+    }
+
+    /** Checks whether Voice over 5G (Vo5G / VoNR) is available for the given subscription. */
+    public boolean isVo5gAvailable(int subId) {
+        if (!isVo5gSupportedOnDevice(subId) || !SubscriptionManager.isUsableSubscriptionId(subId)) {
+            return false;
+        }
+        CarrierConfigManager carrierConfigManager =
+                mContext.getSystemService(CarrierConfigManager.class);
+        if (carrierConfigManager == null) {
+            return false;
+        }
+        PersistableBundle config = carrierConfigManager.getConfigForSubId(subId,
+                CarrierConfigManager.KEY_CARRIER_NR_AVAILABILITIES_INT_ARRAY,
+                CarrierConfigManager.KEY_VONR_ENABLED_BOOL,
+                CarrierConfigManager.KEY_VONR_SETTING_VISIBILITY_BOOL);
+        if (config == null) {
+            return false;
+        }
+        int[] nrAvailabilities =
+                config.getIntArray(CarrierConfigManager.KEY_CARRIER_NR_AVAILABILITIES_INT_ARRAY);
+        if (nrAvailabilities == null || nrAvailabilities.length == 0) {
+            return false;
+        }
+        return config.getBoolean(CarrierConfigManager.KEY_VONR_ENABLED_BOOL, false)
+                && config.getBoolean(CarrierConfigManager.KEY_VONR_SETTING_VISIBILITY_BOOL, false);
+    }
+
+    /** Checks whether Voice over 5G (Vo5G / VoNR) is enabled for the given subscription. */
+    public boolean isVo5gEnabled(int subId) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm == null) {
+            return false;
+        }
+        try {
+            return tm.isVoNrEnabled();
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    /** Sets Voice over 5G (Vo5G / VoNR) enabled or not. */
+    public void setVo5gEnabled(int subId, boolean isEnabled) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm != null && SubscriptionManager.isUsableSubscriptionId(subId)) {
+            try {
+                tm.setVoNrEnabled(isEnabled);
+            } catch (Exception e) {
+                // Logged in controller
+            }
+        }
+    }
+
+    /** Checks whether there is an ongoing call. */
+    public boolean isInCall() {
+        TelecomManager telecomManager = mContext.getSystemService(TelecomManager.class);
+        return telecomManager != null && telecomManager.isInCall();
     }
 
     /**

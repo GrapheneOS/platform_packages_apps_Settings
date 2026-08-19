@@ -3350,6 +3350,39 @@
       "introducedVersion": "api_37"
     },
     {
+      "screenKey": "api_mobile_network_pref_screen",
+      "prefKey": "prf_vo5g_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether Voice over 5G (Vo5G / VoNR) is enabled to improve voice call quality over 5G Standalone networks.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device and carrier must support Voice over 5G (Vo5G / VoNR) and a valid SIM must be present."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device and carrier must support Voice over 5G (Vo5G / VoNR) and a valid SIM must be present.",
+          "Voice over 5G settings cannot be changed while in a call or when airplane mode is on."
+        ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
       "screenKey": "api_my_device_info_pref_screen",
       "prefKey": "prf_build_number",
       "type": "AnyString",
