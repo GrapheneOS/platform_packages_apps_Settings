@@ -48,6 +48,34 @@ sealed interface AuracastEvent {
 }
 
 class AuracastManager private constructor(private val context: Context) {
+    /** Interface to synchronously observe synced state changes. */
+    interface SyncedStateCallback {
+        fun onSyncedStateChanged()
+    }
+
+    private val callbacks = mutableSetOf<SyncedStateCallback>()
+
+    fun registerCallback(callback: SyncedStateCallback) {
+        synchronized(callbacks) {
+            callbacks.add(callback)
+        }
+    }
+
+    fun unregisterCallback(callback: SyncedStateCallback) {
+        synchronized(callbacks) {
+            callbacks.remove(callback)
+        }
+    }
+
+    private fun notifySyncedStateChanged() {
+        context.mainExecutor.execute {
+            val currentCallbacks = synchronized(callbacks) { callbacks.toList() }
+            for (callback in currentCallbacks) {
+                callback.onSyncedStateChanged()
+            }
+        }
+    }
+
     private val assistant: LocalBluetoothLeBroadcastAssistant?
         get() = getLeBroadcastAssistant()
 
@@ -323,6 +351,7 @@ class AuracastManager private constructor(private val context: Context) {
         _isScanning = false
         _foundSources.value = emptyList()
         _syncedStates.value = emptyMap()
+        notifySyncedStateChanged()
         _failedPasswordSource.value = null
         _hasIncorrectPasswordError.value = false
         pendingAddMetadata.clear()
@@ -506,6 +535,7 @@ class AuracastManager private constructor(private val context: Context) {
             Log.e(TAG, "Failed to get connected devices", e)
         }
         _syncedStates.value = currentStates
+        notifySyncedStateChanged()
     }
 
     fun hasConnectedBuds(): Boolean {

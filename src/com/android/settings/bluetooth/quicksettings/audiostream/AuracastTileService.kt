@@ -29,14 +29,8 @@ import android.service.quicksettings.TileService
 import android.util.Log
 import com.android.settings.R
 import com.android.settingslib.bluetooth.BluetoothUtils
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
-import kotlinx.coroutines.cancel
-import kotlinx.coroutines.flow.collectLatest
-import kotlinx.coroutines.launch
 
-class AuracastTileService : TileService() {
+class AuracastTileService : TileService(), AuracastManager.SyncedStateCallback {
 
     private val bluetoothAdapter: BluetoothAdapter?
         get() = getSystemService(BluetoothManager::class.java)?.adapter
@@ -45,8 +39,11 @@ class AuracastTileService : TileService() {
         get() = AuracastManager.getInstance(applicationContext)
 
     private var btStateReceiver: BroadcastReceiver? = null
-    private var job: Job? = null
-    private val mainScope = CoroutineScope(Dispatchers.Main)
+    private var isMonitoring = false
+
+    override fun onSyncedStateChanged() {
+        updateTileState()
+    }
 
     override fun onStartListening() {
         super.onStartListening()
@@ -80,7 +77,7 @@ class AuracastTileService : TileService() {
                         }
                     }
                 }
-            registerReceiver(
+            applicationContext.registerReceiver(
                 btStateReceiver,
                 IntentFilter(BluetoothAdapter.ACTION_STATE_CHANGED),
                 Context.RECEIVER_NOT_EXPORTED,
@@ -101,17 +98,18 @@ class AuracastTileService : TileService() {
      * accordingly.
      */
     private fun startMonitoring() {
-        if (job != null) return // Already monitoring
+        if (isMonitoring) return // Already monitoring
+        isMonitoring = true
         auracastManager.startClientSession()
-        job = mainScope.launch { auracastManager.syncedStates.collectLatest { updateTileState() } }
+        auracastManager.registerCallback(this)
         updateTileState()
     }
 
     /** Stops monitoring the AuracastManager for synced states and cancels the client session. */
     private fun stopMonitoring() {
-        if (job == null) return // Not monitoring
-        job?.cancel()
-        job = null
+        if (!isMonitoring) return // Not monitoring
+        isMonitoring = false
+        auracastManager.unregisterCallback(this)
         auracastManager.stopClientSession()
     }
 
@@ -119,7 +117,7 @@ class AuracastTileService : TileService() {
         stopMonitoring()
 
         btStateReceiver?.let {
-            unregisterReceiver(it)
+            applicationContext.unregisterReceiver(it)
             btStateReceiver = null
         }
 
@@ -132,10 +130,9 @@ class AuracastTileService : TileService() {
         Log.d(TAG, "onDestroy")
         stopMonitoring()
         btStateReceiver?.let {
-            unregisterReceiver(it)
+            applicationContext.unregisterReceiver(it)
             btStateReceiver = null
         }
-        mainScope.cancel()
     }
 
     override fun onClick() {

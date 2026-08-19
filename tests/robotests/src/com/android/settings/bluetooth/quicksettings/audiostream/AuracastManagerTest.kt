@@ -49,11 +49,13 @@ import org.mockito.Mock
 import org.mockito.Mockito.atLeastOnce
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.verifyNoInteractions
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowLooper
 
 @RunWith(RobolectricTestRunner::class)
 @Config(shadows = [ShadowBluetoothUtils::class])
@@ -80,6 +82,7 @@ class AuracastManagerTest {
 
         manager = AuracastManager.getInstance(context)
         manager.startClientSession()
+        ShadowLooper.idleMainLooper()
     }
 
     @After
@@ -154,6 +157,47 @@ class AuracastManagerTest {
     fun startClientSession_registersCallback() {
         // Assert startClientSession in setUp registers callback
         verify(assistant, atLeastOnce()).registerServiceCallBack(any(), any())
+    }
+
+    @Test
+    fun registerCallback_notifiesOnChange() {
+        val callback = mock(AuracastManager.SyncedStateCallback::class.java)
+        manager.registerCallback(callback)
+
+        val assistantCallback = captureCallback()
+        val sink = mock(BluetoothDevice::class.java)
+        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
+        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
+        whenever(state.bisSyncState).thenReturn(listOf(1L))
+        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
+        whenever(assistant.getAllSources(sink)).thenReturn(listOf(state))
+
+        assistantCallback.onReceiveStateChanged(sink, 1, state)
+        ShadowLooper.idleMainLooper()
+
+        verify(callback).onSyncedStateChanged()
+
+        manager.unregisterCallback(callback)
+    }
+
+    @Test
+    fun unregisterCallback_stopsNotifications() {
+        val callback = mock(AuracastManager.SyncedStateCallback::class.java)
+        manager.registerCallback(callback)
+        manager.unregisterCallback(callback)
+
+        val assistantCallback = captureCallback()
+        val sink = mock(BluetoothDevice::class.java)
+        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
+        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
+        whenever(state.bisSyncState).thenReturn(listOf(1L))
+        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
+        whenever(assistant.getAllSources(sink)).thenReturn(listOf(state))
+
+        assistantCallback.onReceiveStateChanged(sink, 1, state)
+        ShadowLooper.idleMainLooper()
+
+        verifyNoInteractions(callback)
     }
 
     @Test
