@@ -157,6 +157,11 @@ public class NotificationVolumePreferenceController extends
 
     private void updateEnabledState() {
         if (mPreference != null) {
+            if (mPreference.getRestrictedPreferenceHelper() != null
+                    && (mPreference.getRestrictedPreferenceHelper().isDisabledByAdmin()
+                    || mPreference.getRestrictedPreferenceHelper().isDisabledByEcm())) {
+                return;
+            }
             mPreference.setEnabled(mRingerMode == AudioManager.RINGER_MODE_NORMAL);
         }
     }
