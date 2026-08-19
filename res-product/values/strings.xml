@@ -120,6 +120,11 @@
     <!-- Connected devices settings. Summary of the preference to show the entrance of the audio output page. [CHAR LIMIT=NONE] -->
     <string name="bluetooth_audio_routing_summary" product="default">Route sounds to your hearing device or phone speaker</string>
     <string name="bluetooth_audio_routing_summary" product="desktop">Route sounds to your hearing device or device speaker</string>
+    <!-- UI debug setting: Label for unsupported Bluetooth Audio Codec. [CHAR LIMIT=none] -->
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="default">Gray-out means not supported by phone
+        or headset</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="desktop">Gray-out means not supported by device
+        or headset</string>
 
     <!-- Security Settings screen Encryption and credential summary -->
     <string name="encryption_and_credential_settings_summary" product="default">Phone encrypted</string>
