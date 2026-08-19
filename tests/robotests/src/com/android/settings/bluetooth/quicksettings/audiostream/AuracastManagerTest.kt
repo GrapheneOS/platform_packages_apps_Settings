@@ -17,14 +17,10 @@
 package com.android.settings.bluetooth.quicksettings.audiostream
 
 import android.bluetooth.BluetoothDevice
-import android.bluetooth.BluetoothLeAudioCodecConfigMetadata
 import android.bluetooth.BluetoothLeAudioContentMetadata
 import android.bluetooth.BluetoothLeBroadcastAssistant
-import android.bluetooth.BluetoothLeBroadcastChannel
 import android.bluetooth.BluetoothLeBroadcastMetadata
 import android.bluetooth.BluetoothLeBroadcastReceiveState
-import android.bluetooth.BluetoothLeBroadcastSubgroup
-import android.bluetooth.BluetoothStatusCodes
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils
@@ -32,11 +28,6 @@ import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant
 import com.android.settingslib.bluetooth.LocalBluetoothManager
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
 import com.google.common.truth.Truth.assertThat
-import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.flow.collect
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.test.runCurrent
-import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
@@ -44,10 +35,10 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
 import org.mockito.ArgumentMatchers.any
-import org.mockito.ArgumentMatchers.eq
 import org.mockito.Mock
 import org.mockito.Mockito.atLeastOnce
 import org.mockito.Mockito.mock
+import org.mockito.Mockito.never
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.verifyNoInteractions
 import org.mockito.junit.MockitoJUnit
@@ -59,7 +50,6 @@ import org.robolectric.shadows.ShadowLooper
 
 @RunWith(RobolectricTestRunner::class)
 @Config(shadows = [ShadowBluetoothUtils::class])
-@OptIn(ExperimentalCoroutinesApi::class)
 class AuracastManagerTest {
 
     @get:Rule val mockitoRule: OrderRuleProxy = OrderRuleProxy(MockitoJUnit.rule())
@@ -116,43 +106,6 @@ class AuracastManagerTest {
         return captor.value
     }
 
-    private fun mockMetadata(
-        broadcastId: Int,
-        rssi: Int = TEST_RSSI_LOW,
-        broadcastName: String = "Test-Stream",
-    ): BluetoothLeBroadcastMetadata {
-        val metadata = mock(BluetoothLeBroadcastMetadata::class.java)
-        val sourceDevice = mock(BluetoothDevice::class.java)
-        val subgroup = mock(BluetoothLeBroadcastSubgroup::class.java)
-        val codecConfig = mock(BluetoothLeAudioCodecConfigMetadata::class.java)
-        val contentMetadata = mock(BluetoothLeAudioContentMetadata::class.java)
-        val channel = mock(BluetoothLeBroadcastChannel::class.java)
-        val channelCodec = mock(BluetoothLeAudioCodecConfigMetadata::class.java)
-
-        whenever(channel.channelIndex).thenReturn(1)
-        whenever(channel.codecMetadata).thenReturn(channelCodec)
-
-        whenever(subgroup.codecSpecificConfig).thenReturn(codecConfig)
-        whenever(subgroup.contentMetadata).thenReturn(contentMetadata)
-        whenever(subgroup.channels).thenReturn(listOf(channel))
-
-        whenever(metadata.broadcastId).thenReturn(broadcastId)
-        whenever(metadata.rssi).thenReturn(rssi)
-        whenever(metadata.sourceDevice).thenReturn(sourceDevice)
-        whenever(metadata.sourceAddressType).thenReturn(BluetoothDevice.ADDRESS_TYPE_RANDOM)
-        whenever(metadata.sourceAdvertisingSid).thenReturn(1)
-        whenever(metadata.paSyncInterval).thenReturn(0xFFFF)
-        whenever(metadata.isEncrypted).thenReturn(true)
-        whenever(metadata.broadcastCode).thenReturn(null)
-        whenever(metadata.presentationDelayMicros).thenReturn(0)
-        whenever(metadata.subgroups).thenReturn(listOf(subgroup))
-        whenever(metadata.audioConfigQuality)
-            .thenReturn(BluetoothLeBroadcastMetadata.AUDIO_CONFIG_QUALITY_STANDARD)
-        whenever(metadata.broadcastName).thenReturn(broadcastName)
-        whenever(metadata.publicBroadcastMetadata).thenReturn(null)
-        return metadata
-    }
-
     @Test
     fun startClientSession_registersCallback() {
         // Assert startClientSession in setUp registers callback
@@ -201,106 +154,16 @@ class AuracastManagerTest {
     }
 
     @Test
-    fun stopClientSession_clearsStateAndUnregistersCallback() {
-        whenever(assistant.isSearchInProgress).thenReturn(true)
-
+    fun stopClientSession_clearsStateAndUnregistersCallbackWithoutStoppingScan() {
         manager.stopClientSession()
 
-        verify(assistant).stopSearchingForSources()
+        verify(assistant, never()).stopSearchingForSources()
         verify(assistant).unregisterServiceCallBack(any())
-        assertThat(manager.foundSources.value).isEmpty()
         assertThat(manager.syncedStates.value).isEmpty()
-        assertThat(manager.failedPasswordSource.value).isNull()
-        assertThat(manager.hasIncorrectPasswordError.value).isFalse()
     }
 
     @Test
-    fun callbackOnSourceFound_sortsByRssiDescending() {
-        val callback = captureCallback()
-
-        val metadataLow = mockMetadata(TEST_BROADCAST_ID_1, rssi = TEST_RSSI_LOW)
-        val metadataHigh = mockMetadata(TEST_BROADCAST_ID_2, rssi = TEST_RSSI_HIGH)
-
-        callback.onSourceFound(metadataLow)
-        callback.onSourceFound(metadataHigh)
-
-        val result = manager.foundSources.value
-        assertThat(result).hasSize(2)
-        assertThat(result[0].broadcastId).isEqualTo(TEST_BROADCAST_ID_2)
-        assertThat(result[1].broadcastId).isEqualTo(TEST_BROADCAST_ID_1)
-    }
-
-    @Test
-    fun addSource_withoutConflict_addsToConnectedSinks() {
-        val sink = mock(BluetoothDevice::class.java)
-        whenever(sink.address).thenReturn(TEST_SINK_ADDRESS_1)
-        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
-        whenever(assistant.getAllSources(sink)).thenReturn(emptyList())
-
-        val source = mockMetadata(TEST_BROADCAST_ID_1)
-
-        manager.addSource(source)
-
-        verify(assistant).addSource(eq(sink), eq(source), eq(true))
-    }
-
-    @Test
-    fun addSource_withConflict_removesOldSourceFirst() {
-        // Mock a connected earbud (sink) with ADDRESS_1
-        val sink = mock(BluetoothDevice::class.java)
-        whenever(sink.address).thenReturn(TEST_SINK_ADDRESS_1)
-        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
-
-        // Mock an existing receive state on the earbud representing the OLD stream
-        // (TEST_BROADCAST_ID_2)
-        // which is registered with the system as sourceId = 12
-        val conflictingSource = mock(BluetoothLeBroadcastReceiveState::class.java)
-        whenever(conflictingSource.broadcastId).thenReturn(TEST_BROADCAST_ID_2)
-        whenever(conflictingSource.sourceId).thenReturn(12)
-        whenever(assistant.getAllSources(sink)).thenReturn(listOf(conflictingSource))
-
-        // Create a mock metadata instance for the NEW stream (TEST_BROADCAST_ID_1)
-        val newSource = mockMetadata(TEST_BROADCAST_ID_1)
-
-        // Trigger the addition of the new stream
-        manager.addSource(newSource)
-
-        // Assert: The system stopped the old stream (12) first, and then added the new stream
-        verify(assistant).removeSource(eq(sink), eq(12))
-        verify(assistant).addSource(eq(sink), eq(newSource), eq(true))
-    }
-
-    @Test
-    fun addSource_matchingExistingSource_removesAndQueuesAddAfterRemoved() {
-        val sink = mock(BluetoothDevice::class.java)
-        whenever(sink.address).thenReturn(TEST_SINK_ADDRESS_1)
-        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
-
-        val matchingState = mock(BluetoothLeBroadcastReceiveState::class.java)
-        whenever(matchingState.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
-        whenever(matchingState.sourceId).thenReturn(34)
-        whenever(assistant.getAllSources(sink)).thenReturn(listOf(matchingState))
-
-        val newSource = mockMetadata(TEST_BROADCAST_ID_1)
-
-        manager.addSource(newSource, TEST_PASSWORD)
-
-        verify(assistant).removeSource(eq(sink), eq(34))
-
-        val callback = captureCallback()
-        callback.onSourceRemoved(sink, 34, BluetoothStatusCodes.SUCCESS)
-
-        val metadataCaptor = ArgumentCaptor.forClass(BluetoothLeBroadcastMetadata::class.java)
-        verify(assistant).addSource(eq(sink), metadataCaptor.capture(), eq(true))
-        assertThat(metadataCaptor.value.broadcastId).isEqualTo(TEST_BROADCAST_ID_1)
-    }
-
-    @Test
-    fun onReceiveStateChanged_syncsStream_emitsStreamAdded() = runTest {
-        val eventsList = mutableListOf<AuracastEvent>()
-        val collectJob = launch { manager.events.collect { eventsList.add(it) } }
-        runCurrent() // Allow coroutine collector to initialize and start subscribing
-
+    fun onReceiveStateChanged_refreshesSyncedStates() {
         val sink = mock(BluetoothDevice::class.java)
         val state = mock(BluetoothLeBroadcastReceiveState::class.java)
         whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
@@ -312,99 +175,47 @@ class AuracastManagerTest {
         val callback = captureCallback()
         callback.onReceiveStateChanged(sink, 1, state)
 
-        runCurrent()
-
-        assertThat(eventsList).contains(AuracastEvent.StreamAdded)
         assertThat(manager.isStreamSynced()).isTrue()
-
-        collectJob.cancel()
+        assertThat(manager.syncedStates.value[sink]).containsExactly(state)
     }
 
     @Test
-    fun onReceiveStateChanged_stopsStream_emitsStreamStopped() = runTest {
+    fun onSourceAdded_refreshesSyncedStates() {
+        val sink = mock(BluetoothDevice::class.java)
+        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
+        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
+        whenever(state.bisSyncState).thenReturn(listOf(1L))
+
+        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
+        whenever(assistant.getAllSources(sink)).thenReturn(listOf(state))
+
+        val callback = captureCallback()
+        callback.onSourceAdded(sink, 1, 0)
+
+        assertThat(manager.isStreamSynced()).isTrue()
+        assertThat(manager.syncedStates.value[sink]).containsExactly(state)
+    }
+
+    @Test
+    fun onSourceRemoved_refreshesSyncedStates() {
         val sink = mock(BluetoothDevice::class.java)
         whenever(assistant.connectedDevices).thenReturn(listOf(sink))
-
-        val syncedState = mock(BluetoothLeBroadcastReceiveState::class.java)
-        whenever(syncedState.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
-        whenever(syncedState.bisSyncState).thenReturn(listOf(1L))
-
-        whenever(assistant.getAllSources(sink)).thenReturn(listOf(syncedState))
-        manager.rebindIfActive()
-
-        val eventsList = mutableListOf<AuracastEvent>()
-        val collectJob = launch { manager.events.collect { eventsList.add(it) } }
-        runCurrent() // Allow coroutine collector to initialize and start subscribing
-
-        val unsyncedState = mock(BluetoothLeBroadcastReceiveState::class.java)
-        whenever(unsyncedState.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
-        whenever(unsyncedState.bisSyncState).thenReturn(listOf(0L))
-        whenever(assistant.getAllSources(sink)).thenReturn(listOf(unsyncedState))
+        whenever(assistant.getAllSources(sink)).thenReturn(emptyList())
 
         val callback = captureCallback()
-        callback.onReceiveStateChanged(sink, 1, unsyncedState)
+        callback.onSourceRemoved(sink, 1, 0)
 
-        runCurrent()
-
-        assertThat(eventsList).contains(AuracastEvent.StreamStopped)
         assertThat(manager.isStreamSynced()).isFalse()
-
-        collectJob.cancel()
-    }
-
-    @Test
-    fun onReceiveStateChanged_badCodeError_updatesPasswordErrorStates() {
-        val sink = mock(BluetoothDevice::class.java)
-        whenever(sink.address).thenReturn(TEST_SINK_ADDRESS_1)
-
-        val metadata = mockMetadata(TEST_BROADCAST_ID_1)
-        val callback = captureCallback()
-        callback.onSourceFound(metadata)
-
-        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
-        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
-        whenever(state.bisSyncState).thenReturn(listOf(0L))
-        whenever(state.bigEncryptionState)
-            .thenReturn(BluetoothLeBroadcastReceiveState.BIG_ENCRYPTION_STATE_BAD_CODE)
-
-        callback.onReceiveStateChanged(sink, 1, state)
-
-        assertThat(manager.hasIncorrectPasswordError.value).isTrue()
-        assertThat(manager.failedPasswordSource.value).isEqualTo(metadata)
-    }
-
-    @Test
-    fun clearPasswordError_clearsErrorStates() {
-        val sink = mock(BluetoothDevice::class.java)
-        whenever(sink.address).thenReturn(TEST_SINK_ADDRESS_1)
-        val metadata = mockMetadata(TEST_BROADCAST_ID_1)
-        val callback = captureCallback()
-        callback.onSourceFound(metadata)
-
-        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
-        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
-        whenever(state.bisSyncState).thenReturn(listOf(0L))
-        whenever(state.bigEncryptionState)
-            .thenReturn(BluetoothLeBroadcastReceiveState.BIG_ENCRYPTION_STATE_BAD_CODE)
-
-        callback.onReceiveStateChanged(sink, 1, state)
-
-        assertThat(manager.hasIncorrectPasswordError.value).isTrue()
-        assertThat(manager.failedPasswordSource.value).isNotNull()
-
-        manager.clearPasswordError()
-
-        assertThat(manager.hasIncorrectPasswordError.value).isFalse()
-        assertThat(manager.failedPasswordSource.value).isNull()
+        assertThat(manager.syncedStates.value[sink]).isEmpty()
     }
 
     @Test
     fun getSyncedStreamName_hasProgramInfo_returnsProgramInfo() {
-        val TEST_STREAM_NAME = "Test-Stream"
+        val testStreamName = "Test-Stream"
         val sink = mock(BluetoothDevice::class.java)
         val state = mock(BluetoothLeBroadcastReceiveState::class.java)
         val contentMetadata = mock(BluetoothLeAudioContentMetadata::class.java)
-        whenever(contentMetadata.programInfo).thenReturn(TEST_STREAM_NAME)
+        whenever(contentMetadata.programInfo).thenReturn(testStreamName)
 
         whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
         whenever(state.bisSyncState).thenReturn(listOf(1L))
@@ -415,12 +226,11 @@ class AuracastManagerTest {
 
         manager.rebindIfActive()
 
-        assertThat(manager.getSyncedStreamName()).isEqualTo(TEST_STREAM_NAME)
+        assertThat(manager.getSyncedStreamName()).isEqualTo(testStreamName)
     }
 
     @Test
-    fun getSyncedStreamName_noProgramInfo_hasScanMetadataBroadcastName_returnsBroadcastName() {
-        val TEST_BROADCAST_NAME = "Broadcast-Name"
+    fun getSyncedStreamName_noProgramInfo_returnsNull() {
         val sink = mock(BluetoothDevice::class.java)
         val state = mock(BluetoothLeBroadcastReceiveState::class.java)
 
@@ -433,28 +243,25 @@ class AuracastManagerTest {
 
         manager.rebindIfActive()
 
-        val scanMetadata = mockMetadata(TEST_BROADCAST_ID_1, broadcastName = TEST_BROADCAST_NAME)
+        assertThat(manager.getSyncedStreamName()).isNull()
+    }
+
+    @Test
+    fun assistantCallback_unusedCallbacks_doNotThrow() {
         val callback = captureCallback()
-        callback.onSourceFound(scanMetadata)
-
-        assertThat(manager.getSyncedStreamName()).isEqualTo(TEST_BROADCAST_NAME)
-    }
-
-    @Test
-    fun getSyncedStreamName_noProgramInfo_noScanMetadataBroadcastName_returnsNull() {
         val sink = mock(BluetoothDevice::class.java)
-        val state = mock(BluetoothLeBroadcastReceiveState::class.java)
+        val metadata = mock(BluetoothLeBroadcastMetadata::class.java)
 
-        whenever(state.broadcastId).thenReturn(TEST_BROADCAST_ID_1)
-        whenever(state.bisSyncState).thenReturn(listOf(1L))
-        whenever(state.subgroupMetadata).thenReturn(emptyList())
-
-        whenever(assistant.connectedDevices).thenReturn(listOf(sink))
-        whenever(assistant.getAllSources(sink)).thenReturn(listOf(state))
-
-        manager.rebindIfActive()
-
-        assertThat(manager.getSyncedStreamName()).isEqualTo(null)
+        callback.onSearchStarted(0)
+        callback.onSearchStartFailed(0)
+        callback.onSearchStopped(0)
+        callback.onSearchStopFailed(0)
+        callback.onSourceFound(metadata)
+        callback.onSourceLost(TEST_BROADCAST_ID_1)
+        callback.onSourceAddFailed(sink, metadata, 0)
+        callback.onSourceRemoveFailed(sink, 1, 0)
+        callback.onSourceModified(sink, 1, 0)
+        callback.onSourceModifyFailed(sink, 1, 0)
     }
 
     class OrderRuleProxy(private val rule: MockitoRule) : org.junit.rules.MethodRule {
@@ -469,10 +276,5 @@ class AuracastManagerTest {
 
     private companion object {
         const val TEST_BROADCAST_ID_1 = 123
-        const val TEST_BROADCAST_ID_2 = 456
-        const val TEST_RSSI_HIGH = -50
-        const val TEST_RSSI_LOW = -90
-        const val TEST_PASSWORD = "test-broadcast-code"
-        const val TEST_SINK_ADDRESS_1 = "11:22:33:44:55:66"
     }
 }
