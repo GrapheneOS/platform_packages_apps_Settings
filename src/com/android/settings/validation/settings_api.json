@@ -5396,6 +5396,37 @@
       "introducedVersion": "api_37"
     },
     {
+      "screenKey": "smart_auto_rotate_pref_screen",
+      "prefKey": "prf_face_based_auto_rotate_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether camera-based face detection screen rotation is enabled.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Face Detection requires Battery Saver to be turned off.",
+          "Face Detection requires auto-rotate to be turned on.",
+          "Face Detection requires camera access to be unlocked.",
+          "Face Detection requires camera permission.",
+          "Face Detection requires device hardware support."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Face Detection requires Battery Saver to be turned off.",
+          "Face Detection requires auto-rotate to be turned on.",
+          "Face Detection requires camera access to be unlocked.",
+          "Face Detection requires camera permission.",
+          "Face Detection requires device hardware support."
+        ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
       "screenKey": "sound_work_screen",
       "prefKey": "prf_work_use_personal_sounds_enabled",
       "type": "AnyBoolean",
