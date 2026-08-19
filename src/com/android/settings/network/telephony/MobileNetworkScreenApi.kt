@@ -16,6 +16,7 @@
 
 package com.android.settings.network.telephony
 
+import android.Manifest
 import android.os.UserHandle
 import android.os.UserManager
 import android.provider.Settings
@@ -26,6 +27,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.RestrictedLockUtilsInternal
+import com.android.settingslib.WirelessUtils
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -197,6 +199,84 @@ class MobileNetworkScreenApi :
                 }
             }
         }
+
+        preference(
+            key = KEY_2G_NETWORK_PROTECTION,
+            purpose = R.string.mobile_network_2g_network_protection_purpose,
+            type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            precondition(R.string.enable_2g_network_protection_preconditions) {
+                val subId =
+                    parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                        ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                if (!telephonyRepository.is2gSupportedOnDevice(subId)) {
+                    return@precondition Custom(
+                        "2G is not supported on this device",
+                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                    )
+                }
+                if (!telephonyRepository.is2gAvailable(subId)) {
+                    return@precondition Custom(
+                        "2G is not available for this subscription",
+                        stability = Stability.UNSTABLE,
+                    )
+                }
+                Allowed
+            }
+            get {
+                permissions(Manifest.permission.READ_PHONE_STATE)
+                execute {
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    val userManager = context.getSystemService(UserManager::class.java)
+                    if (userManager?.hasUserRestriction(UserManager.DISALLOW_CELLULAR_2G) == true) {
+                        return@execute true
+                    }
+                    telephonyRepository.is2gProtectionEnabled(subId)
+                }
+            }
+            set {
+                permissions(Manifest.permission.MODIFY_PHONE_STATE)
+                precondition(R.string.enable_2g_network_protection_set_preconditions) {
+                    val userManager = context.getSystemService(UserManager::class.java)
+                    if (userManager?.hasUserRestriction(UserManager.DISALLOW_CELLULAR_2G) == true) {
+                        return@precondition EnterpriseRestriction(
+                            R.string.user_settings_restricted_by_work_policy
+                        )
+                    }
+
+                    if (WirelessUtils.isAirplaneModeOn(context)) {
+                        return@precondition Custom(
+                            "Airplane mode is on",
+                            stability = Stability.UNSTABLE,
+                        )
+                    }
+
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    if (telephonyRepository.is2gOnlyPreferredNetworkMode(subId)) {
+                        return@precondition Custom(
+                            "Preferred network mode is 2G only",
+                            stability = Stability.UNSTABLE,
+                        )
+                    }
+
+                    Allowed
+                }
+                execute { value ->
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    telephonyRepository.set2gProtectionEnabled(subId, value)
+                }
+            }
+        }
     }
 
     companion object {
@@ -204,6 +284,7 @@ class MobileNetworkScreenApi :
         const val KEY = "api_mobile_network_pref_screen"
         const val KEY_AUTO_DATA_SWITCHING = "prf_auto_data_enabled"
         const val KEY_ROAMING_SWITCHING = "prf_data_roaming_enabled"
+        const val KEY_2G_NETWORK_PROTECTION = "prf_2g_network_protection_enabled"
     }
 }
 // LINT.ThenChange(MobileNetworkSettings.java,

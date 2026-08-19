@@ -3138,6 +3138,39 @@
     },
     {
       "screenKey": "api_mobile_network_pref_screen",
+      "prefKey": "prf_2g_network_protection_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether 2G (Second Generation) mobile network protection is enabled to disable insecure 2G cellular connections.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device must support 2G network mode and a valid SIM must be present."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_PHONE_STATE"
+        ],
+        "preconditions": [
+          "2G protection settings cannot be changed while airplane mode is on, restricted by work policy, or when preferred network mode is 2G only.",
+          "The device must support 2G network mode and a valid SIM must be present."
+        ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_mobile_network_pref_screen",
       "prefKey": "prf_auto_data_enabled",
       "type": "AnyBoolean",
       "purpose": "If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.",
