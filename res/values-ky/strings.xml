@@ -1099,7 +1099,7 @@
     <string name="wifi_scan_notify_text" msgid="7163137260385995873">"Кайда жүргөнүңүздү тагыраак аныктоо үчүн колдонмолор менен кызматтар Wi‑Fi өчүп турса да зымсыз тармактарды издей беришет. Бул режим жайгашкан жерди аныктоо функцияларын жакшыртууга мүмкүнчүлүк берет. Аны <xliff:g id="LINK_BEGIN_0">LINK_BEGIN</xliff:g>Wi-Fi тармактарын издөө параметрлеринен<xliff:g id="LINK_END_1">LINK_END</xliff:g> өзгөртө аласыз."</string>
     <string name="wifi_scan_notify_text_scanning_off" msgid="7439201783168213149">"Кандайдыр бир жерди тагыраак аныктоо үчүн <xliff:g id="LINK_BEGIN_0">LINK_BEGIN</xliff:g>Wi‑Fi тармактарын издөө параметрлеринен<xliff:g id="LINK_END_1">LINK_END</xliff:g> Wi-Fi тармактарын издөө функциясын күйгүзүңүз."</string>
     <string name="wifi_cellular_data_fallback_title" msgid="2844653839490977040">"Мобилдик дайындарга автоматтык түрдө которулсун"</string>
-    <string name="wifi_cellular_data_fallback_summary" msgid="7039944853033554386">"Wi-Fi аркылуу Интернетке туташуу мүмкүнчүлүгү жок болгондо, мобилдик дайындар колдонулсун. Дайындардын колдонулгандыгы үчүн акы алынышы мүмкүн."</string>
+    <string name="wifi_cellular_data_fallback_summary" msgid="7039944853033554386">"Интернетке Wi-Fi аркылуу кошула албай жатсаңыз, мобилдик интернет колдонулсун. Кошумча акы төлөп калышыңыз мүмкүн."</string>
     <string name="wifi_add_network" msgid="4178564862173751181">"Тармак кошуу"</string>
     <string name="wifi_configure_settings_preference_title" msgid="2536725796700696566">"Wi‑Fi параметрлери"</string>
     <string name="wifi_configure_settings_preference_summary_wakeup_on" msgid="7822368955551467382">"Wi‑Fi тармагы автоматтык түрдө өзү күйөт"</string>
@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM картанын кулпусун ачуу үчүн PIN кодду киргизиңиз"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM картаны автоматтык түрдө коргоо үчүн экранды кулпулоо керек. Азырынча кол менен коргоо варианты гана жеткиликтүү"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM картаны коргоо үчүн PIN кодду киргизиңиз"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Улантуу үчүн учурдагы SIM картанын PIN кодун киргизиңиз"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"SIM картаны коргоону өчүрүү үчүн PIN кодду киргизиңиз"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Демейки байланыш операторун колдонуу"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Түзмөгүңүз SIM картанын PIN кодун коюп, түзмөктүн кулпусун ачканыңызда SIM картанын кулпусун ачат"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"SIM картанын жаңы PIN кодун коюңуз"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM картанын PIN коду 4–8 сандан турушу керек"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM картанын PIN кодун кайра киргизиңиз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN коддор дал келген жок"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN код туура эмес. # аракет калды.}other{PIN код туура эмес. # аракет калды}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G тармагынан коргоо функциясы коопсуздук деңгээли төмөнүрөөк болгон 2G тармактарын колдонбойт. Айрым жерлерде байланыш чектелиши мүмкүн. Шашылыш чалуулар үчүн 2G тармагы ар дайым колдонулат, бирок роумингдеги эл аралык чалуулар аткарылбашы мүмкүн."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G тармагын коргоо"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"%1$s SIM картасы"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM картанын коопсуздугунун убакыт түрмөгү"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"SIM карталарыңыз үчүн коопсуздук иш-чараларынын толук тизмесин көрүңүз"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> коопсуздук маалыматы"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Бул SIM карта аркылуу учурдагы байланыш үчүн шифрлөө шифрлеринин жалпы көрүнүшү. Эгер белгилүү бир муундагы тармак аркылуу байланыш эч качан түзүлбөсө, шифрлер жок болушу мүмкүн."</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Маалыматтарды өткөрүү (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Шифр: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nТекшерүү: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Жок"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM картанын коопсуздугунун убакыт түрмөгү"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Төмөндө уюлдук модем аныктаган бардык коопсуздук окуялары көрсөтүлгөн. Эгер бир нече SIM карта орнотулган жана активдүү болсо, SIM карта боюнча иш-чараларды чыпкалай аласыз."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Бардык SIM карталар"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Белгисиз жаздырылды"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI жаздырылды"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI жаздырылды"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI жаздырылды"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Шифрленген тармакка туташты"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Шифрленбеген тармакка туташты"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Чабуулду азайтуу"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G чабуулуна кайтаруу"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G чабуулуна кайтаруу"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G чабуулуна түшүрүү"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Камоо чабуулу"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS чабуулу"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Жалган базалык станция"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Тоскоолдук чабуулу"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Жүргөн жерге көз салуу чабуулу"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Текшерилбеген SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Аутентификацияланбаган шашылыш билдирүү"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"аныкталбай калды."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"аныкталды."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"аныкталды жана бөгөттөлдү."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"аныкталды жана азайтылды."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Эч нерсе табылган жок"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Бүгүн"</string>
     <string name="yesterday" msgid="1333394122332676491">"Кечээ"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Шифрлөө"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec сервер сертификаты"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Кошумча"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Колдонуучунун аты (милдеттүү эмес)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP идентификатору (милдеттүү эмес)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Сырсөз (милдеттүү эмес)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Колдонуучунун аты*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Сырсөз*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Жүргөн жериңизди көрсөткөн ыкманы өзгөрткөн колдонмолорду карап чыксаңыз болот"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенттер"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Маалыматтарга кирип же колдонмолордо чара көрө алган агенттер"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Автоматташтыруу"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 колдонмого уруксат берилди}=1{1 колдонмого уруксат берилди}other{# колдонмого уруксат берилди}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Өчүрүү"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Маалыматты жаздырууга уруксат берүү"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Батареяңыз тез эле отуруп калышы мүмкүн. Мындан ары колдонмонун батареяны фондо сарптоосу чектелбейт."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Батареяны үнөмдөө үчүн сунушталат."</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Жок"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Жок"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Бул колдонмо үчүн колдонуу статистикасын көрүү мүмкүнчүлүгү өчүрүлсө да, администраторуңуз ал дайындарды жумуш профилиңизден көрө берет"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Башка колдонмолордун үстүнөн"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Башка колдонмолордун үстүнөн көрсөтүү"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Башка тармактарга которулуу үчүн Ethernet кабелин ажыратыңыз"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ туташуулары"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Google Fi кызматына W+ тармактарын колдонуп, ылдамдыкты жакшыртып, камтуу аймагын кеңейтүүгө уруксат берүү"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ тармак"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM-карта"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM-карта"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM-карталар"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Байланыштарды кайда сактоо керек"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Тегеректеп издөө"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Экрандагы нерселер боюнча издөө үчүн Башкы бет баскычын же өтүү тилкесин коё бербей басып туруңуз."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Түзмөктүн чоо-жайын конфигурациялаңыз."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Ата-эненин көзөмөлү"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Түзмөктү пайдалануу эрежелери жана түзмөктү колдонуу убакытын чектөө"</string>
@@ -6486,12 +6522,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Убакыт бүттү"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Бул колдонмо эми ушул түзмөктө бөгөттөлдү. Аны көрүп же колдонууга болбойт."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Убакыт чеги жок"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Убакыт чегин коюу"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"саат"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Мүнөттөр"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{Сааттын маанисин тууралоо үчүн # саат өйдө же ылдый сүрүңүз}other{Сааттардын маанисин тууралоо үчүн # саат өйдө же ылдый сүрүңүз}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{Мүнөттүн маанисин тууралоо үчүн # мүнөт өйдө же ылдый сүрүңүз}other{Мүнөттөрдүн маанисин тууралоо үчүн # мүнөт өйдө же ылдый сүрүңүз}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Колдонмонун чоо-жайы"</string>

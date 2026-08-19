@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"ছিম আনলক কৰিবলৈ পিন দিয়ক"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ছিমৰ স্বয়ংক্ৰিয় সুৰক্ষাৰ বাবে লক স্ক্ৰীনৰ প্ৰয়োজন, এতিয়া কেৱল মেনুৱেলী উপলব্ধ"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"ছিমৰ সুৰক্ষা অন কৰিবলৈ পিন দিয়ক"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"অব্যাহত ৰাখিবলৈ আপোনাৰ বৰ্তমান ছিমৰ পিনটো দিয়ক"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"ছিম লক অফ কৰিবলৈ পিন দিয়ক"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"বাহকৰ ডিফ’ল্ট ব্যৱহাৰ কৰক"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"আপুনি ডিভাইচটো আনলক কৰিলে আপোনাৰ ডিভাইচটোৱে এটা ছিমৰ পিন ছেট কৰে আৰু ছিম কাৰ্ডখন আনলক কৰে"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"এটা নতুন ছিমৰ পিন ছেট কৰক"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"ছিমৰ পিন ৪ টাৰ পৰা ৮ টা অংকৰ হ’বই লাগিব"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"আপোনাৰ ছিমৰ পিনটো পুনৰ দিয়ক"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"পিনসমূহ মিলা নাই"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ভুল পিন। # টা প্ৰয়াস বাকী আছে।}one{ভুল পিন। # টা প্ৰয়াস বাকী আছে।}other{ভুল পিন। # টা প্ৰয়াস বাকী আছে।}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G নেটৱৰ্কৰ সুৰক্ষাই কম সুৰক্ষিত 2G নেটৱৰ্ক এৰাই চলে। এইটোৱে কিছুমান ঠাইত সংযোগ সীমিত কৰিব পাৰে। জৰুৰীকালীন কলৰ বাবে 2Gৰ অনুমতি সদায়েই থাকে, কিন্তু আপুনি যদি আন্তঃৰাষ্ট্ৰীয় ৰ’মিং ব্যৱহাৰ কৰি আছে, তেন্তে কল সংযুক্ত নহ’বও পাৰে।"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G নেটৱৰ্কৰ সুৰক্ষা"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"ছিম %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"ছিমৰ সুৰক্ষা সম্পৰ্কীয় টাইমলাইন"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"আপোনাৰ ছিমসমূহৰ বাবে সুৰক্ষা সম্পৰ্কীয় কাৰ্যক্ৰমৰ সবিশেষপূৰ্ণ সূচী চাওক"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>ৰ সুৰক্ষা সম্পৰ্কীয় তথ্য"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"এইটো হৈছে এই ছিমখনৰ জৰিয়তে বৰ্তমানৰ সংযোগৰ বাবে এনক্ৰিপশ্বন চাইফাৰৰ ৰূপৰেখা। যদি নিৰ্দিষ্ট কিছুমান নেটৱৰ্কৰ প্ৰজন্ম ব্যৱহাৰ কৰি কোনো সংযোগ কেতিয়াও স্থাপন কৰা হোৱা নাই, তেন্তে চাইফাৰসমূহ উপলব্ধ নহ’ব পাৰে।"</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"ডেটা স্থানান্তৰণ (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"চাইফাৰ: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nসত্যাপন: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"উপলব্ধ নহয়"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"ছিমৰ সুৰক্ষা সম্পৰ্কীয় টাইমলাইন"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"তলত আপোনাৰ চেলুলাৰ ম’ডেমে চিনাক্ত কৰা আটাইবোৰ সুৰক্ষা সম্পৰ্কীয় কাৰ্যক্ৰম দিয়া হৈছে। আপুনি ছিম কাৰ্ড অনুসৰি অনুষ্ঠানসমূহ ফিল্টাৰ কৰিব পাৰে, যদিহে আপোনাৰ একাধিক ছিম কাৰ্ড ইনষ্টল কৰা আছে আৰু সক্ৰিয় হৈ আছে।"</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"আটাইবোৰ ছিম কাৰ্ড"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"অজ্ঞাত ৰেকৰ্ড কৰা হৈছে"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI ৰেকৰ্ড কৰা হৈছে"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI ৰেকৰ্ড কৰা হৈছে"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI ৰেকৰ্ড কৰা হৈছে"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"এনক্ৰিপ্ট কৰা নেটৱৰ্কৰ সৈতে সংযুক্ত কৰা হৈছে"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"এনক্ৰিপ্ট নকৰা নেটৱৰ্কৰ সৈতে সংযুক্ত কৰা আছে"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"আক্ৰমণ ডাউনগ্ৰে’ড কৰক"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G আক্ৰমণলৈ ডাউনগ্ৰে’ড কৰক"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G আক্ৰমণলৈ ডাউনগ্ৰে’ড কৰক"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G আক্ৰমণলৈ ডাউনগ্ৰে’ড কৰক"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"কাৰাগাৰৰ আক্ৰমণ"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS আক্ৰমণ"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"এটা ভুৱা বে’ছ ষ্টেচন"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"জেমিং আক্ৰমণ"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"অৱস্থান ট্ৰেক কৰাৰ আক্ৰমণ"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"বিশ্বাসযোগ্যতা প্ৰমাণীকৃত নোহোৱা এছএমএছ"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"বিশ্বাসযোগ্যতা প্ৰমাণীকৃত নোহোৱা জৰুৰীকালীন বাৰ্তা"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"আৰু চিনাক্ত কৰা হোৱা নাই।"</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"চিনাক্ত কৰা হৈছে।"</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"চিনাক্ত কৰা হৈছে আৰু অৱৰোধ কৰা হৈছে।"</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"চিনাক্ত কৰা আৰু প্ৰশমন কৰা হৈছে।"</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"কোনো ফলাফল পোৱা নগ’ল"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"আজি"</string>
     <string name="yesterday" msgid="1333394122332676491">"কালি"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"এনক্ৰিপশ্বন"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec ছাৰ্ভাৰ প্ৰমাণপত্ৰ"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"উচ্চখাপৰ বিকল্পবোৰ দেখাওক"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"ব্যৱহাৰকাৰীৰ নাম (ঐচ্ছিক)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP পৰিচয় (ঐচ্ছিক)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"পাছৱর্ড (ঐচ্ছিক)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"ব্যৱহাৰকাৰীৰ নাম*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"পাছৱৰ্ড*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"আপোনাৰ অৱস্থানৰ ডেটা শ্বেয়াৰ কৰিব পৰাৰ ধৰণসমূহ সলনি কৰা এপ্‌সমূহ পৰ্যালোচনা কৰক"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"এজেণ্ট"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"এপ্‌সমূহত তথ্য এক্সেছ কৰিব আৰু কাৰ্যব্যৱস্থা গ্ৰহণ কৰিব পৰা এজেণ্টসমূহ"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"অট’মেশ্বন"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{০ টা এপৰ অনুমতি দিয়া হৈছে}=1{১ টা এপৰ অনুমতি দিয়া হৈছে}one{# টা এপৰ অনুমতি দিয়া হৈছে}other{# টা এপৰ অনুমতি দিয়া হৈছে}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"মচক"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"ডেটা লগ কৰিবলৈ দিয়ক"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"আপোনাৰ বেটাৰী খৰকৈ শেষ কৰিব পাৰে। এপ্‌টোক নেপথ্যত বেটাৰী ব্যৱহাৰ কৰাত আৰু বাধা দিয়া নহ’ব।"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"বেটাৰীৰ অৱস্থা উন্নত কৰাৰ বাবে পৰামৰ্শ দিয়া হৈছে"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"এটাও নাই"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"নাই"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"এই এপৰ বাবে এপে ব্যৱহাৰ কৰা ডেটা অফ কৰিলেও আপোনাৰ প্ৰশাসকক আপোনাৰ কৰ্মস্থানৰ প্ৰ’ফাইলত থকা এপ্‌সমূহৰ ডেটা ব্যৱহাৰ ট্ৰেক কৰাত বাধা নিদিয়ে"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"অন্য এপ্‌সমূহত দেখুৱাওক"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"অন্য এপ্‌সমূহত দেখুৱাওক"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"নেটৱৰ্ক সলনি কৰিবলৈ ইথাৰনেটৰ পৰা সংযোগ বিচ্ছিন্ন কৰক"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ সংযোগ"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"গতিবেগ আৰু ক’ভাৰেজ উন্নত কৰিবলৈ Google Fiক W+ নেটৱৰ্ক ব্যৱহাৰ কৰিবলৈ দিয়ক"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ নেটৱৰ্ক"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"ছিম"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"ই-ছিম"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"ই-ছিম"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"সম্পৰ্কসমূহ ক’ত ছেভ কৰিব লাগে"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"সন্ধান কৰিবৰ বাবে বৃত্ত"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"আপোনাৰ স্ক্ৰীনত থকা সমলটো ব্যৱহাৰ কৰি সন্ধান কৰিবলৈ গৃহ বুটামটো বা নেভিগেশ্বন হেণ্ডেল স্পৰ্শ কৰি ধৰি ৰাখক।"</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>। ডিভাইচৰ সবিশেষ কনফিগাৰ কৰক।"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"অভিভাৱকীয় নিয়ন্ত্ৰণ"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"বুনিয়াদী ডিজিটেল নিয়ম আৰু ডিভাইচত অতিবাহিত কৰা সময়ৰ সীমা"</string>
@@ -6486,12 +6522,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"সময় শেষ হৈছে"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"এই এপ্‌টো এতিয়া এই ডিভাইচটোত অৱৰোধ কৰা হৈছে। এইটো চাব বা ব্যৱহাৰ কৰিব নোৱাৰি।"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"কোনো সময় সীমা নাই"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"সময় সীমা ছেট কৰক"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"ঘণ্টা"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"মিনিট"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{ঘণ্টাৰ মান মিলাবলৈ # ঘণ্টা ওপৰলৈ বা তললৈ ছোৱাইপ কৰক}one{ঘণ্টাৰ মান মিলাবলৈ # ঘণ্টা ওপৰলৈ বা তললৈ ছোৱাইপ কৰক}other{ঘণ্টাৰ মান মিলাবলৈ # ঘণ্টা ওপৰলৈ বা তললৈ ছোৱাইপ কৰক}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{মিনিটৰ মান মিলাবলৈ # মিনিট ওপৰলৈ বা তললৈ ছোৱাইপ কৰক}one{মিনিটৰ মান মিলাবলৈ # মিনিট ওপৰলৈ বা তললৈ ছোৱাইপ কৰক}other{মিনিটৰ মান মিলাবলৈ # মিনিট ওপৰলৈ বা তললৈ ছোৱাইপ কৰক}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"এপৰ সবিশেষ"</string>

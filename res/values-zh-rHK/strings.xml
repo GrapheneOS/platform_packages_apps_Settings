@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"輸入 PIN 以解鎖 SIM 卡"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"需要設定上鎖畫面才能使用自動 SIM 卡保護功能，目前只提供手動功能"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"輸入 PIN 以開啟 SIM 卡保護功能"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"輸入目前的 SIM 卡 PIN 以繼續"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"輸入 PIN 以關閉 SIM 卡保護功能"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"使用流動網絡供應商預設設定"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"裝置會在解鎖時設定 SIM 卡 PIN 並解鎖 SIM 卡"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"設定新的 SIM 卡 PIN"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡 PIN 必須為 4 至 8 位數字"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"請重新輸入 SIM 卡 PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN 不符"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 錯誤。剩餘嘗試次數：# 次。}other{PIN 錯誤。剩餘嘗試次數：# 次。}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G 網絡保護功能會避免使用安全性較低的 2G 網絡，從而導致你在某些位置無法連線。2G 可隨時用來撥打緊急電話，但使用國際漫遊時則可能無法接通。"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G 網絡保護措施"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM 卡 %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM 卡安全時間軸"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"查看 SIM 卡安全事件的詳細清單"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> 安全性資料"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"這是透過 SIM 卡目前連線所使用的加密方式概覽。如果系統從未建立過特定網絡世代的連線，可能會缺少相關加密方式。"</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"資料轉移 (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"加密方式：<xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\n驗證：<xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"不適用"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM 卡安全時間軸"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"以下是流動數據機偵測到的所有安全事件。如果你已安裝並啟用多張 SIM 卡，可以按 SIM 卡篩選事件。"</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"所有 SIM 卡"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"已記錄不明 ID"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"已記錄 IMSI"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"已記錄 IMEI"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"已記錄 SUCI"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"已連線至已加密的網絡"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"已連線至未加密的網絡"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"降級攻擊"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"降級至 2G 攻擊"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"降級至 3G 攻擊"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"降級至 4G 攻擊"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"囚禁攻擊"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS 攻擊"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"偽基地台"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"干擾攻擊"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"位置追蹤攻擊"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"未經驗證的短訊"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"未經驗證的緊急訊息"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"已無法偵測到。"</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"已偵測到。"</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"已偵測到並封鎖。"</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"已偵測到並緩解。"</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"找不到任何結果"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"今天"</string>
     <string name="yesterday" msgid="1333394122332676491">"昨天"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"加密"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec 伺服器憑證"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"顯示進階選項"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"使用者名稱 (選填)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP 身分 (選填)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"密碼 (選填)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"使用者名稱*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"密碼*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"查看已變更位置資料分享方式的應用程式"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"代理程式"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"可以在應用程式存取資訊並採取行動的代理程式"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"自動化操作"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{已允許 0 個應用程式}=1{已允許 1 個應用程式}other{已允許 # 個應用程式}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"刪除"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"允許資料記錄"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"這可能會加速耗電。系統將不再限制應用程式的背景耗電量。"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"建議用於延長電池使用時間"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"無"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"無"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"即使停用此應用程式的應用程式使用情況資料，管理員仍可追蹤工作設定檔中應用程式的數據用量"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"在其他應用程式上面顯示"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"在其他應用程式上面顯示"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"如要切換網絡，請中斷以太網連線"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ 連線"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"允許 Google Fi 使用 W+ 網絡來改善速度和覆蓋率"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ 網絡"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM 卡"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM 卡"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM 卡"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"聯絡人的儲存位置"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"一圈即搜"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"按住主按鈕或導覽列，就能用畫面上的內容搜尋事物。"</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>。設定裝置詳細資料。"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"家長監控設定"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"數碼基本規則和裝置使用時間限制"</string>
@@ -6486,12 +6522,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"時間已到"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"這個應用程式已在此裝置上封鎖，因此無法查看或使用。"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"沒有時限"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"設定時限"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"小時"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"分鐘"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# 小時，向上或向下滑動即可調整小時值}other{# 小時，向上或向下滑動即可調整小時值}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# 分鐘，向上或向下滑動即可調整分鐘數值}other{# 分鐘，向上或向下滑動即可調整分鐘數值}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"應用程式詳細資料"</string>

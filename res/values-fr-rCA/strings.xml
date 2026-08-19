@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Entrez le NIP pour déverrouiller la carte SIM"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Écran de verrouillage requis pour la protection automatique de la carte SIM; la protection manuelle est la seule option disponible pour le moment"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Entrer le NIP pour activer la protection de la carte SIM"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Entrez le NIP actuel de votre carte SIM pour continuer"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Entrer NIP pour désact. prot. carte SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Utiliser les paramètres par défaut de l\'opérateur"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Votre appareil définit un NIP de carte SIM et déverrouille la carte SIM lorsque vous déverrouillez l\'appareil"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Définir un nouveau NIP pour la carte SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Le NIP de la carte SIM doit comporter de quatre à huit chiffres"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Entrer à nouveau le NIP de votre carte SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Les NIP ne correspondent pas"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{NIP incorrect. Il vous reste # tentative.}one{NIP incorrect. Il vous reste # tentative.}other{NIP incorrect. Il vous reste # tentatives.}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protection contre les réseaux 2G permet d\'éviter les réseaux 2G, qui sont moins sécurisés. Cela peut limiter la connectivité à certains endroits. La 2G est toujours autorisée pour les appels d\'urgence, mais les appels peuvent ne pas se connecter si vous êtes en itinérance à l\'étranger."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protection contre les réseaux 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Chronologie de la sécurité de la SIM"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Consultez la liste détaillée des événements relatifs à la sécurité pour vos SIM"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Renseignements sur la sécurité : <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Il s\'agit d\'un aperçu des algorithmes de chiffrement pour la connexion actuelle sur cette SIM. Si une connexion utilisant une certaine génération de réseau n\'a jamais été établie, des chiffrements peuvent être manquants."</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transfert de données (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Chiffrement : <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVérification : <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"s. o."</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Chronologie de la sécurité de la SIM"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Vous trouverez ci-dessous tous les événements relatifs à la sécurité détectés par votre modem cellulaire. Vous pouvez filtrer les événements par carte SIM si plusieurs cartes SIM sont installées et actives."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Toutes les cartes SIM"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Identifiant inconnu enregistré"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI enregistré"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IIEM enregistré"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI enregistré"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Connecté à un réseau chiffré"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connecté à un réseau non chiffré"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Attaque par rétrogradation"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Attaque de rétrogradation vers la 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Attaque de rétrogradation vers la 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Attaque de rétrogradation vers la 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Attaque par emprisonnement"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"Attaque par DdS"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Une fausse station de base"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Attaque par brouillage"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Attaque par géolocalisation"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Message texte non authentifié"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Message d\'urgence non authentifié"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"n\'est plus détectée."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"a été détectée."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"a été détectée et bloquée."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"a été détectée et atténuée."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Aucun résultat trouvé"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Aujourd\'hui"</string>
     <string name="yesterday" msgid="1333394122332676491">"Hier"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Chiffrement"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Certificat de serveur IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Afficher les options avancées"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Nom d\'utilisateur (facultatif)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"Identité EAP (facultative)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Mot de passe (facultatif)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Nom d\'utilisateur*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Mot de passe*"</string>
@@ -4558,7 +4596,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Événements d\'agenda"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Routine Heure du coucher"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"En conduisant"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Pendant le transport"</string>
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Pendant le trajet"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Paramètres de l\'appli"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Renseignements et paramètres dans <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Géré par <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4575,7 +4613,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloquer les distractions ou les interruptions de votre appareil pour mieux vous concentrer"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Éliminer toutes les distractions pour créer un environnement calme"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personnaliser l\'expérience et les paramètres de l\'appareil pour différents utilisateurs"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Profitez de votre trajet en transports en commun grâce à des fonctionnalités automatiques, telles que le réglage du volume, le Bluetooth et plus encore"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Profitez de votre trajet en transports en commun grâce à des fonctionnalités automatiques telles que le réglage du volume, le Bluetooth et plus encore"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Réduisez au minimum les interruptions en n\'autorisant que les personnes et les applis importantes à vous joindre"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Définissez un mode qui suit un programme régulier"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Gardez votre appareil synchronisé avec les événements de votre journée"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Passez en revue les applis qui ont changé la façon dont elles peuvent partager vos données de localisation"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Les agents qui peuvent accéder à des informations ou effectuer des actions dans les applis"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatisation"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 appli autorisée}=1{1 appli autorisée}one{# appli autorisée}other{# applis autorisées}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Supprimer"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Autoriser la journalisation des données"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Cela peut épuiser la pile de votre appareil plus rapidement. L\'appli pourra maintenant utiliser la pile en arrière-plan."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Recommandé pour une meilleure autonomie de la pile"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Aucune"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Aucun"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Désactiver l\'accès aux données d\'utilisation de l\'appli pour cette appli n\'empêchera pas votre administrateur d\'effectuer le suivi de l\'utilisation de données pour les applis de votre profil professionnel"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Afficher par-dessus autres applis"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Afficher par-dessus les autres applis"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Pour changer de réseau, débranchez le câble Ethernet"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"Connexions W+"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Autoriser Google Fi à utiliser les réseaux W+ afin d\'améliorer la vitesse et la couverture"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"Réseau W+"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"Carte eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"Cartes eSIM"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Où enregistrer les contacts"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Encercler et rechercher"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Maintenez le doigt sur la touche d\'accueil ou sur la barre de navigation pour effectuer une recherche à l\'aide du contenu de votre écran."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Configurer les détails de l\'appareil."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Contrôles parentaux"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Règles de base numériques et limites de temps d\'écran"</string>
@@ -6486,12 +6522,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Temps écoulé"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Cette appli est actuellement bloquée sur cet appareil. Elle ne peut pas être vue ni utilisée."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"N\'a pas de limite de temps"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Définir une limite de temps"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Heures"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minutes"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# heure, balayez l\'écran vers le haut ou vers le bas pour régler la valeur des heures}one{# heure, balayez l\'écran vers le haut ou vers le bas pour régler la valeur des heures}other{# heures, balayez l\'écran vers le haut ou vers le bas pour régler la valeur des heures}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minute, balayez l\'écran vers le haut ou vers le bas pour régler la valeur des minutes}one{# minute, balayez l\'écran vers le haut ou vers le bas pour régler la valeur des minutes}other{# minutes, balayez l\'écran vers le haut ou vers le bas pour régler la valeur des minutes}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Détails de l\'appli"</string>

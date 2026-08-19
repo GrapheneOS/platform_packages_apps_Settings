@@ -1598,6 +1598,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Enter PIN to unlock SIM"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Lockscreen required for automatic SIM protection, manual only available now"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Enter PIN to turn on SIM protection"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Enter your current SIM PIN to continue"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Enter PIN to turn off SIM protection"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Use carrier default"</string>
@@ -1610,6 +1612,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Your device sets a SIM PIN and unlocks the SIM card when you unlock the device"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Set a new SIM PIN"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN must be 4 to 8 digits"</string>
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM PIN must be 4 to 8 digits"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Re-enter your SIM PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PINs don’t match"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Wrong PIN. # attempt left.}other{Wrong PIN. # attempts left.}}"</string>
@@ -2670,8 +2673,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Learn more about accessibility button &amp; gesture"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Using the accessibility button. The gesture isn\'t available with three-button navigation"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Quickly access accessibility features"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;To get started&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Go to accessibility settings&lt;br/&gt; {1,number,integer}. Select a feature and select the shortcut&lt;br/&gt; {2,number,integer}. Choose the button to access the feature&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Location"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Floating over other apps"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Navigation bar"</string>
@@ -3287,8 +3289,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G network protection avoids 2G networks, which are less secure. This may limit connectivity in some places. 2G is always allowed for emergency calls, but calls may not connect if you\'re roaming internationally."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G network protection"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM security timeline"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"See detailed list of security events for your SIMs"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"See security events on your mobile network connection"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Learn about network security events"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> security information"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"This is overview of encryption ciphers for the current connection over this SIM. If a connection using certain network generation was never established, ciphers may be missing."</string>
@@ -3306,32 +3308,37 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Data transfer (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cipher: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerification: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM security timeline"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Below are all security events that your cellular modem has detected. You can filter events by SIM card, if you have multiple SIM cards installed and active."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"All SIM cards"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Unknown Recorded"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI Recorded"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI Recorded"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI Recorded"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Network security timeline"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Security events detected on your mobile network connections."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"All SIMs"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Suspicious unknown recording"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Suspicious IMSI recording"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Suspicious IMEI recording"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Suspicious SUCI recording"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Unknown recorded"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI recorded"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI recorded"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI recorded"</string>
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Connected to encrypted network"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connected to unencrypted network"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Downgrade attack"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Downgrade to 2G attack"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Downgrade to 3G attack"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Downgrade to 4G attack"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Imprisonment attack"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS attack"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"A fake base station"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Jamming attack"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Location tracking attack"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Unauthenticated SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Unauthenticated emergency message"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"is no longer detected."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"has been detected."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"has been detected and blocked."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"has been detected and mitigated."</string>
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Network downgrade"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Network 2G downgrade"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Network 3G downgrade"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Network 4G downgrade"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Cell tower lock"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Cellular service blocking"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Suspicious cell tower activity"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Network Interference"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Location tracking"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Unverified SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Unverified emergency alert"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"no longer detected."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"detected."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"detected and blocked."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"detected and avoided."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"detected and avoided."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"No results found"</string>
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"No recent security events"</string>
     <string name="today" msgid="4745902324209127449">"Today"</string>
     <string name="yesterday" msgid="1333394122332676491">"Yesterday"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Encryption"</string>
@@ -6024,7 +6031,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"To switch networks, disconnect ethernet"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ connections"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Allow Google Fi to use W+ networks to improve speed and coverage"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ network"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIMs"</string>
@@ -6419,6 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Where to save contacts"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Circle to Search"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Touch and hold the Home button or the navigation handle to search using the content on your screen."</string>
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Hold the Action button on your Taskbar or press the Action key + A to search using the content on your screen"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Configure device detail."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Parental controls"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Digital ground rules &amp; screen time limits"</string>
@@ -6667,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Screen lock needed"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Before setting up app lock, first add a PIN, pattern, or password to your device"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Add screen lock"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Add Fingerprint or Face Unlock"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Add Fingerprint Unlock"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Add Face Unlock"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Access your locked apps safely and quickly"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Add"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"No thanks"</string>
@@ -6738,8 +6742,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Applies to vehicles, TVs, and other devices without biometric authentication"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Cross-device screen automation helps you complete tasks on your device even when it\'s locked.\nFor devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can "<annotation id="link">"change the time limit"</annotation>" anytime."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Audio streams"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tap to listen to Auracast on LE Audio earbuds"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"No audio streams nearby"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Password"</string>
@@ -6750,8 +6753,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth is off"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Listening to <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Listening"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"This device does not support audio sharing"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Could not launch settings"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Error"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Audio stream added"</string>

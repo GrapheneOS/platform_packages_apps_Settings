@@ -1507,8 +1507,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"שומר מסך"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"שומר מסך"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"אין זמינות כאשר מצב השינה מופעל"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"לא זמין כרגע"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"שימוש בשומר מסך"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"במהלך טעינה או עגינה"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"בזמן עגינה כשמתבצעת טעינה"</string>
@@ -1599,6 +1598,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"‏כדי לפתוח את הנעילה של כרטיס ה-SIM צריך להקליד את הקוד הסודי"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏כדי להשתמש בהגנה אוטומטית על כרטיס ה-SIM, צריך להגדיר נעילת מסך. כרגע אפשר להשתמש רק בהגנה ידנית"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"‏כדי להפעיל את ההגנה על כרטיס ה-SIM, צריך להקליד את הקוד הסודי"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"‏כדי להמשיך, צריך להקליד את הקוד הסודי הנוכחי של כרטיס ה-SIM"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"‏כדי להשבית את ההגנה על כרטיס ה-SIM, צריך להקליד את הקוד הסודי"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"שימוש בברירת מחדל של הספק"</string>
@@ -1611,6 +1612,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"‏המכשיר מגדיר קוד סודי לכרטיס ה-SIM ומבטל את הנעילה שלו כשפותחים את המכשיר"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"‏הגדרת קוד סודי חדש לכרטיס ה-SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"הקוד הסודי של הכרטיס צריך להיות בין 4 ל-8 ספרות"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏צריך להקליד שוב את הקוד הסודי של כרטיס ה-SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"הקודים הסודיים לא זהים"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{הקוד הסודי לא נכון. נשאר ניסיון אחד (#).}one{הקוד הסודי לא נכון. נשארו ניסיונות.}two{הקוד הסודי לא נכון. נשארו # ניסיונות.}other{הקוד הסודי לא נכון. נשארו # ניסיונות.}}"</string>
@@ -2526,7 +2529,7 @@
     <string name="bt_hci_snoop_log_filter_map_title" msgid="180092480793945544">"‏סינון MAP של Bluetooth HCI snoop log"</string>
     <string name="bt_hci_snoop_log_filter_summary" msgid="7217091930762522599">"‏הגדרת מצב הסינון. (צריך להשבית ולהפעיל את ה-Bluetooth כדי שהשינויים ייכנסו לתוקף)"</string>
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"‏צריך להגדיר את מצב יומן snoop של Bluetooth HCI ל\"מופעל\" ו\"מסונן\" כדי לשנות את האפשרות הזו"</string>
-    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"אילוץ זיהוי שירותים"</string>
+    <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"אילוץ של זיהוי שירותים"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"‏תיעוד מסד הנתונים של GATT ביומנים אלחוטיים"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"קורא מסך שמיועד בעיקר לאנשים עם עיוורון או עם לקות ראייה"</string>
@@ -2731,12 +2734,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 שניות"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"דקה"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 דקות"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"זמן לביצוע פעולה"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"מידע על הזמן לביצוע פעולה"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"מידע נוסף על הזמן לביצוע פעולה"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"ההעדפות בנושא התזמון נתמכות רק בחלק מהאפליקציות"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"למשך כמה זמן יוצגו הודעות זמניות עם בקשה לביצוע פעולה"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"מה ייחשב ללחיצה ארוכה?"</string>
@@ -3291,8 +3291,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"‏התכונה \"הגנה ברשתות 2G\" מונעת חיבור לרשתות פחות מאובטחות. הפעלת שלה עלולה להגביל את הקישוריות במקומות מסוימים. תמיד אפשר להשתמש ברשת 2G לשיחות חירום, אבל בחו\"ל יכול להיות שלא תהיה אפשרות להתחבר לשיחות במצב \"נדידה\"."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"‏הגנה ברשתות 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"‏כרטיס SIM ‫%1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"‏ציר זמן של אירועי אבטחה בכרטיסי ה-SIM"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"‏הצגת רשימה מפורטת של אירועי אבטחה בכרטיסי ה-SIM"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"‏‫%1$s עד %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"פרטי האבטחה של <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"‏זוהי סקירה כללית של הצפנות הנתונים בחיבור הנוכחי דרך כרטיס ה-SIM הזה. אם לא נוצר מעולם חיבור באמצעות דור מסוים של רשת, יכול להיות שחסרות הצפנות."</string>
@@ -3310,32 +3312,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"‏העברת נתונים (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"הצפנה: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nאימות: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"לא רלוונטי"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"‏ציר זמן של אירועי אבטחה בכרטיסי ה-SIM"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"‏בהמשך מוצגים כל אירועי האבטחה שזוהו על ידי המודם הסלולרי. אם יש לך כמה כרטיסי SIM מותקנים ופעילים, אפשר לסנן אירועים לפי כרטיס SIM."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"‏כל כרטיסי ה-SIM"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"נרשם מזהה לא ידוע"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"‏ה-IMSI נרשם"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"‏ה-IMEI נרשם"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"‏ה-SUCI נרשם"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"יש חיבור לרשת מוצפנת"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"יש חיבור לרשת לא מוצפנת"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"מתקפת שנמוך מאולץ"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"‏מתקפת שנמוך מאולץ ל-2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"‏מתקפת שנמוך מאולץ ל-3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"‏מתקפת שנמוך מאולץ ל-4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"מתקפת כליאה"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"‏מתקפת DoS"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"תחנת בסיס מזויפת"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"מתקפת שיבוש"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"מתקפת מעקב אחר מיקום"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"‏הודעת SMS שלא אומתה"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"הודעת חירום לא מאומתת"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"לא מזוהה יותר."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"זוהתה."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"זוהתה ונחסמה."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"זוהתה וטופלה."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"לא נמצאו תוצאות"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"היום"</string>
     <string name="yesterday" msgid="1333394122332676491">"אתמול"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"הצפנה"</string>
@@ -3532,8 +3567,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"‏אישור שרת ל-IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"אפשרויות מתקדמות"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"שם משתמש (אופציונלי)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"‏זהות EAP (אופציונלי)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"סיסמה (אופציונלית)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"שם משתמש*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"סיסמה*"</string>
@@ -4748,10 +4782,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"בדיקת אפליקציות ששינו את האופן שבו הן עשויות לשתף את נתוני המיקום"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"סוכנים"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"סוכנים שיכולים לגשת למידע או לבצע פעולות באפליקציות"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"פעולות אוטומטיות"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{אין אפליקציות עם הרשאה}=1{אפליקציה אחת קיבלה הרשאה}one{‫# אפליקציות קיבלו הרשאה}two{‫# אפליקציות קיבלו הרשאה}other{‫# אפליקציות קיבלו הרשאה}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"מחיקה"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"אישור רישום נתונים ביומן"</string>
@@ -4927,8 +4959,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"הסוללה עלולה להתרוקן מהר יותר. האפליקציה תוכל להשתמש בסוללה ברקע."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"מומלץ להארכת חיי הסוללה"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"ללא"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"ללא"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"אם משביתים את הגישה של האפליקציה הזאת לנתוני השימוש, האדמין עדיין יכול לעקוב אחרי נתוני השימוש באפליקציות מפרופיל העבודה שלך"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"הצגה מעל אפליקציות אחרות"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"הצגה מעל אפליקציות אחרות"</string>
@@ -6033,7 +6064,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"כדי לעבור בין רשתות, יש לנתק את האתרנט"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"‏חיבורים אל +‏W"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"‏במסגרת Google Fi, ניתן יהיה להשתמש ברשתות +‎W כדי לשפר את המהירות ואת הקליטה"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"‏רשת +‏W"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"‏כרטיסי eSIM"</string>
@@ -6428,6 +6458,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"איפה לשמור אנשי קשר"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"מקיפים ומחפשים"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"לחיצה ארוכה על כפתור דף הבית או על נקודת האחיזה לניווט תפעיל חיפוש של התוכן שמופיע על המסך."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. צריך להגדיר את פרטי המכשיר."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"אמצעי בקרת הורים"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"כללים לשימוש בדיגיטל והגבלות על זמן המסך"</string>
@@ -6487,12 +6519,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"עבר הזמן"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"האפליקציה הזו חסומה במכשיר. אי אפשר לראות אותה או להשתמש בה."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"ללא מגבלת זמן"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"הגדרה של מגבלת זמן"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"שעות"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"דקות"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{שעה אחת (#). כדי לשנות את מספר השעות, מחליקים למעלה או למטה}one{‫# שעות. כדי לשנות את מספר השעות, מחליקים למעלה או למטה}two{שעתיים (#). כדי לשנות את מספר השעות, מחליקים למעלה או למטה}other{‫# שעות. כדי לשנות את מספר השעות, מחליקים למעלה או למטה}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{‫# דקות. כדי לשנות את מספר הדקות, מחליקים למעלה או למטה}one{# דקות. כדי לשנות את מספר הדקות, החליקי למעלה או למטה}two{‫# דקות. כדי לשנות את מספר הדקות, מחליקים למעלה או למטה}other{‫# דקות. כדי לשנות את מספר הדקות, מחליקים למעלה או למטה}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"פרטי האפליקציה"</string>
