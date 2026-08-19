@@ -20,6 +20,7 @@ import android.content.Context
 import android.content.Intent
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.api.SettingsApiContext
+import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.ApiPreference
@@ -118,15 +119,37 @@ class ScreenInfo
  *
  * @param instance - The api screen instance we are performing a test on.
  * @param context - The application context.
+ * @param settingsApiContext - The settings API context.
+ * @param additionalScreens - Optional additional screens to initialize (e.g. screens referenced directly or indirectly by preconditions).
  */
 class ApiTester(
     private val instance: PreferencesApiScreen,
     private val context: Context = ApplicationProvider.getApplicationContext(),
-    private val settingsApiContext: SettingsApiContext = SettingsApiContext(context)
+    private val settingsApiContext: SettingsApiContext = SettingsApiContext(context),
+    private vararg val additionalScreens: PreferencesApiScreen,
 ) {
+
+    /**
+     * Secondary constructor that accepts additional screens to initialize without needing to pass
+     * [context] and [settingsApiContext].
+     */
+    constructor(
+        instance: PreferencesApiScreen,
+        vararg additionalScreens: PreferencesApiScreen,
+    ) : this(
+        instance,
+        ApplicationProvider.getApplicationContext(),
+        SettingsApiContext(ApplicationProvider.getApplicationContext()),
+        *additionalScreens,
+    )
 
     init {
         clearCache()
+        PreferenceScreenRegistry.isEagerInitEnabled = false
+        PreferenceScreenRegistry.registerScreen(instance)
+        additionalScreens.forEach { screen ->
+            PreferenceScreenRegistry.registerScreen(screen)
+        }
     }
 
     private val possibleParameters by lazy {

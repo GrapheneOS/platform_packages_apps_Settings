@@ -23,16 +23,19 @@ import com.android.internal.accessibility.AccessibilityShortcutController.MOUSE_
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.flags.Flags as SettingsFlags
+import com.android.settingslib.catalyst.flags.Flags as CatalystFlags
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferenceContainer
 import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.IntInRange
+import com.android.settingslib.metadata.preferencesapi.preconditions.preferenceValue
 
 // LINT.IfChange
 @ProvidePreferenceScreen(MouseKeysApiScreen.KEY)
@@ -46,11 +49,18 @@ class MouseKeysApiScreen :
     init {
         flag { SettingsFlags.catalystMigration26q3() }
 
-        precondition(R.string.mouse_keys_precondition) {
-            if (PhysicalKeyboardFragment.getHardKeyboards(context).isNotEmpty()) {
-                Allowed
-            } else {
-                Custom(R.string.mouse_keys_unsupported, Stability.UNSTABLE)
+        if (CatalystFlags.settingsCatalystApi27q2()) {
+            precondition(
+                R.string.mouse_keys_precondition,
+                preferenceValue(MouseKeysApi.KEY_PHYSICAL_KEYBOARD_ATTACHED).isEqualTo(true)
+            )
+        } else {
+            precondition(R.string.mouse_keys_precondition) {
+                if (PhysicalKeyboardFragment.getHardKeyboards(context).isNotEmpty()) {
+                    Allowed
+                } else {
+                    Custom(R.string.mouse_keys_unsupported, Stability.UNSTABLE)
+                }
             }
         }
 
@@ -199,3 +209,26 @@ class MouseKeysApiScreen :
     }
 }
 // LINT.ThenChange(MouseKeysMainPageFragment.java)
+
+@ProvidePreferenceScreen(MouseKeysApi.KEY)
+class MouseKeysApi :
+    PreferenceContainer(key = KEY) {
+    init {
+        flag { CatalystFlags.settingsCatalystApi27q2() }
+
+        preference(
+            key = KEY_PHYSICAL_KEYBOARD_ATTACHED,
+            type = AnyBoolean,
+            purpose = R.string.physical_keyboard_attached_purpose,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get { execute { PhysicalKeyboardFragment.getHardKeyboards(context).isNotEmpty() } }
+        }
+    }
+
+    companion object {
+        const val KEY = "mouse_keys"
+        const val KEY_PHYSICAL_KEYBOARD_ATTACHED = "physical_keyboard_attached"
+    }
+}
