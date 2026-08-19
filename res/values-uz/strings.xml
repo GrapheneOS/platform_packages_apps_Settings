@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM-kartani qulfdan chiqarish uchun PIN-kodni kiriting"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM kartani avtomatik himoyalash uchun ekran qulfi talab etiladi, hozir faqat oddiy usulda himoyalash mumkin"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM kartani himoyalash uchun PIN kodni kiriting"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Davom etish uchun joriy SIM karta PIN kodini kiriting"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"SIM himoyasini yechish uchun PIN kodni kiriting"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Operator birlamchi sozlamalaridan foydalanish"</string>
@@ -1611,6 +1613,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Qurilmangiz SIM karta PIN kodini sozlaydi va uni SIM kartani qulfdan chiqarish uchun kiritadi"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Yangi SIM karta PIN kodini sozlang"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM karta PIN kodi 4-8 ta raqamdan tashkil topsin"</string>
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM karta PIN kodi 4-8 ta raqamdan tashkil topsin"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM karta PIN kodini qayta kiriting"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN kod mos kelmadi"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN kod xato. # urinish qoldi.}other{PIN kod xato. # urinish qoldi.}}"</string>
@@ -2671,8 +2674,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Qulayliklar tugmasi va ishoralar haqida batafsil"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Qulaylik tugmasidan foydalanish. 3 tugmali navigatsiya ishora orqali ishlamaydi."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Maxsus imkoniyatlarni tez ochish"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Boshlash uchun&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Maxsus imkoniyatlar sozlamalarini oching&lt;br/&gt; {1,number,integer}. Funksiyani tanlang va yorliqni bosing&lt;br/&gt; {2,number,integer}. Funksiyadan foydalanish uchun tugmani tanlang&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Joylashuv"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Boshqa ilovalar ustidan chiqishi"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Navigatsiya paneli"</string>
@@ -3291,8 +3293,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G tarmoq himoyasi kamroq himoyalangan 2G tarmoqlarini chetlab oʻtadi. Bu ayrim joylarda aloqani cheklashi mumkin. Favqulodda chaqiruvlar uchun 2G aloqaga doim ruxsat beriladi, lekin xalqaro roumingda boʻlsangiz, chaqiruvlar ulanmasligi mumkin."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G tarmoq himoyasi"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM karta xavfsizligi vaqt tasmasi"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"SIM kartalaringiz uchun xavfsizlik hodisalarining batafsil roʻyxatini koʻring"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> xavfsizlik axboroti"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Bu SIM karta orqali joriy ulanish uchun shifrlar haqida umumiy maʼlumot. Agar muayyan tarmoq avlodi yordamida aloqa hech qachon oʻrnatilmagan boʻlsa, shifrlash algoritmlari mavjud boʻlmasligi mumkin."</string>
@@ -3310,32 +3314,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Maʼlumotlarni uzatish (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Shifr: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nTasdiqlash: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"--"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM karta xavfsizligi vaqt tasmasi"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Quyida mobil modem aniqlagan barcha xavfsizlik hodisalari keltirilgan. Bir nechta SIM karta oʻrnatilgan va faol boʻlsa, SIM karta asosida hodisalarni filtrlash mumkin."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Barcha SIM kartalar"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Notanish yozuv"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI yozib olindi"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI yozib olindi"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI yozib olindi"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Shifrlangan tarmoqqa ulandi"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Shifrlanmagan tarmoqqa ulandi"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Versiyani pasaytirish hujumi"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G tarmogʻiga tushirish hujumi"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G tarmogʻiga tushirish hujumi"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G tarmogʻiga tushirish hujumi"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"“Imprisonment” hujumi"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS hujum"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Soxta bazaviy stansiya"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Xalaqit berish hujumi"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Joylashuvni kuzatish hujumi"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Haqiqiyligi tekshirilmagan SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Haqiqiyligi tasdiqlanmagan favqulodda xabar"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"aniqlanmadi."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"aniqlandi."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"aniqlandi va bloklandi."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"aniqlandi va bartaraf etildi."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Hech narsa topilmadi"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Bugun"</string>
     <string name="yesterday" msgid="1333394122332676491">"Kecha"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Shifrlash"</string>
@@ -6028,7 +6065,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Boshqa tarmoqqa almashish uchun Ethernet tarmogʻini uzing"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ aloqalar"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Tezlik va qamrovni yaxshilash maqsadida Google Fi xizmatiga W+ tarmoqlardan foydalanishi uchun ruxsat berish"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ tarmoq"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM kartalar"</string>
@@ -6423,6 +6459,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Kontaktlar qayerda saqlansin"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Chizib qidirish"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Ekrandagi kontent orqali qidirish uchun Asosiy tugmani yoki navigatsiya panelini bosib turing"</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Qurilma tafsilotlarini sozlash."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Ota-ona nazorati"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Asosiy raqamli qoidalar va ekran vaqti cheklovlari"</string>
@@ -6671,12 +6709,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Ekran qulfi kerak"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Ilova qulfini sozlashdan avval qurilmangizga PIN kod, grafik kalit yoki parol kiriting"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Ekran qulfini sozlash"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Barmoq izi yoki yuz bilan ochishni qoʻshing"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Barmoq izi bilan ochishni qoʻshing"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Yuz bilan ochishni qoʻshing"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Qulflangan ilovalarga xavfsiz va tezkor kiring"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Kiritish"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Kerak emas"</string>
@@ -6742,8 +6777,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Biometrik autentifikatsiyasiz transport vositalari, televizorlar va boshqa qurilmalarga tatbiq qilinadi"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Qurilmalararo ekran avtomatizatsiyasi qurilmangizda vazifalarni hatto u qulflangan boʻlsa ham bajarishga yordam beradi.\nAyrim televizorlar va avtomobillar kabi biometrik autentifikatsiyasiz qurilmalar uchun qurilmangiz qulfdan chiqarilishini talab qilishingiz mumkin. Xavfsizligingiz uchun "<annotation id="link">"vaqt limitini"</annotation>" istalgan vaqtda oʻzgartirishingiz mumkin."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Translatsiya identifikatori: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Audio oqimlar"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio quloqliklarida Auracast tinglash uchun bosing"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Yaqin-atrofda audio oqimlar topilmadi"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Parol"</string>
@@ -6754,8 +6788,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth yoqilmagan"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> tinglanmoqda"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Gapiring"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Bu qurilma audio ulashuvini dastaklamaydi"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Sozlamalar ochilmadi"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Xato"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Audio oqim qoʻshildi"</string>
