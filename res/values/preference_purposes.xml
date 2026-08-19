@@ -676,6 +676,7 @@
     <string name="mobile_network_auto_data_switching_purpose" translatable="false">If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.</string>
     <string name="mobile_network_data_roaming_switching_purpose" translatable="false">If enabled, allows the device to connect to data services when roaming outside your primary network area.</string>
     <string name="mobile_network_2g_network_protection_purpose" translatable="false">Whether 2G (Second Generation) mobile network protection is enabled to disable insecure 2G cellular connections.</string>
+    <string name="mobile_network_require_cellular_encryption_purpose" translatable="false">Whether cellular encryption is required to prevent unencrypted (null cipher) cellular connections.</string>
     <string name="device_state_bedtime_mode_screen_purpose" translatable="false">device_state_bedtime_mode_screen</string>
     <string name="device_state_dnd_mode_display_settings_purpose" translatable="false">device_state_dnd_mode_display_settings</string>
     <string name="device_state_dnd_mode_screen_purpose" translatable="false">device_state_dnd_mode_screen</string>

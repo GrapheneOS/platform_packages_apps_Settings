@@ -3317,6 +3317,39 @@
       "introducedVersion": "api_37"
     },
     {
+      "screenKey": "api_mobile_network_pref_screen",
+      "prefKey": "prf_require_cellular_encryption_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether cellular encryption is required to prevent unencrypted (null cipher) cellular connections.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device must support null cipher and integrity controls, and the feature must be enabled by device configuration."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_PHONE_STATE"
+        ],
+        "preconditions": [
+          "Cellular encryption settings cannot be changed while airplane mode is on.",
+          "The device must support null cipher and integrity controls, and the feature must be enabled by device configuration."
+        ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
       "screenKey": "api_my_device_info_pref_screen",
       "prefKey": "prf_build_number",
       "type": "AnyString",
