@@ -16,6 +16,7 @@
 package com.android.settings.spa.app.appinfo
 
 import android.app.AppInteractionManager
+import android.app.OnAppInteractionAccessChangedListener
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -32,8 +33,11 @@ import com.android.settingslib.spa.widget.preference.PreferenceModel
 import com.android.settingslib.spaprivileged.model.app.userHandle
 import com.android.settingslib.utils.StringUtil
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.mapLatest
 
 @Composable
 fun ManageAgentAppInteractionAccessPreference(app: ApplicationInfo) {
@@ -43,14 +47,33 @@ fun ManageAgentAppInteractionAccessPreference(app: ApplicationInfo) {
     val wrapper = remember(userContext) { AppInteractionManagerWrapperImpl(userContext) }
     val allowedCountFlow =
         remember(app.packageName, userContext, wrapper) {
-                flow {
-                        if (!AppInteractionAccessUtil.isAppInteractionAccessEnabled(userContext)) {
-                            emit(null)
-                        } else {
-                            emit(wrapper.getAllowedTargetAppsCount(app.packageName))
+                if (!AppInteractionAccessUtil.isAppInteractionAccessEnabled(userContext)) {
+                    flowOf(null)
+                } else {
+                    val appInteractionManager =
+                        checkNotNull(
+                            userContext.getSystemService(AppInteractionManager::class.java)
+                        ) {
+                            "AppInteractionManager service must exist when feature flag is enabled."
                         }
-                    }
-                    .flowOn(Dispatchers.Default)
+                    callbackFlow {
+                            val listener = OnAppInteractionAccessChangedListener { uid ->
+                                if (uid == app.uid) {
+                                    trySend(Unit)
+                                }
+                            }
+                            appInteractionManager.addAccessChangedListener(
+                                userContext.mainExecutor,
+                                listener,
+                            )
+                            trySend(Unit)
+                            awaitClose {
+                                appInteractionManager.removeAccessChangedListener(listener)
+                            }
+                        }
+                        .mapLatest { wrapper.getAllowedTargetAppsCount(app.packageName) }
+                        .flowOn(Dispatchers.Default)
+                }
             }
             .collectAsStateWithLifecycle(initialValue = null)
 

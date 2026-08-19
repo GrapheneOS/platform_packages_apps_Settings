@@ -16,6 +16,7 @@
 
 package com.android.settings.spa.app.appinfo
 
+import android.app.AppInteractionManager
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
@@ -49,19 +50,23 @@ class AppPermissionSummaryTest {
 
     private val mockPackageManager = mock<PackageManager>()
 
-    private var context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        mock.mockAsUser()
-        on { packageManager } doReturn mockPackageManager
-    }
+    private var context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            mock.mockAsUser()
+            on { packageManager } doReturn mockPackageManager
+            on { getSystemService(Context.APP_INTERACTION_SERVICE) } doReturn
+                mock<AppInteractionManager>()
+        }
 
     private val summaryRepository = AppPermissionSummaryRepository(context, APP)
 
     @Before
     fun setUp() {
-        mockSession = mockitoSession()
-            .mockStatic(PermissionsSummaryHelper::class.java)
-            .strictness(Strictness.LENIENT)
-            .startMocking()
+        mockSession =
+            mockitoSession()
+                .mockStatic(PermissionsSummaryHelper::class.java)
+                .strictness(Strictness.LENIENT)
+                .startMocking()
     }
 
     private fun mockGetPermissionSummary(
@@ -91,9 +96,10 @@ class AppPermissionSummaryTest {
 
         val (summary, enabled) = summaryRepository.flow.first()
 
-        assertThat(summary).isEqualTo(
-            context.getString(R.string.runtime_permissions_summary_no_permissions_requested)
-        )
+        assertThat(summary)
+            .isEqualTo(
+                context.getString(R.string.runtime_permissions_summary_no_permissions_requested)
+            )
         assertThat(enabled).isFalse()
     }
 
@@ -103,9 +109,10 @@ class AppPermissionSummaryTest {
 
         val (summary, enabled) = summaryRepository.flow.first()
 
-        assertThat(summary).isEqualTo(
-            context.getString(R.string.runtime_permissions_summary_no_permissions_granted)
-        )
+        assertThat(summary)
+            .isEqualTo(
+                context.getString(R.string.runtime_permissions_summary_no_permissions_granted)
+            )
         assertThat(enabled).isTrue()
     }
 
@@ -139,8 +146,6 @@ class AppPermissionSummaryTest {
     private companion object {
         const val PACKAGE_NAME = "package.name"
         const val PERMISSION = "Storage"
-        val APP = ApplicationInfo().apply {
-            packageName = PACKAGE_NAME
-        }
+        val APP = ApplicationInfo().apply { packageName = PACKAGE_NAME }
     }
 }
