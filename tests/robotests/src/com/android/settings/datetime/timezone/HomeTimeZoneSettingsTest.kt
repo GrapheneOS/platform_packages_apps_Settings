@@ -16,7 +16,9 @@
 
 package com.android.settings.datetime.timezone
 
+import android.Manifest
 import android.content.Context
+import android.content.Intent
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.datetime.timezone.model.TimeZoneData
 import com.google.common.truth.Truth.assertThat
@@ -24,9 +26,12 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentCaptor
 import org.mockito.Mock
 import org.mockito.Mockito.doNothing
+import org.mockito.Mockito.eq
 import org.mockito.Mockito.spy
+import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when`
 import org.mockito.junit.MockitoJUnit
 import org.robolectric.RobolectricTestRunner
@@ -43,7 +48,7 @@ class HomeTimeZoneSettingsTest {
 
     @Before
     fun setUp() {
-        mContext = ApplicationProvider.getApplicationContext()
+        mContext = spy(ApplicationProvider.getApplicationContext() as Context)
         mHomeTimeZoneSettings = spy(HomeTimeZoneSettings())
 
         doNothing().`when`(mHomeTimeZoneSettings).finish()
@@ -72,5 +77,22 @@ class HomeTimeZoneSettingsTest {
         mHomeTimeZoneSettings.mSelectedTimeZoneId = "America/Los_Angeles"
 
         assertThat(mHomeTimeZoneSettings.isHomeTimeZoneEnabled()).isTrue()
+    }
+
+    @Test
+    fun setHomeTimeZone_validTimeZone_shouldSendBroadcastWithPermission() {
+        mHomeTimeZoneSettings.mSelectedTimeZoneId = null
+
+        mHomeTimeZoneSettings.setHomeTimeZone("America/Los_Angeles")
+
+        val intentCaptor = ArgumentCaptor.forClass(Intent::class.java)
+        verify(mContext).sendBroadcast(
+            intentCaptor.capture(),
+            eq(Manifest.permission.READ_HOME_TIME_ZONE)
+        )
+        val intent = intentCaptor.value
+        assertThat(intent.action).isEqualTo(Intent.ACTION_HOME_TIME_ZONE_CHANGED)
+        assertThat(intent.getStringExtra(Intent.EXTRA_HOME_TIME_ZONE_ID))
+            .isEqualTo("America/Los_Angeles")
     }
 }
