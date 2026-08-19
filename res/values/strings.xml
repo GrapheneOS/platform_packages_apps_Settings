@@ -16682,6 +16682,8 @@
     <!-- Auracast mic tile service -->
     <!-- Title for the Quick Settings tile and setup screen for broadcasting voice via Auracast [CHAR LIMIT=30] -->
     <string name="auracast_mic_title">Voice broadcast</string>
+    <!-- Subheader for the setup screen for broadcasting voice via Auracast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_subheader">Broadcast your voice to nearby users with your device microphone</string>
     <!-- Title for the setting to make the voice broadcast private, requiring a password [CHAR LIMIT=30] -->
     <string name="auracast_mic_private_channel">Private channel</string>
     <!-- Summary for the setting to make the voice broadcast private [CHAR LIMIT=NONE] -->
