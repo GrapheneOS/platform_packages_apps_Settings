@@ -58,8 +58,6 @@
     <string name="radioInfo_service_in">In Service</string>
     <!-- Phone Info screen. Status label.  Used for diagnostic info screens, precise translation isn't needed -->
     <string name="radioInfo_service_out">Out of Service</string>
-    <!-- Phone Info screen. Status label.  Used for diagnostic info screens, precise translation isn't needed -->
-    <string name="radioInfo_service_off">Radio Off</string>
 
     <!-- Phone Info screen. Status label.  Used for diagnostic info screens, precise translation isn't needed -->
     <string name="radioInfo_roaming_in">Roaming</string>
@@ -1244,8 +1242,6 @@
     <string name="security_settings_biometric_preference_summary_both_fp_multiple">Face and fingerprints added</string>
     <!-- Message shown in summary field of biometric settings when face is enrolled, and a single fingerprintis enrolled. [CHAR LIMIT=66]-->
     <string name="security_settings_biometric_preference_summary_both_fp_single">Face and fingerprint added</string>
-    <!-- Biometric category title - biometric options for unlocking the device. [CHAR LIMIT=50] -->
-    <string name="biometric_settings_category_ways_to_unlock">Ways to unlock</string>
     <!-- Biometric category title - biometric options for unlocking the device. [CHAR LIMIT=60] -->
     <string name="biometric_settings_category_use_face_fingerprint">Use face or fingerprint to</string>
     <!-- Text shown on a toggle which allows or disallows the device to use biometric for authentication. [CHAR LIMIT=50] -->
@@ -1516,8 +1512,6 @@
     <string name="private_space_face_enroll_introduction_info_less_secure">Using your face to unlock your private space may be less secure than a strong pattern, PIN, or password</string>
     <!-- Text shown on the details of a toggle which disables/enables face unlock for private space, depending if the user's eyes are open. [CHAR LIMIT=NONE] -->
     <string name="private_space_face_settings_require_attention_details">To unlock private space, your eyes must be open. For best results, take off sunglasses.</string>
-    <!-- Biometric category title - biometric options for unlocking the device. [CHAR LIMIT=50] -->
-    <string name="private_space_category_ways_to_unlock">Ways to unlock</string>
     <!-- Summary for one lock when device screen lock is used as private profile lock. [CHAR LIMIT=40] -->
     <string name="private_space_screen_lock_summary">Same as device screen lock</string>
     <!-- Dialog title to choose a new lock for Private Space. [CHAR LIMIT=50] -->
@@ -1764,8 +1758,6 @@
     <!-- Message shown in screen lock picker while setting up the backup/fallback screen lock method for biometrics. Users can choose to use this method to unlock the screen instead of biometrics, or when biometrics are not accepted. [CHAR LIMIT=80] [BACKUP_MESSAGE_ID=2799884038398627882] -->
     <string name="lock_settings_picker_biometric_message">Choose your backup screen lock method</string>
 
-    <!-- Text shown on the screen lock menu. This text is letting the user know that their IT admin can't reset their screen lock if they forget it. [CHAR LIMIT=100] -->
-    <string name="lock_settings_picker_admin_restricted_personal_message">If you forget your screen lock, your IT admin can\u2019t reset it.</string>
     <!-- Text shown on the screen lock menu. This text is letting the user know that they can choose to set another lock that would be specifically for their work apps. [CHAR LIMIT=100] -->
     <string name="lock_settings_picker_admin_restricted_personal_message_action">Set a separate work lock</string>
 
@@ -1886,12 +1878,8 @@
 
     <!-- Content of the dialog shown when the user removes the device lock of unknown type [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_content_unknown">"Device protection features will not work without your screen lock."</string>
-    <!-- Content of the dialog shown when the user removes the device lock of unknown type and the user has fingerprints enrolled [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint">"Device protection features will not work without your screen lock.<xliff:g id="empty_line">\n\n</xliff:g>This also deletes the fingerprint model stored on your device. You won\u2019t be able to use your fingerprint for authentication in apps."</string>
     <!-- Content of the dialog shown when the user removes the device lock of unknown type and the user has face enrolled [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_content_unknown_face">"Device protection features will not work without your screen lock.<xliff:g id="empty_line">\n\n</xliff:g>Your face model will also be permanently and securely deleted. You won\u2019t be able to use your face for authentication in apps."</string>
-    <!-- Content of the dialog shown when the user removes the device lock of unknown type and the user has face authentication and fingerprint enrolled [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint">"Device protection features will not work without your screen lock.<xliff:g id="empty_line">\n\n</xliff:g>This deletes the fingerprint model stored on your device. Your face model will also be permanently and securely deleted. You won\u2019t be able to use your face or fingerprint for authentication in apps."</string>
     <!-- Content of the dialog shown when the user removes any device screenlock and there are apps with auth-bound keys that will be affected [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_content_authbound_keys">"Your screen lock will be removed.<xliff:g id="empty_line">\n\n</xliff:g>Tap to pay won\u2019t be available.<xliff:g id="empty_line">\n\n</xliff:g>Wallet, payment, and other apps that require authentication may not work properly."</string>
     <!-- Content of the dialog shown when the user removes any device screen lock and the user has fingerprints enrolled and there are apps with auth-bound keys that will be affected [CHAR LIMIT=NONE] -->
@@ -4327,8 +4315,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_off">Hotspot on</string>
     <!-- Tethering setting summary when Wi-Fi hotspot is off and tether is on [CHAR LIMIT=NONE]-->
     <string name="tether_settings_summary_hotspot_off_tether_on">Tethering</string>
-    <!-- Tethering controls, footer note displayed when tethering is disabled because Data Saver mode is on [CHAR LIMIT=none]-->
-    <string name="tether_settings_disabled_on_data_saver">"Can\u2019t tether or use portable hotspots while Data Saver is on"</string>
 
     <!-- Tethering setting summary when only Wi-Fi hotspot is on [CHAR LIMIT=NONE]-->
     <string name="tether_settings_summary_hotspot_only">Hotspot only</string>
@@ -4790,8 +4776,6 @@
     <string name="lockpattern_settings_title">Unlock pattern</string>
     <!-- Security & location settings screen, setting check box title if the unlock pattern MUST be drawn everytime they turn on the screen -->
     <string name="lockpattern_settings_enable_title">Require pattern</string>
-    <!-- Security & location settings screen, setting summary for the checkbox "Require pattern" -->
-    <string name="lockpattern_settings_enable_summary">Must draw pattern to unlock screen</string>
     <!-- Security & location settings screen, setting check box title. This setting controls whether a visible green line is drawn as the users move their finger around while drawing the unlock pattern.  If checked, this line is drawn.  If unchecked, there is nothing drawn so the users do not reveal their pattern while they unlock the phone.-->
     <string name="lockpattern_settings_enable_visible_pattern_title">Make pattern visible</string>
     <!-- Security & location settings screen, setting check box title. This setting disables animations when entering the PIN.-->
@@ -5758,8 +5742,6 @@
     <string name="accessibility_settings_summary">Display, interaction, audio</string>
     <!-- Settings title for a brief version of Vision-Related Accessibility Settings. Displayed in Setup Wizard only. [CHAR LIMIT=35] -->
     <string name="vision_settings_title">Vision Settings</string>
-    <!-- Settings description for a brief version of Vision-Related Accessibility Settings. Tells the user that they can adjust these settings now to help them through the remainder of the Setup Wizard and that they can later be changed in Settings. Displayed in Setup Wizard only. [CHAR LIMIT=none] -->
-    <string name="vision_settings_description">You can customize this device to fit your needs. These accessibility features can be changed later in Settings.</string>
     <!-- Label for suggested action which will allow the user to change the font size and other accessibility settings. [CHAR LIMIT=40] -->
     <string name="vision_settings_suggestion_title">Change font size</string>
     <!-- Title for the accessibility preference category of screen reader services and settings. [CHAR LIMIT=50] -->
@@ -6505,8 +6487,6 @@
     <string name="accessibility_vibration_settings_state_on">On / Control vibration levels for calls, notifications, and alarms</string>
     <!-- "Vibration & haptics" preference's state when disabled. This text is shown next to the "Vibration & haptics" preference title. [CHAR LIMIT=NONE] -->
     <string name="accessibility_vibration_settings_state_off">Off / Control vibration levels for calls, notifications, and alarms</string>
-    <!-- Summary for vibration preference shown when it is disabled because the device is in silent mode. [CHAR LIMIT=NONE] -->
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary">Setting disabled because device is set to silent</string>
     <!-- Title for the category of preferences to configure device vibrations related to calls. [CHAR LIMIT=NONE] -->
     <string name="accessibility_call_vibration_category_title">Calls</string>
     <!-- Title for the category of preferences to configure device vibrations related to notifications and alarms. [CHAR LIMIT=NONE] -->
@@ -6773,8 +6753,6 @@
     <string name="reduce_bright_colors_shortcut_title">Extra dim shortcut</string>
     <!-- Title for Reduce Brightness feature footer. [CHAR LIMIT=35] -->
     <string name="reduce_bright_colors_about_title">About extra dim</string>
-    <!-- Intro that describes Reduce Brightness. [CHAR LIMIT=NONE] -->
-    <string name="reduce_bright_colors_preference_intro_text">Make your screen dimmer so it\u2019s more comfortable to read</string>
     <!-- Title for setting the brightness intensity of the display using Reduce Brightness. [CHAR LIMIT=NONE] -->
     <string name="reduce_bright_colors_intensity_preference_title">Intensity</string>
     <!-- Start label for slider that reduces the brightness intensity of the display using Extra Dim. [CHAR LIMIT=NONE] -->
@@ -7305,8 +7283,6 @@
     <string name="battery_last_full_charge">Last full charge</string>
     <!-- Title for usage time that full charge lasts. [CHAR LIMIT=60] -->
     <string name="battery_full_charge_last">Full charge lasts about</string>
-    <!-- Description for text in battery footer. [CHAR LIMIT=NONE] -->
-    <string name="battery_footer_summary">Remaining battery life is approximate and can change based on usage</string>
     <!-- Title for battery usage amount by this app. [CHAR LIMIT=80] -->
     <string name="battery_detail_power_usage">Battery usage</string>
 
@@ -7361,8 +7337,6 @@
     <!-- Battery saver: Label for preference to indicate there is a percentage based schedule [CHAR_LIMIT=40] -->
     <string name="battery_saver_auto_percentage">Based on percentage</string>
 
-    <!-- Battery saver: Summary for preference to describe what is meant by a routine based schedule [CHAR_LIMIT=NONE] -->
-    <string name="battery_saver_auto_routine_summary">Battery Saver turns on if your battery is likely to run out before your next typical charge</string>
 
     <!-- Battery saver: Label for seekbar to change battery saver threshold [CHAR_LIMIT=40] -->
     <string name="battery_saver_auto_percentage_summary">Will turn on at <xliff:g id="percent" example="52%">%1$s</xliff:g></string>
@@ -7379,8 +7353,6 @@
     <!-- Battery Saver: Title for sticky battery saver preference with percentage [CHAR_LIMIT=60] -->
     <string name="battery_saver_sticky_title_percentage">Turn off at <xliff:g id="battery_percentage" example="80%">%1$s</xliff:g></string>
 
-    <!-- Battery Saver: Description for sticky battery saver preference [CHAR_LIMIT=NONE] -->
-    <string name="battery_saver_sticky_description_new">Battery Saver turns off when battery charges above <xliff:g id="battery_percentage" example="80%">%1$s</xliff:g></string>
 
     <!-- Battery saver: Label for seekbar to change battery saver threshold [CHAR_LIMIT=40] -->
     <string name="battery_saver_seekbar_title"><xliff:g id="percent">%1$s</xliff:g></string>
@@ -7559,22 +7531,11 @@
 
     <!-- Voice input/output settings -->
     <skip />
-    <!-- Title of setting on main settings screen. This item will take the user to the screen to tweak settings related to speech functionality -->
-    <string name="voice_input_output_settings">Voice input &amp; output</string>
-    <!-- Main voice input/output settings screen title -->
-    <string name="voice_input_output_settings_title">Voice input &amp; output settings</string>
     <!-- Title of voice search settings list item within voice input/output settings -->
     <string name="voice_search_settings_title">Voice search</string>
 
     <!-- Voice input settings -->
     <skip />
-    <!-- [CHAR_LIMIT=NONE] Name of the settings item to open the voice input settings. -->
-    <string name="voice_input_settings">Voice input settings</string>
-    <!-- [CHAR_LIMIT=NONE] Title of the screen of the voice input settings -->
-    <string name="voice_input_settings_title">Voice input</string>
-    <!-- [CHAR LIMIT=50] The text for the settings section in which users select
-         a voice interaction or recognition service to use. -->
-    <string name="voice_service_preference_section_title">Voice input services</string>
     <!-- [CHAR LIMIT=NONE] The summary text for the voice service preference that is
          a full voice interaction service.  This is something that provides interactive
          voice control of applications; for example you can tell it commands to have it
@@ -7585,13 +7546,6 @@
          speech to text conversions that applications can use when they want to allow you
          to provide text to them through your voice (instead of with a keyboard). -->
     <string name="voice_recognizer_preference_summary">Simple speech to text</string>
-    <!-- [CHAR_LIMIT=NONE] Warning message about security implications of enabling a
-         voice interaction service, displayed as a dialog
-         message when the user selects to enable a service. -->
-    <string name="voice_interaction_security_warning">This voice input service will be able to
-        perform always-on voice monitoring and control voice enabled applications on your
-        behalf.  It comes from the <xliff:g id="voice_input_service_app_name">%s</xliff:g>
-        application.  Enable the use of this service?</string>
 
     <!-- On-device recognition settings -->
     <skip />
@@ -7746,8 +7700,6 @@
     <string name="cellular_identifier_imei_recorded">IMEI recorded</string>
     <!-- Cellular identifier suci[CHAR LIMIT=NONE]-->
     <string name="cellular_identifier_suci_recorded">SUCI recorded</string>
-    <!-- Cellular security encrypted network information [CHAR LIMIT=NONE]-->
-    <string name="cellular_security_encrypted_network">Connected to encrypted network</string>
     <!-- Cellular security unencrypted network information [CHAR LIMIT=NONE]-->
     <string name="cellular_security_unencrypted_network">Connected to unencrypted network</string>
     <!-- Network security alert type downgrade [CHAR LIMIT=NONE]-->
@@ -9203,8 +9155,6 @@
     <string name="keywords_default_apps">apps, default</string>
     <string name="keywords_ignore_optimizations">ignore optimizations, doze, app standby</string>
     <string name="keywords_color_mode">vibrant, RGB, sRGB, color, natural, standard</string>
-    <!-- Search keyword for "screen resolution" settings [CHAR_LIMIT=NONE]-->
-    <string name="keywords_screen_resolution">FHD, QHD, resolution, 1080p, 1440p</string>
     <string name="keywords_color_temperature">color, temperature, D65, D73, white, yellow, blue, warm, cool</string>
     <string name="keywords_lockscreen">slide to unlock, password, pattern, PIN</string>
     <!-- Search keyword for App pinning Settings [CHAR LIMIT=NONE] -->
@@ -10330,8 +10280,6 @@
     <!-- [CHAR LIMIT=150] Notification Importance title: normal importance level summary -->
     <string name="notification_channel_summary_default">May ring or vibrate based on device settings</string>
 
-    <!-- [CHAR LIMIT=150] Notification Importance title: high importance level summary -->
-    <string name="notification_channel_summary_high">When device is unlocked, show notifications as a banner across the top of the screen</string>
 
     <!-- [CHAR LIMIT=100] Label for on/off toggle -->
     <string name="notification_switch_label">All \"<xliff:g id="app_name" example="Android Services">%1$s</xliff:g>\" notifications</string>
@@ -11171,8 +11119,6 @@
     <string name="screen_pinning_switch_off_text">Off</string>
     <!-- [CHAR LIMIT=28] Screen pinning title -->
     <string name="screen_pinning_title">App pinning</string>
-    <!-- [CHAR LIMIT=none] Screen pinning introduction -->
-    <string name="app_pinning_intro">App pinning allows you to keep the current app in view until you unpin it. This feature can be used, for example, to let a trusted friend play a specific game.</string>
     <!-- [CHAR LIMIT=none] Screen pinning description -->
     <string name="screen_pinning_description">
         <![CDATA[
@@ -11962,8 +11908,6 @@
     <!-- Summary for the "flash" preference to determine whether a flash is shown on screen when an assistant accesses the contents of the screeen. [CHAR LIMIT=NONE] -->
     <string name="assist_flash_summary">Flash edges of screen when assist app accesses text from screen or screenshot</string>
 
-    <!-- Footer text in the manage assist screen. [CHAR LIMIT=NONE] -->
-    <string name="assist_footer">Assist apps can help you based on information from the screen you\u2019re viewing. Some apps support both launcher and voice input services to give you integrated assistance.</string>
 
     <!-- Label for average memory use section [CHAR LIMIT=30] -->
     <string name="average_memory_use">Average memory use</string>
@@ -12297,8 +12241,6 @@
     <string name="screen_zoom_title">Display size</string>
     <!-- Short summary for Magnification gesture. Lets the user know that this makes items on screen larger or smaller. Appears in the accessibility portion of Setup Wizard. [CHAR LIMIT=NONE] -->
     <string name="screen_zoom_short_summary">Make everything bigger or smaller</string>
-    <!-- Keywords for setting that controls screen zoom (e.g. how large interface elements appear). [CHAR LIMIT=NONE] -->
-    <string name="screen_zoom_keywords">display density, screen zoom, scale, scaling</string>
     <!-- Title of the screen zoom preview activity. -->
     <string name="screen_zoom_preview_title">Preview</string>
     <!-- Description for the button that makes interface elements smaller. [CHAR_LIMIT=NONE] -->
@@ -13160,8 +13102,6 @@
     <string name="one_handed_mode_swipe_down_category">Swipe down to</string>
     <!-- Category title for one handed use the shortcut [CHAR_LIMIT=60] -->
     <string name="one_handed_mode_use_shortcut_category">Use the shortcut to</string>
-    <!-- One-handed mode intro Text [CHAR_LIMIT=NONE] -->
-    <string name="one_handed_mode_intro_text">Pull down the top half of your screen so it\u2019s easier to reach with one hand</string>
     <!-- One-handed mode Intro Text [CHAR_LIMIT=NONE] -->
     <string name="one_handed_mode_footer_text">
         <b>How to use one-handed mode</b>\n
@@ -13178,14 +13118,10 @@
     <string name="one_handed_action_show_notification_summary">Notifications and settings will appear.</string>
     <!-- One-handed mode Intro text for gesture navigation [CHAR_LIMIT=NONE] -->
 
-    <!-- Summary text for ambient display double tap [CHAR LIMIT=NONE]-->
-    <string name="ambient_display_summary">To check time, notifications, and other info, double-tap your screen.</string>
 
     <!-- Preference and settings suggestion title text for display wake-up gesture [CHAR LIMIT=60]-->
     <string name="ambient_display_wake_screen_title">Wake up display</string>
 
-    <!-- Summary text for ambient display tap [CHAR LIMIT=NONE]-->
-    <string name="ambient_display_tap_screen_summary">To check time, notifications, and other info, tap your screen.</string>
 
     <!-- Preference title to enable feature for calling emergency services at panic/distress moments[CHAR_LIMIT=60]-->
     <string name="emergency_gesture_screen_title">Emergency SOS</string>
@@ -14193,8 +14129,6 @@
     <string name="register_automatically">Automatic registration\u2026</string>
     <!-- Mobile network settings screen, dialog message title when user selects the Data roaming check box [CHAR LIMIT=120] -->
     <string name="roaming_alert_title">Allow data roaming?</string>
-    <!-- Mobile network settings screen, message asking the user to check their pricing with their Carrier, when enabling Data roaming. [CHAR LIMIT=NONE] -->
-    <string name="roaming_check_price_warning">Check with your network provider for pricing.</string>
 
     <!-- Summary to show the current network mode is invalid. [CHAR LIMIT=NONE]-->
     <string name="mobile_network_mode_error">Invalid Network Mode <xliff:g id="networkModeId" example="0">%1$d</xliff:g>. Ignore.</string>
@@ -14846,8 +14780,6 @@
     <!-- Power menu setting privacy no secure screen lock set [CHAR_LIMIT=NONE] -->
     <string name="lockscreen_privacy_not_secure">To use, first set a screen lock</string>
 
-    <!-- Power menu explanation to press power and volume up to show power menu. [CHAR LIMIT=NONE] -->
-    <string name="power_menu_power_volume_up_hint">Power menu:\nPress the power button and the volume up button at the same time</string>
     <!-- Power menu explanation where to find prevent ringing option. [CHAR LIMIT=NONE] -->
     <string name="power_menu_power_prevent_ringing_hint">Prevent ringing:\nPress a volume button for the shortcut</string>
 
@@ -15477,8 +15409,6 @@
     <string name="flash_notifications_summary_off">Off / Get alerted with a camera or screen flash for notifications and alarms</string>
     <!-- Summary of the Flash Notifications preference if any flash alerts (camera flash or camera flash) is on. [CHAR LIMIT=NONE] -->
     <string name="flash_notifications_summary_on">On / Get alerted with a camera or screen flash for notifications and alarms</string>
-    <!-- Introduction in Flash Notifications page to introduce flash notifications feature. [CHAR LIMIT=NONE]  -->
-    <string name="flash_notifications_intro">Flash the camera light or the screen when you receive notifications or when alarms sound</string>
     <!-- Introduction in Flash Notifications page to introduce flash notifications feature without camera flash option. [CHAR LIMIT=NONE]  -->
     <string name="flash_notifications_intro_without_camera_flash">Flash the screen when you receive notifications or when alarms sound</string>
     <!-- Notes in Flash Notifications page footer for something should be aware. [CHAR LIMIT=NONE]  -->
@@ -15705,8 +15635,6 @@
     <string name="audio_sharing_stream_password_title">Password</string>
     <!-- Title for stream compatibility on audio sharing page, under stream settings group [CHAR LIMIT=none]-->
     <string name="audio_sharing_stream_compatibility_title">Improve compatibility</string>
-    <!-- Description for stream compatibility on audio sharing page [CHAR LIMIT=none]-->
-    <string name="audio_sharing_stream_compatibility_description">Helps some devices, like hearing aids, connect by reducing audio quality</string>
     <!-- Description for stream compatibility on audio sharing page when audio sharing is on [CHAR LIMIT=none] [BACKUP_MESSAGE_ID=2586408353546825682] -->
     <string name="audio_sharing_stream_compatibility_disabled_description">Turn off the audio sharing to change settings</string>
     <!-- Title for nearby audio group on audio sharing page [CHAR LIMIT=none]-->
@@ -15781,8 +15709,6 @@
     <string name="audio_sharing_connect_button_label">Connect</string>
     <!-- Text for sharing audio stop state [CHAR LIMIT=none]-->
     <string name="audio_sharing_sharing_stopped_label">Audio sharing stopped</string>
-    <!-- Title for audio sharing confirm dialog [CHAR LIMIT=none]-->
-    <string name="audio_sharing_confirm_dialog_title">Connect a compatible device</string>
     <!-- Text for audio sharing switch active device button [CHAR LIMIT=none]-->
     <string name="audio_sharing_switch_active_button_label">Switch to <xliff:g example="My buds" id="device_name">%1$s</xliff:g></string>
     <!-- Content for audio sharing progress dialog when starting audio stream [CHAR LIMIT=none]-->
