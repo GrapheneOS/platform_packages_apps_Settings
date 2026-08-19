@@ -1170,4 +1170,7 @@
 
     <!-- Action name for the firmware update activity -->
     <string name="config_firmware_update_action" translatable="false">com.google.android.desktop.fwupd.SETTINGS_ENTRY</string>
+    <!-- Whether to hide Network & internet menu in retail demo mode. -->
+    <bool name="config_hide_network_and_internet_in_demo_mode">false</bool>
+
 </resources>
