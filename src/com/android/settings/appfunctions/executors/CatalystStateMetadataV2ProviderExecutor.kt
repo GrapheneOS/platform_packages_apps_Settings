@@ -65,8 +65,7 @@ class CatalystStateMetadataV2ProviderExecutor(private val context: Context) : De
         LocalCatalystV2Provider(
             context = context,
             readPermissionChecker = ApiPermissionChecker.alwaysAllow<Any>(),
-            setPreferencesPermissionChecker =
-                ApiPermissionChecker.alwaysAllow<SetPreferencesRequest>(),
+            writePermissionChecker = ApiPermissionChecker.alwaysAllow<SetPreferencesRequest>(),
         )
 
     override suspend fun execute(

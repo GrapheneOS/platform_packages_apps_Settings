@@ -44,6 +44,7 @@ import com.android.settings.appfunctions.executors.CatalystStateMetadataProvider
 import com.android.settings.appfunctions.executors.CatalystStateMetadataV2ProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateSetterExecutor
+import com.android.settings.appfunctions.executors.CatalystStateSetterV2Executor
 import com.android.settings.appfunctions.executors.DeviceStateExecutor
 import com.android.settings.flags.Flags
 import com.android.settings.metrics.AppFunctionMetricsLogger
@@ -134,8 +135,13 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
     }
 
     open val deviceStateSetterExecutors: List<DeviceStateExecutor> by lazy {
+        val catalystSetterExecutor = if (Flags.catalystSchema26q4()) {
+            CatalystStateSetterV2Executor(applicationContext)
+        } else {
+            CatalystStateSetterExecutor(applicationContext)
+        }
         listOf(
-            CatalystStateSetterExecutor(applicationContext),
+            catalystSetterExecutor,
             AndroidApiStateSetterExecutor(applicationContext),
         )
     }
