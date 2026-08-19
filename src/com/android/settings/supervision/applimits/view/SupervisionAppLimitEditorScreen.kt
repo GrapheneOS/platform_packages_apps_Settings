@@ -148,18 +148,49 @@ open class SupervisionAppLimitEditorScreen :
                 context.findPreference<SelectorWithWidgetPreference>(
                     SupervisionAppLimitEditorSetLimitPreference.KEY
                 )
+
+            val unlimitedTimePreference =
+                if (Flags.enableSupervisionModes()) {
+                    context.findPreference<SelectorWithWidgetPreference>(
+                        SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+                    )
+                } else {
+                    null
+                }
+
             val selectorClickListener =
                 SelectorWithWidgetPreference.OnClickListener { widgetPreference ->
+                    if (Flags.enableSupervisionModes()) {
+                        unlimitedTimePreference?.isChecked = false
+                        unlimitedTimePreference?.summary = null
+                    }
+
                     if (widgetPreference.key == SupervisionAppLimitEditorNoLimitPreference.KEY) {
                         updateLimitPolicy(PackageUsagePolicy.TYPE_ALLOWED)
                     } else if (
                         widgetPreference.key == SupervisionAppLimitEditorSetLimitPreference.KEY
                     ) {
                         updateLimitPolicy(PackageUsagePolicy.TYPE_TIME_LIMIT)
+                    } else if (
+                        Flags.enableSupervisionModes() &&
+                            widgetPreference.key ==
+                                SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+                    ) {
+                        unlimitedTimePreference?.isChecked = true
+                        unlimitedTimePreference?.summary =
+                            context.getString(
+                                R.string.supervision_app_limit_editor_unlimited_time_summary
+                            )
+
+                        noLimitPreference?.isChecked = false
+                        setLimitPreference?.isChecked = false
                     }
                 }
             noLimitPreference?.setOnClickListener(selectorClickListener)
             setLimitPreference?.setOnClickListener(selectorClickListener)
+            if (Flags.enableSupervisionModes()) {
+                unlimitedTimePreference?.setOnClickListener(selectorClickListener)
+            }
 
             context.lifecycleScope.launch {
                 fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
@@ -227,6 +258,14 @@ open class SupervisionAppLimitEditorScreen :
                 currentPolicy == null
 
         val isLimitSet = currentPolicy?.getType() == PackageUsagePolicy.TYPE_TIME_LIMIT
+        val unlimitedTimePreference =
+            if (Flags.enableSupervisionModes()) {
+                context.findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+                )
+            } else {
+                null
+            }
 
         allowSwitchPreference?.let {
             it.isChecked = isAppAllowed
@@ -266,6 +305,10 @@ open class SupervisionAppLimitEditorScreen :
             } else {
                 it.summary = null
             }
+        }
+
+        if (Flags.enableSupervisionModes()) {
+            unlimitedTimePreference?.isVisible = isAppAllowed
         }
     }
 
@@ -363,6 +406,9 @@ open class SupervisionAppLimitEditorScreen :
                     +SupervisionAppLimitEditorNoLimitPreference()
                     +SupervisionAppLimitEditorSetLimitPreference()
                     +SupervisionAppLimitEditorTimePickerPreference()
+                    if (Flags.enableSupervisionModes()) {
+                        +SupervisionAppLimitEditorUnlimitedTimePreference()
+                    }
                 }
             +UntitledPreferenceCategoryMetadata(
                 key = APP_DETAILS_CATEGORY_KEY,
