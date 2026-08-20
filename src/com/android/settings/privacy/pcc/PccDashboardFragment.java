@@ -61,14 +61,32 @@ public class PccDashboardFragment extends DashboardFragment {
 
     private static final String TAG = "PccDashboardFragment";
 
-    private static final String PREF_KEY_ENABLE_TOGGLE = "pcc_audit_log_enable_toggle";
-    private static final String PREF_KEY_SCOPE_CATEGORY = "pcc_audit_log_scope_category";
-    private static final String PREF_KEY_SCOPE_LIMITED = "pcc_audit_log_scope_limited";
-    private static final String PREF_KEY_SCOPE_EXTENSIVE = "pcc_audit_log_scope_extensive";
-    private static final String PREF_KEY_DOWNLOAD_CATEGORY = "pcc_audit_log_download_category";
-    private static final String PREF_KEY_SUMMARY_CATEGORY = "pcc_audit_log_summary_category";
-    private static final String PREF_KEY_NO_LOGS = "pcc_log_viewer_no_logs";
-    private static final String PREF_KEY_BANNER = "pcc_audit_log_download_banner";
+    @VisibleForTesting
+    public static final String PREF_KEY_ENABLE_TOGGLE = "pcc_audit_log_enable_toggle";
+
+    @VisibleForTesting
+    public static final String PREF_KEY_SCOPE_CATEGORY = "pcc_audit_log_scope_category";
+
+    @VisibleForTesting
+    public static final String PREF_KEY_SCOPE_LIMITED = "pcc_audit_log_scope_limited";
+
+    @VisibleForTesting
+    public static final String PREF_KEY_SCOPE_EXTENSIVE = "pcc_audit_log_scope_extensive";
+
+    @VisibleForTesting
+    public static final String PREF_KEY_DOWNLOAD_CATEGORY = "pcc_audit_log_download_category";
+
+    @VisibleForTesting
+    public static final String PREF_KEY_SUMMARY_CATEGORY = "pcc_audit_log_summary_category";
+
+    @VisibleForTesting
+    public static final String PREF_KEY_SUMMARY_ENTRY = "pcc_audit_log_summary_entry";
+
+    @VisibleForTesting
+    public static final String PREF_KEY_NO_LOGS = "pcc_log_viewer_no_logs";
+
+    @VisibleForTesting
+    public static final String PREF_KEY_BANNER = "pcc_audit_log_download_banner";
     private static final String EXPORT_FILE_NAME_FORMAT = "pcc_audit_logs_%s.json";
     private static final String TIMESTAMP_PATTERN = "yyyyMMdd_HHmmss";
     private static final String MIME_TYPE_JSON = "application/json";
@@ -117,10 +135,11 @@ public class PccDashboardFragment extends DashboardFragment {
         if (mViewModelFactory == null) {
             PccSandboxManagerWrapper wrapper = new PccSandboxManagerWrapper(getContext());
             mViewModelFactory =
-                    new PccDashboardViewModel.Factory(requireActivity().getApplication(), wrapper);
+                    new PccDashboardViewModelImpl.Factory(
+                            requireActivity().getApplication(), wrapper);
         }
         mDashboardViewModel =
-                new ViewModelProvider(this, mViewModelFactory).get(PccDashboardViewModel.class);
+                new ViewModelProvider(this, mViewModelFactory).get(PccDashboardViewModelImpl.class);
 
         setupPreferences();
         observeViewModel();
@@ -326,7 +345,8 @@ public class PccDashboardFragment extends DashboardFragment {
             new BaseSearchIndexProvider(R.xml.pcc_audit_log_dashboard) {
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {
-                    return Flags.privacyDashboardPccAuditLogsEnabled()
+                    return !Flags.pccKotlinMigrationEnabled()
+                            && Flags.privacyDashboardPccAuditLogsEnabled()
                             && android.app.privatecompute.flags.Flags
                                     .enablePccAuditabilityUpdates();
                 }

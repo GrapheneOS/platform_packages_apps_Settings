@@ -87,7 +87,7 @@ public class PccDashboardFragmentTest {
 
         mFragment = new PccDashboardFragment();
         mFragment.mViewModelFactory =
-                new PccDashboardViewModel.Factory(
+                new PccDashboardViewModelImpl.Factory(
                         mActivity.getApplication(), mSandboxManagerWrapper);
         mActivity
                 .getSupportFragmentManager()
@@ -95,7 +95,7 @@ public class PccDashboardFragmentTest {
                 .add(android.R.id.content, mFragment)
                 .commitNow();
 
-        mViewModel = new ViewModelProvider(mFragment).get(PccDashboardViewModel.class);
+        mViewModel = new ViewModelProvider(mFragment).get(PccDashboardViewModelImpl.class);
         ShadowLooper.idleMainLooper();
     }
 

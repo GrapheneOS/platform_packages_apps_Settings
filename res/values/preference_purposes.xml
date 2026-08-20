@@ -865,6 +865,7 @@
     <string name="health_connect_purpose" translatable="false">Links to Health Connect settings to manage health and fitness data sharing.</string>
     <string name="location_data_sharing_updates_purpose" translatable="false">Links to updates about how apps share location data.</string>
     <string name="privacy_location_access_purpose" translatable="false">Links to general location settings.</string>
+    <string name="pcc_dashboard_screen_purpose" translatable="false">Allows users to review, configure, download, and clear logs of data leaving Private Compute Core.</string>
     <!-- Privacy controls screen end -->
     <string name="app_security_subpage_screen_purpose" translatable="false">Displays app security status and scanning information from safety sources.</string>
     <string name="system_and_updates_subpage_screen_purpose" translatable="false">Displays system update status and Google Play system update information.</string>

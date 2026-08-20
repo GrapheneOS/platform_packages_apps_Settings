@@ -1169,6 +1169,16 @@
       ]
     },
     {
+      "screenKey": "pcc_dashboard_pref_screen",
+      "purpose": "Allows users to review, configure, download, and clear logs of data leaving Private Compute Core.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The private compute core audit log dashboard activity must be resolved."
+      ]
+    },
+    {
       "screenKey": "physical_keyboard_settings",
       "purpose": "Allows users to manage settings specific to connected physical hardware keyboards, such as keyboard layouts and shortcuts.",
       "parameters": [],

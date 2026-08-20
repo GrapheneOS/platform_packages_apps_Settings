@@ -238,6 +238,7 @@ import com.android.settings.personalcontext.PersonalContextSettingsApiScreen
 import com.android.settings.print.PrintJobScreenApi
 import com.android.settings.print.PrintServiceApiScreen
 import com.android.settings.print.PrintSettingsApiScreen
+import com.android.settings.privacy.pcc.PccDashboardScreen
 import com.android.settings.privatespace.PrivateSpaceAuthenticationApiScreen
 import com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen
 import com.android.settings.regionalpreferences.MeasurementSystemApiFirstScreen
@@ -1063,6 +1064,7 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = AssociatedDeviceListScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PersonalContextSettingsApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = PccDashboardScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ColorFilterApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DeviceAccessSinceLastUnlockScreen.KEY),
     )

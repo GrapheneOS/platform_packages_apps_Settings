@@ -50,15 +50,10 @@ import java.util.Collections;
 import java.util.List;
 
 /**
- * Combined ViewModel and Model for the Private Compute Core (PCC) Audit Log dashboard and log
- * viewer.
- *
- * <p>Exposes observable LiveData for audit logs, log database metadata, and logging status. Handles
- * background operations for querying and exporting audit logs via the {@link
- * PccSandboxManagerWrapper}.
+ * Java implementation of {@link PccDashboardViewModel}.
  */
-public class PccDashboardViewModel extends AndroidViewModel {
-    private static final String TAG = "PccDashboardViewModel";
+public class PccDashboardViewModelImpl extends AndroidViewModel implements PccDashboardViewModel {
+    private static final String TAG = "PccDashboardViewModelImpl";
     private static final long STATUS_MESSAGE_RESET_DELAY_MS = 2000L;
 
     private final PccSandboxManagerWrapper mSandboxManagerWrapper;
@@ -75,14 +70,14 @@ public class PccDashboardViewModel extends AndroidViewModel {
     private final Runnable mResetStatusRunnable = () -> mStatusMessageLiveData.setValue(null);
     private volatile boolean mIsCleared = false;
 
-    public PccDashboardViewModel(
+    public PccDashboardViewModelImpl(
             @NonNull Application application, @NonNull PccSandboxManagerWrapper wrapper) {
         super(application);
         mSandboxManagerWrapper = wrapper;
         fetchAuditModeStatus();
     }
 
-    /** Factory class to create instances of {@link PccDashboardViewModel}. */
+    /** Factory class to create instances of {@link PccDashboardViewModelImpl}. */
     public static class Factory extends ViewModelProvider.AndroidViewModelFactory {
         private final Application mApplication;
         private final PccSandboxManagerWrapper mWrapper;
@@ -98,8 +93,8 @@ public class PccDashboardViewModel extends AndroidViewModel {
         @NonNull
         @Override
         public <T extends ViewModel> T create(@NonNull Class<T> modelClass) {
-            if (modelClass.isAssignableFrom(PccDashboardViewModel.class)) {
-                return (T) new PccDashboardViewModel(mApplication, mWrapper);
+            if (modelClass.isAssignableFrom(PccDashboardViewModelImpl.class)) {
+                return (T) new PccDashboardViewModelImpl(mApplication, mWrapper);
             }
             throw new IllegalArgumentException("Unknown ViewModel class");
         }
@@ -112,42 +107,50 @@ public class PccDashboardViewModel extends AndroidViewModel {
         refreshMetadata();
     }
 
+    @Override
     @NonNull
     public LiveData<Integer> getAuditModeStatusLiveData() {
         return mAuditModeStatusLiveData;
     }
 
+    @Override
     public boolean isLoggingEnabled() {
         return getAuditModeStatus() != PccSandboxManager.STATUS_OFF;
     }
 
     /** Gets the current logging status from the LiveData. */
+    @Override
     public @PccSandboxManager.AuditStatus int getAuditModeStatus() {
         Integer status = mAuditModeStatusLiveData.getValue();
         return status != null ? status : PccSandboxManager.STATUS_OFF;
     }
 
+    @Override
     @NonNull
     public LiveData<List<AuditLogDataEntry>> getAuditLogsLiveData() {
         return mAuditLogsLiveData;
     }
 
+    @Override
     @NonNull
     public LiveData<String> getStatusMessageLiveData() {
         return mStatusMessageLiveData;
     }
 
+    @Override
     @NonNull
     public LiveData<AuditLogMetadata> getAuditLogMetadataLiveData() {
         return mAuditLogMetadataLiveData;
     }
 
+    @Override
     @NonNull
     public LiveData<Boolean> getDownloadButtonEnabledLiveData() {
         return mDownloadButtonEnabledLiveData;
     }
 
     /** Triggers a refresh of the audit logs. */
+    @Override
     public void refreshAuditLogs() {
         AuditLogDataQuery query = new AuditLogDataQuery.Builder().build();
         mSandboxManagerWrapper.getAuditLogData(
@@ -168,6 +171,7 @@ public class PccDashboardViewModel extends AndroidViewModel {
     }
 
     /** Triggers a refresh of the audit logs metadata. */
+    @Override
     public void refreshMetadata() {
         mSandboxManagerWrapper.getAuditLogMetadata(
                 getApplication().getMainExecutor(),
@@ -186,7 +190,8 @@ public class PccDashboardViewModel extends AndroidViewModel {
     }
 
     /** Sets the audit logging status in the PCC sandbox. */
-    public void setAuditModeStatus(int status) {
+    @Override
+    public void setAuditModeStatus(@PccSandboxManager.AuditStatus int status) {
         mSandboxManagerWrapper.setAuditModeStatus(
                 status,
                 getApplication().getMainExecutor(),
@@ -205,12 +210,14 @@ public class PccDashboardViewModel extends AndroidViewModel {
     }
 
     /** Checks if there are audit logs available based on the metadata database size. */
+    @Override
     public boolean hasLogs() {
-        return mAuditLogMetadataLiveData.getValue() != null
-                && mAuditLogMetadataLiveData.getValue().getDatabaseSizeBytes() > 0;
+        AuditLogMetadata metadata = mAuditLogMetadataLiveData.getValue();
+        return metadata != null && metadata.getDatabaseSizeBytes() > 0;
     }
 
     /** Clears all recorded audit logs in the PCC sandbox. */
+    @Override
     public void clearLogs() {
         mSandboxManagerWrapper.clearAuditLogs(
                 getApplication().getMainExecutor(),
@@ -231,51 +238,49 @@ public class PccDashboardViewModel extends AndroidViewModel {
     }
 
     /** Exports and downloads the audit logs to the selected target URI. */
+    @Override
     public void downloadLogs(@NonNull Uri targetUri) {
         mDownloadButtonEnabledLiveData.setValue(false);
         mStatusMessageLiveData.setValue(
                 getApplication().getString(R.string.pcc_audit_log_downloading_msg));
 
-        var unused =
-                ThreadUtils.postOnBackgroundThread(
-                        () -> {
-                            File tempFile = null;
-                            ParcelFileDescriptor pfd = null;
-                            try {
-                                tempFile =
-                                        File.createTempFile(
-                                                "pcc_audit_logs",
-                                                ".json",
-                                                getApplication().getCacheDir());
-                                pfd =
-                                        ParcelFileDescriptor.open(
-                                                tempFile,
-                                                ParcelFileDescriptor.MODE_WRITE_ONLY
-                                                        | ParcelFileDescriptor.MODE_CREATE
-                                                        | ParcelFileDescriptor.MODE_TRUNCATE);
+        var unused = ThreadUtils.postOnBackgroundThread(
+                () -> {
+                    File tempFile = null;
+                    ParcelFileDescriptor pfd = null;
+                    try {
+                        tempFile =
+                                File.createTempFile(
+                                        "pcc_audit_logs", ".json", getApplication().getCacheDir());
+                        pfd =
+                                ParcelFileDescriptor.open(
+                                        tempFile,
+                                        ParcelFileDescriptor.MODE_WRITE_ONLY
+                                                | ParcelFileDescriptor.MODE_CREATE
+                                                | ParcelFileDescriptor.MODE_TRUNCATE);
 
-                                File cacheFile = tempFile;
-                                mSandboxManagerWrapper.exportAuditLogData(
-                                        pfd,
-                                        ThreadUtils.getBackgroundExecutor(),
-                                        new ExportOutcomeReceiver(
-                                                this, getApplication(), pfd, targetUri, cacheFile));
-                            } catch (Exception e) {
-                                Log.e(TAG, "Failed to export audit logs", e);
-                                if (pfd != null) {
-                                    try {
-                                        pfd.close();
-                                    } catch (IOException ioException) {
-                                        Log.e(TAG, "Failed to close PFD on failure", ioException);
-                                    }
-                                }
-                                if (tempFile != null) {
-                                    tempFile.delete();
-                                }
-                                mDownloadButtonEnabledLiveData.postValue(true);
-                                postStatusMessage(R.string.pcc_audit_log_download_failed_msg);
+                        File cacheFile = tempFile;
+                        mSandboxManagerWrapper.exportAuditLogData(
+                                pfd,
+                                ThreadUtils.getBackgroundExecutor(),
+                                new ExportOutcomeReceiver(
+                                        this, getApplication(), pfd, targetUri, cacheFile));
+                    } catch (Exception e) {
+                        Log.e(TAG, "Failed to export audit logs", e);
+                        if (pfd != null) {
+                            try {
+                                pfd.close();
+                            } catch (IOException ioException) {
+                                Log.e(TAG, "Failed to close PFD on failure", ioException);
                             }
-                        });
+                        }
+                        if (tempFile != null) {
+                            tempFile.delete();
+                        }
+                        mDownloadButtonEnabledLiveData.postValue(true);
+                        postStatusMessage(R.string.pcc_audit_log_download_failed_msg);
+                    }
+                });
     }
 
     void postStatusMessage(int messageResId) {
@@ -293,6 +298,7 @@ public class PccDashboardViewModel extends AndroidViewModel {
     }
 
     /** Clears the status message immediately. */
+    @Override
     public void clearStatusMessage() {
         mMainHandler.removeCallbacks(mResetStatusRunnable);
         mStatusMessageLiveData.setValue(null);
@@ -305,18 +311,18 @@ public class PccDashboardViewModel extends AndroidViewModel {
     }
 
     private static class ExportOutcomeReceiver implements OutcomeReceiver<Void, PccAuditException> {
-        private final WeakReference<PccDashboardViewModel> mViewModelRef;
+        private final WeakReference<PccDashboardViewModelImpl> mViewModelRef;
         private final Application mApplication;
         private final ParcelFileDescriptor mPfd;
         private final Uri mTargetUri;
         private final File mCacheFile;
 
         ExportOutcomeReceiver(
-                PccDashboardViewModel viewModel,
-                Application application,
-                ParcelFileDescriptor pfd,
-                Uri targetUri,
-                File cacheFile) {
+                @NonNull PccDashboardViewModelImpl viewModel,
+                @NonNull Application application,
+                @NonNull ParcelFileDescriptor pfd,
+                @NonNull Uri targetUri,
+                @NonNull File cacheFile) {
             mViewModelRef = new WeakReference<>(viewModel);
             mApplication = application;
             mPfd = pfd;
@@ -334,13 +340,11 @@ public class PccDashboardViewModel extends AndroidViewModel {
                     }
                     Files.copy(mCacheFile.toPath(), out);
                     postStatusMessage(R.string.pcc_audit_log_downloaded_msg);
-                } catch (Exception e) {
-                    Log.e(TAG, "Failed to copy logs to target Uri", e);
-                    deleteTargetUri();
-                    postStatusMessage(R.string.pcc_audit_log_copy_failed_msg);
                 }
-            } catch (IOException e) {
-                Log.e(TAG, "Failed to close PFD", e);
+            } catch (Exception e) {
+                Log.e(TAG, "Failed to copy logs to target Uri", e);
+                deleteTargetUri();
+                postStatusMessage(R.string.pcc_audit_log_copy_failed_msg);
             } finally {
                 mCacheFile.delete();
                 setDownloadButtonEnabled(true);
@@ -364,7 +368,8 @@ public class PccDashboardViewModel extends AndroidViewModel {
         private void deleteTargetUri() {
             if (mApplication != null && mTargetUri != null) {
                 try {
-                    DocumentsContract.deleteDocument(mApplication.getContentResolver(), mTargetUri);
+                    DocumentsContract.deleteDocument(
+                            mApplication.getContentResolver(), mTargetUri);
                 } catch (Exception e) {
                     try {
                         mApplication.getContentResolver().delete(mTargetUri, null, null);
@@ -376,14 +381,14 @@ public class PccDashboardViewModel extends AndroidViewModel {
         }
 
         private void postStatusMessage(int messageResId) {
-            PccDashboardViewModel viewModel = mViewModelRef.get();
+            PccDashboardViewModelImpl viewModel = mViewModelRef.get();
             if (viewModel != null) {
                 viewModel.postStatusMessage(messageResId);
             }
         }
 
         private void setDownloadButtonEnabled(boolean enabled) {
-            PccDashboardViewModel viewModel = mViewModelRef.get();
+            PccDashboardViewModelImpl viewModel = mViewModelRef.get();
             if (viewModel != null) {
                 viewModel.mDownloadButtonEnabledLiveData.postValue(enabled);
             }
