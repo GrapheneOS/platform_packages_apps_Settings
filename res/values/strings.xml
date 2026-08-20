@@ -11516,29 +11516,27 @@
     <!-- Summary for the Automation entry in Agent App Info, indicating the number of allowed apps. [CHAR LIMIT=70] -->
     <string name="manage_agent_app_interaction_access_settings_summary">{count, plural, =0 {0 apps allowed} =1 {1 app allowed} other {# apps allowed}}</string>
 
-
-
-    <!-- Private Compute Sandbox Diagnostics Settings UI -->
-    <!-- Title for the secure Private Sandbox Diagnostics settings page. [CHAR LIMIT=70] -->
+    <!-- Private Compute Core Settings UI -->
+    <!-- Title for the secure Private Compute Core settings page. [CHAR LIMIT=70] -->
     <string name="pcc_audit_log_dashboard_title">Private Compute Core</string>
     <!-- Options menu item label to clear the audit logs history. [CHAR LIMIT=50] -->
     <string name="pcc_audit_log_dashboard_clear_menu">Delete</string>
     <!-- Title for the main toggle preference to enable or disable PCC audit logging. [CHAR LIMIT=50] -->
-    <string name="pcc_audit_log_enable_title">Allow data logging</string>
+    <string name="pcc_audit_log_enable_title">Use data logging</string>
     <!-- Summary explaining what enabling PCC audit logging does. [CHAR LIMIT=100] -->
-    <string name="pcc_audit_log_dashboard_summary">Log and review data that is leaving Private Compute Core. \n\n <annotation id="url">Learn more about Private Compute Core</annotation></string>
+    <string name="pcc_audit_log_dashboard_summary">Private Compute Core processes data in a private, dedicated space on your device, keeping you in control of what gets shared.\nData logging lets you review the data you allowed to leave this space to power AI features \n\n <annotation id="url">Learn more about Private Compute Core</annotation></string>
     <!-- Title for the limited scope logging option. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_scope_limited_title">Limited</string>
     <!-- Summary for the limited scope logging option. [CHAR LIMIT=80] -->
-    <string name="pcc_audit_log_scope_limited_summary">Logs subset of data for up to 3 days or 100MB</string>
+    <string name="pcc_audit_log_scope_limited_summary">Logs a data summary for up to 72 hours. Recommended for reviewing essential details.</string>
     <!-- Title for the extensive scope logging option. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_scope_detailed_title">Detailed</string>
     <!-- Summary for the extensive scope logging option. [CHAR LIMIT=80] -->
-    <string name="pcc_audit_log_scope_detailed_summary">Logs exhaustive raw data for up to 12 hours or 100MB</string>
-    <!-- Title for the section displaying transaction logs. [CHAR LIMIT=50] -->
-    <string name="pcc_audit_log_viewer_title">Download logs</string>
-    <!-- Title for the category displaying download logs banner. [CHAR LIMIT=50] -->
+    <string name="pcc_audit_log_scope_detailed_summary">Logs detailed raw data for up to 12 hours.</string>
+       <!-- Title for the category displaying download logs banner. [CHAR LIMIT=50] -->
     <string name="pcc_audit_log_download_category_title">Download logs</string>
+     <!-- Title for the section displaying Proactive Assistance logs. [CHAR LIMIT=50] -->
+    <string name="pcc_audit_log_viewer_title">Proactive Assistance</string>
     <!-- Title for download logs banner. [CHAR LIMIT=50] -->
     <string name="pcc_audit_log_download_banner_title">Download logs</string>
     <!-- Title for the category displaying summary logs entry. [CHAR LIMIT=50] -->
@@ -11547,11 +11545,11 @@
     <string name="pcc_audit_log_summary_summary">See summary</string>
     <!-- Button text to view detailed transaction summary. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_viewer_view_button_text">Proactive Assistance logs</string>
-    <!-- Title for category displaying the features that uses Private Compute Core [CHAR LIMIT=50] -->
+    <!-- Title for category displaying the features that use Private Compute Core [CHAR LIMIT=50] -->
     <string name="pcc_features_category_title">Features using Private Compute Core</string>
    <!-- Preference title to navigate to view a full summary of Proactive Assistance logs. [CHAR LIMIT=30] -->
     <string name="pcc_proactive_assistance_preference_title">Proactive Assistance logs</string>
-    <!-- Summary for the summary logs entry preference. [CHAR LIMIT=80] -->
+    <!-- Summary for the proactive assistance logs preference. [CHAR LIMIT=80] -->
     <string name="pcc_proactive_assistance_preference_summary">See data sent to your default digital assistant</string>
     <!-- Button text to download transaction logs. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_viewer_download_button_text">Download</string>
@@ -11582,25 +11580,17 @@
     <!-- Positive action button text to confirm enabling detailed logging. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_detailed_confirm_positive">Switch</string>
     <!-- Title for confirmation dialog when disabling audit logging. [CHAR LIMIT=50] -->
-    <string name="pcc_audit_log_disable_confirm_title">Turn of data logging?</string>
+    <string name="pcc_audit_log_disable_confirm_title">Turn off data logging?</string>
     <!-- Message for confirmation dialog when disabling audit logging. [CHAR LIMIT=150] -->
-    <string name="pcc_audit_log_disable_confirm_message">If you turn off logging, your current logs will be deleted.</string>
+    <string name="pcc_audit_log_disable_confirm_message">This will stop logging data and your current logs will be deleted</string>
     <!-- Positive action button text to confirm turning off audit logging. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_disable_confirm_positive">Turn Off</string>
     <!-- Title for the query summary in audit log. [CHAR LIMIT=50] -->
     <string name="pcc_query_summary">Query summary</string>
      <!-- Introduction for viewing the PCC audit log summary page. [CHAR LIMIT=50] -->
     <string name="pcc_audit_log_summary_introduction">Summary of data leaving Private Compute Core to your default digital assistant.\n\nProactive Assistance settings</string>
-    <!-- Label for Request Sent details in PCC audit log entry details. [CHAR LIMIT=100] -->
-    <string name="pcc_audit_log_summary_details_request_sent">Request Sent</string>
-    <!-- Label for Response details in PCC audit log entry details. [CHAR LIMIT=100] -->
-    <string name="pcc_audit_log_summary_details_response">Response</string>
-    <!-- Label for Foreground App details in PCC audit log entry details. [CHAR LIMIT=100] -->
-    <string name="pcc_audit_log_summary_details_foreground_app">Foreground app</string>
-    <!-- Label for Default Digital Assistant details in PCC audit log entry details. [CHAR LIMIT=100] -->
-    <string name="pcc_audit_log_summary_details_digital_assistant">Default digital assistant</string>
     <!-- Label for Request Sent header in PCC audit log entry details. [CHAR LIMIT=100] -->
-    <string name="pcc_audit_log_details_request_sent_header">Request Sent</string>
+    <string name="pcc_audit_log_details_request_sent_header">Request sent</string>
     <!-- Label for Response header in PCC audit log entry details. [CHAR LIMIT=100] -->
     <string name="pcc_audit_log_details_response_header">Response</string>
     <!-- Label for Foreground App header in PCC audit log entry details. [CHAR LIMIT=100] -->
@@ -11635,14 +11625,14 @@
     <string name="pcc_audit_log_entry_type_proactive_assistance">Proactive Assistance</string>
     <!-- Readable feature name when unset. [CHAR LIMIT=30] -->
     <string name="pcc_audit_log_feature_unset">Unset</string>
-    <!-- Label indicating when the last PCC audit log entry was recorded. [CHAR LIMIT=50] -->
-    <string name="pcc_audit_log_metadata_info">Logs have a maximum total file size of 100MB, after which newer logs will replace older ones\n\nLast Entry: <xliff:g id="date_time" example="10/24/23, 2:30 PM">%1$s</xliff:g>\nFile size: <xliff:g id="file_size" example="12 MB">%2$s</xliff:g></string>
+    <!-- Label indicating PCC audit log metadata, such as max log size, last entry timestamp, and file size. [CHAR LIMIT=NONE] -->
+    <string name="pcc_audit_log_metadata_info">Maximum log size is 100 MB. Older entries are replaced automatically.\n\nLast Entry: <xliff:g id="date_time" example="10/24/23, 2:30 PM">%1$s</xliff:g>\nFile size: <xliff:g id="file_size" example="12 MB">%2$s</xliff:g></string>
     <!-- Message displayed when no PCC audit log entries have been recorded. [CHAR LIMIT=50] -->
     <string name="pcc_audit_log_no_entries">No log entries recorded</string>
     <!-- Label for zero bytes file size. [CHAR LIMIT=10] -->
     <string name="pcc_audit_log_zero_bytes">0 B</string>
     <!-- Message shown when trying to view PCC audit log dashboard without a device passcode [CHAR LIMIT=NONE] -->
-    <string name="pcc_passcode_required_msg">Set a screen lock to enter</string>
+    <string name="pcc_passcode_required_msg">Set a screen lock to continue</string>
     <!-- Subtitle for BiometricPrompt passcode verification when opening PCC audit log dashboard [CHAR LIMIT=NONE] -->
     <string name="pcc_passcode_verification_subtitle">Verify it\u2019s you</string>
 
