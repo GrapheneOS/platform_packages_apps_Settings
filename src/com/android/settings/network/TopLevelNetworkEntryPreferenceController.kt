@@ -17,6 +17,7 @@
 package com.android.settings.network
 
 import android.content.Context
+import android.os.UserManager
 import android.text.BidiFormatter
 import com.android.settings.R
 import com.android.settings.Utils
@@ -31,6 +32,10 @@ constructor(
     preferenceKey: String,
     private val simRepository: SimRepository = SimRepository(context),
     private val isDemoUser: () -> Boolean = { Utils.isDemoUser(context) },
+    private val isDeviceInDemoMode: () -> Boolean = { UserManager.isDeviceInDemoMode(context) },
+    private val hideNetworkInDemoMode: () -> Boolean = {
+        context.resources.getBoolean(R.bool.config_hide_network_and_internet_in_demo_mode)
+    },
     private val isEmbeddingActivityEnabled: () -> Boolean = {
         ActivityEmbeddingUtils.isEmbeddingActivityEnabled(context)
     },
@@ -39,7 +44,8 @@ constructor(
     override fun getAvailabilityStatus(): Int {
         // TODO(b/281597506): Update the ActivityEmbeddingUtils.isEmbeddingActivityEnabled
         //                    while getting the new API.
-        return if (isDemoUser() && !isEmbeddingActivityEnabled()) {
+        val shouldHideForDemo = isDemoUser() || (hideNetworkInDemoMode() && isDeviceInDemoMode())
+        return if (shouldHideForDemo && !isEmbeddingActivityEnabled()) {
             UNSUPPORTED_ON_DEVICE
         } else {
             AVAILABLE
