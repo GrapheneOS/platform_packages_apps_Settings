@@ -128,6 +128,8 @@ public class SubscriptionsPreferenceControllerTest {
     private SignalStrength mSignalStrength;
     @Mock
     private ServiceState mServiceState;
+    @Mock
+    private Drawable mMockDrawable;
 
     private LifecycleRegistry mLifecycleRegistry;
     private int mOnChildUpdatedCount;
@@ -188,6 +190,15 @@ public class SubscriptionsPreferenceControllerTest {
         sInjector = spy(new SubsPrefCtrlInjector());
         mController = new FakeSubscriptionsPreferenceController(mContext, mLifecycle,
                 mUpdateListener, KEY, 5);
+        doReturn(mMockDrawable).when(sInjector).getIcon(
+                any(),
+                anyInt(),
+                anyInt(),
+                anyBoolean(),
+                anyBoolean()
+        );
+
+        doReturn(new MobileMappings.Config()).when(sInjector).getConfig(any());
         Settings.Global.putInt(mContext.getContentResolver(), Settings.Global.AIRPLANE_MODE_ON, 0);
         mWifiPickerTrackerHelper.mWifiState = mock(MutableLiveData.class);
         mWifiPickerTrackerHelper.mWifiEntriesChangedReason = mock(MutableLiveData.class);
@@ -587,6 +598,9 @@ public class SubscriptionsPreferenceControllerTest {
         Drawable icon = mock(Drawable.class);
         when(mTelephonyManager.isDataEnabled()).thenReturn(true);
         doReturn(icon).when(sInjector).getIcon(any(), anyInt(), anyInt(), eq(false), eq(false));
+        doReturn("network_type").when(sInjector)
+                .getNetworkType(any(), any(), any(), anyInt(), anyBoolean(), anyBoolean());
+
         setupGetIconConditions(sub.get(0).getSubscriptionId(), true, true,
                 true, ServiceState.STATE_IN_SERVICE);
 
@@ -681,6 +695,8 @@ public class SubscriptionsPreferenceControllerTest {
         // Fake carrier network active and level is WIFI_LEVEL_MAX(4)
         when(mWifiPickerTrackerHelper.isCarrierNetworkActive()).thenReturn(true);
         when(mWifiPickerTrackerHelper.getCarrierNetworkLevel()).thenReturn(WIFI_LEVEL_MAX);
+        doReturn("network_type").when(sInjector)
+                .getNetworkType(any(), any(), any(), anyInt(), anyBoolean(), anyBoolean());
 
         mController.getIcon(SUB_ID, false /* isShownAutoSwitch */);
 
