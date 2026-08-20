@@ -534,7 +534,7 @@ public final class PhysicalKeyboardFragment extends DashboardFragment
                 @Override
                 public List<SearchIndexableRaw> getDynamicRawDataToIndex(
                         Context context, boolean enabled) {
-                    if (!Flags.enableInputDeviceIndexableProvider()) {
+                    if (!Flags.enableInputDeviceIndexablesProvider()) {
                         return super.getDynamicRawDataToIndex(context, enabled);
                     }
 
