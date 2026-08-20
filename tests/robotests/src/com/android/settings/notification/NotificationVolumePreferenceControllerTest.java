@@ -18,7 +18,10 @@ package com.android.settings.notification;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.anyBoolean;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
@@ -29,9 +32,12 @@ import android.service.notification.NotificationListenerService;
 import android.telephony.TelephonyManager;
 
 import androidx.preference.PreferenceManager;
+import androidx.preference.PreferenceScreen;
 
 import com.android.settings.core.BasePreferenceController;
+import com.android.settings.sound.VolumeSliderPreference;
 import com.android.settings.testutils.shadow.ShadowDeviceConfig;
+import com.android.settingslib.RestrictedPreferenceHelper;
 
 import org.junit.Before;
 import org.junit.Test;
@@ -58,6 +64,12 @@ public class NotificationVolumePreferenceControllerTest {
     private Resources mResources;
     @Mock
     private PreferenceManager mPreferenceManager;
+    @Mock
+    private VolumeSliderPreference mPreference;
+    @Mock
+    private RestrictedPreferenceHelper mRestrictedPreferenceHelper;
+    @Mock
+    private PreferenceScreen mPreferenceScreen;
 
     private Context mContext;
     private NotificationVolumePreferenceController mController;
@@ -187,6 +199,60 @@ public class NotificationVolumePreferenceControllerTest {
 
         assertThat(mController.getAvailabilityStatus())
                 .isEqualTo(BasePreferenceController.DISABLED_DEPENDENT_SETTING);
+    }
+
+    private void setupDisplayPreferenceTest(int ringerMode, boolean disabledByAdmin,
+            boolean disabledByEcm) {
+        when(mResources.getBoolean(
+                com.android.settings.R.bool.config_show_notification_volume)).thenReturn(true);
+        when(mHelper.isSingleVolume()).thenReturn(false);
+        when(mHelper.getRingerModeInternal()).thenReturn(ringerMode);
+        when(mPreferenceScreen.findPreference(mController.getPreferenceKey()))
+                .thenReturn(mPreference);
+        when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mRestrictedPreferenceHelper);
+        when(mRestrictedPreferenceHelper.isDisabledByAdmin()).thenReturn(disabledByAdmin);
+        when(mRestrictedPreferenceHelper.isDisabledByEcm()).thenReturn(disabledByEcm);
+        mController.updateRingerMode();
+    }
+
+    @Test
+    public void displayPreference_disabledByAdmin_shouldNotSetEnabled() {
+        setupDisplayPreferenceTest(AudioManager.RINGER_MODE_NORMAL, true /* disabledByAdmin */,
+                false /* disabledByEcm */);
+
+        mController.displayPreference(mPreferenceScreen);
+
+        verify(mPreference, never()).setEnabled(anyBoolean());
+    }
+
+    @Test
+    public void displayPreference_disabledByEcm_shouldNotSetEnabled() {
+        setupDisplayPreferenceTest(AudioManager.RINGER_MODE_NORMAL, false /* disabledByAdmin */,
+                true /* disabledByEcm */);
+
+        mController.displayPreference(mPreferenceScreen);
+
+        verify(mPreference, never()).setEnabled(anyBoolean());
+    }
+
+    @Test
+    public void displayPreference_notDisabled_normalRingerMode_shouldSetEnabledTrue() {
+        setupDisplayPreferenceTest(AudioManager.RINGER_MODE_NORMAL, false /* disabledByAdmin */,
+                false /* disabledByEcm */);
+
+        mController.displayPreference(mPreferenceScreen);
+
+        verify(mPreference).setEnabled(true);
+    }
+
+    @Test
+    public void displayPreference_notDisabled_silentRingerMode_shouldSetEnabledFalse() {
+        setupDisplayPreferenceTest(AudioManager.RINGER_MODE_SILENT, false /* disabledByAdmin */,
+                false /* disabledByEcm */);
+
+        mController.displayPreference(mPreferenceScreen);
+
+        verify(mPreference, org.mockito.Mockito.atLeastOnce()).setEnabled(false);
     }
 
 }
