@@ -63,14 +63,14 @@ class OneHandedApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun getMainSwitch_disabled() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, false)
-        assertThat(tester.get<Boolean>("prf_gesture_one_handed_mode_enabled"))
+        assertThat(tester.get<Boolean>("prf_one_handed_mode_enabled"))
             .isEqualTo(false)
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun setMainSwitch_disabled() {
-        tester.set("prf_gesture_one_handed_mode_enabled", false)
+        tester.set("prf_one_handed_mode_enabled", false)
         assertThat(OneHandedSettingsUtils.isOneHandedModeEnabled(context)).isEqualTo(false)
     }
 
@@ -78,14 +78,14 @@ class OneHandedApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun getMainSwitch_enabled() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
-        assertThat(tester.get<Boolean>("prf_gesture_one_handed_mode_enabled"))
+        assertThat(tester.get<Boolean>("prf_one_handed_mode_enabled"))
             .isEqualTo(true)
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun setMainSwitch_enabled() {
-        tester.set("prf_gesture_one_handed_mode_enabled", true)
+        tester.set("prf_one_handed_mode_enabled", true)
         assertThat(OneHandedSettingsUtils.isOneHandedModeEnabled(context)).isEqualTo(true)
     }
 
@@ -94,7 +94,7 @@ class OneHandedApiScreenTest {
     fun getShortcut_enabled() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, true)
-        assertThat(tester.get<Boolean>("prf_gesture_one_handed_shortcuts_enabled"))
+        assertThat(tester.get<Boolean>("prf_one_handed_mode_shortcuts_enabled"))
             .isEqualTo(true)
     }
 
@@ -111,7 +111,7 @@ class OneHandedApiScreenTest {
     fun getShortcut_disabled() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, false)
-        assertThat(tester.get<Boolean>("prf_gesture_one_handed_shortcuts_enabled"))
+        assertThat(tester.get<Boolean>("prf_one_handed_mode_shortcuts_enabled"))
             .isEqualTo(false)
     }
 
@@ -129,7 +129,7 @@ class OneHandedApiScreenTest {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, true)
         OneHandedSettingsUtils.setSwipeDownNotificationEnabled(context, false)
-        assertThat(tester.get<SwipeDownState>("prf_gesture_one_handed_mode_swipe_down_selector"))
+        assertThat(tester.get<SwipeDownState>("prf_one_handed_mode_swipe_down"))
             .isEqualTo(SwipeDownState.PULL_SCREEN_DOWN.asApiValue)
     }
 
@@ -138,7 +138,7 @@ class OneHandedApiScreenTest {
     fun setSwipeDown_pullScreenDown() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, true)
-        tester.set("prf_gesture_one_handed_mode_swipe_down_selector", SwipeDownState.PULL_SCREEN_DOWN.asApiValue)
+        tester.set("prf_one_handed_mode_swipe_down", SwipeDownState.PULL_SCREEN_DOWN.asApiValue)
         assertThat(OneHandedSettingsUtils.isSwipeDownNotificationEnabled(context)).isEqualTo(false)
     }
 
@@ -148,7 +148,7 @@ class OneHandedApiScreenTest {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, true)
         OneHandedSettingsUtils.setSwipeDownNotificationEnabled(context, true)
-        assertThat(tester.get<SwipeDownState>("prf_gesture_one_handed_mode_swipe_down_selector"))
+        assertThat(tester.get<SwipeDownState>("prf_one_handed_mode_swipe_down"))
             .isEqualTo(SwipeDownState.SHOW_NOTIFICATIONS.asApiValue)
     }
 
@@ -158,7 +158,7 @@ class OneHandedApiScreenTest {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, true)
         tester.set(
-            "prf_gesture_one_handed_mode_swipe_down_selector",
+            "prf_one_handed_mode_swipe_down",
             SwipeDownState.SHOW_NOTIFICATIONS.asApiValue
         )
         assertThat(OneHandedSettingsUtils.isSwipeDownNotificationEnabled(context)).isEqualTo(true)
@@ -167,7 +167,7 @@ class OneHandedApiScreenTest {
     @Test
     fun mainSwitch_hasCorrectSensitivityLevel() {
         val screen = OneHandedApiScreen()
-        val preference = screen.preferences.first { it.key == "prf_gesture_one_handed_mode_enabled" }
+        val preference = screen.preferences.first { it.key == "prf_one_handed_mode_enabled" }
         assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.NO_SENSITIVITY)
     }
 }

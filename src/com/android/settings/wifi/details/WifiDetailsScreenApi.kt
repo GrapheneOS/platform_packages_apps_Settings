@@ -141,8 +141,8 @@ class WifiDetailsScreenApi :
         const val KEY = "wifi_details_settings"
         const val PARAMETER_KEY = "PARAMETER_KEY"
 
-        const val SSID_PREF_KEY = "prf_ssid_data"
-        const val IS_CONNECTED_PREF_KEY = "prf_is_connected"
+        const val SSID_PREF_KEY = "prf_ssid"
+        const val IS_CONNECTED_PREF_KEY = "prf_is_wifi_connected"
         const val AUTO_CONNECT_PREF_KEY = "prf_auto_connect_enabled"
 
         private val WIFI_READ_PERMISSIONS =

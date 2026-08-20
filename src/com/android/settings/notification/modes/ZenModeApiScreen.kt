@@ -178,7 +178,7 @@ class ZenModeApiScreen :
 
         const val PREF_KEY_IS_ACTIVE = "prf_zen_mode_enabled"
 
-        internal const val RADIO_SELECTOR_KEY = "prf_dnd_duration_selector"
+        internal const val RADIO_SELECTOR_KEY = "prf_dnd_manual_duration"
         internal const val FOREVER = Settings.Secure.ZEN_DURATION_FOREVER
         internal const val ALWAYS_ASK = Settings.Secure.ZEN_DURATION_PROMPT
         internal const val COUNTDOWN_15 = 15

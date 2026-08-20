@@ -147,9 +147,9 @@ class BatteryInfoApiScreen :
 
     companion object {
         const val KEY = "battery_info_screen"
-        const val MANUFACTURE_DATE_KEY = "prf_battery_info_manufacture_date_data"
-        const val FIRST_USE_DATE_KEY = "prf_battery_info_first_use_date_data"
-        const val CYCLE_COUNT_KEY = "prf_battery_info_cycle_count_value"
+        const val MANUFACTURE_DATE_KEY = "prf_battery_info_manufacture_date"
+        const val FIRST_USE_DATE_KEY = "prf_battery_info_first_use_date"
+        const val CYCLE_COUNT_KEY = "prf_battery_info_cycle_count"
 
         const val INVALID_CYCLE_COUNT = -1
 

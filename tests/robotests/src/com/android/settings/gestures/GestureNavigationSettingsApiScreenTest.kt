@@ -98,7 +98,7 @@ class GestureNavigationSettingsApiScreenTest {
 
     @Test
     fun leftBackSensitivity_get_returnsDefaultValue() {
-        assertThat(tester.get<Int>("prf_gesture_left_back_sensitivity_level")).isEqualTo(1)
+        assertThat(tester.get<Int>("prf_gesture_left_back_sensitivity")).isEqualTo(1)
     }
 
     @Test
@@ -109,7 +109,7 @@ class GestureNavigationSettingsApiScreenTest {
             BACK_GESTURE_INSET_SCALE_LEFT,
             expectedValue.toFloat(),
         )
-        assertThat(tester.get<Int>("prf_gesture_left_back_sensitivity_level")).isEqualTo(expectedValue)
+        assertThat(tester.get<Int>("prf_gesture_left_back_sensitivity")).isEqualTo(expectedValue)
     }
 
     @Test
@@ -117,7 +117,7 @@ class GestureNavigationSettingsApiScreenTest {
     fun leftBackSensitivty_set_updatesValue() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         val newValue = 0
-        tester.set("prf_gesture_left_back_sensitivity_level", newValue)
+        tester.set("prf_gesture_left_back_sensitivity", newValue)
 
         val updatedValue = screen.getBackGestureSensitivity(context, BACK_GESTURE_INSET_SCALE_LEFT)
         assertThat(updatedValue).isEqualTo(newValue)
@@ -125,7 +125,7 @@ class GestureNavigationSettingsApiScreenTest {
 
     @Test
     fun rightBackSensitivity_get_returnsDefaultValue() {
-        assertThat(tester.get<Int>("prf_gesture_right_back_sensitivity_level")).isEqualTo(1)
+        assertThat(tester.get<Int>("prf_gesture_right_back_sensitivity")).isEqualTo(1)
     }
 
     @Test
@@ -136,7 +136,7 @@ class GestureNavigationSettingsApiScreenTest {
             BACK_GESTURE_INSET_SCALE_RIGHT,
             expectedValue.toFloat(),
         )
-        assertThat(tester.get<Int>("prf_gesture_right_back_sensitivity_level")).isEqualTo(expectedValue)
+        assertThat(tester.get<Int>("prf_gesture_right_back_sensitivity")).isEqualTo(expectedValue)
     }
 
     @Test
@@ -144,7 +144,7 @@ class GestureNavigationSettingsApiScreenTest {
     fun rightBackSensitivty_set_updatesValue() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         val newValue = 0
-        tester.set("prf_gesture_right_back_sensitivity_level", newValue)
+        tester.set("prf_gesture_right_back_sensitivity", newValue)
 
         val updatedValue = screen.getBackGestureSensitivity(context, BACK_GESTURE_INSET_SCALE_RIGHT)
         assertThat(updatedValue).isEqualTo(newValue)

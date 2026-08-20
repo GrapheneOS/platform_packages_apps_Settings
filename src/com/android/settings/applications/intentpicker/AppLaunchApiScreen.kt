@@ -176,7 +176,7 @@ class AppLaunchApiScreen :
     companion object {
         private const val TAG = "AppLaunchApiScreen"
         const val KEY = "launch_by_default"
-        internal const val RADIO_PREFERENCE_KEY = "prf_app_launch_mode_selector"
+        internal const val RADIO_PREFERENCE_KEY = "prf_app_launch_mode"
         internal const val OPEN_IN_APP_VALUE = 0
         internal const val OPEN_IN_BROWSER_VALUE = 1
     }

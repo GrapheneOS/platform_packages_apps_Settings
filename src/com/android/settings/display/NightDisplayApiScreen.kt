@@ -230,10 +230,10 @@ class NightDisplayApiScreen :
     companion object {
         const val KEY = "api_night_display"
         const val NIGHT_DISPLAY_ACTIVATED_KEY = "prf_night_display_enabled"
-        const val NIGHT_DISPLAY_TEMPERATURE_KEY = "prf_night_display_temperature_level"
-        const val NIGHT_DISPLAY_AUTO_MODE_KEY = "prf_night_display_auto_mode_selector"
-        const val NIGHT_DISPLAY_CUSTOM_START_TIME_KEY = "prf_night_display_start_time_data"
-        const val NIGHT_DISPLAY_CUSTOM_END_TIME_KEY = "prf_night_display_end_time_data"
+        const val NIGHT_DISPLAY_TEMPERATURE_KEY = "prf_night_display_temperature"
+        const val NIGHT_DISPLAY_AUTO_MODE_KEY = "prf_night_display_auto_mode"
+        const val NIGHT_DISPLAY_CUSTOM_START_TIME_KEY = "prf_night_display_start_time"
+        const val NIGHT_DISPLAY_CUSTOM_END_TIME_KEY = "prf_night_display_end_time"
     }
 }
 

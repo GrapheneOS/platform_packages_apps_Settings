@@ -51,7 +51,7 @@ class MoreSecurityPrivacyScreenApi :
 
         // Show media on lock screen
         preference(
-            key = "prf_privacy_media_controls_lockscreen_enabled",
+            key = "prf_media_on_lockscreen_enabled",
             purpose = R.string.privacy_media_controls_lockscreen_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,

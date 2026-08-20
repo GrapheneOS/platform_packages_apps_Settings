@@ -42,7 +42,7 @@ class ColorContrastApiScreen :
         flag { Flags.catalystMigration26q2() }
 
         preference(
-            key = "prf_color_contrast_selector",
+            key = "prf_color_contrast_mode",
             type =
                 CustomEnum(
                     ContrastLevelApiWithRes::class,
