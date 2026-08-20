@@ -82,6 +82,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.text.style.TextAlign
 import androidx.core.graphics.drawable.toDrawable
 import com.android.settings.R
 import com.android.settings.overlay.FeatureFactory
@@ -465,6 +466,16 @@ fun QsSetupContent(
             text = stringResource(id = R.string.auracast_mic_title),
             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
             color = MaterialTheme.colorScheme.onSurface,
+            modifier =
+                Modifier.padding(
+                    bottom = dimensionResource(id = R.dimen.auracast_mic_setup_margin_small)
+                ),
+        )
+        Text(
+            text = stringResource(id = R.string.auracast_mic_subheader),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
             modifier =
                 Modifier.padding(
                     bottom = dimensionResource(id = R.dimen.auracast_mic_setup_margin_xlarge)

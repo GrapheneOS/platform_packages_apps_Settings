@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Введіть PIN-код, щоб розблокувати SIM-карту"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Для автоматичного захисту SIM-карти потрібно налаштувати блокування екрана. Зараз доступний лише захист вручну."</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Введіть PIN-код, щоб увімкнути захист SIM-карти"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Щоб продовжити, введіть поточний PIN-код SIM-карти"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Введіть PIN-код, щоб вимкнути захист SIM-карти"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Використовувати PIN-код оператора"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Пристрій установлює PIN-код SIM-карти й розблоковує її, коли ви розблоковуєте пристрій"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Установіть новий PIN-код SIM-карти"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-код SIM-карти має містити від 4 до 8 цифр"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Введіть PIN-код SIM-карти ще раз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-коди не збігаються"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Неправильний PIN-код. Залишилась # спроба.}one{Неправильний PIN-код. Залишилася # спроба.}few{Неправильний PIN-код. Залишилося # спроби.}many{Неправильний PIN-код. Залишилося # спроб.}other{Неправильний PIN-код. Залишилося # спроби.}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Захист від мереж 2G допомагає уникати мереж цього типу, оскільки вони менш надійні. Це налаштування обмежуватиме можливість зв’язку в деяких місцях. З’єднання 2G завжди дозволено для екстрених викликів, але в міжнародному роумінгу зв’язок для викликів може бути відсутнім."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Захист від мереж 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM-карта: %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Хронологія подій системи безпеки для SIM-карт"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Перегляньте докладний список подій системи безпеки для ваших SIM-карт"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>: інформація про безпеку"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Це огляд шифрів поточного з’єднання через цю SIM-карту. Якщо з’єднання з використанням мережі певного покоління ніколи не встановлювалося, шифри можуть бути відсутні."</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Передавання даних (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Шифр: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nПідтвердження: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Н/Д"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Хронологія подій системи безпеки для SIM-карт"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Нижче наведено всі події системи безпеки, які виявив ваш мобільний модем. Якщо у вас установлено й активовано кілька SIM-карт, можна відфільтрувати події за SIM-картою."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Усі SIM-карти"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Невідомий ідентифікатор записано"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI записано"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI записано"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI записано"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Підключено до зашифрованої мережі"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Підключено до незашифрованої мережі"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Атака зниження рівня"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Атака з примусовим переходом на 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Атака з примусовим переходом на 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Атака з примусовим переходом на 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Атака з \"ув’язненням\""</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS-атака"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Фальшива базова станція:"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Атака зі створенням завад"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Атака з відстеженням місцезнаходження"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Неавтентифіковане SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Неавтентифіковане екстрене сповіщення"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"більше не виявляється."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"виявлено."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"виявлено й заблоковано."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"виявлено й нейтралізовано."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Результатів не знайдено"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Сьогодні"</string>
     <string name="yesterday" msgid="1333394122332676491">"Учора"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Шифрування"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Сертифікат сервера IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Показати розширені параметри"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Ім’я користувача (необов’язково)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"Ідентифікатор EAP (необов’язково)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Пароль (необов’язково)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Ім’я користувача*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Пароль*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Перегляньте додатки, які змінили спосіб передавання ваших геоданих"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенти"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Агенти, які можуть отримувати доступ до інформації або виконувати дії в додатках"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Автоматизація"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 дозволених додатків}=1{1 дозволений додаток}one{# дозволений додаток}few{# дозволені додатки}many{# дозволених додатків}other{# дозволеного додатка}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Видалити"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Дозволити реєстрацію даних"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Акумулятор може розряджатися швидше. Додаток зможе використовувати його у фоновому режимі."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Рекомендується для економії заряду акумулятора"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Немає"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Немає"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Якщо вимкнути дані про використання для цього додатка, адміністратор усе одно зможе відстежувати використання трафіку у вашому робочому профілі"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Показувати поверх додатків"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Показувати поверх інших додатків"</string>
@@ -6034,7 +6069,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Щоб вибрати іншу мережу, від\'єднайте кабель Ethernet"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"З’єднання W+"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Дозвольте Google Fi використовувати мережі W+, щоб покращити швидкість і охоплення"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"Мережа W+"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM-карта"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM-карта"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM-карти"</string>
@@ -6429,6 +6463,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Де зберігати контакти"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Обвести й знайти"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Натисніть і втримуйте кнопку головного екрана або маркер навігації, щоб здійснити пошук у контенті на екрані."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Змінити налаштування пристрою."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Батьківський контроль"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Основні правила й ліміти часу використання пристрою"</string>
@@ -6488,12 +6524,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Ліміт вичерпано"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Цей додаток тепер заблоковано на цьому пристрої. Його не можна побачити й використовувати."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Немає обмежень за часом"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Установити ліміт часу"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Години"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Хвилини"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# година – проведіть пальцем угору або вниз, щоб змінити це значення}one{# година – проведіть пальцем угору або вниз, щоб змінити це значення}few{# години – проведіть пальцем угору або вниз, щоб змінити це значення}many{# годин – проведіть пальцем угору або вниз, щоб змінити це значення}other{# години – проведіть пальцем угору або вниз, щоб змінити це значення}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# хвилина – проведіть пальцем угору або вниз, щоб змінити це значення}one{# хвилина – проведіть пальцем угору або вниз, щоб змінити це значення}few{# хвилини – проведіть пальцем угору або вниз, щоб змінити це значення}many{# хвилин – проведіть пальцем угору або вниз, щоб змінити це значення}other{# хвилини – проведіть пальцем угору або вниз, щоб змінити це значення}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Про додаток"</string>

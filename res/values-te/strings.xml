@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIMను అన్‌లాక్ చేయడానికి PINను ఎంటర్ చేయండి"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ఆటోమేటిక్ SIM రక్షణ కోసం లాక్‌స్క్రీన్ అవసరం, మాన్యువల్ మాత్రమే ఇప్పుడు అందుబాటులో ఉంది"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM ప్రొటెక్షన్‌ను ఆన్ చేయడానికి PINను ఎంటర్ చేయండి"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"కొనసాగించడానికి మీ SIM PINను ఎంటర్ చేయండి"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"PINతో SIM ప్రొటెక్షన్‌ను ఆఫ్ చేయండి"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"క్యారియర్ డిఫాల్ట్ వాడండి"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"మీరు డివైజ్‌ను అన్‌లాక్ చేసినప్పుడు, మీ డివైజ్ ఒక SIM PINను సెట్ చేసి, SIM కార్డ్‌ను అన్‌లాక్ చేస్తుంది"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"కొత్త SIM PINను సెట్ చేయండి"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN తప్పనిసరిగా 4 నుండి 8 అంకెలను కలిగి ఉండాలి"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"మీ SIM PINను మళ్లీ ఎంటర్ చేయండి"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"]PINలు మ్యాచ్ కాలేదు"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{పిన్ తప్పుగా ఉంది. # ప్రయత్నం మిగిలి ఉంది.}other{PIN తప్పుగా ఉంది. # ప్రయత్నాలు మిగిలి ఉన్నాయి.}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G నెట్‌వర్క్ ప్రొటెక్షన్ తక్కువ సురక్షితంగా ఉన్న 2G నెట్‌వర్క్‌లను నివారిస్తుంది. ఇది కొన్ని చోట్ల కనెక్టివిటీని పరిమితం చేయవచ్చు. అత్యవసర కాల్స్‌కు 2G ఎల్లప్పుడూ అనుమతించబడుతుంది, కానీ మీరు అంతర్జాతీయంగా రోమింగ్‌లో ఉంటే కాల్స్ కనెక్ట్ కాకపోవచ్చు."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G నెట్‌వర్క్ ప్రొటెక్షన్"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM సెక్యూరిటీ టైమ్‌లైన్"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"మీ SIMలకు సంబంధించి సెక్యూరిటీ ఈవెంట్‌ల వివరణాత్మక లిస్ట్‌ను చూడండి"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> సెక్యూరిటీ సమాచారం"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"ఇది ఈ SIM ద్వారా ప్రస్తుత కనెక్షన్‌కు సంబంధించి ఎన్‌క్రిప్షన్ సైఫర్‌ల ఓవర్‌వ్యూ. ఏదైనా నిర్దిష్ట నెట్‌వర్క్ జెనరేషన్‌ను ఉపయోగించి ఒక్కసారి కూడా కనెక్షన్ ఏర్పాటు అవ్వకపోతే, సైఫర్‌లు లేవు అని అర్థం."</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"డేటా బదిలీ (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"సైఫర్: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nవెరిఫికేషన్: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM సెక్యూరిటీ టైమ్‌లైన్"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"మీ సెల్యులార్ మోడెమ్ గుర్తించిన సెక్యూరిటీ ఈవెంట్‌లన్నీ కింద ఉన్నాయి. మీరు పలు SIM కార్డ్‌లను ఇన్‌స్టాల్ చేసి, యాక్టివ్‌గా ఉంచినట్లయితే, SIM కార్డ్ ద్వారా ఈవెంట్‌లను ఫిల్టర్ చేయవచ్చు."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"అన్ని SIM కార్డ్‌లు"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"తెలియనిది రికార్డ్ అయ్యింది"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI రికార్డ్ అయ్యింది"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI రికార్డ్ అయ్యింది"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI రికార్డ్ అయ్యింది"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"ఎన్‌క్రిప్ట్ చేసిన నెట్‌వర్క్‌కు కనెక్ట్ అయింది"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"ఎన్‌క్రిప్ట్ చేయని నెట్‌వర్క్‌కు కనెక్ట్ అయింది"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"డౌన్‌గ్రేడ్ అటాక్"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"\'2Gకి డౌన్‌గ్రేడ్\' అటాక్"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"\'3Gకి డౌన్‌గ్రేడ్\' అటాక్"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"\'4Gకి డౌన్‌గ్రేడ్\' అటాక్"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"ఇంప్రిజన్‌మెంట్ అటాక్"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS అటాక్"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"నకిలీ బేస్ స్టేషన్"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"జామింగ్ అటాక్"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"లొకేషన్ ట్రాకింగ్ అటాక్"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"ప్రామాణీకరించని SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"ప్రామాణీకరించని ఎమర్జెన్సీ మెసేజ్"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"ఇకపై గుర్తించబడదు."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"గుర్తించబడింది."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"గుర్తించబడింది, బ్లాక్ అయ్యింది."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"గుర్తించబడింది, పరిష్కారమైంది."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"ఫలితాలు ఏవీ కనిపించలేదు"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"ఈ రోజు"</string>
     <string name="yesterday" msgid="1333394122332676491">"నిన్న"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"ఎన్‌క్రిప్షన్"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec సర్వర్ సర్టిఫికెట్"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"అధునాతన ఆప్షన్‌లను చూపు"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"యూజర్‌నేమ్ (ఆప్షనల్)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP ఐడెంటిటీ (ఆప్షనల్)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"పాస్‌వర్డ్ (ఆప్షనల్)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"యూజర్‌నేమ్*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"పాస్‌వర్డ్*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"మీ లొకేషన్ డేటాను షేర్ చేసే విధానాన్ని మార్చిన యాప్‌లను రివ్యూ చేయండి"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ఏజెంట్‌లు"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"యాప్‌లలో సమాచారాన్ని యాక్సెస్ చేయగల లేదా చర్యలు తీసుకోగల ఏజెంట్‌లు"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"ఆటోమేషన్"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 యాప్‌లను అనుమతించారు}=1{1 యాప్‌ను అనుమతించారు}other{# యాప్‌లను అనుమతించారు}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"తొలగించండి"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"డేటా లాగింగ్‌ను అనుమతించండి"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"మీ బ్యాటరీ మరింత త్వరగా వినియోగించబడవచ్చు. ఇకపై ఈ యాప్ నేపథ్య బ్యాటరీ వినియోగం పరిమితం చేయబడదు."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"మెరుగైన బ్యాటరీ సామర్థ్యం కోసం సిఫార్సు చేయబడింది"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"ఏదీ లేదు"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"ఏదీ వద్దు"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"ఈ యాప్‌నకు యాప్ వినియోగ డేటాను ఆఫ్ చేయడం వలన మీ వర్క్ ప్రొఫైల్‌లో యాప్స్‌కు సంబంధించిన డేటా వినియోగాన్ని ట్రాక్ చేయకుండా మీ అడ్మిన్‌ను నివారించడం జరగదు"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"ఇతర యాప్‌ల పైన డిస్‌ప్లే"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"ఇతర యాప్‌ల పైన డిస్‌ప్లే"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"నెట్‌వర్క్‌లను మార్చడానికి, ఈథర్‌నెట్‌ను డిస్‌కనెక్ట్ చేయండి"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ కనెక్షన్‌లు"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"వేగం, కవరేజీని మెరుగుపరచడానికి W+నెట్‌వర్క్‌లను ఉపయోగించడానికి Google Fiను అనుమతించండి"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ నెట్‌వర్క్"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIMలు"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"కాంటాక్ట్‌లను ఎక్కడ సేవ్ చేయాలి"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"సెర్చ్ చేయడానికి సర్కిల్ గీయండి"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"మీ స్క్రీన్‌పై ఉన్న కంటెంట్‌ను ఉపయోగించి సెర్చ్ చేయడానికి హోమ్ బటన్ లేదా నావిగేషన్ హ్యాండిల్‌ను నొక్కి, పట్టుకోండి."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. డివైజ్‌ వివరాలను కాన్ఫిగర్ చేయండి."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"తల్లిదండ్రుల కంట్రోల్స్"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"డిజిటల్ నియమాలు &amp; స్క్రీన్ టైమ్ పరిమితులు"</string>
@@ -6487,12 +6523,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"సమయం ముగిసింది"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ఈ యాప్ ఇప్పుడు ఈ డివైజ్‌లో బ్లాక్ అయింది. దాన్ని చూడలేరు లేదా ఉపయోగించలేరు."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"సమయ పరిమితి లేదు"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"సమయ పరిమితిని సెట్ చేయండి"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"గంటలు"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"నిమిషాలు"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{గంటల విలువను అడ్జస్ట్ చేయడానికి # గంట పైకి లేదా కిందికి స్వైప్ చేయండి}other{గంటల విలువను అడ్జస్ట్ చేయడానికి # గంటలు పైకి లేదా కిందికి స్వైప్ చేయండి}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{నిమిషాల విలువను అడ్జస్ట్ చేయడానికి # నిమిషం పైకి లేదా కిందికి స్వైప్ చేయండి}other{నిమిషాల విలువను అడ్జస్ట్ చేయడానికి # నిమిషాలు పైకి లేదా కిందికి స్వైప్ చేయండి}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"యాప్ వివరాలు"</string>

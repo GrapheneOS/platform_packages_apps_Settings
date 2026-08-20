@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Внесете PIN за да ја отклучите SIM-картичката"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Автоматската заштита на SIM-картичката бара заклучување на екранот, па во моментов е достапна само рачна заштита"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Внесете PIN за да вклучите заштита на SIM-картичката"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Внесете го тековниот PIN на SIM-картичката за да продолжите"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Внесете PIN за искл. на заштитата на SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Стандардно од операторот"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Вашиот уред поставува PIN за SIM и ја отклучува SIM-картичката кога ќе го отклучите уредот"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Поставете нов PIN за SIM-картичката"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-кодот за SIM-картичката мора да содржи 4 до 8 цифри"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Повторно внесете го PIN-кодот за SIM-картичката"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-кодовите не се исти"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Погрешен PIN. Преостанува уште # обид.}one{Погрешен PIN. Преостануваат # обид.}other{Погрешен PIN. Преостануваат # обиди.}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Заштитата од 2G-мрежи ги избегнува 2G-мрежите, коишто се помалку безбедни. Ова може да ја ограничи поврзливоста на некои места. 2G е секогаш дозволена за итни повици, но повиците може да не се поврзат ако сте во меѓународен роаминг."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Заштита од 2G-мрежи"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM-картичка %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Хронолошки тек на безбедноста на SIM-картичката"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Погледнете детален список со безбедносни настани за вашите SIM-картички"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Безбедносни податоци за <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ова е преглед на алгоритмите за шифрирање за тековната врска преку SIM-картичкава. Ако никогаш не била воспоставена врска со користење одредена генерација на мрежа, може да недостасуваат алгоритми."</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Пренос на податоци (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Алгоритам: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nПотврда: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Нема"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Хронолошки тек на безбедноста на SIM-картичката"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Подолу се сите безбедносни настани што ги открил вашиот мобилен модем. Може да ги филтрирате настаните според SIM-картичка ако имате инсталирано повеќе SIM-картички и тие се активни."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Сите SIM-картички"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Непознато е евидентирано"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI е евидентиран"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI е евидентиран"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI е евидентиран"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Поврзано со шифрирана мрежа"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Поврзано со нешифрирана мрежа"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Напад со враќање на постара верзија"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Напад со враќање на 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Напад со враќање на 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Напад со враќање на 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Напад со заробување"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS-напад"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Напад со лажна базна станица"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Напад со попречување"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Напад со следење локација"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Неавтентицирана SMS-порака"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Неавтентицирана порака при итен случај"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"веќе не е детектиран."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"е откриен."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"е откриен и блокиран."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"е откриен и ублажен."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Не се најдени резултати"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Денес"</string>
     <string name="yesterday" msgid="1333394122332676491">"Вчера"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Шифрирање"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Сертификат за IPSec-сервер"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Прикажи напредни опции"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Корисничко име (незадолжително)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP-идентитет (незадолжително)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Лозинка (незадолжително)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Корисничко име*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Лозинка*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Прегледајте ги апликациите што го промениле начинот на кој ги споделуваат вашите податоци за локација"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенти"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Агенти што може да пристапуваат до податоци или да преземаат дејства во апликации"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Автоматизација"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Дозволени се 0 апликации}=1{Дозволена е 1 апликација}one{Дозволени се # апликација}other{Дозволени се # апликации}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Избриши"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Дозволи евидентирање податоци"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Може побрзо да ја истроши вашата батерија. Веќе нема да има ограничување за користење на батеријата во заднина за апликацијата."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Препорачано за подобар живот на батеријата"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Ниедна"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Нема"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Исклучувањето на деталите за користење апликација не го спречува администраторот да користи податоци од следење за апликации на вашиот работен профил"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Приказ врз други апликации"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Приказ врз други апликации"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"За промена на мрежата, прекинете ја врската со етернетот"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ врски"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Дозволете Google Fi да користи W+ мрежи за да ги подобри брзината и покриеноста"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ мрежа"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM-картичка"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM-картички"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Каде да се зачувуваат контактите"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Пребарување со заокружување"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Допрете го и задржете го копчето за почетен екран или лентата за навигација за да пребарувате со содржините на екранот."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Конфигурирајте ги деталите за уредот."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Родителски контроли"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Дигитални правила и ограничувања на времето поминато на уредот"</string>
@@ -6486,12 +6522,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Времето истече"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Оваа апликација сега е блокирана на уредов. Не може да се види или да се користи."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Нема временско ограничување"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Поставете временско ограничување"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Часа"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Минути"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# час; повлечете нагоре или надолу за да ја приспособите вредноста на часовите}one{# час; повлечете нагоре или надолу за да ја приспособите вредноста на часовите}other{# часа; повлечете нагоре или надолу за да ја приспособите вредноста на часовите}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# минута; повлечете нагоре или надолу за да ја приспособите вредноста на минутите}one{# минута; повлечете нагоре или надолу за да ја приспособите вредноста на минутите}other{# минути; повлечете нагоре или надолу за да ја приспособите вредноста на минутите}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Детали за апликацијата"</string>
@@ -6687,7 +6720,7 @@
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Пристапувајте до заклучените апликации безбедно и брзо"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Додај"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Не, фала"</string>
-    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"Заклучено најгоре"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"Заклучените најгоре"</string>
     <string name="app_lock_sort_recent" msgid="2988692809366120111">"Неодамнешни"</string>
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Сите"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Заклучено"</string>

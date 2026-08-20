@@ -103,7 +103,7 @@ public abstract class BaseBluetoothDialogPreference extends CustomDialogPreferen
             helpTextView.setVisibility(View.GONE);
         } else {
             helpTextView.setText(
-                    com.android.settingslib.R.string.bluetooth_select_a2dp_codec_type_help_info);
+                    R.string.bluetooth_select_a2dp_codec_type_help_info);
             helpTextView.setVisibility(View.VISIBLE);
         }
     }

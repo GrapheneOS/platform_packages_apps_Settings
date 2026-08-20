@@ -399,12 +399,21 @@ public class AudioStreamsHelper {
         if (broadcastName != null && !broadcastName.isEmpty()) {
             return broadcastName;
         }
+        String programInfo = getProgramInfo(source);
+        return programInfo != null ? programInfo : "Broadcast Id: " + source.getBroadcastId();
+    }
+
+    /** Retrieves the program info from BluetoothLeBroadcastMetadata. */
+    @Nullable
+    static String getProgramInfo(BluetoothLeBroadcastMetadata source) {
         return source.getSubgroups().stream()
                 .map(subgroup -> subgroup.getContentMetadata().getProgramInfo())
                 .filter(programInfo -> !Strings.isNullOrEmpty(programInfo))
                 .findFirst()
-                .orElse("Broadcast Id: " + source.getBroadcastId());
+                .orElse(null);
     }
+
+
 
     static String getBroadcastName(BluetoothLeBroadcastReceiveState state) {
         return state.getSubgroupMetadata().stream()

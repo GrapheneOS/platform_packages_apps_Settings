@@ -38,6 +38,8 @@ class TopLevelNetworkEntryPreferenceControllerTest {
     private val context: Context = ApplicationProvider.getApplicationContext()
 
     private var isDemoUser = false
+    private var isDeviceInDemoMode = false
+    private var hideNetworkInDemoMode = false
     private var isEmbeddingActivityEnabled = false
 
     private var controller =
@@ -46,12 +48,16 @@ class TopLevelNetworkEntryPreferenceControllerTest {
             preferenceKey = TEST_KEY,
             simRepository = mockSimRepository,
             isDemoUser = { isDemoUser },
+            isDeviceInDemoMode = { isDeviceInDemoMode },
+            hideNetworkInDemoMode = { hideNetworkInDemoMode },
             isEmbeddingActivityEnabled = { isEmbeddingActivityEnabled },
         )
 
     @Test
-    fun getAvailabilityStatus_demoUser_largeScreen_unsupported() {
+    fun getAvailabilityStatus_demoUser_largeScreen_supported() {
         isDemoUser = true
+        isDeviceInDemoMode = false
+        hideNetworkInDemoMode = false
         isEmbeddingActivityEnabled = true
 
         val availabilityStatus = controller.availabilityStatus
@@ -62,6 +68,20 @@ class TopLevelNetworkEntryPreferenceControllerTest {
     @Test
     fun getAvailabilityStatus_demoUser_nonLargeScreen_unsupported() {
         isDemoUser = true
+        isDeviceInDemoMode = false
+        hideNetworkInDemoMode = false
+        isEmbeddingActivityEnabled = false
+
+        val availabilityStatus = controller.availabilityStatus
+
+        assertThat(availabilityStatus).isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
+    }
+
+    @Test
+    fun getAvailabilityStatus_deviceInDemoMode_withOverlay_unsupported() {
+        isDemoUser = false
+        isDeviceInDemoMode = true
+        hideNetworkInDemoMode = true
         isEmbeddingActivityEnabled = false
 
         val availabilityStatus = controller.availabilityStatus

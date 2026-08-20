@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Ak chcete odomknúť SIM kartu, zadajte PIN"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automatická ochrana SIM karty vyžaduje uzamknutú obrazovku, momentálne je k dispozícii iba manuálna"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Zadajte PIN a zapnite tak ochranu SIM karty"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Ak chcete pokračovať, zadajte PIN aktuálnej SIM karty"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Zadajte PIN a vypnite tak ochranu SIM karty"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Použiť predvolené nastavenie operátora"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Zariadenie nastaví PIN SIM karty a odomkne SIM kartu, keď odomknete zariadenie"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nastavte nový kód PIN SIM karty"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN SIM karty musí mať štyri až osem číslic"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Znova zadajte PIN SIM karty"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Kódy PIN sa nezhodujú"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Nesprávny kód PIN. Zostáva # pokus.}few{Nesprávny kód PIN. Zostávajú # pokusy.}many{Wrong PIN. # attempts left.}other{Nesprávny kód PIN. Zostáva # pokusov.}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Ochrana v sieti 2G blokuje siete 2G, ktoré sú menej zabezpečené. Na niektorých miestach môže byť preto pripojenie obmedzené. Sieť 2G je vždy povolená pre tiesňové volania, ale hovory sa nemusia spojiť pri medzinárodnom roamingu."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Ochrana v sieti 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"%1$s. SIM"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Časová os zabezpečenia SIM karty"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Pozrite si podrobný zoznam bezpečnostných udalostí týkajúcich sa vašim SIM kariet"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informácie o zabezpečení od operátora <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Toto je prehľad šifrovacích šifier pre aktuálne pripojenie cez túto SIM kartu. Ak sa pripojenie pomocou určitej generácie siete nikdy nevytvorilo, šifry môžu chýbať."</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Prenos údajov (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Šifra: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nOverenie: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"–"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Časová os zabezpečenia SIM karty"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Nižšie sú uvedené všetky bezpečnostné udalosti, ktoré váš mobilný modem rozpoznal. Ak máte nainštalovaných a aktívnych viac SIM kariet, môžete udalosti filtrovať podľa SIM karty."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Všetky SIM karty"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Bolo zaznamenané neznáme číslo"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"Bolo zaznamenané číslo IMSI"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"Číslo IMEI bolo zaznamenané"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"Bolo zaznamenané číslo SUCI"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Pripojené k šifrovanej sieti"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Pripojené k nešifrovanej sieti"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Útok znižujúci sieť"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Útok znižujúci sieť na 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Útok znižujúci sieť na 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Útok znižujúci sieť na 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Útok uväznením"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"Útok DoS"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Falošná základňa"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Útok rušením"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Útok sledovaním polohy"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Neoverená správa SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Neoverená tiesňová správa"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"už nie je rozpoznané."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"bola rozpoznaná."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"bola rozpoznaná a zablokovaná."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"bola rozpoznaná a minimalizovaná."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Neboli nájdené žiadne výsledky"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Dnes"</string>
     <string name="yesterday" msgid="1333394122332676491">"Včera"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Šifrovanie"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Certifikát servera IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Zobraziť rozšírené možnosti"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Používateľské meno (nepovinné)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"Identita EAP (nepovinné)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Heslo (nepovinné)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Používateľské meno*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Heslo*"</string>
@@ -4031,7 +4069,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Vlastné"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Zapnúť"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Vypnúť"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Povoliť režim <xliff:g id="MODE">%1$s</xliff:g>"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Povoliť režim „<xliff:g id="MODE">%1$s</xliff:g>“"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Režim sa nenašiel"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Obmedzenie vyrušení"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Blokujte vyrušenia a rozptyľovanie"</string>
@@ -4525,7 +4563,7 @@
     <string name="zen_mode_bypassing_apps_title" msgid="371050263563164059">"Aplikácie"</string>
     <string name="zen_mode_bypassing_app_channels_header" msgid="4011017798712587373">"Upozornenia, ktoré môžu vyrušiť"</string>
     <string name="zen_mode_bypassing_app_channels_toggle_all" msgid="1449462656358219116">"Povoliť všetky upozornenia"</string>
-    <string name="zen_mode_other_sounds_summary" msgid="8784400697494837032">"{count,plural,offset:2 =0{Žiadne zvuky nemôžu vyrušiť}=1{Môže vyrušiť {sound_category_1}}=2{Môžu vyrušiť {sound_category_1} a {sound_category_2}}=3{Môžu vyrušiť {sound_category_1}, {sound_category_2} a {sound_category_3}}few{Môžu vyrušiť {sound_category_1}, {sound_category_2} a # ďalšie zvuky}many{{sound_category_1}, {sound_category_2}, and # more can interrupt}other{Môže vyrušiť {sound_category_1}, {sound_category_2} a # ďalších zvukov}}"</string>
+    <string name="zen_mode_other_sounds_summary" msgid="8784400697494837032">"{count,plural,offset:2 =0{Žiadne zvuky nemôžu vyrušiť}=1{{sound_category_1} môže vyrušiť}=2{{sound_category_1} a {sound_category_2} môžu vyrušiť}=3{{sound_category_1}, {sound_category_2} a {sound_category_3} môžu vyrušiť}few{{sound_category_1}, {sound_category_2} a # ďalšie môžu vyrušiť }many{{sound_category_1}, {sound_category_2}, and # more can interrupt}other{{sound_category_1}, {sound_category_2} a # ďalších môže vyrušiť}}"</string>
     <string name="zen_mode_sounds_none" msgid="6557474361948269420">"Žiadne zvuky nemôžu vyrušiť"</string>
     <string name="zen_mode_people_none" msgid="4613147461974255046">"Nikto nemôže vyrušiť"</string>
     <string name="zen_mode_people_some" msgid="9101872681298810281">"Niektorí ľudia môžu vyrušiť"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Skontrolujte aplikácie, ktoré zmenili spôsob zdieľania vašich údajov o polohe"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenty"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenty, ktoré majú prístup k informáciám alebo môžu vykonávať akcie v aplikáciách"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatizácia"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Bolo povolených 0 aplikácií}=1{Bola povolená 1 aplikácia}few{Boli povolené # aplikácie}many{# apps allowed}other{Bolo povolených # aplikácií}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Odstrániť"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Povoliť zapisovanie údajov"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Batéria sa môže vybíjať rýchlejšie. Aplikácie už nebudú mať obmedzené používanie batérie na pozadí."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Odporúčajú sa na predĺženie výdrže batérie"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Žiadna"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Žiadne"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Deaktivovaním údajov o používaní aplikácie pre túto aplikáciu nezabránite správcovi v sledovaní údajov o spotrebe dát pre aplikácie vo vašom pracovnom profile"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Zobrazenie cez iné aplikácie"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Zobrazenie cez iné aplikácie"</string>
@@ -6034,7 +6069,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Ak chcete prepnúť siete, odpojte ethernet"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"Pripojenia W+"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Umožnite službe Google Fi zlepšovať rýchlosť a silu signálu pomocou sietí W+"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"Sieť W+"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM karty"</string>
@@ -6429,6 +6463,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Kam ukladať kontakty"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Hľadanie krúžkovaním"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Ak chcete vyhľadávať pomocou obsahu na obrazovke, pridržte tlačidlo plochy alebo navigačný panel."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Nakonfigurujte podrobnosti o zariadení."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Rodičovská kontrola"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Základné digitálne pravidlá a limity času používania"</string>
@@ -6488,12 +6524,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Čas vypršal"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Táto aplikácia je teraz v tomto zariadení blokovaná. Nedá sa zobraziť ani použiť."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Bez časového limitu"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Nastaviť časový limit"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Hodiny"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minúty"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# hodina, potiahnutím nahor alebo nadol upravíte hodnotu hodín}few{# hodiny, potiahnutím nahor alebo nadol upravíte hodnotu hodín}many{# hodiny, potiahnutím nahor alebo nadol upravíte hodnotu hodín}other{# hodín, potiahnutím nahor alebo nadol upravíte hodnotu hodín}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minúta, potiahnutím nahor alebo nadol upravíte hodnotu minút}few{# minúty, potiahnutím nahor alebo nadol upravíte hodnotu minút}many{# minúty, potiahnutím nahor alebo nadol upravíte hodnotu minút}other{# minút, potiahnutím nahor alebo nadol upravíte hodnotu minút}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Podrobnosti o aplikácii"</string>

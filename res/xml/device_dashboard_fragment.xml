@@ -79,6 +79,14 @@
         settings:keywords="@string/keywords_printing_accessories"
         settings:controller="com.android.settings.print.PrintSettingPreferenceController" />
 
+    <Preference
+        android:key="usb_device_settings"
+        android:title="@string/usb_pref"
+        android:icon="@drawable/ic_usb"
+        android:summary="@string/disconnected"
+        android:fragment="com.android.settings.connecteddevice.usb.UsbDetailsFragment"
+        settings:controller="com.android.settings.device.DeviceUsbPreferenceController"/>
+
     <PreferenceCategory
         android:key="firmware_updates_category"
         android:title="@string/firmware_updates_title"

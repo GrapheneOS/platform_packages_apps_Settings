@@ -1572,7 +1572,7 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM-kaardi PIN-kood"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Sisestage 4–8-numbriline PIN-kood"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN-koodid ei kattu"</string>
-    <string name="sim_change_succeeded" msgid="2959530013369404100">"SIM-kaardi PIN-koodi on muudetud."</string>
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"SIM-kaardi PIN-koodi muudeti."</string>
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"SIM-lukku ei saa välja lülitada."</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM-lukku ei saa sisse lülitada."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
@@ -1588,7 +1588,7 @@
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registreerimine õnnestus"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Registreerimine ebaõnnestus"</string>
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Vaata SIM-i PIN-koodi"</string>
-    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Vaata oma seadme määratud PIN-koodi"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Vaadake oma seadme määratud PIN-koodi"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Teie SIM on nüüd kaitstud"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Teie SIM on kaitstud PIN-koodiga <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nSaate PIN-koodi igal ajal vaadata SIM-i kaitse seadetes."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN-koodi hankimine ebaõnnestus"</string>
@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Sisestage SIM-i avamiseks PIN-kood"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automaatse SIM-kaardi kaitse jaoks on vaja lukustuskuva, praegu on saadaval ainult käsitsi määratav kaitse."</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM-luku sisselülitamiseks sisestage PIN-kood"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Jätkamiseks sisestage oma SIM-i praegune PIN-kood."</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Lisa PIN-kood SIM-luku väljalülitamiseks"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Kasuta operaatori vaikeseadet"</string>
@@ -1611,14 +1613,16 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Teie seade määrab SIM-i PIN-koodi ja avab SIM-kaardi, kui avate seadme"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Määrake SIM-i PIN-kood"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM-i PIN-kood peab olema 4–8-kohaline."</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Sisestage SIM-i PIN-kood uuesti"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-koodid ei ühti."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Vale PIN-kood. Jäänud on # katse.}other{Vale PIN-kood. Jäänud on # katset.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Sisestage oma SIM-i PIN-kood."</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Jäänud on # katse}other{Jäänud on # katset}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Jätkamiseks sisestage oma SIM-i PIN-kood (jäänud on # katse).}other{Jätkamiseks sisestage oma SIM-i PIN-kood (jäänud on # katset).}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Sisestage oma uus SIM-i PIN-kood."</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Sisestage oma uus SIM-i PIN-kood uuesti."</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Uus SIMi PIN-kood"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Uus SIMi PIN-kood uuesti"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Sisestage oma praegune SIM-i PIN-kood."</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Esimene SIM-kaardi pesa"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Teine SIM-kaardi pesa"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-võrgu kaitse väldib 2G-võrke, mis on ebaturvalisemad. See võib mõnes kohas ühenduvusvõimalusi piirata. 2G on hädaabikõnede puhul alati lubatud, kuid helistamisel ei pruugita ühendust luua, kui kasutate rahvusvahelist rändlust."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-võrgu kaitse"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM-ide turvalisuse ajaskaala"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Teie SIM-ide turvasündmuste üksikasjalik loend"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Operaatori <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> turbeteave"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"See on ülevaade selle SIM-i praeguse ühenduse krüpteerimisšifritest. Kui teatud võrgugeneratsiooni ühendust pole loodud, võivad šifrid puududa."</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Andmeedastus (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Šiffer: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nKinnitamine: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"-"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM-ide turvalisuse ajaskaala"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Allpool on kõik turvasündmused, mille teie mobiilimodem on tuvastanud. Kui teil on mitu paigaldatud ja aktiivset SIM-kaarti, saate sündmusi filtreerida SIM-kaardi järgi."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Kõik SIM-kaardid"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Tundmatu salvestatud"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI salvestatud"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI salvestatud"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI salvestatud"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Ühendatud krüpteeritud võrguga"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Ühendatud krüpteerimata võrguga"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Ründe alandamine"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Alandamine 2G-ründeks"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Alandamine 3G ründeks"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Alandamine 4G-ründeks"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Vangistusrünne"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS-rünne"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Võltsbaasjaam"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Segamisrünne"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Asukoha jälgimise rünne"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Autentimata SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Autentimata hädaolukorra sõnum"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"ei ole enam tuvastatav."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"tuvastati."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"tuvastati ja blokeeriti."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"tuvastati ja võeti leevendusmeetmed."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Tulemusi ei leitud"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Täna"</string>
     <string name="yesterday" msgid="1333394122332676491">"Eile"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Krüpteerimine"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"Serveri IPSeci sertifikaat"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Kuva täpsemad valikud"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Kasutajanimi (valikuline)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP identiteet (valikuline)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Parool (valikuline)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Kasutajanimi*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Parool*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Vaadake üle rakendused, mis muutsid viisi, kuidas need võivad teie asukohaandmeid jagada"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agendid"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agendid, kellel on juurdepääs teabele või kes saavad rakendustes toiminguid teha."</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatiseerimine"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Ükski rakendus pole lubatud}=1{Üks rakendus on lubatud}other{# rakendust on lubatud}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Kustuta"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Luba andmete logimine"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Aku võib kiiremini tühjeneda. Rakendusel on nüüd lubatud taustal akut kasutada."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Soovitatav aku kasutusaja pikendamiseks"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Puudub"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Puudub"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Selle rakenduse puhul ei takista kasutusandmete väljalülitamine administraatoril jälgida teie tööprofiilil olevate rakenduste andmekasutust."</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Muude rakenduste peal kuvamine"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Muude rakenduste peal kuvamine"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Võrkude vahetamiseks katkestage Etherneti-ühendus"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ ühendused"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Luba Google Fil kasutada W+ võrke, et kiirust ja katvust parandada"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ võrk"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM-kaart"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM-id"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Kus kontakte salvestada?"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Ring otsimiseks"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Puudutage pikalt avakuva nuppu või navigeerimispidet, et otsida ekraanil oleva sisu alusel."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Seadistage seadme üksikasjad."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Vanemlik järelevalve"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Digitaalse tegevuse põhireeglid ja ekraaniaja piirangud"</string>
@@ -6486,12 +6522,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Aeg on läbi"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"See rakendus on nüüd selles seadmes blokeeritud. Seda ei kuvata ja seda ei saa kasutada."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Ajapiirangut pole"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Ajapiirangu määramine"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Tunnid"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minutid"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# tund, pühkige üles või alla, et tundide väärtust muuta}other{# tundi, pühkige üles või alla, et tundide väärtust muuta}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minut, pühkige üles või alla, et minutite väärtust muuta}other{# minutit, pühkige üles või alla, et minutite väärtust muuta}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Rakenduse üksikasjad"</string>

@@ -1507,8 +1507,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Чувар екрана"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"чувар екрана"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Недоступно је јер је режим за спавање укључен"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Тренутно није доступно"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Користи чувар екрана"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Током пуњења или на базној станици"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Док је на базној станици и пуни се"</string>
@@ -1599,6 +1598,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Унесите PIN да бисте откључали SIM"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Закључани екран је неопходан за аутоматску заштиту SIM-а, тренутно је доступна само ручна заштита"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Унесите PIN да бисте укључили заштиту SIM-а"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Унесите PIN за SIM да бисте наставили"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Унесите PIN да бисте искључили заштиту SIM-а"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Користи подразумев."</string>
@@ -1611,6 +1612,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Уређај подешава PIN за SIM и откључава SIM картицу када откључате уређај"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Подесите нови PIN за SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN за SIM мора да има 4–8 цифара"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Поново унесите PIN за SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-ови се не подударају"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Погрешан PIN. Преостао је # покушај.}one{Погрешан PIN. Преостао је # покушај.}few{Погрешан PIN. Преостала су # покушаја.}other{Погрешан PIN. Преостало је # покушаја.}}"</string>
@@ -2731,12 +2734,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 секунди"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 минут"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 минута"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Време за реаговање"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"О периоду за реаговање"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Сазнајте више о периоду за реаговање"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Неке апликације не подржавају ова подешавања времена"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Одаберите колико дуго ће се приказивати поруке које траже да реагујете"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Трајање додира и задржавањa"</string>
@@ -3291,8 +3291,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Заштита од 2G мреже избегава 2G мреже, које су мање безбедне. То може да ограничи повезивање на неким местима. 2G је увек дозвољен за хитне позиве, али позиви можда неће бити успостављени ако сте у ромингу у иностранству."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Заштита од 2G мреже"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Хронологија безбедности SIM-а"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Погледајте детаљну листу безбедносних догађаја за SIM-ове"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> безбедносне информације"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ово је преглед алгоритама за шифровање за тренутну везу преко овог SIM-а. Ако веза помоћу одређене генерације мреже никада није успостављена, шифре можда недостају."</string>
@@ -3310,32 +3312,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Пренос података (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Шифра: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nВерификација: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Није примењиво"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Хронологија безбедности SIM-а"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"У наставку су наведени сви безбедносни догађаји које је открио мобилни модем. Можете да филтрирате догађаје по SIM картици ако имате више уметнутих и активних SIM картица."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Све SIM картице"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Непознати идентификатор је евидентиран"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI је евидентиран"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI је евидентиран"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI је евидентиран"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Повезани сте на шифровану мрежу"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Повезани сте на нешифровану мрежу"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Напад враћањем на стару верзију"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Напад принудним преласком на 2G мрежу"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Напад принудним преласком на 3G мрежу"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Напад принудним преласком на 4G мрежу"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Напад затварањем"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS напад"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Лажна базна станица"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Напад ометањем сигнала"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Напад праћењем локације"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Непотврђени SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Покушај слања непотврђеног упозорења"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"више се не открива."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"је откривен."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"је откривен и блокиран."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"је откривен и неутралисан."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%2$s %1$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Није пронађен ниједан резултат"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Данас"</string>
     <string name="yesterday" msgid="1333394122332676491">"Јуче"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Шифровање"</string>
@@ -4747,10 +4782,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Прегледајте апликације које су промениле начин на који могу да деле податке о локацији"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенти"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Агенти који могу да приступају информацијама или предузимају радње у апликацијама"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Аутоматизација"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Дозвољено је 0 апликација}=1{Дозвољена је 1 апликација}one{Дозвољена је # апликација}few{Дозвољене су # апликације}other{Дозвољено је # апликација}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Приватно рачунско језгро"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Избриши"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Дозволи евидентирање података"</string>
@@ -6031,7 +6064,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Да бисте променили мрежу, прекините етернет везу"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ везе"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Дозволите да Google Fi користи W+ мреже за побољшање брзине и покривености"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ мрежа"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM-ови"</string>
@@ -6426,6 +6458,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Где можете да чувате контакте"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Претрага заокруживањем"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Додирните и задржите дугме Почетак или маркер за кретање да бисте претраживали помоћу садржаја на екрану."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Конфигуришите детаље о уређају."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Родитељски надзор"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Основна правила за дигитални свет и ограничења времена испред екрана"</string>

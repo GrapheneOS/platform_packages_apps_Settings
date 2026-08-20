@@ -1507,8 +1507,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Screensaver"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"screensaver"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Niet beschikbaar omdat de Bedtijdmodus aanstaat"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Op dit moment niet beschikbaar"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Screensaver gebruiken"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Tijdens opladen of docken"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Tijdens gedockt opladen"</string>
@@ -1599,6 +1598,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Voer de pincode in om de simkaart te ontgrendelen"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Vergrendelscherm vereist voor automatische simkaartbeveiliging, nu alleen handmatig beschikbaar"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Pincode invoeren om simkaartbeveiliging aan te zetten"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Voer de huidige pincode van je simkaart in om door te gaan"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Pincode invoeren om simkaartbeveiliging uit te zetten"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Standaard van provider gebruiken"</string>
@@ -1611,6 +1612,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Je apparaat stelt een pincode voor de sim in en ontgrendelt de simkaart als je het apparaat ontgrendelt"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nieuwe pincode voor simkaart instellen"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"De pincode van de simkaart moet 4 tot 8 cijfers bevatten"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Pincode van je simkaart opnieuw invoeren"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Pincodes komen niet overeen"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Onjuiste pincode. Nog # poging.}other{Onjuiste pincode. Nog # pogingen.}}"</string>
@@ -2731,12 +2734,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 seconden"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minuut"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minuten"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Tijd voor actie"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Over Tijd voor actie"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Meer informatie over Tijd voor actie"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"De ingestelde duur wordt niet door alle apps ondersteund"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Hoelang wil je tijdelijke berichten tonen waarin je wordt gevraagd iets te doen?"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Vertraging voor ingedrukt houden"</string>
@@ -3291,8 +3291,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-netwerkbeveiliging vermijdt 2G-netwerken, omdat deze minder goed beveiligd zijn. Dit kan de connectiviteit op sommige plekken beperken. 2G is altijd toegestaan voor noodoproepen, maar gesprekken maken misschien geen verbinding als je internationaal roamt."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-netwerkbeveiliging"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"Sim %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Tijdlijn van simbeveiliging"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Bekijk een gedetailleerde lijst met beveiligingsgebeurtenissen voor je sims"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Beveiligingsinformatie voor <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Dit is een overzicht van versleutelingscoderingen voor de huidige verbinding via deze sim. Als er nooit verbinding met een bepaalde netwerkgeneratie is gemaakt, ontbreken er misschien coderingen."</string>
@@ -3310,32 +3312,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Gegevensoverdracht (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Codering: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerificatie: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N.v.t."</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Tijdlijn van simbeveiliging"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"Hieronder staan alle beveiligingsgebeurtenissen die je mobiele modem heeft waargenomen. Je kunt gebeurtenissen filteren op simkaart als je meerdere simkaarten hebt geïnstalleerd en geactiveerd."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Alle simkaarten"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Onbekende ID geregistreerd"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI geregistreerd"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI geregistreerd"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI geregistreerd"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Verbonden met versleuteld netwerk"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Verbonden met een niet-versleuteld netwerk"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Downgrade-aanval"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Downgrade-aanval (naar 2G)"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Downgrade-aanval (naar 3G)"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Downgrade-aanval (naar 4G)"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Gijzelingsaanval"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS-aanval"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Een nepbasisstation"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Jamming-aanval"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Aanval via locatietracking"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Ongeverifieerde sms"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Ongeverifieerd noodbericht"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"wordt niet meer gevonden."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"is gedetecteerd."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"is gedetecteerd en geblokkeerd."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"is gedetecteerd en beperkt."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Geen resultaten gevonden"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Vandaag"</string>
     <string name="yesterday" msgid="1333394122332676491">"Gisteren"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Versleuteling"</string>
@@ -3532,8 +3567,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec-servercertificaat"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Geavanceerde opties tonen"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Gebruikersnaam (optioneel)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP-identiteit (optioneel)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Wachtwoord (optioneel)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Gebruikersnaam*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Wachtwoord*"</string>
@@ -4748,10 +4782,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Controleer de apps die de manier hebben veranderd waarop ze je locatiegegevens delen"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agents die toegang hebben tot informatie of acties kunnen uitvoeren in apps"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatisering"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apps toegestaan}=1{1 app toegestaan}other{# apps toegestaan}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Verwijderen"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Gegevensregistratie toestaan"</string>
@@ -4927,8 +4959,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Hierdoor kan de batterij sneller leegraken. Batterijverbruik op de achtergrond door de app wordt niet meer beperkt."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Aanbevolen voor een langere accuduur"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Geen"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Geen"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Als je app-gebruiksgegevens uitzet voor deze app, wordt niet voorkomen dat je beheerder datagebruik voor apps in je werkprofiel bijhoudt"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Weergeven vóór andere apps"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Weergeven vóór andere apps"</string>
@@ -6032,7 +6063,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Verbreek de ethernetverbinding om van netwerk te wisselen"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ verbindingen"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Toestaan dat Google Fi W+ netwerken gebruikt om de snelheid en dekking te verbeteren"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ netwerk"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"Simkaart"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"E-simkaart"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"E-simkaarten"</string>
@@ -6427,6 +6457,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Waar contacten moeten worden opgeslagen"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Circle to Search"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Houd je vinger op de startknop of de navigatiehandgreep om te zoeken op basis van de content op je scherm."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Apparaatgegevens instellen."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Ouderlijk toezicht"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Digitale regels en schermtijdlimieten"</string>
@@ -6486,12 +6518,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"De tijd is om"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Deze app is nu geblokkeerd op dit apparaat. De app is niet meer zichtbaar en kan niet worden gebruikt."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Geen tijdslimiet"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Tijdlimiet instellen"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Uur"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minuten"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# uur: swipe omhoog of omlaag om de uren aan te passen}other{# uur: swipe omhoog of omlaag om de uren aan te passen}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuut: swipe omhoog of omlaag om minuten aan te passen}other{# minuten: swipe omhoog of omlaag om de minuten aan te passen}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App-details"</string>

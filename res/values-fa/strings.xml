@@ -216,7 +216,7 @@
     <string name="region_picker_preference_title" msgid="9195149951917299277">"منطقه"</string>
     <string name="region_picker_title" msgid="6743800249134439329">"انتخاب منطقه"</string>
     <string name="region_picker_sub_title" msgid="7092062110753164836">"منطقه‌ای که انتخاب می‌کنید بر نحوه‌ای که دستگاهتان زمان، تاریخ، دما، و موارد بیشتر را نشان می‌دهد تأثیر می‌گذارد."</string>
-    <string name="suggested_region_title" msgid="2554129334404390153">"پیشنهادی"</string>
+    <string name="suggested_region_title" msgid="2554129334404390153">"پیشنهادشده"</string>
     <string name="all_supported_region_title" msgid="4817156933097703066">"همه مناطق"</string>
     <string name="language_picker_title" msgid="4271307478263345133">"زبان‌ها"</string>
     <string name="language_picker_category_title" msgid="1792199453060454565">"ترتیب زبان ترجیحی"</string>
@@ -230,7 +230,7 @@
     <string name="app_locale_picker_title" msgid="2431448962911301366">"زبان برنامه"</string>
     <string name="suggested_app_locales_title" msgid="8898358282377369405">"زبان‌های پیشنهادشده"</string>
     <string name="all_supported_app_locales_title" msgid="5479289964316009026">"همه زبان‌ها"</string>
-    <string name="suggested_locales_title" msgid="119908696638862861">"پیشنهادی"</string>
+    <string name="suggested_locales_title" msgid="119908696638862861">"پیشنهادشده"</string>
     <string name="all_supported_locales_title" msgid="2535112632133166546">"همه زبان‌ها"</string>
     <string name="more_supported_locales_title" msgid="599492013949604604">"زبان‌های بیشتر"</string>
     <string name="all_supported_locales_regions_title" msgid="8756303246586846613">"همه مناطق"</string>
@@ -1507,8 +1507,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"محافظ صفحه"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"محافظ صفحه‌نمایش"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"دردسترس نیست زیرا «حالت وقت خواب» روشن است"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"درحال‌حاضر دردسترس نیست"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"استفاده از محافظ صفحه"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"هنگام شارژ یا اتصال به پایه"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"هنگام اتصال به پایه و شارژ"</string>
@@ -1599,6 +1598,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"برای باز کردن قفل سیم‌کارت، پین را وارد کنید"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"برای محافظت خودکار از سیم‌کارت، صفحه قفل لازم است، اکنون فقط محافظت دستی دردسترس است"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"برای روشن کردن «محافظت از سیم‌کارت»، پین را وارد کنید"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"برای ادامه دادن، پین سیم‌کارت فعلی خود را وارد کنید"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"پین برای خاموش کردن «محافظت از سیم‌کارت»"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"استفاده از پیش‌فرض شرکت مخابراتی"</string>
@@ -1611,6 +1612,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"دستگاهتان پین سیم‌کارت را تنظیم می‌کند و وقتی که قفل دستگاه را باز می‌کنید، قفل سیم‌کارت را باز می‌کند"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"پین سیم‌کارت جدید را تعیین کنید"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"پین سیم‌کارت باید ۴ تا ۸ رقم باشد"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"پین سیم‌کارت را دوباره وارد کنید"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"پین‌ها مطابقت ندارند"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{پین اشتباه است. ‏# فرصت مانده است.}one{پین اشتباه است. ‏# فرصت مانده است.}other{پین اشتباه است. ‏# فرصت مانده است.}}"</string>
@@ -2733,12 +2736,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"۳۰ ثانیه"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"۱ دقیقه"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"۲ دقیقه"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"زمان لازم برای اقدام کردن"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"درباره «زمان لازم برای اقدام کردن»"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"درباره «زمان لازم برای اقدام کردن» بیشتر بدانید"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"همه برنامه‌ها از این اولویت زمان‌بندی پشتیبانی نمی‌کنند"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"انتخاب کنید پیام‌های موقتی که از شما می‌خواهند اقدامی بکنید چه‌مدت نمایش داده شوند"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"تأخیر لمس کردن و نگه داشتن"</string>
@@ -3293,8 +3293,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"«حفاظ شبکه نسل دوم» از اتصال به شبکه‌های نسل دوم که امنیت کمتری دارند جلوگیری می‌کند. این ویژگی ممکن است اتصال‌پذیری را در برخی جا‌ها محدود کند. شبکه نسل دوم همیشه برای تماس‌های اضطراری اجازه دارد، اما اگر از فراگردی بین‌المللی استفاده می‌کنید، ممکن است تماس‌ها وصل نشود."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"حفاظ شبکه نسل دوم"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"‏سیم‌کارت %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"خط زمان امنیت سیم‌کارت"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"فهرست دقیق رویدادهای امنیتی سیم‌کارت‌هایتان را ببینید"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"اطلاعات امنیتی <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"این نمای کلی رمزهای رمزگذاری برای اتصال کنونی ازطریق این سیم‌کارت است. اگر اتصالی بااستفاده از نسل شبکه خاصی هرگز برقرار نشده باشد، ممکن است رمز وجود نداشته باشد."</string>
@@ -3312,32 +3314,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"‏انتقال داده (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"رمز: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nدرستی‌سنجی: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"موجود نیست"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"خط زمان امنیت سیم‌کارت"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"همه رویدادهای امنیتی که مودم تلفن همراهتان شناسایی کرده است در زیر آمده است. اگر چندین سیم‌کارت را نصب و فعال کرده‌اید، می‌توانید رویدادها را براساس سیم‌کارت فیلتر کنید."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"همه سیم‌کارت‌ها"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"ضبط ناشناس"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"‏‫IMSI ضبط‌شده"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"‏‫IMEI ضبط‌شده"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"‏‫SUCI ضبط‌شده"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"به شبکه رمزگذاری‌شده متصل هستید"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"به شبکه رمزگذاری‌نشده متصل هستید"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"حمله تنزل"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"‏حمله تنزل به 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"‏حمله تنزل به 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"‏حمله تنزل به 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"حمله حبس"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"حمله انکار سرویس"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"یک ایستگاه پایه جعلی"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"حمله پارازیت"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"حمله ردیابی مکان"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"پیامک اصالت‌سنجی‌نشده"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"پیام اضطراری اصالت‌سنجی‌نشده"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"دیگر شناسایی نمی‌شود."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"شناسایی شده است."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"شناسایی و مسدود شده است."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"شناسایی و کاهش داده شده است."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"‏‫%1$s‏ %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"نتیجه‌ای پیدا نشد"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"امروز"</string>
     <string name="yesterday" msgid="1333394122332676491">"دیروز"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"رمزگذاری"</string>
@@ -3534,8 +3569,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"‏گواهی سرور IPSec"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"نمایش گزینه‌های پیشرفته"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"نام کاربری (اختیاری)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"‏شناسه EAP (اختیاری)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"گذرواژه (اختیاری)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"نام کاربری*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"گذرواژه*"</string>
@@ -4750,10 +4784,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"برنامه‌هایی که روش هم‌رسانی داده‌های مکان شما را تغییر داده‌اند مرور کنید"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"عامل‌ها"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"عامل‌ها می‌توانند در برنامه‌ها اقدام انجام دهند یا به اطلاعات دسترسی داشته باشند"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"خودکارسازی"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{به ۰ برنامه اجازه داده شد}=1{به ۱ برنامه اجازه داده شد}one{به # برنامه اجازه داده شد}other{به # برنامه اجازه داده شد}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"هسته رایانش خصوصی"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"حذف"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"اجازه دادن به «گزارش‌گیری داده»"</string>
@@ -4929,8 +4961,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"ممکن است باتری شما را سریع‌تر خالی کند. استفاده از باتری پس‌زمینه توسط برنامه دیگر محدود نخواهد شد."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"برای ماندگاری بیشتر باتری توصیه می‌شود"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"خالی"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"هیچ‌کدام"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"خاموش کردن داده‌های مصرف برنامه برای این برنامه، مانع از ردیابی سرپرست از میزان مصرف داده برنامه‌ها در نمایه کاری‌تان نمی‌شود"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"نمایش روی سایر برنامه‌ها"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"نمایش روی سایر برنامه‌ها"</string>
@@ -6034,7 +6065,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"برای تغییر شبکه، اترنت را قطع کنید"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"‏اتصال‌های W+‎"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"‏به Google Fi اجازه داده می‌شود برای بهبود سرعت و پوشش از شبکه‌های W+‎ استفاده کند"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"‏شبکه W+‎"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"سیم‌کارت"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"سیم‌کارت داخلی"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"سیم‌کارت‌های داخلی"</string>
@@ -6429,6 +6459,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"محل ذخیره شدن مخاطبین"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"حلقه جستجو"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"برای جستجو بااستفاده از محتوای روی صفحه، دکمه «صفحه اصلی» یا دستگیره پیمایش را لمس کنید و نگه دارید."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. پیکربندی جزئیات دستگاه."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"کنترل‌های والدین"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"قوانین پایه دیجیتال و حد مدت تماشای صفحه"</string>
@@ -6488,12 +6520,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"وقت تمام است"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"این برنامه اکنون در این دستگاه مسدود شده است. امکان دیدن یا استفاده کردن از آن وجود ندارد."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"بدون محدودیت زمانی"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"تنظیم کردن حد زمانی"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"ساعت"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"دقیقه"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}one{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}other{برای تنظیم کردن ساعت، # ساعت تند به‌بالا یا تند به‌پایین بکشید}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}one{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}other{برای تنظیم کردن دقیقه، # دقیقه تند به‌بالا یا تند به‌پایین بکشید}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"جزئیات برنامه"</string>

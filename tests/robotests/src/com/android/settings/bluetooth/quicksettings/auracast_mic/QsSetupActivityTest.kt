@@ -330,7 +330,7 @@ class QsSetupActivityTest {
                 ApplicationProvider.getApplicationContext<Context>()
                     .getString(R.string.auracast_mic_end_btn)
             composeTestRule.onNodeWithTag("btnStart").assertTextEquals(endBtnText)
-            composeTestRule.onNodeWithTag("btnStart").performClick()
+            composeTestRule.onNodeWithTag("btnStart").performScrollTo().performClick()
             composeTestRule.waitForIdle()
         }
     }
@@ -440,7 +440,7 @@ class QsSetupActivityTest {
             }
 
             composeTestRule.onNodeWithTag("btnMute").assertExists()
-            composeTestRule.onNodeWithTag("btnMute").performClick()
+            composeTestRule.onNodeWithTag("btnMute").performScrollTo().performClick()
 
             scenario.onActivity { activity ->
                 val shadowActivity = shadowOf(activity)

@@ -287,21 +287,9 @@ fun toSettingsPreferenceValue(value: String, type: Int?): SettingsPreferenceValu
 
 fun determineParamName(screenKey: String): String? {
     val schema = PreferenceScreenRegistry.getScreenParametersSchema(screenKey)
-    if (schema != null) {
-        try {
-            val field = schema.javaClass.getDeclaredField("schema")
-            // TODO b/483316989: get the schema without altering the `isAccessible` field.
-            field.isAccessible = true
-            val map = field.get(schema) as? Map<*, *>
-            if (!map.isNullOrEmpty()) {
-                // TODO b/483316989: handle all parameters.
-                return map.keys.first() as? String
-            }
-        } catch (e: Exception) {
-            Log.w(TAG, "Failed to determine param name from schema via reflection", e)
-        }
-    }
-    return null
+
+    // TODO b/483316989: handle all parameters.
+    return schema?.getParameters()?.keys?.firstOrNull()
 }
 
 private fun PreferenceProto.toPreferenceDetails(context: Context): PreferenceDetails {

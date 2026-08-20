@@ -29,7 +29,6 @@ import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutT
 import com.android.settings.R
 import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode
-import com.android.settings.testutils.AccessibilityTestUtils.setWindowMagnificationSupported
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.inflateViewHolder
 import com.android.settings.testutils.shadow.SettingsShadowResources
@@ -204,31 +203,18 @@ class AlwaysOnSwitchPreferenceTest {
     @TestParameters(
         value =
             [
-                "{supportAlwaysOn: false, inSetupWizard: false, supportWindowMag: false, expectedAvailable: false}",
-                "{supportAlwaysOn: false, inSetupWizard: false, supportWindowMag: true, expectedAvailable: false}",
-                "{supportAlwaysOn: false, inSetupWizard: true, supportWindowMag: false, expectedAvailable: false}",
-                "{supportAlwaysOn: false, inSetupWizard: true, supportWindowMag: true, expectedAvailable: false}",
-                "{supportAlwaysOn: true, inSetupWizard: false, supportWindowMag: false, expectedAvailable: false}",
-                "{supportAlwaysOn: true, inSetupWizard: false, supportWindowMag: true, expectedAvailable: true}",
-                "{supportAlwaysOn: true, inSetupWizard: true, supportWindowMag: false, expectedAvailable: false}",
-                "{supportAlwaysOn: true, inSetupWizard: true, supportWindowMag: true, expectedAvailable: false}",
+                "{supportAlwaysOn: false, inSetupWizard: false, expectedAvailable: false}",
+                "{supportAlwaysOn: false, inSetupWizard: true, expectedAvailable: false}",
+                "{supportAlwaysOn: true, inSetupWizard: false, expectedAvailable: true}",
+                "{supportAlwaysOn: true, inSetupWizard: true, expectedAvailable: false}",
             ]
     )
-    fun isAvailable(
-        supportAlwaysOn: Boolean,
-        inSetupWizard: Boolean,
-        supportWindowMag: Boolean,
-        expectedAvailable: Boolean,
-    ) {
+    fun isAvailable(supportAlwaysOn: Boolean, inSetupWizard: Boolean, expectedAvailable: Boolean) {
         setAlwaysOnSupported(supportAlwaysOn)
-        assertIsAvailable(inSetupWizard, supportWindowMag, expectedAvailable)
+        assertIsAvailable(inSetupWizard, expectedAvailable)
     }
 
-    private fun assertIsAvailable(
-        inSetupWizard: Boolean,
-        windowMagnificationSupported: Boolean,
-        expectedAvailability: Boolean,
-    ) {
+    private fun assertIsAvailable(inSetupWizard: Boolean, expectedAvailability: Boolean) {
         var activityController: ActivityController<ComponentActivity>? = null
         try {
             activityController =
@@ -240,7 +226,6 @@ class AlwaysOnSwitchPreferenceTest {
                     .start()
                     .postCreate(null)
                     .resume()
-            setWindowMagnificationSupported(context, windowMagnificationSupported)
             assertThat(preference.isAvailable(activityController.get()))
                 .isEqualTo(expectedAvailability)
         } finally {

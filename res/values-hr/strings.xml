@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Unesite PIN za otključavanje SIM-a"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Za automatsku zaštitu SIM-a potrebno je zaključavanje zaslona; trenutačno je dostupna samo ručna zaštita"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Unesite PIN za uključivanje zaštite SIM-a"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Unesite trenutačni PIN za SIM da biste nastavili"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Unesite PIN za isključivanje zaštite SIM-a"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Upotrijebi zadanu postavku mobilnog operatera"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Uređaj postavlja PIN za SIM i otključava SIM karticu kad otključate uređaj"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Postavite novi PIN za SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN za SIM mora imati četiri do osam znamenki"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ponovno unesite PIN za SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-ovi se ne podudaraju"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Pogrešan PIN. Preostao je # pokušaj.}one{Pogrešan PIN. Preostao je # pokušaj.}few{Pogrešan PIN. Preostala su # pokušaja.}other{Pogrešan PIN. Preostalo je # pokušaja.}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Zaštita od 2G mreže izbjegava 2G mreže koje su manje sigurne. To može ograničiti povezivost na nekim mjestima. 2G je uvijek dopušten za hitne pozive, no pozivi se možda neće uspostaviti ako ste u međunarodnom roamingu."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Zaštita od 2G mreže"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"Vremenska traka sigurnosti SIM-a"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"Pogledajte detaljan popis sigurnosnih događaja za svoje SIM-ove"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> sigurnosne informacije"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ovo je pregled šifri za šifriranje za trenutačnu vezu putem ovog SIM-a. Ako se veza pomoću određene generacije mreže nikada nije uspostavila, možda nedostaju šifre."</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Prijenos podataka (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Šifra: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nPotvrda: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Nije primjenjivo"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"Vremenska traka sigurnosti SIM-a"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"U nastavku se navode svi sigurnosni događaji koje je otkrio vaš mobilni modem. Događaje možete filtrirati prema SIM kartici ako imate instalirano i aktivno više SIM kartica."</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"Sve SIM kartice"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"Nepoznato je zabilježeno"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI je zabilježen"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI je zabilježen"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI je zabilježen"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Telefon je povezan sa šifriranom mrežom"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Uređaj je povezan s nešifriranom mrežom"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"Napad na nižu razinu"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"Napad spuštanjem na 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"Napad spuštanjem na 4G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"Napad spuštanjem na 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"Napad zatvaranjem"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS napad"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"Lažna bazna stanica"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"Napad ometanjem"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"Napad praćenjem lokacije"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"Neautentificirani SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"Neautentificirana hitna poruka"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"više nije otkriven."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"je otkrivena."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"je otkrivena i blokirana."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"je otkrivena i ublažena."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"Nema rezultata"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"Danas"</string>
     <string name="yesterday" msgid="1333394122332676491">"Jučer"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Šifriranje"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec certifikat poslužitelja"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"Prikaži napredne opcije"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"Korisničko ime (neobavezno)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"Identitet EAP-a (nije obavezno)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"Zaporka (neobavezno)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"Korisničko ime*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"Zaporka*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Pregledajte aplikacije koje su promijenile način na koji mogu dijeliti podatke o vašoj lokaciji"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenti"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenti koji mogu pristupati podacima ili poduzimati radnje u aplikacijama"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatizacija"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Nije dopuštena nijedna aplikacija}=1{Dopuštena je 1 aplikacija}one{Dopuštena je # aplikacija}few{Dopuštene su # aplikacije}other{Dopušteno je # aplikacija}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Izbriši"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Dopusti zapisivanje podataka"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Baterija se može brže isprazniti. Aplikacijama više neće biti ograničeno korištenje pozadinske baterije."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Preporučuje se za dulje trajanje baterije"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Ništa"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Nema"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Isključivanje podataka o upotrebi za tu aplikaciju ne sprječava administratora da prati potrošnju podatkovnog prometa za aplikacije na vašem poslovnom profilu"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Prikaz iznad drugih aplikacija"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Prikaz iznad drugih aplikacija"</string>
@@ -6033,7 +6068,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"Da biste se prebacili na drugu mrežu, odspojite ethernet"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ veze"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"Omogućite Google Fiju da upotrebljava W+ mreže radi poboljšanja brzine i pokrivenosti"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ mreža"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM-ovi"</string>
@@ -6428,6 +6462,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Kamo želite spremati kontakte"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Zaokružite i potražite"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Dodirnite i zadržite gumb početnog zaslona ili traku za navigaciju da biste pretraživali pomoću sadržaja na zaslonu."</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Konfigurirajte pojedinosti o uređaju."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Roditeljski nadzor"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Osnovna digitalna pravila i ograničenja vremena upotrebe"</string>
@@ -6487,12 +6523,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Vrijeme je isteklo"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ova je aplikacija sada blokirana na ovom uređaju. Ne može se vidjeti niti upotrebljavati."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Bez vremenskog ograničenja"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Postavljanje vremenskog ograničenja"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Sati"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minute"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{Prijeđite prstom prema gore ili dolje da biste prilagodili vrijednost minuta za # h}one{Prijeđite prstom prema gore ili dolje da biste prilagodili vrijednost minuta za # h}few{Prijeđite prstom prema gore ili dolje da biste prilagodili vrijednost minuta za # h}other{Prijeđite prstom prema gore ili dolje da biste prilagodili vrijednost minuta za # h}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{Prijeđite prstom prema gore ili dolje da biste prilagodili vrijednost minuta za # min}one{Prijeđite prstom prema gore ili dolje da biste prilagodili vrijednost minuta za # min}few{Prijeđite prstom prema gore ili dolje da biste prilagodili vrijednost minuta za # min}other{Prijeđite prstom prema gore ili dolje da biste prilagodili vrijednost minuta za # min}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Pojedinosti o aplikaciji"</string>

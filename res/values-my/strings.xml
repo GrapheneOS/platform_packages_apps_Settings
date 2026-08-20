@@ -1593,12 +1593,14 @@
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"သင့်ဆင်းမ်ကတ်ကို ပင်နံပါတ် <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> ဖြင့် ကာကွယ်ထားသည်။\n\nဆင်းမ်ကတ်ကာကွယ်ရေး ဆက်တင်များတွင် ပင်နံပါတ်ကို အချိန်မရွေး ကြည့်နိုင်သည်။"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"ပင်နံပါတ် ရယူ၍ မရလိုက်ပါ"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> ဆင်းမ်ကတ်ပင်နံပါတ်"</string>
-    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"ပင်နံပါတ်- <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nဤပင်နံပါတ်ကို မည်သူမျှ မမျှဝေပါနှင့်။"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"ပင်နံပါတ်- <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nဤပင်နံပါတ်ကို မည်သူနှင့်မျှ မမျှဝေပါနှင့်။"</string>
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"ဆင်းမ်ကတ်သုံးရန် ပင်နံပါတ် မလိုအပ်ပါ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"ဆင်းမ်ကတ်ဖွင့်ရန် စက်ကို လော့ခ်ဖွင့်ပါ"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"ဆင်းမ်ကတ်ဖွင့်ရန် ပင်နံပါတ် ထည့်ပါ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"အလိုအလျောက် ဆင်းမ်ကတ်ကာကွယ်မှုအတွက် လော့ခ်မျက်နှာပြင် လိုအပ်သည်။ လောလောဆယ်တွင် ကိုယ်တိုင်လုပ်ခြင်းသာ ရနိုင်သည်"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"ဆင်းမ်ကတ်ကာကွယ်မှု ဖွင့်ရန် ပင်နံပါတ်ထည့်ပါ"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ရှေ့ဆက်ရန် သင့်လက်ရှိဆင်းမ်ကတ် ပင်နံပါတ် ထည့်ပါ"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"ဆင်းမ်ကတ်ကာကွယ်မှု ပိတ်ရန် ပင်နံပါတ်ထည့်ပါ"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ဖုန်းကုမ္ပဏီ၏ မူရင်းသုံးရန်"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"စက်ကို လော့ခ်ဖွင့်သောအခါ သင့်စက်သည် ဆင်းမ်ကတ်ပင်နံပါတ် သတ်မှတ်ပြီး ဆင်းမ်ကတ်ကို လော့ခ်ဖွင့်သည်"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ဆင်းမ်ကတ် ပင်နံပါတ်အသစ် သတ်မှတ်ခြင်း"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"ဆင်းမ်ကတ် ပင်နံပါတ်သည် ဂဏန်း ၄ လုံးမှ ၈ လုံးအထိ ရှိရမည်"</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"သင့်ဆင်းမ်ကတ် ပင်နံပါတ်ကို ပြန်ထည့်ပါ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"ပင်နံပါတ်များ မတူပါ"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ပင်နံပါတ် မှားနေသည်။ ကြိုးစားခွင့် # ကြိမ် ကျန်သည်။}other{ပင်နံပါတ် မှားနေသည်။ ကြိုးစားခွင့် # ကြိမ် ကျန်သည်။}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ကွန်ရက် အကာအကွယ်သည် လုံခြုံမှုအားနည်းသော 2G ကွန်ရက်များကို ရှောင်သည်။ ၎င်းက အချို့နေရာများတွင် ချိတ်ဆက်မှုကန့်သတ်နိုင်သည်။ 2G ကို အရေးပေါ်ဖုန်းခေါ်ခြင်းအတွက် အမြဲခွင့်ပြုထားသော်လည်း နိုင်ငံတကာ ပြင်ပကွန်ရက်သုံးနေပါက ခေါ်ဆိုမှုများ မဝင်နိုင်ပါ။"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ကွန်ရက် အကာအကွယ်"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"ဆင်းမ်ကတ် %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"ဆင်းမ်ကတ်လုံခြုံရေး အချိန်မှတ်တမ်း"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"သင့်ဆင်းမ်ကတ်များအတွက် လုံခြုံရေးဖြစ်ရပ် အသေးစိတ်စာရင်းကို ကြည့်ပါ"</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> လုံခြုံရေးအချက်အလက်"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"၎င်းသည် ဤဆင်းမ်ကတ်မှတစ်ဆင့် လက်ရှိချိတ်ဆက်မှုအတွက် အသွင်ဝှက်စာဝှက်များ၏ အနှစ်ချုပ်ဖြစ်သည်။ ကွန်ရက်မျိုးဆက်အချို့ကို သုံး၍ ချိတ်ဆက်မှု မပြုလုပ်ရသေးပါက စာဝှက်များ လိုအပ်နိုင်သည်။"</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"ဒေတာလွှဲပြောင်းခြင်း (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"အသွင်ဝှက်ခြင်း- <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nအတည်ပြုခြင်း- <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"ဆင်းမ်ကတ်လုံခြုံရေး အချိန်မှတ်တမ်း"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"အောက်ပါတို့သည် သင်၏ဆယ်လူလာမိုဒမ်က တွေ့ရှိထားသော လုံခြုံရေးဆိုင်ရာ ဖြစ်ရပ်အားလုံး ဖြစ်သည်။ ဆင်းမ်ကတ်များစွာ ထည့်သွင်းထားပြီး သုံးနေပါက ဆင်းမ်ကတ်အလိုက် ဖြစ်ရပ်များကို စစ်ထုတ်နိုင်သည်။"</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"ဆင်းမ်ကတ်အားလုံး"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"အမျိုးအမည်မသိ မှတ်တမ်းတင်ထားသည်"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI မှတ်တမ်းတင်ထားသည်"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI မှတ်တမ်းတင်ထားသည်"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI မှတ်တမ်းတင်ထားသည်"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"အသွင်ဝှက်ထားသော ကွန်ရက်သို့ ချိတ်ဆက်ထားသည်"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"အသွင်ဝှက်မထားသော ကွန်ရက်သို့ ချိတ်ဆက်ထားသည်"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"အဆင့်နှိမ့်သည့် တိုက်ခိုက်မှု"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G သို့ အဆင့်နှိမ့်သည့် တိုက်ခိုက်မှု"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G သို့ အဆင့်နှိမ့်သည့် တိုက်ခိုက်မှု"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G သို့ အဆင့်နှိမ့်သည့် တိုက်ခိုက်မှု"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"ချုပ်နှောင်တိုက်ခိုက်မှု"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DOS တိုက်ခိုက်မှု"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"အခြေစိုက်စခန်းအတု"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"လှိုင်းနှောင့်ယှက်တိုက်ခိုက်မှု"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"တည်နေရာခြေရာခံ တိုက်ခိုက်မှု"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"အထောက်အထား စိစစ်မထားသော SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"အထောက်အထား စိစစ်မထားသော အရေးပေါ် မက်ဆေ့ဂျ်"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"မတွေ့ရှိတော့ပါ။"</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"တွေ့ရှိထားသည်။"</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"တွေ့ရှိပြီး ပိတ်ထားသည်။"</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"တွေ့ရှိပြီး လျှော့ချထားသည်။"</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"ရလဒ်မရှိပါ"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"ယနေ့"</string>
     <string name="yesterday" msgid="1333394122332676491">"မနေ့က"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"အသွင်ဝှက်ခြင်း"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec ဆာဗာအသိအမှတ်ပြုလက်မှတ်"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"အဆင့်မြင့်ရွေးစရာများ ပြရန်"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"အသုံးပြုသူအမည် (ချန်လှပ်ထားနိုင်သည်)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP အထောက်အထား (ချန်လှပ်နိုင်)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"စကားဝှက် (ချန်လှပ်ထားနိုင်သည်)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"အသုံးပြုသူအမည်*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"စကားဝှက်*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"သင်၏ တည်နေရာဒေတာ မျှဝေသည့်ပုံစံ ပြောင်းထားနိုင်သော အက်ပ်များကို စိစစ်သည်"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"အေးဂျင့်များ"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"အက်ပ်များတွင် အချက်အလက်သုံးနိုင် (သို့) လုပ်ဆောင်နိုင်သော အေးဂျင့်များ"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"အလိုအလျောက်စနစ်"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{အက်ပ် ၀ ခု ခွင့်ပြုထားသည်}=1{အက်ပ် ၁ ခု ခွင့်ပြုထားသည်}other{အက်ပ် # ခု ခွင့်ပြုထားသည်}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"ဖျက်ရန်"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"ဒေတာမှတ်တမ်းတင်ခွင့်ပြုရန်"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"သင့်ဘတ်ထရီကို ပိုမိုလျှင်မြန်စွာ ကုန်စေပါသည်။ အက်ပ်က နောက်ခံတွင် ဘက်ထရီအသုံးပြုနေခြင်းကို ကန့်သတ်တော့မည်မဟုတ်ပါ။"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"ပိုမိုကောင်းမွန်သည့် ဘတ်ထရီသက်တမ်းအတွက် အကြံပြုထား၏။"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"မရှိ"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"မရှိ"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"ဤအက်ပ်အတွက် အက်ပ်အသုံးပြုမှုဒေတာ ပိတ်ခြင်းက သင့်အလုပ်ပရိုဖိုင်ရှိ အက်ပ်များအတွက် ဒေတာသုံးစွဲမှုအား သင်၏စီမံခန့်ခွဲသူက ခြေရာခံခြင်းကို တားဆီးနိုင်မည်မဟုတ်ပါ"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"အခြားအက်ပ်များပေါ်ထပ်၍ပြသခြင်း"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"အခြားအက်ပ်များပေါ်ထပ်၍ပြသခြင်း"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"ကွန်ရက်ပြောင်းရန် အီသာနက်ကို ချိတ်ဆက်မှုဖြုတ်ပါ"</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ ချိတ်ဆက်မှုများ"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"မြန်နှုန်းနှင့် ချိတ်ဆက်မှုကို ပိုကောင်းအောင်လုပ်ရန်အတွက် Google Fi အား W+ ကွန်ရက်များသုံးရန် ခွင့်ပြုသည်"</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ ကွန်ရက်"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"ဆင်းမ်ကတ်"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"အဆက်အသွယ်များ သိမ်းမည့်နေရာ"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"ရှာရန် ကွက်၍ဝိုင်းလိုက်ပါ"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"သင့်စခရင်ပေါ်ရှိ အကြောင်းအရာသုံး၍ ရှာရန်အတွက် ပင်မခလုတ် (သို့) လမ်းညွှန်ဘားကို ထိထားပါ။"</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>။ စက်အသေးစိတ်ကို စီစဉ်သတ်မှတ်နိုင်သည်။"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"မိဘအထိန်းအချုပ်များ"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"ဒစ်ဂျစ်တယ် အခြေခံစည်းမျဉ်းနှင့် အသုံးပြုချိန် ကန့်သတ်ချက်များ"</string>
@@ -6487,12 +6523,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"အချိန်ပြည့်ပြီ"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ဤစက်တွင် ဤအက်ပ်ကို ယခုပိတ်ထားသည်။ ၎င်းကို ကြည့်၍မရပါ (သို့) သုံး၍မရပါ။"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"အချိန်ကန့်သတ်ချက် မရှိပါ"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"အချိန်ကန့်သတ်ချက် သတ်မှတ်ရန်"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"နာရီ"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"မိနစ်"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{နာရီတန်ဖိုးကို ချိန်ညှိရန် အပေါ်သို့ (သို့) အောက်သို့ # နာရီ ပွတ်ဆွဲပါ}other{နာရီတန်ဖိုးကို ချိန်ညှိရန် အပေါ် (သို့) အောက်သို့ # နာရီ ပွတ်ဆွဲပါ}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{မိနစ်တန်ဖိုးကို ချိန်ညှိရန် အပေါ် (သို့) အောက်သို့ # မိနစ် ပွတ်ဆွဲပါ}other{မိနစ်တန်ဖိုးကို ချိန်ညှိရန် အပေါ် (သို့) အောက်သို့ # မိနစ် ပွတ်ဆွဲပါ}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"အက်ပ်အသေးစိတ်"</string>

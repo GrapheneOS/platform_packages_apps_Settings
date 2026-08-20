@@ -1599,6 +1599,8 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM을 잠금 해제하려면 PIN을 입력하세요"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"자동 SIM 보호를 사용하려면 잠금 화면을 설정해야 하며, 현재는 수동으로만 설정할 수 있습니다."</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM 보호를 사용 설정하려면 PIN 입력"</string>
+    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"계속하려면 현재 SIM PIN을 입력하세요."</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"PIN을 입력하여 SIM 보호 사용 중지"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"이동통신사 기본값 사용"</string>
@@ -1611,6 +1613,8 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"기기를 잠금 해제하면 기기에서 SIM PIN을 설정하고 SIM 카드를 잠금 해제합니다"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"새 SIM PIN 설정"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN은 4~8자리 숫자여야 합니다."</string>
+    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
+    <skip />
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN 다시 입력"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN이 일치하지 않음"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{잘못된 PIN입니다. 시도 횟수가 #회 남았습니다.}other{잘못된 PIN입니다. 시도 횟수가 #회 남았습니다.}}"</string>
@@ -3291,8 +3295,10 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G 네트워크 보호는 보안 수준이 낮은 2G 네트워크를 사용하지 않습니다. 이로 인해 일부 지역에서 연결이 제한될 수 있습니다. 긴급 전화의 경우 2G가 항상 허용되지만, 국제 로밍 중인 경우 통화가 연결되지 않을 수 있습니다."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G 네트워크 보호"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="cellular_security_security_timeline_title" msgid="8594965787760153833">"SIM 보안 타임라인"</string>
-    <string name="cellular_security_security_timeline_summary" msgid="4509390039150928988">"SIM의 보안 이벤트에 관한 자세한 목록을 확인하세요."</string>
+    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
+    <skip />
+    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
+    <skip />
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> 보안 정보"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"이 SIM을 통한 현재 연결의 암호화에 대한 개요입니다. 특정 네트워크 세대를 사용하는 연결이 설정된 적이 없다면 암호화가 누락될 수 있습니다"</string>
@@ -3310,32 +3316,65 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"데이터 전송(AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"암호화: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\n인증: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"해당 사항 없음"</string>
-    <string name="cellular_security_timeline_title" msgid="5329076488708840820">"SIM 보안 타임라인"</string>
-    <string name="cellular_security_timeline_summary" msgid="6667274870984773178">"아래는 셀룰러 모뎀에서 감지한 모든 보안 이벤트입니다. 여러 개의 SIM 카드가 설치되어 있고 활성화된 경우 SIM 카드로 이벤트를 필터링할 수 있습니다"</string>
-    <string name="cellular_security_timeline_all_sim" msgid="1362321308603984055">"모든 SIM 카드"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="7553950117635925538">"알 수 없는 기록"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="4158634197517812940">"IMSI 기록됨"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="8903798935235320383">"IMEI 기록됨"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="7505840276844055859">"SUCI 기록됨"</string>
+    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
+    <skip />
+    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
+    <skip />
+    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
+    <skip />
     <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"암호화된 네트워크에 연결됨"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"암호화되지 않은 네트워크에 연결됨"</string>
-    <string name="network_security_alert_downgrade" msgid="8981604947754622656">"다운그레이드 공격이"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="829102031110233672">"2G로 다운그레이드 공격이"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="8741583069110774571">"3G로 다운그레이드 공격이"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="6747570627089698136">"4G로 다운그레이드 공격이"</string>
-    <string name="network_security_alert_imprisonment" msgid="8478800203499675673">"감금 공격이"</string>
-    <string name="network_security_alert_dos_attack" msgid="6568431129662290601">"DoS 공격이"</string>
-    <string name="network_security_alert_attractive_cell" msgid="9081603564931217475">"가짜 기지국이"</string>
-    <string name="network_security_alert_jamming" msgid="7943366674738765966">"전파 방해 공격이"</string>
-    <string name="network_security_alert_location_tracking" msgid="6591775999121344004">"위치 추적 공격이"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="5809789504619334822">"인증되지 않은 SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="2875379948001563034">"인증되지 않은 긴급 메시지"</string>
-    <string name="network_security_alert_not_detected" msgid="6778672729273291459">"더 이상 감지되지 않습니다."</string>
-    <string name="network_security_alert_detected" msgid="5344225416995270079">"감지되었습니다."</string>
-    <string name="network_security_alert_detected_blocked" msgid="416068750320364494">"감지되어 차단되었습니다."</string>
-    <string name="network_security_alert_detected_mitigated" msgid="1432891364950443293">"감지되어 완화 조치가 취해졌습니다."</string>
+    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
+    <skip />
+    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
+    <skip />
+    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
+    <skip />
+    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
+    <skip />
+    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
+    <skip />
+    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
+    <skip />
+    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
+    <skip />
+    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
+    <skip />
+    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
+    <skip />
+    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
+    <skip />
+    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
+    <skip />
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <string name="cellular_security_timeline_no_results_found" msgid="3030275710309504505">"일치하는 결과 없음"</string>
+    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
+    <skip />
     <string name="today" msgid="4745902324209127449">"오늘"</string>
     <string name="yesterday" msgid="1333394122332676491">"어제"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"암호화"</string>
@@ -3532,8 +3571,7 @@
     <string name="vpn_ipsec_server_cert" msgid="1411390470454731396">"IPSec 서버 인증서"</string>
     <string name="vpn_show_options" msgid="6105437733943318667">"고급 옵션 표시"</string>
     <string name="vpn_username_optional" msgid="8564310631984689947">"사용자 이름(선택사항)"</string>
-    <!-- no translation found for vpn_eap_identity_optional (438557686322815370) -->
-    <skip />
+    <string name="vpn_eap_identity_optional" msgid="438557686322815370">"EAP ID(선택사항)"</string>
     <string name="vpn_password_optional" msgid="1255147723869461543">"비밀번호(선택사항)"</string>
     <string name="vpn_username_required" msgid="1808631251331232149">"사용자 이름*"</string>
     <string name="vpn_password_required" msgid="1916107706318825437">"비밀번호*"</string>
@@ -4748,10 +4786,8 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"위치 데이터 공유 방법을 변경했을 수 있는 앱을 검토합니다."</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"에이전트"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"앱에서 정보에 액세스하거나 작업을 실행할 수 있는 에이전트"</string>
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (3792823961448764914) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (446631913655727415) -->
-    <skip />
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"자동화"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{앱 0개 허용됨}=1{앱 1개 허용됨}other{앱 #개 허용됨}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"프라이빗 컴퓨트 코어"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"삭제"</string>
     <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"데이터 로깅 허용"</string>
@@ -4927,8 +4963,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"배터리가 더 빨리 소진될 수 있습니다. 앱의 백그라운드 배터리 사용이 더 이상 제한되지 않습니다."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"배터리 수명을 늘리려면 선택하세요."</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"없음"</string>
-    <!-- no translation found for service_list_preference_none (1337176615428513517) -->
-    <skip />
+    <string name="service_list_preference_none" msgid="1337176615428513517">"없음"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"이 앱의 앱 사용 데이터를 사용 중지해도 관리자가 직장 프로필에 있는 앱의 데이터 사용을 추적할 수 있습니다."</string>
     <string name="draw_overlay" msgid="7902083260500573027">"다른 앱 위에 표시"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"다른 앱 위에 표시"</string>
@@ -6032,7 +6067,6 @@
     <string name="to_switch_networks_disconnect_ethernet" msgid="6615374552827587197">"네트워크를 전환하려면 이더넷을 연결 해제하세요."</string>
     <string name="carrier_wifi_offload_title" msgid="7263365988016247722">"W+ 연결"</string>
     <string name="carrier_wifi_offload_summary" msgid="2980563718888371142">"속도와 범위를 개선하기 위해 Google Fi에서 W+ 네트워크를 사용하도록 허용합니다."</string>
-    <string name="carrier_wifi_network_title" msgid="5461382943873831770">"W+ 네트워크"</string>
     <string name="sim_category_title" msgid="2341314000964710495">"SIM"</string>
     <string name="downloaded_sim_category_title" msgid="2876988650413179752">"eSIM"</string>
     <string name="downloaded_sims_category_title" msgid="487799905978489922">"eSIM"</string>
@@ -6427,6 +6461,8 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"연락처 저장 위치"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"서클 투 서치"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"화면의 콘텐츠를 사용해 검색하려면 홈 버튼 또는 탐색 핸들을 길게 터치"</string>
+    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
+    <skip />
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. 기기 세부정보를 구성합니다."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"자녀 보호 기능"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"디지털 기기 사용 규칙 및 기기 사용 시간 한도"</string>
@@ -6486,12 +6522,9 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"사용 시간 만료"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"이제 이 기기에서 이 앱이 차단되었습니다. 앱이 표시되거나 사용될 수 없습니다."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"시간 제한 없음"</string>
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (4132859406623895772) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_hours_label (3106378011262552001) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_minutes_label (2789828040994894729) -->
-    <skip />
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"시간 제한 설정"</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"시간"</string>
+    <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"분"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{#시간 위 또는 아래로 스와이프하여 시간 값을 조정하세요.}other{#시간 위 또는 아래로 스와이프하여 시간 값을 조정하세요.}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{#분 위 또는 아래로 스와이프하여 분 값을 조정하세요.}other{#분 위 또는 아래로 스와이프하여 분 값을 조정하세요.}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"앱 세부정보"</string>

@@ -16,6 +16,7 @@
 
 package com.android.settings.connecteddevice.audiosharing.audiostreams;
 
+import android.text.TextUtils;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.text.Editable;
 import android.text.TextWatcher;
@@ -55,6 +56,20 @@ class SyncedState extends AudioStreamStateHandler {
     Preference.OnPreferenceClickListener getOnClickListener(
             AudioStreamsProgressCategoryController controller) {
         return p -> addSourceOrShowDialog(p, controller);
+    }
+
+    @Override
+    @Nullable
+    CharSequence getDynamicSummary(AudioStreamPreference preference, AudioStreamsHelper helper) {
+        var source = preference.getAudioStreamMetadata();
+        if (source != null) {
+            String programInfo = AudioStreamsHelper.getProgramInfo(source);
+            if (!TextUtils.isEmpty(programInfo)
+                    && !TextUtils.equals(programInfo, preference.getTitle())) {
+                return programInfo;
+            }
+        }
+        return null;
     }
 
     @Override

@@ -744,10 +744,7 @@ public class WifiDetailPreferenceController2 extends AbstractPreferenceControlle
         final boolean canForgetNetwork = canForgetNetwork();
         final boolean showCaptivePortalButton = updateCaptivePortalButton();
         final boolean canConnectDisconnectNetwork =
-                ((mWifiEntry.canConnect()
-                                && (!Flags.enableWifiCommercialNetworking()
-                                        || !mWifiEntry.canOnlyAutoConnect()))
-                        || mWifiEntry.canDisconnect());
+                mWifiEntry.canConnect() || mWifiEntry.canDisconnect();
         final boolean canShareNetwork = canShareNetwork();
 
         mButtonsPref.setButton1Visible(canForgetNetwork);

@@ -20,6 +20,7 @@ import android.app.appsearch.GenericDocument
 import android.content.Context
 import android.content.Intent
 import android.os.BaseBundle
+import android.os.Build
 import android.os.Process
 import android.os.SystemClock
 import android.provider.Settings.Global

@@ -270,10 +270,10 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
                         && autoSwitchNonDdsSubId
                         == SubscriptionManager.INVALID_SUBSCRIPTION_ID;
         int targetSubId = useActiveDataSubId ? activeDataSubId : defaultDataSubId;
-        SubscriptionInfo subInfo = (targetSubId == activeDataSubId)
-                ? activeSubInfo
-                : mSubscriptionManager.getDefaultDataSubscriptionInfo();
-        if (subInfo == null) {
+        SubscriptionInfo defaultSubInfo = mSubscriptionManager.getDefaultDataSubscriptionInfo();
+        SubscriptionInfo targetSubInfo =
+                (targetSubId == activeDataSubId) ? activeSubInfo : defaultSubInfo;
+        if (targetSubInfo == null) {
             mPreferenceGroup.removeAll();
             return;
         }
@@ -289,7 +289,10 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
         }
 
         mSubsGearPref.setOnGearClickListener(p ->
-                MobileNetworkUtils.launchMobileNetworkSettings(mContext, subInfo));
+                MobileNetworkUtils.launchMobileNetworkSettings(
+                        mContext,
+                        targetSubInfo.isOpportunistic() ? defaultSubInfo : targetSubInfo)
+        );
 
         if (!(mContext.getSystemService(UserManager.class)).isAdminUser()) {
             mSubsGearPref.setGearEnabled(false);
@@ -297,19 +300,19 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
 
         boolean isShownAutoSwitch =
                 autoSwitchNonDdsSubId != SubscriptionManager.INVALID_SUBSCRIPTION_ID
-                        && subInfo.getSubscriptionId() == defaultDataSubId;
+                        && targetSubInfo.getSubscriptionId() == defaultDataSubId;
 
         mSubsGearPref.setTitle(SubscriptionUtil.getUniqueSubscriptionDisplayName(
-                subInfo, mContext));
+                targetSubInfo.isOpportunistic() ? defaultSubInfo : targetSubInfo, mContext));
         mSubsGearPref.setOrder(mStartOrder);
         mSubsGearPref.setKey(PREF_KEY_ACTIVE_MOBILE_CONNECTION);
-        mSubsGearPref.setSummary(getMobilePreferenceSummary(subInfo.getSubscriptionId(),
+        mSubsGearPref.setSummary(getMobilePreferenceSummary(targetSubInfo.getSubscriptionId(),
                 isShownAutoSwitch));
-        mSubsGearPref.setIcon(getIcon(subInfo.getSubscriptionId(), isShownAutoSwitch));
+        mSubsGearPref.setIcon(getIcon(targetSubInfo.getSubscriptionId(), isShownAutoSwitch));
         mPreferenceGroup.addPreference(mSubsGearPref);
 
         final Set<Integer> activeDataSubIds = new ArraySet<>();
-        activeDataSubIds.add(subInfo.getSubscriptionId());
+        activeDataSubIds.add(targetSubInfo.getSubscriptionId());
         mSignalStrengthListener.updateSubscriptionIds(activeDataSubIds);
         mTelephonyDisplayInfoListener.updateSubscriptionIds(activeDataSubIds);
         mUpdateListener.onChildrenUpdated();

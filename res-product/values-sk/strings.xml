@@ -673,7 +673,7 @@
     <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"Odomknúť tvárou"</string>
     <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"Odomknutie tvárou pre prácu"</string>
     <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"Odomknutie tvárou pre prácu"</string>
-    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"Ako nastaviť odomknutie tvárou"</string>
+    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"Ako si nastaviť odomknutie tvárou"</string>
     <string name="security_settings_face_enroll_education_title" product="desktop" msgid="8858193013681141921">"Ako nastaviť odomykanie tvárou"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="default" msgid="3901871844780048667">"Nastavte odomknutie tvárou"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Nastavte odomykanie tvárou"</string>
