@@ -61,6 +61,8 @@
     <string name="device_name_config_precondition" translatable="false">The device must support showing and editing the device name.</string>
     <string name="user_not_guest_precondition" translatable="false">The current user must not be a guest user.</string>
     <string name="device_name_not_available" translatable="false">The device does not support showing and editing the device name.</string>
+    <string name="ip_address_config_precondition" translatable="false">The device must support showing the IP address.</string>
+    <string name="ip_address_not_available" translatable="false">The device does not support showing the IP address.</string>
     <string name="trust_agents_preconditions" translatable="false">Allow to show the Trust agents screen.</string>
     <string name="trust_agents_not_available" translatable="false">The config of the device admin settings is not available.</string>
     <string name="trust_agents_unset_lock_screen" translatable="false">The secure screen lock is not set up.</string>

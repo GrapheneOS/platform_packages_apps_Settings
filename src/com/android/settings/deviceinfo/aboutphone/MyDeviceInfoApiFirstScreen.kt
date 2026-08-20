@@ -21,6 +21,8 @@ import android.Manifest.permission.BLUETOOTH_CONNECT
 import android.Manifest.permission.NETWORK_SETTINGS
 import android.Manifest.permission.OVERRIDE_WIFI_CONFIG
 import android.Manifest.permission.WRITE_SECURE_SETTINGS
+import android.net.ConnectivityManager
+import android.net.LinkProperties
 import android.os.Build
 import android.os.SystemClock
 import android.provider.Settings.Global.DEVICE_NAME
@@ -134,6 +136,44 @@ class MyDeviceInfoApiFirstScreen :
                 }
             }
         }
+
+        preference(
+            key = IP_ADDRESS_KEY,
+            purpose = R.string.my_device_info_ip_address_purpose,
+            type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
+
+            precondition(R.string.ip_address_config_precondition) {
+                if (!context.resources.getBoolean(R.bool.config_show_wifi_ip_address)) {
+                    HardwareUnsupported(R.string.ip_address_not_available)
+                } else {
+                    Allowed
+                }
+            }
+
+            get {
+                execute {
+                    val connectivityManager =
+                        context.getSystemService(ConnectivityManager::class.java)
+                    getDefaultIpAddresses(connectivityManager)
+                        ?: context.getString(com.android.settingslib.R.string.status_unavailable)
+                }
+            }
+        }
+    }
+
+    private fun getDefaultIpAddresses(cm: ConnectivityManager?): String? {
+        val prop = cm?.let { it.getLinkProperties(it.activeNetwork) } ?: return null
+        return formatIpAddresses(prop)
+    }
+
+    private fun formatIpAddresses(prop: LinkProperties): String? {
+        val addresses = prop.allLinkAddresses
+        if (addresses.isEmpty()) return null
+        return addresses.joinToString("\n") { it.address.hostAddress }
     }
 
     companion object {
@@ -141,6 +181,7 @@ class MyDeviceInfoApiFirstScreen :
         const val DEVICE_NAME_KEY = "prf_device_name"
         const val BUILD_NUMBER_KEY = "prf_build_number"
         const val UPTIME_KEY = "prf_uptime"
+        const val IP_ADDRESS_KEY = "prf_wifi_ip_address"
     }
 }
 // LINT.ThenChange(MyDeviceInfoFragment.java,
@@ -148,4 +189,5 @@ class MyDeviceInfoApiFirstScreen :
 //                 ../DeviceNamePreferenceController.java,
 //                 ../BuildNumberPreferenceController.java,
 //                 ../UptimePreferenceController.java,
-//                 ../PhoneNumberPreferenceController.java)
+//                 ../PhoneNumberPreferenceController.java,
+//                 ../IpAddressPreferenceController.java)

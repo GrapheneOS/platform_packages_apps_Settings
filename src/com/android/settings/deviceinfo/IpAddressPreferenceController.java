@@ -26,6 +26,7 @@ import com.android.settingslib.deviceinfo.AbstractIpAddressPreferenceController;
 /**
  * Concrete subclass of IP address preference controller
  */
+// LINT.IfChange
 public class IpAddressPreferenceController extends AbstractIpAddressPreferenceController implements
         PreferenceControllerMixin {
     public IpAddressPreferenceController(Context context, Lifecycle lifecycle) {
@@ -39,3 +40,4 @@ public class IpAddressPreferenceController extends AbstractIpAddressPreferenceCo
 
     // This space intentionally left blank
 }
+// LINT.ThenChange(aboutphone/MyDeviceInfoApiFirstScreen.kt)

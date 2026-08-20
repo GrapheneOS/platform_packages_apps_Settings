@@ -365,6 +365,7 @@
     <string name="device_name_purpose" translatable="false">The current name of the device. Used for identification across services like Bluetooth and Wi-Fi Direct.</string>
     <string name="my_device_info_build_number_purpose" translatable="false">The Android build number currently running on the device.</string>
     <string name="my_device_info_uptime_purpose" translatable="false">How long the device has been running since the last reboot.</string>
+    <string name="my_device_info_ip_address_purpose" translatable="false">The IP address of the device.</string>
     <string name="eid_info_purpose" translatable="false">The Embedded Identity Document (EID) unique to the device\'s eSIM</string>
     <string name="imei_info_purpose" translatable="false">The International Mobile Equipment Identity (IMEI) for the first SIM slot</string>
     <string name="my_device_info_pref_screen_purpose" translatable="false">Allows users to view comprehensive information about their device, such as the device name, model, IMEI, Android version, hardware identifiers, and uptime. This screen is identical on device with: api_my_device_info_pref_screen</string>
