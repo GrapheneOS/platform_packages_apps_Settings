@@ -829,9 +829,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         mSelectedWifiEntry = ((LongPressWifiEntryPreference) preference).getWifiEntry();
 
         menu.setHeaderTitle(mSelectedWifiEntry.getTitle());
-        if (mSelectedWifiEntry.canConnect()
-                && (!com.android.settings.flags.Flags.enableWifiCommercialNetworking()
-                        || !mSelectedWifiEntry.canOnlyAutoConnect())) {
+        if (mSelectedWifiEntry.canConnect()) {
             menu.add(Menu.NONE, MENU_ID_CONNECT, 0 /* order */, R.string.wifi_connect);
         }
 
