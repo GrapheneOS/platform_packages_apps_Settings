@@ -385,6 +385,14 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     @Override
     public void updateState(Preference preference) {
         super.updateState(preference);
+
+        // means it's about to become visible for the first time
+        if (!preference.isVisible()
+                && mFragment != null
+                && mFragment.getPreferenceScreen() != null) {
+            displayPreference(mFragment.getPreferenceScreen());
+        }
+
         refreshSummary(preference);
     }
 
