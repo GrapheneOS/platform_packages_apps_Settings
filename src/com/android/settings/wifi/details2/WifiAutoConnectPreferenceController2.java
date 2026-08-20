@@ -92,15 +92,11 @@ public class WifiAutoConnectPreferenceController2 extends TogglePreferenceContro
 
         if (preference instanceof SwitchPreferenceCompat) {
             SwitchPreferenceCompat switchPref = (SwitchPreferenceCompat) preference;
-            WifiConfiguration config = mWifiEntry.getWifiConfiguration();
 
             if (isAapmActiveAndInsecureNetwork()) {
-                boolean isOverridden = config != null
-                        && config.isAutoJoinInAdvancedProtectionModeEnabled();
-
                 preference.setEnabled(true);
                 preference.setOnPreferenceClickListener(this);
-                switchPref.setChecked(isOverridden);
+                switchPref.setChecked(isChecked());
                 mPreference = preference;
             } else {
                 switchPref.setChecked(isChecked());
@@ -113,10 +109,6 @@ public class WifiAutoConnectPreferenceController2 extends TogglePreferenceContro
 
     @Override
     public boolean isChecked() {
-        if (isAapmActiveAndInsecureNetwork()) {
-            WifiConfiguration config = mWifiEntry.getWifiConfiguration();
-            return config != null && config.isAutoJoinInAdvancedProtectionModeEnabled();
-        }
         return mWifiEntry.isAutoJoinEnabled();
     }
 
@@ -137,15 +129,10 @@ public class WifiAutoConnectPreferenceController2 extends TogglePreferenceContro
         }
 
         if (this.isChecked()) {
-            WifiConfiguration config = mWifiEntry.getWifiConfiguration();
-            if (config != null) {
-                config.setAutoJoinInAdvancedProtectionModeEnabled(false);
-                mWifiManager.save(config, null);
-                mWifiEntry.setAutoJoinEnabled(false);
+            mWifiEntry.setAutoJoinEnabled(false);
 
-                if (mRefreshCallback != null) {
-                    mRefreshCallback.onPreferenceStateChange(preference);
-                }
+            if (mRefreshCallback != null) {
+                mRefreshCallback.onPreferenceStateChange(preference);
             }
             return true;
         } else {
@@ -232,6 +219,7 @@ public class WifiAutoConnectPreferenceController2 extends TogglePreferenceContro
             if (config != null) {
                 // User clicked "Turn on anyway"
                 config.setAutoJoinInAdvancedProtectionModeEnabled(true);
+                config.allowAutojoin = true;
                 mWifiManager.save(config, null);
                 mWifiEntry.setAutoJoinEnabled(true);
 
