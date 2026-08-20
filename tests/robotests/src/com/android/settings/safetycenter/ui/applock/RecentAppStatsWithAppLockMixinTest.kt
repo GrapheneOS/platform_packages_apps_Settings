@@ -128,13 +128,25 @@ class RecentAppStatsWithAppLockMixinTest {
     }
 
     @Test
-    fun loadDisplayableRecentApps_appLockNotSupported_shouldNotInclude() {
+    fun loadDisplayableRecentApps_appLockNotSupported_notEnabled_shouldNotInclude() {
         setupMockApp("pkg.unsupported", isSupported = false, isEnabled = false)
         addUsageStats("pkg.unsupported", System.currentTimeMillis())
 
         mRecentAppStatsWithAppLockMixin.loadDisplayableRecentApps(3)
 
         assertThat(mRecentAppStatsWithAppLockMixin.recentApps).isEmpty()
+    }
+
+    @Test
+    fun loadDisplayableRecentApps_appLockNotSupported_isEnabled_shouldInclude() {
+        setupMockApp("pkg.unsupported_enabled", isSupported = false, isEnabled = true)
+        addUsageStats("pkg.unsupported_enabled", System.currentTimeMillis())
+
+        mRecentAppStatsWithAppLockMixin.loadDisplayableRecentApps(3)
+
+        assertThat(mRecentAppStatsWithAppLockMixin.recentApps.size).isEqualTo(1)
+        assertThat(mRecentAppStatsWithAppLockMixin.recentApps[0].mUsageStats.packageName)
+            .isEqualTo("pkg.unsupported_enabled")
     }
 
     @Test

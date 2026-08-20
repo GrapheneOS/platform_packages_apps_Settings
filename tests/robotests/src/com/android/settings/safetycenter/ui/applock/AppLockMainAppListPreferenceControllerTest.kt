@@ -366,17 +366,21 @@ class AppLockMainAppListPreferenceControllerTest {
     }
 
     @Test
-    fun displayApps_filtersUnsupportedApps() {
+    fun displayApps_includesSupportedOrEnabledApps() {
         setupMockApp("pkg.supported", isSupported = true, isEnabled = false)
         setupMockApp("pkg.unsupported", isSupported = false, isEnabled = false)
+        setupMockApp("pkg.unsupported_enabled", isSupported = false, isEnabled = true)
 
         val capturedPrefs = captureAddedPreferences()
 
         mSessionCallbacks.onLoadEntriesCompleted()
         ShadowLooper.idleMainLooper()
 
-        assertThat(capturedPrefs.size).isEqualTo(1)
-        assertThat(capturedPrefs[0].title).isEqualTo("pkg.supported")
+        assertThat(capturedPrefs.size).isEqualTo(2)
+        val packageNames = capturedPrefs.map {
+            it.key.removePrefix(AppLockMainAppListPreferenceController.APP_LOCK_PREFIX)
+        }
+        assertThat(packageNames).containsExactly("pkg.supported", "pkg.unsupported_enabled")
     }
 
     @Test
@@ -481,7 +485,7 @@ class AppLockMainAppListPreferenceControllerTest {
     }
 
     @Test
-    fun displayApps_recentAppNotSupported_excludesRecentApp() {
+    fun displayApps_recentAppNotSupported_notEnabled_excludesRecentApp() {
         // App A is in recents but does NOT support App Lock
         setupMockApp(TEST_PKG_A, isSupported = false, isEnabled = false)
         addUsageStats(TEST_PKG_A, System.currentTimeMillis())
@@ -498,11 +502,34 @@ class AppLockMainAppListPreferenceControllerTest {
         ShadowLooper.idleMainLooper()
 
         // Verify only App B is added to category (App A is excluded because it's not supported)
-        val packageNames =
-            capturedPrefs.map {
-                it.key.removePrefix(AppLockMainAppListPreferenceController.APP_LOCK_PREFIX)
-            }
+        val packageNames = capturedPrefs.map {
+            it.key.removePrefix(AppLockMainAppListPreferenceController.APP_LOCK_PREFIX)
+        }
         assertThat(packageNames).containsExactly(TEST_PKG_B)
+    }
+
+    @Test
+    fun displayApps_recentAppNotSupported_isEnabled_includesRecentApp() {
+        // App A is in recents, does NOT support App Lock, but HAS App Lock enabled
+        setupMockApp(TEST_PKG_A, isSupported = false, isEnabled = true)
+        addUsageStats(TEST_PKG_A, System.currentTimeMillis())
+
+        // App B is in recents and supports App Lock
+        setupMockApp(TEST_PKG_B, isSupported = true, isEnabled = false)
+        addUsageStats(TEST_PKG_B, System.currentTimeMillis() - 1000)
+
+        mController.reloadRecentsUsageStats()
+
+        val capturedPrefs = captureAddedPreferences()
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify both App A and App B are added to category
+        val packageNames = capturedPrefs.map {
+            it.key.removePrefix(AppLockMainAppListPreferenceController.APP_LOCK_PREFIX)
+        }
+        assertThat(packageNames).containsExactly(TEST_PKG_A, TEST_PKG_B)
     }
 
     @Test
@@ -548,6 +575,68 @@ class AppLockMainAppListPreferenceControllerTest {
         val secondPrefInstance = capturedPrefs2[0]
 
         assertThat(secondPrefInstance).isSameInstanceAs(firstPrefInstance)
+    }
+
+    @Test
+    fun displayApps_rebuildPreservesUnsupportedEnabledApp() {
+        setupMockApp("pkg.unsupported_enabled", isSupported = false, isEnabled = true)
+
+        val capturedPrefs1 = captureAddedPreferences()
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(capturedPrefs1.size).isEqualTo(1)
+        assertThat(capturedPrefs1[0].title).isEqualTo("pkg.unsupported_enabled")
+
+        val capturedPrefs2 = captureAddedPreferences()
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs2.size).isEqualTo(1)
+        assertThat(capturedPrefs2[0].title).isEqualTo("pkg.unsupported_enabled")
+    }
+
+    @Test
+    fun displayApps_unsupportedAppDisabled_filteredOutOnSubsequentRebuild() {
+        val entry = setupMockApp("pkg.unsupported_enabled", isSupported = false, isEnabled = true)
+        setupMockApp("pkg.supported", isSupported = true, isEnabled = false)
+
+        val capturedPrefs1 = captureAddedPreferences()
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs1.size).isEqualTo(2)
+        val pref =
+            assertNotNull(
+                capturedPrefs1.find {
+                    it.key ==
+                        AppLockMainAppListPreferenceController.APP_LOCK_PREFIX +
+                            "pkg.unsupported_enabled"
+                }
+            )
+        assertThat(pref.isChecked).isTrue()
+
+        // Turn off App Lock on the unsupported app
+        doReturn(true)
+            .whenever(mSpyPackageManager)
+            .setPackageAppLockEnabled("pkg.unsupported_enabled", /* enabled= */ false)
+        val result = assertNotNull(pref.onPreferenceChangeListener).onPreferenceChange(pref, false)
+        assertThat(result).isTrue()
+
+        // Simulate package monitor event updating the toggle state
+        entry.info.isAppLockEnabled = false
+        mController.packageMonitor?.onPackageAppLockDisabled("pkg.unsupported_enabled")
+        assertThat(pref.isChecked).isFalse()
+
+        // On subsequent rebuild where the app is now disabled, it is filtered out
+        val capturedPrefs2 = captureAddedPreferences()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs2.size).isEqualTo(1)
+        assertThat(capturedPrefs2[0].title).isEqualTo("pkg.supported")
     }
 
     @Test
