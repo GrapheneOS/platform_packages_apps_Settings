@@ -371,9 +371,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             return R.string.sim_protection_mode_protected_by_platform;
         } else if (mAutoManagedSimPinHelper.isIccLockEnabled(mSubId)) {
             return R.string.sim_protection_mode_manually_managed;
-        } else if (!isDeviceSecure() && Flags.enableAutoSimPinUi()) {
-            return R.string.sim_protection_mode_lskf_required;
         }
+
         return R.string.sim_choose_protection_mode_title;
     }
 

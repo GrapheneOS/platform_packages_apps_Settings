@@ -3698,8 +3698,6 @@
     <string name="sim_protection_mode_protected_by_platform">Unlock device to unlock SIM</string>
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is manually managed. [CHAR LIMIT=NONE] -->
     <string name="sim_protection_mode_manually_managed">Enter PIN to unlock SIM</string>
-    <!-- Automatic SIM card lock protection screen, preference summary when there is no lockscreen so the feature cannot be turned on. [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_mode_lskf_required">Lockscreen required for automatic SIM protection, manual only available now</string>
     <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=60] -->
     <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM protection</string>
     <!-- Help link text for finding current SIM PIN [CHAR LIMIT=NONE] -->
