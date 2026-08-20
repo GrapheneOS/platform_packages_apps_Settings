@@ -16,7 +16,6 @@
 
 package com.android.settings.appfunctions.executors
 
-import android.app.Application
 import android.app.appsearch.GenericDocument
 import android.content.Context
 import android.os.Binder
@@ -25,6 +24,7 @@ import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateSetterExecutorResult
 import com.android.settings.appfunctions.GenericDeviceStateItemSetterParams
 import com.android.settingslib.graph.BasicType
+import com.android.settings.appfunctions.utils.determineParamName
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
 import com.android.settingslib.graph.GetFilter
@@ -35,6 +35,7 @@ import com.android.settingslib.graph.SetPreferenceRequest
 import com.android.settingslib.graph.SetPreferencesRequest
 import com.android.settingslib.graph.SetResult
 import com.android.settingslib.ipc.ApiPermissionChecker
+import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.google.android.appfunctions.schema.common.v1.devicestate.SetDeviceStateItemResponse
 
 /**
@@ -93,9 +94,20 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
         val basicValue = parseBasicValue(rawValue, expectedType)
 
         val parametersMap = if (itemParams.itemizationKeys.isNotEmpty()) {
+            val screenKey =
+                PreferenceScreenRegistry.getScreenKeyForPreference(context, preferenceKey)
+            val paramName = screenKey?.let { determineParamName(it) }
+            if (paramName == null) {
+                Log.e(TAG, "Cannot determine parameter name for preference: $preferenceKey")
+                return SetDeviceStateItemResponse(
+                    isSuccessful = false,
+                    currentValue = "N/A",
+                    failureReason = "Cannot determine parameter name for preference: $preferenceKey",
+                )
+            }
             ParametersMap.ofStatic(
                 mapOf(
-                    "itemization" to itemParams.itemizationKeys.joinToString(",")
+                    paramName to itemParams.itemizationKeys.joinToString(",")
                 )
             )
         } else {
