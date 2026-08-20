@@ -3677,6 +3677,12 @@
     <string name="sim_pin_username_dual_parameter" translatable="false">SIM <xliff:g id="parameter1" example="EE">%1$s</xliff:g> <xliff:g id="parameter2" example="9873">%2$s</xliff:g></string>
     <!-- Username template with only carrier, phone number, or serial number suffix for the SIM PIN entry saved in the password manager. [CHAR LIMIT=60] -->
     <string name="sim_pin_username_single_parameter" translatable="false">SIM <xliff:g id="parameter" example="EE">%1$s</xliff:g></string>
+    <!-- Toast message shown when saving SIM PIN to password manager succeeds. [CHAR LIMIT=40] -->
+    <string name="sim_pin_saved_successfully">SIM PIN saved</string>
+    <!-- Toast message shown when saving SIM PIN to password manager fails due to no password manager on the device. [CHAR LIMIT=40] -->
+    <string name="sim_pin_saving_no_password_manager">Password manager required</string>
+    <!-- Toast message shown when saving SIM PIN to password manager fails for a generic reason. [CHAR LIMIT=40] -->
+    <string name="sim_pin_saving_generic_error">Can\u2019t save SIM PIN</string>
 
     <!-- More security and Privacy, SIM protection setting screen title  [CHAR LIMIT=40] -->
     <string name="automatic_sim_lock_protection">SIM protection settings</string>
