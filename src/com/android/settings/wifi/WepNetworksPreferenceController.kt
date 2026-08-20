@@ -35,6 +35,7 @@ import com.android.settingslib.spa.widget.preference.SwitchPreference
 import com.android.settingslib.spa.widget.preference.SwitchPreferenceModel
 import com.android.wifi.flags.Flags
 import com.android.wifitrackerlib.WifiEntry
+import java.util.concurrent.atomic.AtomicReference
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.asExecutor
 import kotlinx.coroutines.channels.awaitClose
@@ -76,9 +77,7 @@ class WepNetworksPreferenceController(context: Context, preferenceKey: String) :
 
                 override val onCheckedChange: ((Boolean) -> Unit)? = { newChecked ->
                     val wifiInfo = wifiManager.connectionInfo
-                    if (!newChecked &&
-                        wifiInfo.currentSecurityType == WifiEntry.SECURITY_WEP
-                    ) {
+                    if (!newChecked && wifiInfo.currentSecurityType == WifiEntry.SECURITY_WEP) {
                         openDialog = true
                     } else {
                         wifiManager.setWepAllowed(newChecked)
@@ -102,7 +101,8 @@ class WepNetworksPreferenceController(context: Context, preferenceKey: String) :
                 title = stringResource(R.string.wifi_settings_wep_networks_disconnect_title),
                 text = {
                     Text(stringResource(R.string.wifi_settings_wep_networks_disconnect_summary))
-                })
+                },
+            )
         }
     }
 
@@ -112,16 +112,23 @@ class WepNetworksPreferenceController(context: Context, preferenceKey: String) :
                 true -> R.string.wifi_allow_wep_networks_summary
                 false -> R.string.wifi_allow_wep_networks_summary_carrier_not_allow
                 null -> R.string.summary_placeholder
-            })
+            }
+        )
 
     private val isWepSupportedFlow =
         flow { emit(wifiManager.isWepSupported) }.flowOn(Dispatchers.Default)
 
     val wepAllowedFlow =
         OverridableFlow(
-            callbackFlow {
-                wifiManager.queryWepAllowed(Dispatchers.Default.asExecutor(), ::trySend)
+            callbackFlow<Boolean> {
+                val producerScopeRef = AtomicReference(this)
+                wifiManager.queryWepAllowed(Dispatchers.Default.asExecutor()) {
+                    val scope = producerScopeRef.getAndSet(null)
+                    scope?.trySend(it)
+                    scope?.close()
+                }
 
-                awaitClose {}
-            })
+                awaitClose { producerScopeRef.set(null) }
+            }
+        )
 }
