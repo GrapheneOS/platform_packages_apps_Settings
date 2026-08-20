@@ -11571,6 +11571,8 @@
     <string name="pcc_audit_log_status_failed_msg">Failed to update logging status</string>
     <!-- Status message shown when clearing audit logs fails. [CHAR LIMIT=50] -->
     <string name="pcc_audit_log_clear_failed_msg">Failed to clear logs</string>
+    <!-- Status message shown when audit logs are successfully cleared/deleted. [CHAR LIMIT=50] -->
+    <string name="pcc_audit_log_cleared_msg">Logs deleted</string>
     <!-- Message displayed when there are no logs recorded. [CHAR LIMIT=60] -->
     <string name="pcc_audit_log_viewer_no_logs">No logs available</string>
     <!-- Title for confirmation dialog when selecting detailed logging scope. [CHAR LIMIT=50] -->
@@ -11639,6 +11641,10 @@
     <string name="pcc_audit_log_no_entries">No log entries recorded</string>
     <!-- Label for zero bytes file size. [CHAR LIMIT=10] -->
     <string name="pcc_audit_log_zero_bytes">0 B</string>
+    <!-- Message shown when trying to view PCC audit log dashboard without a device passcode [CHAR LIMIT=NONE] -->
+    <string name="pcc_passcode_required_msg">Set a screen lock to enter</string>
+    <!-- Subtitle for BiometricPrompt passcode verification when opening PCC audit log dashboard [CHAR LIMIT=NONE] -->
+    <string name="pcc_passcode_verification_subtitle">Verify it\u2019s you</string>
 
     <!-- Label for tap to wake setting [CHAR LIMIT=30] -->
     <string name="tap_to_wake">Tap to wake</string>

@@ -48,13 +48,14 @@ class AuditLogViewerFragmentKotlin : DashboardFragment() {
 
         if (viewModelFactory == null) {
             viewModelFactory =
-                PccDashboardViewModelImpl.Factory(
+                PccDashboardViewModelKotlinImpl.Factory(
                     context.applicationContext as Application,
                     wrapper!!,
                 )
         }
         viewModel =
-            ViewModelProvider(this, viewModelFactory!!).get(PccDashboardViewModelImpl::class.java)
+            ViewModelProvider(this, viewModelFactory!!)
+                .get(PccDashboardViewModelKotlinImpl::class.java)
 
         use(AuditLogViewerDetailsController::class.java).init(viewModel, arguments)
     }

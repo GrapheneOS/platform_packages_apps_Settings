@@ -55,7 +55,7 @@ class AuditLogViewerFragmentKotlinTest {
         activity = Robolectric.buildActivity(FragmentActivity::class.java).setup().get()
         activity.setTheme(R.style.Theme_Settings)
 
-        viewModel = mock(PccDashboardViewModelImpl::class.java)
+        viewModel = mock(PccDashboardViewModelKotlinImpl::class.java)
         val liveData = MutableLiveData<List<AuditLogDataEntry>>(Collections.emptyList())
         whenever(viewModel.auditLogsLiveData).thenReturn(liveData)
 
