@@ -1089,50 +1089,50 @@
 
     <!-- Keys for color filter modes for accessibility -->
     <string-array name="color_filter_mode_keys" translatable="false">
-        <item>color_filter_mode_blue</item>
-        <item>color_filter_mode_azure</item>
-        <item>color_filter_mode_cyan</item>
-        <item>color_filter_mode_spring_green</item>
-        <item>color_filter_mode_green</item>
-        <item>color_filter_mode_chartreuse</item>
-        <item>color_filter_mode_yellow</item>
-        <item>color_filter_mode_orange</item>
         <item>color_filter_mode_red</item>
-        <item>color_filter_mode_rose</item>
-        <item>color_filter_mode_magenta</item>
+        <item>color_filter_mode_orange</item>
+        <item>color_filter_mode_yellow</item>
+        <item>color_filter_mode_chartreuse</item>
+        <item>color_filter_mode_green</item>
+        <item>color_filter_mode_spring_green</item>
+        <item>color_filter_mode_cyan</item>
+        <item>color_filter_mode_azure</item>
+        <item>color_filter_mode_blue</item>
         <item>color_filter_mode_violet</item>
+        <item>color_filter_mode_magenta</item>
+        <item>color_filter_mode_rose</item>
     </string-array>
 
     <!-- Values for display color filter modes for accessibility -->
     <integer-array name="color_filter_type_values" translatable="false">
-        <item>0x0000ff</item>
-        <item>0x0080ff</item>
-        <item>0x00ffff</item>
-        <item>0x00ff80</item>
-        <item>0x00ff00</item>
-        <item>0x80ff00</item>
-        <item>0xffff00</item>
-        <item>0xff8000</item>
         <item>0xff0000</item>
-        <item>0xff0080</item>
-        <item>0xff00ff</item>
+        <item>0xff8000</item>
+        <item>0xffff00</item>
+        <item>0x80ff00</item>
+        <item>0x00ff00</item>
+        <item>0x00ff80</item>
+        <item>0x00ffff</item>
+        <item>0x0080ff</item>
+        <item>0x0000ff</item>
         <item>0x8000ff</item>
+        <item>0xff00ff</item>
+        <item>0xff0080</item>
     </integer-array>
 
     <!-- Names for display color filter modes for accessibility -->
     <string-array name="color_filter_mode_names">
-        <item>@string/color_filter_color_blue</item>
-        <item>@string/color_filter_color_azure</item>
-        <item>@string/color_filter_color_cyan</item>
-        <item>@string/color_filter_color_spring_green</item>
-        <item>@string/color_filter_color_green</item>
-        <item>@string/color_filter_color_chartreuse</item>
-        <item>@string/color_filter_color_yellow</item>
-        <item>@string/color_filter_color_orange</item>
         <item>@string/color_filter_color_red</item>
-        <item>@string/color_filter_color_rose</item>
-        <item>@string/color_filter_color_magenta</item>
+        <item>@string/color_filter_color_orange</item>
+        <item>@string/color_filter_color_yellow</item>
+        <item>@string/color_filter_color_chartreuse</item>
+        <item>@string/color_filter_color_green</item>
+        <item>@string/color_filter_color_spring_green</item>
+        <item>@string/color_filter_color_cyan</item>
+        <item>@string/color_filter_color_azure</item>
+        <item>@string/color_filter_color_blue</item>
         <item>@string/color_filter_color_violet</item>
+        <item>@string/color_filter_color_magenta</item>
+        <item>@string/color_filter_color_rose</item>
     </string-array>
 
     <!-- Array of color for sim color for multi-sim in light mode -->
