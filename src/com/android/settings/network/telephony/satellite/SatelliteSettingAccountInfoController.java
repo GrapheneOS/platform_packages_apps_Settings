@@ -99,6 +99,12 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
 
     @Override
     public int getAvailabilityStatus(int subId) {
+        SatelliteSettingsRepository repository =
+                FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                        .getSatelliteSettingsRepository();
+        if (!repository.isSatelliteEntitlementSupported(subId)) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
         return AVAILABLE_UNSEARCHABLE;
     }
 
