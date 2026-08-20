@@ -33,6 +33,7 @@ import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -613,6 +614,42 @@ class QsSetupActivityTest {
         ActivityScenario.launch<QsSetupActivity>(intent).use {
             composeTestRule.onNodeWithTag("switchPrivate").assertIsOn()
             composeTestRule.onNodeWithTag("layoutCode").assertExists()
+        }
+    }
+
+    @Test
+    fun testClearButtons_haveDistinctAccessibilityLabels() {
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use {
+            val context = ApplicationProvider.getApplicationContext<Context>()
+            val clearNameDesc = context.getString(R.string.auracast_mic_clear_broadcast_name)
+            val clearPassDesc = context.getString(R.string.auracast_mic_clear_password)
+
+            val nameNode = composeTestRule.onNodeWithTag("layoutName")
+            val codeNode = composeTestRule.onNodeWithTag("layoutCode")
+
+            nameNode.performTextClearance()
+            nameNode.performTextInput("TestName")
+            codeNode.performTextClearance()
+            codeNode.performTextInput("TestPass123")
+
+            // Verify both clear buttons exist with their distinct accessibility descriptions
+            val clearNameBtn = composeTestRule.onNodeWithContentDescription(clearNameDesc)
+            val clearPassBtn = composeTestRule.onNodeWithContentDescription(clearPassDesc)
+
+            clearNameBtn.assertIsDisplayed()
+            clearPassBtn.assertIsDisplayed()
+
+            // Verify clicking clear button clears the corresponding text field
+            clearNameBtn.performClick()
+            composeTestRule.onNodeWithContentDescription(clearNameDesc).assertDoesNotExist()
+
+            clearPassBtn.performClick()
+            composeTestRule.onNodeWithContentDescription(clearPassDesc).assertDoesNotExist()
         }
     }
 
