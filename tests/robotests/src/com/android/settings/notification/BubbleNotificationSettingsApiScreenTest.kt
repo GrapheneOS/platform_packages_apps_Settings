@@ -29,6 +29,7 @@ import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q3
 import com.android.settings.notification.BubbleNotificationSettingsApiScreen.Companion.PREFERENCE_KEY
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.HardwareUnsupportedException
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.Test
 import kotlin.test.assertFailsWith
@@ -66,6 +67,11 @@ class BubbleNotificationSettingsApiScreenTest {
     @DisableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionNotifications() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_NOTIFICATIONS)
     }
 
     @Test

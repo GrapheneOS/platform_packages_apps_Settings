@@ -21,6 +21,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.android.settingslib.metadata.preferencesapi.category.Category
 
 /**
@@ -38,6 +39,7 @@ class ApnEditScreenApi :
 
     init {
         flag { Flags.catalystMigration26q3() }
+        tags(APP_FUNCTION_MOBILE_DATA)
 
         parameters {
             parameter(name = PARAMETER_KEY, purpose = R.string.apn_settings, type = ApnKey)

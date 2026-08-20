@@ -22,6 +22,7 @@ import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.flags.Flags
 import com.android.settings.testutils2.ApiTester
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
 import org.junit.Test
@@ -29,8 +30,7 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class UsageStatsScreenApiTest {
-    @get:Rule
-    val setFlagsRule = SetFlagsRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val tester = ApiTester(UsageStatsScreenApi())
 
@@ -44,5 +44,10 @@ class UsageStatsScreenApiTest {
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreen_flagEnabled_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionApps() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_APPS)
     }
 }

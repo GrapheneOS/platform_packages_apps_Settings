@@ -27,6 +27,7 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -46,6 +47,7 @@ class SoundWorkProfileSoundsApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q3() }
+        tags(APP_FUNCTION_NOTIFICATIONS)
 
         precondition(HasWorkProfile)
         precondition(R.string.sound_work_profiles_use_personal_sounds_precondition) {

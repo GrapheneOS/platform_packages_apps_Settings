@@ -43,6 +43,7 @@ import com.android.settings.testutils2.EnterpriseRestrictionException
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.HardwareUnsupportedException
 import com.android.settings.testutils2.MissingPermissionException
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertFailsWith
 import org.junit.Before
@@ -119,6 +120,11 @@ class SoundApiScreenTest {
     @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionNotifications() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_NOTIFICATIONS)
     }
 
     @Test

@@ -27,6 +27,7 @@ import com.android.settings.network.telephony.TelephonyFeatureProvider
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertThrows
@@ -68,6 +69,11 @@ class MobileNetworkListScreenApiTest {
     @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionMobileData() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_MOBILE_DATA)
     }
 
     @Test

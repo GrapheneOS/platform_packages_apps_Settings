@@ -27,6 +27,7 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -51,6 +52,7 @@ class MobileNetworkListScreenApi :
 
     init {
         flag { Flags.catalystMigration26q4() }
+        tags(APP_FUNCTION_MOBILE_DATA)
 
         preference(
             key = PRF_KEY_PRIMARY_SIM_CALLS,

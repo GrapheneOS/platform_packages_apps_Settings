@@ -31,6 +31,7 @@ import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.DisabledByDeviceConfigurationException
 import com.android.settings.testutils2.DisabledForUserException
 import com.android.settings.testutils2.FailedFlagCheckException
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertFailsWith
 import org.junit.Before
@@ -80,6 +81,11 @@ class ConfigureNotificationSettingsApiScreenTest {
     }
 
     @Test
+    fun getScreenTags_containsAppFunctionNotifications() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_NOTIFICATIONS)
+    }
+
+    @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     @DisableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_silentIcons_returnsValueFromBackend() {
@@ -109,7 +115,9 @@ class ConfigureNotificationSettingsApiScreenTest {
         context.addMockSystemService(UserManager::class.java, userManager)
         whenever(userManager.isGuestUser).thenReturn(true)
 
-        assertFailsWith<DisabledForUserException> { tester.get<Boolean>("prf_silent_icons_enabled") }
+        assertFailsWith<DisabledForUserException> {
+            tester.get<Boolean>("prf_silent_icons_enabled")
+        }
     }
 
     @Test
@@ -126,7 +134,9 @@ class ConfigureNotificationSettingsApiScreenTest {
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3, android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_silentIcons_statusBarSettingsFlagOn_throwsException() {
-        assertFailsWith<FailedFlagCheckException> { tester.get<Boolean>("prf_silent_icons_enabled") }
+        assertFailsWith<FailedFlagCheckException> {
+            tester.get<Boolean>("prf_silent_icons_enabled")
+        }
     }
 
     @Test
@@ -240,6 +250,8 @@ class ConfigureNotificationSettingsApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     @EnableFlags(android.app.Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
     fun get_notificationAssistant_doesNotExist() {
-        assertFailsWith<FailedFlagCheckException> { tester.get<Boolean>("prf_notification_assistant_enabled") }
+        assertFailsWith<FailedFlagCheckException> {
+            tester.get<Boolean>("prf_notification_assistant_enabled")
+        }
     }
 }

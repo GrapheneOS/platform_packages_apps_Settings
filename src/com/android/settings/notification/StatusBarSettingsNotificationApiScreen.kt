@@ -25,6 +25,7 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
@@ -41,6 +42,7 @@ class StatusBarSettingsNotificationApiScreen :
     init {
         // Feature flag check
         flag { Flags.statusBarSettings() }
+        tags(APP_FUNCTION_NOTIFICATIONS)
 
         // Notification Icons Tri-State
         preference(

@@ -48,6 +48,7 @@ import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.android.settingslib.supervision.SupervisionIntentProvider
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import com.android.settingslib.widget.ZeroStatePreference
@@ -65,6 +66,7 @@ open class SupervisionManageAllAppsScreen :
     PreferenceLifecycleProvider,
     Preference.OnPreferenceClickListener,
     PreferenceSummaryProvider {
+    override fun tags(context: Context) = arrayOf(APP_FUNCTION_APPS)
 
     private lateinit var fragmentViewModel: ManageAllAppsViewModel
     private lateinit var supervisionCredentialLauncher: ActivityResultLauncher<Intent>

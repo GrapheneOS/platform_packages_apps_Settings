@@ -26,6 +26,7 @@ import com.android.settings.api.SettingsApiContext
 import com.android.settings.flags.Flags
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
@@ -91,6 +92,11 @@ class ApnEditScreenApiTest {
         val options = tester.getParameterOptions(ApnEditScreenApi.PARAMETER_KEY)
 
         assertThat(options).contains(TEST_KEY)
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionMobileData() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_MOBILE_DATA)
     }
 
     private companion object {
