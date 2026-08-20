@@ -46,7 +46,7 @@ import java.util.Set;
  */
 public class BundleCombinedPreferenceController extends BasePreferenceController {
 
-    static final String GLOBAL_KEY = "global_pref";
+    static final String GLOBAL_KEY = "bundle_notifications_global_pref";
     static final String WORK_PREF_KEY = "work_profile_pref";
     static final String TYPE_CATEGORY_KEY = "enabled_classification_types";
     static final String EXCLUDED_APPS_CATEGORY_KEY = "notification_bundle_excluded_apps_list";

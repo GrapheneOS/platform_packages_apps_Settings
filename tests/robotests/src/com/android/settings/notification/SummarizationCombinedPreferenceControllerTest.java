@@ -74,10 +74,10 @@ public class SummarizationCombinedPreferenceControllerTest {
         // preference category/controller initiation
         mGlobalSwitch = new MainSwitchPreference(mContext);
         when(mPrefCategory.findPreference(
-                BundleCombinedPreferenceController.GLOBAL_KEY)).thenReturn(mGlobalSwitch);
+                SummarizationCombinedPreferenceController.GLOBAL_KEY)).thenReturn(mGlobalSwitch);
         mWorkSwitch = new SwitchPreference(mContext);
         when(mPrefCategory.findPreference(
-                BundleCombinedPreferenceController.WORK_PREF_KEY)).thenReturn(mWorkSwitch);
+                SummarizationCombinedPreferenceController.WORK_PREF_KEY)).thenReturn(mWorkSwitch);
         mExcludedAppsPrefCategory = new PreferenceCategory(mContext);
         when(mPrefCategory.findPreference(
                 SummarizationCombinedPreferenceController.EXCLUDED_APPS_CATEGORY_KEY)).thenReturn(
