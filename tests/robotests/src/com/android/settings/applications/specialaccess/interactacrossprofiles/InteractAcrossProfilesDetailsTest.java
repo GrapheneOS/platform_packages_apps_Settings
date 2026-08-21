@@ -38,6 +38,19 @@ import com.google.common.collect.ImmutableList;
 
 import org.junit.Before;
 import org.junit.Test;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.doThrow;
+import static org.mockito.Mockito.spy;
+
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import org.junit.Rule;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
@@ -50,6 +63,9 @@ import org.robolectric.annotation.Config;
         ShadowPermissionChecker.class,
 })
 public class InteractAcrossProfilesDetailsTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final int PERSONAL_PROFILE_ID = 0;
     private static final int WORK_PROFILE_ID = 10;
@@ -131,5 +147,135 @@ public class InteractAcrossProfilesDetailsTest {
                 mContext, CROSS_PROFILE_PACKAGE_NAME))
                 .isEqualTo(mContext.getString(
                         R.string.interact_across_profiles_summary_not_allowed));
+    }
+
+    @Test
+    @EnableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    public void isPackageInstalled_createContextThrowsException_returnsFalse() throws Exception {
+        Context mockContext = spy(mContext);
+        doThrow(new IllegalStateException()).when(mockContext).createContextAsUser(any(), eq(0));
+
+        InteractAcrossProfilesDetails fragment = new InteractAcrossProfilesDetails();
+        Field contextField = InteractAcrossProfilesDetails.class.getDeclaredField("mContext");
+        contextField.setAccessible(true);
+        contextField.set(fragment, mockContext);
+
+        Method method = InteractAcrossProfilesDetails.class.getDeclaredMethod(
+                "isPackageInstalled", String.class, int.class);
+        method.setAccessible(true);
+
+        boolean installed = (boolean) method.invoke(fragment, "test.package", 0);
+
+        assertThat(installed).isFalse();
+    }
+
+    @Test
+    @DisableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    public void isPackageInstalled_createContextThrowsException_flagDisabled_throwsException()
+            throws Exception {
+        Context mockContext = spy(mContext);
+        doThrow(new IllegalStateException()).when(mockContext).createContextAsUser(any(), eq(0));
+
+        InteractAcrossProfilesDetails fragment = new InteractAcrossProfilesDetails();
+        Field contextField = InteractAcrossProfilesDetails.class.getDeclaredField("mContext");
+        contextField.setAccessible(true);
+        contextField.set(fragment, mockContext);
+
+        Method method = InteractAcrossProfilesDetails.class.getDeclaredMethod(
+                "isPackageInstalled", String.class, int.class);
+        method.setAccessible(true);
+
+        try {
+            method.invoke(fragment, "test.package", 0);
+            org.junit.Assert.fail("Expected Exception");
+        } catch (java.lang.reflect.InvocationTargetException e) {
+            assertThat(e.getCause()).isInstanceOf(IllegalStateException.class);
+        }
+    }
+
+    @Test
+    @EnableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    public void isPackageInstalled_packageExists_returnsTrue() throws Exception {
+        Context mockContext = spy(mContext);
+        Context mockContextAsUser = spy(mContext);
+        doReturn(mockContextAsUser).when(mockContext).createContextAsUser(any(), eq(0));
+        mShadowPackageManager.setInstalledPackagesForUserId(0, ImmutableList.of("test.package"));
+
+        InteractAcrossProfilesDetails fragment = new InteractAcrossProfilesDetails();
+        Field contextField = InteractAcrossProfilesDetails.class.getDeclaredField("mContext");
+        contextField.setAccessible(true);
+        contextField.set(fragment, mockContext);
+
+        Method method = InteractAcrossProfilesDetails.class.getDeclaredMethod(
+                "isPackageInstalled", String.class, int.class);
+        method.setAccessible(true);
+
+        boolean installed = (boolean) method.invoke(fragment, "test.package", 0);
+
+        assertThat(installed).isTrue();
+    }
+
+    @Test
+    @DisableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    public void isPackageInstalled_packageExists_flagDisabled_returnsTrue() throws Exception {
+        Context mockContext = spy(mContext);
+        Context mockContextAsUser = spy(mContext);
+        doReturn(mockContextAsUser).when(mockContext).createContextAsUser(any(), eq(0));
+        mShadowPackageManager.setInstalledPackagesForUserId(0, ImmutableList.of("test.package"));
+
+        InteractAcrossProfilesDetails fragment = new InteractAcrossProfilesDetails();
+        Field contextField = InteractAcrossProfilesDetails.class.getDeclaredField("mContext");
+        contextField.setAccessible(true);
+        contextField.set(fragment, mockContext);
+
+        Method method = InteractAcrossProfilesDetails.class.getDeclaredMethod(
+                "isPackageInstalled", String.class, int.class);
+        method.setAccessible(true);
+
+        boolean installed = (boolean) method.invoke(fragment, "test.package", 0);
+
+        assertThat(installed).isTrue();
+    }
+
+    @Test
+    @EnableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    public void isPackageInstalled_nameNotFound_returnsFalse() throws Exception {
+        Context mockContext = spy(mContext);
+        Context mockContextAsUser = spy(mContext);
+        doReturn(mockContextAsUser).when(mockContext).createContextAsUser(any(), eq(0));
+
+        InteractAcrossProfilesDetails fragment = new InteractAcrossProfilesDetails();
+        Field contextField = InteractAcrossProfilesDetails.class.getDeclaredField("mContext");
+        contextField.setAccessible(true);
+        contextField.set(fragment, mockContext);
+
+        Method method = InteractAcrossProfilesDetails.class.getDeclaredMethod(
+                "isPackageInstalled", String.class, int.class);
+        method.setAccessible(true);
+
+        boolean installed = (boolean) method.invoke(fragment, "test.package", 0);
+
+        assertThat(installed).isFalse();
+    }
+
+    @Test
+    @DisableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    public void isPackageInstalled_nameNotFound_flagDisabled_returnsFalse() throws Exception {
+        Context mockContext = spy(mContext);
+        Context mockContextAsUser = spy(mContext);
+        doReturn(mockContextAsUser).when(mockContext).createContextAsUser(any(), eq(0));
+
+        InteractAcrossProfilesDetails fragment = new InteractAcrossProfilesDetails();
+        Field contextField = InteractAcrossProfilesDetails.class.getDeclaredField("mContext");
+        contextField.setAccessible(true);
+        contextField.set(fragment, mockContext);
+
+        Method method = InteractAcrossProfilesDetails.class.getDeclaredMethod(
+                "isPackageInstalled", String.class, int.class);
+        method.setAccessible(true);
+
+        boolean installed = (boolean) method.invoke(fragment, "test.package", 0);
+
+        assertThat(installed).isFalse();
     }
 }

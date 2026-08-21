@@ -53,6 +53,7 @@ import org.mockito.ArgumentCaptor
 import org.mockito.Mock
 import org.mockito.Mockito.any
 import org.mockito.Mockito.doNothing
+import org.mockito.Mockito.doThrow
 import org.mockito.Mockito.eq
 import org.mockito.Mockito.verify
 import org.mockito.MockitoSession
@@ -94,6 +95,7 @@ class AppLocalePreferenceTest {
     }
 
     @Test
+    @EnableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
     fun whenCanNotDisplayLocalUi_notDisplayed() {
         whenever(AppLocaleUtil.canDisplayLocaleUi(any(), eq(APP))).thenReturn(false)
 
@@ -103,7 +105,51 @@ class AppLocalePreferenceTest {
     }
 
     @Test
+    @DisableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    fun whenCanNotDisplayLocalUi_flagDisabled_notDisplayed() {
+        whenever(AppLocaleUtil.canDisplayLocaleUi(any(), eq(APP))).thenReturn(false)
+
+        setContent()
+
+        composeTestRule.onRoot().assertIsNotDisplayed()
+    }
+
+    @Test
+    @EnableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    fun whenCreateContextAsUserThrowsIllegalStateException_notDisplayed() {
+        doThrow(IllegalStateException()).`when`(context)
+            .createContextAsUser(any(), eq(0))
+
+        setContent()
+
+        composeTestRule.onRoot().assertIsNotDisplayed()
+    }
+
+    @Test
+    @DisableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    fun whenCreateContextAsUserThrowsIllegalStateException_flagDisabled_throwsException() {
+        doThrow(IllegalStateException()).`when`(context)
+            .createContextAsUser(any(), eq(0))
+
+        org.junit.Assert.assertThrows(Exception::class.java) {
+            setContent()
+        }
+    }
+
+    @Test
+    @EnableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
     fun whenCanDisplayLocalUi_displayed() {
+        setContent()
+
+        composeTestRule.waitUntilExists(
+            hasText(context.getString(R.string.app_locale_preference_title))
+        )
+        composeTestRule.waitUntilExists(hasText(SUMMARY))
+    }
+
+    @Test
+    @DisableFlags(android.multiuser.Flags.FLAG_FIX_HSU_OWN_PACKAGE_NOT_FOUND_CRASH)
+    fun whenCanDisplayLocalUi_flagDisabled_displayed() {
         setContent()
 
         composeTestRule.waitUntilExists(

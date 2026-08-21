@@ -542,6 +542,11 @@ public class InteractAcrossProfilesDetails extends AppInfoBase
                             MATCH_DIRECT_BOOT_AWARE | MATCH_DIRECT_BOOT_UNAWARE);
         } catch (PackageManager.NameNotFoundException e) {
             return false;
+        } catch (IllegalStateException e) {
+            if (android.multiuser.Flags.fixHsuOwnPackageNotFoundCrash()) {
+                return false;
+            }
+            throw e;
         }
         return info != null;
     }
