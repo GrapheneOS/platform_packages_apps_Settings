@@ -100,7 +100,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                             1,
                         ) == 1
                     ) ) {
-                CatalystV2StateProviderExecutor(englishContext)
+                CatalystV2StateProviderExecutor(getSettingsCatalystConfig(), englishContext)
             } else {
                 CatalystStateProviderExecutor(
                     getSettingsCatalystConfig(),

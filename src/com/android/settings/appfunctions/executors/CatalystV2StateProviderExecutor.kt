@@ -21,8 +21,10 @@ import android.app.appsearch.GenericDocument
 import android.content.Context
 import android.os.Binder
 import android.util.Log
+import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
+import com.android.settings.appfunctions.PerScreenCatalystConfig
 import com.android.settings.appfunctions.utils.buildDescriptionParagraph
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.DescribedValue
@@ -51,10 +53,20 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Comp
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_STORAGE
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 import com.android.settingslib.metadata.toSerializableString
+import com.android.settingslib.spaprivileged.model.app.AppListRepository
+import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItem
 import com.google.android.appfunctions.schema.common.v1.devicestate.PerScreenDeviceStates
 
+/**
+ * A [DeviceStateExecutor] that provides device state information for Settings using Catalyst V2 API.
+ * Configured in [CatalystStateProviderConfig].
+ *
+ * @param config the configuration defining enabled screens and their associated app function types.
+ * @param context the application or UI context used to access system resources and initialize the local provider.
+ */
 class CatalystV2StateProviderExecutor(
+    val config: CatalystConfig,
     context: Context,
 ) : DeviceStateExecutor {
 
@@ -64,9 +76,15 @@ class CatalystV2StateProviderExecutor(
         writePermissionChecker = ApiPermissionChecker.alwaysAllow()
     )
 
+    /**
+     * Types of preconditions evaluated when constructing device state responses.
+     */
     enum class PreconditionType {
+        /** Preconditions required to access the entire preference screen. */
         SCREEN_ACCESS,
+        /** Preconditions required to read/get a preference value. */
         PREFERENCE_GET,
+        /** Preconditions required to write/set a preference value. */
         PREFERENCE_SET
     }
 
@@ -75,41 +93,65 @@ class CatalystV2StateProviderExecutor(
     private lateinit var keyedPreconditionStates: Map<String, PreconditionState>
     private lateinit var keyedPreconditionInstances: Map<PreconditionState, Map<ParametersMap?, PreconditionInstance>?>
 
+    /**
+     * Executes the device state retrieval for the specified [appFunctionType] and optional [params].
+     *
+     * Queries Catalyst V2 for screens configured for the given [appFunctionType] and converts the
+     * resulting screen and preference metadata into a [DeviceStateProviderExecutorResult].
+     *
+     * @param appFunctionType the specific device state app function being executed.
+     * @param params optional generic document containing execution parameters.
+     * @return the aggregated [DeviceStateProviderExecutorResult] containing per-screen device states.
+     */
     override suspend fun execute(
         appFunctionType: DeviceStateAppFunctionType,
         params: GenericDocument?
     ): DeviceStateProviderExecutorResult {
-        val tag =
-            matchAppFunctionWithTag(appFunctionType)
-                ?: error("Unrecognized app function type for device states ${appFunctionType.name}")
+        val screenFilters = config.screenConfigs.filter {
+            it.enabled && it.appFunctionTypes.contains(appFunctionType)
+        }.map {
+            GetFilter(
+                key = it.screenKey
+            )
+        }.toSet()
 
-        val request = GetScreensRequest(
-            includeFilters = setOf(
-                GetFilter(
+        if (screenFilters.isEmpty()) {
+            return DeviceStateProviderExecutorResult(states = emptyList())
+        }
+
+        AppListRepositoryImpl.useCaching = true
+        try {
+            val request = GetScreensRequest(
+                includeFilters = screenFilters,
+                excludeFilters = setOf(GetFilter(
                     key = null,
-                    tag = tag
-                )
-            ),
-            excludeFilters = setOf(GetFilter(
-                key = null,
-                tag = APP_FUNCTION_NONE
-            )),
-            includeDynamicData = true,
-            includePreferences = true,
-            includePreconditions = true,
-            includeTypeSpecs = true,
-            ignorePageLimit = true
-        )
+                    tag = APP_FUNCTION_NONE
+                )),
+                includeDynamicData = true,
+                includePreferences = true,
+                includePreconditions = true,
+                includeTypeSpecs = true,
+                ignorePageLimit = true
+            )
 
-        val result = provider.getScreens(
-            request,
-            Binder.getCallingPid(),
-            Binder.getCallingUid()
-        )
+            val result = provider.getScreens(
+                request,
+                Binder.getCallingPid(),
+                Binder.getCallingUid()
+            )
+            return matchCatalystV2WithDeviceState(result)
+        } finally {
+            AppListRepositoryImpl.useCaching = false
+        }
 
-        return matchCatalystV2WithDeviceState(result)
     }
 
+    /**
+     * Formats a [BasicValue] into its string representation for device state items.
+     *
+     * @param basicValue the primitive value wrapper to convert.
+     * @return the string representation of the value.
+     */
     private fun formatBasicValue(
         basicValue: BasicValue
     ): String =
@@ -122,6 +164,13 @@ class CatalystV2StateProviderExecutor(
             BasicValue.UnknownValue -> "Unknown value"
         }
 
+    //TODO b/550269461 Add back when by-tag request is more efficient
+    /**
+     * Maps a [DeviceStateAppFunctionType] to its corresponding preference tag constant.
+     *
+     * @param appFunction the app function type to map.
+     * @return the tag string or null if unmapped.
+     */
     private fun matchAppFunctionWithTag(appFunction: DeviceStateAppFunctionType): String? {
         return when (appFunction) {
             DeviceStateAppFunctionType.GET_UNCATEGORIZED -> APP_FUNCTION_UNCATEGORIZED
@@ -134,6 +183,15 @@ class CatalystV2StateProviderExecutor(
         }
     }
 
+    /**
+     * Evaluates a list of [PreconditionState]s for a given [parameter] and [type], aggregating
+     * passing and failing reasons into a readable description string.
+     *
+     * @param preconditionStates the preconditions to process.
+     * @param parameter optional parameters associated with the screen/preference instance.
+     * @param type the [PreconditionType] (e.g. SCREEN_ACCESS, PREFERENCE_GET, PREFERENCE_SET).
+     * @return a formatted string listing failing and passing preconditions, or null if empty.
+     */
     private fun processPreconditions(
         preconditionStates: List<PreconditionState>,
         parameter: ParametersMap? = null,
@@ -162,6 +220,14 @@ class CatalystV2StateProviderExecutor(
             .takeIf { it.isNotEmpty() }
     }
 
+    /**
+     * Resolves a collection of [PreconditionRelation]s to their corresponding [PreconditionState]s.
+     *
+     * Filters for relations that match the container or are not applicable, mapping keys to state objects.
+     *
+     * @param relations the precondition relations to resolve.
+     * @return the list of resolved [PreconditionState]s.
+     */
     private fun turnPreconditionRelationsToStates(relations: Collection<PreconditionRelation>): List<PreconditionState> =
         relations.filter {
             it.relationType == RelationType.ofMatchContainer() || it.relationType == RelationType.ofNotApplicable()
@@ -169,6 +235,17 @@ class CatalystV2StateProviderExecutor(
             keyedPreconditionStates[it.preconditionKey]
         }
 
+    /**
+     * Builds a [PerScreenDeviceStates] object for a single screen definition and parameter instance.
+     *
+     * Extracts screen purpose, evaluates screen-level preconditions, populates [DeviceStateItem]s
+     * for contained preferences, and computes the launch intent URI.
+     *
+     * @param screenDefinition the definition of the screen.
+     * @param parameter optional parameter map for parameterized screens.
+     * @param preferenceKeys list of preference keys belonging to this screen.
+     * @return the constructed [PerScreenDeviceStates].
+     */
     private fun buildPerScreenDeviceState(
         screenDefinition: ScreenDefinitionResponse,
         parameter: ParametersMap?,
@@ -226,6 +303,13 @@ class CatalystV2StateProviderExecutor(
         )
     }
 
+    /**
+     * Retrieves all described values for a given type specification key from the Catalyst response.
+     *
+     * @param typeSpecKey the key identifying the type specification.
+     * @param response the full [GetScreensResponse] containing type specs.
+     * @return a list of [DescribedValue]s belonging to the specified type spec.
+     */
     private fun getValuesForTypeSpec(typeSpecKey: String, response: GetScreensResponse): List<DescribedValue> {
         val typeSpec = response.typeSpecs.firstOrNull { typeSpec ->
             typeSpec.definition.typeSpecKey == typeSpecKey
@@ -235,10 +319,27 @@ class CatalystV2StateProviderExecutor(
         } ?: listOf()
     }
 
+    private fun shouldSkipScreen(
+        screenDefinition: ScreenDefinitionResponse
+    ) : Boolean{
+        val hasNonStaticInfo = !screenDefinition.definition.preconditions.isEmpty()
+        val hasStateProvidingPreference = !screenDefinition.definition.elements.isEmpty()
+        return !(hasNonStaticInfo || hasStateProvidingPreference)
+    }
+
+    /**
+     * Processes a single [ScreenDefinitionResponse], expanding parameterized screens into multiple
+     * [PerScreenDeviceStates] (one per parameter value) or a single state if unparameterized.
+     *
+     * @param screenDefinition the screen definition to process.
+     * @param response the full [GetScreensResponse].
+     * @return a list of [PerScreenDeviceStates] for the screen.
+     */
     private fun processScreenKey(
         screenDefinition: ScreenDefinitionResponse,
         response: GetScreensResponse
     ): List<PerScreenDeviceStates> {
+        if(shouldSkipScreen(screenDefinition)) return listOf()
         val preferenceKeys = screenDefinition.definition.elements.filter {
             it is PreferenceRelation && (it.relationType == RelationType.ofMatchContainer() || it.relationType == RelationType.ofNotApplicable())
         }.map {
@@ -269,6 +370,14 @@ class CatalystV2StateProviderExecutor(
         )
     }
 
+    /**
+     * Transforms the [GetScreensResponse] from Catalyst V2 into a [DeviceStateProviderExecutorResult].
+     *
+     * Indexes preferences and preconditions by key and parameters, then processes all screens.
+     *
+     * @param catalystV2result the raw response from Catalyst V2.
+     * @return the transformed [DeviceStateProviderExecutorResult].
+     */
     private fun matchCatalystV2WithDeviceState(catalystV2result: GetScreensResponse): DeviceStateProviderExecutorResult {
         keyedPreconditionStates = catalystV2result.preconditions.mapNotNull { preconditionState ->
             preconditionState.definition.preconditionKey?.let {
