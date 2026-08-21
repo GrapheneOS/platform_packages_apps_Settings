@@ -55,6 +55,8 @@ import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
 import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.ShadowSubscriptionManager;
+import org.robolectric.shadows.ShadowToast;
+
 
 import java.util.ArrayList;
 import java.util.List;
@@ -397,6 +399,8 @@ public class DisplaySimPinDialogFragmentTest {
 
                     captor.getValue().onResult(mock(CreateCredentialResponse.class));
 
+                    assertThat(ShadowToast.getTextOfLatestToast()).isEqualTo(
+                            mContext.getString(R.string.sim_pin_saved_successfully));
                     assertThat(dialog.isShowing()).isFalse();
                 });
     }
@@ -464,6 +468,43 @@ public class DisplaySimPinDialogFragmentTest {
 
                     captor.getValue().onError(new CreateCredentialNoCreateOptionException());
 
+                    assertThat(ShadowToast.getTextOfLatestToast()).isEqualTo(
+                            mContext.getString(R.string.sim_pin_saving_no_password_manager));
+                    assertThat(dialog.isShowing()).isTrue();
+                });
+    }
+
+    @Test
+    public void saveToCredentialManager_onGenericError_dialogRemainsShowing() {
+        CredentialManager mockCredentialManager = mock(CredentialManager.class);
+        ShadowCredentialManager.sCredentialManager = mockCredentialManager;
+        ShadowCredentialManagerCompanion.sCredentialManager = mockCredentialManager;
+
+        FragmentScenario<DisplaySimPinDialogFragment> scenario =
+                FragmentScenario.launch(
+                        DisplaySimPinDialogFragment.class,
+                        DisplaySimPinDialogFragment.newInstance(TITLE, MESSAGE, PIN, SUB_ID)
+                                .getArguments(),
+                        R.style.Theme_Settings,
+                        (FragmentFactory) null);
+        scenario.onFragment(
+                fragment -> {
+                    AlertDialog dialog = (AlertDialog) fragment.getDialog();
+                    View view = dialog.getWindow().getDecorView();
+                    Button saveButton = view.findViewById(R.id.save_to_credential_manager_button);
+                    saveButton.performClick();
+
+                    ArgumentCaptor<
+                                    CredentialManagerCallback<
+                                            CreateCredentialResponse, CreateCredentialException>>
+                            captor = ArgumentCaptor.forClass(CredentialManagerCallback.class);
+                    verify(mockCredentialManager)
+                            .createCredentialAsync(any(), any(), any(), any(), captor.capture());
+
+                    captor.getValue().onError(mock(CreateCredentialException.class));
+
+                    assertThat(ShadowToast.getTextOfLatestToast()).isEqualTo(
+                            mContext.getString(R.string.sim_pin_saving_generic_error));
                     assertThat(dialog.isShowing()).isTrue();
                 });
     }

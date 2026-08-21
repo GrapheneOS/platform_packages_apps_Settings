@@ -24,6 +24,7 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.InvalidPreference
@@ -43,6 +44,7 @@ class ZenModeCallsApiScreen :
 
     init {
         flag { Flags.catalystMigration26q3() }
+        tags(APP_FUNCTION_NOTIFICATIONS)
 
         parameters {
             parameter(
@@ -128,7 +130,7 @@ class ZenModeCallsApiScreen :
         const val KEY = "zen_mode_calls_screen"
         const val PARAM_MODE_NAME = ZenModeApiScreenBase.PARAM_MODE_NAME
 
-        const val PREF_KEY_ALLOWED_CALLS = "prf_zen_mode_allowed_calls_selector"
+        const val PREF_KEY_ALLOWED_CALLS = "prf_zen_mode_allowed_calls"
         const val PREF_KEY_REPEAT_CALLERS = "prf_zen_mode_repeat_callers_enabled"
     }
 }

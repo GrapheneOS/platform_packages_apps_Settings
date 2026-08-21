@@ -217,13 +217,11 @@ class PowerUsageSummaryApiScreen :
         const val KEY = "api_power_usage_summary_screen"
         private const val CHARGE_LIMIT_PERCENTAGE = 80
 
-        @VisibleForTesting const val BATTERY_LEVEL_KEY = "prf_battery_level_value"
-        @VisibleForTesting const val BATTERY_STATUS_KEY = "prf_battery_status_value"
-        @VisibleForTesting const val PLUGGED_STATUS_KEY = "prf_plugged_status_value"
-        @VisibleForTesting
-        const val TIME_UNTIL_DONE_CHARGING_KEY = "prf_time_until_done_charging_value"
-        @VisibleForTesting
-        const val EXPECTED_REMAINING_TIME_KEY = "prf_expected_remaining_time_value"
+        @VisibleForTesting const val BATTERY_LEVEL_KEY = "prf_battery_level"
+        @VisibleForTesting const val BATTERY_STATUS_KEY = "prf_battery_status"
+        @VisibleForTesting const val PLUGGED_STATUS_KEY = "prf_plugged_status"
+        @VisibleForTesting const val TIME_UNTIL_DONE_CHARGING_KEY = "prf_time_until_done_charging"
+        @VisibleForTesting const val EXPECTED_REMAINING_TIME_KEY = "prf_battery_expected_remaining_time"
 
         fun BatteryInfo.isDoneChargingUnderChargingOptimizationMode(context: Context): Boolean =
             !this.discharging &&

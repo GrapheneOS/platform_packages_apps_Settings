@@ -67,7 +67,7 @@ class GestureNavigationSettingsApiScreen :
         }
 
         preference(
-            key = "prf_gesture_left_back_sensitivity_level",
+            key = "prf_gesture_left_back_sensitivity",
             type = IntInRange(min = 0, max = 2),
             purpose = R.string.use_gesture_left_back_sensitivity_purpose,
             introducedVersion = API_CINNAMON_BUN,
@@ -96,7 +96,7 @@ class GestureNavigationSettingsApiScreen :
         }
 
         preference(
-            key = "prf_gesture_right_back_sensitivity_level",
+            key = "prf_gesture_right_back_sensitivity",
             type = IntInRange(min = 0, max = 2),
             purpose = R.string.use_gesture_right_back_sensitivity_purpose,
             introducedVersion = API_CINNAMON_BUN,

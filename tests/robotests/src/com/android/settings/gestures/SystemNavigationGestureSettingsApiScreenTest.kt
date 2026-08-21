@@ -50,7 +50,7 @@ import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidJUnit4::class)
 class SystemNavigationGestureSettingsApiScreenTest {
-    private val pref = "prf_system_navigation_mode_selector"
+    private val pref = "prf_system_navigation_mode"
     private var navBarInteractionMode = 0
     private var overrideNavBarInteractionMode = false
     private lateinit var context: Context

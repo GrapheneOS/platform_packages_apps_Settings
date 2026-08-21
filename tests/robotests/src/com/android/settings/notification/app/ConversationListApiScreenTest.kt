@@ -21,6 +21,7 @@ import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.flags.Flags
 import com.android.settings.testutils2.ApiTester
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
 import org.junit.Test
@@ -47,5 +48,10 @@ class ConversationListApiScreenTest {
     @Test
     fun getLaunchIntent_hasIntent() {
         assertThat(tester.getLaunchIntent()).isNotNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionNotifications() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_NOTIFICATIONS)
     }
 }

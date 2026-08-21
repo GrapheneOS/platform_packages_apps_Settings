@@ -25,6 +25,7 @@ import static android.telephony.CarrierConfigManager.SATELLITE_DATA_SUPPORT_BAND
 
 import static com.android.internal.telephony.flags.Flags.FLAG_VZW_AST_SKYLO_FALLBACK;
 import static com.android.settings.core.BasePreferenceController.AVAILABLE_UNSEARCHABLE;
+import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
 import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController
         .PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN;
@@ -120,7 +121,7 @@ public class SatelliteSettingAccountInfoControllerTest {
     }
 
     @Test
-    public void getAvailabilityStatus_entitlementNotSupport_returnAvailableUnsearchable() {
+    public void getAvailabilityStatus_entitlementNotSupport_returnConditionallyUnavailable() {
         when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC);
         when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
@@ -130,7 +131,7 @@ public class SatelliteSettingAccountInfoControllerTest {
 
         int result = mController.getAvailabilityStatus(TEST_SUB_ID);
 
-        assertThat(result).isEqualTo(AVAILABLE_UNSEARCHABLE);
+        assertThat(result).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test

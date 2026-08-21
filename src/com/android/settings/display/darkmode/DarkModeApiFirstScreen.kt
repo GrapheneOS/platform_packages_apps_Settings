@@ -205,11 +205,11 @@ class DarkModeApiFirstScreen :
 
     companion object {
         const val KEY = "api_dark_ui_mode"
-        internal const val RADIO_PREFERENCE_KEY = "prf_dark_theme_mode_selector"
+        internal const val RADIO_PREFERENCE_KEY = "prf_dark_theme_mode"
         internal const val STANDARD_DARK_THEME = 0
         internal const val EXPANDED_DARK_THEME = 1
-        internal const val DARK_THEME_START_TIME = "prf_dark_theme_start_time_data"
-        internal const val DARK_THEME_END_TIME = "prf_dark_theme_end_time_data"
+        internal const val DARK_THEME_START_TIME = "prf_dark_theme_start_time"
+        internal const val DARK_THEME_END_TIME = "prf_dark_theme_end_time"
 
         private fun Context.isPowerSaveMode() =
             getSystemService(PowerManager::class.java)?.isPowerSaveMode == true

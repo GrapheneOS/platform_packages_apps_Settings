@@ -167,7 +167,7 @@
     <!-- Subtitle shown on the face enrollment introduction screen with in-app authentication. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_enroll_introduction_message_class3" product="device">Use your face to unlock your device or for authentication in apps, like when you sign in to apps or approve a purchase</string>
     <!-- Subtitle shown on the face enrollment introduction screen with in-app authentication. [CHAR LIMIT=NONE] -->
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR). -->
     <string name="security_settings_face_enroll_introduction_message_class3" product="desktop">Use your face to unlock your device or for authentication in apps, like when you sign in to apps or approve a purchase</string>
     <!-- Introduction detail message shown in face enrollment dialog when asking for parental consent [CHAR LIMIT=NONE]-->
     <string name="security_settings_face_enroll_introduction_consent_message_0" product="default">Allow your child to use their face to unlock their phone</string>
@@ -176,7 +176,7 @@
     <!-- Introduction detail message shown in face enrollment dialog when asking for parental consent [CHAR LIMIT=NONE]-->
     <string name="security_settings_face_enroll_introduction_consent_message_0" product="device">Allow your child to use their face to unlock their device</string>
     <!-- Introduction detail message shown in face enrollment dialog when asking for parental consent [CHAR LIMIT=NONE]-->
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Croatian (values-hr). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Croatian (values-hr). -->
     <string name="security_settings_face_enroll_introduction_consent_message_0" product="desktop">Allow your child to use their face to unlock their device</string>
     <!-- Introduction detail message shown in face enrollment dialog when asking for parental consent [CHAR LIMIT=NONE]-->
     <string name="security_settings_face_enroll_introduction_consent_message_0_class3" product="default">Allow your child to use their face to unlock their phone or verify it\u2019s them. This happens when they sign in to apps, approve a purchase, and more.</string>
@@ -311,7 +311,7 @@
     <!-- Text shown in face settings explaining what your face can be used for. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_settings_footer" product="device">Use your face to unlock your device or for authentication in apps, like when you sign in or approve a purchase.\n\nKeep in mind:\nYou can only have one face set up at a time. To add another face, delete the current one.\n\nLooking at the device can unlock it when you don\u2019t intend to.\n\nYour device can be unlocked by someone else if it\u2019s held up to your face.\n\nYour device can be unlocked by someone who looks a lot like you, like an identical sibling.</string>
     <!-- Text shown in face settings explaining what your face can be used for. [CHAR LIMIT=NONE] -->
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Danish (values-da). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Danish (values-da). -->
     <string name="security_settings_face_settings_footer" product="desktop">Use your face to unlock your device or for authentication in apps, like when you sign in or approve a purchase.\n\nKeep in mind:\nYou can only have one face set up at a time. To add another face, delete the current one.\n\nLooking at the device can unlock it when you don\u2019t intend to.\n\nYour device can be unlocked by someone else if it\u2019s held up to your face.\n\nYour device can be unlocked by someone who looks a lot like you, like an identical sibling.</string>
     <!-- Text shown in face settings explaining what your face can be used for. Used when attention checking is not supported. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_settings_footer_attention_not_supported" product="default">Use your face to unlock your phone or for authentication in apps, like when you sign in or approve a purchase.\n\nKeep in mind:\nYou can only have one face set up at a time. To add another face, delete the current one.\n\nLooking at the phone can unlock it when you don\u2019t intend to.\n\nYour phone can be unlocked by someone else if it\u2019s held up to your face, even if your eyes are closed.\n\nYour phone can be unlocked by someone who looks a lot like you, like an identical sibling.</string>
@@ -320,7 +320,7 @@
     <!-- Text shown in face settings explaining what your face can be used for. Used when attention checking is not supported. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_settings_footer_attention_not_supported" product="device">Use your face to unlock your device or for authentication in apps, like when you sign in or approve a purchase.\n\nKeep in mind:\nYou can only have one face set up at a time. To add another face, delete the current one.\n\nLooking at the device can unlock it when you don\u2019t intend to.\n\nYour device can be unlocked by someone else if it\u2019s held up to your face, even if your eyes are closed.\n\nYour device can be unlocked by someone who looks a lot like you, like an identical sibling.</string>
     <!-- Text shown in face settings explaining what your face can be used for. Used when attention checking is not supported. [CHAR LIMIT=NONE] -->
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR). -->
     <string name="security_settings_face_settings_footer_attention_not_supported" product="desktop">Use your face to unlock your device or for authentication in apps, like when you sign in or approve a purchase.\n\nKeep in mind:\nYou can only have one face set up at a time. To add another face, delete the current one.\n\nLooking at the device can unlock it when you don\u2019t intend to.\n\nYour device can be unlocked by someone else if it\u2019s held up to your face, even if your eyes are closed.\n\nYour device can be unlocked by someone who looks a lot like you, like an identical sibling.</string>
     <!-- Text shown in face settings explaining what your face can be used for. Used when face is class 3. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_settings_footer_class3" product="default">Use your face to unlock your phone or verify it\u2019s you, like when you sign in to apps or approve a purchase.\n\nKeep in mind:\nYou can only have one face set up at a time. To add another face, delete the current one.\n\nLooking at the phone can unlock it when you don\u2019t intend to.\n\nYour phone can be unlocked by someone else if it\u2019s held up to your face.\n\nYour phone can be unlocked by someone who looks a lot like you, like an identical sibling.</string>
@@ -337,7 +337,7 @@
     <!-- Text shown in face settings explaining what your face can be used for. Used when face is class 3 and attention checking is not supported. [CHAR LIMIT=NONE] -->
     <string name="security_settings_face_settings_footer_class3_attention_not_supported" product="device">Use your face to unlock your device or verify it\u2019s you, like when you sign in to apps or approve a purchase.\n\nKeep in mind:\nYou can only have one face set up at a time. To add another face, delete the current one.\n\nLooking at the device can unlock it when you don\u2019t intend to.\n\nYour device can be unlocked by someone else if it\u2019s held up to your face, even if your eyes are closed.\n\nYour device can be unlocked by someone who looks a lot like you, like an identical sibling.</string>
     <!-- Text shown in face settings explaining what your face can be used for. Used when face is class 3 and attention checking is not supported. [CHAR LIMIT=NONE] -->
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Spanish (feminine) (values-es-feminine), Spanish (masculine) (values-es-masculine), Spanish (neuter) (values-es-neuter). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Spanish (feminine) (values-es-feminine), Spanish (masculine) (values-es-masculine), Spanish (neuter) (values-es-neuter). -->
     <string name="security_settings_face_settings_footer_class3_attention_not_supported" product="desktop">Use your face to unlock your device or verify it\u2019s you, like when you sign in to apps or approve a purchase.\n\nKeep in mind:\nYou can only have one face set up at a time. To add another face, delete the current one.\n\nLooking at the device can unlock it when you don\u2019t intend to.\n\nYour device can be unlocked by someone else if it\u2019s held up to your face, even if your eyes are closed.\n\nYour device can be unlocked by someone who looks a lot like you, like an identical sibling.</string>
     <!-- Footer description shown on face settings page. -->
     <string name="security_settings_face_footer_description_class3" product="default"></string>
@@ -406,7 +406,7 @@
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device">Your child\u2019s device can be unlocked when they don\u2019t intend to, like if someone holds it up to their finger.</string>
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi), Malay (values-ms). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi), Malay (values-ms). -->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop">Your child\u2019s device can be unlocked when they don\u2019t intend to, like if someone places their finger on the sensor.\n\nFor the best results, ensure the fingerprint sensor is clean and free of debris.</string>
     <!-- Message text only shown in fingerprint security settings home screen. (tablet) [CHAR LIMIT=NONE]-->
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet">Use your fingerprint to unlock your tablet or verify it\u2019s you, like when you sign in to apps</string>
@@ -895,7 +895,7 @@
         result from their use.
     </string>
     <!-- Warning that appears below the unknown sources switch in settings -->
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: French (Canada) (feminine) (values-fr-rCA-feminine), French (Canada) (masculine) (values-fr-rCA-masculine), French (Canada) (neuter) (values-fr-rCA-neuter). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: French (Canada) (feminine) (values-fr-rCA-feminine), French (Canada) (masculine) (values-fr-rCA-masculine), French (Canada) (neuter) (values-fr-rCA-neuter). -->
     <string name="install_all_warning" product="desktop">
         Your device and personal data are more vulnerable
         to attack by unknown apps. By installing apps from
@@ -1046,7 +1046,7 @@
     <!-- Message to secondary users that only owner can manage users [CHAR LIMIT=none] -->
     <string name="user_cannot_manage_message" product="device">Only the device\u2019s owner can manage users.</string>
 <!-- Message to secondary users that only owner can manage users [CHAR LIMIT=none] -->
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="user_cannot_manage_message" product="desktop">Only the device\u2019s owner can manage users.</string>
     <!-- User (self) removal confirmation message [CHAR LIMIT=none] -->
     <string name="user_confirm_remove_self_message" product="tablet">You will lose your space and data on this tablet. You can\u2019t undo this action.</string>
@@ -1627,162 +1627,162 @@
 
     <!-- Summary for vibration preference shown when it is disabled because the device is in silent mode. [CHAR LIMIT=NONE] -->
     <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default">Setting disabled because device is set to silent</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop">Setting disabled because device is set to silent</string>
 
     <!-- Summary text for ambient display double tap [CHAR LIMIT=NONE]-->
     <string name="ambient_display_summary" product="default">To check time, notifications, and other info, double-tap your screen.</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="ambient_display_summary" product="desktop">To check time, notifications, and other info, double-tap your screen.</string>
 
     <!-- Summary text for ambient display tap [CHAR LIMIT=NONE]-->
     <string name="ambient_display_tap_screen_summary" product="default">To check time, notifications, and other info, tap your screen.</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Arabic (values-ar). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Arabic (values-ar). -->
     <string name="ambient_display_tap_screen_summary" product="desktop">To check time, notifications, and other info, tap your screen.</string>
 
     <!-- [CHAR LIMIT=none] Screen pinning introduction -->
     <string name="app_pinning_intro" product="default">App pinning allows you to keep the current app in view until you unpin it. This feature can be used, for example, to let a trusted friend play a specific game.</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Kyrgyz (values-ky), Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR), Russian (values-ru), Chinese (Simplified) (values-zh-rCN). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Kyrgyz (values-ky), Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR), Russian (values-ru), Chinese (Simplified) (values-zh-rCN). -->
     <string name="app_pinning_intro" product="desktop">App pinning allows you to keep the current app in view until you unpin it. This feature can be used, for example, to let a trusted friend play a specific game.</string>
 
     <!-- Footer text in the manage assist screen. [CHAR LIMIT=NONE] -->
     <string name="assist_footer" product="default">Assist apps can help you based on information from the screen you\u2019re viewing. Some apps support both launcher and voice input services to give you integrated assistance.</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="assist_footer" product="desktop">Assist apps can help you based on information from the screen you\u2019re viewing. Some apps support both launcher and voice input services to give you integrated assistance.</string>
 
     <!-- Title for audio sharing confirm dialog [CHAR LIMIT=none]-->
     <string name="audio_sharing_confirm_dialog_title" product="default">Connect a compatible device</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="audio_sharing_confirm_dialog_title" product="desktop">Connect a compatible device</string>
 
     <!-- Description for stream compatibility on audio sharing page [CHAR LIMIT=none]-->
     <string name="audio_sharing_stream_compatibility_description" product="default">Helps some devices, like hearing aids, connect by reducing audio quality</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="audio_sharing_stream_compatibility_description" product="desktop">Helps some devices, like hearing aids, connect by reducing audio quality</string>
 
     <!-- Description for text in battery footer. [CHAR LIMIT=NONE] -->
     <string name="battery_footer_summary" product="default">Remaining battery life is approximate and can change based on usage</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Kazakh (values-kk). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Kazakh (values-kk). -->
     <string name="battery_footer_summary" product="desktop">Remaining battery life is approximate and can change based on usage</string>
 
     <!-- Battery saver: Summary for preference to describe what is meant by a routine based schedule [CHAR_LIMIT=NONE] -->
     <string name="battery_saver_auto_routine_summary" product="default">Battery Saver turns on if your battery is likely to run out before your next typical charge</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: French (values-fr). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: French (values-fr). -->
     <string name="battery_saver_auto_routine_summary" product="desktop">Battery Saver turns on if your battery is likely to run out before your next typical charge</string>
 
     <!-- Battery Saver: Description for sticky battery saver preference [CHAR_LIMIT=NONE] -->
     <string name="battery_saver_sticky_description_new" product="default">Battery Saver turns off when battery charges above <xliff:g id="battery_percentage" example="80%">%1$s</xliff:g></string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR). -->
     <string name="battery_saver_sticky_description_new" product="desktop">Battery Saver turns off when battery charges above <xliff:g id="battery_percentage" example="80%">%1$s</xliff:g></string>
 
     <!-- Biometric category title - biometric options for unlocking the device. [CHAR LIMIT=50] -->
     <string name="biometric_settings_category_ways_to_unlock" product="default">Ways to unlock</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="biometric_settings_category_ways_to_unlock" product="desktop">Ways to unlock</string>
 
     <!-- Cellular security encrypted network information [CHAR LIMIT=NONE]-->
     <string name="cellular_security_encrypted_network" product="default">Connected to encrypted network</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Croatian (values-hr). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Croatian (values-hr). -->
     <string name="cellular_security_encrypted_network" product="desktop">Connected to encrypted network</string>
 
     <!-- Introduction in Flash Notifications page to introduce flash notifications feature. [CHAR LIMIT=NONE]  -->
     <string name="flash_notifications_intro" product="default">Flash the camera light or the screen when you receive notifications or when alarms sound</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Portuguese (values-pt), Portuguese (Brazil) (values-pt-rBR). -->
     <string name="flash_notifications_intro" product="desktop">Flash the camera light or the screen when you receive notifications or when alarms sound</string>
 
     <!-- Search keyword for "screen resolution" settings [CHAR_LIMIT=NONE]-->
     <string name="keywords_screen_resolution" product="default">FHD, QHD, resolution, 1080p, 1440p</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Nepali (values-ne). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Nepali (values-ne). -->
     <string name="keywords_screen_resolution" product="desktop">FHD, QHD, resolution, 1080p, 1440p</string>
 
     <!-- Text shown on the screen lock menu. This text is letting the user know that their IT admin can't reset their screen lock if they forget it. [CHAR LIMIT=100] -->
     <string name="lock_settings_picker_admin_restricted_personal_message" product="default">If you forget your screen lock, your IT admin can\u2019t reset it.</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Arabic (values-ar). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Arabic (values-ar). -->
     <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop">If you forget your screen lock, your IT admin can\u2019t reset it.</string>
 
     <!-- Security & location settings screen, setting summary for the checkbox "Require pattern" -->
     <string name="lockpattern_settings_enable_summary" product="default">Must draw pattern to unlock screen</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Russian (values-ru). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Russian (values-ru). -->
     <string name="lockpattern_settings_enable_summary" product="desktop">Must draw pattern to unlock screen</string>
 
     <!-- [CHAR LIMIT=150] Notification Importance title: high importance level summary -->
     <string name="notification_channel_summary_high" product="default">When device is unlocked, show notifications as a banner across the top of the screen</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Kyrgyz (values-ky), Uzbek (values-uz). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Kyrgyz (values-ky), Uzbek (values-uz). -->
     <string name="notification_channel_summary_high" product="desktop">When device is unlocked, show notifications as a banner across the top of the screen</string>
 
     <!-- One-handed mode intro Text [CHAR_LIMIT=NONE] -->
     <string name="one_handed_mode_intro_text" product="default">Pull down the top half of your screen so it\u2019s easier to reach with one hand</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="one_handed_mode_intro_text" product="desktop">Pull down the top half of your screen so it\u2019s easier to reach with one hand</string>
 
     <!-- Power menu explanation to press power and volume up to show power menu. [CHAR LIMIT=NONE] -->
     <string name="power_menu_power_volume_up_hint" product="default">Power menu:\nPress the power button and the volume up button at the same time</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Kyrgyz (values-ky). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Kyrgyz (values-ky). -->
     <string name="power_menu_power_volume_up_hint" product="desktop">Power menu:\nPress the power button and the volume up button at the same time</string>
 
     <!-- Biometric category title - biometric options for unlocking the device. [CHAR LIMIT=50] -->
     <string name="private_space_category_ways_to_unlock" product="default">Ways to unlock</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="private_space_category_ways_to_unlock" product="desktop">Ways to unlock</string>
 
     <!-- Phone Info screen. Status label.  Used for diagnostic info screens, precise translation isn't needed -->
     <string name="radioInfo_service_off" product="default">Radio Off</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Spanish (values-es). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Spanish (values-es). -->
     <string name="radioInfo_service_off" product="desktop">Radio Off</string>
 
     <!-- Intro that describes Reduce Brightness. [CHAR LIMIT=NONE] -->
     <string name="reduce_bright_colors_preference_intro_text" product="default">Make your screen dimmer so it\u2019s more comfortable to read</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Chinese (Simplified) (values-zh-rCN). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Chinese (Simplified) (values-zh-rCN). -->
     <string name="reduce_bright_colors_preference_intro_text" product="desktop">Make your screen dimmer so it\u2019s more comfortable to read</string>
 
     <!-- Mobile network settings screen, message asking the user to check their pricing with their Carrier, when enabling Data roaming. [CHAR LIMIT=NONE] -->
     <string name="roaming_check_price_warning" product="default">Check with your network provider for pricing.</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Albanian (values-sq). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Albanian (values-sq). -->
     <string name="roaming_check_price_warning" product="desktop">Check with your network provider for pricing.</string>
 
     <!-- Keywords for setting that controls screen zoom (e.g. how large interface elements appear). [CHAR LIMIT=NONE] -->
     <string name="screen_zoom_keywords" product="default">display density, screen zoom, scale, scaling</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="screen_zoom_keywords" product="desktop">display density, screen zoom, scale, scaling</string>
 
     <!-- Tethering controls, footer note displayed when tethering is disabled because Data Saver mode is on [CHAR LIMIT=none]-->
     <string name="tether_settings_disabled_on_data_saver" product="default">"Can\u2019t tether or use portable hotspots while Data Saver is on"</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Portuguese (Portugal) (values-pt-rPT). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Portuguese (Portugal) (values-pt-rPT). -->
     <string name="tether_settings_disabled_on_data_saver" product="desktop">"Can\u2019t tether or use portable hotspots while Data Saver is on"</string>
 
     <!-- Content of the dialog shown when the user removes the device lock of unknown type and the user has face authentication and fingerprint enrolled [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default">"Device protection features will not work without your screen lock.<xliff:g id="empty_line">\n\n</xliff:g>This deletes the fingerprint model stored on your device. Your face model will also be permanently and securely deleted. You won\u2019t be able to use your face or fingerprint for authentication in apps."</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="desktop">"Device protection features will not work without your screen lock.<xliff:g id="empty_line">\n\n</xliff:g>This deletes the fingerprint model stored on your device. Your face model will also be permanently and securely deleted. You won\u2019t be able to use your face or fingerprint for authentication in apps."</string>
 
     <!-- Content of the dialog shown when the user removes the device lock of unknown type and the user has fingerprints enrolled [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="default">"Device protection features will not work without your screen lock.<xliff:g id="empty_line">\n\n</xliff:g>This also deletes the fingerprint model stored on your device. You won\u2019t be able to use your fingerprint for authentication in apps."</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop">"Device protection features will not work without your screen lock.<xliff:g id="empty_line">\n\n</xliff:g>This also deletes the fingerprint model stored on your device. You won\u2019t be able to use your fingerprint for authentication in apps."</string>
 
     <!-- Settings description for a brief version of Vision-Related Accessibility Settings. Tells the user that they can adjust these settings now to help them through the remainder of the Setup Wizard and that they can later be changed in Settings. Displayed in Setup Wizard only. [CHAR LIMIT=none] -->
     <string name="vision_settings_description" product="default">You can customize this device to fit your needs. These accessibility features can be changed later in Settings.</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="vision_settings_description" product="desktop">You can customize this device to fit your needs. These accessibility features can be changed later in Settings.</string>
 
     <!-- Title of setting on main settings screen. This item will take the user to the screen to tweak settings related to speech functionality -->
     <string name="voice_input_output_settings" product="default">Voice input &amp; output</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="voice_input_output_settings" product="desktop">Voice input &amp; output</string>
 
     <!-- Main voice input/output settings screen title -->
     <string name="voice_input_output_settings_title" product="default">Voice input &amp; output settings</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="voice_input_output_settings_title" product="desktop">Voice input &amp; output settings</string>
 
     <!-- [CHAR_LIMIT=NONE] Name of the settings item to open the voice input settings. -->
     <string name="voice_input_settings" product="default">Voice input settings</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="voice_input_settings" product="desktop">Voice input settings</string>
 
     <!-- [CHAR_LIMIT=NONE] Title of the screen of the voice input settings -->
     <string name="voice_input_settings_title" product="default">Voice input</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="voice_input_settings_title" product="desktop">Voice input</string>
 
     <!-- [CHAR_LIMIT=NONE] Warning message about security implications of enabling a
@@ -1792,7 +1792,7 @@
         perform always-on voice monitoring and control voice enabled applications on your
         behalf.  It comes from the <xliff:g id="voice_input_service_app_name">%s</xliff:g>
         application.  Enable the use of this service?</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="voice_interaction_security_warning" product="desktop">This voice input service will be able to
         perform always-on voice monitoring and control voice enabled applications on your
         behalf.  It comes from the <xliff:g id="voice_input_service_app_name">%s</xliff:g>
@@ -1801,6 +1801,6 @@
     <!-- [CHAR LIMIT=50] The text for the settings section in which users select
          a voice interaction or recognition service to use. -->
     <string name="voice_service_preference_section_title" product="default">Voice input services</string>
-    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" or "computer" rather than "phone". Known translation drift in: Hindi (values-hi). -->
+    <!-- Note for translators: On desktop form factors, ensure localized terminology refers to "device" rather than "phone". Known translation drift in: Hindi (values-hi). -->
     <string name="voice_service_preference_section_title" product="desktop">Voice input services</string>
 </resources>

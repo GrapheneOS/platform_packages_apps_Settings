@@ -89,7 +89,7 @@ class ScreenResolutionApiScreen :
 
     companion object {
         const val KEY = "screen_resolution"
-        const val PREFERENCE_KEY = "prf_screen_resolution_selector"
+        const val PREFERENCE_KEY = "prf_screen_resolution"
     }
 }
 // LINT.ThenChange(ScreenResolutionFragment.java, ScreenResolutionController.java)

@@ -34,6 +34,7 @@ import com.android.settings.wifi.details.WifiNetworkDetailsFragment.KEY_CHOSEN_W
 import com.android.settings.wifi.factory.WifiFeatureProvider
 import com.android.settings.wifi.repository.SavedNetworkInfo
 import com.android.settings.wifi.repository.SavedNetworkRepository
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
@@ -100,6 +101,11 @@ class WifiDetailsScreenApiTest {
     @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionMobileData() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_MOBILE_DATA)
     }
 
     @Test

@@ -24,6 +24,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.applications.specialaccess.notificationaccess.AppInfoNotificationAccessScreen.Companion.KEY_SERVICE
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
@@ -74,6 +75,15 @@ class AppInfoNotificationAccessScreenTest {
 
         // Assert: isAvailable should be true.
         assertThat(screen.isAvailable(context)).isTrue()
+    }
+
+    @Test
+    fun tags_containsAppFunctionNotifications() {
+        mockPackageManager.stub {
+            on { getApplicationInfo("app.found", 0) } doReturn ApplicationInfo()
+        }
+        val screen = createScreen(packageName = "app.found")
+        assertThat(screen.tags(context)).asList().contains(APP_FUNCTION_NOTIFICATIONS)
     }
 
     private fun createScreen(packageName: String): AppInfoNotificationAccessScreen {

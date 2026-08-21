@@ -222,18 +222,15 @@ class ColorFilterHueSliderPreferenceTest {
         preference.onBindViewHolder(holder)
         val slider = preference.getSlider()!!
 
-        val expectedNames = context.resources.getStringArray(R.array.color_filter_mode_names)
-        if (expectedNames.isNotEmpty()) {
-            val step = 360f / expectedNames.size
+        // Test first bucket corresponds to Red (Hue = 0)
+        slider.value = 0f
+        assertThat(slider.stateDescription)
+            .isEqualTo(context.getString(R.string.color_filter_color_red))
 
-            // Test first bucket
-            slider.value = 0f
-            assertThat(slider.stateDescription).isEqualTo(expectedNames[0])
-
-            // Test second bucket
-            slider.value = step
-            assertThat(slider.stateDescription).isEqualTo(expectedNames[1])
-        }
+        // Test an intermediate bucket like Cyan (Hue = 180)
+        slider.value = 180f
+        assertThat(slider.stateDescription)
+            .isEqualTo(context.getString(R.string.color_filter_color_cyan))
     }
 
     @Test

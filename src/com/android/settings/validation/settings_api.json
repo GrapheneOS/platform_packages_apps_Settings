@@ -1169,6 +1169,16 @@
       ]
     },
     {
+      "screenKey": "pcc_dashboard_pref_screen",
+      "purpose": "Allows users to review, configure, download, and clear logs of data leaving Private Compute Core.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The private compute core audit log dashboard activity must be resolved."
+      ]
+    },
+    {
       "screenKey": "physical_keyboard_settings",
       "purpose": "Allows users to manage settings specific to connected physical hardware keyboards, such as keyboard layouts and shortcuts.",
       "parameters": [],
@@ -1245,7 +1255,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "purpose": "Allows users to manage privacy-related controls like camera and microphone access, and view location data sharing updates. This includes the ability to manage activity controls, location access, appfunction access, health connect settings, and more.",
+      "purpose": "Allows users to manage privacy-related controls like camera and microphone access, and view location data sharing updates. This includes the ability to manage activity controls, location access, health connect settings, and more.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "permissions": [],
@@ -1362,6 +1372,18 @@
       "permissions": [],
       "preconditions": [
         "The device must support screen resolution configuration."
+      ]
+    },
+    {
+      "screenKey": "security_settings_face",
+      "purpose": "Allows users to set up and manage face unlock settings, such as unlocking the device, authenticating within apps (if supported), requiring attention or confirmation, and skipping the lockscreen.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "permissions": [],
+      "preconditions": [
+        "Disabled by admin",
+        "Face unlock hardware must be detected on the device.",
+        "Face unlock is not supported for this user profile."
       ]
     },
     {
@@ -2110,7 +2132,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "prefKey": "prf_app_size_value",
+      "prefKey": "prf_app_size",
       "type": "AnyInt:kilobytes",
       "purpose": "The size of the application's core code and executable files).",
       "parameters": [
@@ -2131,7 +2153,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "prefKey": "prf_cache_size_value",
+      "prefKey": "prf_cache_size",
       "type": "AnyInt:kilobytes",
       "purpose": "The size of the temporary cache files created by the application.",
       "parameters": [
@@ -2152,7 +2174,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "prefKey": "prf_data_size_value",
+      "prefKey": "prf_data_size",
       "type": "AnyInt:kilobytes",
       "purpose": "The size of the user data and settings stored by the application.",
       "parameters": [
@@ -2173,7 +2195,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "prefKey": "prf_total_size_value",
+      "prefKey": "prf_total_size",
       "type": "AnyInt:kilobytes",
       "purpose": "The total storage space consumed by the application (including code, data, and cache).",
       "parameters": [
@@ -2217,7 +2239,7 @@
     },
     {
       "screenKey": "api_battery_usage_summary",
-      "prefKey": "prf_screen_on_time_since_last_full_charge_value",
+      "prefKey": "prf_screen_time_since_full_charge",
       "type": "TimeDuration",
       "purpose": "Total seconds any app has been active on screen since the last full charge",
       "parameters": [],
@@ -2473,7 +2495,7 @@
     },
     {
       "screenKey": "api_color_mode_settings",
-      "prefKey": "prf_color_mode_selector",
+      "prefKey": "prf_color_mode",
       "type": "GeneratedType:color_mode_options_purpose",
       "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
       "parameters": [],
@@ -2568,7 +2590,7 @@
     },
     {
       "screenKey": "api_daltonizer_preference",
-      "prefKey": "prf_color_correction_mode_selector",
+      "prefKey": "prf_color_correction_mode",
       "type": "CustomEnum:com.android.settings.accessibility.colorcorrection.ui.DaltonizerMode",
       "purpose": "Allows users to set color correction mode, selecting from Deuteranomaly, Protanomaly, Tritanomaly, or Grayscale",
       "parameters": [],
@@ -2591,7 +2613,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "prefKey": "prf_dark_theme_end_time_data",
+      "prefKey": "prf_dark_theme_end_time",
       "type": "TimeOfDay",
       "purpose": "The time when dark theme is scheduled to turn off",
       "parameters": [],
@@ -2617,7 +2639,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "prefKey": "prf_dark_theme_mode_selector",
+      "prefKey": "prf_dark_theme_mode",
       "type": "CustomEnum:com.android.settings.display.darkmode.DarkThemeMode",
       "purpose": "The dark theme mode, either standard (for explicitly supported apps) or expanded (applying to most apps)",
       "parameters": [],
@@ -2636,7 +2658,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "prefKey": "prf_dark_theme_start_time_data",
+      "prefKey": "prf_dark_theme_start_time",
       "type": "TimeOfDay",
       "purpose": "The time when dark theme is scheduled to turn on",
       "parameters": [],
@@ -2657,25 +2679,6 @@
           "Battery Saver must be off.",
           "The device must be configured to use a custom dark theme schedule."
         ]
-      },
-      "introducedVersion": "api_37"
-    },
-    {
-      "screenKey": "api_date_time_settings",
-      "prefKey": "prf_24_hour_data",
-      "type": "GeneratedType:time_format_type_description",
-      "purpose": "Sets the time display format.",
-      "parameters": [],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": []
-      },
-      "set": {
-        "permissions": [
-          "android.permission.WRITE_SETTINGS"
-        ],
-        "preconditions": []
       },
       "introducedVersion": "api_37"
     },
@@ -2702,7 +2705,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "prf_auto_zone_enabled",
+      "prefKey": "prf_auto_time_zone_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls the user's ability to automatically set the time zone based on network and wireless signals.",
       "parameters": [],
@@ -2723,7 +2726,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "prf_date_data",
+      "prefKey": "prf_date",
       "type": "Date",
       "purpose": "Allows users to get and manually set the current date.",
       "parameters": [],
@@ -2746,33 +2749,23 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "prf_location_time_zone_enabled",
-      "type": "AnyBoolean",
-      "purpose": "Whether to use location for time zone detection.",
+      "prefKey": "prf_next_scheduled_time_zone_offset_change",
+      "type": "Date",
+      "purpose": "The date of the next scheduled time zone offset transition for the current time zone.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "get": {
-        "permissions": [
-          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
-        ],
+        "permissions": [],
         "preconditions": [
-          "Requires location time zone detection to be supported."
+          "Requires time zone offset change notifications to be supported."
         ]
       },
-      "set": {
-        "permissions": [
-          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
-        ],
-        "preconditions": [
-          "Requires automatic time zone detection to be enabled.",
-          "Requires location time zone detection to be supported."
-        ]
-      },
+      "set": null,
       "introducedVersion": "api_37"
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "prf_time_data",
+      "prefKey": "prf_time",
       "type": "TimeOfDay",
       "purpose": "Allows users to get and manually set the current time.",
       "parameters": [],
@@ -2790,6 +2783,25 @@
         "preconditions": [
           "Automatic date and time detection must be disabled"
         ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "prf_time_format",
+      "type": "GeneratedType:time_format_type_description",
+      "purpose": "Sets the time display format.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SETTINGS"
+        ],
+        "preconditions": []
       },
       "introducedVersion": "api_37"
     },
@@ -2820,18 +2832,28 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "prf_time_zone_offset_change_data",
-      "type": "Date",
-      "purpose": "The date of the next scheduled time zone offset transition for the current time zone.",
+      "prefKey": "prf_time_zone_location_detection_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether to use location for time zone detection.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "get": {
-        "permissions": [],
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
         "preconditions": [
-          "Requires time zone offset change notifications to be supported."
+          "Requires location time zone detection to be supported."
         ]
       },
-      "set": null,
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Requires automatic time zone detection to be enabled.",
+          "Requires location time zone detection to be supported."
+        ]
+      },
       "introducedVersion": "api_37"
     },
     {
@@ -2861,7 +2883,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "prf_timezone_data",
+      "prefKey": "prf_timezone",
       "type": "GeneratedType:time_zone_type_description",
       "purpose": "Allows users to manually set the time zone.",
       "parameters": [],
@@ -2885,7 +2907,7 @@
     },
     {
       "screenKey": "api_device_model",
-      "prefKey": "prf_manufactured_year_data",
+      "prefKey": "prf_manufactured_year",
       "type": "Year",
       "purpose": "The year the device was manufactured.",
       "parameters": [],
@@ -2899,7 +2921,7 @@
     },
     {
       "screenKey": "api_device_model",
-      "prefKey": "prf_serial_number_data",
+      "prefKey": "prf_serial_number",
       "type": "AnyString",
       "purpose": "The unique serial number of the device.",
       "parameters": [],
@@ -2915,7 +2937,7 @@
     },
     {
       "screenKey": "api_display_settings_screen",
-      "prefKey": "prf_brightness_level",
+      "prefKey": "prf_brightness",
       "type": "IntInRange:0:100:1",
       "purpose": "The brightness level of the device screen",
       "parameters": [],
@@ -2998,7 +3020,7 @@
     },
     {
       "screenKey": "api_language_and_region_settings",
-      "prefKey": "prf_default_system_language_selector",
+      "prefKey": "prf_default_system_language",
       "type": "GeneratedType:default_system_language_description",
       "purpose": "The primary language used by the device, apps, and websites.",
       "parameters": [],
@@ -3162,7 +3184,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "prefKey": "prf_build_number_data",
+      "prefKey": "prf_build_number",
       "type": "AnyString",
       "purpose": "The Android build number currently running on the device.",
       "parameters": [],
@@ -3176,7 +3198,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "prefKey": "prf_device_name_data",
+      "prefKey": "prf_device_name",
       "type": "AnyString",
       "purpose": "The current name of the device. Used for identification across services like Bluetooth and Wi-Fi Direct.",
       "parameters": [],
@@ -3206,7 +3228,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "prefKey": "prf_uptime_data",
+      "prefKey": "prf_uptime",
       "type": "AnyString",
       "purpose": "How long the device has been running since the last reboot.",
       "parameters": [],
@@ -3268,7 +3290,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "prefKey": "prf_night_display_auto_mode_selector",
+      "prefKey": "prf_night_display_auto_mode",
       "type": "CustomEnum:com.android.settings.display.NightDisplayAutoMode",
       "purpose": "Allows users to manage the automatic activation of the Night Light feature based on sunset and sunrise or a custom schedule. The Night Light tints the screen in warmer colors to make it easier to read in dim light and may help users to fall asleep more easily.",
       "parameters": [],
@@ -3317,7 +3339,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "prefKey": "prf_night_display_end_time_data",
+      "prefKey": "prf_night_display_end_time",
       "type": "TimeOfDay",
       "purpose": "Allows users to set the end time for the automatic deactivation of the Night Light feature.",
       "parameters": [],
@@ -3342,7 +3364,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "prefKey": "prf_night_display_start_time_data",
+      "prefKey": "prf_night_display_start_time",
       "type": "TimeOfDay",
       "purpose": "Allows users to set the start time for the automatic activation of the Night Light feature.",
       "parameters": [],
@@ -3367,7 +3389,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "prefKey": "prf_night_display_temperature_level",
+      "prefKey": "prf_night_display_temperature",
       "type": "IntInRange:0:100:1",
       "purpose": "Allows users to adjust the intensity of the night light feature as a percentage. The higher the intensity, the warmer the screen colors will be.",
       "parameters": [],
@@ -3415,39 +3437,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "prf_battery_level_value",
-      "type": "IntInRange:0:100:1",
-      "purpose": "The current battery level percentage.",
-      "parameters": [],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "The device must support showing the top level battery category in settings."
-        ]
-      },
-      "set": null,
-      "introducedVersion": "api_37"
-    },
-    {
-      "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "prf_battery_status_value",
-      "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.BatteryStatusType",
-      "purpose": "The general state of the battery, such as whether it is charging, discharging, full, etc.",
-      "parameters": [],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "The device must support showing the top level battery category in settings."
-        ]
-      },
-      "set": null,
-      "introducedVersion": "api_37"
-    },
-    {
-      "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "prf_expected_remaining_time_value",
+      "prefKey": "prf_battery_expected_remaining_time",
       "type": "TimeDuration",
       "purpose": "The predicted amount of time the device will stay powered on based on current usage.",
       "parameters": [],
@@ -3464,7 +3454,39 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "prf_plugged_status_value",
+      "prefKey": "prf_battery_level",
+      "type": "IntInRange:0:100:1",
+      "purpose": "The current battery level percentage.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the top level battery category in settings."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_power_usage_summary_screen",
+      "prefKey": "prf_battery_status",
+      "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.BatteryStatusType",
+      "purpose": "The general state of the battery, such as whether it is charging, discharging, full, etc.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the top level battery category in settings."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_power_usage_summary_screen",
+      "prefKey": "prf_plugged_status",
       "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.PluggedStatusType",
       "purpose": "The power source type the battery is plugged into, such as a usb charger, wireless charger etc.",
       "parameters": [],
@@ -3481,7 +3503,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "prf_time_until_done_charging_value",
+      "prefKey": "prf_time_until_done_charging",
       "type": "TimeDuration",
       "purpose": "The estimated remaining time duration until the battery reaches a done charging state.",
       "parameters": [],
@@ -3564,7 +3586,7 @@
     },
     {
       "screenKey": "api_screensaver",
-      "prefKey": "prf_screen_saver_when_to_start_selector",
+      "prefKey": "prf_screen_saver_when_to_start",
       "type": "WhenToDream",
       "purpose": "Controls when the screen saver is activated, such as while charging, while docked, while upright and charging, or never.",
       "parameters": [],
@@ -4068,7 +4090,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "prefKey": "prf_battery_info_cycle_count_value",
+      "prefKey": "prf_battery_info_cycle_count",
       "type": "AnyInt",
       "purpose": "Displays the battery charge cycle count.",
       "parameters": [],
@@ -4084,7 +4106,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "prefKey": "prf_battery_info_first_use_date_data",
+      "prefKey": "prf_battery_info_first_use_date",
       "type": "Date",
       "purpose": "Displays the date the battery was first used.",
       "parameters": [],
@@ -4100,7 +4122,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "prefKey": "prf_battery_info_manufacture_date_data",
+      "prefKey": "prf_battery_info_manufacture_date",
       "type": "Date",
       "purpose": "Displays the date the battery was manufactured.",
       "parameters": [],
@@ -4116,7 +4138,7 @@
     },
     {
       "screenKey": "color_contrast_screen",
-      "prefKey": "prf_color_contrast_selector",
+      "prefKey": "prf_color_contrast_mode",
       "type": "CustomEnum:com.android.settings.display.ContrastLevelApiWithRes",
       "purpose": "The contrast level of UI elements on the screen",
       "parameters": [],
@@ -4286,7 +4308,7 @@
     },
     {
       "screenKey": "gesture_navigation_settings_page",
-      "prefKey": "prf_gesture_left_back_sensitivity_level",
+      "prefKey": "prf_gesture_left_back_sensitivity",
       "type": "IntInRange:0:2:1",
       "purpose": "Back sensitivity level of the left edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and value 2 has the highest sensitivity level.",
       "parameters": [],
@@ -4305,7 +4327,7 @@
     },
     {
       "screenKey": "gesture_navigation_settings_page",
-      "prefKey": "prf_gesture_right_back_sensitivity_level",
+      "prefKey": "prf_gesture_right_back_sensitivity",
       "type": "IntInRange:0:2:1",
       "purpose": "Back sensitivity level of the right edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and 2 has the highest sensitivity level.",
       "parameters": [],
@@ -4366,7 +4388,7 @@
     },
     {
       "screenKey": "hdr_brightness_detail",
-      "prefKey": "prf_hdr_brightness_boost_level",
+      "prefKey": "prf_hdr_brightness_boost",
       "type": "IntInRange:0:100:1",
       "purpose": "Allows the user to control the High Dynamic Range (HDR) brightness intensity as a percentage to make HDR images and videos dimmer or brighter.",
       "parameters": [],
@@ -4483,7 +4505,7 @@
     },
     {
       "screenKey": "key_system_region_picker_page",
-      "prefKey": "prf_default_system_language_region_selector",
+      "prefKey": "prf_system_language_region",
       "type": "SystemRegionCountryCode",
       "purpose": "The geographical region used by the system to determine regional formatting for dates, times, and measurements.",
       "parameters": [],
@@ -4517,7 +4539,7 @@
     },
     {
       "screenKey": "launch_by_default",
-      "prefKey": "prf_app_launch_mode_selector",
+      "prefKey": "prf_app_launch_mode",
       "type": "CustomEnum:com.android.settings.applications.intentpicker.AppLaunchMode",
       "purpose": "The app launch mode, either open in app or open in browser",
       "parameters": [
@@ -4568,7 +4590,7 @@
     },
     {
       "screenKey": "long_press_power_pref_screen",
-      "prefKey": "prf_power_button_long_press_selector",
+      "prefKey": "prf_power_button_long_press",
       "type": "CustomEnum:com.android.settings.gestures.LongPressPowerActions",
       "purpose": "Allows users to configure the action performed when the power button is long pressed, such as launching the Assistant or opening the Power Menu",
       "parameters": [],
@@ -4589,7 +4611,7 @@
     },
     {
       "screenKey": "long_press_power_pref_screen",
-      "prefKey": "prf_power_button_long_press_sensitivity_level",
+      "prefKey": "prf_power_button_long_press_sensitivity",
       "type": "LongPressButtonTime",
       "purpose": "Sets the duration the power button must be held to trigger the assigned long-press action.",
       "parameters": [],
@@ -4682,9 +4704,9 @@
     },
     {
       "screenKey": "more_security_privacy_settings",
-      "prefKey": "prf_privacy_camera_extensions_fallback_enabled",
+      "prefKey": "prf_media_on_lockscreen_enabled",
       "type": "AnyBoolean",
-      "purpose": "Whether software fallback is allowed for camera extensions.",
+      "purpose": "Whether media controls are shown on the lock screen.",
       "parameters": [],
       "sensitivity": "RequiresConfirmation",
       "get": {
@@ -4699,9 +4721,9 @@
     },
     {
       "screenKey": "more_security_privacy_settings",
-      "prefKey": "prf_privacy_media_controls_lockscreen_enabled",
+      "prefKey": "prf_privacy_camera_extensions_fallback_enabled",
       "type": "AnyBoolean",
-      "purpose": "Whether media controls are shown on the lock screen.",
+      "purpose": "Whether software fallback is allowed for camera extensions.",
       "parameters": [],
       "sensitivity": "RequiresConfirmation",
       "get": {
@@ -4730,7 +4752,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "prefKey": "prf_mouse_keys_acceleration_level",
+      "prefKey": "prf_mouse_keys_acceleration",
       "type": "IntInRange:0:10:1",
       "purpose": "Controls the acceleration of the mouse pointer when moved using the physical keyboard.",
       "parameters": [],
@@ -4776,7 +4798,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "prefKey": "prf_mouse_keys_max_speed_level",
+      "prefKey": "prf_mouse_keys_max_speed",
       "type": "IntInRange:1:10:1",
       "purpose": "Controls the maximum speed of the mouse pointer when moved using the physical keyboard.",
       "parameters": [],
@@ -4881,7 +4903,7 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "prefKey": "prf_gesture_one_handed_mode_enabled",
+      "prefKey": "prf_one_handed_mode_enabled",
       "type": "AnyBoolean",
       "purpose": "Toggles the one-handed system gesture which pulls down the top half of the screen",
       "parameters": [],
@@ -4902,9 +4924,9 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "prefKey": "prf_gesture_one_handed_mode_swipe_down_selector",
-      "type": "CustomEnum:com.android.settings.gestures.OneHandedApiScreen.SwipeDownState",
-      "purpose": "Sets the behavior for swiping down, whether to move the screen down or to show notifications",
+      "prefKey": "prf_one_handed_mode_shortcuts_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Toggles the one-handed shortcut to allow quick access to enable/disable the one-handed gesture",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "get": {
@@ -4923,9 +4945,9 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "prefKey": "prf_gesture_one_handed_shortcuts_enabled",
-      "type": "AnyBoolean",
-      "purpose": "Toggles the one-handed shortcut to allow quick access to enable/disable the one-handed gesture",
+      "prefKey": "prf_one_handed_mode_swipe_down",
+      "type": "CustomEnum:com.android.settings.gestures.OneHandedApiScreen.SwipeDownState",
+      "purpose": "Sets the behavior for swiping down, whether to move the screen down or to show notifications",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "get": {
@@ -5157,7 +5179,7 @@
     },
     {
       "screenKey": "regional_preference_first_day_of_week",
-      "prefKey": "prf_first_day_of_week_selector",
+      "prefKey": "prf_first_day_of_week",
       "type": "CustomEnum:com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen.FirstDayOfWeekOptions",
       "purpose": "The day considered the first day of the week",
       "parameters": [],
@@ -5219,7 +5241,7 @@
     },
     {
       "screenKey": "regional_preference_temperature",
-      "prefKey": "prf_temperature_unit_selector",
+      "prefKey": "prf_temperature_unit",
       "type": "CustomEnum:com.android.settings.regionalpreferences.TemperatureUnitApiFirstScreen.TemperatureUnitOptions",
       "purpose": "The preferred unit of measurement for temperature",
       "parameters": [],
@@ -5377,7 +5399,7 @@
     },
     {
       "screenKey": "screen_resolution",
-      "prefKey": "prf_screen_resolution_selector",
+      "prefKey": "prf_screen_resolution",
       "type": "CustomEnum:com.android.settings.display.ScreenResolutionOption",
       "purpose": "Which level of screen resolution to use; high or full resolution; to balance clarity with battery life and performance.",
       "parameters": [],
@@ -5655,7 +5677,7 @@
     },
     {
       "screenKey": "system_navigation_gesture_settings_page",
-      "prefKey": "prf_system_navigation_mode_selector",
+      "prefKey": "prf_system_navigation_mode",
       "type": "CustomEnum:com.android.settings.gestures.NavigationModeOption",
       "purpose": "Picker between available navigation modes.",
       "parameters": [],
@@ -5716,7 +5738,7 @@
     },
     {
       "screenKey": "text_to_speech_settings",
-      "prefKey": "prf_tts_pitch_rate_level",
+      "prefKey": "prf_tts_pitch_rate",
       "type": "IntInRange:25:400:1",
       "purpose": "Pitch value that affects the tone of the synthesized speech with normal value 100 in range of 25 to 400.",
       "parameters": [],
@@ -5733,7 +5755,7 @@
     },
     {
       "screenKey": "text_to_speech_settings",
-      "prefKey": "prf_tts_speech_rate_level",
+      "prefKey": "prf_tts_speech_rate",
       "type": "IntInRange:10:600:1",
       "purpose": "Speech speed at which the text is spoken with normal value 100 in range of 10 to 600.",
       "parameters": [],
@@ -6074,7 +6096,7 @@
     },
     {
       "screenKey": "wifi_details_settings",
-      "prefKey": "prf_is_connected",
+      "prefKey": "prf_is_wifi_connected",
       "type": "AnyBoolean",
       "purpose": "Whether the device is currently connected to this Wi-Fi network",
       "parameters": [
@@ -6098,7 +6120,7 @@
     },
     {
       "screenKey": "wifi_details_settings",
-      "prefKey": "prf_ssid_data",
+      "prefKey": "prf_ssid",
       "type": "AnyString",
       "purpose": "The name of the Wi-Fi network",
       "parameters": [
@@ -6155,7 +6177,7 @@
     },
     {
       "screenKey": "zen_mode_calls_screen",
-      "prefKey": "prf_zen_mode_allowed_calls_selector",
+      "prefKey": "prf_zen_mode_allowed_calls",
       "type": "CustomEnum:com.android.settings.notification.modes.CallerType",
       "purpose": "Which callers (e.g. only contacts, anyone, etc) are allowed to break through while the mode is active.",
       "parameters": [
@@ -6576,7 +6598,7 @@
     },
     {
       "screenKey": "zen_mode_screen",
-      "prefKey": "prf_dnd_duration_selector",
+      "prefKey": "prf_dnd_manual_duration",
       "type": "CustomEnum:com.android.settings.notification.modes.DurationType",
       "purpose": "(Only supported in Do Not Disturb mode) The specific duration for Do Not Disturb mode to be active.",
       "parameters": [

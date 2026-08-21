@@ -29,6 +29,7 @@ import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
@@ -57,6 +58,7 @@ class WifiDetailsScreenApi :
 
     init {
         flag { Flags.catalystMigration26q2() }
+        tags(APP_FUNCTION_MOBILE_DATA)
 
         parameters {
             parameter(
@@ -141,8 +143,8 @@ class WifiDetailsScreenApi :
         const val KEY = "wifi_details_settings"
         const val PARAMETER_KEY = "PARAMETER_KEY"
 
-        const val SSID_PREF_KEY = "prf_ssid_data"
-        const val IS_CONNECTED_PREF_KEY = "prf_is_connected"
+        const val SSID_PREF_KEY = "prf_ssid"
+        const val IS_CONNECTED_PREF_KEY = "prf_is_wifi_connected"
         const val AUTO_CONNECT_PREF_KEY = "prf_auto_connect_enabled"
 
         private val WIFI_READ_PERMISSIONS =

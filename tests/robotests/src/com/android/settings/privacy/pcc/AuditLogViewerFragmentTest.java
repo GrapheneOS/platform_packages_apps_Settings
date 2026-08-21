@@ -60,7 +60,7 @@ public class AuditLogViewerFragmentTest {
         mActivity = Robolectric.buildActivity(FragmentActivity.class).setup().get();
         mActivity.setTheme(R.style.Theme_Settings);
 
-        mViewModel = mock(PccDashboardViewModel.class);
+        mViewModel = mock(PccDashboardViewModelImpl.class);
         MutableLiveData<List<AuditLogDataEntry>> liveData =
                 new MutableLiveData<>(Collections.emptyList());
         when(mViewModel.getAuditLogsLiveData()).thenReturn(liveData);

@@ -68,9 +68,9 @@ class MoreSecurityPrivacyScreenApiTest {
             Settings.Secure.MEDIA_CONTROLS_LOCK_SCREEN,
             0,
         )
-        assertThat(tester.get<Boolean>("prf_privacy_media_controls_lockscreen_enabled")).isFalse()
+        assertThat(tester.get<Boolean>("prf_media_on_lockscreen_enabled")).isFalse()
 
-        tester.set("prf_privacy_media_controls_lockscreen_enabled", true)
+        tester.set("prf_media_on_lockscreen_enabled", true)
         assertThat(
                 Settings.Secure.getInt(
                     context.contentResolver,
@@ -78,7 +78,7 @@ class MoreSecurityPrivacyScreenApiTest {
                 )
             )
             .isEqualTo(1)
-        assertThat(tester.get<Boolean>("prf_privacy_media_controls_lockscreen_enabled")).isTrue()
+        assertThat(tester.get<Boolean>("prf_media_on_lockscreen_enabled")).isTrue()
     }
 
     @Test

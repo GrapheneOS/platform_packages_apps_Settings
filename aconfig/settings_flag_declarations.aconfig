@@ -157,3 +157,10 @@ flag {
     description: "Feature flag for middleware UX updates in app lists and related screens"
     bug: "482320727"
 }
+
+flag {
+    name: "pcc_kotlin_migration_enabled"
+    namespace: "android_settings"
+    description: "Feature flag to enable the Kotlin implementation of the PCC dashboard fragment"
+    bug: "534846577"
+}

@@ -87,6 +87,7 @@ import com.android.settings.applications.specialaccess.pictureinpicture.PictureI
 import com.android.settings.applications.specialaccess.zenaccess.ZenAccessDetailsApiScreen
 import com.android.settings.backup.AccountsAndBackupScreen
 import com.android.settings.binarytransparency.BinaryTransparencyFragmentApiScreen
+import com.android.settings.biometrics.face.FaceSettingsApiScreen
 import com.android.settings.connecteddevice.AdvancedConnectedDeviceApiScreen
 import com.android.settings.connecteddevice.AdvancedConnectedDeviceScreen
 import com.android.settings.connecteddevice.BluetoothDashboardScreen
@@ -238,6 +239,7 @@ import com.android.settings.personalcontext.PersonalContextSettingsApiScreen
 import com.android.settings.print.PrintJobScreenApi
 import com.android.settings.print.PrintServiceApiScreen
 import com.android.settings.print.PrintSettingsApiScreen
+import com.android.settings.privacy.pcc.PccDashboardScreen
 import com.android.settings.privatespace.PrivateSpaceAuthenticationApiScreen
 import com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen
 import com.android.settings.regionalpreferences.MeasurementSystemApiFirstScreen
@@ -368,6 +370,7 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = BluetoothDashboardScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = LockScreenPreferenceScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ScreenPinningScreenApi.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = FaceSettingsApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DisplayScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = FirmwareVersionScreen.KEY),
         PerScreenCatalystConfig(
@@ -1063,6 +1066,7 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = AssociatedDeviceListScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PersonalContextSettingsApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = PccDashboardScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ColorFilterApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DeviceAccessSinceLastUnlockScreen.KEY),
     )

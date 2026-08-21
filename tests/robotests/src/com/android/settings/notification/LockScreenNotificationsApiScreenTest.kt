@@ -31,6 +31,7 @@ import com.android.settings.notification.LockScreenNotificationsApiScreen.Compan
 import com.android.settings.notification.LockScreenNotificationsGlobalPreferenceController.OFF
 import com.android.settings.notification.LockScreenNotificationsGlobalPreferenceController.ON
 import com.android.settings.testutils2.ApiTester
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
@@ -61,6 +62,11 @@ class LockScreenNotificationsApiScreenTest {
     @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionNotifications() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_NOTIFICATIONS)
     }
 
     @Test

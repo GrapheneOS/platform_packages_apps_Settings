@@ -21,11 +21,13 @@ import static android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI;
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
 import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 
+import static com.google.common.base.Preconditions.checkState;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 import static org.robolectric.Shadows.shadowOf;
@@ -641,6 +643,24 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         controller.updateState(pref);
 
         assertThat(pref.getSummary()).isNull();
+    }
+
+    @Test
+    public void updateState_whenInvisible_callsDisplayPreference() {
+        SimPinTestFragment mockFragment = mock(SimPinTestFragment.class);
+        when(mockFragment.getPreferenceScreen()).thenReturn(mScreen);
+        mControllerForAutoPinManagement.init(SLOT_INDEX, mockFragment);
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
+                .thenReturn(true);
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
+        PrimarySwitchPreference pref = mPrimarySwitchPreference;
+        pref.setVisible(false);
+        checkState(pref.getTitle() == null);
+
+        mControllerForAutoPinManagement.updateState(pref);
+
+        // Verify that displayPreference(mScreen) was executed
+        assertThat(pref.getTitle()).isNotNull();
     }
 
     @Test

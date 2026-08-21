@@ -34,6 +34,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.ext.truth.content.IntentSubject.assertThat
 import com.android.server.connectivity.Flags.FLAG_SYNC_AIRPLANE_MODE_WITH_WATCHES
+import com.android.settings.flags.Flags
 import com.android.settings.network.APM_SYNC_SUPPORTED
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.google.common.truth.Truth.assertThat
@@ -200,5 +201,47 @@ class SettingsTest {
                 )
             on { getLocalMetadata(UserHandle.USER_ALL) } doReturn metadata
         }
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_PRIVACY_DASHBOARD_PCC_AUDIT_LOGS_ENABLED)
+    fun pccDashboardActivity_onCreate_flagDisabled_finishes() {
+        val activity =
+            Robolectric.buildActivity(Settings.PccDashboardActivity::class.java).create().get()
+
+        assertThat(activity.isFinishing).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_PRIVACY_DASHBOARD_PCC_AUDIT_LOGS_ENABLED)
+    fun pccDashboardActivity_onCreate_flagEnabled_doesNotFinish() {
+        val activity =
+            Robolectric.buildActivity(Settings.PccDashboardActivity::class.java).create().get()
+
+        assertThat(activity.isFinishing).isFalse()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_PRIVACY_DASHBOARD_PCC_AUDIT_LOGS_ENABLED,
+        Flags.FLAG_PCC_KOTLIN_MIGRATION_ENABLED,
+    )
+    fun pccDashboardActivity_getInitialFragmentName_migrationEnabled_returnsKotlinFragment() {
+        val activity = Robolectric.buildActivity(Settings.PccDashboardActivity::class.java).get()
+
+        val fragmentName = activity.getInitialFragmentName(Intent())
+        assertThat(fragmentName)
+            .isEqualTo(com.android.settings.privacy.pcc.PccDashboardFragmentKotlin::class.java.name)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_PRIVACY_DASHBOARD_PCC_AUDIT_LOGS_ENABLED)
+    @DisableFlags(Flags.FLAG_PCC_KOTLIN_MIGRATION_ENABLED)
+    fun pccDashboardActivity_getInitialFragmentName_migrationDisabled_returnsJavaFragment() {
+        val activity = Robolectric.buildActivity(Settings.PccDashboardActivity::class.java).get()
+
+        val fragmentName = activity.getInitialFragmentName(Intent())
+        assertThat(fragmentName)
+            .isEqualTo(com.android.settings.privacy.pcc.PccDashboardFragment::class.java.name)
     }
 }

@@ -22,6 +22,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_STORAGE
 import com.android.settingslib.metadata.preferencesapi.category.Category
 
 @ProvidePreferenceScreen(FilesStorageManagerScreen.KEY)
@@ -33,10 +34,9 @@ class FilesStorageManagerScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q3() }
+        tags(APP_FUNCTION_STORAGE)
 
-        intent {
-            Intent(StorageManager.ACTION_MANAGE_STORAGE)
-        }
+        intent { Intent(StorageManager.ACTION_MANAGE_STORAGE) }
     }
 
     companion object {

@@ -625,7 +625,8 @@ fun SecuritySettingsSection(
                 IconButton(onClick = { onNameChange("") }, enabled = !isServiceRunning) {
                     Icon(
                         imageVector = Icons.Filled.Cancel,
-                        contentDescription = stringResource(id = R.string.clear),
+                        contentDescription =
+                            stringResource(id = R.string.auracast_mic_clear_broadcast_name),
                     )
                 }
             }
@@ -673,7 +674,8 @@ fun SecuritySettingsSection(
                         IconButton(onClick = { onCodeChange("") }, enabled = !isServiceRunning) {
                             Icon(
                                 imageVector = Icons.Filled.Cancel,
-                                contentDescription = stringResource(id = R.string.clear),
+                                contentDescription =
+                                    stringResource(id = R.string.auracast_mic_clear_password),
                             )
                         }
                     }

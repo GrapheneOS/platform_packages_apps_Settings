@@ -25,6 +25,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q3
 import com.android.settings.testutils2.ApiTester
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_STORAGE
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
@@ -33,8 +34,7 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class FilesStorageManagerScreenTest {
-    @get:Rule
-    val setFlagsRule = SetFlagsRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private lateinit var context: Context
     private lateinit var tester: ApiTester
@@ -63,5 +63,10 @@ class FilesStorageManagerScreenTest {
         val intent = tester.getLaunchIntent()
 
         assertThat(intent.action).isEqualTo(StorageManager.ACTION_MANAGE_STORAGE)
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionStorage() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_STORAGE)
     }
 }

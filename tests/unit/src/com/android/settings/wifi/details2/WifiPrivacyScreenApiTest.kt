@@ -30,6 +30,7 @@ import com.android.settings.testutils2.ApiTester
 import com.android.settings.wifi.factory.WifiFeatureProvider
 import com.android.settings.wifi.repository.SavedNetworkInfo
 import com.android.settings.wifi.repository.SavedNetworkRepository
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.google.common.truth.Truth.assertThat
 import java.util.Base64
 import kotlinx.coroutines.flow.first
@@ -82,6 +83,11 @@ class WifiPrivacyScreenApiTest {
     @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionMobileData() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_MOBILE_DATA)
     }
 
     @Test

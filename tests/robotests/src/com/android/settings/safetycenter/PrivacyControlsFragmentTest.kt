@@ -176,41 +176,6 @@ class PrivacyControlsFragmentTest {
     }
 
     @Test
-    fun appFunctionAccessPref_whenEntryExists_isVisibleAndClickable() {
-        val entry =
-            createEntry(
-                id = "appFunctionAccessEntry",
-                title = "App Function Access",
-                userHandle = USER_PERSONAL,
-                sourceId = ANDROID_APP_FUNCTION_ACCESS_SOURCE_ID,
-                summary = "Control app functions",
-            )
-
-        runTest(createScData(listOf(entry))) { fragment ->
-            val preference =
-                fragment.findPreference<SafetySourcePreference>(APP_FUNCTION_ACCESS_PREFERENCE_KEY)
-            assertThat(preference?.isVisible).isTrue()
-            assertThat(preference?.title.toString()).isEqualTo(entry.title)
-            assertThat(preference?.summary.toString()).isEqualTo(entry.summary)
-
-            preference?.performClick()
-            ShadowLooper.idleMainLooper()
-            val startedIntent = shadowOf(mApplication).nextStartedActivity
-            assertThat(startedIntent).isNotNull()
-            assertThat(startedIntent.action).isEqualTo(TEST_ACTION)
-        }
-    }
-
-    @Test
-    fun appFunctionAccessPref_whenNoEntry_isHidden() {
-        runTest(EMPTY_SC_DATA) { fragment ->
-            val preference =
-                fragment.findPreference<SafetySourcePreference>(APP_FUNCTION_ACCESS_PREFERENCE_KEY)
-            assertThat(preference?.isVisible).isFalse()
-        }
-    }
-
-    @Test
     fun locationDataSharingPref_whenEntryExists_isVisibleAndClickable() {
         val entry =
             createEntry(
@@ -262,12 +227,10 @@ class PrivacyControlsFragmentTest {
 
     companion object {
         private const val HEALTH_CONNECT_PREFERENCE_KEY = "health_connect"
-        private const val APP_FUNCTION_ACCESS_PREFERENCE_KEY = "app_function_access"
         private const val LOCATION_DATA_SHARING_UPDATES_PREFERENCE_KEY =
             "location_data_sharing_updates"
 
         private const val ANDROID_HEALTH_CONNECT_SOURCE_ID = "AndroidHealthConnect"
-        private const val ANDROID_APP_FUNCTION_ACCESS_SOURCE_ID = "AndroidAppFunctionAccess"
         private const val ANDROID_PRIVACY_APP_DATA_SHARING_UPDATES_SOURCE_ID =
             "AndroidPrivacyAppDataSharingUpdates"
     }

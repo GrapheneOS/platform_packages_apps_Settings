@@ -35,6 +35,7 @@ import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.net.wifi.WifiConfiguration;
+import android.net.wifi.WifiManager;
 import android.os.Process;
 import android.os.UserManager;
 import android.platform.test.annotations.DisableFlags;
@@ -81,6 +82,8 @@ public class WifiAutoConnectPreferenceController2Test {
     @Mock
     private UserManager mUserManager;
     @Mock
+    private WifiManager mWifiManager;
+    @Mock
     private WifiEntry mWifiEntry;
     @Mock
     private WifiConfiguration mWifiConfiguration;
@@ -103,6 +106,7 @@ public class WifiAutoConnectPreferenceController2Test {
         mContext = spy(RuntimeEnvironment.application);
 
         when(mContext.getSystemService(UserManager.class)).thenReturn(mUserManager);
+        when(mContext.getSystemService(WifiManager.class)).thenReturn(mWifiManager);
         when(mContext.getSystemService(AdvancedProtectionManager.class))
                 .thenReturn(mAdvancedProtectionManager);
 
@@ -252,6 +256,7 @@ public class WifiAutoConnectPreferenceController2Test {
                 Activity.RESULT_OK);
 
         verify(mWifiConfiguration).setAutoJoinInAdvancedProtectionModeEnabled(true);
+        assertThat(mWifiConfiguration.allowAutojoin).isTrue();
 
         verify(mWifiEntry).setAutoJoinEnabled(true);
 
@@ -265,9 +270,7 @@ public class WifiAutoConnectPreferenceController2Test {
         // AAPM is active and we are on an insecure network
         mockAapmFeatureEnabled(true);
         when(mWifiEntry.getSecurity()).thenReturn(WifiEntry.SECURITY_NONE);
-
-        // The override is currently enabled (User previously selected "Connect anyway")
-        when(mWifiConfiguration.isAutoJoinInAdvancedProtectionModeEnabled()).thenReturn(true);
+        when(mWifiEntry.isAutoJoinEnabled()).thenReturn(true);
 
         // Preference is clicked
         boolean handled = mController.onPreferenceClick(mPreference);
@@ -276,8 +279,7 @@ public class WifiAutoConnectPreferenceController2Test {
         // Should NOT show the dialog
         verify(mFragment, never()).startActivityForResult(any(Intent.class), anyInt());
 
-        // Disable the override and save
-        verify(mWifiConfiguration).setAutoJoinInAdvancedProtectionModeEnabled(false);
+        // Disables auto-join via WifiEntry
         verify(mWifiEntry).setAutoJoinEnabled(false);
         verify(mCallback).onPreferenceStateChange(any());
     }
@@ -285,17 +287,12 @@ public class WifiAutoConnectPreferenceController2Test {
     @Test
     @EnableFlags({android.security.Flags.FLAG_AAPM_FEATURE_DISABLE_INSECURE_WIFI_AUTOJOIN_V2,
             android.security.Flags.FLAG_AAPM_API_V2})
-    public void isChecked_aapmActive_readsFromConfigOverride() {
-        // AAPM is active on insecure network
-        mockAapmFeatureEnabled(true);
-        when(mWifiEntry.getSecurity()).thenReturn(WifiEntry.SECURITY_NONE);
-
-        // Config override says true (user chose to connect)
-        when(mWifiEntry.isAutoJoinEnabled()).thenReturn(false);
-        when(mWifiConfiguration.isAutoJoinInAdvancedProtectionModeEnabled()).thenReturn(true);
-
-        // isChecked should return true (reflecting the override)
+    public void isChecked_delegatesToWifiEntry() {
+        when(mWifiEntry.isAutoJoinEnabled()).thenReturn(true);
         assertThat(mController.isChecked()).isTrue();
+
+        when(mWifiEntry.isAutoJoinEnabled()).thenReturn(false);
+        assertThat(mController.isChecked()).isFalse();
     }
 
     @Test

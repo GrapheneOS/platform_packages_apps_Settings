@@ -80,7 +80,7 @@ public class SystemHighlightPreferenceFragment extends DashboardFragment
     }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.bundle_notifications_settings) {
+            new BaseSearchIndexProvider(R.xml.notification_system_highlight_settings) {
 
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {

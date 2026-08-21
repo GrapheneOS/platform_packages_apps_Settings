@@ -32,6 +32,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -150,20 +151,23 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
     private void savePinToCredentialManager() {
         if (getActivity() == null) return;
 
-        CredentialManager credentialManager = CredentialManager.create(requireContext());
+        Context appContext = requireContext().getApplicationContext();
+        CredentialManager credentialManager = CredentialManager.create(appContext);
 
-        String username = getSimUsername(requireContext(), mSubscriptionId);
+        String username = getSimUsername(appContext, mSubscriptionId);
         CreatePasswordRequest createPasswordRequest = new CreatePasswordRequest(username, mPin);
 
         credentialManager.createCredentialAsync(
                 getActivity(),
                 createPasswordRequest,
                 new CancellationSignal(),
-                ContextCompat.getMainExecutor(requireContext()),
+                ContextCompat.getMainExecutor(appContext),
                 new CredentialManagerCallback<>() {
                     @Override
                     public void onResult(CreateCredentialResponse result) {
                         Log.d(TAG, "Successfully saved SIM PIN to Credential Manager.");
+                        Toast.makeText(appContext, R.string.sim_pin_saved_successfully,
+                                Toast.LENGTH_SHORT).show();
                         dismissSafely();
                     }
 
@@ -171,10 +175,14 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
                     public void onError(CreateCredentialException e) {
                         if (e instanceof CreateCredentialNoCreateOptionException) {
                             Log.w(TAG, "No credential manager available to save the PIN.");
+                            Toast.makeText(appContext, R.string.sim_pin_saving_no_password_manager,
+                                    Toast.LENGTH_SHORT).show();
                         } else if (e instanceof CreateCredentialCancellationException) {
                             Log.d(TAG, "User cancelled saving PIN to Credential Manager.");
                         } else {
                             Log.e(TAG, "Failed to save SIM PIN to Credential Manager.", e);
+                            Toast.makeText(appContext, R.string.sim_pin_saving_generic_error,
+                                    Toast.LENGTH_SHORT).show();
                         }
                     }
                 });

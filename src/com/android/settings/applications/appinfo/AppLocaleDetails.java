@@ -26,6 +26,7 @@ import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.os.LocaleList;
 import android.os.UserHandle;
+import android.multiuser.Flags;
 import android.util.FeatureFlagUtils;
 import android.util.Log;
 import android.view.LayoutInflater;
@@ -215,12 +216,21 @@ public class AppLocaleDetails extends SettingsPreferenceFragment {
      */
     public static CharSequence getSummary(Context context, ApplicationInfo app) {
         final UserHandle userHandle = UserHandle.getUserHandleForUid(app.uid);
-        final Context contextAsUser = context.createContextAsUser(userHandle, 0);
-        Locale appLocale = getAppDefaultLocale(contextAsUser, app.packageName);
-        if (appLocale == null) {
-            return context.getString(R.string.preference_of_system_locale_summary);
-        } else {
-            return LocaleHelper.getDisplayName(appLocale.stripExtensions(), appLocale, true);
+        try {
+            final Context contextAsUser = context.createContextAsUser(userHandle, 0);
+            Locale appLocale = getAppDefaultLocale(contextAsUser, app.packageName);
+            if (appLocale == null) {
+                return context.getString(R.string.preference_of_system_locale_summary);
+            } else {
+                return LocaleHelper.getDisplayName(appLocale.stripExtensions(), appLocale,
+                    true);
+            }
+        } catch (IllegalStateException e) {
+            if (Flags.fixHsuOwnPackageNotFoundCrash()) {
+                Log.w(TAG, "Failed to create user context for getSummary", e);
+                return context.getString(R.string.preference_of_system_locale_summary);
+            }
+            throw e;
         }
     }
 

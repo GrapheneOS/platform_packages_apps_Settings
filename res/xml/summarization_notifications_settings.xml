@@ -38,7 +38,7 @@
         android:key="enabled_settings">
 
         <com.android.settingslib.widget.MainSwitchPreference
-            android:key="global_pref"
+            android:key="summarization_notifications_global_pref"
             android:title="@string/notification_summarization_main_control_title" />
 
         <SwitchPreferenceCompat

@@ -34,6 +34,7 @@ import com.android.settings.applications.AppInfoBase
 import com.android.settings.applications.AppLocaleUtil
 import com.android.settings.applications.appinfo.AppLocaleDetails
 import com.android.settings.localepicker.AppLocalePickerActivity
+import android.multiuser.Flags
 import com.android.settingslib.spa.widget.preference.Preference
 import com.android.settingslib.spa.widget.preference.PreferenceModel
 import com.android.settingslib.spaprivileged.model.app.userHandle
@@ -68,8 +69,16 @@ private class AppLocalePresenter(
     val isAvailableFlow = flow { emit(isAvailable()) }
 
     private suspend fun isAvailable(): Boolean = withContext(Dispatchers.IO) {
-        val userContext = context.createContextAsUser(app.userHandle, 0)
-        AppLocaleUtil.canDisplayLocaleUi(userContext, app)
+        try {
+            val userContext = context.createContextAsUser(app.userHandle, 0)
+            AppLocaleUtil.canDisplayLocaleUi(userContext, app)
+        } catch (e: IllegalStateException) {
+            if (Flags.fixHsuOwnPackageNotFoundCrash()) {
+                false
+            } else {
+                throw e
+            }
+        }
     }
 
     val summaryFlow = flow { emit(getSummary()) }

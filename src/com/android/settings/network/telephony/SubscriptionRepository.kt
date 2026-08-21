@@ -63,12 +63,11 @@ class SubscriptionRepository(private val context: Context) {
     fun getSelectableSubscriptionInfoList(): List<SubscriptionInfo> {
         val availableList =
             subscriptionManager.getAvailableSubscriptionInfoList() ?: return emptyList()
-        val visibleList =
-            availableList.filter { subInfo ->
-                // Opportunistic subscriptions are considered invisible to users so they should
-                // never be returned.
-                SubscriptionUtil.isSubscriptionVisible(subscriptionManager, context, subInfo)
-            }
+        val visibleList = availableList.filter { subInfo ->
+            // Opportunistic subscriptions are considered invisible to users so they should
+            // never be returned.
+            SubscriptionUtil.isSubscriptionVisible(subscriptionManager, context, subInfo)
+        }
         return visibleList
             .groupBy { it.groupUuid }
             .flatMap { (groupUuid, subInfos) ->
@@ -122,6 +121,18 @@ class SubscriptionRepository(private val context: Context) {
             .map { subscriptionManager.isSubscriptionEnabled(subId) }
             .conflate()
             .onEach { Log.d(TAG, "[$subId] isSubscriptionEnabledFlow: $it") }
+            .flowOn(Dispatchers.Default)
+    }
+
+    /** Flow of whether all subscriptions are enabled for the given [subIds]. */
+    fun isAllSubscriptionsEnabledFlow(subIds: List<Int>): Flow<Boolean> {
+        if (subIds.isEmpty() || subIds.any { !SubscriptionManager.isValidSubscriptionId(it) }) {
+            return flowOf(false)
+        }
+        return subscriptionsChangedFlow()
+            .map { subIds.all { subId -> subscriptionManager.isSubscriptionEnabled(subId) } }
+            .conflate()
+            .onEach { Log.d(TAG, "$subIds isAllSubscriptionsEnabledFlow: $it") }
             .flowOn(Dispatchers.Default)
     }
 

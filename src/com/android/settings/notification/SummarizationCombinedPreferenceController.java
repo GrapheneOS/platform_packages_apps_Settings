@@ -34,7 +34,7 @@ import com.android.settings.core.BasePreferenceController;
  * Preference controller controlling both global and work profile specific summarization preferences
  */
 public class SummarizationCombinedPreferenceController extends BasePreferenceController {
-    static final String GLOBAL_KEY = "global_pref";
+    static final String GLOBAL_KEY = "summarization_notifications_global_pref";
     static final String WORK_PREF_KEY = "work_profile_pref";
     static final String EXCLUDED_APPS_CATEGORY_KEY =
             "notification_summarization_excluded_apps_list";
