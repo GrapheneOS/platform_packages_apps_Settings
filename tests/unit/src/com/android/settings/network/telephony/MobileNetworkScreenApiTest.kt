@@ -25,6 +25,7 @@ import android.telephony.CarrierConfigManager
 import android.telephony.SubscriptionInfo
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.flags.Flags
 import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_AUTO_DATA_SWITCHING
 import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_ROAMING_SWITCHING
@@ -32,7 +33,7 @@ import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.Parameters
-import com.android.settings.api.SettingsApiContext
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
@@ -78,7 +79,8 @@ class MobileNetworkScreenApiTest {
             on { defaultDataSubscriptionId } doReturn TEST_DEFAULT_DATA_SUB_ID
         }
         val mobileNetworkScreenApi = MobileNetworkScreenApi()
-        val allParameters = mobileNetworkScreenApi.getAllPossibleParameters(context, settingsApiContext).first()
+        val allParameters =
+            mobileNetworkScreenApi.getAllPossibleParameters(context, settingsApiContext).first()
         mobileNetworkScreenApi.initializeParameters(allParameters)
         tester = ApiTester(mobileNetworkScreenApi)
     }
@@ -98,6 +100,11 @@ class MobileNetworkScreenApiTest {
     @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionMobileData() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_MOBILE_DATA)
     }
 
     @Test

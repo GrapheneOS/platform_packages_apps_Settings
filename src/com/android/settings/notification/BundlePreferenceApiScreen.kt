@@ -20,6 +20,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 
 @ProvidePreferenceScreen(BundlePreferenceApiScreen.KEY)
@@ -33,6 +34,7 @@ class BundlePreferenceApiScreen :
 
     init {
         flag { Flags.catalystMigration26q3() && !android.app.Flags.nmContextualDisplayLaunch() }
+        tags(APP_FUNCTION_NOTIFICATIONS)
     }
 
     companion object {

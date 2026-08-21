@@ -20,17 +20,20 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 
 @ProvidePreferenceScreen(UsageStatsScreenApi.KEY)
-class UsageStatsScreenApi : PreferencesApiScreen(
-    key = KEY,
-    topLevelSettingsCategory = Category.APPS,
-    spaRoutePrefix = UsageStatsPageProvider.name,
-    purpose = R.string.usage_stats_purpose,
-) {
+class UsageStatsScreenApi :
+    PreferencesApiScreen(
+        key = KEY,
+        topLevelSettingsCategory = Category.APPS,
+        spaRoutePrefix = UsageStatsPageProvider.name,
+        purpose = R.string.usage_stats_purpose,
+    ) {
     init {
         flag { Flags.catalystMigration26q3() }
+        tags(APP_FUNCTION_APPS)
     }
 
     companion object {

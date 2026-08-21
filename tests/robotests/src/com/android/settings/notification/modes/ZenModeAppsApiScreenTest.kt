@@ -27,6 +27,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.Parameters
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.notification.modes.TestModeBuilder
 import com.android.settingslib.notification.modes.ZenMode
 import com.android.settingslib.notification.modes.ZenModesBackend
@@ -78,6 +79,11 @@ class ZenModeAppsApiScreenTest {
         setupBackendAndParameters(mode)
 
         assertThat(tester.getScreen()).isNotNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionNotifications() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_NOTIFICATIONS)
     }
 
     @Test

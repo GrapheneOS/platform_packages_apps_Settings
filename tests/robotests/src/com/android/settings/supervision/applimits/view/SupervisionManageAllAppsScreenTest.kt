@@ -43,6 +43,7 @@ import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepos
 import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel
 import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel.SortOption
 import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.android.settingslib.widget.ZeroStatePreference
 import com.google.common.truth.Truth.assertThat
 import java.time.Duration
@@ -160,6 +161,11 @@ class SupervisionManageAllAppsScreenTest {
         val factory = ManageAllAppsViewModel.Factory(mockRepository)
         fragmentViewModel =
             ViewModelProvider(testFragment, factory).get(ManageAllAppsViewModel::class.java)
+    }
+
+    @Test
+    fun tags() {
+        assertThat(preferenceScreenCreator.tags(context)).asList().contains(APP_FUNCTION_APPS)
     }
 
     @Test

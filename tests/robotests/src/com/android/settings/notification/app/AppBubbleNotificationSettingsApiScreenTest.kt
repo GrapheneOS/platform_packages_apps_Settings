@@ -39,6 +39,7 @@ import com.android.settings.notification.app.AppBubbleNotificationSettingsApiScr
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.HardwareUnsupportedException
 import com.android.settings.testutils2.InvalidPreferenceException
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertFailsWith
 import org.junit.Before
@@ -126,6 +127,11 @@ class AppBubbleNotificationSettingsApiScreenTest {
     fun getScreen_flagDisabled_isNull() {
         screen.initializeParameters(screen.parametersSchema!!.prepare(ARG_PACKAGE_NAME to PACKAGE))
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionNotifications() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_NOTIFICATIONS)
     }
 
     @Test

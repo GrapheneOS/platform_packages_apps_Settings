@@ -35,6 +35,7 @@ import com.android.settings.R
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.EnterpriseRestrictionException
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertFailsWith
@@ -81,6 +82,11 @@ class StatusBarSettingsNotificationApiScreenTest {
         assertThat(screen.topLevelSettingsCategory).isEqualTo(Category.NOTIFICATIONS)
         assertThat(screen.fragmentClass()).isEqualTo(StatusBarSettings::class.java)
         assertThat(screen.purpose).isEqualTo(R.string.status_bar_settings_screen_purpose)
+    }
+
+    @Test
+    fun getScreenTags_containsAppFunctionNotifications() {
+        assertThat(tester.getScreenTags()).contains(APP_FUNCTION_NOTIFICATIONS)
     }
 
     @Test
@@ -142,6 +148,8 @@ class StatusBarSettingsNotificationApiScreenTest {
         shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
         dpm.setLockTaskFeatures(adminComponent, 0) // Disable notifications
 
-        assertFailsWith<EnterpriseRestrictionException> { tester.get("prf_notification_icons_status") }
+        assertFailsWith<EnterpriseRestrictionException> {
+            tester.get("prf_notification_icons_status")
+        }
     }
 }

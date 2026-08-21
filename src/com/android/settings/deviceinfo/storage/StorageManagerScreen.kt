@@ -21,6 +21,7 @@ import com.android.settings.deletionhelper.AutomaticStorageManagerSettings
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_STORAGE
 import com.android.settingslib.metadata.preferencesapi.category.Category
 
 @ProvidePreferenceScreen(StorageManagerScreen.KEY)
@@ -33,6 +34,7 @@ class StorageManagerScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q3() }
+        tags(APP_FUNCTION_STORAGE)
     }
 
     companion object {

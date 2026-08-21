@@ -24,6 +24,7 @@ import com.android.settings.R
 import com.android.settings.accessibility.FlashNotificationsUtil
 import com.android.settings.accessibility.ShadowFlashNotificationsUtils
 import com.android.settings.accessibility.ShadowFlashNotificationsUtils.setFlashNotificationsState
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -34,6 +35,13 @@ import org.robolectric.annotation.Config
 class FlashNotificationsScreenTest {
     private val appContext = ApplicationProvider.getApplicationContext<Context>()
     private val preferenceScreenCreator = FlashNotificationsScreen()
+
+    @Test
+    fun tags_containsAppFunctionNotifications() {
+        assertThat(preferenceScreenCreator.tags(appContext))
+            .asList()
+            .contains(APP_FUNCTION_NOTIFICATIONS)
+    }
 
     @Test
     fun isAvailable_flashNotificationNotSupported_returnFalse() {
