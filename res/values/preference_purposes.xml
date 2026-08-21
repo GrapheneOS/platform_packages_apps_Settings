@@ -1088,4 +1088,5 @@
     <string name="recently_opened_apps_not_recent_reason" translatable="false">This application is not currently among the top recently opened applications.</string>
 
     <string name="physical_keyboard_attached_purpose" translatable="false">Whether or not a physical keyboard is attached</string>
+    <string name="security_settings_face_pref_screen_purpose" translatable="false">Allows users to set up and manage face unlock settings, such as unlocking the device, authenticating within apps (if supported), requiring attention or confirmation, and skipping the lockscreen.</string>
 </resources>

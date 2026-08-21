@@ -76,6 +76,7 @@ import java.util.List;
 /**
  * Settings screen for face authentication.
  */
+// LINT.IfChange
 @SearchIndexable
 public class FaceSettings extends DashboardFragment {
 
@@ -695,3 +696,4 @@ public class FaceSettings extends DashboardFragment {
                 }
             };
 }
+// LINT.ThenChange(FaceSettingsApiScreen.kt)
