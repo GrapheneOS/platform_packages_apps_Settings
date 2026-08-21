@@ -175,6 +175,11 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_device_model, :settings:fragment_args_key=api_device_model}"
   },
   {
+    "file_name": "RecentLocationAccessScreenApi.kt",
+    "item_name": "api_device_state_all_recent_location_access",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_device_state_all_recent_location_access, :settings:fragment_args_key=api_device_state_all_recent_location_access}"
+  },
+  {
     "file_name": "DisplayApiScreen.kt",
     "item_name": "api_display_settings_screen",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_display_settings_screen, :settings:fragment_args_key=api_display_settings_screen}"
@@ -865,6 +870,11 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=one_handed_preference_screen, :settings:fragment_args_key=one_handed_preference_screen}"
   },
   {
+    "file_name": "PccDashboardScreen.kt",
+    "item_name": "pcc_dashboard_pref_screen",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=pcc_dashboard_pref_screen, :settings:fragment_args_key=pcc_dashboard_pref_screen}"
+  },
+  {
     "file_name": "PhysicalKeyboardApiScreen.kt",
     "item_name": "physical_keyboard_settings",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=physical_keyboard_settings, :settings:fragment_args_key=physical_keyboard_settings}"
@@ -988,6 +998,11 @@
     "item_name": "screensaver",
     "file_name": "ScreensaverScreen.kt",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=screensaver, :settings:fragment_args_key=screensaver}"
+  },
+  {
+    "file_name": "FaceSettingsApiScreen.kt",
+    "item_name": "security_settings_face",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=security_settings_face, :settings:fragment_args_key=security_settings_face}"
   },
   {
     "item_name": "see_all_apps",
