@@ -392,7 +392,7 @@ class NetworkSelectRepositoryTest {
     }
 
     @Test
-    fun launchWaitForRegistrationChange_registrationFailed() = runTestWithDispatcher {
+    fun launchWaitForRegistrationChange_fatalRegistrationFailed() = runTestWithDispatcher {
         var successResult: Boolean? = null
         val job =
             repository.launchWaitForRegistrationChange(testLifecycleOwner, "00101") {
@@ -427,7 +427,7 @@ class NetworkSelectRepositoryTest {
             cellIdentity,
             "00101",
             NetworkRegistrationInfo.DOMAIN_CS,
-            0,
+            3, // Illegal UE/MS
             0,
         )
         var attempts = 0
@@ -437,6 +437,83 @@ class NetworkSelectRepositoryTest {
             attempts++
         }
         assertThat(successResult).isFalse()
+    }
+
+    @Test
+    fun launchWaitForRegistrationChange_recoverableRegistrationFailed() = runTestWithDispatcher {
+        var successResult: Boolean? = null
+        val job =
+            repository.launchWaitForRegistrationChange(testLifecycleOwner, "00101") {
+                successResult = it
+            }
+
+        advanceUntilIdle()
+        var callbackAttempts = 0
+        while (telephonyCallback == null && callbackAttempts < 50) {
+            Thread.sleep(10)
+            advanceUntilIdle()
+            callbackAttempts++
+        }
+        assertThat(telephonyCallback).isNotNull()
+
+        val cellIdentity =
+            CellIdentityLte(
+                0,
+                0,
+                0,
+                0,
+                IntArray(2) { 0 },
+                0,
+                "001",
+                "01",
+                "",
+                "",
+                emptyList(),
+                null,
+            )
+        (telephonyCallback as TelephonyCallback.RegistrationFailedListener).onRegistrationFailed(
+            cellIdentity,
+            "00101",
+            NetworkRegistrationInfo.DOMAIN_CS,
+            10, // Implicit Detach
+            0,
+        )
+        var attempts = 0
+        while (successResult == null && attempts < 50) {
+            Thread.sleep(10)
+            advanceUntilIdle()
+            attempts++
+        }
+        assertThat(successResult).isNull()
+
+        // Verify it can still successfully complete if network attaches afterwards
+        val testNri =
+            mock<NetworkRegistrationInfo> {
+                on { isNetworkRegistered } doReturn true
+                on { isRegistered } doReturn true
+                on { registeredPlmn } doReturn "00101"
+                on { getCellIdentity() } doReturn cellIdentity
+            }
+
+        val serviceState =
+            mock<ServiceState> {
+                on { getIsManualSelection() } doReturn true
+                on {
+                    getNetworkRegistrationInfoListForTransportType(
+                        AccessNetworkConstants.TRANSPORT_TYPE_WWAN
+                    )
+                } doReturn listOf(testNri)
+            }
+        (telephonyCallback as TelephonyCallback.ServiceStateListener).onServiceStateChanged(
+            serviceState
+        )
+        var successAttempts = 0
+        while (successResult == null && successAttempts < 50) {
+            Thread.sleep(10)
+            advanceUntilIdle()
+            successAttempts++
+        }
+        assertThat(successResult).isTrue()
     }
 
     private companion object {

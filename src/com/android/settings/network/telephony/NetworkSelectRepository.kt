@@ -63,7 +63,8 @@ open class NetworkSelectRepository(private val context: Context, private val sub
     private sealed interface RegistrationChangeEvent {
         data class StateChanged(val serviceState: ServiceState) : RegistrationChangeEvent
 
-        data class RegistrationFailed(val plmn: String) : RegistrationChangeEvent
+        data class RegistrationFailed(val plmn: String, val causeCode: Int) :
+            RegistrationChangeEvent
     }
 
     private fun registrationChangeFlow(): Flow<RegistrationChangeEvent> =
@@ -83,7 +84,7 @@ open class NetworkSelectRepository(private val context: Context, private val sub
                     causeCode: Int,
                     additionalCauseCode: Int,
                 ) {
-                    trySend(RegistrationChangeEvent.RegistrationFailed(chosenPlmn))
+                    trySend(RegistrationChangeEvent.RegistrationFailed(chosenPlmn, causeCode))
                 }
             }
         }
@@ -123,7 +124,10 @@ open class NetworkSelectRepository(private val context: Context, private val sub
                                     }
                         }
                         is RegistrationChangeEvent.RegistrationFailed -> {
-                            if (event.plmn == expectedPlmn) {
+                            if (
+                                event.plmn == expectedPlmn &&
+                                    FATAL_REGISTRATION_REJECT_CAUSES.contains(event.causeCode)
+                            ) {
                                 throw RegistrationFailedException()
                             }
                             false
@@ -205,5 +209,24 @@ open class NetworkSelectRepository(private val context: Context, private val sub
 
     private companion object {
         private const val TAG = "NetworkSelectRepository"
+
+        /**
+         * A list of known permanent registration failure cause codes from 3GPP. See 3GPP TS 24.301
+         * Annex A and TS 24.008 Annex G for EMM and MM cause codes. Note that this list may not be
+         * exhaustive.
+         */
+        val FATAL_REGISTRATION_REJECT_CAUSES =
+            setOf(
+                2, // IMSI unknown in HSS / HLR
+                3, // Illegal UE / MS
+                6, // Illegal ME
+                7, // EPS / GPRS services not allowed
+                8, // EPS / GPRS & non-EPS / non-GPRS services not allowed
+                11, // PLMN not allowed
+                12, // Location Area not allowed
+                13, // Roaming not allowed in this Location / Tracking Area
+                14, // EPS / GPRS services not allowed in this PLMN
+                15, // No suitable cells in Location / Tracking Area
+            )
     }
 }
