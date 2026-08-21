@@ -152,8 +152,15 @@ flag {
 }
 
 flag {
-    name: "enable_middleware_applists"
+    name: "enable_middleware_other_p0_applists"
     namespace: "android_settings"
-    description: "Feature flag for middleware UX updates in app lists and related screens"
-    bug: "482320727"
+    description: "Feature flag for middleware UX updates in 'other P0' app lists - see go/gms-middleware-applists-status"
+    bug: "544702097"
+}
+
+flag {
+    name: "enable_middleware_all_apps_cuj_and_middleware_home"
+    namespace: "android_settings"
+    description: "Feature flag for middleware UX updates in 'All apps CUJ' and the Middleware home screen"
+    bug: "543510537"
 }
