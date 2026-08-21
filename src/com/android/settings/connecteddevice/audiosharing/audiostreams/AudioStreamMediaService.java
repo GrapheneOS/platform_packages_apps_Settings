@@ -21,6 +21,7 @@ import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssista
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState.PAUSED;
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState.PAUSED_BY_RECEIVER;
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState.STREAMING;
+import static android.app.settings.SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_ENABLED;
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.UNKNOWN_CHANNEL;
 
 import static java.util.Collections.emptyList;
@@ -100,6 +101,9 @@ public class AudioStreamMediaService extends Service {
     @VisibleForTesting
     static final String TOGGLE_LIVE_CAPTION_ACTION = "toggle_live_caption_action";
 
+    public static final int ENTRY_POINT_SETTINGS = 0;
+    public static final int ENTRY_POINT_UMO = 1;
+
     private final MetricsFeatureProvider mMetricsFeatureProvider =
             FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
     private final HandlerThread mHandlerThread =
@@ -130,6 +134,7 @@ public class AudioStreamMediaService extends Service {
     @VisibleForTesting @Nullable BluetoothCallback mBluetoothCallback;
     @VisibleForTesting @Nullable BluetoothVolumeControl.Callback mVolumeControlCallback;
     @VisibleForTesting @Nullable MediaSession.Callback mMediaSessionCallback;
+    private boolean mIsTogglingCaptionFromUmo = false;
 
     @Override
     public void onCreate() {
@@ -200,7 +205,20 @@ public class AudioStreamMediaService extends Service {
                                 mCaptionController.registerCallback(
                                         enabled -> {
                                             Log.d(TAG, "onCaptionStateChanged: " + enabled);
-                                            getHandler().post(this::updateMediaSession);
+                                            getHandler().post(() -> {
+                                                if (enabled) {
+                                                    int entryPoint = mIsTogglingCaptionFromUmo
+                                                            ? ENTRY_POINT_UMO
+                                                            : ENTRY_POINT_SETTINGS;
+                                                    mMetricsFeatureProvider.action(
+                                                            getApplicationContext(),
+                                                            ACTION_BROADCAST_SINK_CAPTION_ENABLED,
+                                                            entryPoint
+                                                        );
+                                                }
+                                                mIsTogglingCaptionFromUmo = false;
+                                                updateMediaSession();
+                                            });
                                         });
                             }
                         });
@@ -253,6 +271,7 @@ public class AudioStreamMediaService extends Service {
                             if (mCaptionController != null) {
                                 mCaptionController.unregisterCallback();
                             }
+                            mIsTogglingCaptionFromUmo = false;
                         });
         mHandlerThread.quitSafely();
     }
@@ -347,6 +366,7 @@ public class AudioStreamMediaService extends Service {
         MediaSession.Token token = getOrCreateLocalMediaSession(resolvedProgramInfo, broadcastName);
         startForeground(
                 NOTIFICATION_ID, buildNotification(token, resolvedProgramInfo, broadcastName));
+        checkAndLogCaptionEnabledMetric(ENTRY_POINT_SETTINGS);
     }
 
     private void handleNewBroadcastId(
@@ -748,6 +768,9 @@ public class AudioStreamMediaService extends Service {
                         getApplicationContext(),
                         SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_LEAVE_BUTTON_CLICK);
             } else if (action.equals(TOGGLE_LIVE_CAPTION_ACTION)) {
+                if (mCaptionController != null && !mCaptionController.isLiveCaptionEnabled()) {
+                    mIsTogglingCaptionFromUmo = true;
+                }
                 toggleLiveCaption();
             }
         }
@@ -922,6 +945,16 @@ public class AudioStreamMediaService extends Service {
     private void toggleLiveCaption() {
         if (mCaptionController != null) {
             mCaptionController.toggleLiveCaption();
+        }
+    }
+
+    private void checkAndLogCaptionEnabledMetric(int entryPoint) {
+        if (mCaptionController != null && mCaptionController.isLiveCaptionEnabled()) {
+            mMetricsFeatureProvider.action(
+                    getApplicationContext(),
+                    ACTION_BROADCAST_SINK_CAPTION_ENABLED,
+                    entryPoint
+                );
         }
     }
 }

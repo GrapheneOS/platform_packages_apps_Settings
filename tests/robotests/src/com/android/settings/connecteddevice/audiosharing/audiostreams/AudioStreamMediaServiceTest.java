@@ -124,6 +124,7 @@ public class AudioStreamMediaServiceTest {
     private static final String PROGRAM_INFO_INITIAL = "Initial Program Info";
     private static final String PROGRAM_INFO_UPDATED = "Updated Program Info";
     private static final String DEFAULT_BROADCAST_NAME = "Broadcast";
+    private static final int TEST_BROADCAST_ID = 1234;
     @Mock private Resources mResources;
     @Mock private LocalBluetoothManager mLocalBtManager;
     @Mock private LocalBluetoothLeBroadcastAssistant mLeBroadcastAssistant;
@@ -1328,5 +1329,161 @@ public class AudioStreamMediaServiceTest {
 
         // Verify toggleLiveCaption is NEVER called because profile is disabled
         verify(mCaptionController, never()).toggleLiveCaption();
+    }
+
+    @Test
+    public void captionCallbackTriggered_umoToggled_logsCaptionEnabled() throws Exception {
+        ArgumentCaptor<AudioStreamCaptionController.Callback> callbackCaptor =
+                ArgumentCaptor.forClass(AudioStreamCaptionController.Callback.class);
+        mAudioStreamMediaService.onCreate();
+        verify(mCaptionController).registerCallback(callbackCaptor.capture());
+        AudioStreamCaptionController.Callback callback = callbackCaptor.getValue();
+        assertThat(callback).isNotNull();
+
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        // Click caption toggle via custom action (simulating UMO tap)
+        assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
+        mAudioStreamMediaService.mMediaSessionCallback.onCustomAction(
+                AudioStreamMediaService.TOGGLE_LIVE_CAPTION_ACTION, /* extras= */ null);
+
+        // Change caption state in mock to true and trigger callback
+        setLiveCaptionEnabled(true);
+        callback.onCaptionStateChanged(true);
+
+        // Verify metric ACTION_BROADCAST_SINK_CAPTION_ENABLED is logged with UMO entry point
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_ENABLED),
+                        eq(AudioStreamMediaService.ENTRY_POINT_UMO));
+    }
+
+    @Test
+    public void captionCallbackTriggered_umoToggledOff_doesNotLog() throws Exception {
+        ArgumentCaptor<AudioStreamCaptionController.Callback> callbackCaptor =
+                ArgumentCaptor.forClass(AudioStreamCaptionController.Callback.class);
+        mAudioStreamMediaService.onCreate();
+        verify(mCaptionController).registerCallback(callbackCaptor.capture());
+        AudioStreamCaptionController.Callback callback = callbackCaptor.getValue();
+        assertThat(callback).isNotNull();
+
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        // Live Caption is ON initially (so toggle will turn it OFF)
+        setLiveCaptionEnabled(true);
+
+        // Click caption toggle via custom action (simulating UMO tap)
+        assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
+        mAudioStreamMediaService.mMediaSessionCallback.onCustomAction(
+                AudioStreamMediaService.TOGGLE_LIVE_CAPTION_ACTION, /* extras= */ null);
+
+        // Change caption state in mock to false and trigger callback
+        setLiveCaptionEnabled(false);
+        callback.onCaptionStateChanged(false);
+
+        // Verify metric ACTION_BROADCAST_SINK_CAPTION_ENABLED is NOT logged
+        verify(mFeatureFactory.metricsFeatureProvider, never())
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_ENABLED),
+                        anyInt());
+    }
+
+    @Test
+    public void captionCallbackTriggered_nonUmoToggled_logsCaptionEnabled() throws Exception {
+        ArgumentCaptor<AudioStreamCaptionController.Callback> callbackCaptor =
+                ArgumentCaptor.forClass(AudioStreamCaptionController.Callback.class);
+        mAudioStreamMediaService.onCreate();
+        verify(mCaptionController).registerCallback(callbackCaptor.capture());
+        AudioStreamCaptionController.Callback callback = callbackCaptor.getValue();
+        assertThat(callback).isNotNull();
+
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        // Change caption state in mock to true and trigger callback (without UMO action)
+        setLiveCaptionEnabled(true);
+        callback.onCaptionStateChanged(true);
+
+        // Verify metric ACTION_BROADCAST_SINK_CAPTION_ENABLED is logged with Settings entry point
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_ENABLED),
+                        eq(AudioStreamMediaService.ENTRY_POINT_SETTINGS));
+    }
+
+    @Test
+    public void joinBroadcastWithLiveCaptionActive_logsCaptionEnabled() {
+        setLiveCaptionEnabled(true);
+        mAudioStreamMediaService.onCreate();
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        // Verify metric ACTION_BROADCAST_SINK_CAPTION_ENABLED is logged with Settings entry point
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_ENABLED),
+                        eq(AudioStreamMediaService.ENTRY_POINT_SETTINGS));
+    }
+
+    @Test
+    public void joinBroadcastWithLiveCaptionInactive_doesNotLogCaptionEnabled() {
+        setLiveCaptionEnabled(false);
+        mAudioStreamMediaService.onCreate();
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        // Verify metric ACTION_BROADCAST_SINK_CAPTION_ENABLED is NOT logged
+        verify(mFeatureFactory.metricsFeatureProvider, never())
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_ENABLED),
+                        anyInt());
+    }
+
+    @Test
+    public void onDestroy_resetsUmoTogglingState() throws Exception {
+        ArgumentCaptor<AudioStreamCaptionController.Callback> callbackCaptor =
+                ArgumentCaptor.forClass(AudioStreamCaptionController.Callback.class);
+        mAudioStreamMediaService.onCreate();
+        verify(mCaptionController).registerCallback(callbackCaptor.capture());
+        AudioStreamCaptionController.Callback callback = callbackCaptor.getValue();
+        assertThat(callback).isNotNull();
+
+        Intent intent =
+                setupReceiveDataIntent(
+                        TEST_BROADCAST_ID, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        // Click caption toggle via custom action (simulating UMO tap),
+        // setting mIsTogglingCaptionFromUmo to true
+        assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
+        mAudioStreamMediaService.mMediaSessionCallback.onCustomAction(
+                AudioStreamMediaService.TOGGLE_LIVE_CAPTION_ACTION, /* extras= */ null);
+
+        // Call onDestroy() which should reset mIsTogglingCaptionFromUmo to false
+        mAudioStreamMediaService.onDestroy();
+
+        // Change caption state in mock to true and trigger callback
+        setLiveCaptionEnabled(true);
+        callback.onCaptionStateChanged(true);
+
+        // Verify metric ACTION_BROADCAST_SINK_CAPTION_ENABLED is logged with
+        // SETTINGS (default) entry point, NOT UMO
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_ENABLED),
+                        eq(AudioStreamMediaService.ENTRY_POINT_SETTINGS));
+        verify(mFeatureFactory.metricsFeatureProvider, never())
+                .action(
+                        any(),
+                        anyInt(),
+                        eq(AudioStreamMediaService.ENTRY_POINT_UMO));
     }
 }
