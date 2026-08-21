@@ -114,5 +114,21 @@ class BiometricsFeatureProviderImplTest {
 
         verify(controller).clearSnoozeState()
     }
+
+    @Test
+    @DisableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    fun clearCurrentSnoozeState_flagOff_doesNotCallController() {
+        provider.clearCurrentSnoozeState()
+
+        verify(controller, never()).clearCurrentSnoozeState()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    fun clearCurrentSnoozeState_flagOn_callsController() {
+        provider.clearCurrentSnoozeState()
+
+        verify(controller).clearCurrentSnoozeState()
+    }
 }
 

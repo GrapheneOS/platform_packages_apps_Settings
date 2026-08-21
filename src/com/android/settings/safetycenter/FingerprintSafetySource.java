@@ -76,7 +76,7 @@ public final class FingerprintSafetySource {
             // package first to reset Safety Center's state for this source, and then
             // falling through to immediately push the active warning data.
             if (safetySourceIssue != null && provider.isSnoozeExpired()) {
-                provider.clearSnoozeState();
+                provider.clearCurrentSnoozeState();
                 sendNullData(context, safetyEvent);
             }
         }
