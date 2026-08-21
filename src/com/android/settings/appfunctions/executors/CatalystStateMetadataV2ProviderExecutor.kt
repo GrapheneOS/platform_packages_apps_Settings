@@ -17,6 +17,7 @@
 package com.android.settings.appfunctions.executors
 
 import android.app.appsearch.GenericDocument
+import android.app.settings.SettingsEnums
 import android.content.Context
 import android.os.Binder
 import android.util.Log
@@ -24,6 +25,7 @@ import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateMetadataProviderExecutorResult
 import com.android.settings.appfunctions.utils.buildDescriptionParagraph
 import com.android.settings.appfunctions.utils.buildScreenDescription
+import com.android.settings.metrics.SettingsApiProviderMetricsLoggerImpl
 import com.android.settingslib.graph.BasicType
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
@@ -65,6 +67,8 @@ class CatalystStateMetadataV2ProviderExecutor(private val context: Context) : De
             context = context,
             readPermissionChecker = ApiPermissionChecker.alwaysAllow<Any>(),
             writePermissionChecker = ApiPermissionChecker.alwaysAllow<SetPreferencesRequest>(),
+            callerSource = SettingsEnums.SETTINGS_API_CALLER_SOURCE_APP_FUNCTION,
+            metricsLogger = SettingsApiProviderMetricsLoggerImpl(context),
         )
 
     override suspend fun execute(
