@@ -15,7 +15,6 @@
  */
 package com.android.settings.wifi;
 
-import android.app.admin.policy.DeviceConnectivityManagement.Wifi;
 import android.content.Context;
 import android.os.UserManager;
 
@@ -54,15 +53,6 @@ public class LongPressWifiEntryPreference extends WifiEntryPreference {
     public void refresh() {
         super.refresh();
         setEnabled(shouldBeEnabled());
-        // For unmanaged networks, re-evaluate policy restrictions on refresh if a managed network
-        // selection policy is enforced, as managed network availability may have changed.
-        if (Flags.enableWifiCommercialNetworking()) {
-            WifiEntry wifiEntry = getWifiEntry();
-            if (wifiEntry != null && !wifiEntry.isManaged()
-                    && wifiEntry.hasWifiSelectionPolicyEnforced()) {
-                checkRestrictionAndSetDisabled();
-            }
-        }
     }
 
     @VisibleForTesting
@@ -70,35 +60,27 @@ public class LongPressWifiEntryPreference extends WifiEntryPreference {
         WifiEntry wifiEntry = getWifiEntry();
         if (wifiEntry == null) return false;
 
+        if (Flags.enableWifiCommercialNetworking() && wifiEntry.hasAdminRestrictions()) {
+            return false;
+        }
+
         // If Wi-Fi can connect or connecting or connected, leave it enabled.
         if (wifiEntry.canConnect()
                 || wifiEntry.canDisconnect()
                 || wifiEntry.getConnectedState() == WifiEntry.CONNECTED_STATE_CONNECTING) {
             return true;
         }
-        if (wifiEntry.isSaved()) {
-            if (Flags.enableWifiCommercialNetworking()) {
-                return !wifiEntry.hasAdminRestrictions();
-            } else {
-                return true;
-            }
-        }
-        return false;
+        return wifiEntry.isSaved();
     }
 
     @VisibleForTesting
     void checkRestrictionAndSetDisabled() {
+        if (Flags.enableWifiCommercialNetworking()) {
+            return;
+        }
         WifiEntry wifiEntry = getWifiEntry();
         if (wifiEntry == null || !wifiEntry.hasAdminRestrictions()) {
             return;
-        }
-
-        if (Flags.enableWifiCommercialNetworking()) {
-            if (!wifiEntry.isManaged() && wifiEntry.isForceManagedWifiOnly()) {
-                getRestrictedPreferenceHelper()
-                        .setAdminPolicyRestriction(Wifi.WIFI_NETWORK_SELECTION.getId());
-                return;
-            }
         }
 
         RestrictedLockUtils.EnforcedAdmin admin = null;
