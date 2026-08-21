@@ -16,22 +16,17 @@
 
 package com.android.settings.sim;
 
-import static android.telephony.SubscriptionManager.PROFILE_CLASS_PROVISIONING;
-
-import android.app.Activity;
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
-import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.AlertDialog;
 
 import com.android.settings.R;
@@ -71,17 +66,13 @@ public class PreferredSimDialogFragment extends SimDialogFragment implements
             return;
         }
         final SimDialogActivity activity = (SimDialogActivity) getActivity();
-        final SubscriptionInfo info = getPreferredSubscription();
+        if (activity == null) {
+            return;
+        }
+        final SubscriptionInfo info = activity.getPreferredSubscriptionWithExtraPreferredSim();
         if (info != null) {
             activity.onSubscriptionSelected(getDialogType(), info.getSubscriptionId());
         }
-    }
-
-    public SubscriptionInfo getPreferredSubscription() {
-        final Activity activity = getActivity();
-        final int slotId = activity.getIntent().getIntExtra(SimDialogActivity.PREFERRED_SIM,
-                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
-        return getSubscriptionManager().getActiveSubscriptionInfoForSimSlotIndex(slotId);
     }
 
     private void updateDialog(AlertDialog dialog) {
@@ -96,18 +87,19 @@ public class PreferredSimDialogFragment extends SimDialogFragment implements
             return;
         }
         Context context = getContext();
-        if (context == null) {
-            dismiss("getContext is null.");
+        final SimDialogActivity activity = (SimDialogActivity) getActivity();
+
+        if (context == null || activity == null) {
+            dismiss("context or activity is null.");
             return;
         }
 
-        final SubscriptionInfo info = getPreferredSubscription();
-        if (info == null || (info.isEmbedded()
-            && (info.getProfileClass() == PROFILE_CLASS_PROVISIONING
-                || info.isOnlyNonTerrestrialNetwork()))) {
+        final SubscriptionInfo info = activity.getPreferredSubscriptionWithExtraPreferredSim();
+        if (!activity.isValidSubscriptionInfoForPreferredPick(info)) {
             dismiss("SubscriptionInfo is null or other esim's cases.");
             return;
         }
+
         Log.d(TAG, "SubscriptionInfo: " + info);
         TelephonyManager telephonyManager = context.getSystemService(TelephonyManager.class);
         if (telephonyManager == null) {
@@ -117,10 +109,6 @@ public class PreferredSimDialogFragment extends SimDialogFragment implements
         telephonyManager = telephonyManager.createForSubscriptionId(info.getSubscriptionId());
         if (telephonyManager.isDataEnabledForReason(TelephonyManager.DATA_ENABLED_REASON_USER)) {
             dismiss("mobile data is on.");
-            final SimDialogActivity activity = (SimDialogActivity) getActivity();
-            if (activity != null) {
-                activity.finish();
-            }
             return;
         }
 
@@ -141,16 +129,15 @@ public class PreferredSimDialogFragment extends SimDialogFragment implements
     private void dismiss(String log) {
         Log.d(TAG, log);
         dismiss();
+        final SimDialogActivity activity = (SimDialogActivity) getActivity();
+        if (activity != null) {
+            activity.finish();
+        }
     }
 
     @Override
     public void updateDialog() {
         updateDialog((AlertDialog) getDialog());
-    }
-
-    @VisibleForTesting
-    protected SubscriptionManager getSubscriptionManager() {
-        return getContext().getSystemService(SubscriptionManager.class);
     }
 
     @Override

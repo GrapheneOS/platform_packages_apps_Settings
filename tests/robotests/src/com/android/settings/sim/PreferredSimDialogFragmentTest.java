@@ -22,117 +22,207 @@ import static com.android.settings.sim.SimDialogActivity.PREFERRED_SIM;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.anyInt;
-import static org.mockito.Mockito.doNothing;
-import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
+import static org.robolectric.Shadows.shadowOf;
 
+import android.app.Application;
+import android.app.settings.SettingsEnums;
+import android.content.Context;
 import android.content.DialogInterface;
+import android.content.Intent;
+import android.os.UserManager;
+import android.telephony.SubscriptionInfo;
+import android.telephony.TelephonyManager;
 
 import androidx.appcompat.app.AlertDialog;
+import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.network.SubscriptionUtil;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
 
-import org.junit.Ignore;
+import org.junit.After;
+import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.Mock;
+import org.mockito.MockitoAnnotations;
+import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.android.controller.ActivityController;
 import org.robolectric.annotation.Config;
 
 import java.util.Arrays;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = ShadowAlertDialogCompat.class)
-public class PreferredSimDialogFragmentTest extends
-        SimDialogFragmentTestBase<PreferredSimDialogFragment> {
+public class PreferredSimDialogFragmentTest {
+    private static final int SIM1_ID = 111;
+    private static final int SIM2_ID = 222;
+    private static final String SIM1_NAME = "sim111";
+    private static final String SIM2_NAME = "sim222";
 
-    @Override
+    private TestSimDialogActivity mActivity;
+    @Mock private TelephonyManager mTelephonyManager;
+    @Mock private UserManager mUserManager;
+    @Mock private DialogInterface mDialogInterface;
+
+    private SubscriptionInfo mSim1;
+    private SubscriptionInfo mSim2;
+    private PreferredSimDialogFragment mFragment;
+
+    public static class TestSimDialogActivity extends SimDialogActivity {
+        SubscriptionInfo mPreferredSub;
+        boolean mIsValidPreferredPick = true;
+        int mSelectedDialogType = -1;
+        int mSelectedSubId = -1;
+
+        @Override
+        public boolean isUiRestricted() {
+            return false;
+        }
+
+        @Override
+        public SubscriptionInfo getPreferredSubscriptionWithExtraPreferredSim() {
+            return mPreferredSub;
+        }
+
+        @Override
+        public boolean isValidSubscriptionInfoForPreferredPick(SubscriptionInfo info) {
+            if (info == null) {
+                return false;
+            }
+            return mIsValidPreferredPick;
+        }
+
+        @Override
+        public void onSubscriptionSelected(int dialogType, int subId) {
+            mSelectedDialogType = dialogType;
+            mSelectedSubId = subId;
+        }
+    }
+
+    @Before
     public void setUp() {
-        super.setUp();
-        setDialogType(PREFERRED_PICK);
-        mFragment = spy(PreferredSimDialogFragment.newInstance());
-        doReturn(mSubscriptionManager).when(mFragment).getSubscriptionManager();
-    }
+        MockitoAnnotations.initMocks(this);
 
-    @Ignore
-    @Test
-    public void onCreateDialog_noSims_dismissed() {
-        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(anyInt()))
-                .thenReturn(null);
-        mIntent.putExtra(PREFERRED_SIM, 0);
-        startDialog();
-        verify(mFragment).dismiss();
-    }
+        mSim1 = new SubscriptionInfo.Builder()
+                .setId(SIM1_ID)
+                .setSimSlotIndex(0)
+                .setDisplayName(SIM1_NAME)
+                .build();
+        mSim2 = new SubscriptionInfo.Builder()
+                .setId(SIM2_ID)
+                .setSimSlotIndex(1)
+                .setDisplayName(SIM2_NAME)
+                .build();
 
-    @Ignore
-    @Test
-    public void onCreateDialog_oneSimWrongSlotArgument_dismissed() {
-        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(1)).thenReturn(null);
-        mIntent.putExtra(PREFERRED_SIM, 1);
-        startDialog();
-        verify(mFragment).dismiss();
-    }
-
-    @Ignore
-    @Test
-    public void onCreateDialog_twoSimsSelectFirst_correctMessage() {
         SubscriptionUtil.setAvailableSubscriptionsForTesting(Arrays.asList(mSim1, mSim2));
         SubscriptionUtil.setActiveSubscriptionsForTesting(Arrays.asList(mSim1, mSim2));
-        mIntent.putExtra(PREFERRED_SIM, 0);
 
-        final AlertDialog alertDialog = startDialog();
-        final ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        final String message = (String) shadowDialog.getMessage();
-        assertThat(message).contains(SIM1_NAME);
-        assertThat(message).doesNotContain(SIM2_NAME);
+        final Application application = ApplicationProvider.getApplicationContext();
+        shadowOf(application).setSystemService(Context.TELEPHONY_SERVICE, mTelephonyManager);
+        shadowOf(application).setSystemService(Context.USER_SERVICE, mUserManager);
+        when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
+        when(mTelephonyManager.isDataCapable()).thenReturn(true);
+        when(mTelephonyManager.isVoiceCapable()).thenReturn(true);
+
+        final Intent intent = new Intent()
+                .putExtra(SimDialogActivity.DIALOG_TYPE_KEY, PREFERRED_PICK)
+                .putExtra(PREFERRED_SIM, 0);
+        final ActivityController<TestSimDialogActivity> controller =
+                Robolectric.buildActivity(TestSimDialogActivity.class, intent);
+        mActivity = controller.get();
+        mActivity.mPreferredSub = mSim1;
+        mActivity.mIsValidPreferredPick = true;
+        controller.setup();
+
+        mFragment = spy((PreferredSimDialogFragment) mActivity.getSupportFragmentManager()
+                .findFragmentByTag(Integer.toString(PREFERRED_PICK)));
     }
 
-    @Ignore
-    @Test
-    public void onCreateDialog_twoSimsSelectSecond_correctMessage() {
-        SubscriptionUtil.setAvailableSubscriptionsForTesting(Arrays.asList(mSim1, mSim2));
-        SubscriptionUtil.setActiveSubscriptionsForTesting(Arrays.asList(mSim1, mSim2));
-        mIntent.putExtra(PREFERRED_SIM, 1);
-
-        final AlertDialog alertDialog = startDialog();
-        final ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        final String message = (String) shadowDialog.getMessage();
-        assertThat(message).contains(SIM2_NAME);
-        assertThat(message).doesNotContain(SIM1_NAME);
+    @After
+    public void tearDown() {
+        SubscriptionUtil.setAvailableSubscriptionsForTesting(null);
+        SubscriptionUtil.setActiveSubscriptionsForTesting(null);
     }
 
-    @Ignore
     @Test
-    public void onClick_yesClicked_callsOnSubscriptionSelected() {
-        SubscriptionUtil.setAvailableSubscriptionsForTesting(Arrays.asList(mSim1, mSim2));
-        mIntent.putExtra(PREFERRED_SIM, 0);
+    public void onCreateDialog_nullSubscription_dismissesAndFinishesActivity() {
+        mActivity.mPreferredSub = null;
+        mActivity.mIsValidPreferredPick = false;
 
-        final AlertDialog alertDialog = startDialog();
+        mFragment.onCreateDialog(null);
 
-        final SimDialogActivity activity = (SimDialogActivity) spy(mFragment.getActivity());
-        doReturn(activity).when(mFragment).getActivity();
-        doNothing().when(activity).onSubscriptionSelected(anyInt(), anyInt());
-
-        mFragment.onClick(alertDialog, DialogInterface.BUTTON_POSITIVE);
-        verify(activity).onSubscriptionSelected(PREFERRED_PICK, SIM1_ID);
+        verify(mFragment).dismiss();
+        assertThat(mActivity.isFinishing()).isTrue();
     }
 
-    @Ignore
     @Test
-    public void onClick_noClicked_doesNotCallOnSubscriptionSelected() {
-        SubscriptionUtil.setAvailableSubscriptionsForTesting(Arrays.asList(mSim1, mSim2));
-        mIntent.putExtra(PREFERRED_SIM, 0);
+    public void onCreateDialog_invalidSubscription_dismissesAndFinishesActivity() {
+        mActivity.mPreferredSub = mSim1;
+        mActivity.mIsValidPreferredPick = false;
 
-        final AlertDialog alertDialog = startDialog();
+        mFragment.onCreateDialog(null);
 
-        final SimDialogActivity activity = (SimDialogActivity) spy(mFragment.getActivity());
-        doReturn(activity).when(mFragment).getActivity();
-        doNothing().when(activity).onSubscriptionSelected(anyInt(), anyInt());
+        verify(mFragment).dismiss();
+        assertThat(mActivity.isFinishing()).isTrue();
+    }
 
-        mFragment.onClick(alertDialog, DialogInterface.BUTTON_NEGATIVE);
-        verify(activity, never()).onSubscriptionSelected(anyInt(), anyInt());
+    @Test
+    public void onCreateDialog_mobileDataAlreadyOn_dismissesAndFinishesActivity() {
+        mActivity.mPreferredSub = mSim1;
+        mActivity.mIsValidPreferredPick = true;
+        when(mTelephonyManager.isDataEnabledForReason(TelephonyManager.DATA_ENABLED_REASON_USER))
+                .thenReturn(true);
+
+        mFragment.onCreateDialog(null);
+
+        verify(mFragment).dismiss();
+        assertThat(mActivity.isFinishing()).isTrue();
+    }
+
+    @Test
+    public void onCreateDialog_validSubscription_setsTitleAndMessage() {
+        mActivity.mPreferredSub = mSim1;
+        mActivity.mIsValidPreferredPick = true;
+        when(mTelephonyManager.isDataEnabledForReason(TelephonyManager.DATA_ENABLED_REASON_USER))
+                .thenReturn(false);
+
+        final AlertDialog dialog = (AlertDialog) mFragment.onCreateDialog(null);
+
+        assertThat(dialog).isNotNull();
+        final ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(dialog);
+        assertThat(shadowDialog.getMessage().toString()).contains(SIM1_NAME);
+        verify(mFragment, never()).dismiss();
+        assertThat(mActivity.isFinishing()).isFalse();
+    }
+
+    @Test
+    public void onClick_positiveButton_callsOnSubscriptionSelected() {
+        mActivity.mPreferredSub = mSim1;
+
+        mFragment.onClick(mDialogInterface, DialogInterface.BUTTON_POSITIVE);
+
+        assertThat(mActivity.mSelectedDialogType).isEqualTo(PREFERRED_PICK);
+        assertThat(mActivity.mSelectedSubId).isEqualTo(SIM1_ID);
+    }
+
+    @Test
+    public void onClick_negativeButton_doesNotCallOnSubscriptionSelected() {
+        mActivity.mPreferredSub = mSim1;
+
+        mFragment.onClick(mDialogInterface, DialogInterface.BUTTON_NEGATIVE);
+
+        assertThat(mActivity.mSelectedDialogType).isEqualTo(-1);
+        assertThat(mActivity.mSelectedSubId).isEqualTo(-1);
+    }
+
+    @Test
+    public void getMetricsCategory_returnsExpectedCategory() {
+        assertThat(mFragment.getMetricsCategory())
+                .isEqualTo(SettingsEnums.DIALOG_PREFERRED_SIM_PICKER);
     }
 }
