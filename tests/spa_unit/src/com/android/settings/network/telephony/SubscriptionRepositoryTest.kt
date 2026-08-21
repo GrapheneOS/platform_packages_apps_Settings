@@ -80,6 +80,56 @@ class SubscriptionRepositoryTest {
     }
 
     @Test
+    fun isAllSubscriptionsEnabledFlow_invalidSubId() = runBlocking {
+        val isEnabled =
+            repository
+                .isAllSubscriptionsEnabledFlow(
+                    listOf(SUB_ID_IN_SLOT_0, SubscriptionManager.INVALID_SUBSCRIPTION_ID)
+                )
+                .firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isFalse()
+    }
+
+    @Test
+    fun isAllSubscriptionsEnabledFlow_emptySubIds() = runBlocking {
+        val isEnabled =
+            repository.isAllSubscriptionsEnabledFlow(emptyList()).firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isFalse()
+    }
+
+    @Test
+    fun isAllSubscriptionsEnabledFlow_allEnabled() = runBlocking {
+        mockSubscriptionManager.stub {
+            on { isSubscriptionEnabled(SUB_ID_IN_SLOT_0) } doReturn true
+            on { isSubscriptionEnabled(SUB_ID_IN_SLOT_1) } doReturn true
+        }
+
+        val isEnabled =
+            repository
+                .isAllSubscriptionsEnabledFlow(listOf(SUB_ID_IN_SLOT_0, SUB_ID_IN_SLOT_1))
+                .firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isTrue()
+    }
+
+    @Test
+    fun isAllSubscriptionsEnabledFlow_partialEnabled() = runBlocking {
+        mockSubscriptionManager.stub {
+            on { isSubscriptionEnabled(SUB_ID_IN_SLOT_0) } doReturn true
+            on { isSubscriptionEnabled(SUB_ID_IN_SLOT_1) } doReturn false
+        }
+
+        val isEnabled =
+            repository
+                .isAllSubscriptionsEnabledFlow(listOf(SUB_ID_IN_SLOT_0, SUB_ID_IN_SLOT_1))
+                .firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isFalse()
+    }
+
+    @Test
     fun subscriptionsChangedFlow_hasInitialValue() = runBlocking {
         val initialValue = repository.subscriptionsChangedFlow().firstWithTimeoutOrNull()
 
