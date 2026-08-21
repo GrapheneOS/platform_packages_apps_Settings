@@ -16634,14 +16634,18 @@
     <!-- Summary for the setting to make the voice broadcast private [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_private_channel_summary">Turning this on will require users to enter a password</string>
     <!-- Label for the text field to enter a custom name for the voice broadcast [CHAR LIMIT=30] -->
-    <string name="auracast_mic_broadcast_name_label">Broadcast Name</string>
+    <string name="auracast_mic_broadcast_name_label">Broadcast name</string>
+    <!-- Accessibility label for the button to clear the broadcast name text field [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_clear_broadcast_name">Clear broadcast name</string>
     <!-- Label for the text field to enter a password for a private voice broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_password_label">Password</string>
+    <!-- Accessibility label for the button to clear the password text field [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_clear_password">Clear password</string>
     <string name="auracast_mic_default_password" translatable="false">1234</string>
     <!-- Name for the device's built-in microphone when used as an input source for voice broadcast [CHAR LIMIT=30] -->
-    <string name="auracast_mic_default_built_in_mic_name">Device Mic</string>
+    <string name="auracast_mic_default_built_in_mic_name">Device mic</string>
     <!-- Name for a wired microphone when used as an input source for voice broadcast [CHAR LIMIT=30] -->
-    <string name="auracast_mic_default_wired_mic_name">Wired Mic</string>
+    <string name="auracast_mic_default_wired_mic_name">Wired mic</string>
     <!-- Text shown in the media player to indicate that the device is currently broadcasting [CHAR LIMIT=30] -->
     <string name="auracast_mic_umo_artist">Voice broadcast</string>
     <!-- Error message shown when an invalid password is provided for a voice broadcast [CHAR LIMIT=NONE] -->
