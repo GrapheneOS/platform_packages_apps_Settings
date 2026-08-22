@@ -20,6 +20,7 @@ import android.app.role.OnRoleHoldersChangedListener
 import android.app.role.RoleManager
 import android.app.supervision.flags.Flags
 import android.content.BroadcastReceiver
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
@@ -39,6 +40,7 @@ import com.android.settings.supervision.shared.hasNecessarySupervisionComponent
 import com.android.settingslib.collapsingtoolbar.R.drawable.settingslib_expressive_icon_back as EXPRESSIVE_BACK_ICON
 import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.drawer.CategoryKey.CATEGORY_SUPERVISION
+import com.android.settingslib.drawer.TileUtils
 import com.android.settingslib.supervision.SupervisionLog.TAG
 import com.android.settingslib.widget.SettingsThemeHelper
 import kotlinx.coroutines.Dispatchers
@@ -279,6 +281,13 @@ class SupervisionDashboardLoadingActivity : FragmentActivity(), CategoryMixin.Ca
             val applicationInfo = packageInfo.applicationInfo
             if (applicationInfo == null) return
 
+            if (
+                Flags.enableSupervisionPackageUsageApis() &&
+                    Flags.enableSupervisionSettingsSessionUpdates()
+            ) {
+                disableInjectedAppLimitsComponent()
+            }
+
             if (!applicationInfo.enabled) {
                 packageManager.setApplicationEnabledSetting(
                     supervisionPackage,
@@ -303,6 +312,34 @@ class SupervisionDashboardLoadingActivity : FragmentActivity(), CategoryMixin.Ca
         } else {
             client.getCachedPreferenceData(listOf(promoKey))[promoKey] != null ||
                 client.getCachedPreferenceData(listOf(aocKey))[aocKey] != null
+        }
+    }
+
+    private fun disableInjectedAppLimitsComponent() {
+        try {
+            val intent =
+                Intent(TileUtils.IA_SETTINGS_ACTION).apply { setPackage(supervisionPackage) }
+            val resolveInfos =
+                packageManager.queryIntentActivities(intent, PackageManager.GET_META_DATA)
+            for (resolveInfo in resolveInfos) {
+                val activityInfo = resolveInfo.activityInfo
+                val metaData = activityInfo.metaData
+                if (
+                    metaData != null &&
+                        metaData.getString(TileUtils.META_DATA_PREFERENCE_KEYHINT) ==
+                            "supervision.features.app_limits"
+                ) {
+                    val componentName = ComponentName(activityInfo.packageName, activityInfo.name)
+                    packageManager.setComponentEnabledSetting(
+                        componentName,
+                        PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                        PackageManager.DONT_KILL_APP,
+                    )
+                    break
+                }
+            }
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to disable injected App Limits component", e)
         }
     }
 }
