@@ -73,7 +73,12 @@ class AppLockListModel(
 
     /**
      * Transforms the input flows of userId and application list into a flow of [AppLockRecord]s.
-     * Filters out applications that do not support App Lock.
+     * Filters out applications that neither support App Lock nor currently have App Lock enabled.
+     *
+     * Apps that currently have App Lock enabled are included even if they are no longer supported
+     * (e.g. apps that become headless or OEM-exempt after a system update) to ensure users always
+     * have a way to disable App Lock for them. Once disabled, they will not be displayed on
+     * subsequent visits.
      *
      * We combine the recent apps flow with [appListFlow] to ensure the list is reloaded when the
      * framework triggers a reload (e.g. on package change events).
@@ -88,7 +93,7 @@ class AppLockListModel(
     ): Flow<List<AppLockRecord>> =
         repository.getRecentAppsFlow(userIdFlow).combine(appListFlow) { recentApps, appList ->
             appList.mapNotNull { app ->
-                if (app.isAppLockSupported) {
+                if (app.isAppLockSupported || app.isAppLockEnabled) {
                     val label = app.loadLabel(context.packageManager).toString()
                     AppLockRecord(
                         app = app,

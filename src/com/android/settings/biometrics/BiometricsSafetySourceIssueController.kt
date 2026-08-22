@@ -109,20 +109,35 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         val userHandle = Process.myUserHandle()
         val userId = userHandle.identifier
 
+        if (isImpressionCapped(userId)) {
+            return false
+        }
+
         val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
         val prefs = userContext.getSharedPreferences(SHARED_PREFERENCE_NAME, Context.MODE_PRIVATE)
         val lastDismissMillis = prefs.getLong(KEY_LAST_DISMISS_TIME, 0L)
+        val dismissCount = prefs.getInt(KEY_DISMISS_COUNT, 0)
 
         if (lastDismissMillis > 0) {
             val lastDismissTime = Instant.ofEpochMilli(lastDismissMillis)
             val now = Instant.now(clock)
             val timePassed = Duration.between(lastDismissTime, now)
+            val snoozeDuration = getSnoozeDurationForDismissCount(dismissCount)
 
-            if (timePassed >= SNOOZE_DURATION) {
+            if (timePassed >= snoozeDuration) {
                 return true
             }
         }
         return false
+    }
+
+    private fun getSnoozeDurationForDismissCount(dismissCount: Int): Duration {
+        return when (dismissCount) {
+            1 -> SNOOZE_DURATION_FIRST
+            2 -> SNOOZE_DURATION_SECOND
+            3 -> SNOOZE_DURATION_THIRD
+            else -> SNOOZE_DURATION_THIRD
+        }
     }
 
     /** Clears the snooze (dismissal) state. */
@@ -132,10 +147,33 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
 
         val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
         val prefs = userContext.getSharedPreferences(SHARED_PREFERENCE_NAME, Context.MODE_PRIVATE)
-        if (prefs.contains(KEY_LAST_DISMISS_TIME)) {
-            Log.d(TAG, "Clearing snooze state for user $userId.")
-            prefs.edit().remove(KEY_LAST_DISMISS_TIME).apply()
-        }
+        Log.d(TAG, "Clearing snooze state for user $userId.")
+        prefs.edit()
+            .remove(KEY_LAST_DISMISS_TIME)
+            .remove(KEY_DISMISS_COUNT)
+            .apply()
+    }
+
+    /** Clears the current snooze timestamp, preserving dismissal count. */
+    open fun clearCurrentSnoozeState() {
+        val userHandle = Process.myUserHandle()
+        val userId = userHandle.identifier
+
+        val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
+        val prefs = userContext.getSharedPreferences(SHARED_PREFERENCE_NAME, Context.MODE_PRIVATE)
+        Log.d(TAG, "Clearing current snooze timestamp for user $userId.")
+        prefs.edit()
+            .remove(KEY_LAST_DISMISS_TIME)
+            .apply()
+    }
+
+    /** Returns whether the user has exceeded the maximum dismissal count. */
+    @VisibleForTesting
+    fun isImpressionCapped(userId: Int = Process.myUserHandle().identifier): Boolean {
+        val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
+        val prefs = userContext.getSharedPreferences(SHARED_PREFERENCE_NAME, Context.MODE_PRIVATE)
+        val dismissCount = prefs.getInt(KEY_DISMISS_COUNT, 0)
+        return dismissCount >= MAX_DISMISS_COUNT
     }
 
     private fun isUserEligibleForBiometricWarnings(userId: Int): Boolean {
@@ -146,6 +184,10 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         }
         if (screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(userId)) {
             Log.d(TAG, "Skip for $userId: eligible for screen lock safety issue")
+            return false
+        }
+        if (isImpressionCapped(userId)) {
+            Log.d(TAG, "Skip for $userId: Exceeded maximum dismiss count")
             return false
         }
         return true
@@ -389,8 +431,12 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         const val ACTION_SET_FACE_UNLOCK = "SetFaceUnlockActionId"
         const val ACTION_SET_FINGERPRINT_UNLOCK = "SetFingerprintUnlockActionId"
         private const val SHARED_PREFERENCE_NAME = "BiometricSafetyIssue"
-        private const val KEY_LAST_DISMISS_TIME = "last_dismiss_time"
-        private val SNOOZE_DURATION = Duration.ofDays(30)
+        const val KEY_LAST_DISMISS_TIME = "last_dismiss_time"
+        const val KEY_DISMISS_COUNT = "dismiss_count"
+        const val MAX_DISMISS_COUNT = 4
+        private val SNOOZE_DURATION_FIRST = Duration.ofDays(7)
+        private val SNOOZE_DURATION_SECOND = Duration.ofDays(14)
+        private val SNOOZE_DURATION_THIRD = Duration.ofDays(30)
 
         /** Handles the dismissal of the biometric safety issue. */
         @JvmStatic
@@ -400,7 +446,11 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
             val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
             val prefs = userContext.getSharedPreferences(SHARED_PREFERENCE_NAME, Context.MODE_PRIVATE)
             val now = Instant.now(clock).toEpochMilli()
-            prefs.edit().putLong(KEY_LAST_DISMISS_TIME, now).commit()
+            val currentCount = prefs.getInt(KEY_DISMISS_COUNT, 0)
+            prefs.edit()
+                .putLong(KEY_LAST_DISMISS_TIME, now)
+                .putInt(KEY_DISMISS_COUNT, currentCount + 1)
+                .commit()
         }
     }
 }

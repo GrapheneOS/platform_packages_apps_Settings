@@ -504,8 +504,9 @@ public class FingerprintSafetySourceTest {
         FingerprintSafetySource.setSafetySourceData(
                 mApplicationContext, EVENT_SOURCE_STATE_CHANGED);
 
-        // Verify we clear the snooze state!
-        verify(provider).clearSnoozeState();
+        // Verify we clear the current snooze timestamp (not entire snooze history)
+        verify(provider).clearCurrentSnoozeState();
+        verify(provider, never()).clearSnoozeState();
 
         // Verify we send a null data package FIRST to reset Safety Center memory
         verify(mSafetyCenterManagerWrapper).setSafetySourceData(any(),

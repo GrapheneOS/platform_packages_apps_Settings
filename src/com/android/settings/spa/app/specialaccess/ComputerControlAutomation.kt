@@ -171,7 +171,12 @@ fun <T> T.runIfComputerControlEnabled(block: T.() -> T): T {
     if (!SpaEnvironmentFactory.isReady()) return this
     val context = SpaEnvironmentFactory.instance.appContext
     val hasFeature = context.packageManager.hasSystemFeature(FEATURE_COMPUTER_CONTROL)
-    if (android.companion.virtualdevice.flags.Flags.computerControlAccess() && hasFeature) {
+    if (
+        android.companion.virtualdevice.flags.Flags.computerControlAccess() &&
+            !(android.companion.virtualdevice.flags.Flags.computerControlConsentMigration() &&
+                android.permission.flags.Flags.appInteractionAccessControlEnabled()) &&
+            hasFeature
+    ) {
         return block()
     }
     return this

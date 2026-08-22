@@ -185,7 +185,12 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
 
         Category(title = stringResource(R.string.ai_assist_category)) {
             PersonalContextAppPreference(app)
-            if (android.companion.virtualdevice.flags.Flags.computerControlAccess()) {
+            if (
+                android.companion.virtualdevice.flags.Flags.computerControlAccess() &&
+                    !(android.companion.virtualdevice.flags.Flags
+                        .computerControlConsentMigration() &&
+                        android.permission.flags.Flags.appInteractionAccessControlEnabled())
+            ) {
                 ComputerControlTargetAppPageProvider.InfoPageEntryItem(app)
             }
         }
@@ -205,7 +210,12 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
 
         Category(title = stringResource(R.string.advanced_apps)) {
             ManageAgentAppInteractionAccessPreference(app)
-            if (android.companion.virtualdevice.flags.Flags.computerControlAccess()) {
+            if (
+                android.companion.virtualdevice.flags.Flags.computerControlAccess() &&
+                    !(android.companion.virtualdevice.flags.Flags
+                        .computerControlConsentMigration() &&
+                        android.permission.flags.Flags.appInteractionAccessControlEnabled())
+            ) {
                 ComputerControlAutomationAppListProvider.InfoPageEntryItem(app)
             }
             if (com.android.hardware.input.Flags.enablePoemInputCustomization()) {

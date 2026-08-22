@@ -90,10 +90,12 @@ class BiometricsSafetyReceiverTest {
 
         receiver.onReceive(appContext, intent)
 
-        // Verify SharedPreferences has dismissal timestamp
+        // Verify SharedPreferences has dismissal timestamp and incremented count
         val prefs = userContext.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
         val dismissTime = prefs.getLong("last_dismiss_time", 0L)
+        val dismissCount = prefs.getInt("dismiss_count", 0)
         assertThat(dismissTime).isEqualTo(currentTime)
+        assertThat(dismissCount).isEqualTo(1)
     }
 
     @Test

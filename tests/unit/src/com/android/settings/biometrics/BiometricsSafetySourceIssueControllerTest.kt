@@ -253,14 +253,16 @@ class BiometricsSafetySourceIssueControllerTest {
     }
 
     @Test
-    fun getIssue_dismissedWithin30Days_returnsActiveIssue() {
+    fun getIssue_dismissedWithinLimit_returnsActiveIssue() {
         setupHardware(true, true)
         setupEnrollment(false, false)
 
-        // Simulate dismissal 10 days ago (snooze active)
         val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
-        val dismissTime = currentTime - Duration.ofDays(10).toMillis()
-        prefs.edit().putLong("last_dismiss_time", dismissTime).apply()
+        val dismissTime = currentTime - Duration.ofDays(3).toMillis()
+        prefs.edit()
+            .putLong("last_dismiss_time", dismissTime)
+            .putInt("dismiss_count", 1)
+            .apply()
 
         // Call should return the active issue (not null) to let SC manage state
         val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
@@ -268,47 +270,198 @@ class BiometricsSafetySourceIssueControllerTest {
 
         // Preference should remain intact
         assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(dismissTime)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(1)
     }
 
     @Test
-    fun isSnoozeExpired_snoozeActive_returnsFalseAndKeepsPref() {
+    fun getIssue_exceededMaxDismissCount_returnsNull() {
         setupHardware(true, true)
         setupEnrollment(false, false)
 
         val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
-        val dismissTime = currentTime - Duration.ofDays(10).toMillis()
-        prefs.edit().putLong("last_dismiss_time", dismissTime).apply()
+        prefs.edit()
+            .putLong("last_dismiss_time", currentTime)
+            .putInt("dismiss_count", 4)
+            .apply()
 
-        val expired = controller.isSnoozeExpired()
-
-        assertThat(expired).isFalse()
-        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(dismissTime)
+        // Permanently suppressed when dismiss count exceeds max (3)
+        val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
+        assertThat(issue).isNull()
     }
 
     @Test
-    fun isSnoozeExpired_snoozeExpired_returnsTrueAndKeepsPref() {
+    fun isSnoozeExpired_firstDismiss_7DaysInterval() {
         setupHardware(true, true)
         setupEnrollment(false, false)
 
         val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
-        val dismissTime = currentTime - Duration.ofDays(31).toMillis()
-        prefs.edit().putLong("last_dismiss_time", dismissTime).apply()
 
-        val expired = controller.isSnoozeExpired()
+        // 6 days passed -> not expired
+        val dismissTime6d = currentTime - Duration.ofDays(6).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime6d).putInt("dismiss_count", 1).apply()
+        assertThat(controller.isSnoozeExpired()).isFalse()
 
-        assertThat(expired).isTrue()
-        // Pure query: preference should remain intact!
-        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(dismissTime)
+        // 7 days passed -> expired
+        val dismissTime7d = currentTime - Duration.ofDays(7).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime7d).putInt("dismiss_count", 1).apply()
+        assertThat(controller.isSnoozeExpired()).isTrue()
     }
 
     @Test
-    fun clearSnoozeState_clearsPreference() {
+    fun isSnoozeExpired_secondDismiss_14DaysInterval() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+
         val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
-        prefs.edit().putLong("last_dismiss_time", currentTime).apply()
+
+        // 13 days passed -> not expired
+        val dismissTime13d = currentTime - Duration.ofDays(13).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime13d).putInt("dismiss_count", 2).apply()
+        assertThat(controller.isSnoozeExpired()).isFalse()
+
+        // 14 days passed -> expired
+        val dismissTime14d = currentTime - Duration.ofDays(14).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime14d).putInt("dismiss_count", 2).apply()
+        assertThat(controller.isSnoozeExpired()).isTrue()
+    }
+
+    @Test
+    fun isSnoozeExpired_thirdDismiss_30DaysInterval() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+
+        // 29 days passed -> not expired
+        val dismissTime29d = currentTime - Duration.ofDays(29).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime29d).putInt("dismiss_count", 3).apply()
+        assertThat(controller.isSnoozeExpired()).isFalse()
+
+        // 30 days passed -> expired (final resurfacing)
+        val dismissTime30d = currentTime - Duration.ofDays(30).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime30d).putInt("dismiss_count", 3).apply()
+        assertThat(controller.isSnoozeExpired()).isTrue()
+    }
+
+    @Test
+    fun isSnoozeExpired_exceededMaxDismissCount_returnsFalse() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        val dismissTime = currentTime - Duration.ofDays(35).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime).putInt("dismiss_count", 4).apply()
+
+        // Permanently suppressed
+        assertThat(controller.isSnoozeExpired()).isFalse()
+    }
+
+    @Test
+    fun isImpressionCapped_returnsTrueWhenCountReachesMaxDismissCount() {
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+
+        prefs.edit().putInt("dismiss_count", 3).apply()
+        assertThat(controller.isImpressionCapped()).isFalse()
+
+        prefs.edit().putInt("dismiss_count", 4).apply()
+        assertThat(controller.isImpressionCapped()).isTrue()
+    }
+
+    @Test
+    fun clearSnoozeState_clearsBothTimestampAndCount() {
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        prefs.edit()
+            .putLong("last_dismiss_time", currentTime)
+            .putInt("dismiss_count", 2)
+            .apply()
 
         controller.clearSnoozeState()
 
         assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(0L)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(0)
+    }
+
+    @Test
+    fun clearCurrentSnoozeState_clearsTimestampAndKeepsCount() {
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        prefs.edit()
+            .putLong("last_dismiss_time", currentTime)
+            .putInt("dismiss_count", 2)
+            .apply()
+
+        controller.clearCurrentSnoozeState()
+
+        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(0L)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(2)
+    }
+
+    @Test
+    fun scenario_missingScreenLock_to_eligible_to_dismiss_to_fix() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+
+        // 1. Missing screen lock -> not eligible for biometric warning
+        `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt()))
+            .thenReturn(true)
+        assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
+            .isNull()
+
+        // 2. User sets screen lock -> becomes eligible, gets safety issue
+        `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt()))
+            .thenReturn(false)
+        val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
+        assertThat(issue).isNotNull()
+
+        // 3. User dismisses -> recorded in SharedPreferences
+        val userId = Process.myUserHandle().identifier
+        BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(1)
+
+        // 4. Before snooze (6 days) -> not expired
+        `when`(clock.instant()).thenReturn(Instant.ofEpochMilli(currentTime + Duration.ofDays(6).toMillis()))
+        assertThat(controller.isSnoozeExpired()).isFalse()
+
+        // 5. After snooze (7 days) -> expired
+        `when`(clock.instant()).thenReturn(Instant.ofEpochMilli(currentTime + Duration.ofDays(7).toMillis()))
+        assertThat(controller.isSnoozeExpired()).isTrue()
+
+        // 6. Resurfaced -> clearCurrentSnoozeState resets isSnoozeExpired but retains count
+        controller.clearCurrentSnoozeState()
+        assertThat(controller.isSnoozeExpired()).isFalse()
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(1)
+
+        // 7. User enrolls biometrics -> problem fixed, clearSnoozeState called
+        setupEnrollment(true, false)
+        controller.clearSnoozeState()
+        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(0L)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(0)
+        assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
+            .isNull()
+    }
+
+    @Test
+    fun scenario_impressionCapped_permanentlySuppressed() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+        val userId = Process.myUserHandle().identifier
+
+        // Dismissals 1, 2, 3
+        BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+        BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+        BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+
+        // Within limit: issue is present, impression not capped
+        assertThat(controller.isImpressionCapped()).isFalse()
+        assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)).isNotNull()
+
+        // 4th dismissal -> exceeds limit
+        BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+        assertThat(controller.isImpressionCapped()).isTrue()
+
+        // Permanently suppressed: getSafetySourceIssue returns null, isSnoozeExpired returns false
+        assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)).isNull()
+        assertThat(controller.isSnoozeExpired()).isFalse()
     }
 
     @Test
@@ -322,25 +475,25 @@ class BiometricsSafetySourceIssueControllerTest {
     }
 
     @Test
-    fun handleDismiss_writesTimestampToSharedPreferences() {
+    fun handleDismiss_writesTimestampAndIncrementsCount() {
         val userId = Process.myUserHandle().identifier
 
-        // Verify initially empty
-        val initialTime =
-            context
-                .getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
-                .getLong("last_dismiss_time", 0L)
-        assertThat(initialTime).isEqualTo(0L)
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(0L)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(0)
 
-        // Trigger dismiss passing our mock clock!
+        // 1st dismiss
         BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(currentTime)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(1)
 
-        // Verify exact mock timestamp is written!
-        val dismissTime =
-            context
-                .getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
-                .getLong("last_dismiss_time", 0L)
-        assertThat(dismissTime).isEqualTo(currentTime)
+        // 2nd dismiss
+        BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(2)
+
+        // 3rd dismiss
+        BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+        assertThat(prefs.getInt("dismiss_count", 0)).isEqualTo(3)
     }
 
     @Test

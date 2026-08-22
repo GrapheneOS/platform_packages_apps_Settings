@@ -113,7 +113,8 @@ public class AccessibilitySettings extends DashboardFragment implements
         }
     };
 
-    private final PackageMonitor mSettingsPackageMonitor = new PackageMonitor() {
+    @VisibleForTesting
+    final PackageMonitor mSettingsPackageMonitor = new PackageMonitor() {
         @Override
         public void onPackageAdded(String packageName, int uid) {
             sendUpdate();

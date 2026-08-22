@@ -17,6 +17,10 @@
 package com.android.settings.accessibility;
 
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.SOFTWARE;
+import static com.android.internal.accessibility.util.AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM;
+import static com.android.settings.accessibility.AccessibilitySettings.CATEGORY_CAMERA;
+import static com.android.settings.accessibility.AccessibilitySettings.CATEGORY_DOWNLOADED_SERVICES;
+import static com.android.settings.accessibility.AccessibilitySettings.CATEGORY_INTERACTION_CONTROL;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -50,7 +54,6 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.test.core.app.ApplicationProvider;
 
-import com.android.internal.accessibility.util.AccessibilityUtils;
 import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.testutils.FakeFeatureFactory;
@@ -62,7 +65,6 @@ import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal;
 import com.android.settings.testutils.shadow.ShadowUserManager;
-import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.search.SearchIndexableRaw;
 import com.android.settingslib.testutils.shadow.ShadowColorDisplayManager;
@@ -384,11 +386,7 @@ public class AccessibilitySettingsTest {
 
         mFragment.onContentChanged();
 
-        RestrictedPreference preference = mFragment.getPreferenceScreen().findPreference(
-                SERVICE_COMPONENT_NAME.flattenToString());
-
-        assertThat(preference).isNotNull();
-
+        assertThat(getServicePreference(SERVICE_COMPONENT_NAME)).isNotNull();
     }
 
     @Test
@@ -404,35 +402,31 @@ public class AccessibilitySettingsTest {
         mFragment.onStart();
         mFragment.onResume();
 
-        RestrictedPreference preference = mFragment.getPreferenceScreen().findPreference(
-                SERVICE_COMPONENT_NAME.flattenToString());
-
-        assertThat(preference).isNotNull();
-
+        assertThat(getServicePreference(SERVICE_COMPONENT_NAME)).isNotNull();
     }
 
     @Test
     public void testAccessibilityMenuInSystem_IncludedInInteractionControl() {
         mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
                 List.of(Objects.requireNonNull(getMockAccessibilityServiceInfo(
-                        AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM,
+                        ACCESSIBILITY_MENU_IN_SYSTEM,
                         /*isSystemApp=*/ true))));
         setupFragment();
 
-        assertThat(getPreferenceCategory(AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM))
-                .isEqualTo(AccessibilitySettings.CATEGORY_INTERACTION_CONTROL);
+        assertThat(getPreferenceCategory(ACCESSIBILITY_MENU_IN_SYSTEM))
+                .isEqualTo(CATEGORY_INTERACTION_CONTROL);
     }
 
     @Test
     public void testNonPreinstalledApp_IncludedInDownloadedCategory() {
         mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
                 List.of(Objects.requireNonNull(getMockAccessibilityServiceInfo(
-                        AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM,
+                        ACCESSIBILITY_MENU_IN_SYSTEM,
                         /*isSystemApp=*/ false))));
         setupFragment();
 
-        assertThat(getPreferenceCategory(AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM))
-                .isEqualTo(AccessibilitySettings.CATEGORY_DOWNLOADED_SERVICES);
+        assertThat(getPreferenceCategory(ACCESSIBILITY_MENU_IN_SYSTEM))
+                .isEqualTo(CATEGORY_DOWNLOADED_SERVICES);
     }
 
     @Test
@@ -440,9 +434,7 @@ public class AccessibilitySettingsTest {
         mShadowAccessibilityManager.setInstalledAccessibilityServiceList(List.of());
         setupFragment();
 
-        final RestrictedPreference pref = mFragment.getPreferenceScreen().findPreference(
-                AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM.flattenToString());
-        assertThat(pref).isNull();
+        assertThat(getServicePreference(ACCESSIBILITY_MENU_IN_SYSTEM)).isNull();
     }
 
     @Test
@@ -480,8 +472,8 @@ public class AccessibilitySettingsTest {
     @Test
     public void updatePreferenceCategoryVisibility_childVisible_categoryVisible() {
         setupFragment();
-        PreferenceCategory category = mFragment.getPreferenceScreen().findPreference(
-                AccessibilitySettings.CATEGORY_CAMERA);
+        PreferenceCategory category = mFragment.getPreferenceScreen()
+                .findPreference(CATEGORY_CAMERA);
         category.removeAll();
 
         Preference pref = new Preference(mContext);
@@ -496,8 +488,8 @@ public class AccessibilitySettingsTest {
     @Test
     public void updatePreferenceCategoryVisibility_childInvisible_categoryHidden() {
         setupFragment();
-        PreferenceCategory category = mFragment.getPreferenceScreen().findPreference(
-                AccessibilitySettings.CATEGORY_CAMERA);
+        PreferenceCategory category = mFragment.getPreferenceScreen()
+                .findPreference(CATEGORY_CAMERA);
         category.removeAll();
 
         Preference pref = new Preference(mContext);
@@ -512,13 +504,41 @@ public class AccessibilitySettingsTest {
     @Test
     public void updatePreferenceCategoryVisibility_emptyCategory_categoryHidden() {
         setupFragment();
-        PreferenceCategory category = mFragment.getPreferenceScreen().findPreference(
-                AccessibilitySettings.CATEGORY_CAMERA);
+        PreferenceCategory category = mFragment.getPreferenceScreen()
+                .findPreference(CATEGORY_CAMERA);
         category.removeAll();
 
         mFragment.updatePreferenceCategoryVisibility(AccessibilitySettings.CATEGORY_CAMERA);
 
         assertThat(category.isVisible()).isFalse();
+    }
+
+    @Test
+    public void packageMonitor_onPackageAdded_triggersServicePreferenceUpdate() {
+        setupFragment();
+        assertThat(getServicePreference(SERVICE_COMPONENT_NAME)).isNull();
+
+        mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
+                List.of(mServiceInfo));
+        mFragment.mSettingsPackageMonitor.onPackageAdded(PACKAGE_NAME, 10001);
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
+
+        assertThat(getServicePreference(SERVICE_COMPONENT_NAME)).isNotNull();
+    }
+
+    @Test
+    public void packageMonitor_onPackageRemoved_triggersServicePreferenceUpdate() {
+        mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
+                List.of(mServiceInfo));
+        setupFragment();
+        assertThat(getServicePreference(SERVICE_COMPONENT_NAME)).isNotNull();
+
+        mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
+                new java.util.ArrayList<>());
+        mFragment.mSettingsPackageMonitor.onPackageRemoved(PACKAGE_NAME, 10001);
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
+
+        assertThat(getServicePreference(SERVICE_COMPONENT_NAME)).isNull();
     }
 
     @Test
@@ -550,9 +570,13 @@ public class AccessibilitySettingsTest {
         assertThat(servicePref).isNotNull();
         assertThat(activityPref).isNotNull();
     }
+
     private String getPreferenceCategory(ComponentName componentName) {
-        return mFragment.getPreferenceScreen().findPreference(
-                componentName.flattenToString()).getParent().getKey();
+        return getServicePreference(componentName).getParent().getKey();
+    }
+
+    private Preference getServicePreference(ComponentName componentName) {
+        return mFragment.getPreferenceScreen().findPreference(componentName.flattenToString());
     }
 
     private AccessibilityServiceInfo getMockAccessibilityServiceInfo(ComponentName componentName) {

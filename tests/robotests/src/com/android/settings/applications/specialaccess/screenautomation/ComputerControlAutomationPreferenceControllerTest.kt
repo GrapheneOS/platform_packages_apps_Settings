@@ -20,9 +20,6 @@ import android.content.Context
 import android.content.pm.PackageManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
-import android.platform.test.annotations.RequiresFlagsEnabled
-import android.platform.test.flag.junit.CheckFlagsRule
-import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.preference.Preference
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -52,8 +49,6 @@ import org.mockito.kotlin.whenever
 @RunWith(AndroidJUnit4::class)
 class ComputerControlAutomationPreferenceControllerTest {
 
-    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
-
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     @get:Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
@@ -78,7 +73,10 @@ class ComputerControlAutomationPreferenceControllerTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS)
+    @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS)
+    @DisableFlags(
+        android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_CONSENT_MIGRATION
+    )
     fun computerControlFlagEnabled_mapContainsComputerControl() {
         val field: Field =
             SettingsActivityUtil::class
@@ -91,12 +89,9 @@ class ComputerControlAutomationPreferenceControllerTest {
 
     @Test
     @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS)
-    fun getAvailabilityStatus_flagEnabled_isAvailable() {
-        assertThat(controller.availabilityStatus).isEqualTo(BasePreferenceController.AVAILABLE)
-    }
-
-    @Test
-    @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS)
+    @DisableFlags(
+        android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_CONSENT_MIGRATION
+    )
     fun getAvailabilityStatus_flagEnabled_featureDisabled_isUnsupported() {
         whenever(packageManager.hasSystemFeature(FEATURE_COMPUTER_CONTROL)).thenReturn(false)
         assertThat(controller.availabilityStatus)
@@ -106,6 +101,39 @@ class ComputerControlAutomationPreferenceControllerTest {
     @Test
     @DisableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS)
     fun getAvailabilityStatus_flagDisabled_isUnsupported() {
+        assertThat(controller.availabilityStatus)
+            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
+    }
+
+    @Test
+    @EnableFlags(
+        android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS,
+        android.permission.flags.Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED,
+    )
+    @DisableFlags(
+        android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_CONSENT_MIGRATION
+    )
+    fun getAvailabilityStatus_consentMigrationDisabled_isAvailable() {
+        assertThat(controller.availabilityStatus).isEqualTo(BasePreferenceController.AVAILABLE)
+    }
+
+    @Test
+    @EnableFlags(
+        android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS,
+        android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_CONSENT_MIGRATION,
+    )
+    @DisableFlags(android.permission.flags.Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
+    fun getAvailabilityStatus_appInteractionDisabled_isAvailable() {
+        assertThat(controller.availabilityStatus).isEqualTo(BasePreferenceController.AVAILABLE)
+    }
+
+    @Test
+    @EnableFlags(
+        android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS,
+        android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_CONSENT_MIGRATION,
+        android.permission.flags.Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED,
+    )
+    fun getAvailabilityStatus_consentMigrationFlagEnabled_isUnsupported() {
         assertThat(controller.availabilityStatus)
             .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
     }
