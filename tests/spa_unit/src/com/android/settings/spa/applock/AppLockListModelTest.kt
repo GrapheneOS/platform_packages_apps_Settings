@@ -98,6 +98,13 @@ class AppLockListModelTest {
             uid = 1010001
             isAppLockSupported = true
         }
+    private val app4_notSupported_enabled =
+        ApplicationInfo().apply {
+            packageName = "com.app4"
+            uid = 10004
+            isAppLockSupported = false
+            isAppLockEnabled = true
+        }
 
     @Before
     fun setUp() {
@@ -130,15 +137,17 @@ class AppLockListModelTest {
     }
 
     @Test
-    fun transform_filtersSupportedApps() = runTest {
+    fun transform_filtersSupportedOrEnabledApps() = runTest {
         val userIdFlow = flowOf(UserHandle.myUserId())
-        val appListFlow = flowOf(listOf(app1_supported, app2_notSupported))
+        val appListFlow =
+            flowOf(listOf(app1_supported, app2_notSupported, app4_notSupported_enabled))
         whenever(repository.getRecentAppsFlow(any())).thenReturn(flowOf(emptyMap()))
 
         val result = model.transform(userIdFlow, appListFlow).first()
 
-        assertThat(result).hasSize(1)
-        assertThat(result[0].app.packageName).isEqualTo(app1_supported.packageName)
+        assertThat(result).hasSize(2)
+        assertThat(result.map { it.app.packageName })
+            .containsExactly(app1_supported.packageName, app4_notSupported_enabled.packageName)
     }
 
     @Test

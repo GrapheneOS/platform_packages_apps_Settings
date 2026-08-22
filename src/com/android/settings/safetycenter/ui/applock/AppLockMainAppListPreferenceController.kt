@@ -61,7 +61,7 @@ import kotlinx.coroutines.launch
  * Preference controller for the list of apps displayed on the App Lock settings page.
  *
  * This controller manages a list of up to [SHOW_APP_COUNT] apps and a "See all apps" preference
- * that displays the total count of apps supporting App Lock.
+ * that displays the total count of apps supporting App Lock or having App Lock enabled.
  *
  * ### App Collection & Sorting:
  * 1. **Recent Apps:** It first attempts to load recently used apps using
@@ -69,7 +69,7 @@ import kotlinx.coroutines.launch
  *    prioritized at the top**, followed by App Lock disabled apps, both sub-sorted by their last
  *    usage time (descending).
  * 2. **Fallback:** If there are fewer than [SHOW_APP_COUNT] recent apps, it fills the remaining
- *    slots with other installed apps that support App Lock.
+ *    slots with other installed apps that support App Lock or have App Lock enabled.
  *
  * ### UI Stability:
  * To avoid a jarring user experience, the list of apps is **kept stable while the user is actively
@@ -98,7 +98,7 @@ constructor(
     // Map of preference key ([APP_LOCK_PREFIX] + packageName) to preference. The key is defined by
     // getAppLockPreferenceKey() method.
     private val appPreferences = mutableMapOf<String, SwitchPreferenceCompat>()
-    private val supportedAppFilter = AppLockSupportedAppFilter()
+    private val displayableAppFilter = AppLockDisplayableAppFilter()
     private val appComparator = AppLockAppComparator()
     @VisibleForTesting internal var recentsUsageMapDeferred: Deferred<Map<String, Long>>? = null
     @VisibleForTesting internal var coroutineScope: CoroutineScope? = null
@@ -228,14 +228,13 @@ constructor(
         val pendingAppLockEnablement = this.pendingAppLockEnablement
         // Prefer the package name returned in the result Intent over pendingAppLockEnablement
         // to prevent race conditions if multiple permission review flows were initiated rapidly.
-        val packageName = packageNameFromResult?.takeIf { it.isNotEmpty() }
-            ?: pendingAppLockEnablement?.packageName
+        val packageName =
+            packageNameFromResult?.takeIf { it.isNotEmpty() }
+                ?: pendingAppLockEnablement?.packageName
 
         // Clear the pending state only if the review that just completed matches the pending
         // target.
-        if (pendingAppLockEnablement != null &&
-            packageName == pendingAppLockEnablement.packageName
-        ) {
+        if (pendingAppLockEnablement?.packageName == packageName) {
             this.pendingAppLockEnablement = null
         }
 
@@ -244,9 +243,7 @@ constructor(
                 mContext.packageManager.setPackageAppLockEnabled(packageName, /* enabled= */ true)
             if (success) {
                 updateAppLockEnabledState(packageName, isEnabled = true)
-            } else if (pendingAppLockEnablement != null &&
-                packageName == pendingAppLockEnablement.packageName
-            ) {
+            } else if (pendingAppLockEnablement?.packageName == packageName) {
                 AppLockResultHelper.showEnablementFailureToast(
                     mContext,
                     pendingAppLockEnablement.packageLabel,
@@ -316,10 +313,10 @@ constructor(
             coroutineScope?.launch {
                 val map = deferred.await()
                 appComparator.recentsUsageMap = map
-                session?.rebuild(supportedAppFilter, appComparator, /* foreground= */ false)
+                session?.rebuild(displayableAppFilter, appComparator, /* foreground= */ false)
             }
         } else {
-            session?.rebuild(supportedAppFilter, appComparator, /* foreground= */ false)
+            session?.rebuild(displayableAppFilter, appComparator, /* foreground= */ false)
         }
     }
 
@@ -373,7 +370,7 @@ constructor(
             for (displayedApp in displayedApps) {
                 val packageName = displayedApp.info?.packageName ?: continue
                 val newEntry = appsByPackageName[packageName]
-                if (newEntry != null && newEntry.info?.isAppLockSupported == true) {
+                if (newEntry != null && displayableAppFilter.filterApp(newEntry)) {
                     updatedDisplayedApps.add(newEntry)
                 }
             }
@@ -597,13 +594,19 @@ constructor(
     }
 
     /**
-     * Filter to only include app entries that support App Lock and are not hidden system modules.
+     * Filter to include app entries that support App Lock or currently have App Lock enabled.
+     *
+     * Apps that currently have App Lock enabled are included even if they are no longer supported
+     * (e.g. apps that become headless or OEM-exempt after a system update) to ensure users always
+     * have a way to disable App Lock for them. Once disabled, they will not be displayed on
+     * subsequent visits.
      */
-    private class AppLockSupportedAppFilter : ApplicationsState.AppFilter {
+    private class AppLockDisplayableAppFilter : ApplicationsState.AppFilter {
         override fun init() {}
 
         override fun filterApp(entry: ApplicationsState.AppEntry): Boolean {
-            return entry.info != null && entry.info.isAppLockSupported
+            return entry.info != null &&
+                (entry.info.isAppLockSupported || entry.info.isAppLockEnabled)
         }
     }
 
@@ -720,10 +723,6 @@ constructor(
         }
     }
 
-    /**
-     * Counter to calculate the total number of installed apps that support App Lock. It updates the
-     * "See all apps" preference title with the formatted count once complete.
-     */
     companion object {
         private const val TAG = "AppLockMainAppListCtrl"
         private val DEBUG = Build.isDebuggable() && Log.isLoggable(TAG, Log.DEBUG)

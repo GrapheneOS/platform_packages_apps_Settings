@@ -56,14 +56,19 @@ constructor(
 
     override fun shouldIncludePkgInRecents(stat: UsageStats, userId: Int): Boolean {
         val appEntry = mApplicationsState.getEntry(stat.packageName, userId)
-        val isSupported = appEntry?.info?.isAppLockSupported ?: false
+        // Apps that currently have App Lock enabled are included even if they are no longer
+        // supported (e.g. apps that become headless or OEM-exempt after a system update) to ensure
+        // users always have a way to disable App Lock for them.
+        val isSupportedOrEnabled =
+            appEntry?.info?.let { it.isAppLockSupported || it.isAppLockEnabled } ?: false
         if (DEBUG) {
             Log.d(
                 TAG,
-                "shouldIncludePkgInRecents: pkg = ${stat.packageName}, isSupported = $isSupported",
+                "shouldIncludePkgInRecents: pkg = ${stat.packageName}, " +
+                    "isSupportedOrEnabled = $isSupportedOrEnabled",
             )
         }
-        return isSupported && super.shouldIncludePkgInRecents(stat, userId)
+        return isSupportedOrEnabled && super.shouldIncludePkgInRecents(stat, userId)
     }
 
     companion object {
