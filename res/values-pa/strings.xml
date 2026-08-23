@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"ਸਿਸਟਮ"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"ਸੇਵਾ ਵਿੱਚ"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"ਸੇਵਾ ਵਿੱਚ ਨਹੀਂ"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"ਰੇਡੀਓ ਬੰਦ"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"ਰੋਮਿੰਗ"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"ਰੋਮਿੰਗ ਨਹੀਂ"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"ਡਿਸਕਨੈਕਟ ਕੀਤਾ"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"ਸੈੱਟਅੱਪ ਦੀ ਲੋੜ ਹੈ"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"ਚਿਹਰੇ ਅਤੇ ਫਿੰਗਰਪ੍ਰਿੰਟਾਂ ਨੂੰ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"ਚਿਹਰੇ ਅਤੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਨੂੰ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"ਅਣਲਾਕ ਕਰਨ ਦੇ ਤਰੀਕੇ"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"ਇਸ ਲਈ ਚਿਹਰੇ ਜਾਂ ਫਿੰਗਰਪ੍ਰਿੰਟ ਦੀ ਵਰਤੋਂ ਕਰੋ"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"ਐਪਾਂ ਵਿੱਚ ਆਪਣੀ ਪਛਾਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"ਚਿਹਰੇ ਦੀ ਵਰਤੋਂ ਕਰ ਕੇ"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"ਆਪਣੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਅਣਲਾਕ ਕਰਨ ਜਾਂ ਆਪਣੀ ਪਛਾਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ ਆਪਣਾ ਚਿਹਰਾ ਵਰਤੋ, ਜਿਵੇਂ ਕਿ ਜਦੋਂ ਤੁਸੀਂ ਐਪਾਂ ਵਿੱਚ ਸਾਈਨ-ਇਨ ਕਰਦੇ ਹੋ ਜਾਂ ਕਿਸੇ ਖਰੀਦ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿੰਦੇ ਹੋ"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਨੂੰ ਅਣਲਾਕ ਕਰਨ ਲਈ ਤੁਹਾਡਾ ਚਿਹਰਾ ਵਰਤਣਾ ਮਜ਼ਬੂਤ ਪੈਟਰਨ, ਪਿੰਨ ਜਾਂ ਪਾਸਵਰਡ ਤੋਂ ਘੱਟ ਸੁਰੱਖਿਅਤ ਹੋ ਸਕਦਾ ਹੈ"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਨੂੰ ਅਣਲਾਕ ਕਰਨ ਲਈ, ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਦਾ ਖੁੱਲ੍ਹਾ ਹੋਣਾ ਲਾਜ਼ਮੀ ਹੈ। ਬਿਹਤਰੀਨ ਨਤੀਜਿਆਂ ਲਈ, ਧੁੱਪ ਦੀਆਂ ਐਨਕਾਂ ਉਤਾਰੋ।"</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"ਅਣਲਾਕ ਕਰਨ ਦੇ ਤਰੀਕੇ"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"ਡੀਵਾਈਸ ਸਕ੍ਰੀਨ ਲਾਕ ਹੀ"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"ਕੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਲਈ ਨਵਾਂ ਲਾਕ ਚੁਣਨਾ ਹੈ?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"ਤੁਹਾਨੂੰ ਅਗਲੀ ਸਕ੍ਰੀਨ \'ਤੇ ਆਪਣੇ ਡੀਵਾਈਸ ਪਿੰਨ, ਪੈਟਰਨ ਜਾਂ ਪਾਸਵਰਡ ਨੂੰ ਦਾਖਲ ਕਰਨ ਦੀ ਲੋੜ ਹੋਵੇਗੀ"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"ਕਾਰਜ ਪ੍ਰੋਫਾਈਲ ਲਈ ਨਵਾਂ ਲਾਕ ਚੁਣੋ"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"ਵਾਧੂ ਸੁਰੱਖਿਆ ਲਈ, ਕੋਈ ਬੈਕਅੱਪ ਸਕ੍ਰੀਨ ਲਾਕ ਸੈੱਟ ਕਰੋ"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"ਆਪਣੀ ਬੈਕਅੱਪ ਸਕ੍ਰੀਨ ਲਾਕ ਵਿਧੀ ਚੁਣੋ"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"ਜੇ ਤੁਸੀਂ ਆਪਣਾ ਸਕ੍ਰੀਨ ਲਾਕ ਭੁੱਲ ਜਾਂਦੇ ਹੋ, ਤਾਂ ਤੁਹਾਡਾ ਆਈ.ਟੀ. ਪ੍ਰਸ਼ਾਸਕ ਇਸਨੂੰ ਰੀਸੈੱਟ ਨਹੀਂ ਕਰ ਸਕਦਾ।"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"ਕੰਮ ਸੰਬੰਧੀ ਐਪਾਂ ਲਈ ਕੋਈ ਵੱਖਰਾ ਲਾਕ ਸੈੱਟ ਕਰੋ"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"ਜੇ ਤੁਸੀਂ ਇਹ ਲਾਕ ਭੁੱਲ ਗਏ ਹੋ, ਤਾਂ ਆਪਣੇ ਆਈ.ਟੀ. ਪ੍ਰਸ਼ਾਸਕ ਨੂੰ ਇਸਨੂੰ ਰੀਸੈੱਟ ਕਰਨ ਲਈ ਕਹੋ"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"ਸਕ੍ਰੀਨ ਲਾਕ ਸੰਬੰਧੀ ਸੈਟਿੰਗਾਂ"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"ਜੇ ਤੁਸੀਂ ਆਪਣਾ ਸਕ੍ਰੀਨ ਲਾਕ ਹਟਾਉਂਦੇ ਹੋ, ਤਾਂ ਫੇਸ ਅਤੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਅਣਲਾਕ ਬੰਦ ਹੋ ਜਾਣਗੇ। ਤੁਹਾਡਾ ਡੀਵਾਈਸ ਗੁੰਮ ਜਾਂ ਚੋਰੀ ਹੋਣ ਦੀ ਸੂਰਤ ਵਿੱਚ ਤੁਹਾਡਾ ਡਾਟਾ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਰਹੇਗਾ।\n\nਪ੍ਰਮਾਣੀਕਰਨ ਦੀ ਲੋੜ ਵਾਲੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਐਪਾਂ, ਜਿਵੇਂ ਕਿ ਚੋਰੀ ਤੋਂ ਸੁਰੱਖਿਆ, ਤੁਹਾਡਾ ਵਾਲੇਟ ਜਾਂ ਟੈਪ ਕਰਕੇ ਭੁਗਤਾਨ ਕਰਨਾ, ਸ਼ਾਇਦ ਸਹੀ ਢੰਗ ਨਾਲ ਕੰਮ ਨਾ ਕਰਨ।"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"ਕੀ ਪ੍ਰੋਫਾਈਲ ਰੱਖਿਆ ਹਟਾਉਣੀ ਹੈ?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"ਡੀਵਾਈਸ ਸੁਰੱਖਿਆ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਤੁਹਾਡੇ ਸਕ੍ਰੀਨ ਲਾਕ ਤੋਂ ਬਗੈਰ ਕੰਮ ਨਹੀਂ ਕਰਨਗੀਆਂ।"</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"ਡੀਵਾਈਸ ਸੁਰੱਖਿਆ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਤੁਹਾਡੇ ਸਕ੍ਰੀਨ ਲਾਕ ਦੇ ਬਿਨਾਂ ਕੰਮ ਨਹੀਂ ਕਰਨਗੀਆਂ।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>ਇਹ ਤੁਹਾਡੇ ਡੀਵਾਈਸ \'ਤੇ ਸਟੋਰ ਕੀਤੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਮਾਡਲ ਨੂੰ ਵੀ ਮਿਟਾ ਦਿੰਦਾ ਹੈ। ਤੁਸੀਂ ਐਪਾਂ ਵਿੱਚ ਪ੍ਰਮਾਣੀਕਰਨ ਲਈ ਆਪਣਾ ਫਿੰਗਰਪ੍ਰਿੰਟ ਨਹੀਂ ਵਰਤ ਸਕੋਗੇ।"</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"ਡੀਵਾਈਸ ਸੁਰੱਖਿਆ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਤੁਹਾਡੇ ਸਕ੍ਰੀਨ ਲਾਕ ਦੇ ਬਿਨਾਂ ਕੰਮ ਨਹੀਂ ਕਰਨਗੀਆਂ।<xliff:g id="EMPTY_LINE">
 
 </xliff:g>ਤੁਹਾਡੇ ਚਿਹਰੇ ਦਾ ਮਾਡਲ ਵੀ ਪੱਕੇ ਤੌਰ \'ਤੇ ਅਤੇ ਸੁਰੱਖਿਅਤ ਤਰੀਕੇ ਨਾਲ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਤੁਸੀਂ ਐਪਾਂ ਵਿੱਚ ਪ੍ਰਮਾਣੀਕਰਨ ਲਈ ਆਪਣਾ ਚਿਹਰਾ ਨਹੀਂ ਵਰਤ ਸਕੋਗੇ।"</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"ਡੀਵਾਈਸ ਸੁਰੱਖਿਆ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਤੁਹਾਡੇ ਸਕ੍ਰੀਨ ਲਾਕ ਦੇ ਬਿਨਾਂ ਕੰਮ ਨਹੀਂ ਕਰਨਗੀਆਂ।<xliff:g id="EMPTY_LINE">
-
-</xliff:g>ਇਹ ਤੁਹਾਡੇ ਡੀਵਾਈਸ \'ਤੇ ਸਟੋਰ ਕੀਤੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਮਾਡਲ ਨੂੰ ਮਿਟਾ ਦਿੰਦਾ ਹੈ। ਤੁਹਾਡੇ ਚਿਹਰੇ ਦਾ ਮਾਡਲ ਵੀ ਪੱਕੇ ਤੌਰ \'ਤੇ ਅਤੇ ਸੁਰੱਖਿਅਤ ਤਰੀਕੇ ਨਾਲ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਤੁਸੀਂ ਐਪਾਂ ਵਿੱਚ ਪ੍ਰਮਾਣੀਕਰਨ ਲਈ ਆਪਣਾ ਚਿਹਰਾ ਜਾਂ ਫਿੰਗਰਪ੍ਰਿੰਟ ਨਹੀਂ ਵਰਤ ਸਕੋਗੇ।"</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"ਤੁਹਾਡੇ ਸਕ੍ਰੀਨ ਲਾਕ ਨੂੰ ਹਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ।<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>ਸੰਪਰਕ-ਰਹਿਤ ਭੁਗਤਾਨ ਦੀ ਸੁਵਿਧਾ ਉਪਲਬਧ ਨਹੀਂ ਹੋਵੇਗੀ।<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"ਸਕ੍ਰੀਨ ਸੇਵਰ"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"ਸਕ੍ਰੀਨ-ਸੇਵਰ"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"ਬੈੱਡਟਾਈਮ ਮੋਡ ਚਾਲੂ ਹੋਣ ਕਰਕੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"ਫ਼ਿਲਹਾਲ ਉਪਲਬਧ ਨਹੀਂ ਹੈ"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"ਸਕ੍ਰੀਨ ਸੇਵਰ ਵਰਤੋ"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"ਚਾਰਜ ਕਰਨ ਵੇਲੇ ਜਾਂ ਡੌਕ ਕੀਤੇ ਹੋਣ ਦੌਰਾਨ"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"ਡੌਕ ਕੀਤੇ ਹੋਣ ਅਤੇ ਚਾਰਜ ਕਰਨ ਦੌਰਾਨ"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"ਤਸਦੀਕ ਕਰੋ"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ਰੱਦ ਕਰੋ"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"ਪਿੰਨ ਨੂੰ ਪਾਸਵਰਡ ਪ੍ਰਬੰਧਕ ਵਿੱਚ ਰੱਖਿਅਤ ਕਰੋ"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"ਸਿਮ ਸੁਰੱਖਿਆ ਸੈਟਿੰਗਾਂ"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"ਸਿਮ ਪਿੰਨ ਲੋੜੀਂਦਾ ਹੈ"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ਈ-ਸਿਮ ਪਿੰਨ ਲੋੜੀਂਦਾ ਹੈ"</string>
@@ -1597,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"ਸਿਮ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ ਪਿੰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"ਸਿਮ ਨੂੰ ਅਣਲਾਕ ਕਰਨ ਲਈ ਡੀਵਾਈਸ ਨੂੰ ਅਣਲਾਕ ਕਰੋ"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"ਸਿਮ ਨੂੰ ਅਣਲਾਕ ਕਰਨ ਲਈ ਪਿੰਨ ਦਾਖਲ ਕਰੋ"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ਸਵੈਚਲਿਤ ਸਿਮ ਸੁਰੱਖਿਆ ਲਈ ਲਾਕ ਸਕ੍ਰੀਨ ਲੋੜੀਂਦੀ ਹੈ, ਫ਼ਿਲਹਾਲ ਸਿਰਫ਼ ਹੱਥੀਂ ਸੁਰੱਖਿਆ ਉਪਲਬਧ ਹੈ"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"ਸਿਮ ਸੁਰੱਖਿਆ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਪਿੰਨ ਦਾਖਲ ਕਰੋ"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"ਆਪਣਾ ਸਿਮ ਪਿੰਨ ਕਿੱਥੇ ਲੱਭਣਾ ਹੈ"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ਜਾਰੀ ਰੱਖਣ ਲਈ ਆਪਣੇ ਮੌਜੂਦਾ ਸਿਮ ਦਾ ਪਿੰਨ ਦਾਖਲ ਕਰੋ"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"ਸਿਮ ਸੁਰੱਖਿਆ ਨੂੰ ਬੰਦ ਕਰਨ ਲਈ ਪਿੰਨ ਦਾਖਲ ਕਰੋ"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ਕੈਰੀਅਰ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਵਰਤੋ"</string>
@@ -1613,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"ਤੁਹਾਡਾ ਡੀਵਾਈਸ ਸਿਮ ਪਿੰਨ ਸੈੱਟ ਕਰਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਵੱਲੋਂ ਡੀਵਾਈਸ ਨੂੰ ਅਣਲਾਕ ਕਰਨ \'ਤੇ ਸਿਮ ਕਾਰਡ ਨੂੰ ਅਣਲਾਕ ਕਰਦਾ ਹੈ"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ਨਵਾਂ ਸਿਮ ਪਿੰਨ ਸੈੱਟ ਕਰੋ"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"ਸਿਮ ਪਿੰਨ 4 ਤੋਂ 8 ਅੰਕਾਂ ਦਾ ਹੋਣਾ ਲਾਜ਼ਮੀ ਹੈ"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"ਸਿਮ ਪਿੰਨ 4 ਤੋਂ 8 ਅੰਕਾਂ ਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ਆਪਣਾ ਸਿਮ ਪਿੰਨ ਮੁੜ-ਦਾਖਲ ਕਰੋ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"ਪਿੰਨ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ਗਲਤ ਪਿੰਨ। # ਕੋਸ਼ਿਸ਼ ਬਾਕੀ ਹੈ।}one{ਗਲਤ ਪਿੰਨ। # ਕੋਸ਼ਿਸ਼ ਬਾਕੀ ਹੈ।}other{ਗਲਤ ਪਿੰਨ। # ਕੋਸ਼ਿਸ਼ਾਂ ਬਾਕੀ ਹਨ।}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"ਹੌਟਸਪੌਟ ਚਾਲੂ ਹੈ, ਟੈਦਰਿੰਗ"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"ਹੌਟਸਪੌਟ ਚਾਲੂ ਹੈ"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"ਟੈਦਰਿੰਗ"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੋਣ \'ਤੇ ਟੈਦਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ ਜਾਂ ਪੋਰਟੇਬਲ ਹੌਟਸਪੌਟ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"ਸਿਰਫ਼ ਹੌਟਸਪੌਟ"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"ਸਿਰਫ਼ USB"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"ਸਿਰਫ਼ ਬਲੂਟੁੱਥ"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"ਜਾਰੀ ਰੱਖੋ"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"ਪੈਟਰਨ ਅਣਲਾਕ ਕਰੋ"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"ਲੁੜੀਂਦਾ ਪੈਟਰਨ"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"ਸਕ੍ਰੀਨ ਨੂੰ ਅਣਲਾਕ ਕਰਨ ਲਈ ਪੈਟਰਨ ਡ੍ਰਾ ਕਰਨਾ ਲਾਜ਼ਮੀ ਹੈ"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"ਪੈਟਰਨ ਨੂੰ ਦਿਖਣਯੋਗ ਬਣਾਓ"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"ਵਿਸਤ੍ਰਿਤ ਪਿੰਨ ਪਰਦੇਦਾਰੀ"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"ਪਿੰਨ ਦਾਖਲ ਕਰਨ ਵੇਲੇ ਐਨੀਮੇਸ਼ਨਾਂ ਨੂੰ ਬੰਦ ਕਰੋ"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"ਪਹੁੰਚਯੋਗਤਾ ਸੈਟਿੰਗਾਂ"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"ਡਿਸਪਲੇ, ਅੰਤਰਕਿਰਿਆ, ਆਡੀਓ"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"ਨਜ਼ਰ ਸੰਬੰਧੀ ਸੈਟਿੰਗਾਂ"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"ਤੁਸੀਂ ਇਸ ਡੀਵਾਈਸ ਨੂੰ ਆਪਣੀਆਂ ਲੋੜਾਂ ਮੁਤਾਬਕ ਵਿਉਂਤਬੱਧ ਕਰ ਸਕਦੇ ਹੋ। ਇਨ੍ਹਾਂ ਪਹੁੰਚਯੋਗਤਾ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਜਾ ਕੇ ਬਦਲਿਆ ਜਾ ਸਕਦਾ ਹੈ।"</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"ਫੌਂਟ ਦਾ ਆਕਾਰ ਬਦਲੋ"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"ਸਕ੍ਰੀਨ ਰੀਡਰ"</string>
     <string name="captions_category_title" msgid="574490148949400274">"ਸੁਰਖੀਆਂ"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"2 ਉਂਗਲਾਂ ਨਾਲ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰੋ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"3 ਉਂਗਲਾਂ ਨਾਲ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰੋ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"ਪਹੁੰਚਯੋਗਤਾ ਬਟਨ"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"ਫ਼ਲੋਟਿੰਗ ਬਟਨ \'ਤੇ ਟੈਪ ਕਰੋ"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"ਪਹੁੰਚਯੋਗਤਾ ਸੰਬੰਧੀ ਇਸ਼ਾਰਾ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਪਹੁੰਚਯੋਗਤਾ ਬਟਨ <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> \'ਤੇ ਟੈਪ ਕਰੋ। ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਿਚਾਲੇ ਸਵਿੱਚ ਕਰਨ ਲਈ, ਪਹੁੰਚਯੋਗਤਾ ਬਟਨ \'ਤੇ ਸਪਰਸ਼ ਕਰ ਕੇ ਰੱਖੋ।"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਤੋਂ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਿਚਾਲੇ ਸਵਿੱਚ ਕਰਨ ਲਈ, ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰ ਕੇ ਦਬਾਈ ਰੱਖੋ।}one{# ਉਂਗਲ ਨਾਲ ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਤੋਂ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਿਚਾਲੇ ਸਵਿੱਚ ਕਰਨ ਲਈ, # ਉਂਗਲ ਨਾਲ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰ ਕੇ ਦਬਾਈ ਰੱਖੋ।}other{# ਉਂਗਲਾਂ ਨਾਲ ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਤੋਂ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਿਚਾਲੇ ਸਵਿੱਚ ਕਰਨ ਲਈ, # ਉਂਗਲਾਂ ਨਾਲ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰ ਕੇ ਦਬਾਈ ਰੱਖੋ।}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ}one{# ਉਂਗਲ ਨਾਲ ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ}other{# ਉਂਗਲਾਂ ਨਾਲ ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਤੁਹਾਡੇ ਵੱਲੋਂ ਡੀਵਾਈਸ ਦਾ ਸੈੱਟਅੱਪ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਇਹ ਸ਼ਾਰਟਕੱਟ ਉਪਲਬਧ ਹੋ ਜਾਵੇਗਾ।}one{# ਉਂਗਲ ਨਾਲ ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਤੁਹਾਡੇ ਵੱਲੋਂ ਡੀਵਾਈਸ ਦਾ ਸੈੱਟਅੱਪ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਇਹ ਸ਼ਾਰਟਕੱਟ ਉਪਲਬਧ ਹੋ ਜਾਵੇਗਾ।}other{# ਉਂਗਲਾਂ ਨਾਲ ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਤੁਹਾਡੇ ਵੱਲੋਂ ਡੀਵਾਈਸ ਦਾ ਸੈੱਟਅੱਪ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਇਹ ਸ਼ਾਰਟਕੱਟ ਉਪਲਬਧ ਹੋ ਜਾਵੇਗਾ।}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ਪਹਿਲੀ ਕਤਾਰ ਦੀ ਕੁੰਜੀ"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"ਕੀ-ਬੋਰਡ ਦੀ ਸਿਖਰਲੀ ਕਤਾਰ ਵਿੱਚ ਪਹੁੰਚਯੋਗਤਾ ਕੁੰਜੀ ਨੂੰ ਦਬਾਓ"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"ਪ੍ਰਮੁੱਖ ਕਤਾਰ ਦੀ ਕੁੰਜੀ"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ਅਵਾਜ਼ ਕੁੰਜੀਆਂ"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ਅਵਾਜ਼ ਕੁੰਜੀਆਂ"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"ਦੋਵੇਂ ਅਵਾਜ਼ ਕੁੰਜੀਆਂ ਨੂੰ ਦਬਾਈ ਰੱਖੋ"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"ਟ੍ਰਿਪਲ ਟੈਪ ਕਰੋ"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"ਸਕ੍ਰੀਨ \'ਤੇ ਤੇਜ਼ੀ ਨਾਲ 3 ਵਾਰ ਟੈਪ ਕਰੋ। ਇਸ ਨਾਲ ਤੁਹਾਡਾ ਡੀਵਾਈਸ ਹੌਲੀ ਹੋ ਸਕਦਾ ਹੈ।"</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"ਟ੍ਰਿਪਲ ਟੈਪ ਕਰੋ"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"ਪਹੁੰਚਯੋਗਤਾ ਬਟਨ ਅਤੇ ਇਸ਼ਾਰੇ ਬਾਰੇ ਹੋਰ ਜਾਣੋ"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"ਪਹੁੰਚਯੋਗਤਾ ਬਟਨ ਦੀ ਵਰਤੋਂ ਕਰਨਾ। ਇਸ਼ਾਰਾ 3-ਬਟਨ ਨੈਵੀਗੇਸ਼ਨ ਦੇ ਨਾਲ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"ਪਹੁੰਚਯੋਗਤਾ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਤੱਕ ਤੁਰੰਤ ਪਹੁੰਚ ਕਰੋ"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;ਸ਼ੁਰੂਆਤ ਕਰਨ ਲਈ&lt;/b&gt;&lt;br/&gt; {0,number,integer}. ਪਹੁੰਚਯੋਗਤਾ ਸੈਟਿੰਗਾਂ \'ਤੇ ਜਾਓ&lt;br/&gt; {1,number,integer}. ਕੋਈ ਵਿਸ਼ੇਸ਼ਤਾ ਚੁਣੋ ਅਤੇ ਸ਼ਾਰਟਕੱਟ ਚੁਣੋ&lt;br/&gt; {2,number,integer}. ਵਿਸ਼ੇਸ਼ਤਾ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਲਈ ਬਟਨ ਨੂੰ ਚੁਣੋ&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"ਟਿਕਾਣਾ"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"ਦੂਜੀਆਂ ਐਪਾਂ \'ਤੇ ਫ਼ਲੋਟਿੰਗ ਬਟਨ"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"ਨੈਵੀਗੇਸ਼ਨ ਵਾਲੀ ਪੱਟੀ"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 ਸਕਿੰਟ"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 ਮਿੰਟ"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 ਮਿੰਟ"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"ਕਾਰਵਾਈ ਕਰਨ ਦਾ ਸਮਾਂ"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"ਕਾਰਵਾਈ ਕਰਨ ਦਾ ਸਮਾਂ"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"ਕਾਰਵਾਈ ਕਰਨ ਦੇ ਸਮੇਂ ਬਾਰੇ ਹੋਰ ਜਾਣੋ"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"ਸਮੇਂ ਸੰਬੰਧੀ ਇਸ ਤਰਜੀਹ ਦਾ ਸਮਰਥਨ ਸਾਰੀਆਂ ਐਪਾਂ ਵੱਲੋਂ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"ਚੁਣੋ ਕਿ ਤੁਹਾਨੂੰ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਕਹਿਣ ਵਾਲੇ ਅਸਥਾਈ ਸੁਨੇਹਿਆਂ ਨੂੰ ਕਿੰਨੀ ਦੇਰ ਤੱਕ ਦਿਖਾਉਣਾ ਹੈ"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"ਸਪਰਸ਼ ਕਰ ਕੇ ਰੱਖਣ ਵਿੱਚ ਦੇਰੀ"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"ਵੱਖ-ਵੱਖ ਵਰਤੋਂ ਲਈ ਥਰਥਰਾਹਟ ਦੀ ਤੀਬਰਤਾ ਨੂੰ ਕੰਟਰੋਲ ਕਰੋ"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"ਚਾਲੂ ਹੈ / ਕਾਲਾਂ, ਸੂਚਨਾਵਾਂ ਅਤੇ ਅਲਾਰਮਾਂ ਲਈ ਥਰਥਰਾਹਟ ਪੱਧਰਾਂ ਨੂੰ ਕੰਟਰੋਲ ਕਰੋ"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"ਕਾਲਾਂ, ਸੂਚਨਾਵਾਂ ਅਤੇ ਅਲਾਰਮਾਂ ਲਈ ਥਰਥਰਾਹਟ ਪੱਧਰਾਂ ਨੂੰ ਬੰਦ ਕਰੋ / ਕੰਟਰੋਲ ਕਰੋ"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"ਸੈਟਿੰਗ ਬੰਦ ਹੈ ਕਿਉਂਕਿ ਡੀਵਾਈਸ ਸ਼ਾਂਤ ਮੋਡ \'ਤੇ ਸੈੱਟ ਹੈ"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"ਕਾਲਾਂ"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"ਸੂਚਨਾਵਾਂ ਅਤੇ ਅਲਾਰਮ"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"ਅੰਤਰਕਿਰਿਆਤਮਕ ਹੈਪਟਿਕਸ"</string>
@@ -2926,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"ਸਕ੍ਰੀਨ ਦੀ ਚਮਕ ਜ਼ਿਆਦਾ ਘੱਟ ਕਰੋ"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"ਜ਼ਿਆਦਾ ਘੱਟ ਚਮਕ ਦਾ ਸ਼ਾਰਟਕੱਟ"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"ਜ਼ਿਆਦਾ ਘੱਟ ਚਮਕ ਬਾਰੇ"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੀ ਚਮਕ ਨੂੰ ਘੱਟ ਕਰੋ, ਤਾਂ ਜੋ ਇਹ ਪੜ੍ਹਨ ਲਈ ਹੋਰ ਸਹਿਜ ਹੋਵੇ"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"ਤੀਬਰਤਾ"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"ਮੱਧਮ"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"ਵਧੇਰੇ ਚਮਕਦਾਰ"</string>
@@ -3138,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"ਪਿਛਲੀ ਵਾਰ ਪੂਰਾ ਚਾਰਜ ਕਰਨ ਤੋਂ ਬਾਅਦ ਬੈਟਰੀ ਦੀ ਵਰਤੋਂ ਦੇ ਵੇਰਵੇ"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ਪਿਛਲੀ ਵਾਰ ਪੂਰਾ ਚਾਰਜ ਕੀਤਾ:"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"ਪੂਰਾ ਚਾਰਜ ਕਰਨ \'ਤੇ ਚੱਲਣ ਦਾ ਲਗਭਗ ਸਮਾਂ"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"ਬਾਕੀ ਬਚੀ ਬੈਟਰੀ ਲਾਈਫ਼ ਅੰਦਾਜ਼ਨ ਹੈ ਅਤੇ ਵਰਤੋਂ ਦੇ ਆਧਾਰ \'ਤੇ ਬਦਲ ਸਕਦੀ ਹੈ"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ਬੈਟਰੀ ਵਰਤੋਂ"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"ਪਿਛਲੀ ਵਾਰ ਪੂਰਾ ਚਾਰਜ ਕਰਨ ਤੋਂ ਬਾਅਦ ਕੋਈ ਵਰਤੋਂ ਨਹੀਂ"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ਪਿਛਲੇ 24 ਘੰਟਿਆਂ ਦੌਰਾਨ ਕੋਈ ਵਰਤੋਂ ਨਹੀਂ"</string>
@@ -3160,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"ਤੁਹਾਡੇ ਨਿੱਤ ਦੇ ਕੰਮਾਂ \'ਤੇ ਆਧਾਰਿਤ"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"ਤੁਹਾਡੇ ਨਿਯਮਬੱਧ ਮੁਤਾਬਕ ਚਾਲੂ ਕੀਤਾ ਜਾਵੇਗਾ"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"ਫ਼ੀਸਦ \'ਤੇ ਆਧਾਰਿਤ"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"ਅਗਲੀ ਵਾਰ ਚਾਰਜ ਤੋਂ ਪਹਿਲਾਂ ਬੈਟਰੀ ਖਤਮ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ \'ਤੇ ਬੈਟਰੀ ਸੇਵਰ ਚਾਲੂ ਹੁੰਦਾ ਹੈ"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"<xliff:g id="PERCENT">%1$s</xliff:g> \'ਤੇ ਚਾਲੂ ਹੋਵੇਗਾ"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"ਕੋਈ ਸਮਾਂ-ਸੂਚੀ ਸੈੱਟ ਕਰੋ"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"ਬੈਟਰੀ ਲਾਈਫ਼ ਵਧਾਓ"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"ਚਾਰਜ ਹੋਣ \'ਤੇ ਬੰਦ ਕਰੋ"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"<xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> \'ਤੇ ਬੰਦ ਕਰੋ"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"ਜਦੋਂ ਤੁਹਾਡੀ ਬੈਟਰੀ <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> ਤੋਂ ਵੱਧ ਚਾਰਜ ਹੋ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਬੈਟਰੀ ਸੇਵਰ ਵਿਸ਼ੇਸ਼ਤਾ ਬੰਦ ਹੋ ਜਾਂਦੀ ਹੈ"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"ਚਾਲੂ ਕਰੋ"</string>
@@ -3246,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"ਪਿਛੋਕੜ"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"ਫੋਰਗ੍ਰਾਊਂਡ"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"ਕੈਚ ਕੀਤੀ"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"ਵੌਇਸ ਇਨਪੁੱਟ ਅਤੇ ਆਊਟਪੁੱਟ"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"ਵੌਇਸ ਇਨਪੁੱਟ &amp; ਆਉਟਪੁੱਟ ਸੈਟਿੰਗਾਂ"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"ਅਵਾਜ਼ੀ ਖੋਜ"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"ਵੌਇਸ ਇਨਪੁੱਟ ਸੈਟਿੰਗਾਂ"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"ਵੌਇਸ ਇਨਪੁੱਟ"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"ਵੌਇਸ ਇਨਪੁੱਟ ਸੇਵਾਵਾਂ"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"ਪੂਰਾ ਹੌਟਵਰਡ ਅਤੇ ਇੰਟਰੈਕਸ਼ਨ"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"ਸਧਾਰਨ ਬੋਲੀ ਤੋਂ ਲਿਖਤ"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"ਇਹ ਵੌਇਸ ਇਨਪੁੱਟ ਸੇਵਾ ਹਮੇਸ਼ਾਂ-ਚਾਲੂ ਵੌਇਸ ਨਿਰੀਖਣ ਪਰਫੌਰਮ ਕਰਨ ਵਿੱਚ ਅਤੇ ਤੁਹਾਡੇ ਵੱਲੋਂ ਵੌਇਸ ਸਮਰਥਿਤ ਐਪਲੀਕੇਸ਼ਨਾਂ ਤੇ ਨਿਯੰਤਰਣ ਪਾਉਣ ਵਿੱਚ ਸਮਰੱਥ ਹੋਵੇਗੀ। ਇਹ <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>ਐਪਲੀਕੇਸ਼ਨ ਤੋਂ ਆਉਂਦੀ ਹੈ। ਕੀ ਇਸ ਸੇਵਾ ਦੀ ਵਰਤੋਂ ਨੂੰ ਚਾਲੂ ਕਰਨਾ ਹੈ?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"ਡੀਵਾਈਸ \'ਤੇ ਪਛਾਣ ਸੈਟਿੰਗਾਂ"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"ਡੀਵਾਈਸ \'ਤੇ ਪਛਾਣ"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"ਡੀਵਾਈਸ \'ਤੇ ਬੋਲੀ ਪਛਾਣ"</string>
@@ -3295,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ 2G ਨੈੱਟਵਰਕਾਂ ਤੋਂ ਬਚਾਉਂਦੀ ਹੈ, ਜੋ ਘੱਟ ਸੁਰੱਖਿਅਤ ਹੁੰਦੇ ਹਨ। ਕੁਝ ਥਾਵਾਂ \'ਤੇ ਇਹ ਕਨੈਕਟੀਵਿਟੀ ਨੂੰ ਸੀਮਤ ਕਰ ਸਕਦੀ ਹੈ। 2G ਹਮੇਸ਼ਾਂ ਐਮਰਜੈਂਸੀ ਕਾਲਾਂ ਲਈ ਉਪਲਬਧ ਰਹਿੰਦਾ ਹੈ, ਪਰ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਜੇ ਤੁਸੀਂ ਅੰਤਰਰਾਸ਼ਟਰੀ ਰੋਮਿੰਗ ਵਿੱਚ ਹੁੰਦੇ ਹੋ, ਤਾਂ ਕਾਲਾਂ ਕਨੈਕਟ ਨਾ ਹੋਣ।"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"ਸਿਮ %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"ਆਪਣੇ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨ \'ਤੇ ਸੁਰੱਖਿਆ ਇਵੈਂਟ ਦੇਖੋ"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਇਵੈਂਟਾਂ ਬਾਰੇ ਜਾਣੋ"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> ਸੁਰੱਖਿਆ ਜਾਣਕਾਰੀ"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"ਇਹ ਇਸ ਸਿਮ \'ਤੇ ਮੌਜੂਦਾ ਕਨੈਕਸ਼ਨ ਲਈ ਇਨਕ੍ਰਿਪਸ਼ਨ ਸਾਈਫਰਾਂ ਦੀ ਰੂਪ-ਰੇਖਾ ਹੈ। ਜੇ ਕਿਸੇ ਖਾਸ ਨੈੱਟਵਰਕ ਜਨਰੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰ ਕੇ ਕਨੈਕਸ਼ਨ ਕਦੇ ਸਥਾਪਤ ਨਹੀਂ ਕੀਤਾ ਗਿਆ ਸੀ, ਤਾਂ ਸਾਈਫਰ ਗੁੰਮ ਹੋ ਸਕਦੇ ਹਨ।"</string>
@@ -3316,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"ਡਾਟਾ ਟ੍ਰਾਂਸਫ਼ਰ (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"ਸਾਈਫ਼ਰ: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nਪੁਸ਼ਟੀਕਰਨ: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"ਲਾਗੂ ਨਹੀਂ"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"ਇਨਕ੍ਰਿਪਟਡ ਨੈੱਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਕੀਤਾ ਗਿਆ"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਟਾਈਮਲਾਈਨ"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"ਤੁਹਾਡੇ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨਾਂ \'ਤੇ ਸੁਰੱਖਿਆ ਇਵੈਂਟਾਂ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ।"</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"ਸਾਰੇ ਸਿਮ"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"ਸ਼ੱਕੀ ਅਗਿਆਤ ਰਿਕਾਰਡਿੰਗ"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"ਸ਼ੱਕੀ IMSI ਰਿਕਾਰਡਿੰਗ"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"ਸ਼ੱਕੀ IMEI ਰਿਕਾਰਡਿੰਗ"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"ਸ਼ੱਕੀ SUCI ਰਿਕਾਰਡਿੰਗ"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"ਅਗਿਆਤ ਨੂੰ ਰਿਕਾਰਡ ਕੀਤਾ ਗਿਆ"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI ਨੂੰ ਰਿਕਾਰਡ ਕੀਤਾ ਗਿਆ"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI ਰਿਕਾਰਡ ਕੀਤਾ ਗਿਆ"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI ਨੂੰ ਰਿਕਾਰਡ ਕੀਤਾ ਗਿਆ"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"ਅਣ-ਇਨਕ੍ਰਿਪਟਡ ਨੈੱਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਕੀਤਾ ਗਿਆ"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"ਨੈੱਟਵਰਕ ਡਾਊਨਗ੍ਰੇਡ"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"ਨੈੱਟਵਰਕ 2G ਡਾਊਨਗ੍ਰੇਡ"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"ਨੈੱਟਵਰਕ 3G ਡਾਊਨਗ੍ਰੇਡ"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"ਨੈੱਟਵਰਕ 4G ਡਾਊਨਗ੍ਰੇਡ"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"ਸੈੱਲ ਟਾਵਰ ਲਾਕ"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"ਸੈਲਿਊਲਰ ਸੇਵਾ ਬਲਾਕਿੰਗ"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"ਸ਼ੱਕੀ ਸੈੱਲ ਟਾਵਰ ਸਰਗਰਮੀ"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"ਨੈੱਟਵਰਕ ਵਿਘਨ"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"ਟਿਕਾਣਾ ਟਰੈਕਿੰਗ"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"ਗੈਰ-ਪੁਸ਼ਟੀਕਿਰਤ SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"ਗੈਰ-ਪ੍ਰਮਾਣਿਤ ਐਮਰਜੈਂਸੀ ਅਲਰਟ"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਾ।"</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"ਪਤਾ ਲੱਗਿਆ।"</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਹੈ ਅਤੇ ਬਲਾਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।"</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ।"</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ।"</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"ਕੋਈ ਹਾਲੀਆ ਸੁਰੱਖਿਆ ਇਵੈਂਟ ਨਹੀਂ"</string>
     <string name="today" msgid="4745902324209127449">"ਅੱਜ"</string>
     <string name="yesterday" msgid="1333394122332676491">"ਬੀਤਿਆ ਕੱਲ੍ਹ"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"ਇਨਕ੍ਰਿਪਸ਼ਨ"</string>
@@ -3860,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"ਚਮਕ, ਰੰਗ, ਗੂੜ੍ਹਾ ਥੀਮ, ਲਾਕ ਸਕ੍ਰੀਨ, ਲਿਖਤ, ਕਨੈਕਟ ਕੀਤੀ ਡਿਸਪਲੇ"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"ਚਮਕ, ਰੰਗ, ਗੂੜ੍ਹਾ ਥੀਮ, ਲਾਕ ਸਕ੍ਰੀਨ, ਲਿਖਤ, ਟੱਚ, ਕਨੈਕਟ ਕੀਤੀ ਡਿਸਪਲੇ"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"ਕੀ-ਬੋਰਡ ਚੋਣ, ਟੂਲ"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"ਫ਼ਰਮਵੇਅਰ ਅੱਪਡੇਟ"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"ਉਪਲਬਧ ਅੱਪਡੇਟ"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{ਕੋਈ ਅੱਪਡੇਟ ਉਪਲਬਧ ਨਹੀਂ ਹੈ}=1{# ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ}other{# ਅੱਪਡੇਟ ਉਪਲਬਧ ਹਨ}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"ਕਰਸਰ ਦੀ ਸਪੀਡ ਸੈੱਟ ਕਰਨਾ, ਬਟਨ ਨੂੰ ਵਿਉਂਤਬੱਧ ਕਰਨਾ, ਸਕ੍ਰੋਲ ਕਰਨਾ"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"ਅਵਾਜ਼, ਸਪੀਕਰ, ਮਾਈਕ੍ਰੋਫ਼ੋਨ"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"ਕਰਸਰ ਵਿਉਂਤਬੱਧ ਕਰਨਾ, ਕਲਿੱਕ ਕਾਰਵਾਈਆਂ, ਸਕ੍ਰੋਲ ਕਰਨਾ"</string>
@@ -3927,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"ਐਪਾਂ, ਪੂਰਵ-ਨਿਰਧਾਰਤ"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"ਅਨੁਕੂਲਨ ਅਣਡਿੱਠ ਕਰੋ, doze, ਐਪ ਸਟੈਂਡਬਾਏ"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"ਚਮਕੀਲਾ, rgb, srgb, ਰੰਗ, ਕੁਦਰਤੀ, ਸਧਾਰਨ"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, ਰੈਜ਼ੋਲਿਊਸ਼ਨ, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"ਰੰਗ, ਤਾਪਮਾਨ, D65, D73, ਚਿੱਟਾ, ਪੀਲਾ, ਨੀਲਾ, ਨਿੱਘਾ, ਠੰਢਾ"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"ਅਣਲਾਕ ਕਰਨ ਲਈ ਸਲਾਈਡ ਕਰੋ, ਪਾਸਵਰਡ, ਪੈਟਰਨ, ਪਿੰਨ ਦਾਖਲ ਕਰੋ"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"ਸਕ੍ਰੀਨ ਪਿਨਿੰਗ"</string>
@@ -4329,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"ਕੋਈ ਧੁਨੀ ਜਾਂ ਥਰਥਰਾਹਟ ਨਹੀਂ"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"ਕੋਈ ਧੁਨੀ ਜਾਂ ਥਰਥਰਾਹਟ ਨਹੀਂ ਅਤੇ ਸੂਚਨਾਵਾਂ ਗੱਲਬਾਤ ਸੈਕਸ਼ਨ ਵਿੱਚ ਹੇਠਲੇ ਪਾਸੇ ਦਿਸਦੀਆਂ ਹਨ"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"ਡੀਵਾਈਸ ਸੈਟਿੰਗਾਂ ਦੇ ਆਧਾਰ \'ਤੇ ਘੰਟੀ ਵੱਜ ਸਕਦੀ ਹੈ ਜਾਂ ਥਰਥਰਾਹਟ ਹੋ ਸਕਦੀ ਹੈ"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"ਡੀਵਾਈਸ ਅਣਲਾਕ ਹੋਣ \'ਤੇ, ਸੂਚਨਾਵਾਂ ਨੂੰ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ \'ਤੇ ਬੈਨਰ ਵਜੋਂ ਦਿਖਾਓ"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"ਸਾਰੀਆਂ \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" ਸੂਚਨਾਵਾਂ"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"ਸਾਰੀਆਂ <xliff:g id="APP_NAME">%1$s</xliff:g> ਸੂਚਨਾਵਾਂ"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{ਪ੍ਰਤੀ ਦਿਨ ਲਗਭਗ # ਸੂਚਨਾ}one{ਪ੍ਰਤੀ ਦਿਨ ਲਗਭਗ # ਸੂਚਨਾ}other{ਪ੍ਰਤੀ ਦਿਨ ਲਗਭਗ # ਸੂਚਨਾਵਾਂ}}"</string>
@@ -4635,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"ਚਾਲੂ"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"ਬੰਦ"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"ਐਪ ਪਿਨਿੰਗ"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"ਐਪ ਪਿਨਿੰਗ ਵਿਸ਼ੇਸ਼ਤਾ ਤੁਹਾਨੂੰ ਮੌਜੂਦਾ ਐਪ ਨੂੰ ਉਦੋਂ ਤੱਕ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਰੱਖਣ ਦਿੰਦੀ ਹੈ, ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਇਸਨੂੰ ਅਣਪਿੰਨ ਨਹੀਂ ਕਰਦੇ। ਇਸ ਵਿਸ਼ੇਸ਼ਤਾ ਨੂੰ ਇੰਝ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਉਦਾਹਰਨ ਲਈ, ਕਿਸੇ ਭਰੋਸੇਮੰਦ ਦੋਸਤ ਨੂੰ ਕੋਈ ਖਾਸ ਗੇਮ ਖੇਡਣ ਦੇਣ ਵਾਸਤੇ।"</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"ਜਦੋਂ ਕੋਈ ਐਪ ਪਿੰਨ ਕੀਤੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਪਿੰਨ ਕੀਤੀ ਐਪ ਹੋਰ ਐਪਾਂ ਨੂੰ ਖੋਲ੍ਹ ਸਕਦੀ ਹੈ ਅਤੇ ਨਿੱਜੀ ਡਾਟੇ ਤੱਕ ਪਹੁੰਚ ਕਰ ਸਕਦੀ ਹੈ। \n\nਐਪ ਪਿਨਿੰਗ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ: 	\n{0,number,integer}. ਐਪ ਪਿਨਿੰਗ ਚਾਲੂ ਕਰੋ 	\n{1,number,integer}. ਰੂਪ-ਰੇਖਾ ਖੋਲ੍ਹੋ 	\n{2,number,integer}. ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ \'ਤੇ ਐਪ ਪ੍ਰਤੀਕ ਉੱਤੇ ਟੈਪ ਕਰ ਕੇ ਪਿੰਨ \'ਤੇ ਟੈਪ ਕਰੋ"</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"ਜਦੋਂ ਕੋਈ ਐਪ ਪਿੰਨ ਕੀਤੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਪਿੰਨ ਕੀਤੀ ਐਪ ਹੋਰ ਐਪਾਂ ਨੂੰ ਖੋਲ੍ਹ ਸਕਦੀ ਹੈ ਅਤੇ ਨਿੱਜੀ ਡਾਟੇ ਤੱਕ ਪਹੁੰਚ ਕਰ ਸਕਦੀ ਹੈ। \n\nਜੇ ਤੁਸੀਂ ਕਿਸੇ ਵਿਅਕਤੀ ਨਾਲ ਆਪਣਾ ਡੀਵਾਈਸ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਸਾਂਝਾ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ, ਤਾਂ ਇਸ ਦੀ ਬਜਾਏ ਮਹਿਮਾਨ ਵਰਤੋਂਕਾਰ ਨੂੰ ਵਰਤ ਕੇ ਦੇਖੋ। \n\nਐਪ ਪਿਨਿੰਗ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ: 	\n{0,number,integer}. ਐਪ ਪਿਨਿੰਗ ਚਾਲੂ ਕਰੋ 	\n{1,number,integer}. ਰੂਪ-ਰੇਖਾ ਖੋਲ੍ਹੋ 	\n{2,number,integer}. ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ \'ਤੇ ਐਪ ਪ੍ਰਤੀਕ ਉੱਤੇ ਟੈਪ ਕਰ ਕੇ ਪਿੰਨ \'ਤੇ ਟੈਪ ਕਰੋ"</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"ਜਦੋਂ ਐਪ ਪਿੰਨ ਕੀਤੀ ਹੁੰਦੀ ਹੈ: \n\n• ਨਿੱਜੀ ਡਾਟੇ ਤੱਕ ਪਹੁੰਚ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ \n (ਜਿਵੇਂ ਕਿ ਸੰਪਰਕ ਅਤੇ ਈਮੇਲ ਸਮੱਗਰੀ) \n• ਪਿੰਨ ਕੀਤੀ ਐਪ ਹੋਰ ਐਪਾਂ ਨੂੰ ਖੋਲ੍ਹ ਸਕਦੀ ਹੈ \n\nਐਪ ਪਿਨਿੰਗ ਵਿਸ਼ੇਸ਼ਤਾ ਦੀ ਵਰਤੋਂ ਸਿਰਫ਼ ਆਪਣੇ ਭਰੋਸੇਯੋਗ ਲੋਕਾਂ ਨਾਲ ਹੀ ਕਰੋ।"</string>
@@ -4802,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"ਸਾਰਾਂਸ਼ ਲੌਗ"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"ਸਾਰਾਂਸ਼ ਦੇਖੋ"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"ਚੁਸਤ ਸਹਾਇਤਾ ਲੌਗ"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"ਡਾਊਨਲੋਡ ਕਰੋ"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"ਲੌਗ ਡਾਊਨਲੋਡ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"ਲੌਗ ਡਾਊਨਲੋਡ ਕੀਤੇ ਗਏ"</string>
@@ -4811,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"ਲੌਗ ਮੈਟਾਡਾਟਾ ਲੋਡ ਕਰਨਾ ਅਸਫਲ ਰਿਹਾ"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"ਲੌਗਿੰਗ ਸਥਿਤੀ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਸਕੀ"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"ਲੌਗਾਂ ਨੂੰ ਕਲੀਅਰ ਕਰਨਾ ਅਸਫਲ ਰਿਹਾ"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"ਕੋਈ ਲੌਗ ਉਪਲਬਧ ਨਹੀਂ ਹੈ"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"ਕੀ ਵਿਸਤ੍ਰਿਤ ਲੌਗਿੰਗ \'ਤੇ ਸਵਿੱਚ ਕਰਨਾ ਹੈ?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"ਵੇਰਵੇ ਸਹਿਤ ਲੌਗਿੰਗ ਵਿਸਤ੍ਰਿਤ ਰੂਪ ਵਿੱਚ ਅਜਿਹਾ ਅਣਸੋਧਿਆ ਡਾਟਾ ਕੈਪਚਰ ਕਰਦੀ ਹੈ, ਜਿਸ ਵਿੱਚ ਸੰਵੇਦਨਸ਼ੀਲ ਜਾਣਕਾਰੀ ਸ਼ਾਮਲ ਹੋ ਸਕਦੀ ਹੈ"</string>
@@ -4819,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"ਜੇ ਤੁਸੀਂ ਲੌਗਿੰਗ ਨੂੰ ਬੰਦ ਕਰਦੇ ਹੋ, ਤਾਂ ਤੁਹਾਡੇ ਮੌਜੂਦਾ ਲੌਗ ਮਿਟਾ ਦਿੱਤੇ ਜਾਣਗੇ।"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"ਬੰਦ ਕਰੋ"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"ਪੁੱਛਗਿੱਛ ਦਾ ਸਾਰਾਂਸ਼"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"ਅਗਿਆਤ"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"ਅਦਾਕਾਰ"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"EntryType"</string>
@@ -4834,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"ਲੌਗਾਂ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਕੁੱਲ ਆਕਾਰ 100MB ਹੋ ਸਕਦਾ ਹੈ, ਜਿਸ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਲੌਗ ਪੁਰਾਣੇ ਲੌਗਾਂ ਦੀ ਥਾਂ ਲੈ ਲੈਣਗੇ\n\nਆਖਰੀ ਐਂਟਰੀ: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nਫ਼ਾਈਲ ਦਾ ਆਕਾਰ: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ਕੋਈ ਲੌਗ ਇੰਦਰਾਜ ਰਿਕਾਰਡ ਨਹੀਂ ਕੀਤਾ ਗਿਆ"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"ਕਿਰਿਆਸ਼ੀਲ ਲਈ ਟੈਪ ਕਰੋ"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ਡੀਵਾਈਸ ਨੂੰ ਕਿਰਿਆਸ਼ੀਲ ਲਈ ਸਕ੍ਰੀਨ \'ਤੇ ਕਿੱਥੇ ਵੀ ਦੋ ਵਾਰ ਟੈਪ ਕਰੋ"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"ਖੁੱਲ੍ਹਣ ਵਾਲੇ ਲਿੰਕ"</string>
@@ -4931,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"ਸਹਾਇਕ ਐਪ ਨੂੰ ਸਕ੍ਰੀਨ ਦੇ ਚਿੱਤਰ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਦਿਓ"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"ਸਕ੍ਰੀਨ ਨੂੰ ਫਲੈਸ਼ ਕਰੋ"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"ਸਹਾਇਕ ਐਪ ਵੱਲੋਂ ਸਕ੍ਰੀਨ ਜਾਂ ਸਕ੍ਰੀਨਸ਼ਾਟ ਤੋਂ ਲਿਖਤ ਤੱਕ ਪਹੁੰਚ ਕਰਨ \'ਤੇ ਸਕ੍ਰੀਨ ਦੇ ਕਿਨਾਰਿਆਂ ਨੂੰ ਫਲੈਸ਼ ਕਰੋ"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"ਅਸਿਸਟੈਂਟ ਐਪਾਂ ਤੁਹਾਡੇ ਵੱਲੋਂ ਦੇਖੀ ਜਾ ਰਹੀ ਸਕ੍ਰੀਨ ਤੋਂ ਪ੍ਰਾਪਤ ਜਾਣਕਾਰੀ ਦੇ ਆਧਾਰ \'ਤੇ ਤੁਹਾਡੀ ਮਦਦ ਕਰ ਸਕਦੀਆਂ ਹਨ। ਕੁਝ ਐਪਾਂ ਤੁਹਾਨੂੰ ਏਕੀਕ੍ਰਿਤ ਸਹਾਇਤਾ ਦੇਣ ਲਈ ਲਾਂਚਰ ਅਤੇ ਵੌਇਸ ਇਨਪੁੱਟ ਸੇਵਾਵਾਂ ਦੋਵਾਂ ਦਾ ਸਮਰਥਨ ਕਰਦੀਆਂ ਹਨ।"</string>
     <string name="average_memory_use" msgid="717313706368825388">"ਔਸਤ ਮੈਮਰੀ ਵਰਤੋਂ"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"ਅਧਿਕਤਮ ਮੈਮਰੀ ਵਰਤੋਂ"</string>
     <string name="memory_usage" msgid="5594133403819880617">"ਮੈਮਰੀ ਉਪਯੋਗਤਾ"</string>
@@ -5055,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"ਆਪਣੇ ਗੁੱਟ ਨੂੰ ਦੋ ਵਾਰ ਮੋੜਕੇ ਕੈਮਰਾ ਐਪ ਖੋਲ੍ਹੋ"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"ਡਿਸਪਲੇ ਸਾਈਜ਼"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"ਹਰ ਚੀਜ਼ ਨੂੰ ਵੱਡਾ ਜਾਂ ਛੋਟਾ ਕਰੋ"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"ਡਿਸਪਲੇ ਘਣਤਾ, ਸਕ੍ਰੀਨ ਜ਼ੂਮ, ਪੈਮਾਨਾ, ਸਕੇਲਿੰਗ"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"ਪੂਰਵ-ਝਲਕ"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"ਡਿਸਪਲੇ ਸਾਈਜ਼ ਘਟਾਓ"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"ਡਿਸਪਲੇ ਸਾਈਜ਼ ਵਧਾਓ"</string>
@@ -5368,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"ਅੱਪੜਨਯੋਗਤਾ"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"ਇਸ ਦੇ ਲਈ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"ਇਸ ਲਈ ਸ਼ਾਰਟਕੱਟ ਵਰਤੋ"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰਲੇ ਅੱਧ ਨੂੰ ਹੇਠਾਂ ਖਿੱਚੋ ਤਾਂ ਜੋ ਇੱਕ ਹੱਥ ਨਾਲ ਫੋਨ ਦੀ ਵਰਤੋਂ ਕਰਨਾ ਆਸਾਨ ਹੋ ਜਾਵੇ"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"ਇੱਕ ਹੱਥ ਮੋਡ ਵਰਤਣ ਦਾ ਤਰੀਕਾ"</b>\n" • ਪੱਕਾ ਕਰੋ ਕਿ ਸਿਸਟਮ ਨੈਵੀਗੇਸ਼ਨ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇਸ਼ਾਰਾ ਨੈਵੀਗੇਸ਼ਨ ਚੁਣਿਆ ਗਿਆ ਹੈ\n • ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਲੇ ਕਿਨਾਰੇ ਨੇੜੇ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"ਸਕ੍ਰੀਨ ਖਿੱਚ ਕੇ ਆਪਣੇ ਅੰਗੂਠੇ ਦੇ ਦਾਇਰੇ ਵਿੱਚ ਲਿਆਓ"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"ਸਕ੍ਰੀਨ ਦਾ ਆਕਾਰ ਛੋਟਾ ਹੋ ਜਾਵੇਗਾ, ਤਾਂ ਜੋ ਤੁਹਾਡਾ ਅੰਗੂਠਾ ਇਸਦੇ ਉੱਪਰਲੇ ਹਿੱਸੇ ਤੱਕ ਆਸਾਨੀ ਨਾਲ ਪਹੁੰਚ ਸਕੇ।"</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"ਸੂਚਨਾਵਾਂ ਦਿਖਾਓ"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"ਸੂਚਨਾਵਾਂ ਅਤੇ ਸੈਟਿੰਗਾਂ ਦਿਸਣਗੀਆਂ।"</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"ਸਮਾਂ, ਸੂਚਨਾਵਾਂ ਅਤੇ ਹੋਰ ਜਾਣਕਾਰੀ ਦੇਖਣ ਲਈ ਆਪਣੀ ਸਕ੍ਰੀਨ \'ਤੇ ਡਬਲ ਟੈਪ ਕਰੋ।"</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"ਡਿਸਪਲੇ ਕਿਰਿਆਸ਼ੀਲ ਕਰੋ"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"ਸਮਾਂ, ਸੂਚਨਾਵਾਂ ਅਤੇ ਹੋਰ ਜਾਣਕਾਰੀ ਦੇਖਣ ਲਈ ਆਪਣੀ ਸਕ੍ਰੀਨ \'ਤੇ ਟੈਪ ਕਰੋ।"</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"ਐਮਰਜੈਂਸੀ ਸਹਾਇਤਾ"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"ਸੰਕਟਕਾਲੀਨ ਸਹਾਇਤਾ ਵਰਤੋ"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"ਹੇਠਾਂ ਦਿੱਤੀਆਂ ਕਾਰਵਾਈਆਂ ਨੂੰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਪਾਵਰ ਬਟਨ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ 5 ਜਾਂ ਇਸ ਤੋਂ ਵੱਧ ਵਾਰ ਦੱਬੋ"</string>
@@ -5728,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"ਸਬਸਕ੍ਰਿਪਸ਼ਨ"</string>
     <string name="register_automatically" msgid="5208258089316657167">"ਸਵੈਚਲਿਤ ਰਜਿਸਟਰੇਸ਼ਨ…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"ਕੀ ਡਾਟਾ ਰੋਮਿੰਗ ਦੀ ਆਗਿਆ ਦੇਣੀ ਹੈ?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"ਕੀਮਤਾਂ ਜਾਣਨ ਲਈ ਆਪਣੇ ਨੈੱਟਵਰਕ ਪ੍ਰਦਾਨਕ ਨੂੰ ਸੰਪਰਕ ਕਰੋ।"</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"ਅਵੈਧ ਨੈੱਟਵਰਕ ਮੋਡ <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. ਅਣਡਿੱਠ ਕਰੋ।"</string>
     <string name="satellite_setting" msgid="4650503806634496443">"ਸੈਟੇਲਾਈਟ ਕਨੈਕਟੀਵਿਟੀ"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"ਸੈਟੇਲਾਈਟ ਰਾਹੀਂ ਲਿਖਤ ਸੁਨੇਹੇ ਭੇਜੋ ਅਤੇ ਪ੍ਰਾਪਤ ਕਰੋ। ਤੁਹਾਡੇ ਖਾਤੇ ਨਾਲ ਇਸ ਸੁਵਿਧਾ ਦੀ ਵਰਤੋਂ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।"</string>
@@ -5748,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"ਜੇ ਤੁਹਾਡੇ ਕੋਲ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਨਹੀਂ ਹੈ, ਤਾਂ ਤੁਹਾਨੂੰ ਸੈਟੇਲਾਈਟ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦਾ ਵਿਕਲਪ ਦਿਖਾਈ ਦੇਵੇਗਾ।"</string>
     <string name="title_supported_service" msgid="4275535165812691571">"ਤੁਹਾਡਾ ਫ਼ੋਨ ਸੈਟੇਲਾਈਟ ਨਾਲ ਕਨੈਕਟ ਹੋ ਜਾਣ ਤੋਂ ਬਾਅਦ"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"ਸੈਟਾਲਾਈਟ ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਲਈ ਪੜਾਵਾਂ ਦੀ ਪਾਲਣਾ ਕਰੋ"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"ਤੁਸੀਂ ਐਮਰਜੈਂਸੀ ਸੇਵਾਵਾਂ ਸਮੇਤ ਕਿਸੇ ਨੂੰ ਵੀ ਲਿਖਤ ਸੁਨੇਹਾ ਭੇਜ ਸਕਦੇ ਹੋ ਅਤੇ ਸਮਰਥਿਤ ਐਪਾਂ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੇ ਹੋ। ਉਪਲਬਧ ਹੋਣ \'ਤੇ ਤੁਹਾਡਾ ਫ਼ੋਨ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਨਾਲ ਮੁੜ-ਕਨੈਕਟ ਹੋ ਜਾਵੇਗਾ।"</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"ਤੁਸੀਂ ਐਮਰਜੈਂਸੀ ਸੇਵਾਵਾਂ ਸਮੇਤ ਕਿਸੇ ਨੂੰ ਵੀ ਲਿਖਤ ਸੁਨੇਹਾ ਭੇਜ ਸਕਦੇ ਹੋ ਅਤੇ ਐਪਾਂ ਲਈ ਡਾਟਾ ਵਰਤ ਸਕਦੇ ਹੋ। ਉਪਲਬਧ ਹੋਣ \'ਤੇ ਤੁਹਾਡਾ ਫ਼ੋਨ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਨਾਲ ਮੁੜ-ਕਨੈਕਟ ਹੋ ਜਾਵੇਗਾ।"</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"ਤੁਸੀਂ ਐਮਰਜੈਂਸੀ ਸੇਵਾਵਾਂ ਸਮੇਤ ਕਿਸੇ ਨੂੰ ਵੀ ਲਿਖਤ ਸੁਨੇਹਾ ਭੇਜ ਸਕਦੇ ਹੋ। ਉਪਲਬਧ ਹੋਣ \'ਤੇ ਤੁਹਾਡਾ ਫ਼ੋਨ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਨਾਲ ਮੁੜ-ਕਨੈਕਟ ਹੋ ਜਾਵੇਗਾ।"</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"ਤੁਹਾਡਾ ਫ਼ੋਨ ਕਨੈਕਟ ਹੋ ਜਾਣ ਤੋਂ ਬਾਅਦ, ਤੁਸੀਂ ਐਮਰਜੈਂਸੀ ਸੇਵਾਵਾਂ ਸਮੇਤ ਕਿਸੇ ਨੂੰ ਵੀ ਲਿਖਤ ਸੁਨੇਹਾ ਭੇਜ ਸਕਦੇ ਹੋ।"</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"ਧਿਆਨ ਵਿੱਚ ਰੱਖੋ"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"ਸੈਟੇਲਾਈਟ ਕਨੈਕਟੀਵਿਟੀ ਵਿੱਚ ਜ਼ਿਆਦਾ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ ਅਤੇ ਇਹ ਸਿਰਫ਼ ਕੁਝ ਖੇਤਰਾਂ ਵਿੱਚ ਉਪਲਬਧ ਹੈ।"</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"ਮੌਸਮ ਅਤੇ ਕੁਝ ਢਾਂਚੇ ਸੈਟੇਲਾਈਟ ਕਨੈਕਸ਼ਨ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰ ਸਕਦੇ ਹਨ।"</string>
@@ -5770,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"ਸੈਟੇਲਾਈਟ ਕਨੈਕਟੀਵਿਟੀ ਦੀ ਵਰਤੋਂ ਕਰੋ"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਸਮਰਥਿਤ ਐਪਾਂ ਦੀ ਵਰਤੋਂ ਸ਼ਾਮਲ ਹੈ"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਸਾਰੀਆਂ ਐਪਾਂ ਦਾ ਡਾਟਾ ਸ਼ਾਮਲ ਹੈ"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"ਤੁਹਾਡੇ ਫ਼ੋਨ \'ਤੇ ਸਮਰਥਿਤ ਐਪਾਂ"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"ਸੈਟੇਲਾਈਟ ਵੱਲੋਂ ਸਮਰਥਿਤ ਸਾਰੀਆਂ ਐਪਾਂ ਦੇਖੋ"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"ਤੁਹਾਡੇ ਫ਼ੋਨ \'ਤੇ ਸਮਰਥਿਤ ਐਪਾਂ"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"ਸਿਮ ਨੂੰ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"ਸਿਮ ਸ਼ਾਮਲ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸੈਟੇਲਾਈਟ ਕਨੈਕਸ਼ਨ ਨੂੰ ਬੰਦ ਕਰੋ"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"ਕੋਈ ਗੜਬੜ ਹੋ ਗਈ। ਸੈਟੇਲਾਈਟ ਕਨੈਕਟੀਵਿਟੀ ਨੂੰ ਟੌਗਲ ਚਾਲੂ/ਬੰਦ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।"</string>
@@ -5995,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"ਡਿਜੀਟਲ ਸਹਾਇਕ ਤੱਕ ਪਹੁੰਚ ਕਰੋ"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"ਪਾਵਰ ਮੀਨੂ ਤੱਕ ਪਹੁੰਚ ਕਰੋ"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"ਵਰਤਣ ਲਈ, ਪਹਿਲਾਂ ਸਕ੍ਰੀਨ ਲਾਕ ਸੈੱਟ ਕਰੋ"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"ਪਾਵਰ ਮੀਨੂ:\nਪਾਵਰ ਬਟਨ ਅਤੇ \'ਅਵਾਜ਼ ਵਧਾਓ\' ਬਟਨ ਨੂੰ ਇੱਕੋ ਸਮੇਂ ਦਬਾ ਕੇ ਰੱਖੋ"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"ਘੰਟੀ ਵੱਜਣ ਤੋਂ ਰੋਕੋ:\nਸ਼ਾਰਟਕੱਟ ਲਈ ਅਵਾਜ਼ ਬਟਨ ਦਬਾਓ"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"ਦਬਾਈ ਰੱਖਣ ਦੀ ਮਿਆਦ"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"ਪਾਵਰ ਬਟਨ ਨੂੰ ਦਬਾਈ ਰੱਖਣ ਦੀ ਮਿਆਦ ਦੀ ਚੋਣ ਕਰ ਕੇ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰੋ"</string>
@@ -6031,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"\'ਸੈਟਿੰਗਾਂ\' \'ਤੇ ਸਕ੍ਰੀਨ ਓਵਰਲੇ ਦੀ ਆਗਿਆ ਦਿਓ"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"ਉਨ੍ਹਾਂ ਐਪਾਂ ਨੂੰ ਆਗਿਆ ਦਿਓ ਜੋ \'ਸੈਟਿੰਗਾਂ\' ਸਕ੍ਰੀਨਾਂ ਨੂੰ ਓਵਰਲੇ ਕਰਨ ਲਈ ਦੂਜੀਆਂ ਐਪਾਂ ਦੇ ਉੱਪਰ ਪ੍ਰਦਰਸ਼ਿਤ ਹੋ ਸਕਦੀਆਂ ਹਨ"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"ਕਲਪਿਤ ਮੋਡੈਮ ਨੂੰ ਆਗਿਆ ਦਿਓ"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"ਇਸ ਡੀਵਾਈਸ ਨੂੰ ਉਪਕਰਨ ਦੀ ਜਾਂਚ ਲਈ ਕਲਪਿਤ ਮੋਡੈਮ ਸੇਵਾ ਚਲਾਉਣ ਦੀ ਆਗਿਆ ਦਿਓ। ਫ਼ੋਨ ਦੀ ਆਮ ਵਰਤੋਂ ਦੌਰਾਨ ਇਸਨੂੰ ਚਾਲੂ ਨਾ ਕਰੋ"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"ਸਕ੍ਰੀਨ ਸਾਂਝਾਕਰਨ ਸੰਬੰਧੀ ਸੁਰੱਖਿਆਵਾਂ ਨੂੰ ਬੰਦ ਕਰੋ"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"ਆਗਾਮੀ ਸਕ੍ਰੀਨ ਸਾਂਝਾਕਰਨ ਸੈਸ਼ਨਾਂ ਲਈ ਸੰਵੇਦਨਸ਼ੀਲ ਐਪ ਸਮੱਗਰੀ ਵਾਸਤੇ ਸਿਸਟਮ ਸੰਬੰਧੀ ਸੁਰੱਖਿਆਵਾਂ ਨੂੰ ਬੰਦ ਕਰੋ"</string>
     <string name="media_controls_title" msgid="403271085636252597">"ਮੀਡੀਆ"</string>
@@ -6262,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"ਫਲੈਸ਼ ਸੂਚਨਾਵਾਂ ਬਾਰੇ"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"ਬੰਦ ਹੈ / ਸੂਚਨਾਵਾਂ ਅਤੇ ਅਲਾਰਮਾਂ ਲਈ, ਸਕ੍ਰੀਨ ਫਲੈਸ਼ ਜਾਂ ਕੈਮਰੇ ਦੀ ਮਦਦ ਨਾਲ ਅਲਰਟ ਪ੍ਰਾਪਤ ਕਰੋ"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"ਚਾਲੂ ਹੈ / ਸੂਚਨਾਵਾਂ ਅਤੇ ਅਲਾਰਮਾਂ ਲਈ, ਸਕ੍ਰੀਨ ਫਲੈਸ਼ ਜਾਂ ਕੈਮਰੇ ਦੀ ਮਦਦ ਨਾਲ ਅਲਰਟ ਪ੍ਰਾਪਤ ਕਰੋ"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"ਸੂਚਨਾਵਾਂ ਪ੍ਰਾਪਤ ਹੋਣ ਜਾਂ ਅਲਾਰਮ ਵੱਜਣ \'ਤੇ, ਕੈਮਰੇ ਦੀ ਲਾਈਟ ਜਾਂ ਸਕ੍ਰੀਨ ਨੂੰ ਫਲੈਸ਼ ਕਰੋ"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"ਸੂਚਨਾਵਾਂ ਪ੍ਰਾਪਤ ਕਰਨ ਜਾਂ ਅਲਾਰਮ ਵੱਜਣ \'ਤੇ, ਸਕ੍ਰੀਨ ਨੂੰ ਫਲੈਸ਼ ਕਰੋ"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"ਜੇ ਤੁਸੀਂ ਲਾਈਟ ਦੇ ਪ੍ਰਤੀ ਸੰਵੇਦਨਸ਼ੀਲ ਹੋ, ਤਾਂ ਫਲੈਸ਼ ਸੂਚਨਾਵਾਂ ਦੀ ਵਰਤੋਂ ਸਾਵਧਾਨੀ ਨਾਲ ਕਰੋ"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"ਫਲੈਸ਼, ਲਾਈਟ, ਘੱਟ ਸੁਣਨ ਵਾਲੇ, ਘੱਟ ਸੁਣਨਾ"</string>
@@ -6337,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"ਨਾਮ"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"ਪਾਸਵਰਡ"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"ਅਨੁਰੂਪਤਾ ਨੂੰ ਬਿਹਤਰ ਬਣਾਓ"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"ਆਡੀਓ ਕੁਆਲਿਟੀ ਨੂੰ ਘਟਾ ਕੇ ਸੁਣਨ ਦੇ ਸਾਧਨਾਂ ਵਰਗੇ ਕੁਝ ਡੀਵਾਈਸਾਂ ਨੂੰ ਕਨੈਕਟ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"ਸੈਟਿੰਗਾਂ ਬਦਲਣ ਲਈ ਆਡੀਓ ਸਾਂਝਾਕਰਨ ਬੰਦ ਕਰੋ"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"ਨਜ਼ਦੀਕੀ ਆਡੀਓ ਨੂੰ ਸੁਣੋ"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"ਆਡੀਓ ਸਾਂਝਾਕਰਨ Auracast™ ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ"</string>
@@ -6375,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"ਤੁਸੀਂ ਕਨੈਕਟ ਕੀਤੇ ਹੈੱਡਫ਼ੋਨਾਂ ਨਾਲ ਆਡੀਓ ਸਾਂਝਾ ਕਰਨਾ ਬੰਦ ਕਰ ਦਿਓਗੇ"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"ਕਨੈਕਟ ਕਰੋ"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"ਆਡੀਓ ਸਾਂਝਾਕਰਨ ਬੰਦ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"ਕਿਸੇ ਅਨੁਰੂਪ ਡੀਵਾਈਸ ਨੂੰ ਕਨੈਕਟ ਕਰੋ"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> \'ਤੇ ਸਵਿੱਚ ਕਰੋ"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"ਆਡੀਓ ਸਟ੍ਰੀਮ ਸ਼ੁਰੂ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ਨਾਲ ਸਾਂਝਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…"</string>
@@ -6461,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"ਸੰਪਰਕ ਕਿੱਥੇ ਰੱਖਿਅਤ ਕਰਨੇ ਹਨ"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"ਖੋਜਣ ਲਈ ਚੱਕਰ ਬਣਾਓ"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"ਆਪਣੀ ਸਕ੍ਰੀਨ \'ਤੇ ਮੌਜੂਦ ਸਮੱਗਰੀ ਦੀ ਵਰਤੋਂ ਕਰ ਕੇ ਖੋਜਣ ਲਈ ਹੋਮ ਬਟਨ ਜਾਂ ਨੈਵੀਗੇਸ਼ਨ ਹੈਂਡਲ ਨੂੰ ਸਪਰਸ਼ ਕਰ ਕੇ ਰੱਖੋ।"</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"ਆਪਣੀ ਸਕ੍ਰੀਨ \'ਤੇ ਮੌਜੂਦ ਸਮੱਗਰੀ ਦੀ ਵਰਤੋਂ ਕਰ ਕੇ ਖੋਜਣ ਲਈ ਆਪਣੇ ਟਾਸਕਬਾਰ \'ਤੇ ਕਾਰਵਾਈ ਬਟਨ ਨੂੰ ਦਬਾਈ ਰੱਖੋ ਜਾਂ ਕਾਰਵਾਈ ਕੁੰਜੀ + A ਦਬਾਓ"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. ਡੀਵਾਈਸ ਦੇ ਵੇਰਵੇ ਦਾ ਸੰਰੂਪਣ ਕਰੋ।"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"ਮਾਪਿਆਂ ਦੇ ਕੰਟਰੋਲ"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"ਡਿਜੀਟਲ ਬੁਨਿਆਦੀ ਨਿਯਮ ਅਤੇ ਸਕ੍ਰੀਨ ਸਮੇਂ ਸੰਬੰਧੀ ਸੀਮਾਵਾਂ"</string>
@@ -6711,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"ਸਕ੍ਰੀਨ ਲਾਕ ਦੀ ਲੋੜ ਹੈ"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"ਐਪ ਲਾਕ ਦਾ ਸੈੱਟਅੱਪ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ, ਆਪਣੇ ਡੀਵਾਈਸ ਵਿੱਚ ਪਿੰਨ, ਪੈਟਰਨ ਜਾਂ ਪਾਸਵਰਡ ਸ਼ਾਮਲ ਕਰੋ"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"ਸਕ੍ਰੀਨ ਲਾਕ ਸ਼ਾਮਲ ਕਰੋ"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"ਫਿੰਗਰਪ੍ਰਿੰਟ ਜਾਂ ਫ਼ੇਸ ਅਣਲਾਕ ਸ਼ਾਮਲ ਕਰੋ"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"ਫਿੰਗਰਪ੍ਰਿੰਟ ਅਣਲਾਕ ਸ਼ਾਮਲ ਕਰੋ"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"ਫ਼ੇਸ ਅਣਲਾਕ ਸ਼ਾਮਲ ਕਰੋ"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"ਆਪਣੀਆਂ ਲਾਕ ਕੀਤੀਆਂ ਐਪਾਂ ਤੱਕ ਸੁਰੱਖਿਅਤ ਅਤੇ ਤੇਜ਼ੀ ਨਾਲ ਪਹੁੰਚ ਕਰੋ"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"ਸ਼ਾਮਲ ਕਰੋ"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"ਨਹੀਂ ਧੰਨਵਾਦ"</string>
@@ -6747,12 +6707,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ਸਵੈਚਲਿਤ ਅਣਲਾਕ ਕਰਨ ਦੀ ਸੁਵਿਧਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ਸਵੈਚਲਿਤ ਅਣਲਾਕ ਨਾਲ ਸਿਮ ਸੁਰੱਖਿਆ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ ਸਕ੍ਰੀਨ ਲਾਕ ਲੋੜੀਂਦਾ ਹੈ। ਤੁਸੀਂ ਹਾਲੇ ਵੀ ਆਪਣੇ ਸਿਮ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨ ਲਈ ਹੱਥੀਂ ਅਣਲਾਕ ਕਰਨ ਦੀ ਸੁਵਿਧਾ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੇ ਹੋ।"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"ਅਵਾਜ਼ੀ ਪ੍ਰਸਾਰਨ"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ਪ੍ਰਾਈਵੇਟ ਚੈਨਲ"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"ਇਸਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਵਰਤੋਂਕਾਰਾਂ ਨੂੰ ਪਾਸਵਰਡ ਦਾਖਲ ਕਰਨ ਦੀ ਲੋੜ ਪਵੇਗੀ"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ਪ੍ਰਸਾਰਨ ਦਾ ਨਾਮ"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"ਪਾਸਵਰਡ"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"ਡੀਵਾਈਸ ਦਾ ਮਾਈਕ"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"ਤਾਰ ਵਾਲਾ ਮਾਈਕ"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"ਅਵਾਜ਼ੀ ਪ੍ਰਸਾਰਨ"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"ਤੁਹਾਡੇ ਪਾਸਵਰਡ ਵਿੱਚ 4-16 ਅੱਖਰ-ਚਿੰਨ੍ਹ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ ਅਤੇ ਸਿਰਫ਼ ਅੱਖਰ, ਨੰਬਰ ਅਤੇ ਚਿੰਨ੍ਹ ਹੀ ਵਰਤੋ"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"ਪ੍ਰਸਾਰਨ ਸ਼ੁਰੂ ਕਰੋ"</string>
@@ -6782,8 +6751,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ਬਾਇਓਮੈਟ੍ਰਿਕ ਪ੍ਰਮਾਣੀਕਰਨ ਤੋਂ ਬਿਨਾਂ ਵਾਹਨਾਂ, ਟੀਵੀਆਂ ਅਤੇ ਹੋਰ ਡੀਵਾਈਸਾਂ \'ਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"ਕ੍ਰਾਸ-ਡੀਵਾਈਸ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਦੇ ਲਾਕ ਹੋਣ \'ਤੇ ਵੀ ਕਾਰਜਾਂ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਦੀ ਹੈ।\nਕੁਝ ਟੀਵੀ ਅਤੇ ਵਾਹਨਾਂ ਵਰਗੇ ਬਾਇਓਮੈਟ੍ਰਿਕ ਪ੍ਰਮਾਣੀਕਰਨ ਤੋਂ ਬਿਨਾਂ ਡੀਵਾਈਸਾਂ ਲਈ, ਤੁਸੀਂ ਆਪਣੇ ਡੀਵਾਈਸ ਨੂੰ ਅਣਲਾਕ ਰੱਖਣ ਦੀ ਸ਼ਰਤ ਲਗਾ ਸਕਦੇ ਹੋ। ਤੁਹਾਡੀ ਸੁਰੱਖਿਆ ਲਈ, ਤੁਸੀਂ ਕਿਸੇ ਵੀ ਵੇਲੇ "<annotation id="link">"ਸਮਾਂ ਸੀਮਾ ਬਦਲ"</annotation>" ਸਕਦੇ ਹੋ।"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ਪ੍ਰਸਾਰਨ ਆਈਡੀ: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"ਆਡੀਓ ਸਟ੍ਰੀਮਾਂ"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ਆਡੀਓ ਈਅਰਬੱਡਾਂ \'ਤੇ Auracast ਸੁਣਨ ਲਈ ਟੈਪ ਕਰੋ"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"ਨਜ਼ਦੀਕ ਕੋਈ ਆਡੀਓ ਸਟ੍ਰੀਮ ਨਹੀਂ ਹੈ"</string>
     <string name="auracast_password" msgid="3575326031431054652">"ਪਾਸਵਰਡ"</string>
@@ -6794,8 +6762,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"ਬਲੂਟੁੱਥ ਬੰਦ ਹੈ"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> ਨੂੰ ਸੁਣਿਆ ਜਾ ਰਿਹਾ ਹੈ"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"ਸੁਣ ਰਹੇ ਹਾਂ"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"ਇਹ ਡੀਵਾਈਸ ਆਡੀਓ ਸਾਂਝਾਕਰਨ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"ਸੈਟਿੰਗਾਂ ਨੂੰ ਲਾਂਚ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"</string>
     <string name="auracast_error" msgid="4710924875107357346">"ਗੜਬੜ"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"ਆਡੀਓ ਸਟ੍ਰੀਮ ਸ਼ਾਮਲ ਕੀਤੀ ਗਈ"</string>
@@ -6811,9 +6778,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"ਚੁਣੋ ਕਿ ਸੁਝਾਵਾਂ ਲਈ ਚੁਸਤ ਸਹਾਇਤਾ ਕਿਹੜੀਆਂ ਐਪਾਂ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੀ ਹੈ"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"ਉਹ ਐਪਾਂ, ਜੋ ਚੁਸਤ ਸਹਾਇਤਾ ਲਈ ਵਰਤੋਂਯੋਗ ਹਨ"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"ਸਟੋਰ ਸੰਬੰਧੀ ਵੇਰਵੇ"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"ਇਹ ਐਪ ਸਟੋਰ Android ਨਾਲ ਰਜਿਸਟਰ ਕੀਤਾ ਗਿਆ ਹੈ"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"ਸਟੋਰ ਦੀ ਜਾਣਕਾਰੀ"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"ਸਟੋਰ ਦੇ ਨਿਯਮ, ਨੀਤੀਆਂ ਅਤੇ ਸਹਾਇਤਾ"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"ਇਹ ਐਪ ਸਟੋਰ Android ਨਾਲ ਰਜਿਸਟਰ ਕੀਤਾ ਗਿਆ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਡੀਵਾਈਸ \'ਤੇ ਐਪਾਂ ਨੂੰ ਸਥਾਪਤ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰ ਸਕਦਾ ਹੈ ਐਪ ਦੀਆਂ ਸਾਰੀਆਂ ਸਮੀਖਿਆਵਾਂ, ਡਾਊਨਲੋਡਾਂ ਅਤੇ ਅੱਪਡੇਟਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਵਿਕਾਸਕਾਰ ਵੱਲੋਂ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"ਹੋਰ ਜਾਣੋ"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Kerfi"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"Innan þjónustusvæðis"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Utan þjónustusvæðis"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Slökkt á loftneti"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Reiki"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Ekki í reiki"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Aftengt"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Þörf er á uppsetningu"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Andliti og fingraförum bætt við"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Andliti og fingrafari bætt við"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Leiðir til að taka úr lás"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Notaðu andlitið eða fingrafarið til að"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Staðfesta hver þú ert í forritum"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Með andlitinu"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Notaðu andlitið til að opna leynirýmið eða staðfesta hver þú ert, t.d. þegar þú skráir þig inn í forrit eða samþykkir kaup."</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Notkun andlitskennis til að opna leynirýmið kann að vera óöruggari en notkun öflugs mynsturs, PIN-númers eða aðgangsorðs"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Þú verður að hafa augun opin til að opna leynirýmið. Fjarlægðu sólgleraugu svo að þetta virki sem best."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Leiðir til að taka úr lás"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Sami skjálás og í tæki"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Velja nýjan lás fyrir leynirými?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Þú þarft að færa inn PIN-númer, mynstur eða aðgangsorð tækisins þíns á næsta skjá"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Veldu nýjan vinnulás"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Settu upp skjálás til vara til að gæta fyllsta öryggis"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Veldu varaleið skjáláss"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Ef þú gleymir skjálásnum þínum getur kerfisstjórinn þinn ekki endurstillt hann."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Stilla aðskilinn vinnulás"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Ef þú gleymir þessum lás skaltu biðja kerfisstjórann þinn um að endurstilla hann"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Stillingar skjáláss"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Ef þú fjarlægir skjálásinn verður slökkt á andlits- og fingrafarskenni. Gögnin þín verða ekki varin ef tækið þitt týnist eða því er stolið.\n\nEiginleikar og forrit sem krefjast auðkenningar, eins og þjófnaðarvörn, veskið þitt eða snertilausar greiðslur munu hugsanlega ekki virka sem skyldi."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Fjarlægja vernd fyrir sniðið?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Öryggiseiginleikar til að vernda tækið virka ekki án skjáláss."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Öryggiseiginleikar til að vernda tækið virka ekki án skjáláss.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Þetta eyðir einnig fingrafaralíkaninu sem er vistað í tækinu þínu. Þú munt ekki geta notað fingrafarið til auðkenningar í forritum."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Öryggiseiginleikar til að vernda tækið virka ekki án skjáláss.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Andlitslíkaninu verður einnig eytt endanlega á öruggan hátt. Þú munt ekki geta notað andlitið til auðkenningar í forritum."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Öryggiseiginleikar til að vernda tækið virka ekki án skjáláss.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Þetta eyðir fingrafaralíkaninu sem er vistað í tækinu þínu. Andlitslíkaninu þínu verður einnig eytt endanlega á öruggan hátt. Þú munt ekki geta notað andlitið eða fingrafarið til auðkenningar í forritum."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Skjálásinn verður fjarlægður.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Snertilausar greiðslur verða ekki í boði.<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Skjávari"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"skjávari"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Ekki í boði þar sem kveikt er á svefntímastillingu"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Ekki í boði núna"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Nota skjávara"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Við hleðslu eða í dokku"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Þegar tengt er við dokku og hleðslu"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Staðfesta"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Hætta við"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Vista PIN-númer í aðgangsorðastjórnun"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Stillingar SIM-korts"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Krefjast PIN-númers SIM-korts"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Krefjast PIN-númers eSIM"</string>
@@ -1597,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"PIN-númer er ekki áskilið til að nota SIM-kort"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Taktu tækið úr lás til að taka SIM-kortið úr lás"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Sláðu inn PIN-númer til að opna SIM-kort"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Lásskjár er áskilinn fyrir sjálfvirka SIM-vörn, aðeins handvirk er í boði eins og stendur"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Sláðu inn PIN-númer til að kveikja á SIM-kortavörn"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Hvar þú finnur PIN-númer SIM-kortsins þíns"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Sláðu inn PIN-númer virka SIM-kortsins til að halda áfram"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Sláðu inn PIN-númer til að slökkva á SIM-kortalás"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Nota sjálfgefið PIN símafyrirtækis"</string>
@@ -1613,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Tækið þitt stillir PIN-númer SIM-kortsins og tekur það úr lás þegar þú tekur tækið úr lás"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Veldu nýtt PIN-númer SIM-korts"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-númer SIM-korts verður að vera fjórir til átta tölustafir"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"PIN-númer SIM-korts verður að vera fjórir til átta tölustafir"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Sláðu PIN-númer SIM-kortsins þíns inn aftur"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-númerin stemma ekki"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Rangt PIN-númer. # tilraun eftir}one{Rangt PIN-númer. # tilraun eftir}other{Rangt PIN-númer. # tilraunir eftir}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Kveikt á heitum reit, tjóðrun"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Kveikt á heitum reit"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Tjóðrun"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"Ekki er hægt að tjóðra eða nota heita reiti á meðan kveikt er á gagnasparnaði"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Aðeins heitur reitur"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"Aðeins USB"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Aðeins Bluetooth"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Halda áfram"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Opnunarmynstur"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Krefjast mynsturs"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Teikna verður opnunarmynstur til að taka skjá úr lás"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Gera mynstur sýnilegt"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Aukin persónuvernd PIN-númera"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Slökkva á hreyfimyndum þegar PIN-númer er slegið inn"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Aðgengisstillingar"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Skjár, gagnvirkni, hljóð"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Sjónstillingar"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Þú getur sérsniðið þetta tæki eftir þínum þörfum. Þessum aðgengiseiginleikum má breyta síðar í stillingunum."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Breyta leturstærð"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Skjálesari"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Skjátextar"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Strjúka upp með tveimur fingrum"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Strjúktu upp með þremur fingrum"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Aðgengishnappur"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Ýttu á fljótandi hnappinn"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Aðgengisbending"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Ýttu á aðgengishnappinn <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> neðst á skjánum. Til að skipta á milli eiginleika skaltu halda aðgengishnappinum inni."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Strjúktu upp frá neðri hluta skjásins. Til að skipta á milli eiginleika skaltu strjúka upp og halda inni.}one{Strjúktu upp með # fingri frá neðri hluta skjásins. Til að skipta á milli eiginleika skaltu strjúka upp með # fingri og halda inni.}other{Strjúktu upp með # fingrum frá neðri hluta skjásins. Til að skipta á milli eiginleika skaltu strjúka upp með # fingrum og halda inni.}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Flýtistillingar"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Strjúktu niður frá efsta hluta skjásins}one{Strjúktu niður með # fingri frá efsta hluta skjásins}other{Strjúktu niður með # fingrum frá efsta hluta skjásins}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Strjúktu niður frá efsta hluta skjásins. Þessi flýtileið verður tiltæk þegar þú hefur lokið uppsetningu tækisins.}one{Strjúktu niður með # fingri frá efsta hluta skjásins. Þessi flýtileið verður tiltæk þegar þú hefur lokið uppsetningu tækisins.}other{Strjúktu niður með # fingrum frá efsta hluta skjásins. Þessi flýtileið verður tiltæk þegar þú hefur lokið uppsetningu tækisins.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Lykill á efstu línu"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Ýtt á aðgengislykilinn á efstu línu lyklaborðsins"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"lykill á efstu línu"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Flýtistillingar"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Hljóðstyrkstakkar"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"hljóðstyrkstakkar"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Haltu báðum hljóðstyrkstökkunum inni"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Ýttu þrisvar"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Ýttu hratt á skjáinn þrisvar sinnum. Þetta kann að hægja á tækinu þínu."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"ýttu þrisvar"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Frekari upplýsingar um aðgengishnapp og bendingu"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Notkun aðgengishnappsins. Ekki er hægt að nota bendinguna með þriggja hnappa stjórnun."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Skjótur aðgangur að aðgengiseiginleikum"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Til að hefjast handa&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Opnaðu aðgengisstillingarnar&lt;br/&gt; {1,number,integer}. Veldu eiginleika og veldu flýtileiðina&lt;br/&gt; {2,number,integer}. Veldu hnappinn til að opna eiginleikann&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Staðsetning"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Fljótandi yfir öðrum forritum"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Yfirlitsstika"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 sekúndur"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 mínúta"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 mínútur"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Tími til að grípa til aðgerða"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Tími til að grípa til aðgerða"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Nánar um tíma til að grípa til aðgerða"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Ekki er víst að öll forrit styðji þessa stillingu á tímasetningu"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Veldu hversu lengi tímabundin skilaboð sem biðja þig um að grípa til aðgerða eiga að birtast"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Töf þar til snerting er numin"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Stjórna titringsstyrk fyrir mismunandi notkun"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Kveikt / Stýring á titringsstigi fyrir símtöl, tilkynningar og vekjara"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Slökkt / Stýring á titringsstigi fyrir símtöl, tilkynningar og vekjara"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Slökkt á stillingu vegna þess að slökkt er á hljóði tækis"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Símtöl"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Tilkynningar og vekjarar"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Gagnvirk titringssvörun"</string>
@@ -2926,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Gera skjáinn mjög dökkan"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Flýtileið fyrir mjög dökkt"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Nánar um mjög dökkt"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Gerðu skjáinn dekkri svo að það sé þægilegra að lesa"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Styrkur"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Dimmara"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Bjartara"</string>
@@ -3138,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Greining frá síðustu fullu hleðslu"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Síðasta fulla hleðsla"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Full hleðsla endist í u.þ.b."</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"Eftirstandandi rafhlöðuending er áætluð og gæti breyst í takt við notkun"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Rafhlöðunotkun"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Engin notkun frá síðustu fullu hleðslu"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Engin notkun síðasta sólarhringinn"</string>
@@ -3160,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Byggt á venjum þínum"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"Fer í gang eftir venjum þínum"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"Byggt á prósentu"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"Það kviknar á rafhlöðusparnaði ef rafhlaðan er líkleg til að tæmast fyrir næstu vanalegu hleðslu"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"Fer í gang þegar <xliff:g id="PERCENT">%1$s</xliff:g> eru eftir"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Stilla virknitíma"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Lengja endingartíma rafhlöðu"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Slökkva þegar tækið er hlaðið"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Slökkva við <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Slökkt er á rafhlöðusparnaði þegar hleðsla rafhlöðunnar er yfir <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Kveikja"</string>
@@ -3246,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Bakgrunnur"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"Í forgrunni"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"Í skyndiminni"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Raddinntak og -úttak"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Stillingar raddinntaks og -úttaks"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Raddleit"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Stillingar raddinntaks"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Raddinntak"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Raddinntaksþjónusta"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Alhliða virkar skipanir og samskipti"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Einföld talkennsl"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Þessi raddinntaksþjónusta mun geta fylgst með raddsamskiptum þínum öllum stundum og stýrt forritum sem notast við raddsamskipti fyrir þína hönd. Hún tilheyrir forritinu <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Viltu leyfa notkun þessarar þjónustu?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Greiningarstillingar í tæki"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Greining í tæki"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Raddgreining í tæki"</string>
@@ -3295,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Vörn gegn 2G-netkerfum forðast að tengjast 2G-netkerfum, sem eru ótraustari. Þetta kann að takmarka tengigetu á sumum stöðum. 2G-netkerfi eru alltaf leyfð fyrir neyðarsímtöl, en ekki er víst að símtöl nái sambandi ef þú ert í reiki erlendis."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Vörn gegn 2G-netum"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Sjá öryggisatvik í þínu farsímakerfi"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Nánar um öryggisatvik netkerfis"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> öryggisupplýsingar"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Þetta er yfirlit yfir dulkóðunarlykla fyrir núverandi tengingu með þessu SIM-korti. Ef tengingu með tilteknu netkerfi var aldrei komið á gæti vantað dulkóðun."</string>
@@ -3316,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Gagnaflutningur (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Dulkóðun: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nStaðfesting: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Á ekki við"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Tenging við dulkóðað netkerfi"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Tímalína netöryggis"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Öryggisatvik greind á tengingum farsímakerfisins."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Öll SIM-kort"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Grunsamleg óþekkt skráning"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Grunsamleg IMSI-skráning"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Grunsamleg IMEI-skráning"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Grunsamleg SUCI-skráning"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Óþekkt skráning"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI skráð"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI skráð"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI skráð"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Þú ert með tengingu við netkerfi sem ekki er dulkóðað"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Niðurfærsla netkerfis"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Niðurfærsla netkerfis í 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Niðurfærsla netkerfis í 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Niðurfærsla netkerfis í 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Farsímasendi læst"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Lokun á farsímaþjónustu"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Grunsamleg virkni farsímasendis"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Truflun á netkerfi"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Staðsetningarrakning"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Óstaðfest SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Óstaðfest neyðartilkynning"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"greinist ekki lengur."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"greindist."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"greindist og var sett á bannlista."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"greindist og var hindruð."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"greindist og var hindruð."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Engin nýleg öryggisatvik"</string>
     <string name="today" msgid="4745902324209127449">"Í dag"</string>
     <string name="yesterday" msgid="1333394122332676491">"Í gær"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Dulkóðun"</string>
@@ -3860,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Birta, litur, dökkt þema, lásskjár, texti, tengdur skjár"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Birta, litur, dökkt þema, lásskjár, texti, snerting, tengdur skjár"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Val á lyklaborði, verkfæri"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Uppfærslur fastbúnaðar"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Tiltækar uppfærslur"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{Engar uppfærslur tiltækar}=1{# uppfærsla tiltæk}one{# uppfærsla tiltæk}other{# uppfærslur tiltækar}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Hraði bendils, sérsnið hnappa, fletting"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Hljóðstyrkur, hátalarar, hljóðnemar"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Sérsnið bendils, smelliaðgerðir, fletting"</string>
@@ -3927,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"forrit, sjálfgefin"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"hunsa fínstillingu, blunda, forrit í bið"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"líflegir, RGB, sRGB, litir, náttúrulegir, hefðbundnir"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, upplausn, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"litur, hiti, D65, D73, hvítur, gulur, blár, heitur, kaldur"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"renna til að opna, aðgangsorð, mynstur, PIN-númer"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"skjáfesting"</string>
@@ -4329,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Ekkert hljóð eða titringur"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Ekkert hljóð eða titringur og birtist neðar í samtalshluta"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Gæti hringt eða titrað en það fer eftir stillingum tækisins"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Birta tilkynningar á borða efst á skjánum þegar tækið er opið"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Allar tilkynningar frá „<xliff:g id="APP_NAME">%1$s</xliff:g>“"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Allar tilkynningar frá <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Um það bil # tilkynning á dag}one{Um það bil # tilkynning á dag}other{Um það bil # tilkynningar á dag}}"</string>
@@ -4635,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Kveikt"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Slökkt"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Forritsfesting"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"Forritsfesting gerir þér kleift að birta núverandi forrit á skjánum þar til þú losar það. Þú getur til dæmis notað þennan eiginleika til að leyfa vini að spila ákveðinn leik."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Þegar forrit er fest getur það opnað önnur forrit og persónuupplýsingar gætu verið aðgengilegar. \n\nTil að nota forritsfestingu: 	\n{0,number,integer}. Kveiktu á forritsfestingu 	\n{1,number,integer}. Opnaðu yfirlitið 	\n{2,number,integer}. Ýttu á forritstáknið efst á skjánum og síðan á „Festa“"</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Þegar forrit er fest getur það opnað önnur forrit og persónuupplýsingar gætu verið aðgengilegar. \n\nEf þú vilt deila tækinu þínu með einhverjum á öruggan hátt skaltu prófa að nota gestanotanda frekar. \n\nTil að nota forritsfestingu: 	\n{0,number,integer}. Kveiktu á forritsfestingu 	\n{1,number,integer}. Opnaðu yfirlitið 	\n{2,number,integer}. Ýttu á forritstáknið efst á skjánum og síðan á „Festa“"</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Þegar forrit er fest: \n\n•		Geta persónuupplýsingar verið aðgengilegar \n		(s.s. tengiliðir og efni tölvupósta) \n•	 Getur fest forrit opnað önnur forrit \n\nNotaðu aðeins forritsfestingu með fólki sem þú treystir."</string>
@@ -4802,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Samantektarannálar"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Sjá yfirlit"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Annálar yfir forvirka aðstoð"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Sækja"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Sækir annála…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Annálar sóttir"</string>
@@ -4811,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Ekki tókst að hlaða lýsigögnum annáls"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Ekki tókst að uppfæra stöðu skráningar"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Ekki tókst að hreinsa annála"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Engir annálar tiltækir"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Skipta yfir í ítarlega skráningu?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Ítarleg skráning skráir öll hrágögn sem kunna að innihalda viðkvæmar upplýsingar"</string>
@@ -4819,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Ef þú slekkur á skráningu verður núverandi skráningum eytt."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Slökkva"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Samantekt fyrirspurnar"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Óþekkt"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Gerandi"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Tegund færslu"</string>
@@ -4834,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Annálar geta að hámarki verið 100 MB að stærð. Þegar því hámarki er náð verða nýir annálar notaðir í stað eldri\n\nSíðasta færsla: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nSkráarstærð: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Engar annálafærslur skráðar"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Ýta til að vekja"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Ýttu tvisvar hvar sem er á skjáinn til að vekja tækið."</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Opnun tengla"</string>
@@ -4931,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Veita aðstoðarforritinu aðgang að mynd af skjánum"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Blikka skjá"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Láta skjábrúnir blikka þegar aðstoðarforrit fær aðgang að texta af skjánum eða skjáskoti"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Aðstoðarforrit geta notað upplýsingar á skjánum til að hjálpa þér. Sum forrit styðja bæði ræsiforrit og raddinntak til að geta veitt þér heildstæða aðstoð."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Meðalminnisnotkun"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Hámarksminnisnotkun"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Minnisnotkun"</string>
@@ -5055,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Opnaðu myndavélarforritið með því að snúa úlnliðnum tvisvar"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Birtingarstærð"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Stækkaðu allt eða minnkaðu"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"skjár þéttleiki, aðdráttur, stærð"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Forskoðun"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Minnka birtingarstærð"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Stækka birtingarstærð"</string>
@@ -5368,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"seiling"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Strjúktu niður til að"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Nota flýtileiðina til að"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Dragðu efri hluta skjásins niður svo að auðveldara sé að ná með annarri hendinni"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Svona notarðu einhenta stillingu"</b>\n" • Gakktu úr skugga um að kveikt sé á bendingastjórnun í stillingum kerfisstjórnunar.\n • Strjúktu niður nálægt neðri hluta skjásins"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Draga skjáinn svo að til hans náist"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Efri hluti skjásins færist niður svo að þumallinn nái til hans."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Sýna tilkynningar"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Tilkynningar og stillingar munu birtast."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Til að sjá hvað klukkan er og sjá tilkynningar og aðrar upplýsingar skaltu ýta tvisvar á skjáinn."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Skjár sem vaknað er við"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Til að sjá hvað klukkan er og sjá tilkynningar og aðrar upplýsingar skaltu ýta á skjáinn."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Neyðartilkynning"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Nota neyðartilkynningu"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Ýttu hratt á aflrofann 5 sinnum eða oftar til að virkja aðgerðirnar hér að neðan"</string>
@@ -5728,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"áskrift"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Sjálfvirk skráning…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Leyfa gagnareiki?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Upplýsingar um verð fást hjá símafyrirtækinu."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Ógild símkerfisstilling <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. Hunsa."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Tengigeta við gervihnött"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Sendu og taktu á móti SMS-skilaboðum um gervihnött. Hluti af reikningnum þínum."</string>
@@ -5748,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Ef þú ert ekki með farsímakerfi muntu sjá valkost um að nota gervihnött."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"Eftir að síminn tengist gervihnetti"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Fylgdu skrefunum til að tengjast gervihnettinum"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Þú getur sent hverjum sem er SMS-skilaboð, þ.m.t. neyðarþjónustu, og notað studd forrit. Síminn mun tengjast farsímakerfi aftur þegar það er í boði."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Þú getur sent hverjum sem er SMS-skilaboð, þ.m.t. neyðarþjónustu, og notað forrit um gagnatengingu. Síminn mun tengjast farsímakerfi aftur þegar það er í boði."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Þú getur sent hverjum sem er skilaboð, þ.m.t. neyðarþjónustu. Síminn mun tengjast farsímakerfi aftur þegar það er tiltækt."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"Eftir að síminn þinn hefur verið tengdur geturðu sent hverjum sem er skilaboð, þ.m.t. neyðarþjónustu."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Hafðu í huga"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"Gervihnattartenging kann að vera hægari og er aðeins í boði á sumum svæðum."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Veður og ákveðin mannvirki kunna að hafa áhrif á gervihnattartenginguna."</string>
@@ -5770,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Nota tengingu um gervihnött"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"Notkun á studdum forritum fylgir með reikningnum þínum"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Notkun á öllum forritum um gagnatengingu fylgir með reikningnum þínum"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Studd forrit í símanum"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Sjá öll forrit sem eru studd með gervihnattartengingu"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Studd forrit í símanum"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"Ekki tókst að bæta SIM-korti við"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"Rjúfðu gervihnattatenginguna áður en þú bætir SIM-korti við"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Eitthvað fór úrskeiðis. Ekki tókst að kveikja/slökkva á gervihnattartengingu."</string>
@@ -5995,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Opna stafrænan hjálpara"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Opna aflrofavalmynd"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Stilltu skjálás áður en þú byrjar"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Aflrofavalmynd:\nÝttu samtímis á aflrofann og hnappinn til að hækka hljóðstyrk"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Loka á hringingar:\nÝttu á hljóðstyrkshnappinn til að finna flýtileiðina"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Hversu lengi á að halda inni"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Stilltu næmi með því að velja í hversu langan tíma á að halda aflrofanum inni"</string>
@@ -6031,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Leyfa yfirlögn yfir stillingar"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Leyfa forritum sem geta birst yfir öðrum forritum að leggjast yfir stillingaskjái"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Leyfa gervimótald"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Leyfðu þessu tæki að keyra gervimótaldsþjónustu fyrir prófun tækja. Ekki gera þetta virkt á meðan síminn er notaður á hefðbundinn hátt"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Slökkva á vörnum fyrir skjádeilingu"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Slökkva á kerfisvörnum gegn viðkvæmu forritaefni fyrir væntanlegar skjádeilingarlotur"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Margmiðlunarefni"</string>
@@ -6262,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Um flasstilkynningar"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Slökkt / Fá viðvörun með myndavél eða skjáblossa fyrir tilkynningar eða vekjara"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Kveikt / Fá viðvörun með myndavél eða skjáblossa fyrir tilkynningar eða vekjara"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Láttu myndavélarljósið eða skjáinn blikka þegar tilkynningar berast eða vekjarar hringja"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Láttu skjáinn blikka þegar tilkynningar berast eða vekjarar hringja"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Notaðu flasstilkynningar af varkárni ef þú ert viðkvæm(ur) fyrir ljósi"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"flass, ljós, heyrnarskerðing, heyrnartap"</string>
@@ -6337,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Nafn"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Aðgangsorð"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Bæta samhæfi"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Hjálpar sumum tækjum, eins og heyrnartækjum, að tengjast með því að draga úr hljóðgæðum"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Slökktu á hljóðdeilingu til að breyta stillingum"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Hlusta á nálægt hljóð"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Hljóðdeiling styður Auracast™"</string>
@@ -6375,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Þú hættir að deila hljóði með tengdu heyrnartólunum"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Tengja"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Hljóðdeiling stöðvuð"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Tengdu samhæft tæki"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Skipta yfir í <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Hefur hljóðstreymi…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Deilir með <xliff:g id="DEVICE_NAME">%1$s</xliff:g>…"</string>
@@ -6461,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Hvar viltu vista tengiliði?"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Draga hring til að leita"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Haltu heimahnappnum eða flettihandfanginu inni til að leita út frá efninu sem birtist á skjánum þínum."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Haltu aðgerðahnappinum á forritastikunni inni eða ýttu á aðgerðalykilinn + A til að leita með því að nota efnið sem er á skjánum"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Upplýsingar um grunnstillingu tækis."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Barnalæsing"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Stafrænar grunnreglur og skjátímamörk"</string>
@@ -6711,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Skjálás áskilinn"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Áður en þú setur upp forritslás skaltu fyrst bæta PIN-númeri, mynstri eða aðgangsorði við tækið þitt"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Bæta skjálás við"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Bæta fingrafars- eða andlitskenni við"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Bæta fingrafarskenni við"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Bæta við andlitskenni"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Opnaðu læstu forritin þín á öruggan og fljótlegan hátt"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Bæta við"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Nei, takk"</string>
@@ -6747,12 +6707,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Sjálfvirk opnun er ekki í boði"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Skjálás er áskilinn til að nota SIM-vörn með sjálfvirkri opnun. Þú getur samt sem áður notað handvirka aflæsingu til að vernda SIM-kortið þitt."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Raddútsending"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Lokuð rás"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Ef kveikt er á þessu verða notendur að slá inn aðgangsorð"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Heiti útsendingar"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Aðgangsorð"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Hljóðnemi tækis"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Hljóðnemi með snúru"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Raddútsending"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Aðgangsorðið þitt verður að innihalda 4–16 stafi og má aðeins innihalda bókstafi, tölustafi og tákn"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Hefja útsendingu"</string>
@@ -6782,8 +6751,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Gildir um ökutæki, sjónvörp og önnur tæki án auðkenningar með lífkenni"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Sjálfvirkni á skjá á milli tækja hjálpar þér að ljúka verkefnum í tækinu þínu, jafnvel þegar það er læst.\nHægt er að krefjast þess að sum tæki án lífkennisauðkenningar, eins og sum sjónvörp og ökutæki, séu opin. Til að tryggja öryggi þitt geturðu "<annotation id="link">"breytt tímamörkunum"</annotation>" hvenær sem er."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Auðkenni útsendingar: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Hljóðstreymi"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Ýttu til að hlusta á Auracast í LE Audio-heyrnartólum"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Engin hljóðstreymi í nágrenninu"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Aðgangsorð"</string>
@@ -6794,8 +6762,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Slökkt er á Bluetooth"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Hlustar á <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Hlustar"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Þetta tæki styður ekki hljóðdeilingu"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Ekki tókst að opna stillingar"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Villa"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Hljóðstreymi var bætt við"</string>
@@ -6811,9 +6778,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Veldu hvaða forrit forvirk aðstoð getur notað fyrir tillögur"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Forrit sem forvirk aðstoð getur notað"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Upplýsingar um verslun"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"Þessi forritaverslun er skráð hjá Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Upplýsingar um verslun"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Skilmálar, reglur og þjónusta verslunar"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"Þessi forritaverslun er skráð hjá Android og getur sett upp og stjórnað forritum í tækinu þínu. Þróunaraðilinn stjórnar öllum umsögnum, niðurhali og uppfærslum forritsins"</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Frekari upplýsingar"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

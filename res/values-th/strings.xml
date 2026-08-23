@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"ระบบ"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"กำลังให้บริการ"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"ไม่พร้อมให้บริการ"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"วิทยุปิดอยู่"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"โรมมิ่ง"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"ไม่ได้โรมมิ่ง"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"ถูกตัดการเชื่อมต่อ"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"ต้องตั้งค่า"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"เพิ่มใบหน้าและลายนิ้วมือแล้ว"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"เพิ่มใบหน้าและลายนิ้วมือแล้ว"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"วิธีปลดล็อก"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"ใช้ใบหน้าหรือลายนิ้วมือสำหรับ"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"ยืนยันว่าเป็นคุณในแอป"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"ใช้ใบหน้า"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"ใช้ใบหน้าเพื่อปลดล็อกพื้นที่ส่วนตัวหรือยืนยันตัวตน เช่น เมื่อลงชื่อเข้าใช้แอปหรืออนุมัติการซื้อ"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"การใช้ใบหน้าเพื่อปลดล็อกพื้นที่ส่วนตัวอาจไม่ปลอดภัยเท่าการใช้รูปแบบ, PIN หรือรหัสผ่านที่เดาได้ยาก"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"คุณต้องลืมตาเพื่อปลดล็อกพื้นที่ส่วนตัว ถอดแว่นกันแดดออกเพื่อผลลัพธ์ที่ดีที่สุด"</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"วิธีปลดล็อก"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"เหมือนกับล็อกหน้าจออุปกรณ์"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"เลือกการล็อกใหม่สำหรับพื้นที่ส่วนตัวไหม"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"คุณจะต้องป้อน PIN, รูปแบบ หรือรหัสผ่านของอุปกรณ์ในหน้าจอถัดไป"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"เลือกการล็อกโปรไฟล์งานใหม่"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"ตั้งค่าการล็อกหน้าจอสำรองเพื่อให้ปลอดภัยยิ่งขึ้น"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"เลือกวิธีสำรองในการล็อกหน้าจอ"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"หากคุณลืมการล็อกหน้าจอ ผู้ดูแลระบบไอทีจะรีเซ็ตให้คุณไม่ได้"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"ตั้งค่าล็อกงานแยกต่างหาก"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"หากคุณจำการล็อกนี้ไม่ได้ โปรดขอให้ผู้ดูแลระบบไอทีรีเซ็ตการล็อก"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"การตั้งค่าการล็อกหน้าจอ"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"หากนำการล็อกหน้าจอออก ฟีเจอร์ปลดล็อกด้วยใบหน้าและลายนิ้วมือจะปิดใช้งาน ข้อมูลของคุณจะไม่ได้รับการปกป้องหากอุปกรณ์สูญหายหรือถูกขโมย\n\nฟีเจอร์และแอปที่ต้องมีการตรวจสอบสิทธิ์ เช่น การป้องกันการขโมย กระเป๋าเงิน หรือการแตะเพื่อจ่าย อาจทำงานไม่ถูกต้อง"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"ต้องการนำการปกป้องโปรไฟล์ออกใช่ไหม"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"ฟีเจอร์การปกป้องอุปกรณ์จะไม่ทำงานหากไม่มีการล็อกหน้าจอ"</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"ฟีเจอร์การปกป้องอุปกรณ์จะไม่ทำงานหากไม่ใช้การล็อกหน้าจอ<xliff:g id="EMPTY_LINE">
-
-</xliff:g>การดำเนินการนี้จะลบรูปแบบลายนิ้วมือที่เก็บอยู่ในอุปกรณ์ด้วย คุณจะใช้ลายนิ้วมือสำหรับการตรวจสอบสิทธิ์ในแอปไม่ได้"</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"ฟีเจอร์การปกป้องอุปกรณ์จะไม่ทำงานหากไม่ใช้การล็อกหน้าจอ<xliff:g id="EMPTY_LINE">
 
 </xliff:g>ระบบจะลบรูปแบบใบหน้าออกอย่างถาวรและปลอดภัยด้วย คุณจะใช้ใบหน้าสำหรับการตรวจสอบสิทธิ์ในแอปไม่ได้"</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"ฟีเจอร์การปกป้องอุปกรณ์จะไม่ทำงานหากไม่ใช้การล็อกหน้าจอ<xliff:g id="EMPTY_LINE">
-
-</xliff:g>การดำเนินการนี้จะลบรูปแบบลายนิ้วมือที่เก็บอยู่ในอุปกรณ์ ระบบจะลบรูปแบบใบหน้าออกอย่างถาวรและปลอดภัยด้วย คุณจะใช้ใบหน้าหรือลายนิ้วมือสำหรับการตรวจสอบสิทธิ์ในแอปไม่ได้"</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"ระบบจะนำล็อกหน้าจอออก<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>การแตะเพื่อจ่ายจะใช้งานไม่ได้<xliff:g id="EMPTY_LINE_1">
@@ -1579,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"ยืนยัน"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ยกเลิก"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"บันทึก PIN ลงในเครื่องมือจัดการรหัสผ่าน"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"การตั้งค่าการปกป้องซิม"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"ต้องใช้ PIN ของซิม"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ต้องใช้ PIN ของ eSIM"</string>
@@ -1596,24 +1592,21 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"ไม่จำเป็นต้องมี PIN เพื่อใช้ซิม"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"ปลดล็อกอุปกรณ์เพื่อปลดล็อกซิม"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"ป้อน PIN เพื่อปลดล็อกซิม"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"การปกป้องซิมอัตโนมัติต้องใช้การล็อกหน้าจอ ตอนนี้ใช้ได้เฉพาะการปกป้องด้วยตนเอง"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"ป้อน PIN เพื่อเปิดการปกป้องซิม"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"วิธีค้นหา PIN ของซิม"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ป้อน PIN ของซิมปัจจุบันเพื่อดำเนินการต่อ"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"ป้อน PIN เพื่อปิดการปกป้องซิม"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ใช้ค่าเริ่มต้นของผู้ให้บริการ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"เลือกโหมดการปกป้องซิม"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"ปลดล็อกด้วยตนเอง"</string>
-    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"คุณตั้งค่า PIN ของซิมและป้อนเพื่อปลดล็อกซิมการ์ด"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"คุณตั้งค่า PIN ของซิมและป้อนเพื่อปลดล็อกซิ⁠มการ์ด"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ปลดล็อกอัตโนมัติ"</string>
     <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"เปลี่ยนเป็นการปลดล็อกอัตโนมัติใช่ไหม"</string>
     <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"ป้อน PIN ของซิมเพื่อดำเนินการต่อ"</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"อุปกรณ์จะตั้งค่า PIN ของซิมและปลดล็อกซิมการ์ดเมื่อคุณปลดล็อกอุปกรณ์"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ตั้งค่า PIN ใหม่ของซิม"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN ของซิมต้องเป็นตัวเลข 4 ถึง 8 หลัก"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"PIN ของซิมต้องเป็นตัวเลข 4 ถึง 8 หลัก"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ป้อน PIN ของซิมอีกครั้ง"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN ไม่ตรงกัน"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}other{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}}"</string>
@@ -1849,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"ฮอตสปอตเปิดอยู่ กำลังเชื่อมต่ออินเทอร์เน็ตผ่านมือถือ"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"ฮอตสปอตเปิดอยู่"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"กำลังเชื่อมต่ออินเทอร์เน็ตผ่านมือถือ"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"ไม่สามารถเชื่อมต่ออินเทอร์เน็ตผ่านมือถือหรือใช้โหมดฮอตสปอตแบบพกพาขณะที่การประหยัดอินเทอร์เน็ตเปิดอยู่"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"ฮอตสปอตเท่านั้น"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"USB เท่านั้น"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"บลูทูธเท่านั้น"</string>
@@ -2034,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"ดำเนินการต่อ"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"รูปแบบการปลดล็อก"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"ต้องใช้รูปแบบ"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"ต้องวาดรูปแบบเพื่อปลดล็อกหน้าจอ"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"แสดงรูปแบบให้เห็น"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"ความเป็นส่วนตัวที่เพิ่มขึ้นเมื่อป้อน PIN"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"ปิดใช้ภาพเคลื่อนไหวขณะป้อน PIN"</string>
@@ -2466,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"การตั้งค่าการเข้าถึง"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"การแสดงผล การโต้ตอบ เสียง"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"การตั้งค่าการมองเห็น"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"คุณปรับแต่งอุปกรณ์นี้ให้ตรงกับความต้องการได้ และเปลี่ยนฟีเจอร์การช่วยเหลือพิเศษเหล่านี้ได้ภายหลังในการตั้งค่า"</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"เปลี่ยนขนาดแบบอักษร"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"โปรแกรมอ่านหน้าจอ"</string>
     <string name="captions_category_title" msgid="574490148949400274">"คำบรรยายแทนเสียง"</string>
@@ -2638,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"ใช้ 2 นิ้วปัดขึ้น"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"ใช้ 3 นิ้วปัดขึ้น"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"ปุ่มการช่วยเหลือพิเศษ"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"แตะปุ่มแบบลอย"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"ท่าทางสัมผัสการช่วยเหลือพิเศษ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"แตะปุ่มการช่วยเหลือพิเศษ <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> ที่ด้านล่างของหน้าจอ หากต้องการสลับระหว่างฟีเจอร์ต่างๆ ให้แตะปุ่มการช่วยเหลือพิเศษค้างไว้"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{ปัดขึ้นจากด้านล่างของหน้าจอ หากต้องการสลับระหว่างฟีเจอร์ต่างๆ ให้ปัดขึ้นแล้วค้างไว้}other{ใช้ # นิ้วปัดขึ้นจากด้านล่างของหน้าจอ หากต้องการสลับระหว่างฟีเจอร์ต่างๆ ให้ใช้ # นิ้วปัดขึ้นแล้วค้างไว้}}"</string>
@@ -2647,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"การตั้งค่าด่วน"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{ปัดลงจากด้านบนของหน้าจอ}other{ใช้ # นิ้วปัดลงจากด้านบนของหน้าจอ}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{ปัดลงจากด้านบนของหน้าจอ ทางลัดนี้จะพร้อมใช้งานหลังจากที่คุณตั้งค่าอุปกรณ์เสร็จ}other{ใช้ # นิ้วปัดลงจากด้านบนของหน้าจอ ทางลัดนี้จะพร้อมใช้งานหลังจากที่คุณตั้งค่าอุปกรณ์เสร็จ}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ปุ่มแถวบนสุด"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"กดปุ่มการช่วยเหลือพิเศษในแถวบนสุดของแป้นพิมพ์"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"ปุ่มแถวบนสุด"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"การตั้งค่าด่วน"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ปุ่มปรับระดับเสียง"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ปุ่มปรับระดับเสียง"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"กดปุ่มปรับระดับเสียงทั้ง 2 ปุ่มค้างไว้"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"แตะสามครั้ง"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"แตะหน้าจอเร็วๆ 3 ครั้ง การดำเนินการนี้อาจทําให้อุปกรณ์ทํางานช้าลง"</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"แตะสามครั้ง"</string>
@@ -2674,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"ดูข้อมูลเพิ่มเติมเกี่ยวกับปุ่มการช่วยเหลือพิเศษและท่าทางสัมผัส"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"กำลังใช้ปุ่มการช่วยเหลือพิเศษ ท่าทางสัมผัสดังกล่าวใช้กับการไปยังส่วนต่างๆ แบบ 3 ปุ่มไม่ได้"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"เข้าถึงฟีเจอร์การช่วยเหลือพิเศษได้อย่างรวดเร็ว"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;วิธีเริ่มต้น&lt;/b&gt;&lt;br/&gt; {0,number,integer} ไปที่การตั้งค่าการช่วยเหลือพิเศษ&lt;br/&gt; {1,number,integer} เลือกฟีเจอร์และเลือกทางลัด&lt;br/&gt; {2,number,integer}. เลือกปุ่มสำหรับการเข้าถึงฟีเจอร์&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"ตำแหน่ง"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"ลอยเหนือแอปอื่นๆ"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"แถบนำทาง"</string>
@@ -2787,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"ควบคุมความแรงของการสั่นสำหรับการใช้งานที่แตกต่างกัน"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"เปิด/ควบคุมระดับการสั่นสำหรับการโทร การแจ้งเตือน และการปลุก"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"ปิด/ควบคุมระดับการสั่นสำหรับการโทร การแจ้งเตือน และการปลุก"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"การตั้งค่าถูกปิดใช้เนื่องจากอุปกรณ์ปิดเสียงอยู่"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"การโทร"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"การแจ้งเตือนและนาฬิกาปลุก"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"การตอบสนองแบบอินเทอร์แอกทีฟซึ่งรู้สึกได้"</string>
@@ -2922,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"หรี่แสงหน้าจอเพิ่มเติม"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"ทางลัดการหรี่แสงเพิ่มเติม"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"เกี่ยวกับการหรี่แสงเพิ่มเติม"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"หรี่แสงหน้าจอเพื่อให้อ่านได้สบายตายิ่งขึ้น"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"ความเข้ม"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"มืดลง"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"สว่างขึ้น"</string>
@@ -3134,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"รายละเอียดนับตั้งแต่ชาร์จจนเต็มครั้งล่าสุด"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ชาร์จจนเต็มครั้งล่าสุด"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"การชาร์จเต็มใช้งานได้นานประมาณ"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"ระยะเวลาการใช้งานแบตเตอรี่ที่เหลืออยู่เป็นเพียงค่าประมาณและอาจเปลี่ยนไปตามการใช้งาน"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"การใช้งานแบตเตอรี่"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"ไม่มีการใช้งานตั้งแต่ชาร์จจนเต็มครั้งล่าสุด"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ไม่มีการใช้งานในช่วง 24 ชม. ที่ผ่านมา"</string>
@@ -3156,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"อิงตามกิจวัตรของคุณ"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"จะเปิดโดยอิงตามกิจวัตรของคุณ"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"อิงตามเปอร์เซ็นต์แบตเตอรี่"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"โหมดประหยัดแบตเตอรี่จะเปิดเมื่อมีแนวโน้มว่าแบตเตอรี่จะหมดก่อนถึงเวลาที่คุณจะชาร์จอุปกรณ์เป็นประจำ"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"จะเปิดเมื่อเหลือแบตเตอรี่ <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"ตั้งกำหนดการ"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"ยืดอายุใช้งานแบตเตอรี่"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"ปิดเมื่อชาร์จ"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"ปิดที่ <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"โหมดประหยัดแบตเตอรี่จะปิดเมื่อชาร์จแบตเตอรี่เกิน <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"เปิด"</string>
@@ -3242,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"เบื้องหลัง"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"เบื้องหน้า"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"แคช"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"อินพุตและเอาต์พุตเสียง"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"การตั้งค่าอินพุตและเอาต์พุตเสียง"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"ค้นหาด้วยเสียง"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"การตั้งค่าการป้อนข้อมูลด้วยเสียง"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"การป้อนข้อมูลด้วยเสียง"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"บริการป้อนข้อมูลด้วยเสียง"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"คำที่นิยมและการโต้ตอบเต็มรูปแบบ"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"เขียนตามคำบอกแบบง่ายๆ"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"บริการป้อนข้อมูลด้วยเสียงนี้สามารถคอยตรวจสอบเสียงอยู่ตลอดเวลาและควบคุมแอปพลิเคชันที่สามารถใช้เสียงในนามของคุณได้ บริการนี้มาจากแอปพลิเคชัน <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g> เปิดใช้การทำงานของบริการนี้ไหม"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"การตั้งค่าการจดจำในอุปกรณ์"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"การจดจำในอุปกรณ์"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"การจดจำคำพูดในอุปกรณ์"</string>
@@ -3291,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"การป้องกันเครือข่าย 2G จะหลีกเลี่ยงเครือข่าย 2G ซึ่งปลอดภัยน้อยกว่า ทำให้อาจจำกัดการเชื่อมต่อในบางสถานที่ ระบบจะอนุญาตให้ใช้ 2G สำหรับการโทรฉุกเฉินเสมอ แต่อาจโทรไม่ติดหากคุณโรมมิ่งในต่างประเทศ"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"การป้องกันเครือข่าย 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"ซิม %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"ดูการดำเนินการด้านความปลอดภัยในการเชื่อมต่อเครือข่ายมือถือ"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ดูข้อมูลการดำเนินการด้านความปลอดภัยของเครือข่าย"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"ข้อมูลด้านความปลอดภัยของ <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"นี่คือภาพรวมการเข้ารหัสสำหรับการเชื่อมต่อปัจจุบันผ่านซิมนี้ หากไม่เคยมีการเชื่อมต่อโดยใช้เครือข่ายบางรุ่น อาจไม่มีข้อมูลการเข้ารหัส"</string>
@@ -3312,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"การโอนข้อมูล (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"การเข้ารหัส: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nการยืนยัน: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"ไม่มี"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"เชื่อมต่อกับเครือข่ายที่เข้ารหัสแล้ว"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ไทม์ไลน์การรักษาความปลอดภัยของเครือข่าย"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"การดำเนินการด้านความปลอดภัยที่ตรวจพบในการเชื่อมต่อเครือข่ายมือถือ"</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"ซิมทั้งหมด"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"การบันทึกที่ไม่รู้จักที่น่าสงสัย"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"การบันทึก IMSI ที่น่าสงสัย"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"การบันทึก IMEI ที่น่าสงสัย"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"การบันทึก SUCI ที่น่าสงสัย"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"บันทึกตัวระบุที่ไม่รู้จักแล้ว"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"บันทึก IMSI แล้ว"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"บันทึก IMEI แล้ว"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"บันทึก SUCI แล้ว"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"เชื่อมต่อกับเครือข่ายที่ไม่ได้เข้ารหัสแล้ว"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"มีการดาวน์เกรดเครือข่าย"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"มีการดาวน์เกรดเครือข่ายเป็น 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"มีการดาวน์เกรดเครือข่ายเป็น 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"มีการดาวน์เกรดเครือข่ายเป็น 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"มีการล็อกเสาสัญญาณมือถือ"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"การบล็อกบริการเครือข่ายมือถือ"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"กิจกรรมที่น่าสงสัยของเสาสัญญาณมือถือ"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"มีการรบกวนเครือข่าย"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"มีการติดตามตำแหน่ง"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS ที่ยังไม่ได้ยืนยัน"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"การแจ้งเตือนเหตุฉุกเฉินที่ยังไม่ได้ยืนยัน"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"ตรวจไม่พบอีกต่อไป"</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"ตรวจพบ"</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"ตรวจพบและบล็อกแล้ว"</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"ตรวจพบและหลีกเลี่ยงแล้ว"</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"ตรวจพบและหลีกเลี่ยงแล้ว"</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"ไม่มีการดำเนินการด้านความปลอดภัยล่าสุด"</string>
     <string name="today" msgid="4745902324209127449">"วันนี้"</string>
     <string name="yesterday" msgid="1333394122332676491">"เมื่อวานนี้"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"การเข้ารหัส"</string>
@@ -3856,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"ความสว่าง สี ธีมมืด หน้าจอล็อก ข้อความ จอแสดงผลที่เชื่อมต่อ"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"ความสว่าง สี ธีมมืด หน้าจอล็อก ข้อความ การแตะ จอแสดงผลที่เชื่อมต่อ"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"การเลือกแป้นพิมพ์ เครื่องมือ"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"อัปเดตเฟิร์มแวร์"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"อัปเดตที่พร้อมให้บริการ"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{ไม่มีอัปเดตที่พร้อมให้บริการ}=1{มีอัปเดตที่พร้อมให้บริการ # รายการ}other{มีอัปเดตที่พร้อมให้บริการ # รายการ}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"ความเร็วของเคอร์เซอร์ การปรับแต่งปุ่ม การเลื่อน"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"ระดับเสียง ลำโพง ไมโครโฟน"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"การปรับแต่งเคอร์เซอร์ การทำงานเมื่อคลิก การเลื่อน"</string>
@@ -3923,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"แอป, ค่าเริ่มต้น"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"ละเว้นการเพิ่มประสิทธิภาพ, Dose, สแตนด์บายแอป"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"สด, RGB, sRGB, สี, ธรรมชาติ, มาตรฐาน"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, ความละเอียด, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"สี, อุณหภูมิ, D65, D73, ขาว, เหลือง, น้ำเงิน, อบอุ่น, เย็น"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"เลื่อนเพื่อปลดล็อก, รหัสผ่าน, รูปแบบ, PIN"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"การปักหมุดหน้าจอ"</string>
@@ -4325,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"ไม่มีเสียงหรือการสั่น"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"ไม่มีเสียงหรือการสั่น และปรากฏต่ำลงมาในส่วนการสนทนา"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"อาจส่งเสียงหรือสั่นโดยขึ้นอยู่กับการตั้งค่าอุปกรณ์"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"เมื่ออุปกรณ์ปลดล็อกอยู่ ให้แสดงการแจ้งเตือนเป็นแบนเนอร์ที่ด้านบนของหน้าจอ"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"การแจ้งเตือน \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" ทั้งหมด"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"การแจ้งเตือนทั้งหมดของ <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{การแจ้งเตือนประมาณ # ครั้งต่อวัน}other{การแจ้งเตือนประมาณ # ครั้งต่อวัน}}"</string>
@@ -4631,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"เปิด"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"ปิด"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"การปักหมุดแอป"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"การปักหมุดแอปจะทำให้คุณเห็นแอปปัจจุบันได้ตลอดจนกว่าจะเลิกปักหมุด ตัวอย่างการใช้ฟีเจอร์นี้ เช่น อนุญาตให้เพื่อนที่เชื่อถือได้เล่นเกมหนึ่งๆ"</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"เมื่อปักหมุดแอปแล้ว แอปที่ปักหมุดไว้อาจเปิดแอปอื่นๆ และอาจมีการเข้าถึงข้อมูลส่วนตัว \n\nวิธีใช้การปักหมุดแอป 	\n{0,number,integer} เปิดการปักหมุดแอป 	\n{1,number,integer} เปิดภาพรวม 	\n{2,number,integer} แตะไอคอนแอปที่ด้านบนหน้าจอ จากนั้นแตะ \"ปักหมุด\""</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"เมื่อปักหมุดแอปแล้ว แอปที่ปักหมุดไว้อาจเปิดแอปอื่นๆ และอาจมีการเข้าถึงข้อมูลส่วนตัว \n\nหากต้องการใช้อุปกรณ์ร่วมกับคนอื่นอย่างปลอดภัย ให้ลองใช้ผู้ใช้ชั่วคราวแทน \n\nวิธีใช้การปักหมุดแอป 	\n{0,number,integer} เปิดการปักหมุดแอป 	\n{1,number,integer} เปิดภาพรวม 	\n{2,number,integer} แตะไอคอนแอปที่ด้านบนหน้าจอ จากนั้นแตะ \"ปักหมุด\""</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"เมื่อมีการปักหมุดแอป \n\n•	 อาจมีการเข้าถึงข้อมูลส่วนตัว (เช่น รายชื่อติดต่อและเนื้อหาในอีเมล)\n•	 แอปที่ปักหมุดอาจเปิดแอปอื่นๆ \n\nใช้การปักหมุดแอปกับคนที่คุณไว้ใจเท่านั้น\n"</string>
@@ -4798,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"บันทึกสรุป"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"ดูสรุป"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"บันทึกความช่วยเหลือเชิงรุก"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"ดาวน์โหลด"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"กำลังดาวน์โหลดบันทึก…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"ดาวน์โหลดบันทึกแล้ว"</string>
@@ -4807,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"โหลดข้อมูลเมตาของบันทึกไม่สำเร็จ"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"อัปเดตสถานะการบันทึกไม่สำเร็จ"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"ล้างบันทึกไม่สำเร็จ"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"ไม่มีบันทึก"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"เปลี่ยนไปใช้การบันทึกโดยละเอียดไหม"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"การบันทึกโดยละเอียดจะบันทึกข้อมูลดิบทั้งหมด ซึ่งอาจมีข้อมูลที่ละเอียดอ่อน"</string>
@@ -4815,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"หากปิดการบันทึก ระบบจะลบบันทึกปัจจุบันของคุณ"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"ปิด"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"สรุปการค้นหา"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"ไม่ทราบ"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"ผู้ดำเนินการ"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"ประเภทรายการ"</string>
@@ -4830,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"บันทึกมีขนาดไฟล์รวมสูงสุด 100 MB หลังจากนั้นบันทึกใหม่จะแทนที่บันทึกเก่า\n\nรายการล่าสุด: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nขนาดไฟล์: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ไม่มีรายการบันทึกที่บันทึกไว้"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"แตะเพื่อปลุก"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"แตะที่ใดก็ได้บนหน้าจอ 2 ครั้งเพื่อปลุกอุปกรณ์"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"การเปิดลิงก์"</string>
@@ -4927,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"อนุญาตให้แอปผู้ช่วยสามารถเข้าถึงรูปภาพของหน้าจอ"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"กะพริบหน้าจอ"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"กะพริบขอบของหน้าจอเมื่อแอปผู้ช่วยเข้าถึงข้อความจากหน้าจอหรือภาพหน้าจอ"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"แอปผู้ช่วยจะช่วยเหลือคุณโดยใช้ข้อมูลจากหน้าจอที่กำลังดูอยู่ บางแอปจะรองรับทั้ง Launcher และบริการป้อนข้อมูลด้วยเสียงเพื่อให้ความช่วยเหลือแบบรอบด้านแก่คุณ"</string>
     <string name="average_memory_use" msgid="717313706368825388">"การใช้หน่วยความจำโดยเฉลี่ย"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"การใช้หน่วยความจำสูงสุด"</string>
     <string name="memory_usage" msgid="5594133403819880617">"การใช้หน่วยความจำ"</string>
@@ -5051,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"เปิดแอปกล้องถ่ายรูปโดยบิดข้อมือ 2 ครั้ง"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"ขนาดการแสดงผล"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"ทำให้ทุกอย่างใหญ่ขึ้นหรือเล็กลง"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"ความหนาแน่นในการแสดงผล, ซูมหน้าจอ, ระดับ, การปรับระดับ"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"ดูตัวอย่าง"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"ลดขนาดการแสดงผล"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"เพิ่มขนาดการแสดงผล"</string>
@@ -5364,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"ความสามารถในการเข้าถึง"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"ปัดลงเพื่อ"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"ใช้ทางลัดเพื่อ"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"ดึงครึ่งบนของหน้าจอลงเพื่อให้เข้าถึงได้ง่ายขึ้นด้วยมือเดียว"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"วิธีใช้โหมดมือเดียว"</b>\n" • ตรวจสอบว่าได้เลือกการไปยังส่วนต่างๆ ด้วยท่าทางสัมผัสในการตั้งค่าการไปยังส่วนต่างๆ ของระบบ\n • ปัดลงที่บริเวณขอบด้านล่างของหน้าจอ"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"ดึงหน้าจอเข้ามาใกล้"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"ด้านบนของหน้าจอจะเลื่อนเข้ามาใกล้นิ้วโป้ง"</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"แสดงการแจ้งเตือน"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"การแจ้งเตือนและการตั้งค่าจะปรากฏขึ้น"</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"หากต้องการดูเวลา การแจ้งเตือน และข้อมูลอื่นๆ ให้แตะหน้าจอสองครั้ง"</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"ปลุกจอแสดงผล"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"หากต้องการดูเวลา การแจ้งเตือน และข้อมูลอื่นๆ ให้แตะหน้าจอ"</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"SOS ฉุกเฉิน"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"ใช้ SOS ฉุกเฉิน"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"กดปุ่มเปิด/ปิดเร็วๆ 5 ครั้งขึ้นไปเพื่อเริ่มการดำเนินการด้านล่าง"</string>
@@ -5724,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"การสมัครใช้บริการ"</string>
     <string name="register_automatically" msgid="5208258089316657167">"การลงทะเบียนอัตโนมัติ…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"อนุญาตการโรมมิ่งข้อมูลไหม"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"โปรดสอบถามผู้ให้บริการเครือข่ายสำหรับข้อมูลเกี่ยวกับราคา"</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"โหมดเครือข่ายไม่ถูกต้อง <xliff:g id="NETWORKMODEID">%1$d</xliff:g> ไม่สนใจ"</string>
     <string name="satellite_setting" msgid="4650503806634496443">"การเชื่อมต่อผ่านดาวเทียม"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"รับส่ง SMS ผ่านดาวเทียม รวมอยู่ในบัญชี"</string>
@@ -5744,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"หากไม่มีเครือข่ายมือถือ คุณจะเห็นตัวเลือกในการใช้ดาวเทียม"</string>
     <string name="title_supported_service" msgid="4275535165812691571">"หลังจากที่โทรศัพท์เชื่อมต่อกับดาวเทียม"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"ทำตามขั้นตอนเพื่อเชื่อมต่อกับดาวเทียม"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"คุณส่งข้อความถึงใครก็ได้ รวมถึงบริการช่วยเหลือฉุกเฉิน และใช้แอปที่รองรับได้ โดยโทรศัพท์จะเชื่อมต่อกับเครือข่ายมือถืออีกครั้งเมื่อมีให้ใช้งาน"</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"คุณส่งข้อความถึงใครก็ได้ รวมถึงบริการช่วยเหลือฉุกเฉิน และใช้ข้อมูลสำหรับแอปได้ โดยโทรศัพท์จะเชื่อมต่อกับเครือข่ายมือถืออีกครั้งเมื่อมีให้ใช้งาน"</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"คุณส่งข้อความถึงใครก็ได้ รวมถึงบริการช่วยเหลือฉุกเฉิน โดยโทรศัพท์จะเชื่อมต่อกับเครือข่ายมือถืออีกครั้งเมื่อมีให้ใช้งาน"</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"หลังจากเชื่อมต่อโทรศัพท์แล้ว คุณจะส่งข้อความถึงใครก็ได้ รวมถึงบริการช่วยเหลือฉุกเฉิน"</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"โปรดทราบ"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"การเชื่อมต่อผ่านดาวเทียมอาจใช้เวลานานกว่าปกติและพร้อมให้ใช้งานเฉพาะในบางพื้นที่"</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"สภาพอากาศและโครงสร้างบางอย่างอาจส่งผลต่อการเชื่อมต่อผ่านดาวเทียม"</string>
@@ -5766,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"ใช้การเชื่อมต่อผ่านดาวเทียม"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"การใช้แอปที่รองรับรวมอยู่ในบัญชีของคุณ"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"ข้อมูลสำหรับแอปทั้งหมดรวมอยู่ในบัญชีของคุณ"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"แอปที่รองรับในโทรศัพท์"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"ดูแอปทั้งหมดที่ใช้กับดาวเทียมได้"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"แอปที่รองรับในโทรศัพท์"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"เพิ่มซิมไม่ได้"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"หยุดการเชื่อมต่อผ่านดาวเทียมก่อนเพิ่มซิม"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"เกิดข้อผิดพลาด เปิด/ปิดการเชื่อมต่อผ่านดาวเทียมไม่ได้"</string>
@@ -5991,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"เข้าถึงผู้ช่วยดิจิทัล"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"เข้าถึงเมนูเปิด/ปิด"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"หากต้องการใช้ ให้ตั้งค่าการล็อกหน้าจอก่อน"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"เมนูเปิด/ปิด\nกดปุ่มเปิด/ปิดและปุ่มเพิ่มระดับเสียงพร้อมกัน"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"ป้องกันการส่งเสียง\nกดปุ่มปรับระดับเสียงเพื่อใช้ทางลัด"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"ระยะเวลาการกดค้าง"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"ปรับความไวโดยเลือกระยะเวลาการกดปุ่มเปิด/ปิดค้างไว้"</string>
@@ -6027,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"อนุญาตการซ้อนทับบนหน้าจอในการตั้งค่า"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"อนุญาตแอปที่แสดงเหนือแอปอื่นๆ ได้เพื่อวางซ้อนหน้าจอการตั้งค่า"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"อนุญาต Mock Modem"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"อนุญาตให้อุปกรณ์นี้เรียกใช้บริการ Mock Modem เพื่อทดสอบการวัดคุม อย่าเปิดใช้การตั้งค่านี้ระหว่างการใช้งานโทรศัพท์ตามปกติ"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"ปิดใช้การป้องกันการแชร์หน้าจอ"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"ปิดการป้องกันระบบสำหรับเนื้อหาแอปที่มีความละเอียดอ่อนในเซสชันการแชร์หน้าจอที่กำลังจะมีขึ้น"</string>
     <string name="media_controls_title" msgid="403271085636252597">"สื่อ"</string>
@@ -6258,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"เกี่ยวกับการแจ้งเตือนด้วยแฟลช"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"ปิด/รับการแจ้งเตือนด้วยแฟลชกล้องหรือหน้าจอสำหรับการแจ้งเตือนและสัญญาณเตือน"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"เปิด/รับการแจ้งเตือนด้วยแฟลชกล้องหรือหน้าจอสำหรับการแจ้งเตือนและสัญญาณเตือน"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"อุปกรณ์จะกะพริบแฟลชกล้องหรือหน้าจอ เมื่อได้รับการแจ้งเตือนหรือเมื่อเสียงนาฬิกาปลุกดัง"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"กะพริบหน้าจอเมื่อคุณได้รับการแจ้งเตือนหรือเมื่อเสียงนาฬิกาปลุกดัง"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"ใช้การแจ้งเตือนด้วยแฟลชอย่างระมัดระวัง หากคุณมีภาวะดวงตาไวต่อแสง"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"แฟลช, แสง, มีปัญหาในการได้ยิน, สูญเสียการได้ยิน"</string>
@@ -6333,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"ชื่อ"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"รหัสผ่าน"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"ปรับปรุงความเข้ากันได้"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"ช่วยให้อุปกรณ์บางอย่าง เช่น เครื่องช่วยฟัง เชื่อมต่อได้โดยการลดคุณภาพเสียง"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"ปิดการแชร์เสียงเพื่อเปลี่ยนการตั้งค่า"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"ฟังเสียงที่อยู่ใกล้เคียง"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"การแชร์เสียงรองรับ Auracast™"</string>
@@ -6371,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"คุณจะหยุดแชร์เสียงกับหูฟังที่เชื่อมต่ออยู่"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"เชื่อมต่อ"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"หยุดแชร์เสียงแล้ว"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"เชื่อมต่ออุปกรณ์ที่รองรับการใช้งาน"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"เปลี่ยนเป็น <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"กำลังเริ่มสตรีมเสียง…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"กำลังแชร์กับ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>…"</string>
@@ -6457,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"ตำแหน่งที่จะบันทึกรายชื่อติดต่อ"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"วงเพื่อค้นหา"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"แตะปุ่มหน้าแรกหรือแฮนเดิลการไปยังส่วนต่างๆ ค้างไว้เพื่อค้นหาโดยใช้เนื้อหาบนหน้าจอ"</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"กดปุ่มดำเนินการบนแถบงานค้างไว้หรือกดปุ่มดำเนินการ + A เพื่อค้นหาโดยใช้เนื้อหาบนหน้าจอ"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> กำหนดค่ารายละเอียดอุปกรณ์"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"การควบคุมโดยผู้ปกครอง"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"กฎเบื้องต้นในการใช้สื่อดิจิทัลและขีดจำกัดเวลาอยู่หน้าจอ"</string>
@@ -6695,7 +6662,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"เพื่อความปลอดภัย คุณเท่านั้นที่จะเข้าถึงแอปที่ล็อกได้ด้วยการปลดล็อกด้วยลายนิ้วมือ การปลดล็อกด้วยใบหน้า หรือรูปแบบ"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"เพื่อความปลอดภัย คุณเท่านั้นที่จะเข้าถึงแอปที่ล็อกได้ด้วยการปลดล็อกด้วยลายนิ้วมือ การปลดล็อกด้วยใบหน้า หรือรหัสผ่าน"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"เพื่อความปลอดภัย คุณเท่านั้นที่จะเข้าถึงแอปที่ล็อกได้ด้วยข้อมูลไบโอเมตริกหรือการล็อกหน้าจอ"</string>
-    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;เกี่ยวกับการล็อกแอป&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;ระบบจะซ่อนเนื้อหาการแจ้งเตือน&lt;/li&gt;\n&lt;li&gt;ระบบจะนำวิดเจ็ตและทางลัดออก&lt;/li&gt;\n&lt;li&gt;AI Agent และบริการที่คุณอนุญาตให้เข้าถึงแอปที่ล็อกไว้จะยังคงเข้าถึงข้อมูลของตนได้&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;เกี่ยวกับการล็อกแอป&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;ระบบจะซ่อนเนื้อหาการแจ้งเตือน&lt;/li&gt;\n&lt;li&gt;ระบบจะนำวิดเจ็ตและทางลัดออก&lt;/li&gt;\n&lt;li&gt;AI Agent และบริการที่คุณอนุญาตให้เข้าถึงแอปที่ล็อกไว้จะยังคงเข้าถึงข้อมูลนั้นได้&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"ดูข้อมูลเพิ่มเติมเกี่ยวกับการล็อกแอป"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"หากใช้อุปกรณ์ร่วมกัน คุณอาจต้องการซ่อนแอปที่มีความละเอียดอ่อนไม่ให้ผู้อื่นเห็นด้วยการล็อกแยกต่างหาก"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"วิธีซ่อนแอปที่มีความละเอียดอ่อน"</string>
@@ -6707,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"ต้องล็อกหน้าจอ"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"ก่อนตั้งค่าการล็อกแอป ให้เพิ่ม PIN, รูปแบบ หรือรหัสผ่านลงในอุปกรณ์ก่อน"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"เพิ่มการล็อกหน้าจอ"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"เพิ่มการปลดล็อกด้วยลายนิ้วมือหรือใบหน้า"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"เพิ่มการปลดล็อกด้วยลายนิ้วมือ"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"เพิ่มการปลดล็อกด้วยใบหน้า"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"เข้าถึงแอปที่ล็อกได้อย่างปลอดภัยและรวดเร็ว"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"เพิ่ม"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"ไม่เป็นไร"</string>
@@ -6734,7 +6698,7 @@
     <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"การล็อกแอปจะรักษาความปลอดภัยให้แอปของคุณด้วยการปลดล็อกด้วยลายนิ้วมือ การปลดล็อกด้วยใบหน้า หรือ PIN"</string>
     <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"การล็อกแอปจะรักษาความปลอดภัยให้แอปของคุณด้วยการปลดล็อกด้วยลายนิ้วมือ การปลดล็อกด้วยใบหน้า หรือรูปแบบ"</string>
     <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"การล็อกแอปจะรักษาความปลอดภัยให้แอปของคุณด้วยการปลดล็อกด้วยลายนิ้วมือ การปลดล็อกด้วยใบหน้า หรือรหัสผ่าน"</string>
-    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"การล็อกแอปจะรักษาความปลอดภัยของแอปด้วยข้อมูลไบโอเมตริกหรือการล็อกหน้าจอ"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"การล็อกแอปจะรักษาความปลอดภัยของแอปด้วยข้อมูลไ⁠บ⁠โ⁠อ⁠เมตริกหรือการล็อกหน้าจอ"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"การตั้งค่าการล็อกแอป"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"ความปลอดภัยของซิม"</string>
     <string name="sim_protection_preference_summary" msgid="6987897142917123579">"ปกป้องซิมด้วยการกำหนดให้ต้องใช้ PIN เพื่อปลดล็อกเมื่อนำออกจากอุปกรณ์นี้"</string>
@@ -6743,12 +6707,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"การปลดล็อกอัตโนมัติไม่พร้อมใช้งาน"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ต้องมีการล็อกหน้าจอเพื่อใช้การปกป้องซิมที่มีระบบปลดล็อกอัตโนมัติ คุณยังคงใช้การปลดล็อกด้วยตนเองเพื่อปกป้องซิมได้"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"เสียงประกาศ"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ช่องส่วนตัว"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"การเปิดใช้ตัวเลือกนี้จะกำหนดให้ผู้ใช้ต้องป้อนรหัสผ่าน"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ชื่อการออกอากาศ"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"รหัสผ่าน"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"ไมโครโฟนของอุปกรณ์"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"ไมค์แบบใช้สาย"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"เสียงประกาศ"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"รหัสผ่านต้องมีอักขระ 4-16 ตัว และใช้ได้เฉพาะตัวอักษร ตัวเลข และสัญลักษณ์เท่านั้น"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"เริ่มออกอากาศ"</string>
@@ -6765,7 +6738,7 @@
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติข้ามอุปกรณ์"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"อนุญาตการทำงานอัตโนมัติของ AI ที่คำนึงถึงบริบท"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"การให้ความช่วยเหลือเชิงรุก"</string>
-    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ซิงค์ข้อมูลบริบทเพื่อบริการที่ปรับเปลี่ยนของคุณ"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ซิงค์ข้อมูลบริบทเพื่อรับบริการที่ปรับเปลี่ยนในแบบของคุณ"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"อุปกรณ์ของคุณ"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติข้ามอุปกรณ์"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"อนุญาตให้เข้าถึงหากโทรศัพท์ปลดล็อกอยู่"</string>
@@ -6778,8 +6751,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"มีผลกับยานพาหนะ ทีวี และอุปกรณ์อื่นๆ ที่ไม่มีการตรวจสอบสิทธิ์ด้วยข้อมูลไบโอเมตริก"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติข้ามอุปกรณ์ช่วยให้คุณทำงานต่างๆ ในอุปกรณ์ให้เสร็จได้แม้อุปกรณ์จะล็อกอยู่\nสำหรับอุปกรณ์ที่ไม่มีการตรวจสอบสิทธิ์ด้วยข้อมูลไบโอเมตริก เช่น ทีวีและยานพาหนะบางรุ่น คุณสามารถกำหนดให้ต้องปลดล็อกอุปกรณ์ก่อนได้ เพื่อความปลอดภัย คุณสามารถ"<annotation id="link">"เปลี่ยนการจำกัดเวลา"</annotation>"ได้ทุกเมื่อ"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"รหัสการแพร่ภาพ: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"สตรีมเสียง"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"แตะเพื่อฟัง Auracast บนหูฟังเอียร์บัด LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"ไม่มีสตรีมเสียงในบริเวณใกล้เคียง"</string>
     <string name="auracast_password" msgid="3575326031431054652">"รหัสผ่าน"</string>
@@ -6790,8 +6762,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"บลูทูธปิดอยู่"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"กำลังฟัง <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"กำลังฟัง"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"อุปกรณ์นี้ไม่รองรับการแชร์เสียง"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"เปิดการตั้งค่าไม่ได้"</string>
     <string name="auracast_error" msgid="4710924875107357346">"ข้อผิดพลาด"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"เพิ่มสตรีมเสียงแล้ว"</string>
@@ -6807,9 +6778,7 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"เลือกแอปที่ฟีเจอร์การให้ความช่วยเหลือเชิงรุกสามารถใช้เพื่อแสดงคำแนะนำ"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"แอปที่การให้ความช่วยเหลือเชิงรุกใช้ได้"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"รายละเอียดของ Store"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"App Store นี้ลงทะเบียนกับ Android แล้ว"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"ข้อมูล Store"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"ข้อกำหนด นโยบาย และการสนับสนุนของ Store"</string>
+    <string name="ras_store_details_summary" msgid="4454827046530351388">"ข้อกำหนด นโยบาย และการสนับสนุนของ Store"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"App Store นี้ลงทะเบียนกับ Android แล้ว และสามารถติดตั้งและจัดการแอปในอุปกรณ์ของคุณ รีวิว การดาวน์โหลด และการอัปเดตแอปทั้งหมดจะจัดการโดยนักพัฒนาแอป"</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"ดูข้อมูลเพิ่มเติม"</string>
+    <string name="ras_store_learn_more_text" msgid="2597294879344351421">"ดูข้อมูลเพิ่มเติมเกี่ยวกับ App Store ที่ลงทะเบียน"</string>
 </resources>

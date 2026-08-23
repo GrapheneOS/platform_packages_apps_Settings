@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Sistema"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"Aptarnaujama"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Paslaugos neteikiamos"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Radijas išjungtas"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Tarptinklinis ryšys"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Neveikia tarptinklinis ryšys"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Atsijungęs (-usi)"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Reikia nustatyti"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Pridėtas veidas ir kontroliniai kodai"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Pridėtas veidas ir kontrolinis kodas"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Atrakinimo metodai"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Naudoti veido atpažinimą arba piršto atspaudą"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Patvirtinti tapatybę programose"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Veido atpažinimo naudojimas"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Naudodami atrakinimą pagal veidą atrakinkite privačią erdvę ar patvirtinkite savo tapatybę, pvz., kai prisijungiate prie programų ar patvirtinate pirkinį."</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Privačios erdvės atrakinimo pagal veidą metodas gali būti ne toks saugus kaip sudėtingas atrakinimo piešinys, PIN kodas ar slaptažodis"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Norint atrakinti privačią erdvę, reikia būti atsimerkus. Jei norite geriausių rezultatų, nusiimkite akinius."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Atrakinimo metodai"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Toks pats kaip įrenginio ekrano užraktas"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Pasirinkti naują privačios erdvės užraktą?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Turite įvesti įrenginio PIN kodą, atrakinimo piešinį arba slaptažodį kitame ekrane"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Pasir. naują darbo užraktą"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Kad dar labiau apsaugotumėte įrenginį, nustatykite atsarginį ekrano užraktą"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Pasirinkite atsarginį ekrano užrakto metodą"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Jei pamiršite ekrano užraktą, IT administratorius negalės nustatyti jo iš naujo."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Nustatykite atskirą darbo užraktą"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Jei pamiršite šį užraktą, galėsite paprašyti IT administr. nustatyti jį iš naujo"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Ekrano užrakto nustatymai"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Jei pašalinsite ekrano užraktą, atrakinimas pagal veidą ir piršto atspaudu bus išjungtas. Jūsų duomenys nebus apsaugoti, jei įrenginys bus prarastas ar pavogtas.\n\nFunkcijos ir programos, kurioms reikalingas autentifikavimas, pvz., apsauga nuo vagystės, piniginė arba mokėjimas bekontakčiu būdu, gali tinkamai neveikti."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Pašalinti profilio apsaugą?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Įrenginio apsaugos funkcijos neveiks be ekrano užrakto."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Įrenginio apsaugos funkcijos neveiks be ekrano užrakto.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Be to, įrenginyje ištrinamas išsaugotas kontrolinio kodo modelis. Negalėsite naudoti kontrolinio kodo tapatybei nustatyti programose."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Įrenginio apsaugos funkcijos neveiks be ekrano užrakto.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido tapatybei nustatyti programose."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Įrenginio apsaugos funkcijos neveiks be ekrano užrakto.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Įrenginyje išsaugotas kontrolinio kodo modelis ištrinamas. Be to, jūsų veido modelis bus visam laikui saugiai ištrintas. Negalėsite naudoti veido ar kontrolinio kodo tapatybei nustatyti programose."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Ekrano užraktas bus pašalintas.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Mokėjimo bekontakčiu būdu funkcija bus nepasiekiama.<xliff:g id="EMPTY_LINE_1">
@@ -1579,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Patvirtinti"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Atšaukti"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Išsaugoti PIN kodą slaptažodžių tvarkyklėje"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM kortelės apsaugos nustatymai"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Reikalauti SIM kortelės PIN kodo"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Reikalauti „eSIM“ kortelės PIN kodo"</string>
@@ -1596,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Norint naudoti SIM kortelę, PIN kodo nereikia"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Atrakinkite įrenginį, kad atrakintumėte SIM kortelę"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Įveskite PIN kodą, kad atrakintumėte SIM kortelę"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Norint naudoti automatinę SIM kortelės apsaugą, reikalingas užrakinimo ekranas; dabar pasiekiama tik neautomatinė apsauga"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Įveskite PIN kodą, kad įjungtumėte SIM kortelės apsaugą"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Kur rasti SIM kortelės PIN kodą"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Jei norite tęsti, įveskite dabartinį SIM kortelės PIN kodą"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Įveskite PIN kodą, kad išjungtumėte SIM kortelės apsaugą"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Naudoti numatytąjį operatoriaus nustatymą"</string>
@@ -1612,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Įrenginys nustato SIM kortelės PIN kodą ir atrakina SIM kortelę, kai atrakinate įrenginį"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nustatykite naują SIM kortelės PIN kodą"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM kortelės PIN kodą turi sudaryti keturi–aštuoni skaitmenys"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM kortelės PIN kodą turi sudaryti 4–8 skaitmenys"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Iš naujo įveskite SIM kortelės PIN kodą"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN kodai nesutampa"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Netinkamas PIN kodas. Liko # bandymas.}one{Netinkamas PIN kodas. Liko # bandymas.}few{Netinkamas PIN kodas. Liko # bandymai.}many{Netinkamas PIN kodas. Liko # bandymo.}other{Netinkamas PIN kodas. Liko # bandymų.}}"</string>
@@ -1849,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Viešosios interneto prieigos taškas įjungtas, įrenginys naudojamas kaip modemas"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Viešosios interneto prieigos taškas įjungtas"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Įrenginio kaip modemo naudojimas"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"Negalima naudoti įrenginio kaip modemo arba viešosios interneto prieigos taškų, kai įjungta Duomenų taupymo priemonė"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Tik viešosios interneto prieigos taškas"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"Tik USB"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Tik „Bluetooth“"</string>
@@ -2034,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Tęsti"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Atrakinimo modelis"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Reikalauti modelio"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Jei norite atrakinti ekraną, reikia nustatyti modelį"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Padaryti piešinį matomą"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Patobulintas PIN kodu užtikrinamas privatumas"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Išjungti animacijas įvedant PIN kodą"</string>
@@ -2466,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Pasiekiamumo nustatymai"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Ekranas, sąveika, garsas"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Matomumo nustatymai"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Galite tinkinti šį įrenginį pagal savo poreikius. Vėliau šias pritaikymo neįgaliesiems funkcijas galite pakeisti nustatymuose."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Pakeisti šrifto dydį"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Ekrano skaitytuvas"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Subtitrai"</string>
@@ -2638,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Perbraukimas aukštyn dviem pirštais"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Perbraukimas aukštyn trim pirštais"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Pritaikomumo mygtukas"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Palieskite dengiamąjį mygtuką"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Pritaikomumo gestas"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Palieskite pritaikomumo mygtuką <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> ekrano apačioje. Norėdami perjungti funkcijas, palieskite ir palaikykite pritaikomumo mygtuką."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Perbraukite aukštyn nuo ekrano apačios. Norėdami perjungti funkcijas, perbraukite aukštyn ir palaikykite.}one{Perbraukite # pirštu aukštyn nuo ekrano apačios. Norėdami perjungti funkcijas, perbraukite # pirštu aukštyn ir palaikykite.}few{Perbraukite # pirštais aukštyn nuo ekrano apačios. Norėdami perjungti funkcijas, perbraukite # pirštais aukštyn ir palaikykite.}many{Perbraukite # piršto aukštyn nuo ekrano apačios. Norėdami perjungti funkcijas, perbraukite # piršto aukštyn ir palaikykite.}other{Perbraukite # pirštų aukštyn nuo ekrano apačios. Norėdami perjungti funkcijas, perbraukite # pirštų aukštyn ir palaikykite.}}"</string>
@@ -2647,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Spartieji nustatymai"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Perbraukite žemyn nuo ekrano viršaus}one{Perbraukite žemyn # pirštu nuo ekrano viršaus.}few{Perbraukite žemyn # pirštais nuo ekrano viršaus.}many{Perbraukite žemyn # piršto nuo ekrano viršaus.}other{Perbraukite žemyn # pirštų nuo ekrano viršaus.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Perbraukite žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}one{Perbraukite # pirštu žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}few{Perbraukite # pirštais žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}many{Perbraukite # piršto žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}other{Perbraukite # pirštų žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Viršutinės eilutės klavišas"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Paspauskite pritaikomumo klavišą viršutinėje klaviatūros eilutėje"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"viršutinės eilutės klavišas"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Spartieji nustatymai"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Garsumo klavišai"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"garsumo klavišai"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Paspauskite ir palaikykite abu garsumo klavišus"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Palietimas tris kartus"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Greitai palieskite ekraną tris kartus. Įrenginys gali veikti lėčiau."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"palietimas tris kartus"</string>
@@ -2674,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Sužinokite daugiau apie pritaikomumo mygtuką ir gestą"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Pritaikomumo mygtuko naudojimas. Gestas nepasiekiamas naudojant naršymą 3 mygtukais."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Greitai pasiekti pritaik. neįgaliesiems funkcijas"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Kad pradėtumėte, atlikite toliau nurodytus veiksmus&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Eikite į pritaikomumo nustatymus&lt;br/&gt; {1,number,integer}. Pasirinkite funkciją ir šaukinį<br/> {2,number,integer}. Pasirinkite mygtuką, kuriuo norite pasiekti funkciją&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Vieta"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Rodomas virš kitų programų"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Naršymo juosta"</string>
@@ -2787,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Valdyti vibravimo stiprumą skirtingais naudojimo atvejais"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Įjungta / valdykite skambučių, pranešimų ir signalų vibravimo lygius"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Išjungta / valdykite skambučių, pranešimų ir signalų vibravimo lygius"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Nustatymas išjungtas, nes įrenginys nutildytas"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Skambučiai"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Pranešimai ir signalai"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Interaktyvioji technologija"</string>
@@ -2922,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Padaryti ekraną itin blankų"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Funkcijos „Itin blanku“ spartusis klavišas"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Apie funkciją „Itin blanku“"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Padarykite ekraną blankesnį, kad būtų patogiau skaityti"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Intensyvumas"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Tamsiau"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Šviesiau"</string>
@@ -3134,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Naudojimo nuo paskutinio visiško įkrovimo analizė"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Paskutinis visiškas įkrovimas"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Visiškai įkrauti trunka apie"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"Likęs akumuliatoriaus veikimo laikas yra apytikslis ir gali pasikeisti atsižvelgiant į naudojimą"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Akumuliatoriaus energijos vartojimas"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Nenaudota nuo paskutinio visiško įkrovimo"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nenaudota per pastarąsias 24 val."</string>
@@ -3156,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Pagal jūsų veiksmų seką"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"Bus įjungta atsižvelgiant į jūsų veiksmų seką"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"Pagal procentinį dydį"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"Akumuliatoriaus tausojimo priemonė įjungiama, jei numatoma, kad akumuliatorius išsikraus iki kito įprastai atliekamo įkrovimo"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"Bus įjungta pasiekus <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Nustatyti tvarkaraštį"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Pailginti akumuliatoriaus veikimo laiką"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Išjungti įkrovus"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Išjungti pasiekus <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Akumuliatoriaus tausojimo priemonė išjungiama, kai akumuliatoriaus įkrovimo lygis viršija <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Įjungti"</string>
@@ -3242,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Fonas"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"Priekinis planas"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"Išsaugota talpykloje"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Balso įvestis ir išvestis"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Balso įvesties ir išvesties nustatymai"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Paieška balsu"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Įvesties balsu nustatymai"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Įvestis balsu"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Įvesties balsu paslaugos"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Visas aktyvinamasis žodis ir sąveika"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Paprasta kalbos keitimo į tekstą funkcija"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Ši įvesties balsu paslauga galės visada stebėti balsu vykdomus veiksmus ir valdyti balsu įgalintas programas jūsų vardu. Ji teikiama iš programos <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Įgalinti šios paslaugos naudojimą?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Atpažinimo įrenginyje nustatymai"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Atpažinimas įrenginyje"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Kalbos atpažinimas įrenginyje"</string>
@@ -3291,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Naudojant 2G tinklo apsaugą vengiama ne tokių saugių 2G tinklų. Dėl to gali būti apribotas ryšys kai kuriose vietose. 2G visada leidžiama naudoti skambučiams pagalbos numeriu, bet skambučiai gali būti nesujungti, jei tarptinkliniu ryšiu naudojatės užsienyje."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G tinklo apsauga"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Peržiūrėkite mobiliojo ryšio tinklo saugos įvykius"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Sužinokite apie tinklo saugos įvykius"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informacija apie <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> saugą"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Tai yra dabartinio ryšio per šią SIM kortelę šifravimo šifrų apžvalga. Jei ryšys naudojant tam tikros kartos tinklą niekada nebuvo užmegztas, gali trūkti šifrų."</string>
@@ -3312,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Duomenų perkėlimas (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Šifras: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nPatvirtinimas: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Netaikoma"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Prisijungta prie šifruoto tinklo"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Tinklo saugos laiko juosta"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Saugos įvykiai, aptikti jungiantis prie mobiliojo ryšio tinklo."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Visos SIM kortelės"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Įtartinas nežinomo identifikatoriaus fiksavimas"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Įtartinas IMSI fiksavimas"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Įtartinas IMEI fiksavimas"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Įtartinas SUCI fiksavimas"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Užfiksuotas nežinomas identifikatorius"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI užfiksuotas"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI užfiksuotas"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI užfiksuotas"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Prisijungta prie nešifruoto tinklo"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Perjungimas į senesnės kartos tinklą"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Perjungimas į 2G tinklą"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Perjungimas į 3G tinklą"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Perjungimas į 4G tinklą"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Užrakinimas prie mobiliojo ryšio bokšto"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Mobiliojo ryšio paslaugos blokavimas"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Įtartina mobiliojo ryšio bokšto veikla"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Tinklo trukdžiai"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Vietovės stebėjimas"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Nepatvirtintas SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Nepatvirtintas įspėjimas apie kritinę padėtį"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"nebeaptinkama."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"aptikta."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"aptikta ir užblokuota."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"aptikta ir išvengta."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"aptikta ir išvengta."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Pastaruoju metu saugos įvykių nebuvo"</string>
     <string name="today" msgid="4745902324209127449">"Šiandien"</string>
     <string name="yesterday" msgid="1333394122332676491">"Vakar"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Šifruotė"</string>
@@ -3856,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Ryškumas, spalva, tamsioji tema, užrakinimo ekranas, tekstas, prijungtas ekranas"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Ryškumas, spalva, tamsioji tema, užrakinimo ekranas, tekstas, palietimas, prijungtas ekranas"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Klaviatūros pasirinkimas, įrankiai"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Programinės aparatinės įrangos atnaujinimai"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Galimi naujiniai"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{Nėra galimų naujinių}=1{Galimas # naujinys}one{Galimas # naujinys}few{Galimi # naujiniai}many{Galima # naujinio}other{Galima # naujinių}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Žymeklio greitis, mygtukų tinkinimas, slinkimas"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Garsumas, garsiakalbiai, mikrofonai"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Žymeklio tinkinimas, paspaudimų veiksmai, slinkimas"</string>
@@ -3923,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"programos, numatytosios"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"nepaisyti optimizavimo nustatymų, snustelėti, programų budėjimo režimas"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"ryški, RGB, sRGB, spalva, natūrali, standartinė"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, skyra, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"spalvų temperatūra, D65, D73, balta, geltona, mėlyna, šilta, šalta"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"slysti ir atrakinti, slaptažodis, šablonas, PIN kodas"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"ekrano prisegimas"</string>
@@ -4325,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Neskamba ir nevibruoja"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Neskamba, nevibruoja ir rodoma apatinėje pokalbių skilties dalyje"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Gali skambėti arba vibruoti, atsižvelgiant į įrenginio nustatymus"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Kai įrenginys atrakintas, pranešimai rodomi kaip reklamjuostė ekrano viršuje"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Visi „<xliff:g id="APP_NAME">%1$s</xliff:g>“ pranešimai"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Visi „<xliff:g id="APP_NAME">%1$s</xliff:g>“ pranešimai"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Maždaug # pranešimas per dieną}one{Maždaug # pranešimas per dieną}few{Maždaug # pranešimai per dieną}many{Maždaug # pranešimo per dieną}other{Maždaug # pranešimų per dieną}}"</string>
@@ -4631,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Įjungta"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Išjungta"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Programos prisegimas"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"Prisegta dabartinė programa liks rodinyje tol, kol ją atsegsite. Šią funkciją galima naudoti, pavyzdžiui, leidžiant patikimam draugui žaisti konkretų žaidimą."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Prisegta programa gali atidaryti kitas programas ir pasiekti asmens duomenis. \n\nJei norite naudoti programos prisegimą, atlikite toliau nurodytus veiksmus. 	\n{0,number,integer}. Įjunkite programos prisegimą. 	\n{1,number,integer}. Atidarykite skiltį „Apžvalga“. 	\n{2,number,integer}. Palieskite programos piktogramą ekrano viršuje, tada palieskite „Prisegti“."</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Prisegta programa gali atidaryti kitas programas ir pasiekti asmens duomenis. \n\nJei norite saugiai bendrinti įrenginį su kitais asmenimis, išbandykite naudotojo svečio profilį. \n\nJei norite naudoti programos prisegimą, atlikite toliau nurodytus veiksmus. 	\n{0,number,integer}. Įjunkite programos prisegimą. 	\n{1,number,integer}. Atidarykite skiltį „Apžvalga“. 	\n{2,number,integer}. Palieskite programos piktogramą ekrano viršuje, tada palieskite „Prisegti“."</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Kai programa prisegta \n\n•	 Gali būti pasiekiami asmens duomenys \n		(pvz., kontaktai ir el. pašto turinys) \n•		Prisegta programa gali atidaryti kitas programas \n\nProgramas prisekite tik su žmonėmis, kuriais pasitikite."</string>
@@ -4798,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Suvestinės žurnalai"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Žr. suvestinę"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Proaktyvios pagalbos žurnalai"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Atsisiųsti"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Žurnalai atsisiunčiami…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Žurnalai atsisiųsti"</string>
@@ -4807,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Nepavyko įkelti žurnalo metaduomenų"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Nepavyko atnaujinti registravimo būsenos"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Nepavyko išvalyti žurnalų"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Nėra pasiekiamų žurnalų"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Perjungti į išsamų įrašymą?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Išsamus įrašymas į žurnalą apima išsamius neapdorotus duomenis, kuriuose gali būti neskelbtinos informacijos"</string>
@@ -4815,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Jei išjungsite registravimą, dabartiniai žurnalai bus ištrinti."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Išjungti"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Užklausos suvestinė"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Nežinoma"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Aktorius"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Įrašo tipas"</string>
@@ -4830,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Didžiausias bendras žurnalų failų dydis yra 100 MB, po to naujesni žurnalai pakeis senesnius\n\nPaskutinis įrašas: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nFailo dydis: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Nėra įrašytų žurnalo įrašų"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Paliesti ir pažadinti"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Dukart palieskite bet kurioje ekrano vietoje, kad pažadintumėte įrenginį"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Atidarymo nuorodos"</string>
@@ -4927,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Leisti pagalbinei programai pasiekti ekrano vaizdą"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Ekrano blyksėjimas"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Ekrano kraštai blyksės, kai pagalbinė programa pasieks tekstą iš ekrano ar ekrano kopijos"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Pagalbinė programa gali padėti atsižvelgdama į peržiūrimo ekrano informaciją. Kai kurios programos palaiko tiek paleidimo priemonę, tiek įvesties balsu priemonę, kad galėtų būti naudingos."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Vidutinis atminties naudojimas"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Daugiausia panaudota atminties"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Atminties naudojimas"</string>
@@ -5051,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Atidarykite fotoaparato programą dukart pasukę riešą"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Pateikties dydis"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Visų elementų padidinimas arba sumažinimas"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"ekrano tankis, ekrano mastelio keitimas, mastelis, mastelio nustatymas"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Peržiūra"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Sumažinti pateikties dydį"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Padidinti pateikties dydį"</string>
@@ -5364,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"pasiekiamumas"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Perbraukimas žemyn"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Naudokite spartųjį klavišą, norėdami"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Patraukite viršutinę ekrano dalį žemyn, kad būtų lengviau pasiekti viena ranka"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Kaip naudoti vienos rankos režimą"</b>\n" • Įsitikinkite, kad sistemos naršymo nustatymuose pasirinktas naršymas gestais\n • Perbraukite žemyn šalia apatinio ekrano krašto"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Ekrano patraukimas, kad jis taptų pasiekiamas"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Ekrano viršus bus perkeltas, kad jį būtų galima pasiekti nykščiu."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Pranešimų rodymas"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Bus rodomi pranešimai ir nustatymai."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Norėdami sužinoti laiką, peržiūrėti pranešimus ir kitą informaciją, dukart palieskite ekraną."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Pažadinti ekraną"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Norėdami sužinoti laiką, peržiūrėti pranešimus ir kitą informaciją, palieskite ekraną."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Pagalbos iškvietimas kritiniu atveju"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Naudoti pagalbos iškvietimo kritiniu atveju paslaugą"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Penkis ar daugiau kartų greitai paspauskite maitinimo mygtuką, kad būtų pradėti vykdyti toliau nurodyti veiksmai"</string>
@@ -5724,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"prenumerata"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Automatinė registracija…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Leisti tarptinklinį duomenų ryšį?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Daugiau kainodaros informacijos galite gauti susisiekę su tinklo paslaugų teikėju."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Netinkamas tinklo režimas (<xliff:g id="NETWORKMODEID">%1$d</xliff:g>). Nepaisyti."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Palydovinis ryšys"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Siųskite ir gaukite teksto pranešimus per palydovą. Įtraukiama į jūsų paskyrą."</string>
@@ -5744,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Jei neturite mobiliojo ryšio tinklo, bus pateikta parinktis naudoti palydovinį ryšį."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"Kai telefonas prisijungia prie palydovo"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Atlikite veiksmus, kad prisijungtumėte prie palydovo"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Galite siųsti teksto pranešimą bet kam, įskaitant pagalbos tarnybas, ir naudoti palaikomas programas. Telefonas bus iš naujo prijungtas prie mobiliojo ryšio tinklo, kai jis bus pasiekiamas."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Galite siųsti teksto pranešimą bet kam, įskaitant pagalbos tarnybas, ir naudoti programų duomenis. Telefonas bus iš naujo prijungtas prie mobiliojo ryšio tinklo, kai jis bus pasiekiamas."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Galite siųsti teksto pranešimą bet kam, įskaitant pagalbos tarnybas. Telefonas bus iš naujo prijungtas prie mobiliojo ryšio tinklo, kai jis bus pasiekiamas."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"Kai telefonas prisijungs, galėsite siųsti teksto pranešimą bet kam, įskaitant pagalbos tarnybas."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Atminkite"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"Palydovinio ryšio užmezgimas gali užtrukti ilgiau ir ši galimybė pasiekiama tik tam tikrose vietovėse."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Oro sąlygos ir tam tikros konstrukcijos gali turėti įtakos palydovo ryšiui."</string>
@@ -5766,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Naudoti palydovinį ryšį"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"Palaikomų programų naudojimas įtrauktas į jūsų paskyrą"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Visų programų duomenys įtraukti į jūsų paskyrą"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Telefone palaikomos programos"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Žr. visas palydovo palaikomas programas"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Telefone palaikomos programos"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"Nepavyko pridėti SIM kortelės"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"Prieš pridėdami SIM kortelę, nutraukite palydovinį ryšį"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Kažkas nepavyko. Nepavyko įjungti ir (arba) išjungti palydovinio ryšio."</string>
@@ -5991,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Pasiekite skaitmeninį pagelbiklį"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Pasiekite įjungimo meniu"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Jei norite naudoti, pirmiausia nustatykite ekrano užraktą"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Įjungimo meniu:\npaspauskite maitinimo ir garsumo mygtukus tuo pačiu metu"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Skambėjimo išjungimas:\nnorėdami naudoti spartųjį klavišą paspauskite garsumo mygtuką"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Laikymo paspaudus trukmė"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Koreguokite jautrumą nustatydami, kaip ilgai reikia laikyti paspaudus maitinimo mygtuką"</string>
@@ -6029,7 +6001,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Leisti ekranų perdangas skiltyje „Nustatymai“"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Leiskite virš kitų programų rodomoms programoms perdengti skilties „Nustatymai“ ekranus"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Leisti imituojamą modemą"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Leisti šiame įrenginyje vykdyti imituojamo modemo paslaugą atliekant stebimumo ir vertinamumo bandymą. Neįgalinkite įprastai naudodami telefoną"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Ekrano bendrinimo apsaugos išjungimas"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Išjunkite neskelbtino programų turinio sistemos apsaugą per būsimus ekrano bendrinimo seansus"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Medija"</string>
@@ -6260,7 +6231,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Apie mirksėjimo pranešimus"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Išjungta / gaukite įspėjimą apie pranešimus ir signalus mirksint fotoaparato blykstei arba ekranui"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Įjungta / gaukite įspėjimą apie pranešimus ir signalus mirksint fotoaparato blykstei arba ekranui"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Įjungti fotoaparato blykstę arba ekraną gavus pranešimų ar nuskambėjus signalui"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Įjungti ekrano apšvietimą gavus pranešimų ar nuskambėjus signalui"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Naudokite mirksėjimo pranešimus apdairiai, jei esate jautrūs šviesai"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"blykstė, apšvietimas, neprigirdintis asmuo, klausos sutrikimai"</string>
@@ -6335,7 +6305,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Pavadinimas"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Slaptažodis"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Suderinamumo didinimas"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Padedama tam tikriems įrenginiams, pvz., klausos aparatams, prisijungti sumažinant garso kokybę"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Išjunkite garso įrašų bendrinimą, kad galėtumėte pakeisti nustatymus"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Garso įrašo netoliese klausymas"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Garso įrašų bendrinimo funkcija palaiko „Auracast™“"</string>
@@ -6373,7 +6342,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Nebebendrinsite garso įrašo su prijungtomis ausinėmis"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Prijungti"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Garso įrašo bendrinimas sustabdytas"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Suderinamo įrenginio prijungimas"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Perjungti į „<xliff:g id="DEVICE_NAME">%1$s</xliff:g>“"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Pradedamas garso srautas…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Bendrinama su „<xliff:g id="DEVICE_NAME">%1$s</xliff:g>“…"</string>
@@ -6459,8 +6427,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Kur išsaugoti kontaktus"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Paieška apibrėžiant"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Jei norite ieškoti naudodami turinį ekrane, palieskite ir palaikykite pagrindinio puslapio mygtuką arba naršymo rankenėlę."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Palaikykite paspaudę veiksmo mygtuką užduočių juostoje arba paspauskite veiksmų klavišą + A, kad ieškotumėte naudodami ekrane rodomą turinį"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"„<xliff:g id="DEVICE_NAME">%1$s</xliff:g>“. Konfigūruoti išsamią įrenginio informaciją."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Tėvų kontrolė"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Pagrindinės skaitmeninės taisyklės ir įrenginio naudojimo laiko apribojimai"</string>
@@ -6710,12 +6677,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Reikalingas ekrano užraktas"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Prieš nustatydami programos užraktą, pirmiausia pridėkite PIN kodą, atrakinimo piešinį arba slaptažodį prie įrenginio"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Pridėti ekrano užraktą"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Pridėkite atrakinimą piršto atspaudu arba pagal veidą"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Pridėkite atrakinimą piršto atspaudu"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Pridėkite atrakinimą pagal veidą"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Saugiai ir greitai pasiekite užrakintas programas"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Pridėti"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Ne, ačiū"</string>
@@ -6746,12 +6710,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatinis atrakinimas nepasiekiamas"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Norint naudoti SIM kortelės apsaugą su automatiniu atrakinimu, reikalingas ekrano užraktas. Vis tiek galite naudoti neautomatinį atrakinimą, kad apsaugotumėte SIM kortelę."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Balso transliacija"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privatus kanalas"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Įjungus šią parinktį, naudotojai turės įvesti slaptažodį"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Transliacijos pavadinimas"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Slaptažodis"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Įrenginio mikrofonas"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Laidinis mikrofonas"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Balso transliacija"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Slaptažodį turi sudaryti 4–16 ženklų ir tai gali būti tik raidės, skaičiai bei simboliai"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Pradėti transliaciją"</string>
@@ -6781,8 +6754,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Taikoma transporto priemonėms, televizoriams ir kitiems įrenginiams be biometrinių duomenų autentifikavimo"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Kelių įrenginių ekrano automatizavimas padeda atlikti užduotis įrenginyje, net kai jis užrakintas.\nĮrenginiuose be biometrinio tapatybės patvirtinimo, pvz., kai kuriuose televizoriuose ir transporto priemonėse, galite reikalauti, kad įrenginys būtų atrakintas. Siekdami užtikrinti saugumą, galite bet kada "<annotation id="link">"pakeisti laiko apribojimą"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Transliacijos ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Garso srautai"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Palieskite, kad klausytumėtės „Auracast“ naudodami „LE Audio“ ausines"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Netoliese nėra garso srautų"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Slaptažodis"</string>
@@ -6793,8 +6765,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"„Bluetooth“ išjungtas"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Klausoma „<xliff:g id="STREAM_NAME">%1$s</xliff:g>“"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Klausoma"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Šis įrenginys nepalaiko garso įrašų bendrinimo"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Nepavyko paleisti nustatymų"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Klaida"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Garso srautas pridėtas"</string>
@@ -6810,9 +6781,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Pasirinkite, kurias programas Proaktyvi pagalba gali naudoti pasiūlymams teikti"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Programos, kurias gali naudoti Proaktyvi pagalba"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Išsami parduotuvės informacija"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"Ši programų parduotuvė užregistruota sistemoje „Android“"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Parduotuvės informacija"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Parduotuvės sąlygos, politika ir palaikymas"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"Ši programų parduotuvė užregistruota sistemoje „Android“ ir gali įdiegti bei tvarkyti programas jūsų įrenginyje. Visas programos peržiūras, atsisiuntimus ir naujinius tvarko kūrėjas."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Sužinokite daugiau"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

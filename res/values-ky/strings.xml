@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Система"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"Тейлөө аймагында"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Тейлөө аймагынын сыртында"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Радио өчүк"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Роуминг"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Роумингде эмес"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Ажыратылган"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Коюу керек"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Жүз жана манжа изи кошулду"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Жүз жана манжа изи кошулду"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Кулпуну ачуу жолдору"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Жүз же манжа менен ачууну эмнеге колдоносуз:"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Колдонмолордо өзүңүздү ырастайсыз"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Жүз аркылуу"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Манжаңыздын изи менен жеке мейкиндиктин кулпусун ачып же өзүңүздү ырастаңыз (мисалы, колдонмолорго кирүү же кандайдыр бир нерсени сатып алуу үчүн)."</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Жеке мейкиндигиңиздин кулпусун ачуу үчүн жүзүңүздү колдонуу күчтүү үлгү, PIN код же сырсөзгө караганда коопсузураак болушу мүмкүн"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Жеке мейкиндиктин кулпусун ачуу үчүн көзүңүз ачык болушу керек. Күндөн коргоочу көз айнекти чечсеңиз, оңой ачылат."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Кулпуну ачуу жолдору"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Түзмөктүн экраны кулпулангандай"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Жеке мейкиндикти башкача жол менен кулпулайсызбы?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Кийинки экранда түзмөгүңүздүн PIN кодун, графикалык ачкычын же сырсөзүн киргизишиңиз керек болот"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Жумуш профили үчүн жаңы кулпу тандаңыз"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Бекемирээк коргоо үчүн экранды дагы бир ыкма менен кулпулаңыз"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Экранды кулпулоонун кошумча ыкмасын тандаңыз"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Эгер экран кулпусун унутуп койсоңуз, IT администраторуңуз аны алып сала албайт."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Жумуш колдонмолору үчүн өзүнчө кулпу коюңуз"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Эгер кулпуну унутуп койсоңуз, аны IT администраторуңуз ачып берет"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Экранды кулпулоо параметрлери"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Экранды кулпулоону алып салсаңыз, Жүз жана манжа изи менен ачуу функциялары өчүрүлөт. Түзмөгүңүз жоголуп же уурдалган учурда маалыматыңыз корголбойт.\n\nУурулуктан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура иштебей калышы мүмкүн."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Профилди коргоону өчүрөсүзбү?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Экраныңыздын кулпусусуз түзмөктү коргоо функциялары иштебейт."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Түзмөктү коргоо элементтери экранды кулпулоо функциясы жок иштебейт.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ошондой эле, ал түзмөгүңүздөгү манжа изинин үлгүсүн өчүрөт. Колдонмолордо аутентификациялоо үчүн манжа изиңизди колдоно албай каласыз."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Түзмөктү коргоо элементтери экранды кулпулоо функциясы жок иштебейт.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Жүзүңүздүн үлгүсү дагы биротоло өчөт. Колдонмолордо аутентификациялоо үчүн жүзүңүздү колдоно албай каласыз."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Түзмөктү коргоо элементтери экранды кулпулоо функциясы жок иштебейт.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Ал түзмөгүңүздөгү манжа изинин үлгүсүн өчүрөт. Жүзүңүздүн үлгүсү да биротоло өчөт. Колдонмолордо аутентификациялоо үчүн жүзүңүздү же манжа изиңизди колдоно албай каласыз."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Экранды кулпулоо функциясы өчүрүлөт.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Тийгизип төлөй албай каласыз.<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Көшөгө"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"көшөгө"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Уйку режиминде иштебейт"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Азыр жеткиликтүү эмес"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Көшөгөнү колдонуу"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Кубатталып жатканда же док-станцияга туташканда"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Сайылып кубатталып жатканда"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Ырастоо"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Жок"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"PIN кодду сырсөздөрдү башкаргычка сактоо"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM картаны коргоо параметрлери"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM картанын PIN кодун талап кылуу"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN кодун талап кылуу"</string>
@@ -1597,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM картаны колдонуу үчүн PIN код талап кылынбайт"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"SIM картанын кулпусун ачуу үчүн бекилген түзмөктү ачыңыз"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM картанын кулпусун ачуу үчүн PIN кодду киргизиңиз"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM картаны автоматтык түрдө коргоо үчүн экранды кулпулоо керек. Азырынча кол менен коргоо варианты гана жеткиликтүү"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM картаны коргоо үчүн PIN кодду киргизиңиз"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"SIM картанын PIN кодун кайдан тапса болот"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Улантуу үчүн учурдагы SIM картанын PIN кодун киргизиңиз"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"SIM картаны коргоону өчүрүү үчүн PIN кодду киргизиңиз"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Демейки байланыш операторун колдонуу"</string>
@@ -1613,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Түзмөгүңүз SIM картанын PIN кодун коюп, түзмөктүн кулпусун ачканыңызда SIM картанын кулпусун ачат"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"SIM картанын жаңы PIN кодун коюңуз"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM картанын PIN коду 4–8 сандан турушу керек"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM картанын PIN коду 4–8 сандан турушу керек"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM картанын PIN кодун кайра киргизиңиз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN коддор дал келген жок"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN код туура эмес. # аракет калды.}other{PIN код туура эмес. # аракет калды}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Байланыш түйүнү күйүк, модем режими"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Байланыш түйүнү күйүк"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Модем режими"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"Трафикти үнөмдөө режиминде түзмөктү модем же байланыш түйүнү катары колдонууга болбойт"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Байланыш түйүнү  гана"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"USB гана"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Bluetooth гана"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Улантуу"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Графикалык ачкыч"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Үлгү талап кылынсын"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Экран кулпусун ачуу үчүн сүрөт үлгүсү тартылышы керек"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Үлгүнү көрсөтүү"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"PIN коддун купуялыгын арттыруу"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"PIN кодду киргизип жатканда анимация өчүрүлөт"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Атайын мүмкүнчүлүктөрдүн параметрлери"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Экран, башкаруу элементтери, аудио"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Атайын мүмкүнчүлүктөрдү тууралоо"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Түзмөктү өзүңүзгө карап ыңгайлаштырып алыңыз. Бул атайын мүмкүнчүлүктөрдүн параметрлерин кийинчерээк өзгөртсөңүз болот."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Арип өлчөмүн өзгөртө аласыз"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Экрандагыны окугуч"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Коштомо жазуулар"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Экранды 2 манжа менен өйдө сүрүү"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Экранды 3 манжа менен өйдө сүрүү"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Атайын мүмкүнчүлүктөр баскычы"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Калкыма баскычты таптап коюңуз"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Атайын мүмкүнчүлүктөр жаңсоосу"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Экрандын төмөн жагында жайгашкан <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> атайын мүмкүнчүлүктөр баскычын басыңыз. Функцияларды которуштуруу үчүн Атайын мүмкүнчүлүктөр баскычын басып, кармап туруңуз."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Экранды төмөндөн жогору карай сүрүңүз. Функцияларды которуштуруу үчүн өйдө сүрүп, кармап туруңуз.}other{Экранды # манжаңыз менен төмөндөн жогору карай сүрүңүз. Функцияларды которуштуруу үчүн # манжаңыз менен өйдө сүрүп, кармап туруңуз.}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Ыкчам параметрлер"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Экрандын өйдө жагынан ылдый сүрүңүз}other{Экрандын # манжаңыз менен өйдө жагынан ылдый сүрүңүз}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Экрандын өйдө жагынан ылдый сүрүңүз. Бул ыкчам буйрук түзмөктү тууралап бүткөнүңүздөн кийин жеткиликтүү болот.}other{Экрандын # манжаңыз менен өйдө жагынан ылдый сүрүңүз. Бул ыкчам буйрук түзмөктү тууралап бүткөнүңүздөн кийин жеткиликтүү болот.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Жогорку саптагы баскыч"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Баскычтоптун жогорку сабындагы атайын мүмкүнчүлүктөр баскычын басыңыз"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"жогорку саптагы баскыч"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Ыкчам параметрлер"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Үн баскычтары"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"үн баскычтары"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Үндү катуулатуу/акырындатуу баскычтарын коё бербей басып туруңуз"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Үч жолу таптап коюу"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Экранды 3 жолу тез басыңыз. Түзмөгүңүз жайыраак иштеп калышы мүмкүн."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"үч жолу таптап коюу"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Атайын мүмкүнчүлүктөр баскычы жана жаңсоосу тууралуу кеңири маалымат"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Атайын мүмкүнчүлүктөр баскычын колдонуңуз. Бул жаңсоо 3 баскычтуу чабыттоодо жеткиликсиз."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Атайын мүмкүнчүлүктөргө тез өтүү"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Баштоо үчүн:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Атайын мүмкүнчүлүктөрдү тууралоого өтүңүз&lt;br/&gt; {1,number,integer}. Функцияны тандап, ыкчам баскычты тандаңыз&lt;br/&gt; {2,number,integer}. Функцияны колдонуу үчүн баскычты тандаңыз&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Жайгашкан орду"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Башка колдонмолордун үстүндө"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Чабыттоо тилкеси"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 секунд"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 мүнөт"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 мүнөт"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Аракетке канча убакыт керек"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Аракетти аткаруу убакыты жөнүндө"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Аракетти аткаруу убакыты тууралуу кеңири маалымат"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Бул убакыт параметри айрым колдонмолордо иштебейт"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Убактылуу билдирүүлөрдө жасалчу аракеттерге канча убакыт керектелерин көрсөтүңүз"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Коё бербей басып туруу узактыгы"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Колдонулушуна жараша дирилдөө күчүн көзөмөлдөө"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Күйүк/Чалуулардын, билдирмелердин жана ойготкучтардын дирилдөө деңгээлин тууралайсыз"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Өчүк / Чалуулардын, билдирмелердин жана ойготкучтардын дирилдөө деңгээлин тууралайсыз"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Түзмөктүн үнү басылгандыктан, жөндөө өчүрүлдү"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Чалуулар"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Билдирмелер жана ойготкучтар"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Интерактивдүү сенсорлор"</string>
@@ -2926,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Экранды кошумча караңгылатуу"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Кошумча караңгылатуу ыкчам баскычы"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Кошумча караңгылатуу тууралуу"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Көздөрүңүзгө күч келбеши үчүн экранды караңгылатыңыз"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Жарыктыгы"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Күңүртүрөөк"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Жарыгыраак"</string>
@@ -3138,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Толук кубатталгандан бери канчасы колдонулду:"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Акыркы жолу толук кубатталды"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Толук кубатталгандан кийинки иштөө убакыты"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"Батареянын кубатынын мөөнөтү болжол менен көрсөтүлгөн жана колдонулушуна жараша өзгөрүшү мүмкүн"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Батареянын керектелиши"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Акыркы жолу толук кубатталгандан бери колдонула элек"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Акыркы 24 сааттын ичинде колдонулган жок"</string>
@@ -3160,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Кубаттоо таржымалынын негизинде"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"Программаңыздын негизинде күйгүзүлөт"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"Кубат деңгээлинин негизинде"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"Батареянын деңгээли кубаттала турган убакытка чейин жетпей кала турганда иштетилет"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"<xliff:g id="PERCENT">%1$s</xliff:g> жеткенде автоматтык түрдө күйөт"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Пландаштыруу"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Батареяны үнөмдөө"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Кубатталганда өчүрүү"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"<xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> жеткенде өчүрүү"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Батарея <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> ашык кубатталганда, Батареяны үнөмдөгүч өчүп калат"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Күйгүзүү"</string>
@@ -3246,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Фондогу"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"Алдынкы пландагы"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"Кештелген"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Үн киргизүү жана чыгаруу"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Үн киргизүү жана чыгаруунун параметрлери"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Айтып издөө"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Айтып киргизүү параметрлери"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Айтып киргизүү"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Үн киргизүү кызматтары"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Толук ачкыч сөз жана өз ара мамиле"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Жөнөкөй сөздөн текстке"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Бул үн киргизүү кызматы сиздин атыңыздан ар дайым күйүк үн көзөмөлүн аткарып жана үн менен иштетилген колдонмолорду иштете алат. Ал <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g> колдонмосунан келет. Бул кызматты иштетүүбү?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Түзмөктө таануу параметрлери"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Түзмөктө таануу"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Түзмөктө айтылган кептер таанылат"</string>
@@ -3295,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G тармагынан коргоо функциясы коопсуздук деңгээли төмөнүрөөк болгон 2G тармактарын колдонбойт. Айрым жерлерде байланыш чектелиши мүмкүн. Шашылыш чалуулар үчүн 2G тармагы ар дайым колдонулат, бирок роумингдеги эл аралык чалуулар аткарылбашы мүмкүн."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G тармагын коргоо"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"%1$s SIM картасы"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Мобилдик тармакка туташуудагы коопсуздук иш-чараларын көрүү"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Тармактын коопсуздугуна байланыштуу иш-чаралар тууралуу маалымат"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> коопсуздук маалыматы"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Бул SIM карта аркылуу учурдагы байланыш үчүн шифрлөө шифрлеринин жалпы көрүнүшү. Эгер белгилүү бир муундагы тармак аркылуу байланыш эч качан түзүлбөсө, шифрлер жок болушу мүмкүн."</string>
@@ -3316,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Маалыматтарды өткөрүү (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Шифр: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nТекшерүү: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Жок"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Шифрленген тармакка туташты"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Тармактын коопсуздугунун убакыт түрмөгү"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Мобилдик тармакка туташууларда коопсуздук иш-чаралары аныкталды."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Бардык SIM карталар"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Шектүү белгисиз жаздыруу"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Шектүү IMSI жаздыруусу"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Шектүү IMEI жаздыруусу"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Шектүү SUCI жаздыруусу"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Белгисиз жаздыруу"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI жаздырылды"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI жаздырылды"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI жаздырылды"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Шифрленбеген тармакка туташты"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Тармактын мурунку версиясы"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Тармактын 2G версиясына кайтаруу"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Тармактын 3G версиясына кайтаруу"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Тармактын 4G версиясына кайтаруу"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Байланыш мунарасын кулпулоо"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Мобилдик байланышты бөгөттөө"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Мобилдик байланыш мунарасындагы шектүү аракет"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Тармактын тоскоолдуктары"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Жүргөн жерлерге көз салуу"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Текшерилбеген SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Текшерилбеген шашылыш билдирүү"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"аныкталбай калды."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"аныкталды."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"аныкталды жана бөгөттөлдү."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"аныкталды жана алды алынды."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"аныкталды жана алды алынды."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Акыркы коопсуздук иш-чаралары жок"</string>
     <string name="today" msgid="4745902324209127449">"Бүгүн"</string>
     <string name="yesterday" msgid="1333394122332676491">"Кечээ"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Шифрлөө"</string>
@@ -3860,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Жарыктык, түс, караңгы тема, кулпу экраны, текст, туташкан дисплей"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Жарыктык, түс, караңгы тема, кулпу экраны, текст, тийүү, туташкан дисплей"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Баскычтоп тандоо, куралдар"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Кыстарылган программанын жаңыртуулары"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Жеткиликтүү жаңыртуулар"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{Жаңыртуулар жок}=1{# жаңыртуу бар}other{# жаңыртуу бар}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Курсордун ылдамдыгы, баскычты ыңгайлаштыруу, сыдыруу"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Үн, динамиктер, микрофондор"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Курсорду ыңгайлаштыруу, чыкылдатуу аракеттери, сыдыруу"</string>
@@ -3927,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"колдонмолор, демейки"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"оптималдаштырууларды көз жаздымда калтыруу, доза, колдонмонун күтүү режими"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"толкундуу, RGB, sRGB, түсү, табигый, кадимки"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, дааналык, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"түс, температура, D65, D73, ак, сары, көк, жылуу, салкын"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"кулпусун ачуу үчүн сыдыруу, сырсөз, үлгү, PIN"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"экранга кадоо"</string>
@@ -4329,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Үнү чыкпайт жана дирилдебейт"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Үнү чыкпайт же дирилдебейт жана сүйлөшүүлөр тизмесинин ылдый жагында көрүнөт"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Түзмөктүн параметрлерине жараша шыңгырап же дирилдеши мүмкүн"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Телефон кулпуланып турганда, билдирмелер экрандын жогору жагында баннер түрүндө көрүнөт"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"\"<xliff:g id="APP_NAME">%1$s</xliff:g>\" колдонмосундагы бардык билдирмелер"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"<xliff:g id="APP_NAME">%1$s</xliff:g> колдонмосунун бардык билдирмелери"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Күнүнө болжолдуу # билдирме}other{Күнүнө болжолдуу # билдирме}}"</string>
@@ -4635,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Күйүк"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Өчүк"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Колдонмону кадап коюу"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"Бул функция белгилүү бир колдонмонун экранын кадап, телефондогу калган программаларды жашырып коет. Мисалы, ал аркылуу ишенген досуңузга түзмөгүңүздөгү белгилүү бир оюнду ойногонго уруксат берсеңиз болот."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Кадалган колдонмо башка колдонмолорду ачып, жеке маалыматтарды көрө алышы мүмкүн. \n\nКолдонмону кадоо үчүн: 	\n{0,number,integer}. Колдонмону кадоо функциясын иштетиңиз 	\n{1,number,integer}. Жалпы маалыматты ачыңыз 	\n{2,number,integer}. Экрандын жогору жагындагы колдонмонун сүрөтчөсүн басып, Кадап коюу дегенди таптаңыз."</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Кадалган колдонмо башка колдонмолорду ачып, жеке маалыматтарды көрө алышы мүмкүн. \n\nТүзмөгүңүздү башка адамга берип, ал түзмөгүңүздүн ичиндеги нерселерди көрбөсүн десеңиз, конок режимин иштетиңиз. \n\nКолдонмону кадоо үчүн: 	\n{0,number,integer}. Колдонмону кадоо функциясын иштетиңиз 	\n{1,number,integer}. Жалпы маалыматты ачыңыз 	\n{2,number,integer}. Экрандын жогору жагындагы колдонмонун сүрөтчөсүн басып, Кадап коюу дегенди таптаңыз."</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Кадалган колдонмо: \n\n•   Жеке маалыматтарды көрө алат (байланыштарды жана каттардын мазмунун); \n•   Башка колдонмолорду ача алат. \n\nБул функцияны ишенген адамдарыңыз менен гана пайдаланыңыз.\n"</string>
@@ -4802,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Таржымалдардын корутундусу"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Корутундуну көрүү"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Алдын ала жардам таржымалы"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Жүктөп алуу"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Таржымалдар жүктөлүп алынууда…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Таржымалдар жүктөлүп алынды"</string>
@@ -4811,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Таржымалдын метадайындары жүктөлгөн жок"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Жазуу статусу жаңыртылган жок"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Таржымал тазаланган жок"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Таржымалдар жок"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Толук маалыматты жаздырууга которуласызбы?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Толук таржымалдоо купуя маалыматты камтышы мүмкүн болгон толук маалыматты жаздырат"</string>
@@ -4819,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Эгер жаздырууну өчүрсөңүз, учурдагы жаздыруулар өчүрүлөт."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Өчүрүү"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Сурамдын корутундусу"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Белгисиз"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Актёр"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Жазуунун түрү"</string>
@@ -4834,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Жаздыруулардын жалпы өлчөмү 100 Мб ашпашы керек. Андан кийин жаңы жаздыруулар эскилеринин ордуна жазылат\n\nАкыркы жаздыруу: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nФайлдын өлчөмү: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Таржымалда эч нерсе жаздырылган жок"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 Б"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Ойготуу үчүн тийип коюңуз"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Түзмөктү ойготуу үчүн экрандын каалаган жерине эки жолу тийип коюңуз"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Шилтемелерди ачуу"</string>
@@ -4931,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Көмөкчү колдонмого экрандагы сүрөттү көрүүгө уруксат бересиз"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Экран жаркылдасын"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Көмөкчү колдонмо скриншотту же текстти колдонууга уруксат алганда, экрандын чети жаркылдайт"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Көмөкчү колдонмолор экрандагы маалымат менен иштейт. Айрым колдонмолордо үн буйруктары жана жүргүзгүч тактасы колдоого алынат."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Эстутумдун орточо керектелиши"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Эстутумдун эң көп керектелиши"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Эстутумдун пайдаланылышы"</string>
@@ -5055,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Колуңузду эки айлантып, камера колдонмосун ачыңыз"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Көрүнүш өлчөмү"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Баарын чоңойтуп же кичирейтесиз"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"дисплей тыгыздыгы, экранды чоңойтуу, шкла, шкалалоо"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Алдын ала көрүү"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Көрсөтүү өлчөмүн азайтуу"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Көрсөтүү өлчөмүн чоңойтуу"</string>
@@ -5368,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"бир кол менен колдонуу"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Ылдый сүрүү:"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Төмөнкү үчүн ыкчам баскычты колдонуу:"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Бир кол менен жете алгыдай экрандын өйдөңкү жарымын ылдый тартыңыз."</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Бир кол режимин кантип колдонуу керек"</b>\n" • Системанын параметрлеринде жаңсап чабыттоо функциясынын күйгүзүлгөнүн текшериңиз\n • Экрандын ылдый жагын төмөн карай сүрүңүз"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Экранды кол жеткидей жерге жылдыруу"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Экрандын өйдөңкү бөлүгү бармагыңыз жеткидей аралыкка жылат."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Билдирмелерди көрсөтүү"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Билдирмелер жана параметрлер көрүнөт."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Убакытты, билдирмелерди жана башка маалыматты көрүү үчүн экраныңызды эки жолу таптаңыз."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Дисплейди ачуу"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Убакытты, билдирмелерди жана башка маалыматты көрүү үчүн экранга тийип коесуз."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Кырсыктаганда чалуу"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Кырсыктаганда чалуу функциясын колдонуу"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Төмөндөгү аракеттерди аткарып баштоо үчүн кубат баскычын 5 же андан көп жолу тез басыңыз"</string>
@@ -5728,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"жазылуу"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Автоматтык катталуу…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Интернет-роумингди иштетесизби?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Бааларын байланыш операторуңуздан сурашыңыз керек."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Тармактын режими жараксыз: <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. Баш тартыңыз."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Спутник байланышы"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Спутник аркылуу текст түрүндөгү билдирүүлөрдү алып же жөнөтүңүз. Аккаунтуңузда бул мүмкүнчүлүк бар."</string>
@@ -5748,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Эгер мобилдик тармак болбосо, спутник аркылуу байланышуу сунушун көрөсүз"</string>
     <string name="title_supported_service" msgid="4275535165812691571">"Телефонуңуз спутникке туташкандан кийин"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Спутникке туташуу үчүн кадамдарды аткарыңыз"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Каалаган адамга, анын ичинде кырсыктаганда жардамга келчү кызматтарга текст билдирүүсүн жөнөтүп жана колдоого алынган колдонмолорду пайдалана аласыз. Телефонуңуз мүмкүн болгондо мобилдик тармакка кайра туташат."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Сиз каалаган адамга, анын ичинде кырсыктаганда жардамга келчү кызматтарга текст билдирүүсүн жөнөтүп, колдонмолордо мобилдик трафикти колдоно аласыз. Телефонуңуз мүмкүн болгондо мобилдик тармакка кайра туташат."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Сиз каалаган адамга, анын ичинде кырсыктаганда жардамга келчү кызматтарга текст билдирүү жөнөтө аласыз. Телефонуңуз мүмкүн болгондо мобилдик тармакка кайра туташат."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"Телефон туташкандан кийин каалаган адамга, анын ичинде кырсыктаганда жардамга келчү кызматтарга текст билдирүүсүн жөнөтө аласыз."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Көңүл буруңуз"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"Спутник байланышы көбүрөөк убакытты алышы мүмкүн жана кээ бир аймактарда гана жеткиликтүү."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Аба ырайы жана айрым нерселер спутник менен байланышына таасирин тийгизиши мүмкүн."</string>
@@ -5770,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Спутник байланышын колдонуу"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"Аккаунтуңузда колдоого алынган колдонмолорду пайдалануу мүмкүнчүлүгү камтылган"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Аккаунтуңузда бардык колдонмолордо мобилдик трафикти колдонууга болот"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Телефонуңузда колдоого алынган колдонмолор"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Спутник колдоого алган бардык колдонмолорду көрүү"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Телефонуңузда колдоого алынган колдонмолор"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"SIM картаны кошууга болбойт"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"SIM картаны кошуудан мурун спутник менен байланышыңызды аягына чыгарыңыз"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Бир жерден ката кетти. Спутник байланышы күйгүзүлгөн/өчүрүлгөн жок."</string>
@@ -5995,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Санариптик жардамчыга мүмкүнчүлүк алуу"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Кубат баскычынын менюсун ачасыз"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Алгач экранды кулпулоо ыкмасын тандаңыз"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Кубат баскычынын менюсу:\nТелефонуңузду өчүрүү үчүн Кубат менен Үндү катуулатуу баскычтарын чогуу басыңыз"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Шыңгырдын үнүн өчүрүү:\nЫкчам баскычты колдонуу үчүн үндү катуулатуу/акырындатуу баскычын басыңыз"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Коё бербей басып туруу узактыгы"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Сезгичтигин тууралоо үчүн кубат баскычын канчага чейин коё бербей басып туруу керектигин тандаңыз"</string>
@@ -6031,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Колдонмолорду параметрлердин үстүнө коюуга уруксат берүү"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Башка колдонмолордун үстүнөн көрүнгөн колдонмолорго Параметрлер экрандарынын үстүнөн да көрүнүүгө уруксат берилет"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Mock Modem\'ге уруксат берүү"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Модемдин ордуна колдонулуучу кызматты иштетүүгө уруксат берип, сынап көрөсүз. Телефон кадимки режимде колдонулуп жатканда, бул параметрди иштетпеңиз."</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Экранды көрсөтүп жатканда коргоону өчүрүү"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Келечекте экранды бөлүшүү сеанстарында колдонмолордогу купуя нерселерди коргогон системдик каражаттар иштебей калат"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Медиа"</string>
@@ -6262,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Жарык менен коштолгон билдирмелер жөнүндө"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Өчүк/Билдирме келгенде жана ойготкуч иштегенде камера жарк этет же экран күйөт"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Күйүк/Билдирме келгенде жана ойготкуч иштегенде камера жарк этет же экран күйөт"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Билдирме келгенде же ойготкуч шыңгыраганда, камеранын жарыгы же экран өчүп күйөт"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Билдирме келгенде же ойготкуч шыңгыраганда экран өчүп күйөт"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Эгер жарыкка сезимтал болсоңуз, жарык менен коштолгон билдирмелерди абайлап колдонуңуз"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"жарк этме, жарык, начар угуу, дүлөйлүк"</string>
@@ -6337,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Аталышы"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Сырсөз"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Шайкештикти жакшыртуу"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Угуу аппараттары сыяктуу айрым түзмөктөр оңоюраак кошулушу үчүн аудионун сапаты төмөндөйт"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Параметрлерди өзгөртүү үчүн чогуу угуу функциясын өчүрүңүз"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Жакын жердеги аудиону угуу"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Чогуу угуу функциясында Auracast™ колдоого алынат"</string>
@@ -6375,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Туташкан гарнитурада чогуу угууну токтотосуз"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Туташтыруу"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Чогуу угуу токтотулду"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Шайкеш түзмөктү туташтыруу"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> түзмөгүнө которулуу"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Аудио агым башталууда…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> менен бөлүшүлүүдө…"</string>
@@ -6461,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Байланыштарды кайда сактоо керек"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Тегеректеп издөө"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Экрандагы нерселер боюнча издөө үчүн Башкы бет баскычын же өтүү тилкесин коё бербей басып туруңуз."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Экрандагы нерселер боюнча издөө үчүн Тапшырмалар тактасындагы Аракет баскычын коё бербей басып туруңуз же Аракет баскычы + A баскычтарын басыңыз"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Түзмөктүн чоо-жайын конфигурациялаңыз."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Ата-эненин көзөмөлү"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Түзмөктү пайдалануу эрежелери жана түзмөктү колдонуу убакытын чектөө"</string>
@@ -6711,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Экранды кулпулоо керек"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Колдонмону кулпулоону тууралоодон мурун түзмөгүңүзгө PIN код, графикалык ачкыч же сырсөз кошуңуз"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Экран кулпусун кошуу"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Манжа изин же Жүзүнөн таанып ачуу функциясын кошуу"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Манжа изи менен ачууну кошуу"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Жүзүнөн таанып ачууну кошуу"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Кулпуланган колдонмолорго коопсуз жана тез кириңиз"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Кошуу"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Жок, рахмат"</string>
@@ -6747,12 +6707,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматтык түрдө ачуу жеткиликсиз"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Автоматтык түрдө кулпуну ачуу менен SIM картаны коргоо үчүн экран кулпусу талап кылынат. SIM картаңызды коргоо үчүн кол менен ачууну колдоно берсеңиз болот."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Үндү трансляциялоо"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Купуя канал"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Бул функцияны күйгүзсөңүз, колдонуучулардан сырсөз талап кылынат"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Үн берүүнүн аталышы"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Сырсөз"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Түзмөктүн микрофону"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Зымга туташкан микрофон"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Үндү трансляциялоо"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Сырсөзүңүз 4–16 символдон туруп, анда тамгалар, сандар жана белгилер гана болушу керек"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Берүүнү баштоо"</string>
@@ -6782,8 +6751,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Унааларга, сыналгыларга жана биометрикалык аутентификациясы жок башка түзмөктөргө колдонулат"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Түзмөктөр аралык экранды автоматташтыруу кулпуланган түзмөктө да иштерди бүтүрүүгө жардам берет.\nАйрым сыналгылар жана унаалар сыяктуу биометрикалык аутентификациясы жок түзмөктөрдө түзмөктүн кулпусун ачуу талап кылынышы мүмкүн. Коопсуздугуңуз үчүн "<annotation id="link">"убакыт чегин"</annotation>" каалаган убакта өзгөртө аласыз."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Түз берүүнүн идентификатору: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Аудио агымдар"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio кулакчындарында Auracast\'ты угуу үчүн таптаңыз"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Жакын жерде аудио агымдар жок"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Сырсөз"</string>
@@ -6794,8 +6762,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth өчүк"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> угулууда"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Угуп жатат"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Бул түзмөктө чогуу угууга болбойт"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Параметрлер иштетилген жок"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Ката"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Аудио агым кошулду"</string>
@@ -6811,9 +6778,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Алдын ала жардам сунуштар үчүн кайсы колдонмолорду колдоно аларын тандаңыз"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Алдын ала жардам колдоно турган колдонмолор"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Дүкөндүн чоо-жайы"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"Бул колдонмолор дүкөнү Android\'де катталган"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Дүкөн тууралуу маалымат"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Дүкөндүн шарттары, эрежелери жана колдоо көрсөтүү"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"Бул колдонмолор дүкөнү Android\'де катталган жана түзмөгүңүзгө колдонмолорду орнотуп, тескей алат. Колдонмонун сын-пикирлерин, жүктөп алууларын жана жаңыртууларын иштеп чыгуучу тескейт."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Кеңири маалымат"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

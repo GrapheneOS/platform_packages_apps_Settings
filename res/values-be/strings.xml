@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Сістэма"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"Працуе"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Не працуе"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Перадатчык выключаны"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Роўмінг"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Не ў роўмінгу"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Адключана"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Патрабуецца наладжванне"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Дададзены твар і адбіткі пальцаў"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Дададзены твар і адбітак пальца"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Спосабы разблакіроўкі"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Выкарыстоўваць распазнаванне твару ці адбітак пальца для:"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Спраўджанне сваёй асобы ў праграмах"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Выкарыстанне твару"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Распазнаванне твару можна выкарыстоўваць для разблакіроўкі прыватнай прасторы і пацвярджэння асобы, напрыклад падчас уваходу ў праграмы або для ўхвалення куплі"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Разблакіроўка прыватнай прасторы з дапамогай распазнавання твару можа быць менш бяспечнай, чым выкарыстанне складанага ўзору, PIN-кода або пароля"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Каб разблакіраваць прыватную прастору, расплюшчыце вочы. Для дасягнення найлепшых вынікаў зніміце сонечныя акуляры."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Спосабы разблакіроўкі"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Аднолькава з блакіроўкай экрана прылады"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Выбраць новы спосаб блакіроўкі прыватнай прасторы?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"На наступным экране вам трэба будзе ўвесці пароль, PIN-код або ўзор разблакіроўкі прылады"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Новая блакіроўка для працы"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Для большай бяспекі наладзьце дадатковы спосаб разблакіроўкі экрана"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Выберыце дадатковы спосаб блакіроўкі экрана"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Калі вы забудзеце спосаб разблакіроўкі экрана, IT-адміністратар не зможа вам дапамагчы."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Задайце для працоўнага профілю асобную блакіроўку"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Калі вы забылі гэты сродак блакіроўкі, папрасіце IT-адміністратара скінуць яго"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Налады блакіроўкі экрана"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Калі вы знімеце блакіроўку экрана, функцыі \"Распазнаванне твару\" і \"Разблакіроўка адбіткам пальца\" будуць адключаны. Вашы даныя не будуць абаронены ў выпадку страты ці крадзяжу прылады.\n\nФункцыі і праграмы, для якіх патрабуецца аўтэнтыфікацыя (напрыклад, абарона ад крадзяжу, кашалёк ці бескантактная аплата), могуць працаваць няправільна."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Выдаліць абарону профілю?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Функцыі абароны прылады не будуць працаваць без блакіроўкі экрана."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Функцыі абароны прылады не будуць працаваць без зададзенага вамі спосабу блакіроўкі экрана.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Гэта дзеянне таксама выдаліць мадэль адбіткаў пальцаў, захаваную на вашай прыладзе. Вы не зможаце скарыстаць функцыю разблакіравання адбіткам пальца для аўтэнтыфікацыі ў праграмах."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Функцыі абароны прылады не будуць працаваць без зададзенага вамі спосабу блакіроўкі экрана.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Таксама будзе канчаткова і бяспечна выдалена мадэль вашага твару. Вы не зможаце скарыстаць функцыю распазнавання твару для аўтэнтыфікацыі ў праграмах."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Функцыі абароны прылады не будуць працаваць без зададзенага вамі спосабу блакіроўкі экрана.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Гэта дзеянне выдаліць мадэль адбіткаў пальцаў, захаваную на вашай прыладзе. Акрамя таго, будзе канчаткова і бяспечна выдалена мадэль вашага твару. Вы не зможаце скарыстаць функцыі распазнавання твару і разблакіравання адбіткам пальца для аўтэнтыфікацыі ў праграмах."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Блакіроўка экрана будзе адключана.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Бескантактная аплата стане недаступнай.<xliff:g id="EMPTY_LINE_1">
@@ -1579,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Пацвердзіць"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Скасаваць"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Захаваць PIN-код у менеджары пароляў"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Налады абароны SIM-карты"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Патрабаваць PIN-код SIM-карты"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Патрабаваць PIN-код eSIM-карты"</string>
@@ -1596,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Для выкарыстання SIM-карты PIN-код не патрэбны"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Каб разблакіраваць SIM-карту, трэба разблакіраваць прыладу"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Каб разблакіраваць SIM-карту, трэба ўвесці PIN-код"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Для аўтаматычнай абароны SIM-карты патрабуецца экран блакіроўкі, таму пакуль што даступны толькі ручны рэжым абароны"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Абараніце SIM-карту, увёўшы PIN-код"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Дзе знайсці PIN-код SIM-карты"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Каб працягнуць, увядзіце цяперашні PIN-код SIM-карты"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Увядзіце PIN-код, каб выключыць абарону SIM-карты"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Стандартны PIN аператара"</string>
@@ -1612,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Прылада задае PIN-код SIM-карты і разблакіруе SIM-карту, калі вы разблакіруеце прыладу"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Задайце новы PIN-код SIM-карты"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-код SIM-карты павінен складацца з 4-8 лічбаў"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"PIN-код SIM-карты павінен складацца з 4-8 лічбаў"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Увядзіце PIN-код SIM-карты яшчэ раз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-коды не супадаюць"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Няправільны PIN-код. Засталася # спроба.}one{Няправільны PIN-код. Засталася # спроба.}few{Няправільны PIN-код. Засталіся # спробы.}many{Няправільны PIN-код. Засталіся # спроб.}other{Няправільны PIN-код. Засталіся # спробы.}}"</string>
@@ -1849,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Хот-спот і мадэм уключаны"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Хот-спот уключаны"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Мадэм"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"У рэжыме эканоміі трафіка нельга падключацца да кропак доступу"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Толькі хот-спот"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"Толькі USB"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Толькі Bluetooth"</string>
@@ -2034,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Працягнуць"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Камбінацыя разблакоўкі"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Патрабаваць камбінацыю разблакавання"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Патрабаваць камбінацыю разблакоўкі, каб разблакаваць экран"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Зрабіць узор бачным"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Палепшаная прыватнасць PIN-кода"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Адключыць анімацыю падчас уводу PIN-кода"</string>
@@ -2466,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Налады спецыяльных магчымасцей"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Дысплэй, узаемадзеянне, аўдыя"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Спецыяльныя магчымасці"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Вы можаце наладзіць гэту прыладу так, каб яна адпавядала вашым патрэбам. Гэтыя спецыяльныя функцыі можна змяніць у Наладах."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Змяніць памер шрыфту"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Праграма чытання з экрана"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Субцітры"</string>
@@ -2638,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Правесці двума пальцамі ўверх"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Правесці трыма пальцамі ўверх"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Кнопка спецыяльных магчымасцей"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Націсніце плаваючую кнопку"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Жэст спецыяльных магчымасцей"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Націсніце кнопку спецыяльных магчымасцей <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g>, якая знаходзіцца ўнізе экрана. Каб пераключыцца паміж функцыямі, націсніце і ўтрымлівайце кнопку спецыяльных магчымасцей."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Правядзіце пальцам уверх ад ніжняга краю экрана. Каб пераключыцца паміж функцыямі, правядзіце пальцам знізу ўверх і ўтрымлівайце яго на экране.}one{Правядзіце # пальцам уверх ад ніжняга краю экрана. Каб пераключыцца паміж функцыямі, правядзіце # пальцам знізу ўверх і ўтрымлівайце іх на экране.}few{Правядзіце # пальцамі ўверх ад ніжняга краю экрана. Каб пераключыцца паміж функцыямі, правядзіце # пальцамі знізу ўверх і ўтрымлівайце іх на экране.}many{Правядзіце # пальцамі ўверх ад ніжняга краю экрана. Каб пераключыцца паміж функцыямі, правядзіце # пальцамі знізу ўверх і ўтрымлівайце іх на экране.}other{Правядзіце # пальца ўверх ад ніжняга краю экрана. Каб пераключыцца паміж функцыямі, правядзіце # пальца знізу ўверх і ўтрымлівайце іх на экране.}}"</string>
@@ -2647,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Хуткія налады"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Правядзіце пальцам уніз ад верхняга краю экрана}one{Правядзіце # пальцам уніз ад верхняга краю экрана}few{Правядзіце # пальцамі ўніз ад верхняга краю экрана}many{Правядзіце # пальцамі ўніз ад верхняга краю экрана}other{Правядзіце # пальца ўніз ад верхняга краю экрана}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Правядзіце пальцам уніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}one{Правядзіце # пальцам уніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}few{Правядзіце # пальцамі ўніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}many{Правядзіце # пальцамі ўніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}other{Правядзіце # пальца ўніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Клавіша ў верхнім радку"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Націсніце клавішу спецыяльных магчымасцей у верхнім радку клавіятуры"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"клавіша ў верхнім радку"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Хуткія налады"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Клавішы гучнасці"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"клавішы гучнасці"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Націсніце і ўтрымлівайце абедзве клавішы гучнасці"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Трайны дотык"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Тройчы хутка націсніце на экран. Гэта можа запаволіць работу прылады."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"трайны дотык"</string>
@@ -2674,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Даведацца больш пра кнопку спецыяльных магчымасцей і жэст"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Выкарыстанне кнопкі спецыяльных магчымасцей. Гэты жэст недаступны з 3-кнопачнай навігацыяй."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Хуткі доступ да спецыяльных магчымасцей"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Выканайце наступныя дзеянні:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Перайдзіце ў налады спецыяльных магчымасцей.&lt;br/&gt; {1,number,integer}. Выберыце функцыю і спалучэнне клавіш.&lt;br/&gt; {2,number,integer}. Выберыце кнопку, якая будзе выкарыстоўвацца для доступу да функцыі.&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Месцазнаходжанне"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Плаваючая кнопка паверх праграм"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Панэль навігацыі"</string>
@@ -2787,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Наладзьце сілу вібрацыі для розных варыянтаў выкарыстання"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Уключана / Кіраванне ўзроўнем вібрацыі для выклікаў, апавяшчэнняў і будзільнікаў"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Выключана / Кіраванне ўзроўнем вібрацыі для выклікаў, апавяшчэнняў і будзільнікаў"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Налада адключана, бо на прыладзе ўключаны рэжым \"Без гуку\""</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Выклікі"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Апавяшчэнні і будзільнікі"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Інтэрактыўны тактыльны водгук"</string>
@@ -2922,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Дадаткова паменшыць яркасць экрана"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Хуткая каманда для дадатковага памяншэння яркасці"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Пра дадатковае памяншэнне яркасці"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Паменшыце яркасць экрана, каб вам было зручней чытаць"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Інтэнсіўнасць"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Цямней"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Ярчэй"</string>
@@ -3134,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Разбіўка з моманту апошняй поўнай зарадкі"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Апошняя поўная зарадка"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Прыблізны час працы пры поўным зарадзе акумулятара"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"Час працы да поўнай разрадкі акумулятара прыводзіцца прыблізна і можа мяняцца ў залежнасці ад умоў выкарыстання"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Выкарыстанне зараду"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Не выкарыстоўвалася з моманту апошняй поўнай зарадкі"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Не выкарыстоўваўся ў апошнія 24 гадз"</string>
@@ -3156,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"На падставе распарадку"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"Уключэнне з улікам вашага раскладу"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"На падставе колькасці зараду"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"Рэжым эканоміі зараду ўключаецца, калі зарад можа скончыцца хутчэй, чым настане звычайны час зарадкі акумулятара"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"Уключыцца пры зарадзе <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Задаць расклад"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Павялічыць тэрмін службы акумулятара"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Выключаць, калі прылада зарадзіцца"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Выключаць пры дасягненні <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Рэжым энергазберажэння выключаецца, калі ўзровень зараду акумулятара перавышае <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Уключыць"</string>
@@ -3242,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Фонавыя"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"На пярэднім плане"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"Кэшаваныя"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Галасавы ўвод і вывад"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Налады галасавога ўводу і вываду"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Галасавы пошук"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Настройкі галасавога ўводу"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Галасавы ўвод"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Службы галасавога ўводу"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Поўная падтрымка рэжыму «гарачага слова» і ўзаемадзеянне"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Простае распазнанне гаворкі"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Гэта служба галасавога ўводу зможа ажыццяўляць пастаянны маніторынг голасу і кантраляваць дадаткі з падтрымкай галасавых каманд ад вашага імя. Гэта служба дадатку <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Уключыць гэту службу?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Налады распазнавання на прыладзе"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Распазнаванне на прыладзе"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Распазнаванне маўлення на прыладзе"</string>
@@ -3291,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Функцыя пазбягання падключэння да сетак 2G не дазваляе прыладзе падключацца да сетак 2G, бо яны менш бяспечныя. У некаторых месцах магчымасць падключэння можа быць абмежаванай. Падключэнне да сеткі 2G заўсёды дазволена для экстранных выклікаў, але ў міжнародным роўмінгу пры спробе выкліку прылада можа не падключыцца."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Пазбяганне сетак 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM-карта %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Прагляд падзей бяспекі ў падключэнні да мабільнай сеткі"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Даведацца пра падзеі сеткавай бяспекі"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Звесткі пра бяспеку ад пастаўшчыка \"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>\""</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Гэта агляд шыфраў для дзеючага падключэння праз гэту SIM-карту. Калі падключэнне з выкарыстаннем пэўнага пакалення сеткі ніколі не ўстанаўлівалася, шыфры могуць адсутнічаць."</string>
@@ -3312,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Перанос даных (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Шыфр: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nСпраўджанне: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Недаступна"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Падключана да зашыфраванай сеткі"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Храналогія сеткавай бяспекі"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Выяўлены падзеі бяспекі ў падключэннях да мабільнай сеткі."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Усе SIM-карты"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Падазроны невядомы запіс"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Падазроны запіс нумара IMSI"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Падазроны запіс нумара IMEI"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Падазроны запіс нумара SUCI"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Невядомы нумар запісаны"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Нумар IMSI запісаны"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Нумар IMEI запісаны"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Нумар SUCI запісаны"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Падключана да незашыфраванай сеткі"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Паніжэнне ўзроўню сеткі"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Паніжэнне да сеткі 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Паніжэнне да сеткі 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Паніжэнне да сеткі 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Блакіроўка вышкі сотавай сувязі"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Блакіроўка сотавай сувязі"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Падазроныя дзеянні вышкі сотавай сувязі"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Перашкоды ў сетцы"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Адсочванне месцазнаходжання"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Непацверджаныя паведамленні SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Непацверджаная экстранная абвестка"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"больш не выяўляецца."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"выяўлены."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"выяўлены і заблакіраваны."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"выяўлена і прадухілена."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"выяўлена і прадухілена."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Нядаўніх падзей сістэмы бяспекі няма"</string>
     <string name="today" msgid="4745902324209127449">"Сёння"</string>
     <string name="yesterday" msgid="1333394122332676491">"Учора"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Шыфраванне"</string>
@@ -3856,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Яркасць, колер, цёмная тэма, экран блакіроўкі, тэкст, падключаны дысплэй"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Яркасць, колер, цёмная тэма, экран блакіроўкі, тэкст, сэнсарны ўвод, падключаны дысплэй"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Выбар клавіятуры, інструменты"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Абнаўленні ўбудаванага ПЗ"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Даступныя абнаўленні"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{Няма даступных абнаўленняў}=1{Даступнае # абнаўленне}one{Даступнае # абнаўленне}few{Даступныя # абнаўленні}many{Даступных # абнаўленняў}other{Даступных # абнаўлення}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Хуткасць курсора, налады кнопак, прагортванне"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Гучнасць, дынамікі, мікрафоны"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Налады курсора, дзеянні пры націсканні, прагортванне"</string>
@@ -3923,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"праграмы, стандартныя"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"ігнараваць аптымізацыі, дрымоту, рэжым чакання праграмы"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"сочны, RGB, SRGB, колер, натуральны, стандартны"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, раздзяляльнасць, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"колер, тэмпература, D65, D73, белы, жоўты, сіні, цёплы, халодны"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"правядзіце, каб разблакіраваць, пароль, узор, PIN-код"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"замацаванне экрана"</string>
@@ -4325,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Без гуку ці вібрацыі"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Паказваецца без гуку ці вібрацыі ў раздзеле размоў"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Званок або вібрацыя (у залежнасці ад налад прылады)"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Калі прылада разблакіравана, паказваць апавяшчэнні ў выглядзе банера ўверсе экрана"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Усе апавяшчэнні праграмы \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Усе апавяшчэнні праграмы \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Прыблізна # апавяшчэнне ў дзень}one{Прыблізна # апавяшчэнне ў дзень}few{Прыблізна # апавяшчэнні ў дзень}many{Прыблізна # апавяшчэнняў у дзень}other{Прыблізна # апавяшчэння ў дзень}}"</string>
@@ -4631,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Уключана"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Выключана"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Замацаванне праграмы"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"Замацаванне праграмы дазваляе трымаць праграму ў полі зроку, пакуль яна не будзе адмацавана. Гэту функцыю можна скарыстаць, каб, напрыклад, дазволіць даверанаму сябру пагуляць у пэўную гульню."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Калі праграма замацавана, яна можа адкрываць іншыя праграмы і даваць доступ да асабістых даных. \n\nКаб замацаваць праграму, зрабіце наступнае: 	\n{0,number,integer}. Уключыце функцыю \"Замацаванне праграмы\". 	\n{1,number,integer}. Адкрыйце Агляд. 	\n{2,number,integer}. Націсніце на значок праграмы ўверсе экрана, а потым выберыце \"Замацаваць\"."</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Калі праграма замацавана, яна можа адкрываць іншыя праграмы і даваць доступ да асабістых даных. \n\nТаму, калі вы хочаце даць прыладу іншаму чалавеку, але пры гэтым абараніць свае даныя, рэкамендуем выкарыстоўваць профіль гасцявога карыстальніка. \n\nКаб замацаваць праграму, зрабіце наступнае: 	\n{0,number,integer}. Уключыце функцыю \"Замацаванне праграмы\". 	\n{1,number,integer}. Адкрыйце Агляд. 	\n{2,number,integer}. Націсніце на значок праграмы ўверсе экрана, а потым выберыце \"Замацаваць\"."</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Калі праграма замацавана: \n\n•		Могуць быць даступныя асабістыя даныя \n		(напрыклад, кантакты і змесціва электроннай пошты) \n•	 Замацаваная праграма можа адкрываць іншыя праграмы \n\nВыкарыстоўвайце замацаванне праграм толькі з людзьмі, якім давяраеце."</string>
@@ -4798,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Зводныя журналы"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Глядзець зводку"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Журналы праактыўнай дапамогі"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Спампаваць"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Ідзе спампоўванне журналаў…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Журналы спампаваны"</string>
@@ -4807,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Не атрымалася загрузіць метаданыя журналаў"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Не атрымалася абнавіць стан вядзення журналаў"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Не атрымалася ачысціць журналы"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Журналаў няма"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Уключыць падрабязнае вядзенне журналаў?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Падрабязнае вядзенне журналаў захоўвае вычарпальныя неапрацаваныя даныя, якія могуць уключаць канфідэнцыяльную інфармацыю"</string>
@@ -4815,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Калі вы выключыце вядзенне журналаў, бягучыя журналы будуць выдалены."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Выключыць"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Зводка запытаў"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Невядома"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Выканаўца"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Тып запісу"</string>
@@ -4830,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Максімальны агульны памер журналаў: 100 МБ. Затым новыя журналы будуць замяняць старыя.\n\nАпошні запіс: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nПамер файла: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Няма запісаў у журнале"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 Б"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Краніце, каб абудзіць"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Дакраніцеся двойчы ў любым месцы экрана, каб уключыць прыладу"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Адкрыццё спасылак"</string>
@@ -4927,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Дазволіць праграме-памочніку доступ да відарыса на экране"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Падсвечванне экрана"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Падсвечваць краі экрана, калі праграма-памочнік атрымлівае доступ да тэксту на экране або на здымку экрана"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Праграмы-памочнікі кіруюцца інфармацыяй на экране. Для вашай зручнасці некаторыя з іх падтрымліваюць працу з панэллю запуску і галасавы ўвод."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Сяр. знач. выкарыстання памяці"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Максімальнае выкарыст. памяці"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Выкарыстанне памяці"</string>
@@ -5051,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Адкрыйце дадатак камеры, двойчы павярнуўшы сваё запясце"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Памер элементаў дысплэя"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Змяніць памер элементаў"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"шчыльнасць дысплэя, маштаб экрана, маштаб, маштабаванне"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Перадпрагляд"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Паменшыць памер элементаў"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Павялічыць памер элементаў"</string>
@@ -5364,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"дасягальнасць"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Правядзіце пальцам уніз"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Выкарыстоўваць ярлык, каб"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Пацягніце верхнюю палову экрана ўніз, каб было лягчэй працаваць адной рукой"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Як выкарыстоўваць рэжым кіравання адной рукой"</b>\n" • Уключыце ў наладах навігацыю жэстамі\n • Правядзіце пальцам уніз па ніжнім краі экрана"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Перацягнуць экран у зону доступу"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Верхняя частка экрана перамесціцца ў зону доступу вялікага пальца."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Паказаць апавяшчэнні"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"З’явяцца апавяшчэнні і налады."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Каб праверыць час, апавяшчэнні і іншую інфармацыю, двойчы дакраніцеся да экрана."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Абудзіць экран"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Каб праверыць час, апавяшчэнні і іншую інфармацыю, дакраніцеся да экрана."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Экстранны выклік SOS"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Выкарыстоўваць экстранны выклік"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Хутка націсніце кнопку сілкавання 5 ці больш разоў, каб выканаць дзеянні, пералічаныя ўнізе"</string>
@@ -5724,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"падпіска"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Выконваецца аўтаматычная рэгістрацыя…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Дазволіць перадачу даных у роўмінгу?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Высветліце цану ў свайго інтэрнэт-правайдара."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Несапраўдны рэжым сеткі <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. Ігнараваць."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Магчымасць спадарожнікавага падключэння"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Адпраўка і атрыманне тэкставых паведамленняў па спадарожнікавай сувязі. Паслуга ўключана ў ваш уліковы запіс."</string>
@@ -5744,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Калі сігналу сувязі па мабільнай сетцы няма, на экране з’явіцца прапанова скарыстаць спадарожнікавую сувязь."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"Пасля падключэння тэлефона да спадарожнікавай сувязі"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Выканайце інструкцыі па падключэнні да спадарожніка"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Вы можаце адпраўляць тэкставыя паведамленні каму хочаце, у тым ліку экстранным службам, і выкарыстоўваць сумяшчальныя праграмы. Ваш тэлефон зноў падключыцца да мабільнай сеткі, калі яна стане даступнай."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Вы можаце адпраўляць тэкставыя паведамленні каму хочаце, у тым ліку экстранным службам, і выкарыстоўваць перадачу даных для праграм. Ваш тэлефон зноў падключыцца да мабільнай сеткі, калі яна стане даступнай."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Вы можаце адпраўляць тэкставыя паведамленні каму хочаце, у тым ліку экстранным службам. Ваш тэлефон зноў падключыцца да мабільнай сеткі, калі яна стане даступнай."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"Пасля падключэння вы зможаце адпраўляць тэкставыя паведамленні каму хочаце, у тым ліку экстранным службам."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Што трэба мець на ўвазе"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"Падключэнне па спадарожнікавай сувязі можа займаць больш часу і даступнае толькі ў некаторых рэгіёнах."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"На якасць спадарожнікавага падключэння могуць уплываць надвор’е і некаторыя віды пабудоў."</string>
@@ -5766,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Выкарыстоўваць спадарожнікавае падключэнне"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"Ваш уліковы запіс дазваляе выкарыстоўваць сумяшчальныя праграмы"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Ваш уліковы запіс дазваляе выкарыстоўваць перадачу даных для ўсіх праграм"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Праграмы, якія падтрымліваюцца на тэлефоне"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Праграмы, даступныя пры выкарыстанні спадарожнікавай сувязі"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Праграмы, якія падтрымліваюцца на тэлефоне"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"Не ўдаецца дадаць SIM-карту"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"Перш чым дадаць SIM-карту, завяршыце сеанс спадарожнікавай сувязі"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Адбылася памылка. Не ўдалося ўключыць або выключыць спадарожнікавае падключэнне."</string>
@@ -5991,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Доступ да лічбавага памочніка"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Доступ да меню кнопкі сілкавання"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Спачатку трэба наладзіць блакіроўку экрана"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Меню кнопкі сілкавання:\nадначасова націсніце кнопку сілкавання і кнопку павелічэння гучнасці"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Адключэнне гуку званка:\nдля хуткага запуску функцыі націсніце кнопку гучнасці"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Працягласць націскання"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Наладзіць адчувальнасць, выбраўшы працягласць націскання кнопкі сілкавання"</string>
@@ -6029,7 +6001,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Дазволіць экранныя накладкі на Налады"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Дазвольце праграмам, якія могуць паказвацца паверх іншых, накладацца на экраны Налад"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Дазволіць фіктыўны мадэм"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Дазвольце гэтай прыладзе запускаць паслугу фіктыўнага мадэма для тэсціравання апаратуры. Не ўключайце гэту функцыю падчас звычайнага выкарыстання тэлефона"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Адключыць абарону змесціва пры абагульванні экрана"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Сістэмныя сродкі, якія забяспечваюць абарону канфідэнцыяльнага змесціва ў праграмах, перастануць працаваць у будучых сеансах абагульвання экрана"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Мультымедыя"</string>
@@ -6260,7 +6231,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Пра флэш-апавяшчэнні"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Выключана / Атрымліваць абвесткі пра апавяшчэнні або ўключэнне будзільніка з дапамогай міргання экрана ці індыкатара камеры"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Уключана / Атрымліваць абвесткі пра апавяшчэнні або ўключэнне будзільніка з дапамогай міргання экрана ці індыкатара камеры"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Каб бачыць, калі прыходзіць апавяшчэнне або спрацоўвае будзільнік, наладзьце ўключэнне ўспышкі камеры ці экрана"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Каб бачыць, калі прыходзіць апавяшчэнне або спрацоўвае будзільнік, наладзьце ўключэнне ўспышкі экрана"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Калі ў вас павышаная адчувальнасць да святла, карыстайцеся флэш-апавяшчэннямі з асцярожнасцю"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"Успышка, святло, асобы з парушэннем слыху, парушаны слых"</string>
@@ -6335,7 +6305,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Назва"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Пароль"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Паляпшэнне сумяшчальнасці"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Памагае падключыць некаторыя прылады (напрыклад, слыхавыя апараты) шляхам зніжэння якасці аўдыя"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Каб змяніць налады, выключыце абагульванне аўдыя"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Слухайце аўдыя паблізу"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Функцыя \"Абагульванне аўдыя\" падтрымлівае тэхналогію Auracast™"</string>
@@ -6373,7 +6342,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Абагульванне аўдыя з падключанымі навушнікамі будзе спынена"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Падключыць"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Абагульванне аўдыя спынена"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Падключыце сумяшчальную прыладу"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Пераключыцца на <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Запускаецца аўдыяплынь…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Ідзе абагульванне з прыладай \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"…"</string>
@@ -6459,8 +6427,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Дзе будуць захоўвацца кантакты"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Абвесці для пошуку"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Каб запусціць пошук з выкарыстаннем змесціва экрана, націсніце і ўтрымлівайце кнопку галоўнага экрана або маркер навігацыі."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Каб запусціць пошук з выкарыстаннем змесціва экрана, націсніце і ўтрымлівайце кнопку дзеяння на панэлі задач ці націсніце клавішу дзеяння разам з клавішай \"A\""</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Наладзьце звесткі пра прыладу."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Бацькоўскі кантроль"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Правілы карыстання лічбавым змесцівам і ліміты часу карыстання прыладай"</string>
@@ -6709,12 +6676,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Патрабуецца блакіроўка экрана"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Перш чым наладзіць блакіроўку праграм, дадайце на прыладу PIN-код, узор разблакіроўкі ці пароль"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Дадаць блакіроўку экрана"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Дадайце распазнаванне твару або разблакіроўку адбіткам пальца"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Дадайце разблакіроўку адбіткам пальца"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Дадайце распазнаванне твару"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Бяспечны і хуткі доступ да заблакіраваных праграм"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Дадаць"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Не, дзякуй"</string>
@@ -6745,12 +6709,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Аўтаматычная разблакіроўка недаступная"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Каб выкарыстоўваць аўтаматычную разблакіроўку SIM-карты, трэба наладзіць блакіроўку экрана. Вы таксама можаце выкарыстоўваць ручную разблакіроўку SIM-карты, каб абараніць яе."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Галасавая трансляцыя"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Прыватны канал"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Калі ўключыць гэту наладу, карыстальнікам трэба будзе ўводзіць пароль"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Назва трансляцыі"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Пароль"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Мікрафон прылады"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Правадны мікрафон"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Галасавая трансляцыя"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Пароль павінен змяшчаць ад 4 да 16 сімвалаў і складацца толькі з літар, лічбаў і знакаў"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Пачаць трансляцыю"</string>
@@ -6780,8 +6753,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Прымяняецца да аўтамабіляў, тэлевізараў і іншых прылад без біяметрычнай аўтэнтыфікацыі"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Аўтаматызацыя экрана для некалькіх прылад дапамагае выконваць задачы на прыладзе, нават калі яна заблакіравана.\nДля прылад без біяметрычнай аўтэнтыфікацыі (напрыклад, некаторых тэлевізараў і аўтамабіляў) можна наладзіць абавязковую разблакіроўку прылады. У мэтах бяспекі вы можаце ў любы час "<annotation id="link">"змяніць ліміт часу"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Ідэнтыфікатар трансляцыі: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Аўдыяплыні"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Націсніце, каб слухаць Auracast праз навушнікі LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Аўдыяплыняў паблізу няма"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Пароль"</string>
@@ -6792,8 +6764,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth выключаны"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Прайграецца \"<xliff:g id="STREAM_NAME">%1$s</xliff:g>\""</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Прайграецца"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Гэта прылада не падтрымлівае абагульванне аўдыя"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Не атрымалася адкрыць налады"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Памылка"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Аўдыяплынь дададзена"</string>
@@ -6809,9 +6780,7 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Выберыце, якія праграмы функцыя \"Праактыўная дапамога\" можа выкарыстоўваць для прапаноў"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Доступ функцыі \"Праактыўная дапамога\" да праграм"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Падрабязныя звесткі пра краму"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"Гэта крама праграм зарэгістравана ў Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Інфармацыя пра краму"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Умовы, правілы і падтрымка крамы"</string>
+    <string name="ras_store_details_summary" msgid="4454827046530351388">"Умовы, правілы і падтрымка крамы"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Гэта крама праграм зарэгістравана ў Android і можа ўсталёўваць праграмы на прыладу і кіраваць імі. Усе водгукі, спампоўкі і абнаўленні праграмы кантралюе распрацоўшчык."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Даведацца больш"</string>
+    <string name="ras_store_learn_more_text" msgid="2597294879344351421">"Даведацца больш пра зарэгістраваныя крамы праграм"</string>
 </resources>
