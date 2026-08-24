@@ -12259,6 +12259,8 @@
     <string name="in_call_restricted_summary">These settings cannot be changed during an active call.</string>
     <!-- Warning text for when installing apps from unknown sources [CHAR LIMIT=NONE] -->
     <string name="install_apps_from_unknown_sources_warning">Allowing this source to install apps may put your device and data at risk.</string>
+    <!-- Updated title for settings screen for controlling apps that can install other apps on device, replacing install_other_apps [CHAR LIMIT=50] -->
+    <string name="install_apps">Install apps</string>
 
     <!-- Title of setting that controls gesture to open camera [CHAR LIMIT=40] -->
     <string name="camera_gesture_title">Double twist for camera</string>
