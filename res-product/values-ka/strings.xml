@@ -53,6 +53,10 @@
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"ამ მოწყობილობის მიკროფონი"</string>
     <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"მიმართეთ ხმები თქვენი სმენის აპარატისკენ ან ტელეფონის დინამიკისკენ"</string>
     <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"მიმართეთ ხმები თქვენი სმენის აპარატისკენ ან მოწყობილობის დინამიკისკენ"</string>
+    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (8789905516658822169) -->
+    <skip />
+    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (7728820294372687235) -->
+    <skip />
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"ტელეფონი დაშიფრულია"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"მოწყობილობა დაშიფრულია"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"მოწყობილობა დაშიფრულია"</string>
@@ -494,6 +498,7 @@
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"მომხმარებლების მართვა შეუძლია მხოლოდ ტაბლეტის მფლობელს."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"მომხმარებლების მართვა შეუძლია მხოლოდ ტელეფონის მფლობელს."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"მომხმარებლების მართვა შეუძლია მხოლოდ მოწყობილობის მფლობელს."</string>
+    <string name="user_cannot_manage_message" product="desktop" msgid="6132301775596845288">"მომხმარებლების მართვა შეუძლია მხოლოდ მოწყობილობის მფლობელს."</string>
     <string name="user_confirm_remove_self_message" product="tablet" msgid="6880861846664267876">"თქვენ დაკარგავთ სივრცეს და მონაცემებს ამ ტაბლეტზე. ამ მოქმედების დაბრუნება შეუძლებელია."</string>
     <string name="user_confirm_remove_self_message" product="default" msgid="3209762447055039706">"ამ მომხმარებლის სივრცე და მონაცემები წაიშლება ტელეფონიდან. თქვენ აღარ გექნებათ მოქმედების გაუქმების შესაძლებლობა."</string>
     <string name="user_confirm_remove_self_message" product="desktop" msgid="3652163924130510374">"თქვენ დაკარგავთ სივრცეს და მონაცემებს ამ მოწყობილობაზე. ამ მოქმედების გაუქმება შეუძლებელია."</string>
@@ -760,4 +765,168 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"შეუზღუდავი მობილური ინტერნეტი და ლიმიტირებული Wi-Fi მონაცემები"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"განბლოკვის შემდეგ პირდაპირ გადადით ბოლოს გამოყენებულ ეკრანზე. ჩაკეტილ ეკრანზე შეტყობინებები არ გამოჩნდება. გადაფურცლეთ ზემოდან ქვემოთ მათ სანახავად."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"განბლოკვის შემდეგ პირდაპირ გადადით ბოლოს გამოყენებულ ეკრანზე. დაბლოკილ ეკრანზე შეტყობინებები არ გამოჩნდება."</string>
+    <!-- no translation found for allow_mock_modem_summary (8013471191675735292) -->
+    <skip />
+    <!-- no translation found for allow_mock_modem_summary (7392081342604439774) -->
+    <skip />
+    <!-- no translation found for summary_supported_service_with_constrained_data (2582187819137892995) -->
+    <skip />
+    <!-- no translation found for summary_supported_service_with_constrained_data (5582218689393501131) -->
+    <skip />
+    <!-- no translation found for summary_supported_service_with_unconstrained_data (2661442552868440516) -->
+    <skip />
+    <!-- no translation found for summary_supported_service_with_unconstrained_data (1059310047316209330) -->
+    <skip />
+    <!-- no translation found for summary_supported_service_without_data_supported (6394079372616373612) -->
+    <skip />
+    <!-- no translation found for summary_supported_service_without_data_supported (5681612586963972960) -->
+    <skip />
+    <!-- no translation found for summary_supported_service_for_manual_type (1662035105359311046) -->
+    <skip />
+    <!-- no translation found for summary_supported_service_for_manual_type (8115979796471003763) -->
+    <skip />
+    <!-- no translation found for category_title_satellite_supported_apps (4870209399354141945) -->
+    <skip />
+    <!-- no translation found for category_title_satellite_supported_apps (4915421313692864043) -->
+    <skip />
+    <!-- no translation found for title_satellite_supported_app_list_page (1616603737108940684) -->
+    <skip />
+    <!-- no translation found for title_satellite_supported_app_list_page (1661815651447662782) -->
+    <skip />
+    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
+    <skip />
+    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
+    <skip />
+    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
+    <skip />
+    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
+    <skip />
+    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
+    <skip />
+    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
+    <skip />
+    <!-- no translation found for app_pinning_intro (749561998670952286) -->
+    <skip />
+    <!-- no translation found for app_pinning_intro (749561998670952286) -->
+    <skip />
+    <!-- no translation found for assist_footer (2093344587091660083) -->
+    <skip />
+    <!-- no translation found for assist_footer (2093344587091660083) -->
+    <skip />
+    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
+    <skip />
+    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
+    <skip />
+    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
+    <skip />
+    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
+    <skip />
+    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
+    <skip />
+    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
+    <skip />
+    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
+    <skip />
+    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
+    <skip />
+    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
+    <skip />
+    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
+    <skip />
+    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
+    <skip />
+    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
+    <skip />
+    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
+    <skip />
+    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
+    <skip />
+    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
+    <skip />
+    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
+    <skip />
+    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
+    <skip />
+    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
+    <skip />
+    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
+    <skip />
+    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
+    <skip />
+    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
+    <skip />
+    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
+    <skip />
+    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
+    <skip />
+    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
+    <skip />
+    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
+    <skip />
+    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
+    <skip />
+    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
+    <skip />
+    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
+    <skip />
+    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
+    <skip />
+    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
+    <skip />
+    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
+    <skip />
+    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
+    <skip />
+    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
+    <skip />
+    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
+    <skip />
+    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
+    <skip />
+    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
+    <skip />
+    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
+    <skip />
+    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
+    <skip />
+    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
+    <skip />
+    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
+    <skip />
+    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
+    <skip />
+    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
+    <skip />
+    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
+    <skip />
+    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
+    <skip />
+    <!-- no translation found for vision_settings_description (6128374776761021496) -->
+    <skip />
+    <!-- no translation found for vision_settings_description (6128374776761021496) -->
+    <skip />
+    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
+    <skip />
+    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
+    <skip />
+    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
+    <skip />
+    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
+    <skip />
+    <!-- no translation found for voice_input_settings (668362277490236821) -->
+    <skip />
+    <!-- no translation found for voice_input_settings (668362277490236821) -->
+    <skip />
+    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
+    <skip />
+    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
+    <skip />
+    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
+    <skip />
+    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
+    <skip />
+    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
+    <skip />
+    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
+    <skip />
 </resources>
