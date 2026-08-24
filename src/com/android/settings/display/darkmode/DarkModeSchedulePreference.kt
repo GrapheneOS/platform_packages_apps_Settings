@@ -31,6 +31,7 @@ import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.preference.PreferenceBinding
 
 class DarkModeSchedulePreference(
@@ -93,6 +94,13 @@ class DarkModeSchedulePreference(
     override fun getWritePermissions(context: Context) =
         DarkModeScheduleStorage.getWritePermissions()
 
+    override fun getEnabledDescription(): String =
+        DarkModeMainSwitchPreference.CONDITION_DESCRIPTION
+
+    override fun getEnabledStability() = Stability.UNSTABLE
+
+    override fun isEnabled(context: Context): Boolean = !context.isPowerSaveMode()
+
     override fun getWritePermit(context: Context, callingPid: Int, callingUid: Int) =
         ReadWritePermit.ALLOW
 
@@ -108,8 +116,6 @@ class DarkModeSchedulePreference(
         preference.setValue(scheduleStorage.getString(KEY))
         preference.onPreferenceChangeListener = this
     }
-
-    override fun isEnabled(context: Context): Boolean = !context.isPowerSaveMode()
 
     override fun onPreferenceChange(preference: Preference, newValue: Any?): Boolean {
         if (newValue == (preference as DropDownPreference).value) {

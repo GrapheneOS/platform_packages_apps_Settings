@@ -21,6 +21,7 @@ import android.os.PowerManager
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settingslib.metadata.ReadWritePermit
 import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
 import org.junit.Test
@@ -51,9 +52,22 @@ class DarkModeMainSwitchPreferenceTest {
     }
 
     @Test
-    fun isEnabled_powerSaveModeOn_isTrue() {
+    fun isEnabled_powerSaveModeOn_isFalse() {
         shadowPowerManager.setIsPowerSaveMode(true)
 
+        assertThat(mainSwitchPreference.isEnabled(context)).isFalse()
+    }
+
+    @Test
+    fun isEnabled_powerSaveModeOff_isTrue() {
+        shadowPowerManager.setIsPowerSaveMode(false)
+
         assertThat(mainSwitchPreference.isEnabled(context)).isTrue()
+    }
+
+    @Test
+    fun getWritePermit_returnsAllow() {
+        assertThat(mainSwitchPreference.getWritePermit(context, 0, 0))
+            .isEqualTo(ReadWritePermit.ALLOW)
     }
 }
