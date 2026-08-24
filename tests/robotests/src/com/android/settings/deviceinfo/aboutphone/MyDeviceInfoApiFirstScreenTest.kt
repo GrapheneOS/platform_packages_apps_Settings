@@ -23,6 +23,10 @@ import android.Manifest.permission.OVERRIDE_WIFI_CONFIG
 import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.app.Application
 import android.content.Context
+import android.net.ConnectivityManager
+import android.net.LinkAddress
+import android.net.LinkProperties
+import android.net.NetworkInfo
 import android.net.wifi.SoftApConfiguration
 import android.net.wifi.WifiManager
 import android.os.Build
@@ -38,11 +42,13 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.FailedFlagCheckException
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.MissingPermissionException
 import com.android.settingslib.datastore.SettingsGlobalStore
 import com.android.settingslib.utils.StringUtil
 import com.google.common.truth.Truth.assertThat
+import java.net.InetAddress
 import java.time.Duration
 import kotlin.test.assertFailsWith
 import org.junit.Before
@@ -53,6 +59,7 @@ import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements
+import org.robolectric.shadows.ShadowNetworkInfo
 import org.robolectric.util.ReflectionHelpers
 
 @Config(shadows = [SettingsShadowResources::class])
@@ -68,6 +75,7 @@ class MyDeviceInfoApiFirstScreenTest {
     @Before
     fun setUp() {
         SettingsShadowResources.overrideResource(R.bool.config_show_device_name, true)
+        SettingsShadowResources.overrideResource(R.bool.config_show_wifi_ip_address, true)
     }
 
     @Test
@@ -202,6 +210,64 @@ class MyDeviceInfoApiFirstScreenTest {
                 .toString()
         val uptimeResult = tester.get<String>(MyDeviceInfoApiFirstScreen.UPTIME_KEY)
         assertThat(uptimeResult).isEqualTo(expectedFormat)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getIpAddress_returnsFormattedValue() {
+        val connectivityManager = context.getSystemService(ConnectivityManager::class.java)
+        val shadowConnectivityManager = shadowOf(connectivityManager)
+
+        val wifiNetworkInfo =
+            ShadowNetworkInfo.newInstance(
+                NetworkInfo.DetailedState.CONNECTED,
+                ConnectivityManager.TYPE_WIFI,
+                0,
+                true,
+                NetworkInfo.State.CONNECTED,
+            )
+        shadowConnectivityManager.setActiveNetworkInfo(wifiNetworkInfo)
+        val activeNetwork = connectivityManager.activeNetwork
+
+        val ip1 = InetAddress.getByName("192.168.1.10")
+        val ip2 = InetAddress.getByName("fe80::1")
+        val linkProperties = LinkProperties()
+        linkProperties.addLinkAddress(LinkAddress(ip1, 24))
+        linkProperties.addLinkAddress(LinkAddress(ip2, 64))
+        shadowConnectivityManager.setLinkProperties(activeNetwork, linkProperties)
+
+        val ipAddressResult = tester.get<String>(MyDeviceInfoApiFirstScreen.IP_ADDRESS_KEY)
+        assertThat(ipAddressResult).isEqualTo("${ip1.hostAddress}\n${ip2.hostAddress}")
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getIpAddress_noActiveNetwork_returnsUnavailable() {
+        val connectivityManager = context.getSystemService(ConnectivityManager::class.java)
+        val shadowConnectivityManager = shadowOf(connectivityManager)
+        shadowConnectivityManager.setActiveNetworkInfo(null)
+
+        val ipAddressResult = tester.get<String>(MyDeviceInfoApiFirstScreen.IP_ADDRESS_KEY)
+        assertThat(ipAddressResult)
+            .isEqualTo(context.getString(com.android.settingslib.R.string.status_unavailable))
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getIpAddress_flagDisabled_throwsFailedFlagCheckException() {
+        assertFailsWith<FailedFlagCheckException> {
+            tester.get<String>(MyDeviceInfoApiFirstScreen.IP_ADDRESS_KEY)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getIpAddress_withoutConfig_throwsException() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_wifi_ip_address, false)
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<String>(MyDeviceInfoApiFirstScreen.IP_ADDRESS_KEY)
+        }
     }
 
     companion object {

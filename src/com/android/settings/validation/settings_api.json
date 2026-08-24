@@ -3253,6 +3253,22 @@
       "introducedVersion": "api_37"
     },
     {
+      "screenKey": "api_my_device_info_pref_screen",
+      "prefKey": "prf_wifi_ip_address",
+      "type": "AnyString",
+      "purpose": "The IP address of the device.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the IP address."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
       "screenKey": "api_nfc_and_payment_screen",
       "prefKey": "prf_nfc_enabled",
       "type": "AnyBoolean",
