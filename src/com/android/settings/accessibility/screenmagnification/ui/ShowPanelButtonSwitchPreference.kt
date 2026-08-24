@@ -42,7 +42,7 @@ import com.android.settingslib.metadata.preferencesapi.Stability
 class ShowPanelButtonSwitchPreference :
     SwitchPreference(
         KEY,
-        R.string.accessibility_screen_magnification_show_panel_button_purpose,
+        R.string.accessibility_magnification_show_panel_button_purpose,
         R.string.accessibility_screen_magnification_show_panel_button_title,
         R.string.accessibility_screen_magnification_show_panel_button_summary,
     ),
