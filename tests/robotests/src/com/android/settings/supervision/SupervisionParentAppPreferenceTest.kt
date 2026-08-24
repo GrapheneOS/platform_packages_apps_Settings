@@ -19,6 +19,7 @@ import android.content.Context
 import android.content.ContextWrapper
 import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
+import android.graphics.drawable.Drawable
 import androidx.core.net.toUri
 import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
@@ -203,12 +204,12 @@ class SupervisionParentAppPreferenceTest {
             verify(preferenceLifecycleContext, times(2))
                 .notifyPreferenceChange(KEY) // will trigger binding
             parentPreference.bind(preference, mock())
-            verify(preference, atLeastOnce()).setAdditionalAction(
-                null,
-                context.getString(R.string.supervision_promo_footer_action_button_description),
-            ) {
-                it.performClick()
-            }
+            verify(preference, atLeastOnce())
+                .setAdditionalAction(
+                    null as Drawable?,
+                    context.getString(R.string.supervision_parent_apps_link_content_description),
+                    null,
+                )
 
             assertThat(preference.isVisible).isTrue()
             val intent = preference.intent!!
