@@ -1866,13 +1866,13 @@
     <!-- Title of the dialog shown when the user removes the device lock [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_title">Remove screen lock?</string>
     <!-- Message shown in the dialog when removing screen lock. [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_warning_content_screen_lock">If you remove your screen lock, your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <string name="unlock_disable_warning_content_screen_lock">If you remove your screen lock, your data may be easier for others to access.\n\nFeatures and apps that require authentication may not work properly. These may include theft protection, your wallet, or tap to pay.</string>
     <!-- Message shown in the dialog when removing screen lock and face unlock. [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_warning_content_face">If you remove your screen lock, Face Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <string name="unlock_disable_warning_content_face">If you remove your screen lock, Face Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
     <!-- Message shown in the dialog when removing screen lock and fingerprint unlock. [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_warning_content_fingerprint">If you remove your screen lock, Fingerprint Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <string name="unlock_disable_warning_content_fingerprint">If you remove your screen lock, Fingerprint Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
     <!-- Message shown in the dialog when removing screen lock, face, and fingerprint unlock. [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_warning_content_face_fingerprint">If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <string name="unlock_disable_warning_content_face_fingerprint">If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
     <!-- Title of the dialog shown when the user removes the profile lock [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_title_profile">Remove profile protection?</string>
 
