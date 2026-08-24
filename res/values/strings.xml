@@ -16784,6 +16784,4 @@
     <string name="ras_store_description_text">This app store is registered with Android and can install and manage apps on your device. Any app reviews, downloads and updates are managed by the developer.</string>
     <!-- Learn more text shown on the footer link for registered app stores. [CHAR LIMIT=60] -->
     <string name="ras_store_learn_more_text">Learn more about registered app stores</string>
-    <!-- URL for the registered app stores help page. [CHAR LIMIT=NONE] -->
-    <string name="ras_store_learn_more_url" translatable="false">https://support.google.com/android?p=registered_app_stores</string>
 </resources>

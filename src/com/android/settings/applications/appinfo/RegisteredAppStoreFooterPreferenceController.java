@@ -76,7 +76,8 @@ public class RegisteredAppStoreFooterPreferenceController extends BasePreference
         if (preference == null) {
             return;
         }
-        final String helpUri = mContext.getString(R.string.ras_store_learn_more_url);
+        final String helpUri = mContext.getString(
+                com.android.internal.R.string.config_registeredAppStoreHelpUrl);
         if (!TextUtils.isEmpty(helpUri)) {
             preference.setLearnMoreText(mContext.getText(R.string.ras_store_learn_more_text));
             preference.setLearnMoreAction(v -> {

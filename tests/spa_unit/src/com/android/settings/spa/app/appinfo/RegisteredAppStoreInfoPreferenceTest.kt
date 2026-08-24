@@ -128,13 +128,21 @@ class RegisteredAppStoreInfoPreferenceTest {
     }
 
     @Test
-    fun footer_whenRendered_displaysDescriptionAndLearnMore() {
+    fun footer_whenRendered_displaysDescription() {
         composeTestRule.setContent {
             CompositionLocalProvider(LocalContext provides context) { RegisteredAppStoreFooter() }
         }
 
         val expectedText =
-            "${context.getString(R.string.ras_store_description_text)}\n\n${context.getString(R.string.ras_store_learn_more_text)}"
+            if (
+                context
+                    .getString(com.android.internal.R.string.config_registeredAppStoreHelpUrl)
+                    .isNotBlank()
+            ) {
+                "${context.getString(R.string.ras_store_description_text)}\n\n${context.getString(R.string.ras_store_learn_more_text)}"
+            } else {
+                context.getString(R.string.ras_store_description_text)
+            }
         composeTestRule.waitUntilExists(hasText(expectedText))
     }
 
