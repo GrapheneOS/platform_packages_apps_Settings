@@ -40,6 +40,7 @@ import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settings.testutils.shadow.ShadowDeviceConfig;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
+import com.android.settingslib.bluetooth.HearingAidProfile;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfile;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
@@ -85,6 +86,8 @@ public class BluetoothPairingControllerTest {
     private LocalBluetoothProfile mLocalBluetoothProfile;
     @Mock
     private LocalBluetoothProfile mPbapLocalBluetoothProfile;
+    @Mock
+    private HearingAidProfile mHearingAidLocalBluetoothProfile;
 
     private Context mContext;
     private BluetoothPairingController mBluetoothPairingController;
@@ -115,6 +118,8 @@ public class BluetoothPairingControllerTest {
         mLocalBluetoothManager = Utils.getLocalBtManager(mContext);
         when(mLocalBluetoothManager.getCachedDeviceManager()).thenReturn(mCachedDeviceManager);
         when(mLocalBluetoothManager.getProfileManager()).thenReturn(mLocalBluetoothProfileManager);
+        when(mLocalBluetoothProfileManager.getHearingAidProfile())
+                .thenReturn(mHearingAidLocalBluetoothProfile);
         when(mCachedDeviceManager.findDevice(mBluetoothDevice)).thenReturn(mCachedDevice);
         List<LocalBluetoothProfile> localBluetoothProfiles = new ArrayList<>();
         mockIsLeAudio(false);
@@ -387,6 +392,20 @@ public class BluetoothPairingControllerTest {
     public void onDialogPositiveClick_flagDisabled_doesNotShowDeviceTypeDialog() {
         when(mBluetoothDevice.getBluetoothClass()).thenReturn(null);
         when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
+
+        mBluetoothPairingController.onDialogPositiveClick(null);
+
+        Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
+                .getNextStartedActivity();
+        assertThat(nextIntent).isNull();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    public void onDialogPositiveClick_hearingAidProfileEnabled_doesNotShowDeviceTypeDialog() {
+        when(mBluetoothDevice.getBluetoothClass()).thenReturn(null);
+        when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
+        when(mHearingAidLocalBluetoothProfile.isEnabled(mBluetoothDevice)).thenReturn(true);
 
         mBluetoothPairingController.onDialogPositiveClick(null);
 
