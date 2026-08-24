@@ -39,8 +39,7 @@ public class PrivateSpaceBroadcastReceiver extends BroadcastReceiver {
             // -Private Profile is not present and
             // -Private Profile cannot be added.
             // LINT.IfChange
-            final int enableState = privateSpaceMaintainer.doesPrivateSpaceExist()
-                    || context.getSystemService(UserManager.class).canAddPrivateProfile()
+            final int enableState = privateSpaceMaintainer.isPrivateSpaceEntryPointEnabled()
                     ? PackageManager.COMPONENT_ENABLED_STATE_ENABLED
                     : PackageManager.COMPONENT_ENABLED_STATE_DISABLED;
             // LINT.ThenChange(PrivateSpaceAuthenticationApiScreen.kt)
