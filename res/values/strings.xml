@@ -15379,9 +15379,9 @@
     <!-- [CHAR LIMIT=40] Label for category for AI Assistance settings for an app. -->
     <string name="ai_assist_category">Screen access</string>
     <!-- [CHAR LIMIT=60] translatable="false" [SCREENSHOT=snipit/6vuENK4ewHAWrK9] Placeholder title for preference controlling app participation in Personal Context. -->
-    <string name="personal_context_title">Personal Context Manager</string>
+    <string name="personal_context_title">Proactive Assistance</string>
     <!-- [CHAR LIMIT=NONE] [SCREENSHOT=snipit/7yPCAShXrm86kew] Personal Context summary to toggle whether app content contributed. -->
-    <string name="personal_context_switch_summary">Allow access to this app\'s screen content to get proactive help</string>
+    <string name="personal_context_switch_summary">Show you suggestions and share this app\’s screen content and notifications with Proactive Assistance</string>
 
     <!-- App Aspect Ratio (User Aspect Ratio Override) -->
     <!-- [CHAR LIMIT=60] Aspect ratio title setting to choose app aspect ratio -->
@@ -16748,9 +16748,20 @@
     <!-- PersonalContext Settings -->
     <!-- Title for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=40] -->
     <string name="personal_context_dashboard_title">Proactive Assistance</string>
+    <!-- Summary for the top level PersonalContext / Proactive Assistance settings item [CHAR LIMIT=60] -->
+    <string name="personal_context_dashboard_summary">Personalized suggestions and actions</string>
 
     <!-- Summary for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=NONE] -->
-    <string name="personal_context_settings_summary">Proactive Assistance uses what\'s on your screen, your notifications, and info from apps you choose to show you suggestions at the right moment.</string>
+    <string name="personal_context_settings_summary">You can use Proactive Assistance to get personalized suggestions at the right time. Proactive Assistance can access info like:</string>
+
+    <!-- Label for screen content item in the PersonalContext / Proactive Assistance intro [CHAR LIMIT=40] -->
+    <string name="personal_context_intro_screen_content">What\’s on your screen</string>
+
+    <!-- Label for notifications item in the PersonalContext / Proactive Assistance intro [CHAR LIMIT=40] -->
+    <string name="personal_context_intro_notifications">Notifications</string>
+
+    <!-- Label for location item in the PersonalContext / Proactive Assistance intro [CHAR LIMIT=40] -->
+    <string name="personal_context_intro_location">Location</string>
 
     <!-- Text for link to learn more about the PersonalContext / Proactive Assistance [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_learn_more">Learn more about features that use Proactive Assistance</string>
@@ -16765,12 +16776,15 @@
     <string name="personal_context_settings_unavailable">Proactive Assistance is not available on this device</string>
 
     <!-- Title for the personal context app inclusion settings screen [CHAR LIMIT=35] -->
-    <string name="personal_context_app_inclusion_title">Connected apps</string>
+    <string name="personal_context_app_inclusion_title">App suggestions &amp; content</string>
     <!-- Description for the personal context app inclusion settings screen [CHAR LIMIT=NONE] -->
-    <string name="personal_context_app_inclusion_summary">Choose which apps Proactive Assistance can use for suggestions</string>
+    <string name="personal_context_app_inclusion_summary">Choose which apps can show you suggestions and share their screen content and notifications with Proactive Assistance</string>
 
     <!-- Category title for Personal Context app inclusion [CHAR LIMIT=60] -->
-    <string name="personal_context_apps_category_title">Apps that Proactive Assistance can use</string>
+    <string name="personal_context_apps_category_title">Other info used for suggestions</string>
+
+    <!-- Footer text shown when PersonalContext / Proactive Assistance is turned off [CHAR LIMIT=NONE] -->
+    <string name="personal_context_settings_footer_off">When Proactive Assistance is off, it can\’t use your data for suggestions</string>
 
     <!-- Registered App Store Settings UI -->
     <!-- Title of the preference row in App Info settings that links to the store details screen. [CHAR LIMIT=30] -->

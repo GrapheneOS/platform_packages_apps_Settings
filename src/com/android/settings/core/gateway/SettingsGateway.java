@@ -196,6 +196,8 @@ import com.android.settings.notification.modes.ZenModesListFragment;
 import com.android.settings.notification.zen.ZenAccessSettings;
 import com.android.settings.password.ChooseLockPassword;
 import com.android.settings.password.ChooseLockPattern;
+import com.android.settings.personalcontext.PersonalContextAppInclusionFragment;
+import com.android.settings.personalcontext.PersonalContextSettings;
 import com.android.settings.print.PrintJobSettingsFragment;
 import com.android.settings.print.PrintSettingsFragment;
 import com.android.settings.privacy.PrivacyControlsFragment;
@@ -302,6 +304,8 @@ public class SettingsGateway {
         PrivacyDashboardFragment.class.getName(),
         PccDashboardFragment.class.getName(),
         PccDashboardFragmentKotlin.class.getName(),
+        PersonalContextSettings.class.getName(),
+        PersonalContextAppInclusionFragment.class.getName(),
         AuditLogViewerFragment.class.getName(),
         AuditLogViewerFragmentKotlin.class.getName(),
         PrivacyControlsFragment.class.getName(),
