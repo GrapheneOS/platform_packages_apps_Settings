@@ -15,8 +15,7 @@
  */
 package com.android.settings.development;
 
-import static junit.framework.Assert.assertFalse;
-import static junit.framework.Assert.assertTrue;
+import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.spy;
@@ -24,10 +23,13 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
+import android.os.RemoteException;
 
 import androidx.preference.PreferenceScreen;
 import androidx.preference.SwitchPreference;
 import androidx.test.core.app.ApplicationProvider;
+
+import com.android.settings.core.instrumentation.SettingsStatsLog;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -37,11 +39,16 @@ import org.mockito.Mock;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.annotation.Config;
 import org.robolectric.shadows.ShadowLooper;
+import org.robolectric.shadows.ShadowStatsLog;
+import org.robolectric.shadows.ShadowStatsLog.StatsLogItem;
 
 import java.lang.reflect.Field;
+import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
+@Config(shadows = {ShadowStatsLog.class})
 public final class EnableVerboseVendorLoggingPreferenceControllerTest {
 
     @Rule
@@ -59,6 +66,7 @@ public final class EnableVerboseVendorLoggingPreferenceControllerTest {
 
     @Before
     public void setUp() throws Exception {
+        ShadowStatsLog.reset();
         mContext = ApplicationProvider.getApplicationContext();
         mController = spy(new EnableVerboseVendorLoggingPreferenceController(mContext));
         doReturn(mIDumpstateDeviceAidl).when(mController).getDumpstateDeviceAidlService();
@@ -83,7 +91,12 @@ public final class EnableVerboseVendorLoggingPreferenceControllerTest {
         mController.onPreferenceChange(mPreference, true /* new value */);
 
         final boolean enabled = mController.getVerboseLoggingEnabled();
-        assertTrue(enabled);
+        assertThat(enabled).isTrue();
+
+        List<StatsLogItem> events = ShadowStatsLog.getStatsLogs();
+        assertThat(events).hasSize(1);
+        assertThat(events.get(0).atomId()).isEqualTo(
+                SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED);
     }
 
     @Test
@@ -92,10 +105,15 @@ public final class EnableVerboseVendorLoggingPreferenceControllerTest {
         doReturn(mIDumpstateDeviceAidl).when(mController).getDumpstateDeviceAidlService();
         doReturn(false).when(mIDumpstateDeviceAidl).getVerboseLoggingEnabled();
 
-        mController.onPreferenceChange(mPreference,  false /* new value */);
+        mController.onPreferenceChange(mPreference, false /* new value */);
 
         final boolean enabled = mController.getVerboseLoggingEnabled();
-        assertFalse(enabled);
+        assertThat(enabled).isFalse();
+
+        List<StatsLogItem> events = ShadowStatsLog.getStatsLogs();
+        assertThat(events).hasSize(1);
+        assertThat(events.get(0).atomId()).isEqualTo(
+                SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED);
     }
 
     @Test
@@ -130,8 +148,61 @@ public final class EnableVerboseVendorLoggingPreferenceControllerTest {
         mController.onDeveloperOptionsSwitchDisabled();
 
         final boolean enabled = mController.getVerboseLoggingEnabled();
-        assertFalse(enabled);
+        assertThat(enabled).isFalse();
         verify(mPreference).setChecked(false);
         verify(mPreference).setEnabled(false);
+
+        List<StatsLogItem> events = ShadowStatsLog.getStatsLogs();
+        assertThat(events).hasSize(1);
+        assertThat(events.get(0).atomId()).isEqualTo(
+                SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED);
+    }
+
+    @Test
+    public void syncStateOnBoot_serviceAvailable_loggingEnabled_writesStateOnAtom()
+            throws Exception {
+        doReturn(mIDumpstateDeviceAidl).when(mController).getDumpstateDeviceAidlService();
+        doReturn(true).when(mIDumpstateDeviceAidl).getVerboseLoggingEnabled();
+
+        mController.syncStateOnBoot();
+
+        List<StatsLogItem> events = ShadowStatsLog.getStatsLogs();
+        assertThat(events).hasSize(1);
+        assertThat(events.get(0).atomId()).isEqualTo(
+                SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED);
+    }
+
+    @Test
+    public void syncStateOnBoot_serviceAvailable_loggingDisabled_writesStateOffAtom()
+            throws Exception {
+        doReturn(mIDumpstateDeviceAidl).when(mController).getDumpstateDeviceAidlService();
+        doReturn(false).when(mIDumpstateDeviceAidl).getVerboseLoggingEnabled();
+
+        mController.syncStateOnBoot();
+
+        List<StatsLogItem> events = ShadowStatsLog.getStatsLogs();
+        assertThat(events).hasSize(1);
+        assertThat(events.get(0).atomId()).isEqualTo(
+                SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED);
+    }
+
+    @Test
+    public void syncStateOnBoot_serviceUnavailable_doesNotWriteAtom() {
+        doReturn(null).when(mController).getDumpstateDeviceAidlService();
+
+        mController.syncStateOnBoot();
+
+        assertThat(ShadowStatsLog.getStatsLogs()).isEmpty();
+    }
+
+    @Test
+    public void syncStateOnBoot_remoteException_doesNotWriteAtom() throws Exception {
+        doReturn(mIDumpstateDeviceAidl).when(mController).getDumpstateDeviceAidlService();
+        when(mIDumpstateDeviceAidl.getVerboseLoggingEnabled())
+                .thenThrow(new RemoteException("Service error"));
+
+        mController.syncStateOnBoot();
+
+        assertThat(ShadowStatsLog.getStatsLogs()).isEmpty();
     }
 }

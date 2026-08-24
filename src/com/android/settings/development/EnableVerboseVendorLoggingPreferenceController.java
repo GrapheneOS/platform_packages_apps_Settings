@@ -75,13 +75,7 @@ public class EnableVerboseVendorLoggingPreferenceController
                 setVerboseLoggingEnabled(isEnabled));
 
         // Log the state change
-        SettingsStatsLog.write(
-                SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED,
-                isEnabled
-                        ? SettingsStatsLog
-                                .VERBOSE_VENDOR_LOGGING_STATE_CHANGED__STATE__STATE_ON
-                        : SettingsStatsLog
-                                .VERBOSE_VENDOR_LOGGING_STATE_CHANGED__STATE__STATE_OFF);
+        logState(isEnabled);
 
         return true;
     }
@@ -90,11 +84,12 @@ public class EnableVerboseVendorLoggingPreferenceController
     @Override
     public void updateState(Preference preference) {
         ThreadUtils.postOnBackgroundThread(() -> {
-                    final boolean enabled = getVerboseLoggingEnabled();
-                    ThreadUtils.getUiThreadHandler().post(() ->
-                            ((TwoStatePreference) mPreference).setChecked(enabled));
-                }
-        );
+            final Boolean enabled = getVerboseLoggingEnabledState();
+            if (enabled != null) {
+                ThreadUtils.getUiThreadHandler().post(() ->
+                        ((TwoStatePreference) mPreference).setChecked(enabled));
+            }
+        });
     }
 
     @SuppressWarnings("FutureReturnValueIgnored")
@@ -106,10 +101,34 @@ public class EnableVerboseVendorLoggingPreferenceController
         ((TwoStatePreference) mPreference).setChecked(false);
 
         // Log OFF state when developer options are disabled
+        logState(false);
+    }
+
+    /** Logs the {@link SettingsStatsLog#VERBOSE_VENDOR_LOGGING_STATE_CHANGED} statsd atom. */
+    private void logState(boolean enabled) {
         SettingsStatsLog.write(
                 SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED,
-                SettingsStatsLog
-                        .VERBOSE_VENDOR_LOGGING_STATE_CHANGED__STATE__STATE_OFF);
+                enabled
+                        ? SettingsStatsLog
+                                .VERBOSE_VENDOR_LOGGING_STATE_CHANGED__STATE__STATE_ON
+                        : SettingsStatsLog
+                                .VERBOSE_VENDOR_LOGGING_STATE_CHANGED__STATE__STATE_OFF);
+    }
+
+    /**
+     * Synchronizes the persisted verbose vendor logging state to statsd atom on device boot.
+     */
+    public void syncStateOnBoot() {
+        final Boolean isEnabled = getVerboseLoggingEnabledState();
+        if (isEnabled == null) {
+            // Do not emit metrics if IDumpstateDevice is unavailable or IPC query failed
+            return;
+        }
+        logState(isEnabled);
+
+        if (DBG) {
+            Log.d(TAG, "Boot sync: Verbose vendor logging is " + (isEnabled ? "ON" : "OFF"));
+        }
     }
 
     @VisibleForTesting
@@ -132,7 +151,8 @@ public class EnableVerboseVendorLoggingPreferenceController
     }
 
     @VisibleForTesting
-    boolean getVerboseLoggingEnabled() {
+    @Nullable
+    Boolean getVerboseLoggingEnabledState() {
         android.hardware.dumpstate.IDumpstateDevice aidlService = getDumpstateDeviceAidlService();
         if (aidlService != null) {
             try {
@@ -141,7 +161,13 @@ public class EnableVerboseVendorLoggingPreferenceController
                 if (DBG) Log.e(TAG, "aidlService.getVerboseLoggingEnabled fail: " + re);
             }
         }
-        return false;
+        return null;
+    }
+
+    @VisibleForTesting
+    boolean getVerboseLoggingEnabled() {
+        final Boolean enabled = getVerboseLoggingEnabledState();
+        return enabled != null && enabled;
     }
 
     /**
