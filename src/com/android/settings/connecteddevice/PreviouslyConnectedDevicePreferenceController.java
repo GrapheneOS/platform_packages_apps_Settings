@@ -220,14 +220,12 @@ public class PreviouslyConnectedDevicePreferenceController extends BasePreferenc
 
     @VisibleForTesting
     void updatePreferenceVisibility() {
-        boolean hasSavedDevices = !mDevicePreferenceMap.isEmpty() || !mDockDevicesList.isEmpty();
         if (mBluetoothAdapter != null && mBluetoothAdapter.isEnabled()) {
             mSeeAllPreference.setSummary("");
         } else {
             mSeeAllPreference.setSummary(
                     mContext.getString(R.string.connected_device_see_all_summary));
         }
-        mPreferenceGroup.setVisible(hasSavedDevices);
     }
 }
 // LINT.ThenChange(PreviouslyConnectedDeviceScreen.kt)
