@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Σύστημα"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"Σε υπηρεσία"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Εκτός υπηρεσίας"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Πομπός απενεργοποιημένος"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Περιαγωγή"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Χωρίς περιαγωγή"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Αποσυνδέθηκε"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Απαιτείται ρύθμιση"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Προστέθηκε πρόσωπο και δακτυλικά αποτυπώματα"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Προστέθηκε πρόσωπο και δακτυλικό αποτύπωμα"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Τρόποι ξεκλειδώματος"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Χρήση προσώπου ή δακτυλικού αποτυπώματος για"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Επαλήθευση της ταυτότητάς σας σε εφαρμογές"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Χρήση προσώπου"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Χρησιμοποιήστε το πρόσωπό σας για να ξεκλειδώσετε τον ιδιωτικό χώρο σας ή για να επαληθεύσετε την ταυτότητά σας, για παράδειγμα κατά τη σύνδεση σε εφαρμογές ή την έγκριση μιας αγοράς"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Το ξεκλείδωμα του ιδιωτικού χώρου σας με τη χρήση του προσώπου σας ενδέχεται να είναι λιγότερο ασφαλές από τη χρήση ενός ισχυρού μοτίβου, ενός PIN ή ενός κωδικού πρόσβασης"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Για να ξεκλειδώσετε τον ιδιωτικό χώρο σας, τα μάτια σας πρέπει να είναι ανοιχτά. Για βέλτιστα αποτελέσματα, βγάλτε τα γυαλιά ηλίου."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Τρόποι ξεκλειδώματος"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Ίδιο με το κλείδωμα οθόνης της συσκευής"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Επιλογή νέου κλειδώματος για τον ιδιωτικό χώρο;"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Θα πρέπει να εισαγάγετε το PIN, το μοτίβο ή τον κωδικό πρόσβασης της συσκευής σας στην επόμενη οθόνη"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Επιλογή νέου κλειδ. εργασ."</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Για πρόσθετη ασφάλεια, ορίστε ένα εφεδρικό κλείδωμα οθόνης"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Επιλογή μεθόδου εφεδρικού κλειδώματος οθόνης"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Αν ξεχάσετε το κλείδωμα οθόνης, ο διαχειριστής IT δεν μπορεί να το επαναφέρει."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Ορίστε άλλο κλείδωμα για την εργασία"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Εάν ξεχάσετε αυτό το κλείδωμα, ζητήστε από τον διαχειριστή IT να το επαναφέρει"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Ρυθμίσεις κλειδώματος οθόνης"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Αν καταργήσετε το κλείδωμα οθόνης, το Ξεκλείδωμα με το πρόσωπο και το Ξεκλείδωμα με δακτυλικό αποτύπωμα θα απενεργοποιηθούν. Τα δεδομένα σας δεν θα προστατεύονται σε περίπτωση απώλειας ή κλοπής της συσκευής σας.\n\nΟι λειτουργίες και οι εφαρμογές που απαιτούν έλεγχο ταυτότητας, όπως η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή, ενδέχεται να μην λειτουργούν σωστά."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Κατάργηση προστασίας προφίλ;"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Οι λειτουργίες προστασίας της συσκευής δεν θα λειτουργούν χωρίς το κλείδωμα οθόνης σας."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Επίσης, αυτή η ενέργεια θα διαγράψει το μοντέλο δακτυλικού αποτυπώματος που είναι αποθηκευμένο στη συσκευή σας. Δεν θα μπορείτε να χρησιμοποιείτε το δακτυλικό σας αποτύπωμα για τον έλεγχο ταυτότητας σε εφαρμογές."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Επίσης, το μοντέλο προσώπου θα διαγραφεί οριστικά και με ασφάλεια. Δεν θα μπορείτε να χρησιμοποιείτε το πρόσωπό σας για τον έλεγχο ταυτότητας σε εφαρμογές."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Αυτή η ενέργεια θα διαγράψει το μοντέλο δακτυλικού αποτυπώματος που είναι αποθηκευμένο στη συσκευή σας. Επίσης, το μοντέλο προσώπου θα διαγραφεί οριστικά και με ασφάλεια. Δεν θα μπορείτε να χρησιμοποιείτε το πρόσωπο ή το δακτυλικό σας αποτύπωμα για τον έλεγχο ταυτότητας σε εφαρμογές."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Η λειτουργία Κλείδωμα οθόνης θα καταργηθεί.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Η λειτουργία Πληρώστε ανεπαφικά δεν θα είναι διαθέσιμη.<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Προφύλαξη οθόνης"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"προφύλαξη οθόνης"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Μη διαθέσιμο, ενεργή λειτουργία ώρας ύπνου."</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Δεν είναι διαθέσιμο αυτήν τη στιγμή"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Χρήση προφύλαξης οθόνης"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Στη φόρτιση ή στη βάση"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Στη βάση σύνδεσης κατά τη φόρτιση"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Επιβεβαίωση"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Ακύρωση"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Αποθήκευση PIN στη Διαχείριση κωδικών πρόσβασης"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Ρυθμίσεις προστασίας SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Απαιτείται PIN κάρτας SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Απαιτείται PIN κάρτας eSIM"</string>
@@ -1597,24 +1592,21 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Δεν απαιτείται PIN για χρήση της SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Ξεκλειδώστε τη συσκευή για να ξεκλειδώσετε τη SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Εισαγάγετε PIN για ξεκλείδωμα της SIM"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Απαιτείται οθόνη κλειδώματος για την αυτόματη προστασία SIM, προς το παρόν διατίθεται μόνο η μη αυτόματη επιλογή"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Εισαγάγετε PIN για ενεργοποίηση κλειδώματος SIM"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Πού μπορείτε να βρείτε το PIN της SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Εισαγάγετε το τρέχον PIN της SIM για να συνεχίσετε"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"PIN για απενεργοποίηση κλειδώματος SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Χρήση προεπιλογής εταιρείας κινητής τηλεφωνίας"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Επιλογή λειτουργίας προστασίας SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Μη αυτόματο ξεκλείδωμα"</string>
-    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Ορίζετε ένα PIN SIM και το εισάγετε για να ξεκλειδώσετε την κάρτα SIM σας"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Ορίζετε ένα PIN κάρτας SIM και το εισάγετε για να ξεκλειδώσετε την κάρτα SIM σας"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Αυτόματο ξεκλείδωμα"</string>
     <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Αλλαγή σε αυτόματο ξεκλείδωμα;"</string>
     <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Εισαγάγετε το PIN της SIM για να συνεχίσετε"</string>
-    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Η συσκευή σας ορίζει ένα PIN SIM και ξεκλειδώνει την κάρτα SIM κάθε φορά που ξεκλειδώνετε τη συσκευή σας"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Η συσκευή σας ορίζει ένα PIN κάρτας SIM και ξεκλειδώνει την κάρτα SIM κάθε φορά που ξεκλειδώνετε τη συσκευή σας"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Ορισμός νέου PIN κάρτας SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Το PIN της SIM πρέπει να αποτελείται από 4 έως 8 ψηφία"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"Το PIN της SIM πρέπει να αποτελείται από 4 έως 8 ψηφία"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Εισαγάγετε ξανά το PIN της SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Οι αριθμοί PIN δεν ταιριάζουν"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Λάθος PIN. Απομένει # προσπάθεια}other{Λάθος PIN. Απομένουν # προσπάθειες}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Το σημείο πρόσβασης είναι ενεργό, σε διαμοιρασμό"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Το σημείο πρόσβασης είναι ενεργό"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Διαμοιρασμός"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"Δεν είναι δυνατή η σύνδεση σε φορητό σημείο πρόσβασης Wi-Fi, ενώ είναι ενεργοποιημένη η Εξοικονόμηση δεδομένων"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Μόνο σημείο πρόσβασης Wi-Fi"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"Μόνο USB"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Μόνο Bluetooth"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Συνέχεια"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Μοτίβο ξεκλειδώματος"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Απαιτείται μοτίβο"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Πρέπει να σχεδιάσετε το μοτίβο για το ξεκλείδωμα της οθόνης"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Να γίνεται το μοτίβο ορατό"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Βελτιωμένη προστασία απορρήτου PIN"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Απενεργοποίηση κινούμενων εικόνων κατά την εισαγωγή του PIN"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Ρυθμίσεις προσβασιμότητας"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Προβολή, αλληλεπίδραση, ήχος"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Ρυθμίσεις όρασης"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Μπορείτε να προσαρμόσετε αυτή τη συσκευή σύμφωνα με τις ανάγκες σας. Οι λειτουργίες προσβασιμότητας μπορούν να τροποποιηθούν αργότερα από τις ρυθμίσεις."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Αλλαγή μεγέθους γραμματοσειράς"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Αναγνώστης οθόνης"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Υπότιτλοι"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Σύρετε προς τα επάνω με 2 δάχτυλα"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Σύρετε προς τα επάνω με 3 δάχτυλα"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Κουμπί προσβασιμότητας"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Πατήστε το κινούμενο κουμπί"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Κίνηση προσβασιμότητας"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Πατήστε το κουμπί προσβασιμότητας <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> στο κάτω μέρος της οθόνης. Για εναλλαγή μεταξύ λειτουργιών, αγγίξτε παρατεταμένα το κουμπί προσβασιμότητας."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Σύρετε προς τα επάνω από το κάτω μέρος της οθόνης. Για εναλλαγή μεταξύ λειτουργιών, σύρετε προς τα επάνω και κρατήστε το δάχτυλό σας στην οθόνη.}other{Σύρετε προς τα επάνω με # δάχτυλα από το κάτω μέρος της οθόνης. Για εναλλαγή μεταξύ λειτουργιών, σύρετε προς τα επάνω με # δάχτυλα και κρατήστε τα δάχτυλά σας στην οθόνη.}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Γρήγορες ρυθμίσεις"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Σύρετε προς τα κάτω από το επάνω μέρος της οθόνης}other{Σύρετε προς τα κάτω με # δάχτυλα από το επάνω μέρος της οθόνης.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Σύρετε προς τα κάτω από το επάνω μέρος της οθόνης. Αυτή η συντόμευση θα είναι διαθέσιμη μετά την ολοκλήρωση της ρύθμισης συσκευής.}other{Σύρετε προς τα κάτω με # δάχτυλα από το επάνω μέρος της οθόνης. Αυτή η συντόμευση θα είναι διαθέσιμη μετά την ολοκλήρωση της ρύθμισης συσκευής.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Πλήκτρο επάνω σειράς"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Πατήστε το πλήκτρο προσβασιμότητας στην επάνω σειρά του πληκτρολογίου"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"πλήκτρο επάνω σειράς"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Γρήγορες ρυθμίσεις"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Κουμπιά έντασης ήχου"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"Κουμπιά έντασης ήχου"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Πατήστε παρατεταμένα και τα δύο πλήκτρα έντασης ήχου."</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Τριπλό πάτημα"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Πατήστε γρήγορα την οθόνη 3 φορές. Αυτό μπορεί να επιβραδύνει τη συσκευή σας."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"τριπλό πάτημα"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Μάθετε περισσότερα για το κουμπί και την κίνηση προσβασιμότητας"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Χρήση του κουμπιού προσβασιμότητας. Η κίνηση δεν είναι διαθέσιμη με Πλοήγηση με τρία κουμπιά."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Γρήγορη πρόσβαση σε λειτουργίες προσβασιμότητας"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Για να ξεκινήσετε&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Μεταβείτε στις ρυθμίσεις προσβασιμότητας&lt;br/&gt; {1,number,integer}. Επιλέξτε μια λειτουργία και τη συντόμευση&lt;br/&gt; {2,number,integer}. Επιλέξτε το κουμπί για πρόσβαση στη λειτουργία&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Τοποθεσία"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Κινούμενο πάνω από άλλες εφαρμογές"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Γραμμή πλοήγησης"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 δευτερόλεπτα"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 λεπτό"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 λεπτά"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Ώρα ανάληψης δράσης"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Σχετικά με την Ώρα ανάληψης δράσης"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Μάθετε περισσότερα σχετικά με την Ώρα ανάληψης δράσης"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Αυτή η προτίμηση χρονικής διάρκειας δεν υποστηρίζεται από όλες τις εφαρμογές."</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Επιλέξτε τη χρονική διάρκεια εμφάνισης των προσωρινών μηνυμάτων που σας ζητούν να εκτελέσετε μια ενέργεια"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Διάρκεια παρατεταμένου αγγίγματος"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Ελέγξτε την ισχύ της δόνησης για διαφορετικές χρήσεις."</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Ενεργό / Έλεγχος επιπέδων δόνησης για κλήσεις, ειδοποιήσεις και ξυπνητήρια"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Ανενεργό / Έλεγχος επιπέδων δόνησης για κλήσεις, ειδοποιήσεις και ξυπνητήρια"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Η ρύθμιση απενεργοποιήθηκε επειδή η συσκευή βρίσκεται σε σίγαση"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Κλήσεις"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Ειδοποιήσεις και ξυπνητήρια"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Διαδραστική απτική λειτουργία"</string>
@@ -2926,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Επιπλέον μείωση φωτεινότητας της οθόνης"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Συντόμευση επιπλέον μείωσης φωτεινότητας"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Πληρ. για επιπλέον μείωση φωτεινότ."</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Μειώστε τη φωτεινότητα της οθόνης προκειμένου η ανάγνωση να είναι πιο άνετη"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Ένταση"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Λιγότερο φωτεινό"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Πιο φωτεινό"</string>
@@ -3138,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Ανάλυση από την τελευταία πλήρη φόρτιση"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Τελευταία πλήρης φόρτιση"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Η πλήρης φόρτιση διαρκεί περίπου"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"Η υπολειπόμενη διάρκεια ζωής της μπαταρίας υπολογίζεται κατά προσέγγιση και μπορεί να αλλάξει ανάλογα με τη χρήση"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Χρήση της μπαταρίας"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Δεν χρησιμοποιήθηκε από την τελευταία πλήρη φόρτιση"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Καμία χρήση τις τελευταίες 24 ώρες"</string>
@@ -3160,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Βάσει της ρουτίνας σας"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"Θα ενεργοποιηθεί βάσει της ρουτίνας σας"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"Βάσει ποσοστού"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"Η εξοικονόμηση μπαταρίας ενεργοποιείται όταν υπάρχει σημαντική πιθανότητα εξάντλησης της μπαταρίας σας πριν την επόμενη κανονική φόρτιση"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"Θα ενεργοποιηθεί στο <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Ορίστε ένα πρόγραμμα"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Επέκταση διάρκειας ζωής της μπαταρίας"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Απενεργοποίηση όταν είναι φορτισμένη"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Απενεργοποίηση στο <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Η Εξοικονόμηση μπαταρίας απενεργοποιείται όταν το επίπεδο φόρτισης της μπαταρίας είναι πάνω από <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Ενεργοποίηση"</string>
@@ -3246,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Παρασκήνιο"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"Προσκήνιο"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"Αποθηκευμένο στην κρυφή μνήμη"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Φωνητική είσοδος/έξοδος"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Ρυθμίσεις φωνητικής εισόδου και εξόδου"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Φωνητική αναζήτηση"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Ρυθμίσεις φωνητικών εντολών"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Φωνητικές εντολές"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Υπηρεσίες φωνητικών εντολών"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Πλήρης λέξη-κλειδί και αλληλεπίδραση"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Μετατροπή απλής ομιλίας σε κείμενο"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Αυτή η υπηρεσία φωνητικής εισαγωγής θα έχει τη δυνατότητα να εκτελεί διαρκώς ενεργή παρακολούθηση φωνητικών εντολών και να ελέγχει τις εφαρμογές με ενεργοποιημένες τις φωνητικές εντολές εκ μέρους σας. Προέρχεται από την εφαρμογή <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Ενεργοποίηση της χρήσης αυτής της υπηρεσίας;"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Ρυθμίσεις αναγνώρισης στη συσκευή"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Αναγνώριση στη συσκευή"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Αναγνώριση ομιλίας στη συσκευή"</string>
@@ -3295,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Η λειτουργία Προστασία από δίκτυα 2G αποτρέπει τη χρήση δικτύων 2G, τα οποία είναι λιγότερο ασφαλή. Η συνδεσιμότητα σε ορισμένα μέρη μπορεί να περιοριστεί. Το 2G επιτρέπεται πάντα για κλήσεις έκτακτης ανάγκης, αλλά οι κλήσεις ενδέχεται να μην συνδέονται εάν βρίσκεστε σε κατάσταση διεθνούς περιαγωγής."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Προστασία από δίκτυα 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Δείτε συμβάντα ασφαλείας στη σύνδεση δικτύου κινητής τηλεφωνίας"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Μάθετε σχετικά με τα συμβάντα ασφαλείας δικτύου"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Πληροφορίες ασφάλειας παρόχου <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Αυτή είναι η επισκόπηση των κρυπτογραφικών αλγορίθμων για την τρέχουσα σύνδεση μέσω αυτής της SIM. Αν δεν δημιουργήθηκε ποτέ σύνδεση με χρήση συγκεκριμένης γενιάς δικτύου, ενδέχεται να λείπουν κρυπτογραφικοί αλγόριθμοι."</string>
@@ -3316,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Μεταφορά δεδομένων (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Κρυπτογράφηση: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nΕπαλήθευση: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Δ/Ι"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Έγινε σύνδεση στο κρυπτογραφημένο δίκτυο"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Χρονολόγιο ασφάλειας δικτύου"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Εντοπίστηκαν συμβάντα ασφαλείας στις συνδέσεις δικτύου κινητής τηλεφωνίας."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Όλες οι SIM"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Ύποπτη άγνωστη καταγραφή"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Ύποπτη καταγραφή IMSI"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Ύποπτη καταγραφή IMEI"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Ύποπτη καταγραφή SUCI"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Καταγράφηκε άγνωστο στοιχείο"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Ο κωδικός IMSI καταγράφηκε"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Ο κωδικός IMEI καταγράφηκε"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Ο κωδικός SUCI καταγράφηκε"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Έγινε σύνδεση σε μη κρυπτογραφημένο δίκτυο"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Υποβάθμιση δικτύου"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Υποβάθμιση δικτύου σε 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Υποβάθμιση δικτύου σε 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Υποβάθμιση δικτύου σε 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Κλείδωμα πύργου κινητής τηλεφωνίας"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Αποκλεισμός υπηρεσίας κινητής τηλεφωνίας"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Ύποπτη δραστηριότητα πύργου κινητής τηλεφωνίας -"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Παρεμβολές δικτύου"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Παρακολούθηση τοποθεσίας -"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Μη επαληθευμένο SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Μη επαληθευμένη ειδοποίηση έκτακτης ανάγκης"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"δεν εντοπίζεται πλέον."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"εντοπίστηκε."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"εντοπίστηκε και αποκλείστηκε."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"εντοπίστηκε και αποφεύχθηκε."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"εντοπίστηκε και αποφεύχθηκε."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Δεν υπάρχουν πρόσφατα συμβάντα ασφαλείας"</string>
     <string name="today" msgid="4745902324209127449">"Σήμερα"</string>
     <string name="yesterday" msgid="1333394122332676491">"Χθες"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Κρυπτογράφηση"</string>
@@ -3860,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Φωτεινότητα, χρώμα, σκούρο θέμα, οθόνη κλειδώματος, κείμενο, συνδεδεμένη οθόνη"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Φωτεινότητα, χρώμα, σκούρο θέμα, οθόνη κλειδώματος, κείμενο, αφή, συνδεδεμένη οθόνη"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Επιλογή πληκτρολογίου, εργαλεία"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Ενημερώσεις υλικολογισμικού"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Διαθέσιμες ενημερώσεις"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{Δεν υπάρχουν διαθέσιμες ενημερώσεις}=1{# διαθέσιμη ενημέρωση}other{# διαθέσιμες ενημερώσεις}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Ταχύτητα δείκτη, προσαρμογή κουμπιών, κύλιση"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Ένταση ήχου, ηχεία, μικρόφωνα"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Προσαρμογή δείκτη, ενέργειες κλικ, κύλιση"</string>
@@ -3927,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"εφαρμογές, προεπιλογή"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"παράβλεψη βελτιστοποιήσεων, υπνάκος, αναστολή εφαρμογών"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"ζωντανό, RGB, sRGB, χρώμα, φυσικό, τυπικό"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, ανάλυση, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"χρώμα, θερμοκρασία, D65, D73, λευκό, κίτρινο, μπλε, θερμό, ψυχρό"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"σύρετε για ξεκλείδωμα, κωδικός πρόσβασης, μοτίβο, PIN"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"καρφίτσωμα οθόνης"</string>
@@ -4329,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Χωρίς ήχο ή δόνηση"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Χωρίς ήχο ή δόνηση και εμφανίζεται χαμηλά στην ενότητα συνομιλιών"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Ενδέχεται να κουδουνίζει ή να δονείται βάσει των ρυθμίσεων συσκευής"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Όταν η συσκευή είναι ξεκλειδωμένη, οι ειδοποιήσεις εμφανίζονται ως banner επάνω στην οθόνη"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Όλες οι ειδοποιήσεις \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Όλες οι ειδοποιήσεις από το <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Περίπου # ειδοποίηση την ημέρα}other{Περίπου # ειδοποιήσεις την ημέρα}}"</string>
@@ -4635,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Ενεργή"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Ανενεργό"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Καρφίτσωμα εφαρμογών"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"Το καρφίτσωμα εφαρμογών σάς επιτρέπει να διατηρείτε την τρέχουσα εφαρμογή ορατή έως ότου την ξεκαρφιτσώσετε. Για παράδειγμα, αυτή η λειτουργία μπορεί να χρησιμοποιηθεί για να επιτρέψετε σε έναν έμπιστο φίλο να παίξει ένα συγκεκριμένο παιχνίδι."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Όταν μια εφαρμογή έχει καρφιτσωθεί, η συγκεκριμένη εφαρμογή μπορεί να ανοίξει άλλες εφαρμογές και να είναι δυνατή η πρόσβαση σε προσωπικά δεδομένα. \n\nΓια να χρησιμοποιήσετε το καρφίτσωμα εφαρμογών: 	\n{0,number,integer}. Ενεργοποιήστε το καρφίτσωμα εφαρμογών 	\n{1,number,integer}. Ανοίξτε την Επισκόπηση 	\n{2,number,integer}. Πατήστε το εικονίδιο εφαρμογής στο επάνω μέρος της οθόνης και έπειτα πατήστε Καρφίτσωμα."</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Όταν μια εφαρμογή έχει καρφιτσωθεί, η συγκεκριμένη εφαρμογή μπορεί να ανοίξει άλλες εφαρμογές και να είναι δυνατή η πρόσβαση σε προσωπικά δεδομένα. \n\nΕάν θέλετε να μοιράζεστε με ασφάλεια τη συσκευή σας με κάποιο άλλο άτομο, δοκιμάστε να χρησιμοποιήσετε έναν χρήστη-επισκέπτη. \n\nΓια να χρησιμοποιήσετε το καρφίτσωμα εφαρμογών: 	\n{0,number,integer}. Ενεργοποιήστε το καρφίτσωμα εφαρμογών 	\n{1,number,integer}. Ανοίξτε την Επισκόπηση 	\n{2,number,integer}. Πατήστε το εικονίδιο εφαρμογής στο επάνω μέρος της οθόνης και έπειτα πατήστε Καρφίτσωμα."</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Όταν μια εφαρμογή είναι καρφιτσωμένη: \n\n•	 Τα προσωπικά δεδομένα ενδέχεται να είναι προσβάσιμα \n		(όπως επαφές και περιεχόμενο μηνυμάτων ηλεκτρονικού ταχυδρομείου) \n•	 Η καρφιτσωμένη εφαρμογή μπορεί να ανοίξει άλλες εφαρμογές \n\nΧρησιμοποιήστε το καρφίτσωμα εφαρμογών μόνο με άτομα που εμπιστεύεστε."</string>
@@ -4802,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Αρχεία καταγραφής σύνοψης"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Εμφάνιση σύνοψης"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Αρχεία καταγραφής Προνοητικής Υποστήριξης"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Λήψη"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Λήψη αρχείων καταγραφής…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Έγινε λήψη των αρχείων καταγραφής"</string>
@@ -4811,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Η φόρτωση των μεταδεδομένων καταγραφής απέτυχε"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Η ενημέρωση της κατάστασης καταγραφής απέτυχε"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Η διαγραφή των αρχείων καταγραφής απέτυχε"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Δεν υπάρχουν διαθέσιμα αρχεία καταγραφής"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Εναλλαγή σε λεπτομερή καταγραφή;"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Η λεπτομερής καταγραφή συλλέγει πλήρη μη επεξεργασμένα δεδομένα που ενδέχεται να περιλαμβάνουν ευαίσθητες πληροφορίες"</string>
@@ -4819,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Αν απενεργοποιήσετε την καταγραφή, τα τρέχοντα αρχεία καταγραφής θα διαγραφούν."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Απενεργοποίηση"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Σύνοψη ερωτήματος"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Άγνωστο"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Παράγοντας"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Τύπος καταχώρισης"</string>
@@ -4834,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Τα αρχεία καταγραφής έχουν μέγιστο συνολικό μέγεθος αρχείου 100 MB, μετά το οποίο τα νεότερα αρχεία καταγραφής θα αντικαταστήσουν τα παλαιότερα\n\nΤελευταία καταχώριση: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nΜέγεθος αρχείου: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Δεν έχουν εγγραφεί καταχωρίσεις αρχείου καταγραφής"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Πατήστε για αφύπνιση"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Πατήστε δύο φορές οπουδήποτε στην οθόνη για αφύπνιση της συσκευής"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Σύνδεσμοι ανοίγματος"</string>
@@ -4931,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Να επιτρέπεται στην εφαρμογή υποβοήθειας να έχει πρόσβαση σε μια εικόνα στην οθόνη"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Επισήμανση οθόνης"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Επισήμανση ακρών οθόνης όταν η βοηθητική εφαρμογή έχει πρόσβαση σε κείμενο από την οθόνη ή από στιγμιότυπο οθόνης"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Οι βοηθητικές εφαρμογές σάς προσφέρουν βοήθεια βάσει των πληροφοριών από την οθόνη που προβάλετε. Ορισμένες εφαρμογές υποστηρίζουν τόσο την εφαρμογή εκκίνησης όσο και τις υπηρεσίες εισόδου φωνής για να λαμβάνετε ολοκληρωμένη βοήθεια στο περιβάλλον εργασίας σας."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Μέση χρήση μνήμης"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Μέγιστη χρήση μνήμης"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Χρήση μνήμης"</string>
@@ -5055,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Ανοίξτε την εφαρμογή κάμερας περιστρέφοντας δύο φορές τον καρπό σας"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Μέγεθος προβολής"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Αύξηση ή μείωση του μεγέθους όλων των στοιχείων στην οθόνη"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"πυκνότητα προβολής, εστίαση οθόνης, κλίμακα, κλιμάκωση"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Προεπισκόπηση"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Μείωση μεγέθους προβολής"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Αύξηση μεγέθους προβολής"</string>
@@ -5368,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"εύκολη πρόσβαση"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Σύρετε προς τα κάτω για"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Χρήση της συντόμευσης για"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Σύρετε προς τα κάτω το επάνω μισό της οθόνης σας, έτσι ώστε να είναι πιο εύκολη η πρόσβαση με το ένα χέρι"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Πώς να χρησιμοποιήσετε τη λειτουργία ενός χεριού"</b>\n" • Βεβαιωθείτε ότι η πλοήγηση με κινήσεις είναι επιλεγμένη στις ρυθμίσεις πλοήγησης του συστήματος\n • Σύρετε προς τα κάτω κοντά στο κάτω άκρο της οθόνης"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Μεταφορά οθόνης σε απόσταση αγγίγματος"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Το επάνω τμήμα της οθόνης θα μετακινηθεί σε σημείο που φτάνετε με τον αντίχειρά σας."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Εμφάνιση ειδοποιήσεων"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Οι ειδοποιήσεις και οι ρυθμίσεις θα εμφανίζονται."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Για να ελέγξετε την ώρα, τις ειδοποιήσεις και άλλες πληροφορίες, πατήστε δύο φορές στην οθόνη."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Οθόνη ξυπνήματος"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Πατήστε την οθόνη για να ελέγξετε την ώρα, τις ειδοποιήσεις και άλλες πληροφορίες."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Έκτακτη ανάγκη SOS"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Χρήση Έκτακτης ανάγκης SOS"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Πατήστε γρήγορα το κουμπί λειτουργίας 5 ή περισσότερες φορές για έναρξη των παρακάτω ενεργειών"</string>
@@ -5728,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"συνδρομή"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Αυτόματη εγγραφή…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Να επιτρέπεται η περιαγωγή δεδομένων;"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Επικοινωνήστε με τον πάροχο του δικτύου για πληροφορίες σχετικά με τις τιμές."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Μη έγκυρη λειτουργία δικτύου <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. Παράβλεψη."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Δορυφορική συνδεσιμότητα"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Στείλτε και λάβετε μηνύματα κειμένου μέσω δορυφόρου. Περιλαμβάνεται στον λογαριασμό σας."</string>
@@ -5748,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Εάν δεν έχετε συνδεθεί σε δίκτυο κινητής τηλεφωνίας, θα δείτε μια επιλογή για τη χρήση δορυφόρου."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"Μετά τη σύνδεση του τηλεφώνου σας με έναν δορυφόρο"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Ακολουθήστε τα βήματα, για να συνδεθείτε στον δορυφόρο"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης, καθώς και να χρησιμοποιείτε υποστηριζόμενες εφαρμογές. Το τηλέφωνό σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης, καθώς και να χρησιμοποιείτε δεδομένα για εφαρμογές. Το τηλέφωνό σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης. Το τηλέφωνό σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"Αφού συνδεθεί το τηλέφωνό σας, μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, συμπεριλαμβανομένων των υπηρεσιών έκτακτης ανάγκης."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Έχετε υπόψη τα εξής"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"Η συνδεσιμότητα μέσω δορυφόρου μπορεί να διαρκέσει περισσότερο και είναι διαθέσιμη μόνο σε ορισμένες περιοχές."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Ο καιρός και ορισμένες κατασκευές ενδέχεται να επηρεάσουν τη δορυφορική σύνδεση."</string>
@@ -5770,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Χρήση δορυφορικής συνδεσιμότητας"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"Η χρήση υποστηριζόμενων εφαρμογών συμπεριλαμβάνεται στον λογαριασμό σας"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Η χρήση δεδομένων για όλες τις εφαρμογές περιλαμβάνεται στον λογαριασμό σας"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Υποστηριζόμενες εφαρμογές στο τηλέφωνό σας"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Εμφάνιση όλων των εφαρμογών που υποστηρίζονται από δορυφόρο"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Υποστηριζόμενες εφαρμογές στο τηλέφωνό σας"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"Δεν είναι δυνατή η προσθήκη μιας SIM"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"Τερματίστε τη δορυφορική σύνδεση, προτού προσθέσετε μια κάρτα SIM"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Προέκυψε πρόβλημα. Δεν ήταν δυνατή η εναλλαγή ενεργοποίησης/απενεργοποίησης της συνδεσιμότητας μέσω δορυφόρου."</string>
@@ -5995,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Πρόσβαση στον ψηφιακό βοηθό"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Πρόσβαση στο μενού λειτουργίας"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Για χρήση, ορίστε πρώτα το κλείδωμα οθόνης"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Μενού λειτουργίας:\nΠατήστε ταυτόχρονα το κουμπί λειτουργίας και το κουμπί αύξησης έντασης ήχου"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Αποτροπή κουδουνίσματος:\nΠατήστε ένα κουμπί έντασης ήχου για τη συντόμευση"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Διάρκεια παρατεταμένου πατήματος"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Προσαρμόστε την ευαισθησία επιλέγοντας πόση ώρα θα πρέπει να διαρκεί το παρατεταμένο πάτημα του κουμπιού λειτουργίας."</string>
@@ -6031,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Να επιτρέπονται οι επικαλ. οθόνης στις Ρυθμίσεις"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Να επιτρέπονται εφαρμογές που μπορούν να εμφανίζονται πάνω από άλλες εφαρμογές για επικάλυψη των οθονών ρυθμίσεων"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Επιτρέπεται η Προσομοίωση μόντεμ"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Να επιτρέπεται σε αυτή τη συσκευή η εκτέλεση της υπηρεσίας Προσομοίωση μόντεμ για δοκιμή ενορχήστρωσης. Μην ενεργοποιείτε αυτή την επιλογή κατά την κανονική χρήση του τηλεφώνου."</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Απενεργ. μέτρων προστασίας για κοινή χρήση οθόνης"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Απενεργοποιήστε τα μέτρα προστασίας συστήματος για το ευαίσθητο περιεχόμενο εφαρμογών, για τις προσεχείς περιόδους λειτουργίας κοινής χρήσης οθόνης"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Μέσα"</string>
@@ -6262,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Σχετικά με τις ειδοποιήσεις με λάμψη"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Ανενεργό / Λήψη ειδοποίησης με αναβόσβημα κάμερας ή οθόνης για ειδοποιήσεις και ξυπνητήρια"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Ενεργό / Λήψη ειδοποίησης με αναβόσβημα κάμερας ή οθόνης για ειδοποιήσεις και ξυπνητήρια"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Το φως της κάμερας ή η οθόνη αναβοσβήνει όταν λαμβάνετε ειδοποιήσεις ή όταν ακούγεται ο ήχος των ξυπνητηριών"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Η οθόνη αναβοσβήνει όταν λαμβάνετε ειδοποιήσεις ή όταν ακούγεται ο ήχος των ξυπνητηριών."</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Αν έχετε ευαισθησία στο φως, να χρησιμοποιείτε τις ειδοποιήσεις με λάμψη προσεκτικά"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"φλας, φως, φωτεινή ένδειξη, βαρήκοος, βαρήκοη, απώλεια ακοής"</string>
@@ -6337,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Όνομα"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Κωδικός πρόσβασης"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Βελτίωση συμβατότητας"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Βοηθά ορισμένες συσκευές να συνδεθούν, όπως τα βοηθήματα ακοής, μειώνοντας την ποιότητα του ήχου"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Απενεργοποιήστε την κοινή χρήση ήχου για να αλλάξετε τις ρυθμίσεις"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Ακρόαση ήχου σε κοντινή απόσταση"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Η κοινή χρήση ήχου υποστηρίζει Auracast™"</string>
@@ -6375,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Θα διακόψετε την κοινή χρήση ήχου με τα συνδεδεμένα ακουστικά"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Σύνδεση"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Η κοινή χρήση ήχου διακόπηκε"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Σύνδεση συμβατής συσκευής"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Εναλλαγή σε <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Έναρξη ροής ήχου…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Κοινή χρήση με τη συσκευή <xliff:g id="DEVICE_NAME">%1$s</xliff:g>…"</string>
@@ -6461,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Πού μπορείτε να αποθηκεύσετε επαφές"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Κυκλώστε για αναζήτηση"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Πατήστε παρατεταμένα το κουμπί αρχικής οθόνης ή τη λαβή πλοήγησης, για να κάνετε αναζήτηση χρησιμοποιώντας το περιεχόμενο στην οθόνη σας."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Κρατήστε πατημένο το κουμπί ενεργειών στη γραμμή εργαλείων ή πατήστε το πλήκτρο ενέργειας + A για να κάνετε αναζήτηση χρησιμοποιώντας το περιεχόμενο στην οθόνη σας"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Διαμόρφωση λεπτομερειών συσκευής."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Γονικοί έλεγχοι"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Βασικοί ψηφιακοί κανόνες και όρια χρόνου χρήσης"</string>
@@ -6711,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Απαιτείται κλείδωμα οθόνης"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Προτού ρυθμίσετε το κλείδωμα εφαρμογών, προσθέστε πρώτα ένα PIN, ένα μοτίβο ή έναν κωδικό πρόσβασης στη συσκευή σας"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Προσθήκη κλειδώματος οθόνης"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Προσθήκη Ξεκλειδώματος με δακτυλικό αποτύπωμα ή με πρόσωπο"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Προσθήκη Ξεκλειδώματος με δακτυλικό αποτύπωμα"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Προσθήκη Ξεκλειδώματος με το πρόσωπο"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Αποκτήστε πρόσβαση στις κλειδωμένες εφαρμογές σας με ασφάλεια και ταχύτητα"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Προσθήκη"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Όχι, ευχαριστώ"</string>
@@ -6747,12 +6707,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Το αυτόματο ξεκλείδωμα δεν είναι διαθέσιμο"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Για τη χρήση της προστασίας SIM με αυτόματο ξεκλείδωμα, απαιτείται κλείδωμα οθόνης. Μπορείτε ακόμα να χρησιμοποιήσετε το μη αυτόματο ξεκλείδωμα για να προστατεύσετε τη SIM."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Μετάδοση φωνής"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Ιδιωτικό κανάλι"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Αν ενεργοποιηθεί αυτή η επιλογή, οι χρήστες θα πρέπει να εισαγάγουν κωδικό πρόσβασης"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Όνομα μετάδοσης"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Κωδικός πρόσβασης"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Μικρόφωνο συσκευής"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Ενσύρματο μικρόφωνο"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Μετάδοση φωνής"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Ο κωδικός πρόσβασης πρέπει να περιέχει 4-16 χαρακτήρες και να χρησιμοποιεί μόνο γράμματα, αριθμούς και σύμβολα"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Έναρξη μετάδοσης"</string>
@@ -6782,8 +6751,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Ισχύει για οχήματα, τηλεοράσεις και άλλες συσκευές χωρίς βιομετρικό έλεγχο ταυτότητας"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Ο αυτοματισμός οθόνης πολλών συσκευών σάς βοηθά να ολοκληρώνετε εργασίες στη συσκευή σας, ακόμα και όταν είναι κλειδωμένη.\nΓια συσκευές χωρίς βιομετρικό έλεγχο ταυτότητας, όπως ορισμένες τηλεοράσεις και οχήματα, μπορείτε να απαιτήσετε το ξεκλείδωμα της συσκευής σας. Για την ασφάλειά σας, μπορείτε να "<annotation id="link">"αλλάξετε το χρονικό όριο"</annotation>" ανά πάσα στιγμή."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Αναγνωριστικό μετάδοσης: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Ροές ήχου"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Πατήστε για ακρόαση Auracast σε ακουστικά ψείρες LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Δεν υπάρχουν ροές ήχου σε κοντινή απόσταση"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Κωδικός πρόσβασης"</string>
@@ -6794,8 +6762,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Το Bluetooth είναι απενεργοποιημένο"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Ακρόαση <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Ακρόαση"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Αυτή η συσκευή δεν υποστηρίζει την κοινή χρήση ήχου"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Δεν ήταν δυνατή η εκκίνηση των ρυθμίσεων"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Σφάλμα"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Προστέθηκε ροή ήχου"</string>
@@ -6811,9 +6778,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Επιλέξτε ποιες εφαρμογές μπορεί να χρησιμοποιεί η Προνοητική Υποστήριξη για προτάσεις"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Εφαρμογές που μπορεί να χρησιμοποιεί η Προνοητική Υποστήριξη"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Λεπτομέρειες καταστήματος"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"Αυτό το app store είναι καταχωρισμένο στο Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Πληροφορίες καταστήματος"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Όροι, πολιτικές και υποστήριξη καταστήματος"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"Αυτό το app store είναι καταχωρισμένο στο Android και μπορεί να εγκαταστήσει και να διαχειριστεί εφαρμογές στη συσκευή σας. Η διαχείριση τυχόν κριτικών, λήψεων και ενημερώσεων εφαρμογών γίνεται από τον προγραμματιστή."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Μάθετε περισσότερα"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

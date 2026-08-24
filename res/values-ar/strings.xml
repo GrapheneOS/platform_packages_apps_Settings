@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"النظام"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"قيد الخدمة"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"خارج نطاق الخدمة"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"تم إيقاف اللاسلكي"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"التجوال"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"ليس هناك تجوال"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"غير متصل"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"يجب ضبط الإعدادات"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"تمت إضافة وجه وبصمات أصابع."</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"تمت إضافة وجه وبصمة إصبع"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"طرق فتح القفل"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"استخدام الوجه أو بصمة الإصبع من أجل:"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"تأكيد هويتك في التطبيقات"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"استخدام ميزة \"فتح الجهاز بالتعرف على الوجه\""</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"يمكنك استخدام وجهك لفتح قفل المساحة الخاصّة أو لإثبات هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات أو الموافقة على عملية شراء"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"قد يكون استخدام وجهك لفتح قفل المساحة الخاصّة أقل أمانًا من استخدام نقش أو رقم تعريف شخصي قوي أو كلمة مرور قوية"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"لفتح قفل المساحة الخاصة، يجب النظر إلى الجهاز بعينين مفتوحتين. للحصول على أفضل النتائج، يُرجى خلع النظارات الشمسية."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"طُرق فتح القفل"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"نفس قفل شاشة الجهاز"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"هل تريد اختيار طريقة جديدة لقفل المساحة الخاصة؟"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"يجب إدخال رقم التعريف الشخصي أو النقش أو كلمة المرور للجهاز في الشاشة التالية"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"اختيار قفل جديد لتطبيقات العمل"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"لتعزيز أمان الجهاز، يجب إعداد قفل شاشة احتياطي"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"يُرجى اختيار الطريقة الاحتياطية لقفل الشاشة"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"إذا نسيت قفل شاشة هاتفك، لن يتمكَّن مشرف تكنولوجيا المعلومات من إعادة ضبطه لك."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"ضبط قفل شاشة منفصل لتطبيقات العمل"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"لإعادة ضبط هذا القفل في حال نسيانه، يجب طلب المساعدة من مشرف تقنية المعلومات"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"إعدادات قفل الشاشة"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"إذا أزلت قفل الشاشة، سيتم إيقاف ميزتَي \"فتح الجهاز ببصمة الوجه\" و\"فتح الجهاز ببصمة الإصبع\"، ولن تتم حماية بياناتك في حال فقدان جهازك أو سرقته.\n\nقد لا تعمل بشكلٍ صحيح الميزات والتطبيقات التي تتطلّب المصادقة، مثل ميزة \"الحماية من السرقة\" أو محفظتك أو ميزة \"الدفع بدون تلامس\"."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"هل تريد إزالة حماية الملف الشخصي؟"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"لن تعمل ميزات حماية الجهاز بدون قفل الشاشة."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"لن تعمل ميزات حماية الجهاز بدون قفل الشاشة.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. لن تتمكن من استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"لن تعمل ميزات حماية الجهاز بدون قفل الشاشة.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبأمان. لن تتمكن من استخدام وجهك للمصادقة في التطبيقات."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"لن تعمل ميزات حماية الجهاز بدون قفل الشاشة.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. سيتم أيضًا حذف نموذج وجهك نهائيًا وبأمان. لن تتمكن من استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"‏ستتم إزالة ميزة \"قفل الشاشة\".<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>لن تكون ميزة \"الدفع بدون تلامس\" متاحة.<xliff:g id="EMPTY_LINE_1">
@@ -1579,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"تأكيد"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"إلغاء"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"حفظ رقم التعريف الشخصي في مدير كلمات المرور"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"‏إعدادات \"حماية شريحة SIM\""</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"‏طلب إدخال رقم التعريف الشخصي لشريحة SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"‏طلب إدخال رقم التعريف الشخصي لشريحة eSIM"</string>
@@ -1596,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"‏لا يلزم إدخال رقم التعريف الشخصي لاستخدام شريحة SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"‏يجب فتح الجهاز لفتح قفل شريحة SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"‏يجب إدخال رقم التعريف الشخصي لفتح قفل شريحة SIM"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏يجب إعداد قفل الشاشة لتفعيل ميزة \"حماية شريحة SIM\" تلقائيًا، ولا يمكن حاليًا إلا إدارتها يدويًا"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"‏يُرجى إدخال رقم التعريف الشخصي لتفعيل حماية شريحة SIM"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500">"‏"<a href="https://support.google.com/android?p=protect_sim">"مكان العثور على رقم التعريف الشخصي لشريحة SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"‏للمتابعة، يجب إدخال رقم التعريف الشخصي الحالي لشريحة SIM"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"‏يُرجى إدخال رقم التعريف الشخصي لإيقاف حماية شريحة SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"استخدام رقم التعريف الشخصي التلقائي لمشغّل شبكة الجوّال"</string>
@@ -1612,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"‏يضبط جهازك رقم تعريف شخصيًا لشريحة SIM ويفتح قفلها عند فتح قفل الجهاز"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"‏يُرجى ضبط رقم تعريف شخصي جديد لشريحة SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"‏يجب أن يتكوّن رقم التعريف الشخصي لشريحة SIM من 4 إلى 8 أرقام"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"‏يجب أن يتكوّن رقم التعريف الشخصي لشريحة SIM من 4 إلى 8 أرقام"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏يُرجى إعادة إدخال رقم التعريف الشخصي لشريحة SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"رقما التعريف الشخصي غير متطابقَين"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{رقم التعريف الشخصي غير صحيح. تتبقّى محاولة واحدة.}zero{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}two{رقم التعريف الشخصي غير صحيح. تتبقّى محاولتان.}few{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولات.}many{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}other{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}}"</string>
@@ -1849,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"نقطة الاتصال والتوصيل مفعّلان"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"نقطة الاتصال مفعّلة"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"التوصيل مفعّل"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"يتعذر توصيل نقاط الاتصال المحمولة أو استخدامها أثناء تفعيل توفير البيانات"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"نقطة الاتصال فقط"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"‏USB فقط"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"البلوتوث فقط"</string>
@@ -2034,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"متابعة"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"نقش فتح القفل"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"النقش مطلوب"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"يجب رسم نقش لفتح قفل الشاشة"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"إظهار النقش"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"تحسين خصوصية رقم التعريف الشخصي"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"إيقاف الصور المتحركة أثناء إدخال رقم التعريف الشخصي"</string>
@@ -2466,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"إعدادات تسهيل الاستخدام"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"العرض والتفاعل والصوت"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"إعدادات الرؤية"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"يمكنك تخصيص هذا الجهاز ليتوافق مع احتياجاتك. ويمكن تغيير ميزات \"تسهيل الاستخدام\" هذه لاحقًا من خلال \"الإعدادات\"."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"تغيير حجم الخط"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"قارئ الشاشة"</string>
     <string name="captions_category_title" msgid="574490148949400274">"الشرح"</string>
@@ -2638,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"التمرير بسرعة إلى الأعلى بإصبعين"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"التمرير بسرعة إلى الأعلى بثلاثة أصابع"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"زر أدوات تسهيل الاستخدام"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"انقر على الزر العائم"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"إيماءة تسهيل الاستخدام"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"انقر على رمز زر \"أدوات تسهيل الاستخدام\" <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> في أسفل الشاشة. للتبديل بين الميزات، انقر مع الاستمرار على زر أدوات تسهيل الاستخدام."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{مرِّر سريعًا من أسفل الشاشة إلى أعلاها. للتبديل بين الميزات، مرِّر سريعًا من أسفل الشاشة إلى أعلاها واضغط مع الاستمرار.}zero{مرِّر سريعًا من أسفل الشاشة إلى أعلاها باستخدام # إصبع. للتبديل بين الميزات، مرِّر سريعًا من أسفل الشاشة إلى أعلاها واضغط مع الاستمرار باستخدام # إصبع.}two{مرِّر سريعًا من أسفل الشاشة إلى أعلاها باستخدام إصبعين. للتبديل بين الميزات، مرِّر سريعًا من أسفل الشاشة إلى أعلاها واضغط مع الاستمرار باستخدام إصبعين.}few{مرِّر سريعًا من أسفل الشاشة إلى أعلاها باستخدام # أصابع. للتبديل بين الميزات، مرِّر سريعًا من أسفل الشاشة إلى أعلاها واضغط مع الاستمرار باستخدام # أصابع.}many{مرِّر سريعًا من أسفل الشاشة إلى أعلاها باستخدام # إصبعًا. للتبديل بين الميزات، مرِّر سريعًا من أسفل الشاشة إلى أعلاها واضغط مع الاستمرار باستخدام # إصبعًا.}other{مرِّر سريعًا من أسفل الشاشة إلى أعلاها باستخدام # إصبع. للتبديل بين الميزات، مرِّر سريعًا من أسفل الشاشة إلى أعلاها واضغط مع الاستمرار باستخدام # إصبع.}}"</string>
@@ -2647,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"الإعدادات السريعة"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{مرِّر سريعًا من أعلى الشاشة إلى أسفلها}zero{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبع}two{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام إصبعين}few{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # أصابع}many{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبعًا}other{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبع}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{مرِّر سريعًا من أعلى الشاشة إلى أسفلها. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}zero{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبع. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}two{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام إصبعين. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}few{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # أصابع. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}many{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبعًا. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}other{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبع. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"مفتاح الصف العلوي"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"اضغط على مفتاح تسهيل الاستخدام في الصف العلوي من لوحة المفاتيح"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"مفتاح الصف العلوي"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"الإعدادات السريعة"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"مفتاحا مستوى الصوت"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"مفتاحا مستوى الصوت"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"اضغط مع الاستمرار على مفتاحَي مستوى الصوت"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"النقر ثلاث مرّات"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"عليك النقر على الشاشة 3 مرات بسرعة. قد يؤدي ذلك إلى إبطاء جهازك."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"النقر ثلاث مرّات"</string>
@@ -2674,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"تعرّف على مزيد من المعلومات حول إيماءة وزرّ أدوات تسهيل الاستخدام"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"استخدام زرّ أدوات تسهيل الاستخدام: لا تتوفّر إيماءة التنقُّل باستخدام ثلاثة أزرار"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"افتح ميزات تسهيل الاستخدام بسرعة"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"‏&lt;b&gt;للبدء&lt;/b&gt;&lt;br/&gt; ‫{0,number,integer}. انتقِل إلى \"إعدادات تسهيل الاستخدام\"&lt;br/&gt; ‫{1,number,integer}. اختَر إحدى الميزات، ثم انقر على الاختصار&lt;br/&gt; ‫{2,number,integer}. اختَر الزر المراد استخدامه للوصول إلى الميزة&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"الموقع"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"عائم فوق التطبيقات الأخرى"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"شريط التنقّل"</string>
@@ -2787,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"التحكّم في قوة الاهتزاز للاستخدامات المختلفة"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"الميزة مفعّلة / التحكّم في مستويات الاهتزاز للمكالمات والإشعارات والمنبّهات"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"الميزة غير مفعّلة / التحكّم في مستويات الاهتزاز للمكالمات والإشعارات والمنبّهات"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"تم إيقاف الخيار بسبب ضبط الجهاز على وضع كتم الصوت."</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"المكالمات"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"الإشعارات والمنبّهات"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"ميزات التجاوب الحسي التفاعلية"</string>
@@ -2922,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"زيادة تعتيم الشاشة"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"اختصار ميزة \"زيادة تعتيم الشاشة\""</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"لمحة عن زيادة تعتيم الشاشة"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"يمكنك زيادة تعتيم الشاشة لتصبح أنسب للقراءة"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"درجة السطوع"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"أقل سطوعًا"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"أكثر سطوعًا"</string>
@@ -3134,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"تفاصيل الاستخدام منذ آخر شحن كامل"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"آخر شحن كامل"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"يمكن استخدام البطارية المشحونة بالكامل حوالي"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"عمر البطارية المتبقي يكون تقريبيًا ويمكن أن يتغير وفقًا للاستخدام"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"استخدام البطارية"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"لم يتم استخدام البطارية منذ آخر عملية شحن كاملة."</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"لم يتم استخدام البطارية في آخر 24 ساعة."</string>
@@ -3156,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"مستند إلى روتين الشحن"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"سيتم تفعيل هذه الميزة بناءً على روتينك."</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"مستند إلى النسبة المئوية"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"يتم تفعيل ميزة \"توفير شحن البطارية\" إذا كان من المرجح نفاد شحن البطارية قبل بدء عملية الشحن القادمة المعتادة."</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"سيتم تفعيل الميزة عندما تكون نسبة الشحن <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"ضبط جدول زمني"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"إطالة عمر البطارية"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"إيقاف الميزة عندما يكون الجهاز مشحونًا"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"إيقاف شحن البطارية عند <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"‏تتوقّف ميزة \"توفير شحن البطارية\" عندما تتخطى نسبة شحن البطارية ‎<xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"تفعيل"</string>
@@ -3242,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"خلفية"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"المقدمة"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"نسخة مخبأة"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"الإدخال الصوتي والاستماع"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"إعدادات الإدخال الصوتي والاستماع"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"البحث الصوتي"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"إعدادات الإدخال الصوتي"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"الإدخال الصوتي"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"خدمات الإدخال الصوتي"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"كلمات مهمة وتفاعل كامل"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"تحويل النص إلى كلام ببساطة"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"سيكون بمقدور خدمة الإدخال الصوتي هذه أداء مراقبة صوتية دائمة، علاوة على التحكم في التطبيقات الممكن بها ميزة الصوت نيابة عنك. وتتبع هذه الخدمة تطبيق <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. هل ترغب في تفعيل استخدام هذه الخدمة؟"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"إعدادات التعرّف على الجهاز فقط"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"التعرّف على الجهاز فقط"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"التعرف على الكلام على الجهاز فقط"</string>
@@ -3291,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"تعمل ميزة \"الحماية من شبكات الجيل الثاني\" على تجنُّب شبكات الجيل الثاني كونها أقل أمانًا، ما قد يحدّ من إمكانية الاتصال في بعض الأماكن. ويُسمح باستخدام شبكات الجيل الثاني دائمًا لإجراء مكالمات الطوارئ، ولكن قد لا تنجح في حال التجوال بالهاتف دوليًا."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"الحماية من شبكات الجيل الثاني"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"‏شريحة SIM‏: %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"إليك الأحداث الأمنية المتعلقة باتصالك بشبكة الجوّال"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"التعرّف على أحداث أمان الشبكة"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"‫‎%1$s • ‎%2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"معلومات متعلّقة بالأمان في \"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>\""</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"‏هذه نظرة عامة على رموز التشفير الخاصة بالاتصال الحالي عبر شريحة SIM هذه. قد يشير عدم إنشاء اتصال باستخدام جيل شبكة معيّن إلى عدم توفُّر بعض رموز التشفير."</string>
@@ -3312,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"نقل البيانات (بروتوكول طبقة الوصول)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"التشفير: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nالتحقّق: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"لا ينطبق"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"تم الاتصال بشبكة مشفَّرة"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"المخطط الزمني لأمان الشبكة"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"تم رصد أحداث أمنية في اتصالات شبكة الجوّال."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"‏جميع شرائح SIM"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"عملية تسجيل مريبة لمعرِّف مجهول"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"‏عملية تسجيل مريبة لرقم التعريف الدولي للمشترك في خدمات الجوّال (IMSI)"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"‏عملية تسجيل مريبة لرقم IMEI"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"‏عملية تسجيل مريبة للمعرِّف المخفيّ للاشتراك (SUCI)"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"تم تسجيل معرِّف مجهول"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"‏تم تسجيل رقم التعريف الدولي للمشترك في خدمات الجوّال (IMSI)"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"‏تم تسجيل رقم IMEI"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"‏تم تسجيل المعرِّف المخفيّ للاشتراك (SUCI)"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"تم الاتصال بشبكة غير مشفَّرة"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"الرجوع إلى إصدار سابق من الشبكة"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"الرجوع إلى شبكة الجيل الثاني"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"الرجوع إلى شبكة الجيل الثالث"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"الرجوع إلى شبكة الجيل الرابع"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"قفل برج الاتصالات"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"حظر خدمة شبكة الجوّال"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"نشاط مريب لبرج الاتصالات"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"تداخل الشبكة"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"تتبُّع الموقع الجغرافي"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"‏رسائل SMS لم يتم التحقّق منها"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"تنبيه طوارئ لم يتم التحقّق منه"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"لم يعُد الحدث الأمني مرصودًا."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"تم الرصد."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"تم الرصد والحظر."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"تم الرصد والتجنُّب."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"تم الرصد والتجنُّب."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"‫%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"ما مِن أحداث أمنية مؤخرًا"</string>
     <string name="today" msgid="4745902324209127449">"اليوم"</string>
     <string name="yesterday" msgid="1333394122332676491">"أمس"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"التشفير"</string>
@@ -3856,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"السطوع، اللون، المظهر الداكن، شاشة القفل، النص، الشاشة المتصلة"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"السطوع، اللون، المظهر الداكن، شاشة القفل، النص، اللمس، الشاشة المتصلة"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"اختيار لوحة المفاتيح، الأدوات"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"تحديثات البرامج الثابتة"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"التحديثات المتوفّرة"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{ما مِن تحديثات متاحة}=1{يتوفّر تحديث واحد}two{يتوفّر تحديثان}few{تتوفر # تحديثات}many{يتوفّر # تحديثًا}other{يتوفّر # تحديث}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"سرعة المؤشر، تخصيص الأزرار، الانتقال"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"مستوى الصوت، مكبّرات الصوت، الميكروفونات"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"تخصيص المؤشر، إجراءات النقر، الانتقال"</string>
@@ -3923,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"تطبيقات، تلقائي"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"تاجه التخصيصات، قيلولة، تطبيقات وضع الاستعداد"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"‏نابض بالحياة، نموذج أحمر أخضر أزرق، srgb، لون، طبيعي، عادي"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"‏FHD،‏ QHD، دقة، 1080p،‏ 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"‏درجة حرارة الألوان، D65، ‏D73، أبيض، أصفر، أزرق، دافئ، بارد"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"مرر لإلغاء التأمين، كلمة مرور، نقش، رقم تعريف شخصي"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"تثبيت الشاشة"</string>
@@ -4325,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"بدون صوت أو اهتزاز"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"بدون صوت أو اهتزاز وتظهر في أسفل قسم المحادثات"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"قد يرنّ الجهاز أو يهتزّ حسب إعداداته"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"تظهر الإشعارات في بانر بأعلى الشاشة عندما لا يكون الجهاز مقفلاً"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"جميع إشعارات <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"جميع إشعارات <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{حوالي إشعار واحد في اليوم}zero{حوالي # إشعار في اليوم}two{حوالي إشعارَين في اليوم}few{حوالي # إشعارات في اليوم}many{حوالي # إشعارًا في اليوم}other{حوالي # إشعار في اليوم}}"</string>
@@ -4631,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"الميزة مفعّلة"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"الميزة غير مفعَّلة"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"تثبيت الشاشة على تطبيق معيّن"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"مع ميزة \"تثبيت الشاشة على تطبيق معيّن\"، يبقى التطبيق الحالي ظاهرًا لك إلى أن تزيل تثبيته. يمكنك مثلاً استخدام هذه الميزة للسماح لصديق موثوق فيه بلعب لعبة معيّنة."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"‏عند تثبيت الشاشة على تطبيق معيّن، يمكن لهذا التطبيق فتح التطبيقات الأخرى والوصول إلى البيانات الشخصية. \n\nلاستخدام ميزة \"تثبيت الشاشة على تطبيق معيّن\": 	\n{0,number,integer}. فعِّل ميزة \"تثبيت الشاشة على تطبيق معيّن\" 	\n{1,number,integer}. افتح \"نظرة عامة\" 	\n{2,number,integer}. انقر على رمز التطبيق في أعلى الشاشة، ثم انقر على \"تثبيت\"."</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"‏عند تثبيت الشاشة على تطبيق معيّن، يمكن لهذا التطبيق فتح التطبيقات الأخرى والوصول إلى البيانات الشخصية. \n\nإذا أردت مشاركة جهازك بأمان مع أحد الأشخاص، اجعله يستخدم حساب ضيف بدلاً من استخدام حسابك. \n\nلاستخدام ميزة \"تثبيت الشاشة على تطبيق معيّن\": 	\n{0,number,integer}. فعِّل ميزة \"تثبيت الشاشة على تطبيق معيّن\" 	\n{1,number,integer}. افتح \"نظرة عامة\" 	\n{2,number,integer}. انقر على رمز التطبيق في أعلى الشاشة، ثم انقر على \"تثبيت\""</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"عندما يتم تثبيت الشاشة على تطبيق معيّن: \n\n•	 يمكن الوصول إلى البيانات الشخصية \n		(مثلاً جهات الاتصال ومحتوى الرسائل الإلكترونية) \n•	 يمكن للتطبيق المثبت فتح التطبيقات الأخرى \n\nلا تستخدِم ميزة \"تثبيت الشاشة على تطبيق معيّن\" إلا مع المستخدمين الموثوق فيهم."</string>
@@ -4798,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"سجلّات الملخّصات"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"الاطّلاع على الملخّص"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"سجلّات \"المساعدة الاستباقية\""</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"تنزيل"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"جارٍ تنزيل السجلّات…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"تم تنزيل السجلّات"</string>
@@ -4807,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"تعذَّر تحميل بيانات السجلّ الوصفية"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"تعذَّر تعديل حالة التسجيل"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"تعذَّر محو السجلّات"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"لا تتوفّر أي سجلّات"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"التبديل إلى التسجيل المفصّل؟"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"يجمع التسجيل المفصّل بيانات أولية شاملة قد تتضمّن معلومات حساسة"</string>
@@ -4815,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"في حال إيقاف التسجيل، سيتم حذف السجلّات الحالية."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"إيقاف"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"ملخّص الطلب"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"غير معروف"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"المُنفِّذ"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"نوع الإدخال"</string>
@@ -4830,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"يبلغ الحد الأقصى لإجمالي حجم ملفات سجلّات الأداء 100 ميغابايت، وعند تجاوزه ستحلّ السجلّات الأحدث محلّ الأقدم\n\nآخر إدخال: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nحجم الملف: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ما مِن إدخالات في السجلّ"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"‫0 بايت"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"انقر للتنبيه من وضع السكون"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"انقر مرّتين على أي مكان بالشاشة لتنبيه الجهاز من وضع السكون"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"فتح الروابط"</string>
@@ -4927,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"السماح للتطبيق المساعد بالوصول إلى صورة للشاشة"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"إظهار وميض على الشاشة"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"إظهار وميض على حدود الشاشة عند وصول التطبيق المساعد إلى النص من الشاشة أو لقطة الشاشة"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"بإمكان التطبيقات المساعِدة مساعدتك استنادًا إلى المعلومات التي تظهر على شاشتك. وتعمل بعض التطبيقات مع كل من خدمة المشغّل وخدمة الإدخال الصوتي لتوفير مساعدة متكاملة لك."</string>
     <string name="average_memory_use" msgid="717313706368825388">"متوسط ​​استخدام الذاكرة"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"الاستخدام الأقصى للذاكرة"</string>
     <string name="memory_usage" msgid="5594133403819880617">"استخدام الذاكرة"</string>
@@ -5051,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"يمكنك فتح تطبيق الكاميرا من خلال لف رسغك مرتين"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"حجم العرض"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"تكبير كل محتوى الشاشة أو تصغيره"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"عرض، كثافة، شاشة تصغير/تكبير، تغيير الحجم، ضبط الحجم"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"معاينة"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"تقليل حجم العرض"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"زيادة حجم العرض"</string>
@@ -5364,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"قابلية الوصول"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"مرِّر للأسفل من أجل"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"استخدام الاختصار من أجل"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"اسحب النصف العلوي من شاشتك للأسفل للوصول إليه بيد واحدة"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"كيفية استخدام وضع \"التصفح بيد واحدة\""</b>\n" • تأكّد من اختيار نظام التنقُّل بالإيماءات في إعدادات النتقُّل داخل النظام\n • مرِّر سريعًا للأسفل بالقرب من الحافة السفلى للشاشة"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"سحب الشاشة لتكون في المتناول"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"سيتم نقل الجزء العلوي من الشاشة ليكون في متناول الإبهام."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"عرض الإشعارات"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"ستظهر الإشعارات والإعدادات."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"للاطّلاع على الوقت والإشعارات والمعلومات الأخرى، انقر مرّتين على شاشتك."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"عرض إيماءة التنبيه"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"ما عليك سوى النقر على شاشة هاتفك للاطّلاع على الوقت والإشعارات ومعلومات أخرى"</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"اتصالات الطوارئ"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"استخدام ميزة \"اتصالات الطوارئ\""</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"اضغط على زر التشغيل بسرعة 5 مرات أو أكثر لبدء تنفيذ الإجراءات أدناه."</string>
@@ -5724,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"اشتراك"</string>
     <string name="register_automatically" msgid="5208258089316657167">"التسجيل التلقائي…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"هل تريد السماح بتجوال البيانات؟"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"راجع مقدِّم الشبكة للتعرُّف على الأسعار."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"وضع الشبكة <xliff:g id="NETWORKMODEID">%1$d</xliff:g> غير صالح، وعليك تجاهله."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"إمكانية الاتصال بالقمر الصناعي"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"يمكن إرسال رسائل نصية واستلامها عبر القمر الصناعي، وهذه الميزة متوفّرة في حسابك."</string>
@@ -5744,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"في حال عدم توفّر شبكة جوّال، سيظهر خيار استخدام القمر الصناعي."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"بعد اتصال الهاتف بالقمر الصناعي"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"يُرجى اتّباع التعليمات للاتصال بالقمر الصناعي"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"يمكنك إرسال رسائل نصية إلى أي شخص، بما في ذلك خدمات الطوارئ، واستخدام التطبيقات المتوافقة. وسيحاول الهاتف الاتصال بشبكة جوّال مجددًا عند توفُّرها."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"يمكنك إرسال رسائل نصية إلى أي شخص، بما في ذلك خدمات الطوارئ، واستخدام اتصال بيانات الجوّال لتشغيل التطبيقات. وسيحاول الهاتف الاتصال بشبكة جوّال مجددًا عند توفُّرها."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"يمكنك إرسال رسائل نصية إلى أي شخص، وكذلك الاستفادة من خدمات الطوارئ. وسيحاول الهاتف الاتصال بشبكة جوّال مجددًا عند توفُّرها."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"بعد اتصال هاتفك، يمكنك إرسال رسائل نصية إلى أي شخص، وكذلك الاستفادة من خدمات الطوارئ."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"تنبيه"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"قد يستغرق الاتصال بالقمر الصناعي وقتًا أطول ولا يتوفّر إلا في بعض المناطق."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"قد يؤثّر الطقس وبعض المباني في إمكانية الاتصال بالقمر الصناعي."</string>
@@ -5766,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"استخدام الاتصال بالقمر الصناعي"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"يتيح لك حسابك استخدام التطبيقات المتوافقة"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"يتيح لك حسابك استخدام التطبيقات من خلال اتصال بيانات الجوّال"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"التطبيقات المتوافقة على هاتفك"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"عرض كل التطبيقات التي تتوافق مع القمر الصناعي"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"التطبيقات المتوافقة على هاتفك"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"‏يتعذّر إضافة شريحة SIM"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"‏يجب إنهاء الاتصال بالقمر الصناعي قبل إضافة شريحة SIM"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"حدث خطأ. تعذَّر تفعيل إمكانية الاتصال بالقمر الصناعي."</string>
@@ -5991,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"الوصول إلى المساعد الرقمي"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"الوصول إلى قائمة زر التشغيل"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"لاستخدام هذا الإعداد، عليك ضبط قفل الشاشة أولاً"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"قائمة زر التشغيل:\nاضغط على زر التشغيل وزر رفع مستوى الصوت في الوقت نفسه"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"منع الرنين:\nاضغط على أحد زرَّي التحكّم بمستوى الصوت لاستخدام الاختصار."</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"مدة الضغط مع الاستمرار"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"يمكنك تعديل حساسية الضغطة من خلال اختيار مدة الضغط مع الاستمرار على زر التشغيل"</string>
@@ -6031,7 +6003,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"السماح بالظهور فوق المحتوى على الشاشة في \"الإعدادات\""</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"السماح للتطبيقات التي يمكن عرضها على التطبيقات الأخرى بالظهور فوق المحتوى على شاشات \"الإعدادات\""</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"السماح بخدمة مودم وهمي"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"يمكنك السماح لهذا الجهاز بتشغيل خدمة المودم الوهمي لتنفيذ اختبار لقياس حالة التطبيق. لا تفعِّل هذه الخدمة أثناء الاستخدام العادي للهاتف."</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"إيقاف إجراءات الحماية المطبّقة أثناء مشاركة الشاشة"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"إيقاف إجراءات حماية النظام قبل جلسات مشاركة الشاشة القادمة للسماح بعرض محتوى التطبيقات الحسّاس"</string>
     <string name="media_controls_title" msgid="403271085636252597">"الوسائط"</string>
@@ -6262,7 +6233,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"لمحة عن الإشعارات المصحوبة بوميض"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"غير مفعَّلة / تلقّي تنبيهات مصحوبة بوميض من الشاشة أو فلاش الكاميرا للإشعارات والمنبّهات"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"مفعَّلة / يمكنك تلقّي تنبيهات مصحوبة بوميض من الشاشة أو فلاش الكاميرا للإشعارات والمنبّهات"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"يومض فلاش الكاميرا أو الشاشة عند تلقّي إشعارات أو عندما تبدأ المنبّهات"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"وميض الشاشة عند تلقّي إشعارات أو عندما تبدأ المنبّهات"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"يُرجى توخّي الحذر عند استخدام الإشعارات المصحوبة بوميض إذا كنت تعاني من حساسية الضوء"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"فلاش، ضوء، ضعيف السمع، فقدان السمع"</string>
@@ -6337,7 +6307,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"الاسم"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"كلمة المرور"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"تحسين مدى التوافق"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"المساعدة في ربط بعض الأجهزة، مثل سماعة الأذن الطبية، بجهازك من خلال تقليل جودة الصوت"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"يُرجى إيقاف ميزة \"مشاركة الصوت\" لتغيير الإعدادات"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"الاستماع إلى الصوت القريب"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"‏تتوافق ميزة \"مشاركة الصوت\" مع تقنية Auracast™‎"</string>
@@ -6375,7 +6344,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"سيتم إيقاف مشاركة الصوت مع سماعات الرأس المرتبطة"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"ربط"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"تم إيقاف مشاركة الصوت"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"الاتصال بجهاز متوافق"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"التبديل إلى \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\""</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"جارٍ بدء البث الصوتي…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"جارٍ المشاركة مع \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"…"</string>
@@ -6461,8 +6429,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"مكان حفظ جهات الاتصال"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"دائرة البحث"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"انقر مع الاستمرار على زر الشاشة الرئيسية أو مؤشر التنقُّل للبحث باستخدام المحتوى الذي يظهر على شاشتك."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"‏يمكنك البحث استنادًا إلى محتوى شاشتك عن طريق الضغط مع الاستمرار على زر الإجراء في \"شريط التطبيقات\" أو الضغط على مفتاح الإجراء + A"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. ضبط تفاصيل الجهاز"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"أدوات رقابة الأهل"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"القواعد الرقمية الأساسية والمدة القصوى لمشاهدة الشاشة"</string>
@@ -6711,12 +6678,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"يجب إعداد قفل شاشة"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"قبل إعداد قفل للتطبيق، يجب أولاً إضافة رقم تعريف شخصي أو نقش أو كلمة مرور إلى جهازك"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"إضافة قفل شاشة"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"إضافة ميزة \"فتح الجهاز ببصمة الإصبع\" أو \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"إضافة ميزة \"فتح الجهاز ببصمة الإصبع\""</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"إضافة ميزة \"فتح الجهاز ببصمة الوجه\""</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"تتيح لك الوصول إلى تطبيقاتك المقفلة بأمان وسرعة"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"إضافة"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"لا، شكرًا"</string>
@@ -6747,12 +6711,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ميزة \"فتح القفل تلقائيًا\" غير متاحة"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏يجب إعداد قفل الشاشة لاستخدام ميزة \"حماية شريحة SIM\" مع ميزة \"فتح القفل تلقائيًا\". وسيظل بإمكانك استخدام ميزة \"فتح القفل يدويًا\" لحماية شريحة SIM."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"بث الصوت"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"قناة خاصة"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"عند تفعيل هذا الإعداد، سيُطلب من المستخدمين إدخال كلمة مرور"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"اسم البث"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"كلمة المرور"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"ميكروفون الجهاز"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"ميكروفون سلكي"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"بث الصوت"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"يجب أن يكون طول كلمة المرور بين ٤ و١٦ حرفًا، وأن تتضمّن أحرفًا وأرقامًا ورموزًا فقط"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"بدء البث"</string>
@@ -6780,10 +6753,9 @@
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"‏قبل %1$d دقيقة"</string>
     <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"لأسباب أمنية، لا يقبل هذا الجهاز طلبات التفاعل الآلي مع الشاشة عبر أجهزة أخرى إلا حسب المدة المختارة من جانبك. يضمن ذلك بقاء جهازك محميًا عندما لا يكون قيد الاستخدام."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ينطبق ذلك على المركبات وأجهزة التلفزيون والأجهزة الأخرى التي لا تتوفّر فيها ميزة \"المصادقة باستخدام المقاييس الحيوية\""</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"تساعدك ميزة \"التفاعل الآلي مع الشاشة من خلال جهاز آخر\" على إكمال المهام على جهازك حتى عندما يكون مقفلاً.\nبالنسبة إلى الأجهزة التي لا تتوفّر فيها ميزة \"المصادقة باستخدام المقاييس الحيوية\"، مثل بعض أجهزة التلفزيون والمركبات، يمكنك طلب فتح قفل جهازك. للحفاظ على أمانك، يمكنك "<annotation id="link">"تغيير الحدّ الزمني"</annotation>" في أي وقت."</string>
+    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"تساعدك ميزة \"التفاعل الآلي مع الشاشة\" من خلال جهاز آخر على إكمال المهام على جهازك حتى عندما يكون مقفلاً.\nبالنسبة إلى الأجهزة التي لا تتوفّر فيها ميزة \"المصادقة باستخدام المقاييس الحيوية\"، مثل بعض أجهزة التلفزيون والمركبات، يمكنك طلب فتح قفل جهازك. للحفاظ على أمانك، يمكنك "<annotation id="link">"تغيير الحدّ الزمني"</annotation>" في أي وقت."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"رقم تعريف البث: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"البث الصوتي"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"‏يُرجى النقر للاستماع إلى محتوى Auracast على سمّاعات أذن متوافقة مع LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"ما مِن أجهزة بث صوتي قريبة"</string>
     <string name="auracast_password" msgid="3575326031431054652">"كلمة المرور"</string>
@@ -6794,8 +6766,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"البلوتوث غير مفعّل"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"جارٍ الاستماع إلى \"<xliff:g id="STREAM_NAME">%1$s</xliff:g>\""</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"جارٍ الاستماع"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"لا يتيح هذا الجهاز مشاركة الصوت"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"تعذَّر فتح الإعدادات"</string>
     <string name="auracast_error" msgid="4710924875107357346">"خطأ"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"تمت إضافة البث الصوتي"</string>
@@ -6811,9 +6782,7 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"بإمكانك تحديد التطبيقات التي يمكن لميزة \"المساعدة الاستباقية\" استخدامها لتقديم الاقتراحات"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"تطبيقات يمكن أن تستخدمها ميزة \"المساعدة الاستباقية\""</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"تفاصيل المتجر"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"‏متجر التطبيقات هذا مسجَّل في Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"معلومات المتجر"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"بنود المتجر وسياساته وخدمات الدعم"</string>
+    <string name="ras_store_details_summary" msgid="4454827046530351388">"بنود المتجر وسياساته وخدمات الدعم"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"‏متجر التطبيقات هذا مسجَّل في Android، ويمكنه تثبيت التطبيقات وإدارتها على جهازك. يدير المطوّر مراجعات التطبيقات وعمليات تنزيلها وتحديثها."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"مزيد من المعلومات"</string>
+    <string name="ras_store_learn_more_text" msgid="2597294879344351421">"مزيد من المعلومات حول متاجر التطبيقات المسجَّلة"</string>
 </resources>

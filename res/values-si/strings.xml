@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"පද්ධතිය"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"සේවයේ පවතියි"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"සේවය රහිතයි"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"රේඩියෝව ක්‍රියාවිරහිතයි"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"රෝමිං"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"රෝමිං නැත"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"විසන්ධි වුණි"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"පිහිටුවීම අවශ්‍යයි"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"මුහුණ සහ ඇඟිලි සලකුණු එක් කරන ලදි"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"මුහුණ සහ ඇඟිලි සලකුණ එක් කරන ලදි"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"අගුලු හැරීමට ක්‍රම"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"මුහුණ හෝ ඇඟිලි සලකුණ භාවිතා කරන්නේ"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"යෙදුම් තුළ ඒ ඔබ බව තහවුරු කරන්න"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"මුහුණ භාවිතය"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"ඔබේ පුද්ගලික අවකාශය අගුලු හැරීමට හෝ ඔබ යෙදුම්වලට පුරන විට හෝ මිලදී ගැනීමක් අනුමත කරන විට වැනි අවස්ථාවල, ඒ ඔබ බව සත්‍යාපන කිරීමට ඔබේ මුහුණ භාවිත කරන්න"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"ඔබේ පුද්ගලික අවකාශය අගුලු හැරීමට ඔබේ මුහුණ භාවිත කිරීම ප්‍රබල රටාවකට, රහස් අංකයකට, හෝ මුරපදයකට වඩා සුරක්‍ෂිත බව අඩු වේවි"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"පුද්ගලික අවකාශය අගුලු හැරීමට, ඔබේ ඇස් විවෘත විය යුතු ම ය. හොඳම ප්‍රතිඵල සඳහා, අවු කණ්ණාඩි ගලවන්න."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"අගුළු හැරීමට ක්‍රම"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"උපාංග තිර අගුලට සමාන"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"පුද්ගලික අවකාශය සඳහා නව අගුලක් තෝරා ගන්නද?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"මීළඟ තිරයේ ඔබට ඔබේ උපාංගයේ PIN අංකය, රටාව හෝ මුරපදය ඇතුළු කිරීමට අවශ්‍ය වේ"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"නව කාර්යාල අගුලක් තෝරන්න"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"අමතර ආරක්ෂාව සඳහා, උපස්ථ තිර අගුලක් සකසන්න"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"ඔබේ උපස්ථ තිර අගුලු ක්‍රමය තෝරන්න"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"ඔබට ඔබගේ තිර අගුල අමතක වුවහොත්, ඔබගේ IT පරිපාලකට එය යළි සැකසිය නොහැකිය."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"වෙනම වැඩ අගුලක් සකසන්න"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"ඔබට මෙම අගුල අමතක වුවහොත්, එය නැවත සැකසීමට ඔබගේ IT පරිපාලකගෙන් ඉල්ලන්න"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"තිර අගුළු සැකසීම්"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"ඔබ ඔබේ තිර අගුල ඉවත් කළහොත්, මුහුණ සහ ඇඟිලි සලකුණු මගින් අගුළු හැරීමේ පහසුකම් ක්‍රියාවිරහිත වනු ඇත. ඔබේ උපාංගය නැති වුවහොත් හෝ සොරකම් කරනු ලැබුවහොත් ඔබේ දත්ත ආරක්ෂා නොවනු ඇත.\n\nසොරකම්වලින් ආරක්ෂා වීම, ඔබේ පසුම්බිය, හෝ ගෙවීමට තට්ටු කිරීම වැනි සත්‍යාපනය අවශ්‍ය විශේෂාංග සහ යෙදුම් නිසි ලෙස ක්‍රියා නොකිරීමට ඉඩ ඇත."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"පැතිකඩ ආරක්ෂාව ඉවත් කරන්නද?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"උපාංග ආරක්ෂණ විශේෂාංග ඔබගේ තිර අගුල නොමැතිව ක්‍රියා නොකරනු ඇත."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"උපාංග ආරක්ෂණ විශේෂාංග ඔබගේ තිර අගුල නොමැතිව ක්‍රියා නොකරනු ඇත.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>මෙය ඔබගේ උපාංගයේ ගබඩා කර ඇති ඇඟිලි සලකුණු ආකෘතියද මකයි. ඔබට යෙදුම්වල සත්‍යාපනය සඳහා ඔබගේ ඇඟිලි සලකුණ භාවිත කළ නොහැකි වනු ඇත."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"උපාංග ආරක්ෂණ විශේෂාංග ඔබගේ තිර අගුල නොමැතිව ක්‍රියා නොකරනු ඇත.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>ඔබගේ මුහුණු ආකෘතියද ස්ථිරව හා ආරක්ෂිතව මකනු ඇත. ඔබට යෙදුම්වල සත්‍යාපනය සඳහා ඔබගේ මුහුණ භාවිත කළ නොහැකි වනු ඇත."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"උපාංග ආරක්ෂණ විශේෂාංග ඔබගේ තිර අගුල නොමැතිව ක්‍රියා නොකරනු ඇත.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>මෙය ඔබගේ උපාංගයේ ගබඩා කර ඇති ඇඟිලි සලකුණු ආකෘතිය මකයි. ඔබගේ මුහුණු ආකෘතියද ස්ථිරව සහ ආරක්ෂිතව මකනු ඇත. ඔබට යෙදුම්වල සත්‍යාපනය සඳහා ඔබගේ මුහුණ හෝ ඇඟිලි සලකුණ භාවිත කළ නොහැකි වනු ඇත."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"ඔබේ තිර අගුල ඉවත් කරනු ලැබේ.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>ගෙවීමට තට්ටු කිරීම ලබා ගත නොහැක.<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"තිර සුරැකුම"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"තිර සුරැකුම"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"නිදන කාල ප්‍රකාරය ක්‍රියාත්මක නිසා ලබා ගත නොහැක"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"දැන් ලබාගත නොහැක"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"තිර සුරැකුම භාවිත කරන්න"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"ආරෝපණය හෝ ඩොක් කර ඇති විට"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"ඈදා ආරෝපණය වන අතරේ"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"තහවුරු කරන්න"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"අවලංගු කරන්න"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"මුරපද කළමනාකරු වෙත PIN සුරකින්න"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM ආරක්ෂණ සැකසීම්"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN අවශ්‍යයි"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN අවශ්‍යයි"</string>
@@ -1597,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM භාවිතා කිරීමට PIN අවශ්‍ය නොවේ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"SIM අගුළු හැරීමට උපාංගය අගුළු හරින්න"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM අගුළු හැරීමට PIN ඇතුළු කරන්න"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ස්වයංක්‍රීය SIM ආරක්ෂණය සඳහා අගුළු තිරය අවශ්‍යයි, දැන් ලබා ගත හැක්කේ හස්තීයව පමණි"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM ආරක්ෂණය ක්‍රියාත්මක කිරීමට PIN ඇතුළු කරන්න"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"ඔබේ SIM PIN සොයා ගත හැකි ස්ථානය"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ඉදිරියට යාමට ඔබේ පවත්නා SIM PIN ඇතුළු කරන්න"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"SIM ආරක්ෂණය ක්‍රියා විරහිත කිරීමට PIN ඇතුළු කරන්න"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"වාහක පෙරනිමිය භාවිත කරන්න"</string>
@@ -1613,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"ඔබේ උපාංගය SIM PIN එකක් සකසන අතර ඔබ උපාංගය අගුළු හරින විට SIM කාඩ්පත අගුළු හරියි"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"නව SIM PIN එකක් සකසන්න"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN අංකය සංඛ්‍යා 4 සිට 8 දක්වා විය යුතු යි"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM PIN අංකය සංඛ්‍යා 4 සිට 8 දක්වා විය යුතුයි"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ඔබේ SIM PIN නැවත ඇතුළු කරන්න"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN අංක නොගැළපෙයි"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN වැරදියි. # උත්සාහයක් ඉතුරුයි.}one{PIN වැරදියි. උත්සාහයන් #ක් ඉතුරුයි.}other{PIN වැරදියි. උත්සාහයන් #ක් ඉතුරුයි.}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"හොට්ස්පොට් ක්‍රියාත්මකයි, ටෙදරින්"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"හොට්ස්පොට් ක්‍රියාත්මකයි"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"ටෙදරින්"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"දත්ත සුරැකුම ක්‍රියාත්මක විට ටෙදර් කිරීමට හෝ අතේ ගෙන යා හැකි හොට්ස්පොට් භාවිත කිරීමට නොහැකිය"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"හොට්ස්පොට් පමණයි"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"USB පමණයි"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"බ්ලූටූත් පමණයි"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"දිගටම කරගෙන යන්න"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"අඟුළු ඇරීමේ රටාව"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"රටාවක් අවශ්‍යයි"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"තිරයේ අගුලු හැරීමට රටාව ඇඳිය යුතුය"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"රටාව දෘශ්‍ය කරන්න"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"ඉහළ නැංවූ PIN පෞද්ගලිකත්වය"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"PIN ඇතුළු කිරීමේ දී සජීවීකරණ අබල කරන්න"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"ළඟාවීමේ සැකසීම්"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"සංදර්ශනය, අන්තර්ක්‍රියාව, ශ්‍රව්‍යය"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"දෘශ්‍ය සැකසීම්"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"ඔබට ඔබේ අවශ්‍යතාවන්ට ගැළපෙන පරිදි මෙම උපාංගය අභිරුචිකරණය කළ හැකිය. මෙම ප්‍රවේශ්‍යතා විශේෂාංග සැකසීම්වල පසුව වෙනස් කළ හැකිය."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"ෆොන්ට තරම වෙනස් කරන්න"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"තිර කියවනය"</string>
     <string name="captions_category_title" msgid="574490148949400274">"සිරස්තල"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"ඇඟිලි 2කින් ඉහළට ස්වයිප් කරන්න"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"ඇඟිලි 3කින් ඉහළට ස්වයිප් කරන්න"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"ප්‍රවේශ්‍යතා බොත්තම"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"පාවෙන බොත්තම තට්ටු කරන්න"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"ප්‍රවේශ්‍යතා ඉංගිතය"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"ඔබේ තිරයෙහි පහළ ඇති <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> ප්‍රවේශ්‍යතා බොත්තම තට්ටු කරන්න. විශේෂාංග අතර මාරු වීමට, ප්‍රවේශ්‍යතා බොත්තම ස්පර්ශ කර සිටින්න."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{ඔබේ තිරයෙහි පහළින් උඩට ස්වයිප් කරන්න. විශේෂාංග අතර මාරු වීමට, ඉහළට ස්වයිප් කර සිටින්න.}one{ඔබේ තිරයෙහි පහළ සිට ඇඟිලි #ක් සමග ඉහළට ස්වයිප් කරන්න. විශේෂාංග අතර මාරු වීමට, ඇඟිලි #ක් සමග ඉහළට ස්වයිප් කර සිටින්න.}other{ඔබේ තිරයෙහි පහළ සිට ඇඟිලි #ක් සමග ඉහළට ස්වයිප් කරන්න. විශේෂාංග අතර මාරු වීමට, ඇඟිලි #ක් සමග ඉහළට ස්වයිප් කර සිටින්න.}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"ඉක්මන් සැකසීම්"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{ඔබේ තිරයෙහි ඉහළ සිට පහළට ස්වයිප් කරන්න}one{ඔබේ තිරයෙහි ඉහළ සිට ඇඟිලි #ක් සමග පහළට ස්වයිප් කරන්න}other{ඔබේ තිරයෙහි ඉහළ සිට ඇඟිලි #ක් සමග පහළට ස්වයිප් කරන්න}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{ඔබේ තිරයෙහි ඉහළ සිට පහළට ස්වයිප් කරන්න. ඔබ උපාංග පිහිටුවීම අවසන් කළ පසු මෙම කෙටිමඟ ලබා ගත හැකි වනු ඇත.}one{ඔබේ තිරයෙහි ඉහළ සිට ඇඟිලි #ක් සමග පහළට ස්වයිප් කරන්න. ඔබ උපාංග පිහිටුවීම අවසන් කළ පසු මෙම කෙටිමඟ ලබා ගත හැකි වනු ඇත.}other{ඔබේ තිරයෙහි ඉහළ සිට ඇඟිලි #ක් සමග පහළට ස්වයිප් කරන්න. ඔබ උපාංග පිහිටුවීම අවසන් කළ පසු මෙම කෙටිමඟ ලබා ගත හැකි වනු ඇත.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ඉහළ පේළි යතුර"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"යතුරුපුවරුවේ ඉහළ පේළියේ ප්‍රවේශ්‍යතා යතුර ඔබන්න"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"ඉහළ පේළි යතුර"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ඉක්මන් සැකසීම්"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"හඬ පරිමා යතුරු"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"හඬ පරිමා යතුරු"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"හඬ පරිමා යතුරු දෙකම ඔබා අල්ලාගෙන සිටින්න"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"තුන්වරක් තට්ටු කිරීම"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"ඉක්මනින් තිරය 3 වතාවක් තට්ටු කරන්න. මෙය ඔබේ උපාංගය මන්දගාමී කිරීමට හැක."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"තුන්වරක් තට්ටු කිරීම"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"ප්‍රවේශ්‍යතා බොත්තම &amp; ඉංගිතය ගැන තව දැන ගන්න"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"ප්‍රවේශ්‍යතා බොත්තම භාවිත කිරීම. ඉංගිතය 3-බොත්තම් සංචාලනය සමඟ ලබා ගත නොහැකිය."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"ප්‍රවේශ්‍යතා විශේෂාංගවලට ඉක්මනින් ප්‍රවේශ වන්න"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;පටන් ගැනීම සඳහා&lt;/b&gt;&lt;br/&gt; {0,number,integer}. ප්‍රවේශ්‍යතා සැකසීම් වෙත යන්න&lt;br/&gt; {1,number,integer}. විශේෂාංගයක් තෝරාගෙන කෙටිමඟ තෝරන්න&lt;br/&gt; {2,number,integer}. විශේෂාංගයට ප්‍රවේශ වීමට බොත්තම තෝරා ගන්න&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"ස්ථානය"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"යෙදුම්වලට උඩින් පාවීම"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"සංචලන තීරුව"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"තත්පර 30"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"මිනිත්තු 1"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"මිනිත්තු 2"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"පියවර ගැනීමට කාලය"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"පියවර ගැනීමට කාලයයි"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"පියවර ගැනීමට කාලය ගැන තව දැනගන්න"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"මෙම කාල මනාපය සියලු යෙදුම් මගින් සහාය නොදක්වයි"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"ක්‍රියාමාර්ග ගැනීමට ඔබෙන් ඉල්ලන තාවකාලික පණිවිඩ කොපමණ කාලයක් පෙන්විය යුතුද යන්න තෝරන්න"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"ස්පර්ශ කර ප්‍රමාදය රඳවන්න"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"විවිධ භාවිතා සඳහා කම්පන ප්‍රබලතාව පාලනය කරන්න"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"ක්‍රියාත්මකයි / ඇමතුම්, දැනුම්දීම් සහ එලාම් සඳහා කම්පන මට්ටම් පාලනය කරන්න"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"ක්‍රියාවිරහිතයි / ඇමතුම්, දැනුම්දීම් සහ එලාම් සඳහා කම්පන මට්ටම් පාලනය කරන්න"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"උපාංගය නිහඬ ලෙස සකසා ඇති නිසා සැකසීම අබල කර ඇත"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"ඇමතුම්"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"දැනුම්දීම් සහ එලාම"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"අන්තර්ක්‍රියාකාරි ස්පර්ශ"</string>
@@ -2926,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"තිරය ​​තවත් අඳුරු කරන්න"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"තවත් අඳුරු කිරීමේ කෙටි මග"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"තවත් අඳුරු ගැන"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"කියවීමට වඩාත් පහසු වන පරිදි ඔබගේ තිරය වඩා අඳුරු කරන්න"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"තීව්‍රතාව"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"වඩා අඳුරු"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"වඩා දීප්තිමත්"</string>
@@ -3138,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"අවසන් පූර්ණ ආරෝපණයෙන් පසුව ප්‍රභේදනය"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"අවසන් පූර්ණ ආරෝපණය"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"පූර්ණ ආරෝපණය පවතින්නේ"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"ඉතිරි බැටරි ආයු කාලය දළ අගයක් වන අතර භාවිතය අනුව වෙනස් විය හැක"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"බැටරි භාවිතය"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"අවසන් සම්පූර්ණ ආරෝපණයෙන් පසු භාවිතයක් නැත"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"පසුගිය පැය 24 සඳහා භාවිතයක් නැත"</string>
@@ -3160,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"ඔබේ චර්යාව මත පදනම් වූ"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"ඔබගේ දින චර්යාව මත පදනම්ව ක්‍රියාත්මක වේ"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"ප්‍රතිශතය මත පදනම්"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"ඔබේ ඊළඟ දර්ශීය ආරෝපණය කිරිමට පෙර ඔබේ බැටරිය අවසන් වුවහොත් බැටරි සුරැකුම ක්‍රියාත්මක වනු ඇත"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"<xliff:g id="PERCENT">%1$s</xliff:g> හිදී ක්‍රියාත්මක කරනු ඇත"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"කාලසටහනක් සකසන්න"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"බැටරි ආයු කාලය දීර්ඝ කරන්න"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"ආරෝපණය වූ විට ක්‍රියාවිරහිත කරන්න"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"<xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>ට අක්‍රිය කරන්න"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"බැටරිය <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>ට වඩා ආරෝපණය වන විට බැටරි සුරැකුම ක්‍රියා විරහිත වේ"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"ක්‍රියාත්මක කරන්න"</string>
@@ -3246,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"පසුබිම"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"පෙරබිම"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"හැඹිලි කළ"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"හඬ ආදානය සහ ප්‍රතිදානය"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"හඬ ආදාන සහ ප්‍රතිදාන සැකසීම්"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"හඬ සෙවීම"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"හඬ ආදාන සැකසීම්"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"හඬ ආදානය"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"හඬ ආදානය සේවා"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"සම්පුර්ණ අණවදන සහ අන්තර්ක්‍රියාව"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"සරළ කථනයෙන් පෙළට"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"හඬ නිරීක්ෂණය කිරීම සැමවිටම සක්‍රියව තැබීමට සහ ඔබ වෙනුවෙන් හඬ සබල කර ඇති යෙදුම් පාලනය කිරීමට හැකියාව හඬ ආදාන සේවාවට තිබේ. <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g> යෙදුමෙන් එය පැමිණේ. මෙම සේවාවේ භාවිතා කිරීම සබල කරන්නද?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"උපාංගයේ හැඳුනුම් සැකසුම්"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"උපාංගය මත හඳුනා ගැනීම"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"උපාංගය මත කථන හඳුනා ගැනීම"</string>
@@ -3295,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ජාල ආරක්ෂණය අඩුවෙන් ආරක්ෂිත 2G ජාල වළක්වයි. මෙය සමහර ස්ථානවල සම්බන්ධතාවය සීමා කළ හැක. හදිසි ඇමතුම් සඳහා 2G සැම විට ඉඩ ඇත, නමුත් ඔබ ජාත්‍යන්තරව රෝමිං කරන්නේ නම් ඇමතුම් සම්බන්ධ නොවිය හැක."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ජාල ආරක්ෂණය"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"ඔබේ ජංගම ජාල සම්බන්ධතාවයේ ආරක්ෂක සිදුවීම් බලන්න"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ජාල ආරක්ෂක සිදුවීම් ගැන දැන ගන්න"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> ආරක්ෂක තොරතුරු"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"මෙම SIM පත හරහා පවතින වත්මන් සම්බන්ධතාවයේ සංකේතන කේතාංක පිළිබඳ දළ විශ්ලේෂණය මෙහි දැක්වේ. යම් ජාල පරම්පරාවක් භාවිතයෙන් සම්බන්ධතාවයක් කිසිදා ස්ථාපිත කර නොමැති නම්, කේතාංක මඟ හැරී තිබිය හැක."</string>
@@ -3316,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"දත්ත මාරුව (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"කේතාංකය: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nසත්‍යාපනය: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"අ/නැ"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"සංකේතිත ජාලයට සම්බන්ධ කර ඇත"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ජාල ආරක්ෂක කාලරේඛාව"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"ඔබේ ජංගම ජාල සම්බන්ධතාව මත ආරක්ෂක සිදුවීම් අනාවරණය විය."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"සියලු SIM"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"සැක සහිත නොදන්නා පටිගත කිරීම"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"සැක සහිත IMSI පටිගත කිරීම"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"සැක සහිත IMEI පටිගත කිරීම"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"සැක සහිත SUCI පටිගත කිරීම"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"නොදන්නා යමක් වාර්තා කර ඇත"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI වාර්තා කරන ලදි"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI වාර්තා කරන ලදි"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI වාර්තා කරන ලදි"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"සංකේතිත නොවන ජාලයට සම්බන්ධ කර ඇත"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"ජාලය අවශ්‍රේණි කිරීම"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"ජාල 2G අවශ්‍රේණි කිරීම"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"ජාල 3G අවශ්‍රේණි කිරීම"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"ජාල 4G අවශ්‍රේණි කිරීම"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"සෙල් කුළුණු අගුල"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"සෙලියුලර් සේවා අවහිර කිරීම"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"සැක සහිත සෙල් කුළුණු ක්‍රියාකාරකම්"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"ජාල මැදිහත්වීම"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"ස්ථාන ලුහුබැඳීම"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"අසත්‍යාපිත SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"සත්‍යාපනය නොකළ හදිසි අවස්ථා ඇඟවීම"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"තවදුරටත් අනාවරණය නොවේ."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"අනාවරණය විය."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"අනාවරණය කර ගෙන අවහිර කරන ලදි."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"අනාවරණය කර ගෙන වළක්වා ඇත."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"අනාවරණය කර ගෙන වළක්වා ඇත."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"මෑත ආරක්ෂක සිදුවීම් නැත"</string>
     <string name="today" msgid="4745902324209127449">"අද"</string>
     <string name="yesterday" msgid="1333394122332676491">"ඊයේ"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"සංකේතනය"</string>
@@ -3860,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"දීප්තිය, වර්ණය, අඳුරු තේමාව, අගුළු තිරය, පෙළ, සම්බන්ධිත සංදර්ශකය"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"දීප්තිය, වර්ණය, අඳුරු තේමාව, අගුළු තිරය, පෙළ, ස්පර්ශය, සම්බන්ධිත සංදර්ශකය"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"යතුරු පුවරුව තේරීම, මෙවලම්"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"නිත්‍ය මෘදුකාංග යාවත්කාලීන"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"ලබා ගත හැකි යාවත්කාලීන"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{යාවත්කාලීන නොමැත}=1{# යාවත්කාලීනයක් ලබා ගත හැක}one{යාවත්කාලීන #ක් ලබා ගත හැක}other{යාවත්කාලීන #ක් ලබා ගත හැක}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"කර්සර වේගය, බොත්තම් අභිරුචිකරණය, අනුචලනය"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"හඬ පරිමාව, ස්පීකර, මයික්‍රොෆෝන"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"කර්සර අභිරුචිකරණය, ක්ලික් කිරීමේ ක්‍රියා, අනුචලනය"</string>
@@ -3927,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"යෙදුම්, පෙරනිමි"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"ප්‍රශස්තකරණ මග හැරීම, doze, යෙදුම ස්ටෑන්ඩ්බයි"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"දීප්තිමත්, rgb, srgb, වර්ණය, ස්වභාවික, සම්මත"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, විභේදනය, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"වර්ණය, උෂ්ණත්වය, D65, D73, සුදු, කහ, නිල්, උණුසුම්, සිසිල්"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"අගුලු හැරීමට ස්ලයිඩ කරන්න, මුරපදය, රටාව, pin"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"තිර ඇමිණීම"</string>
@@ -4329,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"හඬක් හෝ කම්පනයක් නැත"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"හඬක් හෝ කම්පනයක් නැති අතර සංවාද කොටසේ පහළම දිස් වේ"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"උපාංග සැකසීම් මත පදනම්ව නාද වීමට හෝ කම්පනය විය හැක"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"උපාංගය අඟුලු අරිනු ලැබූ විට, තිරයේ මුදුනින් දැනුම්දීම් බැනරයක් ලෙස පෙන්වන්න"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"සියලු \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" දැනුම් දීම්"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"සියලු <xliff:g id="APP_NAME">%1$s</xliff:g> දැනුම් දීම්"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{දිනකට # දැනුම්දීමක් පමණ}one{දිනකට දැනුම්දීම් #ක් පමණ}other{දිනකට දැනුම්දීම් #ක් පමණ}}"</string>
@@ -4635,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"ක්‍රියාත්මකයි"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"ක්‍රියාවිරහිතයි"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"යෙදුම ඇමිණීම"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"යෙදුම ඇමිණීම ඔබ එය ඇමිණීමෙන් ඉවත් කරන තෙක් වත්මන් යෙදුම තබා ගැනීමට ඉඩ දේ. උදාහරණයක් වශයෙන් විශ්වාසි මිතුරෙකුට විශේෂිත ගේම් එකක් ක්‍රීඩා කිරීමට ඉඩ දීමට මෙම විශේෂාංගය භාවිත කළ හැකිය."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"යෙදුමක් ඇමිණූ විට, ඇමිණූ යෙදුම වෙනත් යෙදුම් විවෘත කළ හැකි අතර පුද්ගලික දත්තවලට ප්‍රවේශ විය හැක. \n\nයෙදුම් ඇමිණීම භාවිතා කිරීමට: 	\n{0,number,integer}. යෙදුම් ඇමිණීම භාවිතා කිරීමට 	\n{1,number,integer}. දළ විශ්ලේෂණය විවෘත කරන්න 	\n{2,number,integer}. තිරයේ ඉහළින් ඇති යෙදුම් නිරූපකය තට්ටු කර, අනතුරුව අමුණන්න තට්ටු කරන්න"</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"යෙදුමක් ඇමිණූ විට, ඇමිණූ යෙදුම වෙනත් යෙදුම් විවෘත කළ හැකි අතර පුද්ගලික දත්තවලට ප්‍රවේශ විය හැක. \n\nඔබට ඔබේ උපාංගය යම් කෙනෙකු සමග ආරක්ෂිතව බෙදා ගැනීමට අවශ්‍ය නම්, ඒ වෙනුවට ආගන්තුක පරිශීලකයකු භාවිත කිරීමට උත්සාහ කරන්න. \n\nයෙදුම් ඇමිණීම භාවිතා කිරීමට: 	\n{0,number,integer}. යෙදුම් ඇමිණීම භාවිතා කිරීමට 	\n{1,number,integer}. දළ විශ්ලේෂණය විවෘත කරන්න 	\n{2,number,integer}. තිරයේ ඉහළින් ඇති යෙදුම් නිරූපකය තට්ටු කර, අනතුරුව අමුණන්න තට්ටු කරන්න"</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"යෙදුම අමුණා ඇති විට: \n\n•		පෞද්ගලික දත්ත ප්‍රවේශ විය හැකිය \n		(සම්බන්ධතා සහ ඉ-තැපැල් අන්තර්ගත යනාදි) \n•	ඇමුණූ යෙදුම වෙනත් යෙදුම් විවෘත කළ හැකිය \n\nඔබ විශ්වාස කරන පුද්ගලයන් සමග පමණක් යෙදුම ඇමිණීම භාවිත කරන්න."</string>
@@ -4802,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"සාරාංශ ලොග"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"සාරාංශය බලන්න"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"පූර්වසක්‍රිය සහය ලොග"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"බාගන්න"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"ලොග බාගනිමින්…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"ලොග බාගන්නා ලදි"</string>
@@ -4811,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"ලොග් පාර-දත්ත පූරණය කිරීමට අසමත් විය"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"ලොග් කිරීමේ තත්ත්වය යාවත්කාලීන කිරීමට අසමත් විය"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"ලොග හිස් කිරීමට අසමත් විය"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"ලොග නොමැත"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"විස්තරාත්මක ලොග් කිරීමට මාරු වන්න ද?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"සවිස්තරාත්මක ලොග් කිරීම සංවේදී තොරතුරු ඇතුළත් විය හැකි සවිස්තරාත්මක සකස් නොකළ දත්ත ග්‍රහණය කරයි"</string>
@@ -4819,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"ඔබ ලොග් කිරීම ක්‍රියාවිරහිත කළහොත්, ඔබේ වත්මන් ලොග මකනු ලැබේ."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"ක්‍රියා විරහිත කරන්න"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"විමසුම් සාරාංශය"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"නොදනී"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"ක්‍රියාකරු"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"ප්‍රවේශ වර්ගය"</string>
@@ -4834,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"ලොගවල උපරිම මුළු ගොනු ප්‍රමාණය 100MB වන අතර, ඉන් පසුව නව ලොග පැරණි ඒවා ප්‍රතිස්ථාපනය කරයි\n\nඅවසන් ප්‍රවේශය: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nගොනු ප්‍රමාණය: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"වාර්තා වූ ලොග සටහන් කිසිවක් නැත"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"අවදි කිරීමට තට්ටු කරන්න"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"උපාංගය අවදි කිරීමට තිරයේ ඕනෑම තැනක මත දෙපාරක් තට්ටු කරන්න"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"සබැඳි විවෘත කිරීම"</string>
@@ -4931,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"සහාය යෙදුමට තිරයේ පින්තූරයක් ලබා ගැනීමට ඉඩ දෙන්න"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"සැණෙළි තිරය"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"සහායක යෙදුම තිරය හෝ තිර රුව වෙතින් පෙළවලට ප්‍රවේශ වන විට තිරයේ දාර සැණෙළි කරන්න"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"සහාය යෙදුම් මඟින් ඔබ බලන තිරයේ ඇති තොරතුරු පදනම් කරගෙන ඔබට උදව් කළ හැක. සමහර යෙදුම් ඔබට සංකලිත සහාය ලබා දීමට දියත් කරන සහ හඬ ආදාන සේවා දෙකටම සහාය දක්වයි."</string>
     <string name="average_memory_use" msgid="717313706368825388">"සාමාන්‍ය මතකය භාවිතය"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"උපරිම මතක භාවිතය"</string>
     <string name="memory_usage" msgid="5594133403819880617">"මතකය භාවිතය"</string>
@@ -5055,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"ඔබේ මැණික් කටුව දෙවරක් කරකවා කැමරා යෙදුම විවෘත කරන්න"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"සංදර්ශක තරම"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"සෑම දෙයක්ම වඩා විශාල හෝ වඩා කුඩා කරන්න"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"සංදර්ශක ඝනත්වය, තිර විශාලනය, පරිමාණය, පරිමාණ කිරීම"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"පෙරදසුන"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"සංදර්ශක තරම අඩු කරන්න"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"සංදර්ශක තරම වැඩි කරන්න"</string>
@@ -5368,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"ළඟා විය හැකි බව"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"පහළට ස්වයිප් කරන්න"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"කෙටි මග භාවිත කරන්න"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"එක් අතකින් ළඟා වීමට පහසු වන පරිදි ඔබගේ තිරයේ ඉහළ භාගය පහළට අදින්න"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"තනි අත් ප්‍රකාරය භාවිත කරන ආකාරය"</b>\n" • පද්ධති සංචාලන සැකසීම් තුළ ඉංගිත සංචලනය තෝරා ඇති බව සහතික කර ගන්න\n • තිරයේ පහළ කෙළවර අසල පහළට ස්වයිප් කරන්න"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"ළඟා වීමට තිරය අදින්න"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"තිරයේ මුදුන ඔබගේ මාපටැඟිල්ලට ළඟා වනු ඇත."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"දැනුම්දීම් පෙන්වන්න"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"දැනුම්දීම් සහ සැකසීම් දිස් වනු ඇත."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"වේලාව, දැනුම්දීම් සහ වෙනත් තොරතුරු පරීක්ෂා කිරීමට, ඔබේ තිරය දෙවරක් තට්ටු කරන්න."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"සංදර්ශකය අවදි කරන්න"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"වේලාව, දැනුම්දීම් සහ වෙනත් තොරතුරු පරීක්‍ෂා කිරීමට, ඔබේ තිරයට දෙවරක් තට්ටු කරන්න."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"හදිසි SOS"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"හදිසි අවස්ථා SOS භාවිත කරන්න"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"පහත ක්‍රියා ආරම්භ කිරීමට බල බොත්තම 5 වතාවක් හෝ ඊට වැඩි වතාවක් ඉක්මනින් ඔබන්න"</string>
@@ -5728,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"දායකත්වය"</string>
     <string name="register_automatically" msgid="5208258089316657167">"ස්වයංක්‍රීය ලියාපදිංචිය…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"දත්ත රෝමින් සඳහා අවසර දෙන්න ද"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"මිල ගණන් සඳහා ඔබගේ ජාල සැපයුම්කරු සමඟ පරීක්ෂා කරන්න."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"වලංගු නොවන ජාල ප්‍රකාරය <xliff:g id="NETWORKMODEID">%1$d</xliff:g> . නොසලකා හරින්න."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"චන්ද්‍රිකා සබැඳුම් හැකියාව"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"චන්ද්‍රිකා මඟින් කෙටි පණිවුඩ යැවීම සහ ලබා ගැනීම. ඔබේ ගිණුම සමග ඇතුළත් කර ඇත."</string>
@@ -5748,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"ඔබට ජංගම ජාලයක් නොමැති නම්, ඔබ චන්ද්‍රිකාව භාවිත කිරීමට විකල්පයක් දකියි."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"ඔබේ දුරකථනය චන්ද්‍රිකාවකට සම්බන්ධ වූ පසු"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"චන්‍ද්‍රිකාවට සම්බන්‍ධ කිරීමේ පියවර අනුගමන කරන්න"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"ඔබට හදිසි සේවා ඇතුළුව ඕනෑම කෙනෙකුට කෙටි පණිවිඩ යැවිය හැකි අතර සහාය දක්වන යෙදුම් භාවිතා කළ හැක. පවතින විට ඔබේ දුරකථනය ජංගම ජාලයකට නැවත සම්බන්ධ වේ."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"ඔබට හදිසි සේවා ඇතුළු ඕනෑම කෙනෙකුට කෙටි පණිවිඩ යැවිය හැකි අතර යෙදුම් සඳහා දත්ත භාවිත කළ හැක. පවතින විට ඔබේ දුරකථනය ජංගම ජාලයකට නැවත සම්බන්ධ වේ."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"හදිසි සේවා ඇතුළුව ඔබට ඕනෑම කෙනෙකුට කෙටි පණිවුඩයක් යැවිය හැක. පවතින විට ඔබේ දුරකථනය ජංගම ජාලයකට නැවත සම්බන්ධ වේ."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"ඔබේ දුරකථනය සම්බන්ධ වූ පසු, ඔබට හදිසි සේවා ඇතුළු ඕනෑම කෙනෙකුට කෙටි පණිවිඩ යැවිය හැක."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"මතක තබා ගන්න"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"චන්ද්‍රිකා සබැඳුම් හැකියාවට වැඩි කාලයක් ගත විය හැකි අතර සමහර ප්‍රදේශවල පමණක් ලබා ගත හැක."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"කාලගුණය සහ ඇතැම් ව්‍යුහයන් චන්ද්‍රිකා සම්බන්ධතාවයට බලපෑ හැක."</string>
@@ -5770,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"චන්ද්‍රිකා සබැඳුම් හැකියාව භාවිතා කරන්න"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"සහය දක්වන යෙදුම් භාවිතය ඔබේ ගිණුමට ඇතුළත් වේ"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"සියලුම යෙදුම් සඳහා දත්ත ඔබේ ගිණුම සමග ඇතුළත් කර ඇත"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"ඔබේ දුරකථනයෙහි සහාය දක්වන යෙදුම්"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"චන්ද්‍රිකා සහාය දක්වන සියලු යෙදුම් බලන්න"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"ඔබේ දුරකථනයෙහි සහාය දක්වන යෙදුම්"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"SIM එකක් එක් කළ නොහැක"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"SIM එකක් එක් කිරීමට පෙර චන්ද්‍රිකා සම්බන්ධතාවය නිමා කරන්න"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"යමක් වැරදී ඇත. චන්ද්‍රිකා සබැඳුම් හැකියාව ක්‍රියාත්මක/ක්‍රියා විරහිත ටොගල කිරීමට නොහැකි විය."</string>
@@ -5995,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"ඩිජිටල් සහායක වෙත ප්‍රවේශ වන්න"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"බල මෙනුවට ප්‍රවේශ වන්න"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"භාවිත කිරීමට, පළමුව තීර අගුල සකසන්න"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"බල මෙනුව:\nබල බොත්තම සහ හඬ පරිමාව වැඩි කිරීමේ බොත්තම එකවර ඔබන්න"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"නාද වීම වළක්වන්න:\nකෙටිමඟ සඳහා ශබ්ද බොත්තමක් ඔබන්න"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"ඔබා අල්ලාගෙන සිටින කාල සීමාව"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"බල බොත්තම කොපමණ වේලාවක් ඔබා අල්ලාගෙන සිටින්නේද යන්න තෝරා සංවේදීතාව සීරුමාරු කරන්න"</string>
@@ -6031,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"සැකසීම්වලට තිර උඩැතිරි ඉඩ දෙන්න"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"වෙනත් යෙදුම් ඉහළින් සංදර්ශනය කළ හැකි යෙදුම්වලට සැකසීම් තිර වසාලීමට ඉඩ දෙන්න"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Mock Modem ඉඩ දෙන්න"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"උපකරණ පරීක්ෂාව සඳහා Mock Modem සේවාව ධාවනය කිරීමට මෙම උපාංගයට ඉඩ දෙන්න. දුරකථනය සාමාන්‍ය භාවිතයේදී මෙය සබල නොකරන්න"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"තිරය බෙදා ගැනීමේ ආරක්‍ෂා අබල කරන්න"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"ඉදිරියට එන තිර බෙදා ගැනීමේ සැසි සඳහා සංවේදී යෙදුම් අන්තර්ගතය සඳහා පද්ධති ආරක්ෂණ ක්‍රියාවිරහිත කරන්න"</string>
     <string name="media_controls_title" msgid="403271085636252597">"මාධ්‍ය"</string>
@@ -6262,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"ෆ්ලෑෂ් දැනුම්දීම් පිළිබඳව"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"ක්‍රියාවිරහිතයි / දැනුම්දීම් සහ එලාම සඳහා කැමරාවක් හෝ තිර සැණෙළි සමගින් අනතුරු ඇඟවීම් ලබා ගන්න"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"ක්‍රියාත්මකයි / දැනුම්දීම් සහ එලාම සඳහා කැමරාවක් හෝ තිර සැණෙළි සමගින් අනතුරු ඇඟවීම් ලබා ගන්න"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"ඔබට දැනුම්දීම් ලැබෙන විට හෝ එලාම් ශබ්ද කරන විට කැමරා ආලෝකය හෝ තිරය ක්ෂණික දීප්ත කරන්න"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"ඔබට දැනුම්දීම් ලැබෙන විට හෝ එලාම් ශබ්ද නගන විට, තිරය දීප්තිමත් කරන්න"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"ඔබ ආලෝකයට සංවේදී නම් ෆ්ලෑෂ් දැනුම්දීම් පරිස්සමෙන් භාවිතා කරන්න"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"ෆ්ලෑෂ්, ආලෝකය, ඇසීමට අපහසු, ශ්‍රවණාබාධය"</string>
@@ -6337,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"නම"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"මුරපදය"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"ගැළපෙන බව වැඩි දියුණු කරන්න"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"ශ්‍රවණාධාර වැනි සමහර උපාංගවලට ශ්‍රව්‍ය ගුණත්වය අඩු කිරීමෙන් සම්බන්ධ වීමට උදවු කරයි"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"සැකසුම් වෙනස් කිරීමට ශ්‍රව්‍ය බෙදාගැනීම ක්‍රියා විරහිත කරන්න"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"අවට ශ්‍රව්‍යවලට සවන් දෙන්න"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"ශ්‍රව්‍ය බෙදා ගැනීම Auracast™ හට සහය දක්වයි"</string>
@@ -6375,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"ඔබ සම්බන්ධිත හෙඩ්ෆෝන් සමග ශ්‍රව්‍ය බෙදා ගැනීම නවත්වනු ඇත"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"සම්බන්ධ කරන්න"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"ශ්‍රව්‍ය බෙදා ගැනීම නතර විය"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"ගැළපෙන උපාංගයක් සම්බන්‍ධ කරන්න"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> වෙත මාරු වන්න"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"ශ්‍රව්‍ය ප්‍රවාහය ආරම්භ කරමින්…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> සමග බෙදා ගනිමින්…"</string>
@@ -6461,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"සම්බන්ධතා සුරැකිය යුතු ස්ථානය"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"සෙවීමට කවයසෙවීමට කවය අදින්න"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"ඔබේ තිරයේ ඇති අන්තර්ගතය භාවිතයෙන් සෙවීමට මුල් පිටුව බොත්තම හෝ සංචලන හසුරුව ස්පර්ශ කර අල්ලාගෙන සිටින්න."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"ඔබේ තිරයේ ඇති අන්තර්ගතය භාවිතයෙන් සෙවීමට ඔබේ කාර්ය තීරුවේ ක්‍රියා බොත්තම ඔබාගෙන සිටින්න හෝ ක්‍රියා යතුර + A ඔබන්න"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. උපාංග විස්තර වින්‍යාස කරන්න."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"මාපිය පාලන"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"ඩිජිටල් මූලික රීති සහ තිර කාල සීමාවන්"</string>
@@ -6711,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"තිර අගුල අවශ්‍ය වේ"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"යෙදුම් අගුල පිහිටුවීමට පෙර, පළමුව ඔබේ උපාංගයට PIN එකක්, රටාවක් හෝ මුරපදයක් එක් කරන්න"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"තිර අගුල එක් කරන්න"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"ඇඟිලි සලකුණ මගින් හෝ මුහුණෙන් අගුළු හැරීම එක් කරන්න"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"ඇඟිලි සලකුණු අගුළු හැරීම එක් කරන්න"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"මුහුණෙන් අගුළු හැරීම එක් කරන්න"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"ඔබේ අගුළු දැමූ යෙදුම් වෙත ආරක්ෂිතව සහ ඉක්මනින් ප්‍රවේශ වන්න"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"එක් කරන්න"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"එපා ස්තූතියි"</string>
@@ -6747,12 +6707,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ස්වයංක්‍රීය අගුළු හැරීම ලබා ගත නොහැකිය"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ස්වයංක්‍රීය අගුළු හැරීම සමග SIM ආරක්ෂණය භාවිතා කිරීමට තිර අගුලක් අවශ්‍ය වේ. ඔබේ SIM ආරක්ෂා කිරීමට ඔබට තවමත් හස්තීය අගුළු හැරීම භාවිත කළ හැක."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"හඬ විකාශනය"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"පෞද්ගලික නාලිකාව"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"මෙය ක්‍රියාත්මක කිරීමෙන් පරිශීලකයින්ට මුරපදයක් ඇතුළු කිරීමට අවශ්‍ය වනු ඇත"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"විකාශන නම"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"මුරපදය"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"උපාංගයේ මයික්‍රොෆෝනය"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"රැහැන්ගත මයික්‍රොෆෝනය"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"හඬ විකාශනය"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"ඔබේ මුරපදයේ අනුලකුණු 4–16ක් අඩංගු විය යුතු අතර අකුරු, අංක සහ සංකේත පමණක් භාවිතා කළ යුතු යි"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"විකාශනය ආරම්භ කරන්න"</string>
@@ -6782,8 +6751,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ජෛවමිතික සත්‍යාපනය නොමැති වාහන, රූපවාහිනී සහ අනෙකුත් උපාංග සඳහා මෙය අදාළ වේ"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"හරස්-උපාංග තිර ස්වයංක්‍රීයකරණය මඟින් ඔබේ උපාංගය අගුළු දමා ඇති විට පවා එහි ඇති කාර්යයන් සම්පූර්ණ කර ගැනීමට ඔබට උදවු කරයි.\nසමහර රූපවාහිනී සහ වාහන වැනි ජෛවමිතික සත්‍යාපනය නොමැති උපාංග සඳහා, ඔබේ උපාංගය අගුළු හැරීමට අවශ්‍ය බව ඔබට නියම කළ හැක. ඔබේ ආරක්ෂාව සඳහා, ඔබට ඕනෑම වේලාවක "<annotation id="link">"කාල සීමාව වෙනස් කළ"</annotation>" හැක."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"විකාශන ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"ශ්‍රව්‍ය ප්‍රවාහ"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ශ්‍රව්‍ය ඉයර්බඩ් මත Auracast වෙත සවන් දීමට තට්ටු කරන්න"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"අවට ශ්‍රව්‍ය ප්‍රවාහ නැත"</string>
     <string name="auracast_password" msgid="3575326031431054652">"මුරපදය"</string>
@@ -6794,8 +6762,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"බ්ලූටූත් ක්‍රියා විරහිතයි"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> වෙත සවන් දෙමින්"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"සවන් දෙමින්"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"මෙම උපාංගය ශ්‍රව්‍ය බෙදා ගැනීමට සහය නොදක්වයි"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"සැකසීම් දියත් කළ නොහැකි විය"</string>
     <string name="auracast_error" msgid="4710924875107357346">"දෝෂය"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"ශ්‍රව්‍ය ප්‍රවාහය එක් කරන ලදි"</string>
@@ -6811,9 +6778,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"යෝජනා ලබා දීම සඳහා පූර්වසක්‍රිය සහය මගින් භාවිත කළ හැකි යෙදුම් තෝරා ගන්න"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"පූර්වසක්‍රිය සහය මගින් භාවිත කළ හැකි යෙදුම්"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"වෙළෙඳසැල් විස්තර"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"මෙම යෙදුම් වෙළෙඳසැල Android සමග ලියාපදිංචි වී ඇත"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"වෙළඳසැල් තොරතුරු"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"වෙළෙඳසැල් නියම, ප්‍රතිපත්ති සහ සහය"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"මෙම App Store Android සමඟ ලියාපදිංචි වී ඇති අතර, එයට ඔබේ උපාංගය තුළ යෙදුම් ස්ථාපනය කිරීමට සහ කළමනාකරණය කිරීමට හැකියාව ඇත. ඕනෑම යෙදුම් සමාලෝචනයක්, බාගැනීමක් සහ යාවත්කාලීන කිරීමක් සංවර්ධකයා විසින් කළමනාකරණය කරනු ලැබේ."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"තව දැන ගන්න"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

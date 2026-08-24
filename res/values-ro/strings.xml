@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Sistem"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"În aria de acoperire"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"În afara ariei de acoperire"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Radio oprit"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Roaming"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Nu se utilizează roamingul"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Deconectată"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Este necesară configurarea"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Fața și amprentele au fost adăugate"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Fața și amprenta au fost adăugate"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Moduri de a debloca"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Folosește chipul sau amprenta pentru următoarele"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Confirmă-ți identitatea în aplicații"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Folosește chipul"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Folosește-ți fața ca să deblochezi spațiul privat sau să îți confirmi identitatea, de exemplu, când te conectezi la aplicații sau aprobi o achiziție"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Este posibil ca deblocarea spațiului privat folosind fața să fie mai puțin sigură decât un model, un cod PIN sau o parolă puternică"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Pentru a debloca spațiul privat, trebuie să ai ochii deschiși. Pentru rezultate optime, dă-ți jos ochelarii de soare."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Moduri de deblocare"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Aceeași ca blocarea ecranului dispozitivului"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Alegi o blocare nouă pentru spațiul privat?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Pe ecranul următor va trebui să introduci codul PIN, modelul sau parola dispozitivului"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Alege o nouă blocare pentru serviciu"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Pentru mai multă siguranță, configurează o blocare a ecranului de rezervă"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Alege metoda de rezervă de blocare a ecranului"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Dacă uiți parola blocării ecranului, administratorul IT nu o poate reseta."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Setează o blocare separată pentru serviciu"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Dacă uiți blocarea, solicită-i administratorului IT să o reseteze"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Setările blocării ecranului"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Dacă elimini blocarea ecranului, Deblocarea facială și Deblocarea cu amprenta vor fi dezactivate. Datele tale nu vor fi protejate dacă dispozitivul este pierdut sau furat.\n\nFuncțiile și aplicațiile care necesită autentificare, cum ar fi protecția antifurt, portofelul sau plata contactless, pot să nu ruleze corect."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Elimini protecția profilului?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Funcțiile de protecție a dispozitivului nu vor funcționa fără blocarea ecranului."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Funcțiile de protecție a dispozitivului nu vor funcționa fără blocarea ecranului.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>În plus, această funcție șterge modelul cu amprentă stocat pe dispozitiv. Nu vei putea să-ți folosești amprenta pentru autentificare în aplicații."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Funcțiile de protecție a dispozitivului nu vor funcționa fără blocarea ecranului.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>În plus, modelul facial va fi șters definitiv și în siguranță. Nu vei putea să îți folosești fața pentru autentificare în aplicații."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Funcțiile de protecție a dispozitivului nu vor funcționa fără blocarea ecranului.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Această funcție șterge modelul cu amprentă stocat pe dispozitiv. În plus, modelul facial va fi șters definitiv și în siguranță. Nu vei putea să folosești fața sau amprenta pentru autentificare în aplicații."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Blocarea ecranului va fi eliminată.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Opțiunea de plată contactless nu va fi disponibilă.<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Screensaver"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"screensaver"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Indisponibil; modul ora de culcare este activat"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Nu este disponibil acum"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Folosește screensaverul"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"În timpul încărcării sau andocării"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Când este andocat și se încarcă"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Confirmă"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Anulează"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Salvează PIN-ul în managerul de parole"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Setări de protecție a cardului SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Solicită codul PIN pentru SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Solicită codul PIN pentru eSIM"</string>
@@ -1597,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Nu este necesar un cod PIN pentru a folosi SIM-ul"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Deblochează dispozitivul pentru a debloca SIM-ul"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Introdu PIN-ul pentru a debloca SIM-ul"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Pentru protecția automată a cardului SIM, este necesar un ecran de blocare. Momentan, este disponibilă doar protecția manuală."</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Introdu codul PIN pentru a activa protecția SIM"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Unde găsești codul PIN pentru SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Introdu codul PIN actual al cartelei SIM pentru a continua"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Introdu PIN-ul pentru a dezactiva protecția cardului SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Folosește setarea prestabilită a operatorului"</string>
@@ -1613,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Dispozitivul setează un PIN pentru SIM și deblochează cardul SIM când deblochezi dispozitivul"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Setează un nou cod PIN pentru SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Codul PIN pentru SIM trebuie să aibă între 4 și 8 cifre"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"Codul PIN pentru SIM trebuie să aibă între 4 și 8 cifre"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintrodu codul PIN al cartelei SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Codurile PIN nu corespund"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Codul PIN este greșit. # încercare rămasă.}few{Codul PIN este greșit. # încercări rămase.}other{Codul PIN este greșit. # de încercări rămase.}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Hotspot activat, tethering"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Hotspot activat"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Tethering"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"Nu se poate face tethering și nu se pot folosi hotspoturile portabile în timp ce Economizorul de date este activat"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Numai hotspot"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"Numai USB"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Numai Bluetooth"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Continuă"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Model pentru deblocare"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Solicită un model"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Trebuie să desenezi modelul pentru a debloca ecranul"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Fă modelul vizibil"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Confidențialitate îmbunătățită pentru codul PIN"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Dezactivează animațiile când introduci codul PIN"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Setări de accesibilitate"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Afișaj, interacțiune, audio"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Setări pentru vedere"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Poți personaliza acest dispozitiv conform nevoilor tale. Aceste funcții de accesibilitate pot fi modificate ulterior în setări."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Modifică dimensiunea fontului"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Cititor de ecran"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Subtitrări"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Glisează în sus cu două degete"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Glisează în sus cu trei degete"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Buton de accesibilitate"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Atinge butonul flotant"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Gest de accesibilitate"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Atinge butonul de accesibilitate <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> din partea de jos a ecranului. Pentru a comuta între funcții, atinge lung butonul de accesibilitate."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Glisează în sus din partea de jos a ecranului. Pentru a comuta între funcții, glisează în sus și apasă lung.}few{Glisează în sus cu # degete din partea de jos a ecranului. Pentru a comuta între funcții, glisează în sus cu # degete și apasă lung.}other{Glisează în sus cu # degete din partea de jos a ecranului. Pentru a comuta între funcții, glisează în sus cu # degete și apasă lung.}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Setări rapide"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Glisează în jos din partea de sus a ecranului}few{Glisează în jos cu # degete din partea de sus a ecranului}other{Glisează în jos cu # degete din partea de sus a ecranului}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Glisează în jos din partea de sus a ecranului. Această comandă rapidă va fi disponibilă după ce finalizezi configurarea dispozitivului.}few{Glisează în jos cu # degete din partea de sus a ecranului. Această comandă rapidă va fi disponibilă după ce finalizezi configurarea dispozitivului.}other{Glisează în jos cu # degete din partea de sus a ecranului. Această comandă rapidă va fi disponibilă după ce finalizezi configurarea dispozitivului.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tasta de pe rândul de sus"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Apasă tasta de accesibilitate de pe rândul de sus al tastaturii"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"tasta de pe rândul de sus"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Setări rapide"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Butoane de volum"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"butoane de volum"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Apasă lung ambele butoane de volum"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Atinge de trei ori"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Atinge rapid ecranul de trei ori. Această acțiune poate încetini funcționarea dispozitivului."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"Atingere triplă"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Află mai multe despre butonul de accesibilitate și gest"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Folosirea butonului de accesibilitate. Gestul nu este disponibil în cazul navigării cu 3 butoane."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Accesează rapid funcțiile de accesibilitate"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&amp;gtPentru a începe&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Accesează setările de accesibilitate&lt;br/&gt; {1,number,integer}. Selectează o funcție și selectează comanda rapidă&lt;br/&gt; {2,number,integer}. Alege butonul pentru a accesa funcția&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Locație"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Se afișează peste alte aplicații"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Bară de navigare"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 de secunde"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"Un minut"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minute"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Timp de reacție"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Despre timpul de reacție"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Află mai multe despre timpul de reacție"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Această preferință pentru durată nu este acceptată de toate aplicațiile"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Alege durata de afișare a mesajelor temporare care îți cer să acționezi"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Întârziere la atingere lungă"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Controlează intensitatea vibrației pentru diferite moduri de folosire"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Activat / controlează nivelurile de vibrații pentru apeluri, notificări și alarme"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Dezactivat / controlează nivelurile de vibrații pentru apeluri, notificări și alarme"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Setare dezactivată, deoarece dispozitivul este setat la modul silențios"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Apeluri"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Notificări și alarme"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Feedback haptic interactiv"</string>
@@ -2926,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Redu suplimentar luminozitatea"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Comandă rapidă pentru luminozitate redusă suplimentar"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Despre luminozitatea redusă suplimentar"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Întunecă ecranul pentru a citi mai confortabil"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Intensitate"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Mai întunecat"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Mai luminos"</string>
@@ -3138,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Detaliere de la ultima încărcare completă"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Ultima încărcare completă"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Încărcarea completă durează aproximativ"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"Autonomia rămasă a bateriei este aproximativă și se poate modifica în funcție de utilizare"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Utilizarea bateriei"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Nu a fost folosită de la ultima încărcare completă"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nu a fost folosită în ultimele 24 h"</string>
@@ -3160,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Pe baza rutinei tale"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"Se va activa în funcție de rutina ta"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"În funcție de procentaj"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"Economisirea bateriei se activează dacă este probabil ca bateria să se descarce înainte de următoarea încărcare"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"Se va activa la <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Setează un program"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Prelungește autonomia bateriei"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Dezactivează când este încărcat complet"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Dezactivează la <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Economisirea bateriei se dezactivează când bateria se încarcă peste <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Activează"</string>
@@ -3246,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"În fundal"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"În prim-plan"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"În cache"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Intrare și ieșire voce"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Setări de intrare și de ieșire a vocii"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Căutare vocală"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Setări de intrare vocală"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Intrare vocală"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Servicii de intrare vocală"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Expresie de activare și interacțiune complete"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Transformare simplă a vorbirii în text"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Acest serviciu de introducere vocală va putea să asigure în permanență monitorizarea vocală și să controleze aplicațiile cu comenzi vocale în locul tău. Acesta provine din aplicația <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Activezi utilizarea acestui serviciu?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Setări de recunoaștere pe dispozitiv"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Recunoaștere pe dispozitiv"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Recunoaștere vocală pe dispozitiv"</string>
@@ -3295,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Protecția împotriva rețelelor 2G evită rețelele 2G, care sunt mai puțin sigure. Aceasta poate limita conectivitatea în unele locații. 2G este permis întotdeauna pentru apelurile de urgență, dar apelurile pot să nu se conecteze dacă folosești roamingul internațional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protecție împotriva rețelelor 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Vezi evenimentele de securitate legate de conexiunea la rețeaua mobilă"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Află despre evenimentele de securitate a rețelei"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informații de securitate despre <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Aceasta este o prezentare generală a cifrurilor de criptare pentru conexiunea actuală prin acest SIM. Dacă nu s-a stabilit niciodată o conexiune folosind o anumită generație de rețele, este posibil să lipsească cifruri."</string>
@@ -3316,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transfer de date (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cifru: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nConfirmare: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Nu este cazul"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Conectat la rețeaua criptată"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Cronologia securității rețelei"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Au fost detectate evenimente de securitate legate de conexiunile la rețeaua mobilă."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Toate cardurile SIM"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Înregistrare suspectă necunoscută"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Înregistrare suspectă a codului IMSI"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Înregistrare suspectă a codului IMEI"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Înregistrare suspectă a codului SUCI"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Identificator necunoscut înregistrat"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Codul IMSI a fost înregistrat"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Codul IMEI a fost înregistrat"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Codul SUCI a fost înregistrat"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Conectat la rețeaua necriptată"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Downgrade de rețea"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Downgrade la rețeaua 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Downgrade la rețeaua 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Downgrade la rețeaua 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Blocare a turnului de telefonie mobilă"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blocare a serviciului de date mobile"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Activitate suspectă a turnului de telefonie mobilă"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Interferență cu rețeaua"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Urmărirea locației"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS neconfirmat"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Alertă de urgență neconfirmată"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"nu mai este detectată."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"detectată."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"detectată și blocată."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"detectată și evitată."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"detectată și evitată."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Niciun eveniment de securitate recent"</string>
     <string name="today" msgid="4745902324209127449">"Azi"</string>
     <string name="yesterday" msgid="1333394122332676491">"Ieri"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Criptare"</string>
@@ -3860,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Luminozitate, culoare, temă întunecată, ecran de blocare, text, ecran conectat"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Luminozitate, culoare, temă întunecată, ecran de blocare, text, atingere, ecran conectat"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Selectarea tastaturii, instrumente"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Actualizări de firmware"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Actualizări disponibile"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{Nu sunt disponibile actualizări}=1{# actualizare disponibilă}few{# actualizări disponibile}other{# de actualizări disponibile}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Viteza cursorului, personalizarea butoanelor, derularea"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volum, difuzoare, microfoane"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Personalizarea cursorului, acțiuni de clic, derulare"</string>
@@ -3927,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"aplicații, prestabilite"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"ignorați opțiuni optimizare, doze, standby aplicații"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"vibrantă, RGB, sRGB, culoare, naturală, standard"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, rezoluție, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"culoare, temperatură, D65, D73, alb, galben, albastru, cald, rece"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"glisează pentru a debloca, parolă, model, PIN"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"fixare pe ecran"</string>
@@ -4329,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Fără sunet sau vibrații"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Fără sunet sau vibrații și apare în partea de jos a secțiunii de conversație"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Poate să sune sau să vibreze, în funcție de setările dispozitivului"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Când dispozitivul este deblocat, afișează notificările ca un banner în partea de sus a ecranului"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Toate notificările din „<xliff:g id="APP_NAME">%1$s</xliff:g>”"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Toate notificările din <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Aproximativ # notificare pe zi}few{Aproximativ # notificări pe zi}other{Aproximativ # de notificări pe zi}}"</string>
@@ -4635,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Activată"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Dezactivată"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Fixarea aplicației"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"Cu ajutorul fixării aplicației, poți fixa aplicația actuală pentru a rămâne vizibilă până la anularea fixării. Această funcție poate fi folosită, de exemplu, pentru a-i permite unui prieten de încredere să joace un anumit joc."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Atunci când o aplicație este fixată, aceasta poate deschide alte aplicații și pot fi accesate date cu caracter personal. \n\nPentru a folosi fixarea aplicației: 	\n{0,number,integer}. activează fixarea aplicației; 	\n{1,number,integer}. deschide Prezentare generală; 	\n{2,number,integer}. atinge pictograma aplicației din partea de sus a ecranului, apoi atinge Fixează."</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Atunci când o aplicație este fixată, aceasta poate deschide alte aplicații și pot fi accesate date cu caracter personal. \n\nDacă dorești să permiți în siguranță accesul cuiva la dispozitivul tău, folosește un utilizator invitat. \n\nPentru a folosi fixarea aplicației: 	\n{0,number,integer}. activează fixarea aplicației; 	\n{1,number,integer}. deschide Recente; 	\n{2,number,integer}. atinge pictograma aplicației din partea de sus a ecranului, apoi atinge Fixează."</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Atunci când o aplicație este fixată: \n\n•		pot fi accesate date cu caracter personal \n		(cum ar fi agenda și conținutul e-mailurilor); \n•		aplicația fixată poate deschide alte aplicații. \n\nFolosește fixarea aplicației numai cu persoane în care ai încredere."</string>
@@ -4802,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Jurnale rezumate"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Vezi rezumatul"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Jurnalele asistenței proactive"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Descarcă"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Se descarcă jurnalele…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Jurnalele au fost descărcate"</string>
@@ -4811,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Metadatele jurnalului nu au putut fi încărcate"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Starea înregistrării nu a putut fi actualizată"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Nu s-au putut șterge jurnalele"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Nu sunt disponibile jurnale"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Comuți la înregistrarea detaliată?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Înregistrarea detaliată capturează date brute exhaustive, care pot include informații sensibile"</string>
@@ -4819,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Dacă dezactivezi înregistrarea, jurnalele actuale vor fi șterse."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Dezactivează"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Rezumatul interogării"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Necunoscută"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Actor"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Tipul intrării"</string>
@@ -4834,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Jurnalele au o dimensiune maximă totală a fișierelor de 100 MB, după care jurnalele mai noi le vor înlocui pe cele mai vechi\n\nUltima intrare: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nDimensiunea fișierului: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Nu s-au înregistrat intrări în jurnal"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Atinge pentru a activa"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Atinge de două ori oriunde pe ecran pentru a activa dispozitivul"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Deschiderea linkurilor"</string>
@@ -4931,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Permite aplicației asistent să acceseze o imagine a ecranului"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Iluminare intermitentă a ecranului"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Marginile ecranului iluminează intermitent când aplicația asistent accesează text de pe ecran sau din captura de ecran"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Aplicațiile asistent te pot ajuta pe baza informațiilor din ecranul afișat. Pentru a-ți oferi o asistență integrată, unele aplicații acceptă atât serviciile cu lansatoare, cât și pe cele de intrare vocală."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Utilizare medie a memoriei"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Utilizare maximă a memoriei"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Utilizarea memoriei"</string>
@@ -5055,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Deschide aplicația Cameră foto răsucind din încheietura mâinii de două ori"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Dimensiunea afișării"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Mărește sau micșorează toate elementele de pe ecran"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"densitate afișaj, zoom ecran, scară, scalare"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Previzualizare"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Micșorează dimensiunea afișării"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Mărește dimensiunea afișării"</string>
@@ -5368,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"accesibilitate"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Glisează în jos pentru următoarele acțiuni:"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Folosește comanda rapidă pentru"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Trage în jos de partea de sus a ecranului, ca să fie mai ușor de ajuns cu o singură mână"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Cum să folosești modul cu o mână"</b>\n" • Verifică dacă navigarea prin gesturi este selectată în setările de navigare prin sistem\n • Glisează în jos în apropierea marginii de jos a ecranului"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Trage ecranul pentru a-l putea accesa"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Partea de sus a ecranului se va deplasa, astfel încât să o poți accesa cu degetul mare."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Afișează notificările"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Vor apărea notificările și setările."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Ca să verifici ora, notificările și alte informații, atinge ecranul de două ori."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Ecran la activare"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Ca să verifici ora, notificările și alte informații, atinge ecranul."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Apel de urgență"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Folosește funcția Apel de urgență"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Apasă rapid butonul de pornire de cel puțin cinci ori pentru a iniția acțiunile de mai jos"</string>
@@ -5728,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"abonament"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Înregistrare automată…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Permiți roamingul de date?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Consultă furnizorul de rețea în privința prețurilor."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Mod nevalid de rețea <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. Ignoră."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Conectivitate prin satelit"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Trimite și primește mesaje text prin satelit. Opțiunea este inclusă în contul tău."</string>
@@ -5748,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Dacă nu ai o rețea mobilă, vei vedea opțiunea de a folosi mesajele prin satelit."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"După conectarea telefonului la un satelit"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Urmează pașii ca să te conectezi la satelit"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Poți să trimiți mesaje oricui, inclusiv serviciilor de urgență, și să folosești aplicații acceptate. Telefonul se va reconecta la o rețea mobilă când va fi disponibilă."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Poți să trimiți mesaje oricui, inclusiv serviciilor de urgență, și să folosești date pentru aplicații. Telefonul se va reconecta la o rețea mobilă când va fi disponibilă."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Poți să trimiți mesaje oricui, inclusiv serviciilor de urgență. Telefonul se va reconecta la o rețea mobilă când va fi disponibilă."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"După ce telefonul este conectat, poți să trimiți mesaje oricui, inclusiv serviciilor de urgență."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Reține"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"Conectivitatea prin satelit poate dura mai mult și este disponibilă doar în anumite zone."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Condițiile meteo și anumite structuri pot afecta conexiunea prin satelit."</string>
@@ -5770,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Folosește conectivitatea prin satelit"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"Folosirea aplicațiilor acceptate este inclusă în contul tău"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Datele pentru toate aplicațiile sunt incluse în contul tău"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Aplicații acceptate pe telefon"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Vezi toate aplicațiile acceptate de satelit"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Aplicații acceptate pe telefon"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"Nu se poate adăuga un SIM"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"Oprește conexiunea prin satelit înainte să adaugi un SIM"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"A apărut o eroare. Nu s-a putut activa / dezactiva conectivitatea prin satelit."</string>
@@ -5995,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Accesează asistentul digital"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Accesează meniul de pornire"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Pentru utilizare, setează mai întâi blocarea ecranului"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Meniul de pornire:\napasă simultan pe butonul de pornire și pe cel de creștere a volumului"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Împiedică sunatul:\napasă pe un buton de volum pentru comanda rapidă"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Durata cât ții apăsat"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Ajustează sensibilitatea alegând durata de apăsare a butonului de pornire"</string>
@@ -6032,7 +6000,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Permite suprapunerile pe ecrane din Setări"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Permite aplicații care se pot afișa deasupra altora prin suprapunerea pe ecranele de Setări"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Permite modemul de testare"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Permite dispozitivului să ruleze serviciul de modem de testare pentru testarea codului de măsurare. Nu activa această funcție în timpul folosirii normale a telefonului."</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Dezactivează protecțiile pentru permiterea accesului la ecran"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Dezactivează protecțiile de sistem pentru conținutul sensibil din aplicații în cazul sesiunilor ulterioare de permitere a accesului la ecran"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Media"</string>
@@ -6263,7 +6230,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Despre notificările flash"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Dezactivat / Primește alerte cu blițul camerei foto sau iluminarea ecranului pentru notificări și alarme"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Activat / primește alerte cu blițul camerei foto sau iluminarea ecranului pentru notificări și alarme"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Se aprinde blițul camerei foto sau ecranul când primești notificări sau când se activează alarme"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Aprinde ecranul când primești notificări sau când se aud alarme"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Folosește cu atenție notificările flash dacă ai sensibilitate la lumină"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"clipire, lumină, persoană cu deficiențe de auz, pierderea auzului"</string>
@@ -6338,7 +6304,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Nume"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Parolă"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Îmbunătățește compatibilitatea"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Ajută unele dispozitive, cum ar fi aparatele auditive, să se conecteze reducând calitatea audio"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Dezactivează permiterea accesului la audio pentru a modifica setările"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Ascultă conținut audio din apropiere"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Permiterea accesului la audio este compatibilă cu Auracast™"</string>
@@ -6376,7 +6341,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Nu vei mai permite accesul căștilor conectate la conținutul audio"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Conectează"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Permiterea accesului la audio s-a oprit"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Conectează un dispozitiv compatibil"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Comută la <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Se inițiază streamul audio…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Se permite accesul pentru <xliff:g id="DEVICE_NAME">%1$s</xliff:g>…"</string>
@@ -6462,8 +6426,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Unde să salvezi agenda"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Încercuiește și caută"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Atinge lung butonul Ecran de pornire sau ghidajul de navigare ca să cauți folosind conținutul de pe ecran."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Apasă lung butonul pentru acțiuni din Bara de activități sau apasă tasta de acțiuni + A pentru a căuta folosind conținutul de pe ecran"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Configurează detaliile dispozitivului."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Control parental"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Reguli pentru mediul digital și limite pentru durata de folosire a dispozitivului"</string>
@@ -6712,12 +6675,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Este necesară blocarea ecranului"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Înainte să configurezi blocarea aplicației, mai întâi adaugă un PIN, un model sau o parolă pe dispozitiv"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Adaugă o blocare a ecranului"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Adaugă Deblocarea cu amprenta sau Deblocarea facială"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Adaugă Deblocarea cu amprenta"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Adaugă Deblocarea facială"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Accesează aplicațiile blocate rapid și în siguranță"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Adaugă"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Nu, mulțumesc"</string>
@@ -6748,12 +6708,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Deblocarea automată nu este disponibilă"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Este necesară blocarea ecranului pentru a folosi protecția SIM-ului cu deblocarea automată. Poți folosi în continuare deblocarea manuală pentru a-ți proteja SIM-ul."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Difuzare vocală"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privat"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Dacă activezi această opțiune, utilizatorii vor trebui să introducă o parolă"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Numele difuzării"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Parolă"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Microfonul dispozitivului"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Microfon cu fir"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Difuzare vocală"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Parola trebuie să conțină între 4 și 16 caractere și să folosească numai litere, cifre și simboluri"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Începe transmisia"</string>
@@ -6783,8 +6752,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Se aplică vehiculelor, televizoarelor și altor dispozitive fără autentificare biometrică"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Automatizarea ecranului pe mai multe dispozitive te ajută să finalizezi activități pe dispozitiv, chiar dacă este blocat.\nPentru dispozitivele fără autentificare biometrică, cum ar fi unele televizoare și vehicule, poți solicita deblocarea dispozitivului. Pentru siguranța ta, poți "<annotation id="link">"să modifici limita de timp"</annotation>" oricând."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Codul difuzării: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Streamuri audio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Atinge și ascultă Auracast pe căști intraauriculare LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Nu există streamuri audio în apropiere"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Parolă"</string>
@@ -6795,8 +6763,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth este dezactivat"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Se ascultă <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Se ascultă"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Acest dispozitiv nu acceptă permiterea accesului la audio"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Setările nu au putut fi deschise"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Eroare"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Streamul audio a fost adăugat"</string>
@@ -6812,9 +6779,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Alege aplicațiile pe care le poate folosi Asistența proactivă pentru sugestii"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Aplicații pe care le poate folosi Asistența proactivă"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Detaliile magazinului"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"Acest magazin de aplicații este înregistrat la Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Informații despre magazin"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Condiții, politici și asistență pentru magazin"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"Acest magazin de aplicații este înregistrat la Android și poate să instaleze și să gestioneze aplicații pe dispozitivul tău. Recenziile, descărcările și actualizările aplicației sunt gestionate de dezvoltator."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Află mai multe"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>
