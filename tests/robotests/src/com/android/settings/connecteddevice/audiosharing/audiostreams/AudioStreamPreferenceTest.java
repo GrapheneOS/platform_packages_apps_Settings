@@ -30,11 +30,15 @@ import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.View;
 
+import androidx.annotation.NonNull;
+import androidx.preference.PreferenceManager;
+import androidx.preference.PreferenceScreen;
 import androidx.preference.PreferenceViewHolder;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamsProgressCategoryController.AudioStreamState;
+import com.android.settingslib.widget.SettingsThemeHelper;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -44,11 +48,28 @@ import org.mockito.Mock;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.annotation.Config;
+import org.robolectric.annotation.Implementation;
+import org.robolectric.annotation.Implements;
 
 import java.util.Collections;
 
 @RunWith(RobolectricTestRunner.class)
+@Config(shadows = {AudioStreamPreferenceTest.ShadowSettingsThemeHelper.class})
 public class AudioStreamPreferenceTest {
+    @Implements(SettingsThemeHelper.class)
+    public static class ShadowSettingsThemeHelper {
+        private static boolean sIsExpressiveTheme;
+
+        @Implementation
+        public static boolean isExpressiveTheme(@NonNull Context context) {
+            return sIsExpressiveTheme;
+        }
+
+        static void setExpressiveTheme(boolean isExpressiveTheme) {
+            sIsExpressiveTheme = isExpressiveTheme;
+        }
+    }
     private static final int BROADCAST_ID = 1;
     private static final String BROADCAST_NAME = "broadcast_name";
     private static final String PROGRAM_NAME = "program_name";
@@ -126,6 +147,19 @@ public class AudioStreamPreferenceTest {
         ShadowLooper.idleMainLooper();
 
         assertThat(p.getSummary().toString()).isEqualTo("New Program Info");
+    }
+
+    @Test
+    public void onBind_connected_shouldHighlight() {
+        PreferenceViewHolder holder =
+                PreferenceViewHolder.createInstanceForTests(
+                        LayoutInflater.from(mContext)
+                                .inflate(mPreference.getLayoutResource(), null));
+        mPreference.setIsConnected(true);
+
+        mPreference.onBindViewHolder(holder);
+
+        assertThat(holder.itemView.getBackground()).isNotNull();
     }
 
     @Test
@@ -245,10 +279,94 @@ public class AudioStreamPreferenceTest {
                 AudioStreamPreference.fromMetadata(
                         mContext, mBluetoothLeBroadcastMetadata, SourceOriginForLogging.UNKNOWN);
         assertThat(p.shouldHideSecondTarget()).isFalse();
+        assertThat(p.getSecondTargetResId()).isEqualTo(R.layout.preference_widget_lock);
     }
 
     @Test
     public void secondTargetResId_shouldReturnLockLayoutId() {
         assertThat(mPreference.getSecondTargetResId()).isEqualTo(R.layout.preference_widget_lock);
+    }
+
+    @Test
+    public void getBackgroundRes_legacyTheme_highlighted_returnsHighlighted() {
+        ShadowSettingsThemeHelper.setExpressiveTheme(false);
+        assertThat(mPreference.getBackgroundRes(true))
+                .isEqualTo(R.drawable.preference_background_highlighted);
+    }
+
+    @Test
+    public void getBackgroundRes_legacyTheme_notHighlighted_returnsNormal() {
+        ShadowSettingsThemeHelper.setExpressiveTheme(false);
+        assertThat(mPreference.getBackgroundRes(false))
+                .isEqualTo(R.drawable.preference_background);
+    }
+
+    @Test
+    public void getBackgroundRes_expressiveTheme_noParent_returnsRoundBackground() {
+        ShadowSettingsThemeHelper.setExpressiveTheme(true);
+        assertThat(mPreference.getBackgroundRes(true))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_highlighted);
+        assertThat(mPreference.getBackgroundRes(false))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background);
+    }
+
+    @Test
+    public void getBackgroundRes_expressiveTheme_singleItem_returnsRoundBackground() {
+        ShadowSettingsThemeHelper.setExpressiveTheme(true);
+        PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
+        screen.addPreference(mPreference);
+
+        assertThat(mPreference.getBackgroundRes(true))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_highlighted);
+        assertThat(mPreference.getBackgroundRes(false))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background);
+    }
+
+    @Test
+    public void getBackgroundRes_expressiveTheme_multipleItems_returnsPositionedBackgrounds() {
+        ShadowSettingsThemeHelper.setExpressiveTheme(true);
+        PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
+        AudioStreamPreference prefTop = new AudioStreamPreference(mContext, null);
+        AudioStreamPreference prefCenter = new AudioStreamPreference(mContext, null);
+        AudioStreamPreference prefBottom = new AudioStreamPreference(mContext, null);
+
+        screen.addPreference(prefTop);
+        screen.addPreference(prefCenter);
+        screen.addPreference(prefBottom);
+
+        assertThat(prefTop.getBackgroundRes(true))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_top_highlighted);
+        assertThat(prefTop.getBackgroundRes(false))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_top);
+
+        assertThat(prefCenter.getBackgroundRes(true))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_center_highlighted);
+        assertThat(prefCenter.getBackgroundRes(false))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_center);
+
+        assertThat(prefBottom.getBackgroundRes(true))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_bottom_highlighted);
+        assertThat(prefBottom.getBackgroundRes(false))
+                .isEqualTo(
+                        com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_bottom);
     }
 }
