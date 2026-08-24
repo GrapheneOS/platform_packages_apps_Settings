@@ -700,13 +700,6 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_24_hour_data",
-    "file_name": "DateTimeSettingsApiScreen.kt",
-    "screen_key": "api_date_time_settings",
-    "writable": true,
-    "type": "selector"
-  },
-  {
     "preference_key": "prf_accessibility_control_timeout",
     "file_name": "ActionTimeoutApiScreen.kt",
     "screen_key": "api_accessibility_control_timeout_preference_fragment",
@@ -777,7 +770,7 @@
     "type": "enum<BubbleOption>"
   },
   {
-    "preference_key": "prf_app_launch_mode_selector",
+    "preference_key": "prf_app_launch_mode",
     "file_name": "AppLaunchApiScreen.kt",
     "screen_key": "launch_by_default",
     "writable": true,
@@ -791,7 +784,7 @@
     "type": "enum<getCachedOptions>"
   },
   {
-    "preference_key": "prf_app_size_value",
+    "preference_key": "prf_app_size",
     "file_name": "AppStorageSettingsScreenApi.kt",
     "screen_key": "api_app_storage_settings",
     "writable": false,
@@ -847,35 +840,42 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_auto_zone_enabled",
+    "preference_key": "prf_auto_time_zone_enabled",
     "file_name": "DateTimeSettingsApiScreen.kt",
     "screen_key": "api_date_time_settings",
     "writable": true,
     "type": "boolean"
   },
   {
-    "preference_key": "prf_battery_info_cycle_count_value",
+    "preference_key": "prf_battery_expected_remaining_time",
+    "file_name": "PowerUsageSummaryApiScreen.kt",
+    "screen_key": "api_power_usage_summary_screen",
+    "writable": false,
+    "type": "string"
+  },
+  {
+    "preference_key": "prf_battery_info_cycle_count",
     "file_name": "BatteryInfoApiScreen.kt",
     "screen_key": "battery_info_screen",
     "writable": false,
     "type": "integer"
   },
   {
-    "preference_key": "prf_battery_info_first_use_date_data",
+    "preference_key": "prf_battery_info_first_use_date",
     "file_name": "BatteryInfoApiScreen.kt",
     "screen_key": "battery_info_screen",
     "writable": false,
     "type": "string"
   },
   {
-    "preference_key": "prf_battery_info_manufacture_date_data",
+    "preference_key": "prf_battery_info_manufacture_date",
     "file_name": "BatteryInfoApiScreen.kt",
     "screen_key": "battery_info_screen",
     "writable": false,
     "type": "string"
   },
   {
-    "preference_key": "prf_battery_level_value",
+    "preference_key": "prf_battery_level",
     "file_name": "PowerUsageSummaryApiScreen.kt",
     "screen_key": "api_power_usage_summary_screen",
     "writable": false,
@@ -896,7 +896,7 @@
     "type": "enum<BatterySaverType>"
   },
   {
-    "preference_key": "prf_battery_status_value",
+    "preference_key": "prf_battery_status",
     "file_name": "PowerUsageSummaryApiScreen.kt",
     "screen_key": "api_power_usage_summary_screen",
     "writable": false,
@@ -910,42 +910,42 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_brightness_level",
+    "preference_key": "prf_brightness",
     "file_name": "DisplayApiScreen.kt",
     "screen_key": "api_display_settings_screen",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "prf_build_number_data",
+    "preference_key": "prf_build_number",
     "file_name": "MyDeviceInfoApiFirstScreen.kt",
     "screen_key": "api_my_device_info_pref_screen",
     "writable": false,
     "type": "string"
   },
   {
-    "preference_key": "prf_cache_size_value",
+    "preference_key": "prf_cache_size",
     "file_name": "AppStorageSettingsScreenApi.kt",
     "screen_key": "api_app_storage_settings",
     "writable": false,
     "type": "integer"
   },
   {
-    "preference_key": "prf_color_contrast_selector",
+    "preference_key": "prf_color_contrast_mode",
     "file_name": "ColorContrastApiScreen.kt",
     "screen_key": "color_contrast_screen",
     "writable": true,
     "type": "enum<ContrastLevelApiWithRes>"
   },
   {
-    "preference_key": "prf_color_correction_mode_selector",
+    "preference_key": "prf_color_correction_mode",
     "file_name": "ColorCorrectionApiFirstScreen.kt",
     "screen_key": "api_daltonizer_preference",
     "writable": true,
     "type": "enum<DaltonizerMode>"
   },
   {
-    "preference_key": "prf_color_mode_selector",
+    "preference_key": "prf_color_mode",
     "file_name": "ColorModeApiScreen.kt",
     "screen_key": "api_color_mode_settings",
     "writable": true,
@@ -966,21 +966,21 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_dark_theme_end_time_data",
+    "preference_key": "prf_dark_theme_end_time",
     "file_name": "DarkModeApiFirstScreen.kt",
     "screen_key": "api_dark_ui_mode",
     "writable": true,
     "type": "string"
   },
   {
-    "preference_key": "prf_dark_theme_mode_selector",
+    "preference_key": "prf_dark_theme_mode",
     "file_name": "DarkModeApiFirstScreen.kt",
     "screen_key": "api_dark_ui_mode",
     "writable": true,
     "type": "enum<DarkThemeMode>"
   },
   {
-    "preference_key": "prf_dark_theme_start_time_data",
+    "preference_key": "prf_dark_theme_start_time",
     "file_name": "DarkModeApiFirstScreen.kt",
     "screen_key": "api_dark_ui_mode",
     "writable": true,
@@ -1015,7 +1015,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_data_size_value",
+    "preference_key": "prf_data_size",
     "file_name": "AppStorageSettingsScreenApi.kt",
     "screen_key": "api_app_storage_settings",
     "writable": false,
@@ -1036,35 +1036,28 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_date_data",
+    "preference_key": "prf_date",
     "file_name": "DateTimeSettingsApiScreen.kt",
     "screen_key": "api_date_time_settings",
     "writable": true,
     "type": "string"
   },
   {
-    "preference_key": "prf_default_system_language_region_selector",
-    "file_name": "RegionPickerApiFirstScreen.kt",
-    "screen_key": "key_system_region_picker_page",
-    "writable": true,
-    "type": "selector"
-  },
-  {
-    "preference_key": "prf_default_system_language_selector",
+    "preference_key": "prf_default_system_language",
     "file_name": "LanguageAndRegionApiFirstScreen.kt",
     "screen_key": "api_language_and_region_settings",
     "writable": true,
     "type": "selector"
   },
   {
-    "preference_key": "prf_device_name_data",
+    "preference_key": "prf_device_name",
     "file_name": "MyDeviceInfoApiFirstScreen.kt",
     "screen_key": "api_my_device_info_pref_screen",
     "writable": true,
     "type": "string"
   },
   {
-    "preference_key": "prf_dnd_duration_selector",
+    "preference_key": "prf_dnd_manual_duration",
     "file_name": "ZenModeApiScreen.kt",
     "screen_key": "zen_mode_screen",
     "writable": true,
@@ -1092,14 +1085,14 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_expected_remaining_time_value",
-    "file_name": "PowerUsageSummaryApiScreen.kt",
-    "screen_key": "api_power_usage_summary_screen",
-    "writable": false,
-    "type": "string"
+    "preference_key": "prf_face_based_auto_rotate_enabled",
+    "file_name": "SmartAutoRotateApiScreen.kt",
+    "screen_key": "smart_auto_rotate_pref_screen",
+    "writable": true,
+    "type": "boolean"
   },
   {
-    "preference_key": "prf_first_day_of_week_selector",
+    "preference_key": "prf_first_day_of_week",
     "file_name": "FirstDayOfWeekApiFirstScreen.kt",
     "screen_key": "regional_preference_first_day_of_week",
     "writable": true,
@@ -1127,32 +1120,11 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_gesture_left_back_sensitivity_level",
+    "preference_key": "prf_gesture_left_back_sensitivity",
     "file_name": "GestureNavigationSettingsApiScreen.kt",
     "screen_key": "gesture_navigation_settings_page",
     "writable": true,
     "type": "integer"
-  },
-  {
-    "preference_key": "prf_gesture_one_handed_mode_enabled",
-    "file_name": "OneHandedApiScreen.kt",
-    "screen_key": "one_handed_preference_screen",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_gesture_one_handed_mode_swipe_down_selector",
-    "file_name": "OneHandedApiScreen.kt",
-    "screen_key": "one_handed_preference_screen",
-    "writable": true,
-    "type": "enum<SwipeDownState>"
-  },
-  {
-    "preference_key": "prf_gesture_one_handed_shortcuts_enabled",
-    "file_name": "OneHandedApiScreen.kt",
-    "screen_key": "one_handed_preference_screen",
-    "writable": true,
-    "type": "boolean"
   },
   {
     "preference_key": "prf_gesture_pick_up_enabled",
@@ -1162,7 +1134,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_gesture_right_back_sensitivity_level",
+    "preference_key": "prf_gesture_right_back_sensitivity",
     "file_name": "GestureNavigationSettingsApiScreen.kt",
     "screen_key": "gesture_navigation_settings_page",
     "writable": true,
@@ -1197,7 +1169,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_hdr_brightness_boost_level",
+    "preference_key": "prf_hdr_brightness_boost",
     "file_name": "HdrBrightnessApiScreen.kt",
     "screen_key": "hdr_brightness_detail",
     "writable": true,
@@ -1246,7 +1218,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_is_connected",
+    "preference_key": "prf_is_wifi_connected",
     "file_name": "WifiDetailsScreenApi.kt",
     "screen_key": "wifi_details_settings",
     "writable": false,
@@ -1281,13 +1253,6 @@
     "type": "string"
   },
   {
-    "preference_key": "prf_location_time_zone_enabled",
-    "file_name": "DateTimeSettingsApiScreen.kt",
-    "screen_key": "api_date_time_settings",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
     "preference_key": "prf_lock_screen_notification_global_enabled",
     "file_name": "LockScreenNotificationsApiScreen.kt",
     "screen_key": "lock_screen_notifications",
@@ -1295,7 +1260,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_manufactured_year_data",
+    "preference_key": "prf_manufactured_year",
     "file_name": "HardwareInfoApiScreen.kt",
     "screen_key": "api_device_model",
     "writable": false,
@@ -1307,6 +1272,13 @@
     "screen_key": "regional_preference_measurement_system",
     "writable": true,
     "type": "enum<MeasurementSystemOptions>"
+  },
+  {
+    "preference_key": "prf_media_on_lockscreen_enabled",
+    "file_name": "MoreSecurityPrivacyScreenApi.kt",
+    "screen_key": "more_security_privacy_settings",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_media_output",
@@ -1351,7 +1323,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_mouse_keys_acceleration_level",
+    "preference_key": "prf_mouse_keys_acceleration",
     "file_name": "MouseKeysApiScreen.kt",
     "screen_key": "mouse_keys_main_page",
     "writable": true,
@@ -1365,7 +1337,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_mouse_keys_max_speed_level",
+    "preference_key": "prf_mouse_keys_max_speed",
     "file_name": "MouseKeysApiScreen.kt",
     "screen_key": "mouse_keys_main_page",
     "writable": true,
@@ -1407,6 +1379,13 @@
     "type": "string"
   },
   {
+    "preference_key": "prf_next_scheduled_time_zone_offset_change",
+    "file_name": "DateTimeSettingsApiScreen.kt",
+    "screen_key": "api_date_time_settings",
+    "writable": false,
+    "type": "string"
+  },
+  {
     "preference_key": "prf_nfc_enabled",
     "file_name": "NfcAndPaymentApiScreen.kt",
     "screen_key": "api_nfc_and_payment_screen",
@@ -1414,7 +1393,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_night_display_auto_mode_selector",
+    "preference_key": "prf_night_display_auto_mode",
     "file_name": "NightDisplayApiScreen.kt",
     "screen_key": "api_night_display",
     "writable": true,
@@ -1428,21 +1407,21 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_night_display_end_time_data",
+    "preference_key": "prf_night_display_end_time",
     "file_name": "NightDisplayApiScreen.kt",
     "screen_key": "api_night_display",
     "writable": true,
     "type": "string"
   },
   {
-    "preference_key": "prf_night_display_start_time_data",
+    "preference_key": "prf_night_display_start_time",
     "file_name": "NightDisplayApiScreen.kt",
     "screen_key": "api_night_display",
     "writable": true,
     "type": "string"
   },
   {
-    "preference_key": "prf_night_display_temperature_level",
+    "preference_key": "prf_night_display_temperature",
     "file_name": "NightDisplayApiScreen.kt",
     "screen_key": "api_night_display",
     "writable": true,
@@ -1505,6 +1484,27 @@
     "type": "selector"
   },
   {
+    "preference_key": "prf_one_handed_mode_enabled",
+    "file_name": "OneHandedApiScreen.kt",
+    "screen_key": "one_handed_preference_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "prf_one_handed_mode_shortcuts_enabled",
+    "file_name": "OneHandedApiScreen.kt",
+    "screen_key": "one_handed_preference_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "prf_one_handed_mode_swipe_down",
+    "file_name": "OneHandedApiScreen.kt",
+    "screen_key": "one_handed_preference_screen",
+    "writable": true,
+    "type": "enum<SwipeDownState>"
+  },
+  {
     "preference_key": "prf_package_name_list",
     "file_name": "AllAppListApiScreen.kt",
     "screen_key": "all_app_list_screen",
@@ -1526,7 +1526,7 @@
     "type": "string"
   },
   {
-    "preference_key": "prf_plugged_status_value",
+    "preference_key": "prf_plugged_status",
     "file_name": "PowerUsageSummaryApiScreen.kt",
     "screen_key": "api_power_usage_summary_screen",
     "writable": false,
@@ -1540,14 +1540,14 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_power_button_long_press_selector",
+    "preference_key": "prf_power_button_long_press",
     "file_name": "PowerMenuSettingsScreenApi.kt",
     "screen_key": "long_press_power_pref_screen",
     "writable": true,
     "type": "enum<LongPressPowerActions>"
   },
   {
-    "preference_key": "prf_power_button_long_press_sensitivity_level",
+    "preference_key": "prf_power_button_long_press_sensitivity",
     "file_name": "PowerMenuSettingsScreenApi.kt",
     "screen_key": "long_press_power_pref_screen",
     "writable": true,
@@ -1562,13 +1562,6 @@
   },
   {
     "preference_key": "prf_privacy_camera_extensions_fallback_enabled",
-    "file_name": "MoreSecurityPrivacyScreenApi.kt",
-    "screen_key": "more_security_privacy_settings",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "prf_privacy_media_controls_lockscreen_enabled",
     "file_name": "MoreSecurityPrivacyScreenApi.kt",
     "screen_key": "more_security_privacy_settings",
     "writable": true,
@@ -1610,14 +1603,7 @@
     "type": "integer"
   },
   {
-    "preference_key": "prf_screen_on_time_since_last_full_charge_value",
-    "file_name": "PowerUsageAdvancedApiScreen.kt",
-    "screen_key": "api_battery_usage_summary",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "prf_screen_resolution_selector",
+    "preference_key": "prf_screen_resolution",
     "file_name": "ScreenResolutionApiScreen.kt",
     "screen_key": "screen_resolution",
     "writable": true,
@@ -1638,11 +1624,18 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_screen_saver_when_to_start_selector",
+    "preference_key": "prf_screen_saver_when_to_start",
     "file_name": "DreamSettingsApiScreen.kt",
     "screen_key": "api_screensaver",
     "writable": true,
     "type": "selector"
+  },
+  {
+    "preference_key": "prf_screen_time_since_full_charge",
+    "file_name": "PowerUsageAdvancedApiScreen.kt",
+    "screen_key": "api_battery_usage_summary",
+    "writable": false,
+    "type": "string"
   },
   {
     "preference_key": "prf_screen_timeout_selector",
@@ -1666,7 +1659,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_serial_number_data",
+    "preference_key": "prf_serial_number",
     "file_name": "HardwareInfoApiScreen.kt",
     "screen_key": "api_device_model",
     "writable": false,
@@ -1722,7 +1715,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_ssid_data",
+    "preference_key": "prf_ssid",
     "file_name": "WifiDetailsScreenApi.kt",
     "screen_key": "wifi_details_settings",
     "writable": false,
@@ -1743,14 +1736,21 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_system_navigation_mode_selector",
+    "preference_key": "prf_system_language_region",
+    "file_name": "RegionPickerApiFirstScreen.kt",
+    "screen_key": "key_system_region_picker_page",
+    "writable": true,
+    "type": "selector"
+  },
+  {
+    "preference_key": "prf_system_navigation_mode",
     "file_name": "SystemNavigationGestureSettingsApiScreen.kt",
     "screen_key": "system_navigation_gesture_settings_page",
     "writable": true,
     "type": "enum<NavigationModeOption>"
   },
   {
-    "preference_key": "prf_temperature_unit_selector",
+    "preference_key": "prf_temperature_unit",
     "file_name": "TemperatureUnitApiFirstScreen.kt",
     "screen_key": "regional_preference_temperature",
     "writable": true,
@@ -1764,14 +1764,21 @@
     "type": "selector"
   },
   {
-    "preference_key": "prf_time_data",
+    "preference_key": "prf_time",
     "file_name": "DateTimeSettingsApiScreen.kt",
     "screen_key": "api_date_time_settings",
     "writable": true,
     "type": "string"
   },
   {
-    "preference_key": "prf_time_until_done_charging_value",
+    "preference_key": "prf_time_format",
+    "file_name": "DateTimeSettingsApiScreen.kt",
+    "screen_key": "api_date_time_settings",
+    "writable": true,
+    "type": "selector"
+  },
+  {
+    "preference_key": "prf_time_until_done_charging",
     "file_name": "PowerUsageSummaryApiScreen.kt",
     "screen_key": "api_power_usage_summary_screen",
     "writable": false,
@@ -1785,11 +1792,11 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_time_zone_offset_change_data",
+    "preference_key": "prf_time_zone_location_detection_enabled",
     "file_name": "DateTimeSettingsApiScreen.kt",
     "screen_key": "api_date_time_settings",
-    "writable": false,
-    "type": "string"
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_time_zone_offset_change_notification_enabled",
@@ -1799,14 +1806,14 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_timezone_data",
+    "preference_key": "prf_timezone",
     "file_name": "DateTimeSettingsApiScreen.kt",
     "screen_key": "api_date_time_settings",
     "writable": true,
     "type": "selector"
   },
   {
-    "preference_key": "prf_total_size_value",
+    "preference_key": "prf_total_size",
     "file_name": "AppStorageSettingsScreenApi.kt",
     "screen_key": "api_app_storage_settings",
     "writable": false,
@@ -1827,14 +1834,14 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_tts_pitch_rate_level",
+    "preference_key": "prf_tts_pitch_rate",
     "file_name": "TextToSpeechApiScreen.kt",
     "screen_key": "text_to_speech_settings",
     "writable": true,
     "type": "integer"
   },
   {
-    "preference_key": "prf_tts_speech_rate_level",
+    "preference_key": "prf_tts_speech_rate",
     "file_name": "TextToSpeechApiScreen.kt",
     "screen_key": "text_to_speech_settings",
     "writable": true,
@@ -1855,7 +1862,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_uptime_data",
+    "preference_key": "prf_uptime",
     "file_name": "MyDeviceInfoApiFirstScreen.kt",
     "screen_key": "api_my_device_info_pref_screen",
     "writable": false,
@@ -1967,7 +1974,7 @@
     "type": "boolean"
   },
   {
-    "preference_key": "prf_zen_mode_allowed_calls_selector",
+    "preference_key": "prf_zen_mode_allowed_calls",
     "file_name": "ZenModeCallsApiScreen.kt",
     "screen_key": "zen_mode_calls_screen",
     "writable": true,

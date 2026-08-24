@@ -98,6 +98,7 @@ open class MagnificationScreen : PreferenceScreenMixin {
                     +OneFingerPanningSwitchPreference()
                     +AlwaysOnSwitchPreference()
                     +JoystickSwitchPreference()
+                    +AllowDiagonalScrollingSwitchPreference()
                 }
             +MagnificationFooterPreference(getHelpResourceUri(context))
             +FeedbackButtonPreference { FeedbackManager(context, metricsCategory) }

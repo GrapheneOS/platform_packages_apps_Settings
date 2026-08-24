@@ -121,7 +121,7 @@ private class RegisteredAppStoreInfoPresenter(
 
 @Composable
 fun RegisteredAppStoreFooter() {
-    val helpUrl = stringResource(R.string.ras_store_learn_more_url)
+    val helpUrl = stringResource(com.android.internal.R.string.config_registeredAppStoreHelpUrl)
     val descriptionText = stringResource(R.string.ras_store_description_text)
     val learnMoreText = stringResource(R.string.ras_store_learn_more_text)
     val linkStyles =
@@ -135,10 +135,12 @@ fun RegisteredAppStoreFooter() {
     Footer {
         val annotatedString = buildAnnotatedString {
             append(descriptionText)
-            append("\n\n")
-            pushLink(LinkAnnotation.Url(url = helpUrl, styles = linkStyles))
-            append(learnMoreText)
-            pop()
+            if (helpUrl.isNotBlank()) {
+                append("\n\n")
+                pushLink(LinkAnnotation.Url(url = helpUrl, styles = linkStyles))
+                append(learnMoreText)
+                pop()
+            }
         }
         Text(
             text = annotatedString,

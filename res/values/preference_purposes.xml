@@ -344,6 +344,8 @@
     <string name="accessibility_magnification_follow_typing_enabled_purpose" translatable="false">Whether the magnifier automatically follows the text cursor while typing</string>
     <string name="accessibility_magnification_joystick_enabled_purpose" translatable="false">accessibility_magnification_joystick_enabled</string>
     <string name="accessibility_magnification_magnify_nav_and_ime_purpose" translatable="false">Whether to zoom into the on-screen keyboard when using magnification</string>
+    <string name="accessibility_magnification_show_panel_button_purpose" translatable="false">Shows a button to quickly switch magnification settings</string>
+    <string name="accessibility_magnification_allow_diagonal_panning_purpose" translatable="false">Allow panning the magnified area in diagonal directions</string>
     <string name="accessibility_single_finger_panning_enabled_purpose" translatable="false">accessibility_single_finger_panning_enabled</string>
     <string name="magnification_preference_screen_animated_image_purpose" translatable="false">animated_image</string>
     <string name="magnification_preference_screen_html_description_purpose" translatable="false">html_description</string>
@@ -365,6 +367,7 @@
     <string name="device_name_purpose" translatable="false">The current name of the device. Used for identification across services like Bluetooth and Wi-Fi Direct.</string>
     <string name="my_device_info_build_number_purpose" translatable="false">The Android build number currently running on the device.</string>
     <string name="my_device_info_uptime_purpose" translatable="false">How long the device has been running since the last reboot.</string>
+    <string name="my_device_info_ip_address_purpose" translatable="false">The IP address of the device.</string>
     <string name="eid_info_purpose" translatable="false">The Embedded Identity Document (EID) unique to the device\'s eSIM</string>
     <string name="imei_info_purpose" translatable="false">The International Mobile Equipment Identity (IMEI) for the first SIM slot</string>
     <string name="my_device_info_pref_screen_purpose" translatable="false">Allows users to view comprehensive information about their device, such as the device name, model, IMEI, Android version, hardware identifiers, and uptime. This screen is identical on device with: api_my_device_info_pref_screen</string>
@@ -1089,4 +1092,5 @@
 
     <string name="physical_keyboard_attached_purpose" translatable="false">Whether or not a physical keyboard is attached</string>
     <string name="security_settings_face_pref_screen_purpose" translatable="false">Allows users to set up and manage face unlock settings, such as unlocking the device, authenticating within apps (if supported), requiring attention or confirmation, and skipping the lockscreen.</string>
+    <string name="security_settings_fingerprint_pref_screen_purpose" translatable="false">Allows users to set up and manage fingerprint unlock settings, such as unlocking the device, authenticating within apps, and managing fingerprint models.</string>
 </resources>

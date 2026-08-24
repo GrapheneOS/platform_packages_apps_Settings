@@ -131,6 +131,7 @@ import java.util.List;
 /**
  * Settings screen for fingerprints
  */
+// LINT.IfChange
 public class FingerprintSettings extends SubSettings {
 
     private static final String TAG = "FingerprintSettings";
@@ -2322,3 +2323,4 @@ public class FingerprintSettings extends SubSettings {
         }
     }
 }
+// LINT.ThenChange(FingerprintSettingsApiScreen.kt)

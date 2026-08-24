@@ -250,7 +250,7 @@ constructor(
             } else {
                 val factory = PreferenceScreenRegistry.apiPreferenceScreenFactories[screenKey]
                 val isParameterized = factory is PreferenceScreenMetadataParameterizedFactory
-                if (isParameterized) {
+                if (isParameterized && factory.acceptEmptyArguments()) {
                     /* Try and build the metadata with no itemization entries */
                     buildPerScreenDeviceStatesMetadata(factory, screenKey)
                 } else {

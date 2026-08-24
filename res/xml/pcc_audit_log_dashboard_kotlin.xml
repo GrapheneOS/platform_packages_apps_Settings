@@ -46,8 +46,7 @@
     </PreferenceCategory>
 
     <PreferenceCategory
-        android:key="pcc_audit_log_download_category"
-        android:title="@string/pcc_audit_log_download_category_title">
+        android:key="pcc_audit_log_download_category">
 
         <com.android.settingslib.widget.BannerMessagePreference
             android:key="pcc_audit_log_download_banner"
