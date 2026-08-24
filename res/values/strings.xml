@@ -3691,7 +3691,7 @@
     <!-- Dialog for showing the platform-managed PIN, title. [CHAR LIMIT=40] -->
     <string name="sim_display_platform_managed_pin">Your SIM is now protected</string>
     <!-- Dialog for showing the platform-managed PIN, text. [CHAR LIMIT=NONE] -->
-    <string name="sim_platform_managed_pin_value">Your SIM is protected with PIN <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>.\n\nYou can view the PIN anytime in the SIM protection settings.</string>
+    <string name="sim_platform_managed_pin_value">Your SIM is protected with PIN <xliff:g id="generated_sim_pin" example="4820">%1$s</xliff:g>.\n\nYou can view the PIN anytime in SIM protection settings. It\u2019s recommended you also keep a written copy in a safe place, in case you don\u2019t have access to your device.\n\nYou can also save the SIM PIN to your password manager. Note you\u2019ll be asked to save the PIN as a password for Settings and will need to copy the PIN when you need it.</string>
     <!-- Dialog for showing the platform-managed PIN, text when there's a failure. [CHAR LIMIT=NONE] -->
     <string name="sim_platform_managed_pin_failure">Failed getting PIN</string>
     <!-- Dialog for viewing the platform-managed PIN, title. [CHAR LIMIT=40] -->
