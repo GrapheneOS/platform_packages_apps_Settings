@@ -319,8 +319,14 @@ class SupervisionDashboardLoadingActivity : FragmentActivity(), CategoryMixin.Ca
         try {
             val intent =
                 Intent(TileUtils.IA_SETTINGS_ACTION).apply { setPackage(supervisionPackage) }
+            // Add MATCH_DISABLED_COMPONENTS to also include components when the supervision package
+            // is disabled. Without this flag, queryIntentActivities cannot find components in a
+            // disabled package.
             val resolveInfos =
-                packageManager.queryIntentActivities(intent, PackageManager.GET_META_DATA)
+                packageManager.queryIntentActivities(
+                    intent,
+                    PackageManager.MATCH_DISABLED_COMPONENTS or PackageManager.GET_META_DATA,
+                )
             for (resolveInfo in resolveInfos) {
                 val activityInfo = resolveInfo.activityInfo
                 val metaData = activityInfo.metaData

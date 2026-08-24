@@ -21,6 +21,7 @@ import android.app.role.RoleManager
 import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
+import android.content.Intent
 import android.content.IntentFilter
 import android.content.pm.ActivityInfo
 import android.content.pm.ApplicationInfo
@@ -139,7 +140,9 @@ class SupervisionDashboardLoadingActivityTest {
     @After
     fun tearDown() {
         ShadowRoleManager.reset()
-        activityScenario.close()
+        if (::activityScenario.isInitialized) {
+            activityScenario.close()
+        }
         Dispatchers.resetMain()
     }
 
@@ -349,31 +352,141 @@ class SupervisionDashboardLoadingActivityTest {
                 .isEqualTo(PackageManager.COMPONENT_ENABLED_STATE_DEFAULT)
         }
 
-    private fun installSupervisionPackage(packageName: String) {
+    @Test
+    @DisableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    fun onResume_bothFlagsDisabled_doesNotDisableInjectedAppLimitsComponent() = testScope.runTest {
+        installSupervisionPackage(testSupervisionPackage)
+
+        val activityComponentName = ComponentName(testSupervisionPackage, "AppLimitsActivity")
+        addInjectedAppLimitsActivity(activityComponentName)
+
+        activityScenario = ActivityScenario.launch(SupervisionDashboardLoadingActivity::class.java)
+        advanceUntilIdle()
+
+        val componentEnabledSetting =
+            applicationContext.packageManager.getComponentEnabledSetting(activityComponentName)
+        assertThat(componentEnabledSetting)
+            .isEqualTo(PackageManager.COMPONENT_ENABLED_STATE_DEFAULT)
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    fun onResume_flagsEnabled_otherInjectedActivity_doesNotDisableComponent() = testScope.runTest {
+        installSupervisionPackage(testSupervisionPackage)
+
+        val activityComponentName = ComponentName(testSupervisionPackage, "OtherFeatureActivity")
+        addInjectedAppLimitsActivity(
+            activityComponentName,
+            keyhint = "supervision.features.other_feature",
+        )
+
+        activityScenario = ActivityScenario.launch(SupervisionDashboardLoadingActivity::class.java)
+        advanceUntilIdle()
+
+        val componentEnabledSetting =
+            applicationContext.packageManager.getComponentEnabledSetting(activityComponentName)
+        assertThat(componentEnabledSetting)
+            .isEqualTo(PackageManager.COMPONENT_ENABLED_STATE_DEFAULT)
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    fun onResume_flagsEnabled_noInjectedAppLimitsActivity_doesNotThrow() = testScope.runTest {
+        installSupervisionPackage(testSupervisionPackage)
+
+        activityScenario = ActivityScenario.launch(SupervisionDashboardLoadingActivity::class.java)
+        advanceUntilIdle()
+
+        activityScenario.onActivity { activity -> assertThat(activity.isFinishing).isFalse() }
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    fun onResume_supervisionPackageInitiallyDisabled_disablesInjectedAppLimitsComponent() =
+        testScope.runTest {
+            installSupervisionPackage(testSupervisionPackage, enabled = false)
+
+            val activityComponentName = ComponentName(testSupervisionPackage, "AppLimitsActivity")
+            addInjectedAppLimitsActivity(activityComponentName)
+
+            activityScenario =
+                ActivityScenario.launch(SupervisionDashboardLoadingActivity::class.java)
+            advanceUntilIdle()
+
+            val componentEnabledSetting =
+                applicationContext.packageManager.getComponentEnabledSetting(activityComponentName)
+            assertThat(componentEnabledSetting)
+                .isEqualTo(PackageManager.COMPONENT_ENABLED_STATE_DISABLED)
+        }
+
+    @Test
+    fun queryIntentActivities_packageDisabled_withoutMatchDisabledComponents_returnsEmpty() {
+        installSupervisionPackage(testSupervisionPackage, enabled = false)
+
+        val activityComponentName = ComponentName(testSupervisionPackage, "AppLimitsActivity")
+        addInjectedAppLimitsActivity(activityComponentName)
+
+        val intent =
+            Intent(TileUtils.IA_SETTINGS_ACTION).apply { setPackage(testSupervisionPackage) }
+
+        // Without MATCH_DISABLED_COMPONENTS, queryIntentActivities cannot find components in a
+        // disabled package.
+        val resolveInfosWithoutFlag =
+            applicationContext.packageManager.queryIntentActivities(
+                intent,
+                PackageManager.GET_META_DATA,
+            )
+        assertThat(resolveInfosWithoutFlag).isEmpty()
+
+        // With MATCH_DISABLED_COMPONENTS, queryIntentActivities discovers the component even
+        // when its package is disabled.
+        val resolveInfosWithFlag =
+            applicationContext.packageManager.queryIntentActivities(
+                intent,
+                PackageManager.MATCH_DISABLED_COMPONENTS or PackageManager.GET_META_DATA,
+            )
+        assertThat(resolveInfosWithFlag).isNotEmpty()
+    }
+
+    private fun installSupervisionPackage(packageName: String, enabled: Boolean = true) {
         val packageInfo =
             PackageInfo().apply {
                 this.packageName = packageName
                 applicationInfo =
                     ApplicationInfo().apply {
                         this.packageName = packageName
-                        enabled = true
+                        this.enabled = enabled
                     }
             }
         shadowPackageManager.installPackage(packageInfo)
     }
 
-    private fun addInjectedAppLimitsActivity(componentName: ComponentName) {
+    private fun addInjectedAppLimitsActivity(
+        componentName: ComponentName,
+        keyhint: String? = "supervision.features.app_limits",
+    ) {
         val activityInfo =
             ActivityInfo().apply {
                 packageName = componentName.packageName
                 name = componentName.className
-                metaData =
-                    Bundle().apply {
-                        putString(
-                            TileUtils.META_DATA_PREFERENCE_KEYHINT,
-                            "supervision.features.app_limits",
-                        )
-                    }
+                if (keyhint != null) {
+                    metaData =
+                        Bundle().apply {
+                            putString(TileUtils.META_DATA_PREFERENCE_KEYHINT, keyhint)
+                        }
+                }
             }
         val intentFilter = IntentFilter(TileUtils.IA_SETTINGS_ACTION)
         shadowPackageManager.addOrUpdateActivity(activityInfo)
