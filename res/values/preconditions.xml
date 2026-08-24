@@ -149,7 +149,7 @@
     <string name="hdr_brightness_disabled" translatable="false">High Dynamic Range (HDR) brightness is disabled.</string>
     <string name="adaptive_connectivity_mobile_network_preconditions" translatable="false">The mobile subscription must allow the adaptive connectivity toggle to be configured.</string>
     <string name="color_mode_preconditions" translatable="false">The device must support color mode configuration</string>
-    <string name="color_mode_unsupported" translatable="false">Accessibility transforms are disabled for this user.</string>
+    <string name="color_mode_unsupported" translatable="false">Accessibility transforms must be disabled for this user.</string>
     <string name="display_settings_screen_preconditions" translatable="false">The device must support top-level display settings.</string>
     <string name="display_settings_screen_unsupported" translatable="false">The device does not support top-level display settings.</string>
     <string name="external_display_connected_unavailable" translatable="false">There is no external display connected to the device.</string>
