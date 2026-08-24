@@ -315,6 +315,25 @@ class AuditLogViewerFragmentKotlinTest {
         assertThat(requestSentContainer.visibility).isEqualTo(View.GONE)
     }
 
+    @Test
+    fun onStop_whenNoBackstack_finishesActivity() {
+        assertThat(activity.isFinishing).isFalse()
+
+        fragment.onStop()
+
+        assertThat(activity.isFinishing).isTrue()
+    }
+
+    @Test
+    fun onStop_whenDoNotFinishActivity_doesNotFinishActivity() {
+        assertThat(activity.isFinishing).isFalse()
+        fragment.doNotFinishActivity = true
+
+        fragment.onStop()
+
+        assertThat(activity.isFinishing).isFalse()
+    }
+
     companion object {
         private const val DATE_TITLE = "July 31, 2026"
         private val TARGET_DATE = LocalDate.of(2026, 7, 31)
