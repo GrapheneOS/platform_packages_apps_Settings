@@ -88,6 +88,7 @@ import com.android.settings.applications.specialaccess.zenaccess.ZenAccessDetail
 import com.android.settings.backup.AccountsAndBackupScreen
 import com.android.settings.binarytransparency.BinaryTransparencyFragmentApiScreen
 import com.android.settings.biometrics.face.FaceSettingsApiScreen
+import com.android.settings.biometrics.fingerprint.FingerprintSettingsApiScreen
 import com.android.settings.connecteddevice.AdvancedConnectedDeviceApiScreen
 import com.android.settings.connecteddevice.AdvancedConnectedDeviceScreen
 import com.android.settings.connecteddevice.BluetoothDashboardScreen
@@ -371,6 +372,7 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = LockScreenPreferenceScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ScreenPinningScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = FaceSettingsApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = FingerprintSettingsApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DisplayScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = FirmwareVersionScreen.KEY),
         PerScreenCatalystConfig(

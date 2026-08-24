@@ -250,4 +250,7 @@
     <string name="security_settings_face_pref_screen_precondition" translatable="false">Face unlock hardware must be detected on the device.</string>
     <string name="security_settings_face_hardware_unsupported" translatable="false">Face unlock hardware is not available on this device.</string>
     <string name="security_settings_face_unsupported_user" translatable="false">Face unlock is not supported for this user profile.</string>
+    <string name="security_settings_fingerprint_pref_screen_precondition" translatable="false">Fingerprint hardware must be detected on the device.</string>
+    <string name="security_settings_fingerprint_hardware_unsupported" translatable="false">Fingerprint hardware is not available on this device.</string>
+    <string name="security_settings_fingerprint_unsupported_user" translatable="false">Fingerprint is not supported for this user profile.</string>
 </resources>
