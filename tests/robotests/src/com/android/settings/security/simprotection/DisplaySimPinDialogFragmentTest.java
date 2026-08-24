@@ -103,6 +103,19 @@ public class DisplaySimPinDialogFragmentTest {
         assertThat(args.getString("message")).isEqualTo(MESSAGE);
         assertThat(args.getString("pin")).isEqualTo(PIN);
         assertThat(args.getInt("subscription_id")).isEqualTo(SUB_ID);
+        assertThat(args.getBoolean("show_save_button")).isTrue();
+    }
+
+    @Test
+    public void newInstance_argumentsSet_showSaveButton() {
+        DisplaySimPinDialogFragment fragment =
+                DisplaySimPinDialogFragment.newInstance(TITLE, MESSAGE, PIN, SUB_ID, false);
+        Bundle args = fragment.getArguments();
+        assertThat(args.getString("title")).isEqualTo(TITLE);
+        assertThat(args.getString("message")).isEqualTo(MESSAGE);
+        assertThat(args.getString("pin")).isEqualTo(PIN);
+        assertThat(args.getInt("subscription_id")).isEqualTo(SUB_ID);
+        assertThat(args.getBoolean("show_save_button")).isFalse();
     }
 
     @Test
@@ -140,6 +153,24 @@ public class DisplaySimPinDialogFragmentTest {
                     View view = dialog.getWindow().getDecorView();
                     Button saveButton = view.findViewById(R.id.save_to_credential_manager_button);
                     assertThat(saveButton.getVisibility()).isEqualTo(View.VISIBLE);
+                });
+    }
+
+    @Test
+    public void onCreateDialog_pinNotNull_showSaveButtonFalse_saveButtonGone() {
+        FragmentScenario<DisplaySimPinDialogFragment> scenario =
+                FragmentScenario.launch(
+                        DisplaySimPinDialogFragment.class,
+                        DisplaySimPinDialogFragment.newInstance(TITLE, MESSAGE, PIN, SUB_ID, false)
+                                .getArguments(),
+                        R.style.Theme_Settings,
+                        (FragmentFactory) null);
+        scenario.onFragment(
+                fragment -> {
+                    AlertDialog dialog = (AlertDialog) fragment.getDialog();
+                    View view = dialog.getWindow().getDecorView();
+                    Button saveButton = view.findViewById(R.id.save_to_credential_manager_button);
+                    assertThat(saveButton.getVisibility()).isEqualTo(View.GONE);
                 });
     }
 

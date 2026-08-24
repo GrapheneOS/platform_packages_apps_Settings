@@ -22,6 +22,7 @@ import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
+import android.text.TextUtils;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -203,6 +204,15 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
     }
 
     private String getCarrierName() {
+        if (isShowPinDialogRequested()) {
+            Bundle args = mFragment != null ? mFragment.getArguments() : null;
+            if (args != null && args.containsKey(TelephonyManager.EXTRA_SIM_NAME)) {
+                CharSequence simName = args.getCharSequence(TelephonyManager.EXTRA_SIM_NAME);
+                if (!TextUtils.isEmpty(simName)) {
+                    return simName.toString();
+                }
+            }
+        }
         SubscriptionInfo info = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
         CharSequence displayName = mAutoManagedSimPinHelper.getSubscriptionName(info, mSlotIndex);
         return displayName != null ? displayName.toString() : "";
@@ -220,8 +230,10 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
         } else {
             message = mContext.getString(R.string.sim_platform_managed_pin_failure);
         }
+        boolean showSaveButton = !isShowPinDialogRequested();
         DisplaySimPinDialogFragment df =
-                DisplaySimPinDialogFragment.newInstance(title, message, pin, mSubId);
+                DisplaySimPinDialogFragment.newInstance(
+                        title, message, pin, mSubId, showSaveButton);
         df.showNow(mFragment.getChildFragmentManager(), FRAGMENT_TAG);
     }
 }
