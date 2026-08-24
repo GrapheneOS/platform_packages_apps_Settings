@@ -56,6 +56,8 @@ import org.robolectric.RuntimeEnvironment;
 @RunWith(RobolectricTestRunner.class)
 public class RegisteredAppStoreFooterPreferenceControllerTest {
 
+    private static final String TEST_HELP_URL = "https://example.com/help";
+
     @Rule
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
@@ -70,6 +72,8 @@ public class RegisteredAppStoreFooterPreferenceControllerTest {
         MockitoAnnotations.initMocks(this);
         mContext = spy(RuntimeEnvironment.application);
         when(mContext.getPackageManager()).thenReturn(mPackageManager);
+        when(mContext.getString(com.android.internal.R.string.config_registeredAppStoreHelpUrl))
+                .thenReturn(TEST_HELP_URL);
         mController = new RegisteredAppStoreFooterPreferenceController(mContext, "test_key");
         mController.setPackageName("Package1");
     }
@@ -125,8 +129,7 @@ public class RegisteredAppStoreFooterPreferenceControllerTest {
         verify(mContext).startActivity(intentCaptor.capture());
         Intent intent = intentCaptor.getValue();
         assertThat(intent.getAction()).isEqualTo(Intent.ACTION_VIEW);
-        assertThat(intent.getData()).isEqualTo(
-                Uri.parse(mContext.getString(R.string.ras_store_learn_more_url)));
+        assertThat(intent.getData()).isEqualTo(Uri.parse(TEST_HELP_URL));
         assertThat(intent.getFlags() & Intent.FLAG_ACTIVITY_NEW_TASK)
                 .isEqualTo(Intent.FLAG_ACTIVITY_NEW_TASK);
     }
@@ -149,7 +152,8 @@ public class RegisteredAppStoreFooterPreferenceControllerTest {
     @Test
     public void setupFooter_emptyHelpUri_doesNotSetLearnMore() {
         Context context = spy(mContext);
-        when(context.getString(R.string.ras_store_learn_more_url)).thenReturn("");
+        when(context.getString(com.android.internal.R.string.config_registeredAppStoreHelpUrl))
+                .thenReturn("");
         RegisteredAppStoreFooterPreferenceController controller =
                 new RegisteredAppStoreFooterPreferenceController(context, "test_key");
         FooterPreference footer = mock(FooterPreference.class);
