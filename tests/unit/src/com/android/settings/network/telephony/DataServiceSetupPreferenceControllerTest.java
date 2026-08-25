@@ -45,6 +45,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4;
 import com.android.settings.network.CarrierConfigCache;
 import com.android.settingslib.RestrictedPreference;
 
+import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -69,6 +70,7 @@ public class DataServiceSetupPreferenceControllerTest {
     private DataServiceSetupPreferenceController mController;
     private Preference mPreference;
     private Context mContext;
+    private String mOriginalSetupUrl;
 
     @Before
     public void setUp() {
@@ -80,6 +82,8 @@ public class DataServiceSetupPreferenceControllerTest {
         doReturn(mTelephonyManager).when(mTelephonyManager).createForSubscriptionId(SUB_ID);
         doReturn(mInvalidTelephonyManager).when(mTelephonyManager).createForSubscriptionId(
                 SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        mOriginalSetupUrl = Settings.Global.getString(mContext.getContentResolver(),
+                Settings.Global.SETUP_PREPAID_DATA_SERVICE_URL);
         Settings.Global.putString(mContext.getContentResolver(),
                 Settings.Global.SETUP_PREPAID_DATA_SERVICE_URL, SETUP_URL);
 
@@ -90,6 +94,12 @@ public class DataServiceSetupPreferenceControllerTest {
         mController = new DataServiceSetupPreferenceController(mContext, "data_service_setup");
         mController.init(SUB_ID);
         mPreference.setKey(mController.getPreferenceKey());
+    }
+
+    @After
+    public void tearDown() {
+        Settings.Global.putString(mContext.getContentResolver(),
+                Settings.Global.SETUP_PREPAID_DATA_SERVICE_URL, mOriginalSetupUrl);
     }
 
     @Test
