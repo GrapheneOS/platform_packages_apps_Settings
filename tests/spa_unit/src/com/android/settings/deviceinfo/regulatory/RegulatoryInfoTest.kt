@@ -27,6 +27,7 @@ import com.android.dx.mockito.inline.extended.ExtendedMockito
 import com.android.dx.mockito.inline.extended.ExtendedMockito.doReturn
 import com.android.settings.deviceinfo.regulatory.RegulatoryInfo.KEY_COO
 import com.android.settings.deviceinfo.regulatory.RegulatoryInfo.KEY_SKU
+import com.android.settings.deviceinfo.regulatory.RegulatoryInfo.KEY_TEST_LABEL_PERMIT_BOOL
 import com.android.settings.deviceinfo.regulatory.RegulatoryInfo.getRegulatoryInfo
 import com.android.settings.tests.spa_unit.R
 import com.google.common.truth.Truth.assertThat
@@ -35,6 +36,7 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.MockitoSession
+import org.mockito.kotlin.whenever
 import org.mockito.quality.Strictness
 
 @RunWith(AndroidJUnit4::class)
@@ -45,11 +47,14 @@ class RegulatoryInfoTest {
 
     @Before
     fun setUp() {
-        mockSession = ExtendedMockito.mockitoSession()
-            .initMocks(this)
-            .mockStatic(SystemProperties::class.java)
-            .strictness(Strictness.LENIENT)
-            .startMocking()
+        mockSession =
+            ExtendedMockito.mockitoSession()
+                .initMocks(this)
+                .mockStatic(SystemProperties::class.java)
+                .strictness(Strictness.LENIENT)
+                .startMocking()
+        whenever(SystemProperties.get(KEY_SKU)).thenReturn("")
+        whenever(SystemProperties.get(KEY_COO)).thenReturn("")
     }
 
     @After
@@ -61,6 +66,15 @@ class RegulatoryInfoTest {
     fun getRegulatoryInfo_noSkuProperty_shouldReturnDefaultLabel() {
         doReturn("").`when` { SystemProperties.get(KEY_SKU) }
 
+        val regulatoryInfo = context.getRegulatoryInfo()
+
+        assertDrawableSameAs(regulatoryInfo, R.drawable.regulatory_info)
+    }
+
+    @Test
+    fun getRegulatoryInfo_testPermitAndNoSkuProperty_shouldReturnDefaultLabel() {
+        whenever(SystemProperties.get("ro.build.type")).thenReturn("userdebug")
+        whenever(SystemProperties.getBoolean(KEY_TEST_LABEL_PERMIT_BOOL, false)).thenReturn(true)
         val regulatoryInfo = context.getRegulatoryInfo()
 
         assertDrawableSameAs(regulatoryInfo, R.drawable.regulatory_info)
