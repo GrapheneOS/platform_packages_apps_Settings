@@ -42,7 +42,9 @@ class ManageAgentAppInteractionAccessPreferenceController(context: Context, key:
     override fun onViewCreated(viewLifecycleOwner: LifecycleOwner) {
         viewLifecycleOwner.lifecycleScope.launch {
             viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                updateAvailability(AppInteractionManagerWrapperImpl(mContext))
+                val userHandle = UserHandle.getUserHandleForUid(mAppEntry.info.uid)
+                val userContext = mContext.createContextAsUser(userHandle, 0)
+                updateAvailability(AppInteractionManagerWrapperImpl(userContext))
             }
         }
     }

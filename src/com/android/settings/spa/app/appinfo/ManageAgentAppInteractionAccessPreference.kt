@@ -38,11 +38,13 @@ import kotlinx.coroutines.flow.flowOn
 @Composable
 fun ManageAgentAppInteractionAccessPreference(app: ApplicationInfo) {
     val context = LocalContext.current
-    val wrapper = remember(context) { AppInteractionManagerWrapperImpl(context) }
+    val userContext =
+        remember(context, app.userHandle) { context.createContextAsUser(app.userHandle, 0) }
+    val wrapper = remember(userContext) { AppInteractionManagerWrapperImpl(userContext) }
     val allowedCountFlow =
-        remember(app.packageName, context, wrapper) {
+        remember(app.packageName, userContext, wrapper) {
                 flow {
-                        if (!AppInteractionAccessUtil.isAppInteractionAccessEnabled(context)) {
+                        if (!AppInteractionAccessUtil.isAppInteractionAccessEnabled(userContext)) {
                             emit(null)
                         } else {
                             emit(wrapper.getAllowedTargetAppsCount(app.packageName))

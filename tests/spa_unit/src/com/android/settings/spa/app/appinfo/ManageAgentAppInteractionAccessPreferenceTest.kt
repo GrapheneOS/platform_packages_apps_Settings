@@ -44,6 +44,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers
+import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
 import org.mockito.MockitoSession
 import org.mockito.kotlin.any
@@ -87,6 +88,8 @@ class ManageAgentAppInteractionAccessPreferenceTest {
         doReturn(false).whenever(packageManager).hasSystemFeature(any())
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
         doReturn(false).whenever(userManager).isProfile
+
+        doReturn(context).whenever(context).createContextAsUser(any(), anyInt())
     }
 
     @After
