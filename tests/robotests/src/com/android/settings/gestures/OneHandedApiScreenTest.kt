@@ -26,8 +26,10 @@ import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q3
 import com.android.settings.gestures.OneHandedApiScreen.SwipeDownState
 import com.android.settings.gestures.OneHandedSettingsUtils.SUPPORT_ONE_HANDED_MODE
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.InvalidPreferenceException
 import com.android.settingslib.metadata.SensitivityLevel
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertFailsWith
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -39,8 +41,7 @@ class OneHandedApiScreenTest {
     private val tester = ApiTester(OneHandedApiScreen())
     private val utils = OneHandedSettingsUtils(context)
 
-    @get:Rule
-    val setFlagsRule = SetFlagsRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     @Before
     fun setUp() {
@@ -63,8 +64,7 @@ class OneHandedApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun getMainSwitch_disabled() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, false)
-        assertThat(tester.get<Boolean>("prf_one_handed_mode_enabled"))
-            .isEqualTo(false)
+        assertThat(tester.get<Boolean>("prf_one_handed_mode_enabled")).isEqualTo(false)
     }
 
     @Test
@@ -78,8 +78,7 @@ class OneHandedApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun getMainSwitch_enabled() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
-        assertThat(tester.get<Boolean>("prf_one_handed_mode_enabled"))
-            .isEqualTo(true)
+        assertThat(tester.get<Boolean>("prf_one_handed_mode_enabled")).isEqualTo(true)
     }
 
     @Test
@@ -94,15 +93,20 @@ class OneHandedApiScreenTest {
     fun getShortcut_enabled() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, true)
-        assertThat(tester.get<Boolean>("prf_one_handed_mode_shortcuts_enabled"))
-            .isEqualTo(true)
+        assertThat(tester.get<Boolean>("prf_one_handed_mode_shortcuts_enabled")).isEqualTo(true)
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun setShortcut_enabled() {
+        // Given: One-Handed Mode is enabled and shortcut is initially disabled
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
-        utils.setShortcutEnabled(context, true)
+        utils.setShortcutEnabled(context, false)
+
+        // When: Enabling shortcut via Catalyst Preferences API
+        tester.set("prf_one_handed_mode_shortcuts_enabled", true)
+
+        // Then: Verify shortcut is now enabled
         assertThat(OneHandedSettingsUtils.getShortcutEnabled(context)).isEqualTo(true)
     }
 
@@ -111,16 +115,41 @@ class OneHandedApiScreenTest {
     fun getShortcut_disabled() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, false)
-        assertThat(tester.get<Boolean>("prf_one_handed_mode_shortcuts_enabled"))
-            .isEqualTo(false)
+        assertThat(tester.get<Boolean>("prf_one_handed_mode_shortcuts_enabled")).isEqualTo(false)
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun setShortcut_disabled() {
+        // Given: One-Handed Mode is enabled and shortcut is initially enabled
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
-        utils.setShortcutEnabled(context, false)
+        utils.setShortcutEnabled(context, true)
+
+        // When: Disabling shortcut via Catalyst Preferences API
+        tester.set("prf_one_handed_mode_shortcuts_enabled", false)
+
+        // Then: Verify shortcut transitioned to disabled
         assertThat(OneHandedSettingsUtils.getShortcutEnabled(context)).isEqualTo(false)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun getShortcut_ohmDisabled_failsPrecondition() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, false)
+
+        assertFailsWith<InvalidPreferenceException> {
+            tester.get<Boolean>("prf_one_handed_mode_shortcuts_enabled")
+        }
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun getSwipeDown_ohmDisabled_failsPrecondition() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, false)
+
+        assertFailsWith<InvalidPreferenceException> {
+            tester.get<SwipeDownState>("prf_one_handed_mode_swipe_down")
+        }
     }
 
     @Test
@@ -157,10 +186,7 @@ class OneHandedApiScreenTest {
     fun setSwipeDown_showNotifications() {
         OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
         utils.setShortcutEnabled(context, true)
-        tester.set(
-            "prf_one_handed_mode_swipe_down",
-            SwipeDownState.SHOW_NOTIFICATIONS.asApiValue
-        )
+        tester.set("prf_one_handed_mode_swipe_down", SwipeDownState.SHOW_NOTIFICATIONS.asApiValue)
         assertThat(OneHandedSettingsUtils.isSwipeDownNotificationEnabled(context)).isEqualTo(true)
     }
 

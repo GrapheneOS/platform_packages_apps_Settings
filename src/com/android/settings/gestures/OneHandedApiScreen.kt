@@ -80,7 +80,7 @@ class OneHandedApiScreen :
                 } else {
                     InvalidPreference(
                         otherPreferenceScreenKey = KEY,
-                        otherPreferenceKey = "gesture_one_handed_mode_enabled_main_switch",
+                        otherPreferenceKey = "prf_one_handed_mode_enabled",
                         reason = R.string.one_handed_mode_shortcut_switch_disabled,
                         stability = Stability.STABLE_UNTIL_APK_UPDATE,
                     )
@@ -117,7 +117,7 @@ class OneHandedApiScreen :
                     } else {
                         InvalidPreference(
                             otherPreferenceScreenKey = KEY,
-                            otherPreferenceKey = "gesture_one_handed_mode_enabled_main_switch",
+                            otherPreferenceKey = "prf_one_handed_mode_enabled",
                             reason = R.string.one_handed_mode_shortcut_switch_disabled,
                             stability = Stability.STABLE_UNTIL_APK_UPDATE,
                         )
