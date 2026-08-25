@@ -73,10 +73,15 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         val supportFingerprintOnly = isFpSupported && !isFaceSupported
         val supportFaceOnly = !isFpSupported && isFaceSupported
 
+        val fpEnrolledCount = if (isFpSupported) getEnrolledFingerprintsCount(userId) else 0
+        val hasFpEnrolled = fpEnrolledCount > 0
+        val hasFaceEnrolled = isFaceSupported && hasFaceEnrolled(userId)
+
         Log.d(
             TAG,
             "getSafetySourceIssue source=$sourceId, isFpSupported=$isFpSupported, " +
-                "isFaceSupported=$isFaceSupported, userId=$userId"
+                "isFaceSupported=$isFaceSupported, fpEnrolledCount=$fpEnrolledCount, " +
+                "hasFaceEnrolled=$hasFaceEnrolled, userId=$userId"
         )
 
         val biometricNavigationUtils = BiometricNavigationUtils(userId)
@@ -91,15 +96,32 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         )
 
         return when {
-            supportFaceAndFingerprint && hasNeitherFaceNorFingerprintEnrolled(userId) && fromFingerprintSource -> {
-                getCombinedBiometricIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
+            // Yellow Warnings (SEVERITY_LEVEL_RECOMMENDATION)
+            supportFaceAndFingerprint && !hasFpEnrolled && !hasFaceEnrolled && fromFingerprintSource -> {
+                if (isImpressionCapped(userId)) null else getCombinedBiometricIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
             }
-            supportFingerprintOnly && hasNoFingerprintEnrolled(userId) && fromFingerprintSource -> {
-                getFingerprintOnlyIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
+            supportFingerprintOnly && !hasFpEnrolled && fromFingerprintSource -> {
+                if (isImpressionCapped(userId)) null else getFingerprintOnlyIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
             }
-            supportFaceOnly && hasNoFaceEnrolled(userId) && fromFaceSource -> {
-                getFaceOnlyIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
+            supportFaceOnly && !hasFaceEnrolled && fromFaceSource -> {
+                if (isImpressionCapped(userId)) null else getFaceOnlyIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
             }
+
+            // Green Coaxing Cards (SEVERITY_LEVEL_INFORMATION)
+            // Case 1: Dual HW - Face enrolled, Fingerprint missing (dispatched from FingerprintSafetySource)
+            supportFaceAndFingerprint && hasFaceEnrolled && !hasFpEnrolled && fromFingerprintSource -> {
+                getCoaxFingerprintIssue(userId, biometricNavigationUtils)
+            }
+            // Case 2: Dual HW - Fingerprint enrolled, Face missing (dispatched from FaceSafetySource)
+            supportFaceAndFingerprint && hasFpEnrolled && !hasFaceEnrolled && fromFaceSource -> {
+                getCoaxFaceIssue(userId, biometricNavigationUtils)
+            }
+            // Case 3: Exactly 1 fingerprint enrolled & (Face enrolled or Face unsupported)
+            // (dispatched from FingerprintSafetySource)
+            fpEnrolledCount == 1 && (hasFaceEnrolled || !isFaceSupported) && fromFingerprintSource -> {
+                getCoaxAddMoreFingerprintsIssue(userId, biometricNavigationUtils)
+            }
+
             else -> null
         }
     }
@@ -186,52 +208,50 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
             Log.d(TAG, "Skip for $userId: eligible for screen lock safety issue")
             return false
         }
-        if (isImpressionCapped(userId)) {
-            Log.d(TAG, "Skip for $userId: Exceeded maximum dismiss count")
-            return false
-        }
         return true
     }
 
-    private fun hasNoFingerprintEnrolled(userId: Int): Boolean {
+    private fun getEnrolledFingerprintsCount(userId: Int): Int {
         val fingerprintManager = Utils.getFingerprintManagerOrNull(context)
-        return fingerprintManager == null || !fingerprintManager.hasEnrolledFingerprints(userId)
+        return fingerprintManager?.getEnrolledFingerprints(userId)?.size ?: 0
     }
 
-    private fun hasNoFaceEnrolled(userId: Int): Boolean {
+    private fun hasFaceEnrolled(userId: Int): Boolean {
         val faceManager = Utils.getFaceManagerOrNull(context)
-        return faceManager == null || !faceManager.hasEnrolledTemplates(userId)
-    }
-
-    private fun hasNeitherFaceNorFingerprintEnrolled(userId: Int): Boolean {
-        return hasNoFingerprintEnrolled(userId) && hasNoFaceEnrolled(userId)
+        return faceManager?.hasEnrolledTemplates(userId) == true
     }
 
     private fun buildSafetySourceIssue(
         title: String,
         subTitle: String,
-        notificationTitle: String,
-        notificationText: String,
+        severityLevel: Int,
         actions: List<SafetySourceIssue.Action>,
-        onDismissPendingIntent: PendingIntent
+        notificationTitle: String? = null,
+        notificationText: String? = null,
+        onDismissPendingIntent: PendingIntent? = null
     ): SafetySourceIssue {
-        val customNotification = SafetySourceIssue.Notification.Builder(
-            notificationTitle,
-            notificationText
-        ).build()
-
         val builder = SafetySourceIssue.Builder(
             BIOMETRIC_UNLOCK_ISSUE_ID,
             title,
             subTitle,
-            SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION,
+            severityLevel,
             BIOMETRIC_UNLOCK_ISSUE_TYPE_ID
         )
             .setIssueCategory(SafetySourceIssue.ISSUE_CATEGORY_DEVICE)
-            .setCustomNotification(customNotification)
-            .setNotificationBehavior(SafetySourceIssue.NOTIFICATION_BEHAVIOR_DELAYED)
             .setIssueActionability(SafetySourceIssue.ISSUE_ACTIONABILITY_MANUAL)
-            .setOnDismissPendingIntent(onDismissPendingIntent)
+
+        if (notificationTitle != null && notificationText != null) {
+            val customNotification = SafetySourceIssue.Notification.Builder(
+                notificationTitle,
+                notificationText
+            ).build()
+            builder.setCustomNotification(customNotification)
+                .setNotificationBehavior(SafetySourceIssue.NOTIFICATION_BEHAVIOR_DELAYED)
+        }
+
+        if (onDismissPendingIntent != null) {
+            builder.setOnDismissPendingIntent(onDismissPendingIntent)
+        }
 
         actions.forEach { builder.addAction(it) }
         return builder.build()
@@ -268,13 +288,13 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         return buildSafetySourceIssue(
             title = issueTitle,
             subTitle = issueSubTitle,
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION,
+            actions = listOf(action),
             notificationTitle = notifTitle,
             notificationText = notifText,
-            actions = listOf(action),
             onDismissPendingIntent = onDismissPendingIntent
         )
     }
-
 
     private fun getFingerprintOnlyIssue(
         userId: Int,
@@ -307,9 +327,10 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         return buildSafetySourceIssue(
             title = issueTitle,
             subTitle = issueSubTitle,
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION,
+            actions = listOf(action),
             notificationTitle = notifTitle,
             notificationText = notifText,
-            actions = listOf(action),
             onDismissPendingIntent = onDismissPendingIntent
         )
     }
@@ -345,10 +366,98 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         return buildSafetySourceIssue(
             title = issueTitle,
             subTitle = issueSubTitle,
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION,
+            actions = listOf(action),
             notificationTitle = notifTitle,
             notificationText = notifText,
-            actions = listOf(action),
             onDismissPendingIntent = onDismissPendingIntent
+        )
+    }
+
+    private fun getCoaxFingerprintIssue(
+        userId: Int,
+        biometricNavigationUtils: BiometricNavigationUtils
+    ): SafetySourceIssue {
+        val issueTitle = context.getString(
+            R.string.biometric_safety_issue_coax_fingerprint_title
+        )
+        val issueSubTitle = context.getString(
+            R.string.biometric_safety_issue_coax_fingerprint_text
+        )
+        val actionTitle = context.getString(
+            R.string.biometric_safety_issue_setup_action_title
+        )
+
+        val pendingIntent = getFingerprintSettingsPendingIntent(userId, biometricNavigationUtils)
+        val action = SafetySourceIssue.Action.Builder(
+            ACTION_SET_FINGERPRINT_UNLOCK,
+            actionTitle,
+            pendingIntent
+        ).build()
+
+        return buildSafetySourceIssue(
+            title = issueTitle,
+            subTitle = issueSubTitle,
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_INFORMATION,
+            actions = listOf(action)
+        )
+    }
+
+    private fun getCoaxFaceIssue(
+        userId: Int,
+        biometricNavigationUtils: BiometricNavigationUtils
+    ): SafetySourceIssue {
+        val issueTitle = context.getString(
+            R.string.biometric_safety_issue_coax_face_title
+        )
+        val issueSubTitle = context.getString(
+            R.string.biometric_safety_issue_coax_face_text
+        )
+        val actionTitle = context.getString(
+            R.string.biometric_safety_issue_setup_action_title
+        )
+
+        val pendingIntent = getFaceSettingsPendingIntent(userId, biometricNavigationUtils)
+        val action = SafetySourceIssue.Action.Builder(
+            ACTION_SET_FACE_UNLOCK,
+            actionTitle,
+            pendingIntent
+        ).build()
+
+        return buildSafetySourceIssue(
+            title = issueTitle,
+            subTitle = issueSubTitle,
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_INFORMATION,
+            actions = listOf(action)
+        )
+    }
+
+    private fun getCoaxAddMoreFingerprintsIssue(
+        userId: Int,
+        biometricNavigationUtils: BiometricNavigationUtils
+    ): SafetySourceIssue {
+        val issueTitle = context.getString(
+            R.string.biometric_safety_issue_coax_add_more_fingerprints_title
+        )
+        val issueSubTitle = context.getString(
+            R.string.biometric_safety_issue_coax_add_more_fingerprints_text
+        )
+        val actionTitle = context.getString(
+            R.string.biometric_safety_issue_coax_add_more_fingerprints_action_title
+        )
+
+        val pendingIntent = getFingerprintSettingsPendingIntent(userId, biometricNavigationUtils)
+        val action = SafetySourceIssue.Action.Builder(
+            ACTION_SET_FINGERPRINT_UNLOCK,
+            actionTitle,
+            pendingIntent
+        ).build()
+
+        return buildSafetySourceIssue(
+            title = issueTitle,
+            subTitle = issueSubTitle,
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_INFORMATION,
+            actions = listOf(action)
         )
     }
 
