@@ -67,6 +67,8 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
         }
 
         val recyclerView = layout.recyclerView
+        // Disable RecyclerView item animations to prevent unwanted visual flicker or jank
+        recyclerView.setItemAnimator(null)
         focusDelegate = SudRecyclerViewFocusDelegate(recyclerView)
         focusDelegate?.onRestoreInstanceState(savedInstanceState)
     }

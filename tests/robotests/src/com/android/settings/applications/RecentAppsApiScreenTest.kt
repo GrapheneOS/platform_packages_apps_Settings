@@ -30,7 +30,6 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q4
 import com.android.settings.testutils2.ApiTester
-import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.MissingPermissionException
 import com.android.settings.testutils2.Parameters
 import com.android.settingslib.metadata.preferencesapi.types.clearCache
@@ -155,7 +154,7 @@ class RecentAppsApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q4)
     fun recentAppsScreen_producesCorrectParameters() {
         val options = tester.getParameterOptions(RecentAppsApiScreen.PARAM_PACKAGE)
-        assertThat(options).containsAtLeast(testPackageName1, testPackageName2)
+        assertThat(options).containsExactly(testPackageName1, testPackageName2)
     }
 
     @Test
@@ -169,13 +168,11 @@ class RecentAppsApiScreenTest {
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q4)
-    fun getLastUsedTime_packageNotInRecents_preconditionFails() {
-        tester.initializeScreenParameters(
-            Parameters(RecentAppsApiScreen.PARAM_PACKAGE to testNotRecentPackage)
-        )
-
-        assertFailsWith<FailedPreconditionException> {
-            tester.get<Int>(RecentAppsApiScreen.KEY_LAST_USED_TIME)
+    fun initializeParameters_packageNotInRecents_throwsException() {
+        assertFailsWith<IllegalArgumentException> {
+            tester.initializeScreenParameters(
+                Parameters(RecentAppsApiScreen.PARAM_PACKAGE to testNotRecentPackage)
+            )
         }
     }
 

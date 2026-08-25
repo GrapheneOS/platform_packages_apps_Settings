@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Sistema"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"En servei"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Fora de servei"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Senyal mòbil desactivat"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Itinerància"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"No està en itinerància"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Desconnectat"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Cal fer la configuració"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Cara i empremtes digitals afegides"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Cara i empremta digital afegides"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Formes de desbloqueig"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Utilitza la cara o l\'empremta digital"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Verifica la teva identitat a les aplicacions"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Amb la cara"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Utilitza la cara per desbloquejar l\'espai privat o verificar la teva identitat, com ara quan inicies la sessió en aplicacions o aproves una compra"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Utilitzar la cara per desbloquejar l\'espai privat pot ser menys segur que un bon patró, PIN o contrasenya"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Per desbloquejar l\'espai privat, has de tenir els ulls oberts. Per obtenir els millors resultats, treu-te les ulleres de sol."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Formes de desbloqueig"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"El mateix que el bloqueig de pantalla del dispositiu"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Vols triar un bloqueig nou per a l\'espai privat?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Hauràs d\'introduir el PIN, el patró o la contrasenya del dispositiu a la pantalla següent"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Tria un bloqueig de treball"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Per a més seguretat, defineix un bloqueig de pantalla alternatiu"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Tria un mètode de bloqueig de pantalla alternatiu"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Si oblides el bloqueig de pantalla, l\'administrador de TI no el pot restablir."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Defineix-ne un altre per a la feina"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Si t\'oblides del bloqueig, demana a l\'administrador de TI que el restableixi"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Configuració del bloqueig de pantalla"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Si suprimeixes el bloqueig de pantalla, Desbloqueig facial i Desbloqueig amb empremta digital es desactivaran. Les teves dades no estaran protegides si perds el dispositiu o te\'l roben.\n\nÉs possible que les funcions i les aplicacions que requereixen autenticació, com ara la protecció antirobatori, la cartera o els pagaments sense contacte, no funcionin correctament."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Vols suprimir la protecció del perfil?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Les funcions de protecció del dispositiu no funcionaran sense el teu bloqueig de pantalla."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Les funcions de protecció del dispositiu no funcionen sense un bloqueig de pantalla.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Aquesta acció també suprimeix el model d\'empremta digital emmagatzemat al dispositiu. No podràs utilitzar la teva empremta digital per a l\'autenticació en aplicacions."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Les funcions de protecció del dispositiu no funcionen sense bloqueig de pantalla.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>El teu model facial també se suprimirà permanentment i de manera segura. No podràs utilitzar la cara per a l\'autenticació en aplicacions."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Les funcions de protecció del dispositiu no funcionen sense un bloqueig de pantalla.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Aquesta acció suprimeix el model d\'empremta digital emmagatzemat al dispositiu. El teu model facial també se suprimirà permanentment i de manera segura. No podràs utilitzar la teva cara o empremta digital per a l\'autenticació en aplicacions."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"El bloqueig de pantalla se suprimirà.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Els pagaments sense contacte no estaran disponibles.<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Estalvi de pantalla"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"estalvi de pantalla"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"No disponible; el mode d\'hora de dormir està activat"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"No està disponible ara mateix"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Utilitza l\'estalvi de pantalla"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Mentre es carrega o està acoblat a la base"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Amb el dispositiu acoblat i carregant-se"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Confirma"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancel·la"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Desa el PIN al gestor de contrasenyes"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Configuració de la protecció de la SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Sol·licita el PIN de la SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Sol·licita el PIN de l\'eSIM"</string>
@@ -1597,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"No cal el PIN per utilitzar la SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Desbloqueja el dispositiu per desbloquejar la SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Introdueix el PIN per desbloquejar la SIM"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Cal una pantalla de bloqueig per a la protecció automàtica de la SIM; ara només està disponible el mode manual."</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Introdueix el PIN per activar la protecció de la SIM"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"On pots trobar el PIN de la SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Introdueix el PIN actual de la SIM per continuar"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Desactiva la protecció introduint el PIN"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usa l\'opció de l\'operador"</string>
@@ -1613,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"El dispositiu defineix un PIN per a la SIM i desbloqueja la targeta SIM quan desbloqueges el dispositiu"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Defineix un nou PIN de la SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"El PIN de la SIM ha de tenir entre 4 i 8 dígits"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"El PIN de la SIM ha de tenir entre 4 i 8 dígits"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Torna a introduir el PIN de la SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Els PIN no coincideixen"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{El PIN no és correcte. Queda # intent.}other{El PIN no és correcte. Queden # intents.}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Punt d\'accés Wi-Fi activat, compartició de xarxa"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Punt d\'accés Wi-Fi activat"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Compartició de xarxa"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"No es pot compartir la xarxa ni utilitzar punts d\'accés Wi-Fi mentre la funció Estalvi de dades està activada"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Només punt d\'accés Wi‑Fi"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"Només USB"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Només Bluetooth"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Continua"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Patró de desbloqueig"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Requereix un patró"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Cal dibuixar el patró per desbloquejar la pantalla"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Fes que el patró sigui visible"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Privadesa del PIN millorada"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Desactiva les animacions mentre introdueixes el PIN"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Configuració d\'accessibilitat"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Pantalla, interacció, àudio"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Configuració de visió"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Pots personalitzar el dispositiu per adaptar-lo a les teves necessitats. Aquestes funcions d\'accessibilitat es poden canviar més endavant des de Configuració."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Canvia el cos de font"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Lector de pantalla"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Subtítols"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Llisca cap amunt amb 2 dits"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Llisca cap amunt amb 3 dits"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Botó d\'accessibilitat"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Toca el botó flotant"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Gest d\'accessibilitat"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Toca el botó d\'accessibilitat <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> a la part inferior de la pantalla. Per canviar d\'una funció a una altra, mantén premut el botó d\'accessibilitat."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Llisca cap amunt des de la part inferior de la pantalla. Per canviar d\'una funció a una altra, llisca cap amunt i mantén premut.}other{Llisca cap amunt amb # dits des de la part inferior de la pantalla. Per canviar d\'una funció a una altra, llisca cap amunt amb # dits i mantén premut.}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Configuració ràpida"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Llisca cap avall des de la part superior de la pantalla}other{Llisca cap avall amb # dits des de la part superior de la pantalla}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Llisca cap avall des de la part superior de la pantalla. Aquesta drecera estarà disponible quan acabis de configurar el dispositiu.}other{Llisca cap avall amb # dits des de la part superior de la pantalla. Aquesta drecera estarà disponible quan acabis de configurar el dispositiu.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tecla de la fila superior"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Prem la tecla d\'accessibilitat a la fila superior del teclat"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"tecla de la fila superior"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Configuració ràpida"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tecles de volum"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tecles de volum"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Mantén premudes les dues tecles de volum"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Fes triple toc"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Toca ràpidament la pantalla tres vegades. Aquesta acció pot alentir el dispositiu."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"fer triple toc"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Més informació sobre els gestos i el botó d\'accessibilitat"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"S\'està utilitzant el botó d\'accessibilitat. El gest no està disponible amb la navegació amb 3 botons."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Accedeix ràpidament a les funcions d\'accessibilitat"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Per començar&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Ves a la configuració d\'accessibilitat.&lt;br/&gt; {1,number,integer}. Selecciona una funció i, a continuació, la drecera.&lt;br/&gt; {2,number,integer}. Tria el botó per accedir a la funció.&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Ubicació"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Flotant sobre altres aplicacions"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Barra de navegació"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 segons"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minut"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minuts"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Temps per actuar"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Sobre el temps per actuar"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Més informació sobre el temps per actuar"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Aquesta preferència de temps no s\'admet en totes les aplicacions"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Tria durant quant de temps vols que es mostrin els missatges temporals que et demanen que duguis a terme una acció"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Retard de Mantén premut"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Controla la intensitat de la vibració segons l\'ús"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Activat / Controla els nivells de vibració per a trucades, notificacions i alarmes"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Desactivat / Controla els nivells de vibració per a trucades, notificacions i alarmes"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"L\'opció de configuració s\'ha desactivat perquè el dispositiu està en silenci"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Trucades"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Notificacions i alarmes"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Respostes hàptiques interactives"</string>
@@ -2928,7 +2916,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Atenuació extra de la pantalla"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Drecera de l\'atenuació extra"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Sobre l\'atenuació extra"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Atenua la pantalla per llegir més còmodament"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Intensitat"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Més tènue"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Més brillant"</string>
@@ -3140,7 +3127,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Desglossament des de l\'última càrrega completa"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Última càrrega completa"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Durada aproximada de la càrrega completa"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"La durada de la bateria restant és aproximada i pot variar en funció de l\'ús"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Ús de la bateria"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Sense ús des de la darrera càrrega completa"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Sense ús durant les 24 darreres hores"</string>
@@ -3162,13 +3148,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Segons la teva rutina"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"S\'activarà segons la teva rutina"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"Segons el percentatge"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"L\'estalvi de bateria s\'activa si és probable que et quedis sense bateria abans de la càrrega habitual següent"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"S\'activarà quan quedi un <xliff:g id="PERCENT">%1$s</xliff:g> de bateria"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Defineix una programació"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Allarga la durada de la bateria"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Desactiva quan estigui carregada"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Desactiva quan arribi al <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Estalvi de bateria es desactiva quan el nivell supera el <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Activa"</string>
@@ -3248,15 +3232,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Fons"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"Primer pla"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"A la memòria cau"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Entrada i sortida de veu"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Configuració d\'entrada i sortida de veu"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Cerca per veu"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Configuració de l\'entrada de veu"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Entrada de veu"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Serveis d\'entrada de veu"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Paraula d\'activació i interacció completes"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Conversió de parla a text simple"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Aquest servei d\'entrada de veu podrà supervisar sempre la veu i controlar les aplicacions compatibles amb l\'entrada de veu en nom teu. Procedeix de l\'aplicació <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Vols activar l\'ús d\'aquest servei?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Configuració del reconeixement al dispositiu"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Reconeixement al dispositiu"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Reconeixement de parla al dispositiu"</string>
@@ -3297,10 +3275,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protecció de xarxes 2G evita les xarxes 2G, que són menys segures. Això pot limitar la connectivitat en alguns llocs. El 2G sempre es permet per a les trucades d\'emergència, però és possible que no es connectin si utilitzes la itinerància internacional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protecció de xarxes 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Consulta els esdeveniments de seguretat de la connexió de xarxa mòbil"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Informació sobre els esdeveniments de seguretat de xarxes"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informació de seguretat de <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Aquí tens un resum dels xifratges d\'encriptació de la connexió actual a través d\'aquesta SIM. Si mai no s\'ha establert una connexió amb una generació de xarxa determinada, és possible que faltin xifratges."</string>
@@ -3318,65 +3294,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transferència de dades (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Xifratge: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerificació: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Connectat a una xarxa encriptada"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Cronologia de seguretat de xarxes"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"S\'han detectat esdeveniments de seguretat a les connexions de xarxa mòbil."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Totes les SIM"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Registre desconegut sospitós"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Registre d\'IMSI sospitós"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Registre d\'IMEI sospitós"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Registre de SUCI sospitós"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Element desconegut registrat"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI registrat"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI registrat"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI registrat"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"T\'has connectat a una xarxa sense encriptació"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Versió inferior de la xarxa"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Canvi de la xarxa a 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Canvi de la xarxa a 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Canvi de la xarxa a 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Bloqueig de la torre de telecomunicacions"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Bloqueig del servei de dades mòbils"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Activitat sospitosa de la torre de telecomunicacions"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Interferència de la xarxa"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Seguiment de la ubicació"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS no verificat"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Alerta d\'emergència no verificada"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"ja no es detecta."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"detectat."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"detectat i bloquejat."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"s\'ha detectat i evitat."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"s\'ha detectat i evitat."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"No hi ha esdeveniments de seguretat recents."</string>
     <string name="today" msgid="4745902324209127449">"Avui"</string>
     <string name="yesterday" msgid="1333394122332676491">"Ahir"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Encriptació"</string>
@@ -3862,6 +3809,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Brillantor, color, tema fosc, pantalla de bloqueig, text, pantalla connectada"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Brillantor, color, tema fosc, pantalla de bloqueig, text, funció tàctil, pantalla connectada"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Selecció de teclat, eines"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Actualitzacions de microprogramari"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Actualitzacions disponibles"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{No hi ha actualitzacions disponibles}=1{Hi ha # actualització disponible}other{Hi ha # actualitzacions disponibles}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Velocitat del cursor, personalització dels botons, desplaçament"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volum, altaveus, micròfons"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Personalització del cursor, accions en fer clic, desplaçament"</string>
@@ -3929,7 +3879,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"aplicacions, predeterminades"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"ignorar les optimitzacions, migdiada, aplicacions inactives"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"vibrant, RGB, sRGB, color, natural, estàndard"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, resolució, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"color, temperatura, D65, D73, blanc, groc, blau, càlid, fred"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"fer lliscar el dit per desbloquejar, contrasenya, patró, PIN"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"fixació de pantalla"</string>
@@ -4331,7 +4280,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Sense so ni vibració"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Sense so ni vibració i es mostren més avall a la secció de converses"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Poden sonar o vibrar en funció de la configuració del dispositiu"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Quan el dispositiu estigui desbloquejat, mostra les notificacions en forma de bàner a la part superior de la pantalla"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Totes les notificacions de: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Totes les notificacions de <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Aproximadament # notificació per dia}other{Aproximadament # notificacions per dia}}"</string>
@@ -4637,7 +4585,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Activat"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Desactivat"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Fixació d\'aplicacions"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"La fixació d\'aplicacions permet mantenir l\'aplicació actual visible fins que es deixa de fixar. Aquesta funció serveix, per exemple, perquè un amic de confiança pugui jugar a un joc concret."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Quan una aplicació està fixada, és possible que l\'aplicació fixada pugui obrir altres aplicacions i que es pugui accedir a dades personals. \n\nPer utilitzar la fixació d\'aplicacions: 	\n{0,number,integer}. Activa la fixació d\'aplicacions. 	\n{1,number,integer}. Obre Aplicacions recents. 	\n{2,number,integer}. Toca la icona de l\'aplicació a la part superior de la pantalla i, a continuació, toca Fixa."</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Quan una aplicació està fixada, és possible que l\'aplicació fixada pugui obrir altres aplicacions i que es pugui accedir a dades personals. \n\nSi vols compartir el teu dispositiu amb algú de manera segura, prova d\'utilitzar un usuari convidat. \n\nPer utilitzar la fixació d\'aplicacions: 	\n{0,number,integer}. Activa la fixació d\'aplicacions. 	\n{1,number,integer}. Obre Aplicacions recents. 	\n{2,number,integer}. Toca la icona de l\'aplicació a la part superior de la pantalla i, a continuació, toca Fixa."</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Quan es fixa una aplicació: \n\n•		És possible que es pugui accedir a dades personals \n		(com ara els contactes i el contingut dels correus electrònics). \n•		És possible que l\'aplicació fixada pugui obrir altres aplicacions. \n\nUtilitza la fixació d\'aplicacions només amb gent de confiança."</string>
@@ -4804,6 +4751,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Registres de resum"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Mostra el resum"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Registres d\'Assist. proactiva"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Baixa"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"S\'estan baixant els registres…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"S\'han baixat els registres"</string>
@@ -4813,6 +4766,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Error en carregar les metadades dels registres"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"No s\'ha pogut actualitzar l\'estat del registre"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"No s\'han pogut esborrar els registres"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"No hi ha cap registre disponible"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Vols canviar al registre detallat?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"El registre detallat captura dades sense tractar exhaustives que poden incloure informació sensible"</string>
@@ -4821,6 +4776,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Si desactives el registre, els registres actuals se suprimiran."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Desactiva"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Resum de la consulta"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Desconegut"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Actor"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Tipus d\'entrada"</string>
@@ -4836,6 +4813,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Quan els registres superen els 100 MB, els més nous substitueixen els més antics.\n\nDarrera entrada: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nMida del fitxer: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"No s\'ha registrat cap entrada al registre"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Toca per activar"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Toca dos cops un punt de la pantalla per activar el dispositiu"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Obertura d\'enllaços"</string>
@@ -4933,7 +4914,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Permet que l\'aplicació d\'assistència accedeixi a una imatge de la pantalla"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Fes centellejar la pantalla"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Fes centellejar les vores de la pantalla quan l\'aplicació d\'assistència accedeix al text de la pantalla o a una captura de pantalla"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Les aplicacions d\'assistència et poden ajudar en funció de la informació que es mostri a la pantalla. Algunes aplicacions admeten tant el menú d\'aplicacions com els serveis d\'entrada de veu per oferir-te una assistència integrada."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Ús mitjà de la memòria"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Ús màxim de la memòria"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Ús de la memòria"</string>
@@ -5057,7 +5037,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Gira el canell dues vegades per obrir l\'aplicació Càmera"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Mida de visualització"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Amplia-ho o redueix-ho tot"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"densitat de pantalla, zoom de pantalla, escala, mida"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Previsualització"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Redueix la mida de visualització"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Augmenta la mida de visualització"</string>
@@ -5370,15 +5349,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"accessibilitat"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Llisca cap avall per"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Utilitza la drecera per"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Fes baixar la meitat superior de la pantalla per facilitar la navegació amb una mà"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Com pots fer servir el mode d\'una mà"</b>\n" • Assegura\'t que la navegació amb gestos estigui seleccionada a la configuració de navegació del sistema.\n • Llisca cap avall a prop de l\'extrem inferior de la pantalla."</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Posar la pantalla al teu abast"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"La part superior de la pantalla es mourà perquè estigui a l\'abast del polze."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Mostrar les notificacions"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Es mostraran notificacions i opcions de configuració."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Per veure l\'hora, les notificacions i altres dades, fes doble toc a la pantalla."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Activa la pantalla"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Per veure l\'hora, les notificacions i altres dades, toca la pantalla."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Emergència SOS"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Utilitza Emergència SOS"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Prem el botó d\'engegada ràpidament 5 vegades o més per iniciar les accions de més avall"</string>
@@ -5730,7 +5706,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"subscripció"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Registre automàtic…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Vols permetre la itinerància de dades?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Contacta amb el proveïdor de xarxa per saber els preus."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"El mode de xarxa <xliff:g id="NETWORKMODEID">%1$d</xliff:g> no és vàlid. Ignora."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Connectivitat per satèl·lit"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Envia i rep missatges de text per satèl·lit. S\'inclou amb el teu compte."</string>
@@ -5750,10 +5725,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Si no tens una xarxa mòbil, veuràs una opció per utilitzar el satèl·lit."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"Quan el telèfon es connecti a un satèl·lit"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Segueix els passos per connectar-te al satèl·lit"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Pots enviar missatges de text a qualsevol persona, inclosos els serveis d\'emergències, i utilitzar les aplicacions compatibles. El telèfon es tornarà a connectar a una xarxa mòbil quan estigui disponible."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Pots enviar missatges de text a qualsevol persona, inclosos els serveis d\'emergències, i utilitzar dades per a les aplicacions. El telèfon es tornarà a connectar a una xarxa mòbil quan estigui disponible."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Pots enviar missatges de text a qualsevol persona, inclosos els serveis d\'emergències. El telèfon es tornarà a connectar a una xarxa mòbil quan estigui disponible."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"Un cop el telèfon s\'hagi connectat, podràs enviar missatges de text a qualsevol persona, inclosos els serveis d\'emergències."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Nota important"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"La connectivitat per satèl·lit pot tardar més i només està disponible en algunes zones."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Les condicions meteorològiques i determinades estructures poden afectar la connexió per satèl·lit."</string>
@@ -5772,9 +5743,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Utilitza la connectivitat per satèl·lit"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"L\'ús d\'aplicacions compatibles s\'inclou amb el teu compte"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Les dades de totes les aplicacions s\'inclouen amb el teu compte"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Aplicacions admeses al telèfon"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Mostra totes les aplicacions que admet el satèl·lit"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Aplicacions admeses al telèfon"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"No es pot afegir una SIM"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"Finalitza la connexió per satèl·lit abans d\'afegir una SIM"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Hi ha hagut un error. No s\'ha pogut commutar la connectivitat per satèl·lit a activada o desactivada."</string>
@@ -5997,7 +5966,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Accedeix a l\'assistent digital"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Accedeix al menú d\'engegada"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Per utilitzar aquesta opció, has de definir un bloqueig de pantalla"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Menú d\'engegada:\nPrem el botó d\'engegada i el d\'apujar el volum a la vegada"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Impedeix els sons:\nPrem un botó de volum per fer servir la drecera"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Durada de la pulsació"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Ajusta la sensibilitat triant quant de temps cal mantenir premut el botó d\'engegada"</string>
@@ -6033,7 +6001,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Permet les superposicions de pantalla a Configuració"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Permet que les aplicacions que poden mostrar-se sobre altres aplicacions se superposin a les pantalles de Configuració"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Permet el mòdem simulat"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Permet que aquest dispositiu executi el servei del mòdem simulat per fer proves d\'instrumentació. No activis aquesta opció durant l\'ús normal del telèfon."</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Desactiva les proteccions de compartició de pantalla"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Desactiva les proteccions del sistema per a contingut sensible d\'aplicacions a les pròximes sessions de compartició de pantalla"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Multimèdia"</string>
@@ -6264,7 +6231,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Sobre les notificacions amb flaix"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Desactivat / Rep alertes amb el flaix de la càmera o de la pantalla per a les notificacions i les alarmes"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Activat / Rep alertes amb el flaix de la càmera o de la pantalla per a les notificacions i les alarmes"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Encén el flaix de la càmera o il·lumina la pantalla quan rebis notificacions o quan sonin alarmes"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Il·lumina la pantalla quan rebis notificacions o quan sonin alarmes"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Utilitza les notificacions amb flaix amb precaució si ets sensible a la llum"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"flaix, llum, deficiències auditives, pèrdua de so"</string>
@@ -6339,7 +6305,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Nom"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Contrasenya"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Millora la compatibilitat"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Ajuda que es connectin alguns dispositius, com ara audiòfons, reduint la qualitat de l\'àudio"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Desactiva la compartició d\'àudio per canviar la configuració"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Escolta àudio a prop"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"La compartició d\'àudio admet Auracast™"</string>
@@ -6377,7 +6342,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Deixaràs de compartir àudio amb els auriculars connectats"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Connecta"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"S\'ha aturat la compartició d\'àudio"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Connecta un dispositiu compatible"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Canvia a <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"S\'està iniciant el flux d\'àudio…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Comparteix amb <xliff:g id="DEVICE_NAME">%1$s</xliff:g>…"</string>
@@ -6463,8 +6427,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"On es poden desar els contactes"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Encercla per cercar"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Mantén premut el botó d\'inici o l\'ansa de navegació per cercar utilitzant el contingut de la pantalla."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Mantén premut el botó d\'acció de la barra de tasques o prem la tecla d\'acció + A per cercar utilitzant el contingut de la pantalla"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Configura els detalls del dispositiu."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Controls parentals"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Regles digitals bàsiques i límits de temps de pantalla"</string>
@@ -6713,12 +6676,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Cal un bloqueig de pantalla"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Abans de configurar el bloqueig d\'aplicacions, afegeix un PIN, un patró o una contrasenya al dispositiu"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Activa el bloqueig de pantalla"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Afegeix Desbloqueig amb empremta digital o Desbloqueig facial"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Afegeix Desbloqueig amb empremta digital"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Afegeix Desbloqueig facial"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Accedeix a les aplicacions bloquejades de manera segura i ràpida"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Afegeix"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"No, gràcies"</string>
@@ -6749,12 +6709,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"El desbloqueig automàtic no està disponible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Cal un bloqueig de pantalla per utilitzar la protecció de la SIM amb desbloqueig automàtic. Tot i així, pots utilitzar el desbloqueig manual per protegir la SIM."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Difusió de missatges de veu"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privat"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Si actives aquesta opció, els usuaris hauran d\'introduir una contrasenya"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Nom de la difusió"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Contrasenya"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Micròfon del dispositiu"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Micròfon amb cable"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Difusió de missatges de veu"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"La contrasenya ha de tenir entre 4 i 16 caràcters i només pot contenir lletres, números i símbols"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Inicia la difusió"</string>
@@ -6784,8 +6753,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"S\'aplica a vehicles, televisors i altres dispositius sense autenticació biomètrica"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"L\'automatització de pantalla multidispositiu t\'ajuda a completar tasques al dispositiu fins i tot quan està bloquejat.\nEn el cas dels dispositius sense autenticació biomètrica, com ara alguns televisors i vehicles, pots requerir que el dispositiu estigui desbloquejat. Per a la teva seguretat, pots "<annotation id="link">"canviar el límit de temps"</annotation>" en qualsevol moment."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Identificador de l\'emissió: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Fluxos d\'àudio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Toca per escoltar Auracast amb auriculars LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"No hi ha cap flux d\'àudio a prop"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Contrasenya"</string>
@@ -6796,8 +6764,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth desactivat"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"S\'està escoltant <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"S\'està escoltant"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Aquest dispositiu no admet la compartició d\'àudio"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"No s\'ha pogut obrir la configuració"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Error"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"S\'ha afegit un flux d\'àudio"</string>
@@ -6813,9 +6780,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Tria quines aplicacions pot utilitzar Assistència proactiva per fer suggeriments"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Aplicacions que pot utilitzar Assistència proactiva"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Detalls de la botiga"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"Aquesta botiga d\'aplicacions està registrada a Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Informació de la botiga"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Condicions, polítiques i servei d\'assistència de la botiga"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"Aquesta botiga d\'aplicacions està registrada a Android i pot instal·lar i gestionar aplicacions al dispositiu. El desenvolupador gestiona totes les ressenyes, baixades i actualitzacions de l\'aplicació"</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Més informació"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

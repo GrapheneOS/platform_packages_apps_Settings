@@ -57,6 +57,7 @@ import com.android.settings.accounts.ManageAccountsScreen
 import com.android.settings.accounts.ManagedProfileApiScreen
 import com.android.settings.applications.AppDashboardScreen
 import com.android.settings.applications.AppStorageSettingsScreenApi
+import com.android.settings.applications.RecentAppsApiScreen
 import com.android.settings.applications.contacts.ContactsStorageApiScreen
 import com.android.settings.applications.intentpicker.AppLaunchApiScreen
 import com.android.settings.applications.managedomainurls.OpeningLinksApiScreen
@@ -563,13 +564,11 @@ private fun getCatalystScreenConfigs() =
             screenKey = SupervisionManageAllAppsScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
-        /*
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = RecentAppsApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
-        */
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = StoragePreferenceScreen.KEY,

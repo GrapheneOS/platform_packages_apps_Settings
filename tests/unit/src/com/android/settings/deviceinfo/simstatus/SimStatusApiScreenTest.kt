@@ -31,7 +31,6 @@ import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.Parameters
 import com.google.common.truth.Truth.assertThat
-import kotlinx.coroutines.flow.flowOf
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -130,9 +129,7 @@ class SimStatusApiScreenTest {
     fun getServiceState_returnsValue() {
         val info =
             SimStatusDialogRepository.SimStatusDialogInfo(serviceState = SimServiceState.IN_SERVICE)
-        mockSimStatusDialogRepository.stub {
-            on { simStatusDialogInfoBySlotFlow(any()) } doReturn flowOf(info)
-        }
+        mockSimStatusDialogRepository.stub { on { getSimStatusDialogInfo(any()) } doReturn info }
 
         val result =
             tester.get<Int>(
@@ -146,9 +143,7 @@ class SimStatusApiScreenTest {
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getSignalStrengthDbm_returnsValue() {
         val info = SimStatusDialogRepository.SimStatusDialogInfo(signalStrengthDbm = -82)
-        mockSimStatusDialogRepository.stub {
-            on { simStatusDialogInfoBySlotFlow(any()) } doReturn flowOf(info)
-        }
+        mockSimStatusDialogRepository.stub { on { getSimStatusDialogInfo(any()) } doReturn info }
 
         val result =
             tester.get<Int>(
@@ -162,9 +157,7 @@ class SimStatusApiScreenTest {
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getSignalStrengthAsu_returnsValue() {
         val info = SimStatusDialogRepository.SimStatusDialogInfo(signalStrengthAsu = 58)
-        mockSimStatusDialogRepository.stub {
-            on { simStatusDialogInfoBySlotFlow(any()) } doReturn flowOf(info)
-        }
+        mockSimStatusDialogRepository.stub { on { getSimStatusDialogInfo(any()) } doReturn info }
 
         val result =
             tester.get<Int>(
@@ -179,9 +172,7 @@ class SimStatusApiScreenTest {
     fun getVoiceNetworkType_returnsValue() {
         val info =
             SimStatusDialogRepository.SimStatusDialogInfo(voiceNetworkType = SimNetworkType.LTE)
-        mockSimStatusDialogRepository.stub {
-            on { simStatusDialogInfoBySlotFlow(any()) } doReturn flowOf(info)
-        }
+        mockSimStatusDialogRepository.stub { on { getSimStatusDialogInfo(any()) } doReturn info }
 
         val result =
             tester.get<String>(
@@ -196,9 +187,7 @@ class SimStatusApiScreenTest {
     fun getDataNetworkType_returnsValue() {
         val info =
             SimStatusDialogRepository.SimStatusDialogInfo(dataNetworkType = SimNetworkType.NR)
-        mockSimStatusDialogRepository.stub {
-            on { simStatusDialogInfoBySlotFlow(any()) } doReturn flowOf(info)
-        }
+        mockSimStatusDialogRepository.stub { on { getSimStatusDialogInfo(any()) } doReturn info }
 
         val result =
             tester.get<String>(
@@ -212,9 +201,7 @@ class SimStatusApiScreenTest {
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getRoaming_returnsValue() {
         val info = SimStatusDialogRepository.SimStatusDialogInfo(isRoaming = true)
-        mockSimStatusDialogRepository.stub {
-            on { simStatusDialogInfoBySlotFlow(any()) } doReturn flowOf(info)
-        }
+        mockSimStatusDialogRepository.stub { on { getSimStatusDialogInfo(any()) } doReturn info }
 
         val result =
             tester.get<Boolean>(
@@ -228,9 +215,7 @@ class SimStatusApiScreenTest {
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getIccid_returnsValue() {
         val info = SimStatusDialogRepository.SimStatusDialogInfo(iccid = "1234567890")
-        mockSimStatusDialogRepository.stub {
-            on { simStatusDialogInfoBySlotFlow(any()) } doReturn flowOf(info)
-        }
+        mockSimStatusDialogRepository.stub { on { getSimStatusDialogInfo(any()) } doReturn info }
 
         val result =
             tester.get<String>(

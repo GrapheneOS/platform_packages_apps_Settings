@@ -1866,13 +1866,13 @@
     <!-- Title of the dialog shown when the user removes the device lock [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_title">Remove screen lock?</string>
     <!-- Message shown in the dialog when removing screen lock. [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_warning_content_screen_lock">If you remove your screen lock, your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <string name="unlock_disable_warning_content_screen_lock">If you remove your screen lock, your data may be easier for others to access.\n\nFeatures and apps that require authentication may not work properly. These may include theft protection, your wallet, or tap to pay.</string>
     <!-- Message shown in the dialog when removing screen lock and face unlock. [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_warning_content_face">If you remove your screen lock, Face Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <string name="unlock_disable_warning_content_face">If you remove your screen lock, Face Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
     <!-- Message shown in the dialog when removing screen lock and fingerprint unlock. [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_warning_content_fingerprint">If you remove your screen lock, Fingerprint Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <string name="unlock_disable_warning_content_fingerprint">If you remove your screen lock, Fingerprint Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
     <!-- Message shown in the dialog when removing screen lock, face, and fingerprint unlock. [CHAR LIMIT=NONE] -->
-    <string name="unlock_disable_warning_content_face_fingerprint">If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data won\u2019t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
+    <string name="unlock_disable_warning_content_face_fingerprint">If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly.</string>
     <!-- Title of the dialog shown when the user removes the profile lock [CHAR LIMIT=NONE] -->
     <string name="unlock_disable_frp_warning_title_profile">Remove profile protection?</string>
 
@@ -2244,6 +2244,10 @@
     <string name="wireless_display_no_devices_found">No wireless displays</string>
     <!-- Description shown when no wireless displays are found during scanning, instructing the user [CHAR LIMIT=NONE] -->
     <string name="wireless_display_no_devices_found_summary">Check that your display is nearby and on the same Wi-Fi network</string>
+    <!-- Status summary for available wireless displays [CHAR LIMIT=40] -->
+    <string name="wireless_display_available">Available</string>
+    <!-- Status summary for connecting wireless displays [CHAR LIMIT=40] -->
+    <string name="wireless_display_connecting">Connecting</string>
 
     <!-- Built-in display settings category. Appears in External displays and Connected Displays fragments. -->
     <string name="builtin_display_settings_category">Built-in display</string>
@@ -3691,7 +3695,7 @@
     <!-- Dialog for showing the platform-managed PIN, title. [CHAR LIMIT=40] -->
     <string name="sim_display_platform_managed_pin">Your SIM is now protected</string>
     <!-- Dialog for showing the platform-managed PIN, text. [CHAR LIMIT=NONE] -->
-    <string name="sim_platform_managed_pin_value">Your SIM is protected with PIN <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>.\n\nYou can view the PIN anytime in the SIM protection settings.</string>
+    <string name="sim_platform_managed_pin_value">Your SIM is protected with PIN <xliff:g id="generated_sim_pin" example="4820">%1$s</xliff:g>.\n\nYou can view the PIN anytime in SIM protection settings. It\u2019s recommended you also keep a written copy in a safe place, in case you don\u2019t have access to your device.\n\nYou can also save the SIM PIN to your password manager. Note you\u2019ll be asked to save the PIN as a password for Settings and will need to copy the PIN when you need it.</string>
     <!-- Dialog for showing the platform-managed PIN, text when there's a failure. [CHAR LIMIT=NONE] -->
     <string name="sim_platform_managed_pin_failure">Failed getting PIN</string>
     <!-- Dialog for viewing the platform-managed PIN, title. [CHAR LIMIT=40] -->
@@ -9901,9 +9905,9 @@
     <string name="digital_assistant_category">Digital assistant</string>
 
     <!-- Title for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=60] -->
-    <string name="status_bar_agent_icon_title">Show assistant agent in status bar</string>
+    <string name="status_bar_agent_icon_title">Digital assistant in status bar</string>
     <!-- Summary for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
-    <string name="status_bar_agent_icon_summary">Allow assistant agent to display task progress and updates in the status bar</string>
+    <string name="status_bar_agent_icon_summary">Show or hide the icon and updates from your default digital assistant at the top of your screen</string>
 
     <string name="status_bar_agent_icon_precondition" translatable="false">Requires that the Agent Task feature be supported by the device.</string>
     <string name="status_bar_agent_icon_unsupported" translatable="false">The Agent Task feature is not supported on this device.</string>
@@ -12259,6 +12263,8 @@
     <string name="in_call_restricted_summary">These settings cannot be changed during an active call.</string>
     <!-- Warning text for when installing apps from unknown sources [CHAR LIMIT=NONE] -->
     <string name="install_apps_from_unknown_sources_warning">Allowing this source to install apps may put your device and data at risk.</string>
+    <!-- Updated title for settings screen for controlling apps that can install other apps on device, replacing install_other_apps [CHAR LIMIT=50] -->
+    <string name="install_apps">Install apps</string>
 
     <!-- Title of setting that controls gesture to open camera [CHAR LIMIT=40] -->
     <string name="camera_gesture_title">Double twist for camera</string>
@@ -16158,6 +16164,8 @@
     <string name="supervision_available_apps_title">Available apps &amp; services</string>
     <!--Title displayed on supervisor view of supervision dashboard to show parent apps. [CHAR LIMIT=NONE]-->
     <string name="supervision_parent_apps_title">Your parent apps</string>
+    <!-- Content description for the parent apps preference in the supervision dashboard. [CHAR LIMIT=NONE]-->
+    <string name="supervision_parent_apps_link_content_description">Opens in a different app</string>
 
     <!-- Auth method chooser dialog title text. [CHAR LIMIT=80] -->
     <string name="supervision_approval_method_chooser_title">Choose a verification method</string>

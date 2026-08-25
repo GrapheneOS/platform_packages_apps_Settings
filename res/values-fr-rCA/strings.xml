@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Système"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"En service"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Hors service"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Signal radio désactivé"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Itinérance"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Pas en itinérance"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Déconnecté"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Configuration requise"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Empreintes digitales et visage ajoutés"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Empreinte digitale et visage ajoutés"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Méthodes de déverrouillage"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Utiliser le visage ou l\'empreinte digitale pour"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Confirmer votre identité dans les applis"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Utilisation du visage"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Utilisez votre visage pour déverrouiller votre espace privé ou confirmer qu\'il s\'agit bien de vous, par exemple pour vous connecter à des applis ou approuver un achat"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"L\'utilisation de votre visage pour déverrouiller votre espace privé peut être moins sûre qu\'un schéma, un NIP ou un mot de passe fort"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Pour déverrouiller l\'espace privé, vous devez avoir les yeux ouverts. Pour obtenir des résultats optimaux, retirez les lunettes de soleil."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Méthodes de déverrouillage"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Identique au verrouillage de l\'écran de l\'appareil"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Choisir un nouveau verrouillage pour l\'espace privé?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Vous devrez saisir le NIP, le schéma ou le mot de passe de votre appareil sur l\'écran suivant"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Choisir nouveau verrouillage prof."</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Pour une protection accrue, configurez une méthode secondaire pour verrouiller l\'écran"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Choisissez votre méthode secondaire de verrouillage d\'écran"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Si vous oubliez votre code de verrouillage, votre admin. informatique ne pourra pas le réinitialiser."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Définir un code de verrouillage distinct pour le profil professionnel"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Si vous oubliez ce verrouillage, demandez à votre administrateur informatique de le réinitialiser"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Paramètres de verrouillage de l\'écran"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Si vous retirez le verrouillage de l\'écran, le Déverrouillage par reconnaissance faciale et le Déverrouillage par empreinte digitale seront désactivés. Vos données ne seront pas protégées si votre appareil est perdu ou volé.\n\nLes fonctionnalités et les applis qui nécessitent une authentification, comme la protection contre le vol, votre portefeuille ou le paiement sans contact, peuvent ne pas fonctionner correctement."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Supprimer la protection du profil?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Les fonctionnalités de protection de l\'appareil ne fonctionneront pas sans votre verrouillage d\'écran."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Les fonctionnalités de protection de l\'appareil ne fonctionneront pas sans votre verrouillage d\'écran.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Cette fonctionnalité supprime également le modèle d\'empreinte digitale stocké sur votre appareil. Vous ne pourrez pas utiliser votre empreinte digitale pour vous authentifier dans les applis."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Les fonctionnalités de protection de l\'appareil ne fonctionneront pas sans votre verrouillage d\'écran.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Votre modèle facial sera également supprimé définitivement de façon sécurisée. Vous ne pourrez pas utiliser votre visage pour vous authentifier dans les applis."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Les fonctionnalités de protection de l\'appareil ne fonctionneront pas sans votre verrouillage d\'écran.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Cette fonctionnalité supprime le modèle d\'empreinte digitale stocké sur votre appareil. Votre modèle facial sera également supprimé définitivement de façon sécurisée. Vous ne pourrez pas utiliser votre visage ni votre empreinte digitale pour vous authentifier dans les applis."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Le verrouillage de l\'écran sera retiré.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Le paiement sans contact ne sera pas accessible.<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Écran de veille"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"écran de veille"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Cette fonctionnalité n\'est pas accessible parce que le mode Nuit est activé"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Non disponible pour le moment"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Utiliser l\'écran de veille"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Pendant la charge ou sur la station d\'accueil"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Durant la recharge sur la station"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Confirmer"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Annuler"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Enregistrer NIP au gest. de mots de passe"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Paramètres de protection de la carte SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Exigez le NIP de la carte SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Exiger le NIP de la carte eSIM"</string>
@@ -1597,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Le NIP n\'est pas requis pour utiliser la carte SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Déverrouillez l\'appareil pour déverrouiller la carte SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Entrez le NIP pour déverrouiller la carte SIM"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Écran de verrouillage requis pour la protection automatique de la carte SIM; la protection manuelle est la seule option disponible pour le moment"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Entrer le NIP pour activer la protection de la carte SIM"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Où trouver le NIP de votre carte SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Entrez le NIP actuel de votre carte SIM pour continuer"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Entrer NIP pour désact. prot. carte SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Utiliser les paramètres par défaut de l\'opérateur"</string>
@@ -1613,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Votre appareil définit un NIP de carte SIM et déverrouille la carte SIM lorsque vous déverrouillez l\'appareil"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Définir un nouveau NIP pour la carte SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Le NIP de la carte SIM doit comporter de quatre à huit chiffres"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"Le NIP de la carte SIM doit comporter de quatre à huit chiffres"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Entrer à nouveau le NIP de votre carte SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Les NIP ne correspondent pas"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{NIP incorrect. Il vous reste # tentative.}one{NIP incorrect. Il vous reste # tentative.}other{NIP incorrect. Il vous reste # tentatives.}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Point d\'accès sans fil activé, partage de connexion"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Point d\'accès sans fil activé"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Partage de connexion"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"Impossible de partager la connexion ou d\'utiliser des points d\'accès mobiles lorsque la fonction Économiseur de données est activée"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Point d\'accès sans fil uniquement"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"USB uniquement"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Bluetooth uniquement"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Continuer"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Schéma de déverrouillage"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Schéma obligatoire"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Dessiner un schéma pour déverrouiller l\'écran"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Faire apparaître le schéma"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Confidentialité accrue du NIP"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Désactivez les animations lors de la saisie du NIP"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Paramètres d\'accessibilité"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Écran, interaction, audio"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Paramètres de visibilité"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Vous pouvez personnaliser cet appareil en fonction de vos besoins. Vous pourrez modifier ces fonctionnalités d\'accessibilité plus tard dans les paramètres."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Modifier la taille de la police"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Lecteur d\'écran"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Sous-titres"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Balayer l\'écran vers le haut avec deux doigts"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Balayez l\'écran vers le haut avec trois doigts"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Bouton d\'accessibilité"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Touchez le bouton flottant."</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Geste d\'accessibilité"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Touchez le bouton d\'accessibilité <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> au bas de l\'écran. Pour basculer entre les fonctionnalités, maintenez le doigt sur le bouton d\'accessibilité."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Balayez l\'écran vers le haut. Pour basculer entre les fonctionnalités, balayez l\'écran vers le haut et maintenez le doigt en place.}one{Balayez l\'écran vers le haut avec # doigt. Pour basculer entre les fonctionnalités, balayez l\'écran vers le haut avec # doigt et maintenez-le en place.}other{Balayez l\'écran vers le haut avec # doigts. Pour basculer entre les fonctionnalités, balayez l\'écran vers le haut avec # doigts et maintenez-les en place.}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Paramètres rapides"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Balayez l\'écran du haut vers le bas}one{Balayez l\'écran du haut vers le bas avec # doigt}other{Balayez l\'écran du haut vers le bas avec # doigts}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Balayez l\'écran du haut vers le bas. Ce raccourci sera accessible quand vous aurez terminé de configurer l\'appareil.}one{Balayez l\'écran du haut vers le bas avec # doigt. Ce raccourci sera accessible quand vous aurez terminé de configurer l\'appareil.}other{Balayez l\'écran du haut vers le bas avec # doigts. Ce raccourci sera accessible quand vous aurez terminé de configurer l\'appareil.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Touche de la rangée supérieure"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Appuyer sur la touche d\'accessibilité dans la rangée supérieure du clavier"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"touche de la rangée supérieure"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Paramètres rapides"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Touches de volume"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"touches de volume"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Maintenez les deux touches de volume enfoncées."</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Touchez trois fois"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Touchez rapidement l\'écran trois fois. Cela pourrait ralentir votre appareil."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"toucher trois fois"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"En savoir plus sur le bouton d\'accessibilité et les gestes"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Utilisez le bouton d\'accessibilité. Le geste n\'est pas proposé avec la navigation à trois boutons."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Accès rapide aux fonctionnalités d\'accessibilité"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Pour commencer&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Accédez aux paramètres d\'accessibilité&lt;br/&gt; {1,number,integer}. Sélectionnez une fonctionnalité, puis sélectionnez le raccourci&lt;br/&gt; {2,number,integer}. Choisissez le bouton pour accéder à la fonctionnalité&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Localisation"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Flottant par-dessus d\'autres applis"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Barre de navigation"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 secondes"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minute"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minutes"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Temps pour agir"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"À propos du temps pour agir"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"En savoir plus sur le temps pour agir"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Cette préférence du temps d\'affichage n\'est pas prise en charge par toutes les applis"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Choisissez la durée d\'affichage des messages temporaires qui vous demandent d\'effectuer une action"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Délai de pression"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Contrôler la force des vibrations pour différentes utilisations"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Activés – Contrôlez les niveaux de vibration pour les appels, les notifications et les alarmes"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Désactivés – Contrôlez les niveaux de vibration pour les appels, les notifications et les alarmes"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Le paramètre est désactivé parce que l\'appareil est en mode silencieux"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Appels"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Notifications et alarmes"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Effets tactiles interactifs"</string>
@@ -2926,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Activer la réduction suppl. de la luminosité"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Raccourci de réduction supplém. de la luminosité"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Réduction supplémentaire de la luminosité"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Réduisez la luminosité de votre écran pour qu\'il soit plus facile à lire"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Intensité"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Diminuer"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Augmenter"</string>
@@ -3138,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Répartition depuis la dernière charge complète"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Dernière charge complète"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"La charge complète dure environ"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"L\'autonomie restante de la pile est approximative et peut changer en fonction de l\'utilisation"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Utilisation de la pile"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Aucune utilisation depuis la dernière recharge complète"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Aucune utilisation au cours des dernières 24 heures"</string>
@@ -3160,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Selon votre routine"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"S\'activera en fonction de votre routine"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"Selon le pourcentage"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"La fonction Économiseur de pile s\'active si la pile est susceptible de s\'épuiser totalement avant l\'heure de recharge habituelle"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"S\'active lorsque la pile atteint <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Configurer un horaire"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Prolongez l\'autonomie de la pile"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Désactiver lorsque l\'appareil est chargé"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Désactiver à <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"L\'Économiseur de pile se désactive lorsque le niveau de charge de la pile est supérieur à <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Activer"</string>
@@ -3246,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Arrière-plan"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"Avant-plan"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"En cache"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Saisie et sortie vocales"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Paramètres de saisie et de sortie vocales"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Recherche vocale"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Paramètres d\'entrée vocale"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Entrée vocale"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Services d\'entrée vocale"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Détection de mot clé et interaction totales"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Synthèse vocale simple"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Ce service d\'entrée vocale pourra contrôler en permanence les fonctionnalités vocales et utiliser en votre nom les applis commandées par la voix. Il provient de l\'appli <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Autoriser l\'utilisation de ce service?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Paramètres de reconnaissance sur l\'appareil"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Reconnaissance sur l\'appareil"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Reconnaissance vocale sur l\'appareil"</string>
@@ -3295,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protection contre les réseaux 2G permet d\'éviter les réseaux 2G, qui sont moins sécurisés. Cela peut limiter la connectivité à certains endroits. La 2G est toujours autorisée pour les appels d\'urgence, mais les appels peuvent ne pas se connecter si vous êtes en itinérance à l\'étranger."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protection contre les réseaux 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Consultez les événements relatifs à la sécurité sur votre connexion réseau cellulaire"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Plus sur les événements de sécurité réseau"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Renseignements sur la sécurité : <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Il s\'agit d\'un aperçu des algorithmes de chiffrement pour la connexion actuelle sur cette SIM. Si une connexion utilisant une certaine génération de réseau n\'a jamais été établie, des chiffrements peuvent être manquants."</string>
@@ -3316,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transfert de données (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Chiffrement : <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVérification : <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"s. o."</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Connecté à un réseau chiffré"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Chronologie de la sécurité réseau"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Événements relatifs à la sécurité détectés sur vos connexions au réseau cellulaire."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Toutes les cartes SIM"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Enregistrement inconnu suspect"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Enregistrement IMSI suspect"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Enregistrement IIEM suspect"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Enregistrement SUCI suspect"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Identifiant inconnu enregistré"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI enregistré"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IIEM enregistré"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI enregistré"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connecté à un réseau non chiffré"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Rétrogradation du réseau"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Rétrogradation du réseau 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Rétrogradation du réseau 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Rétrogradation du réseau 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Verrouillage de la tour cellulaire"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blocage du service cellulaire"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Activité suspecte de la tour cellulaire"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Brouillage du réseau"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Géolocalisation"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Message texte non vérifié"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Alerte d\'urgence non vérifiée"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"plus détecté(e)."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"détecté(e)."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"détecté(e) et bloqué(e)."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"détecté(e) et évité(e)."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"détecté(e) et évité(e)."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Aucun événement récent relatif à la sécurité"</string>
     <string name="today" msgid="4745902324209127449">"Aujourd\'hui"</string>
     <string name="yesterday" msgid="1333394122332676491">"Hier"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Chiffrement"</string>
@@ -3860,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Luminosité, couleur, thème Sombre, écran de verrouillage, texte, écran connecté"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Luminosité, couleur, thème Sombre, écran de verrouillage, texte, toucher, écran connecté"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Sélection du clavier, outils"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Mises à jour du micrologiciel"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Mises à jour disponibles"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{Aucune mise à jour disponible}=1{# mise à jour disponible}one{# mise à jour disponible}other{# mises à jour disponibles}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Vitesse du curseur, personnalisation des boutons, défilement"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volume, haut-parleurs, microphones"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Personnalisation du curseur, actions de clic, défilement"</string>
@@ -3927,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"applis, par défaut"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"ignorer les optimisations, mise en veille, mode veille des appli"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"vibrantes, rvb, srvb, couleurs, naturelles, standard"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, résolution, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"température, couleur, D65, D73, blanc, jaune, bleu, chaud, froid"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"glisser pour déverrouiller, mot de passe, schéma, nip"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"épinglage d\'écran"</string>
@@ -4329,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Aucun son ni vibration"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Aucun son ni vibration, et s\'affiche plus bas dans la section des conversations"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Peut sonner ou vibrer, selon les paramètres de l\'appareil"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Lorsque l\'appareil est déverrouillé, affichez les notifications dans une bannière dans le haut de l\'écran"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Toutes les notifications de l\'appli « <xliff:g id="APP_NAME">%1$s</xliff:g> »"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Toutes les notifications de l\'appli <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Environ # notification par jour}one{Environ # notification par jour}other{Environ # notifications par jour}}"</string>
@@ -4635,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Activé"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Désactivé"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Épinglage d\'appli"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"L\'épinglage d\'appli vous permet de garder l\'appli actuelle en vue jusqu\'à ce que vous annuliez l\'épinglage. Cette fonctionnalité peut être utilisée, par exemple, pour laisser un ami de confiance jouer à un certain jeu."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Lorsqu\'une appli est épinglée, elle peut ouvrir d\'autres applis, et certaines données personnelles pourraient être accessibles. \n\nPour utiliser l\'épinglage d\'appli, procédez comme suit : 	\n{0,number,integer}. Activez l\'épinglage d\'appli. 	\n{1,number,integer}. Ouvrez Aperçu. 	\n{2,number,integer}. Touchez l\'icône de l\'appli dans le haut de l\'écran, puis touchez Épingler."</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Lorsqu\'une appli est épinglée, elle peut ouvrir d\'autres applis, et certaines données personnelles pourraient être accessibles. \n\nSi vous souhaitez partager votre appareil de manière sécuritaire, essayez d\'utiliser un profil d\'utilisateur invité à la place. \n\nPour utiliser l\'épinglage d\'appli, procédez comme suit : 	\n{0,number,integer}. Activez l\'épinglage d\'appli. 	\n{1,number,integer}. Ouvrez Aperçu. 	\n{2,number,integer}. Touchez l\'icône de l\'appli dans le haut de l\'écran, puis touchez Épingler."</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Lorsqu\'une appli est épinglée : \n\n•	 certaines données personnelles pourraient être accessibles \n		(comme les contacts et le contenu des courriels); \n•	 l\'appli épinglée peut ouvrir d\'autres applis. \n\nUtilisez l\'épinglage d\'appli uniquement avec les gens en qui vous avez confiance."</string>
@@ -4802,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Journaux récapitulatifs"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Voir le résumé"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Journaux d\'assistance proactive"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Télécharger"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Téléchargement des journaux en cours…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Journaux téléchargés"</string>
@@ -4811,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Échec du chargement des métadonnées du journal"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Échec de la mise à jour de l\'état de journalisation"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Échec de l\'effacement des journaux"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Aucun journal disponible"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Activer la journalisation détaillée?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"La journalisation détaillée enregistre des données brutes exhaustives qui peuvent inclure des informations sensibles"</string>
@@ -4819,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Si vous désactivez la journalisation, vos journaux actuels seront supprimés."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Désactiver"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Résumé de la requête"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Inconnu"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Acteur"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Type d\'entrée"</string>
@@ -4834,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Si les journaux dépassent 100 Mo, les entrées récentes remplaceront les anciennes\n\nDernière entrée : <xliff:g id="DATE_TIME">%1$s</xliff:g>\nTaille du fichier : <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Aucune entrée de journal enregistrée"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 o"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Toucher pour réveiller"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Double-touchez l\'écran pour réveiller l\'appareil"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Ouverture des liens"</string>
@@ -4931,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Autorisez l\'appli d\'assistance à accéder au contenu affiché à l\'écran sous forme d\'image"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Faire clignoter l\'écran"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Faites clignoter les bordures de l\'écran lorsque l\'appli d\'assistance accède à du texte à partir de l\'écran ou d\'une capture d\'écran"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Les applis d\'assistance peuvent vous aider en fonction de l\'information affichée à l\'écran. Certaines applis sont compatibles à la fois avec le lanceur d\'applis et les services d\'entrée vocale pour vous offrir une assistance intégrée."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Utilisation moyenne de la mémoire"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Utilisation max. de la mémoire"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Utilisation de la mémoire"</string>
@@ -5055,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Ouvrez l\'appli de l\'appareil photo en pivotant votre poignet deux fois"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Taille de l\'affichage"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Rendez tout plus grand ou plus petit"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"densité d\'affichage, zoom de l\'écran, échelle, mise à l\'échelle"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Aperçu"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Diminuez la taille de l\'affichage"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Augmentez la taille de l\'affichage"</string>
@@ -5368,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"accessibilité"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Balayer l\'écran vers le bas pour"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Utiliser le raccourci pour"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Faites glisser vers le bas la moitié supérieure de votre écran pour qu\'elle soit plus facile à atteindre d\'une seule main"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Comment utiliser le mode Une main"</b>\n" • Assurez-vous que la navigation par gestes est sélectionnée dans les paramètres de navigation du système.\n • Balayez vers le bas près du bord inférieur de l\'écran."</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Faire glisser l\'écran pour l\'avoir à portée de votre pouce"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Le haut de l\'écran se déplacera pour être à portée de votre pouce."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Afficher les notifications"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Les notifications et les paramètres s\'afficheront."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Pour vérifier l\'heure, vos notifications et d\'autres renseignements, toucher deux fois l\'écran."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Réactiver l\'écran"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Pour vérifier l\'heure, vos notifications et d\'autres renseignements, touchez l\'écran."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Appel d\'urgence"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Utiliser l\'appel d\'urgence"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Appuyez rapidement sur l\'interrupteur cinq fois ou plus pour lancer les actions indiquées ci-dessous"</string>
@@ -5728,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"abonnement"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Enregistrement automatique en cours…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Autoriser les données en itinérance?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Communiquez avec votre fournisseur réseau pour connaître les tarifs."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Mode réseau non valide : <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. Ignorer."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Connectivité par satellite"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Envoyez et recevez des messages texte par satellite. Cette option est incluse dans votre compte."</string>
@@ -5748,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Si vous n\'avez pas de réseau cellulaire, vous verrez une option vous permettant d\'utiliser le satellite"</string>
     <string name="title_supported_service" msgid="4275535165812691571">"Une fois que votre téléphone s\'est connecté à un satellite"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Suivre les étapes pour vous connecter au satellite"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Vous pouvez envoyer des messages texte à n\'importe qui, y compris aux services d\'urgence, et utiliser des applis prises en charge. Votre téléphone se reconnectera à un réseau cellulaire lorsqu\'il sera accessible."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Vous pouvez envoyer des messages texte à n\'importe qui, y compris aux services d\'urgence, et utiliser vos données pour les applis. Votre téléphone se reconnectera à un réseau cellulaire lorsqu\'il sera accessible."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Vous pouvez envoyer des messages texte à n\'importe qui, y compris aux services d\'urgence. Votre téléphone se reconnectera à un réseau cellulaire lorsqu\'il sera accessible."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"Une fois que votre téléphone est connecté, vous pouvez envoyer des messages texte à n\'importe qui, y compris aux services d\'urgence."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Garder à l\'esprit"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"La connectivité par satellite peut prendre plus de temps et est accessible seulement dans certaines régions."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Les conditions météorologiques et certaines structures peuvent avoir une incidence sur votre connexion par satellite."</string>
@@ -5770,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Utiliser la connectivité par satellite"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"L\'utilisation des applis prises en charge est comprise dans votre compte"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Les données pour toutes les applis sont incluses dans votre compte"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Applis prises en charge sur votre téléphone"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Voir toutes les applis prises en charge par satellite"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Applis prises en charge sur votre téléphone"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"Impossible d\'ajouter une carte SIM"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"Mettez fin à la connexion satellite avant d\'ajouter une carte SIM"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Un problème est survenu. Impossible d\'activer ou de désactiver la connectivité par satellite."</string>
@@ -5995,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Accédez à l\'assistant numérique"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Accédez au menu de l\'interrupteur"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Pour l\'utiliser, définissez d\'abord un écran de verrouillage"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Menu de l\'interrupteur :\nAppuyez simultanément sur l\'interrupteur et sur le bouton d\'augmentation du volume"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Désactiver la sonnerie :\nAppuyez sur un bouton de volume pour le raccourci"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Durée de maintien du doigt"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Réglez la sensibilité en choisissant la durée de maintien du doigt sur l\'interrupteur"</string>
@@ -6031,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Autoriser les superpos. d\'écran pour les paramètres"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Autorisez les applis qui peuvent se superposer à d\'autres à afficher du contenu par-dessus les écrans des paramètres"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Autoriser le service de modem simulé"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Autorisez cet appareil à exécuter le service de modem simulé pour les tests d\'instrumentation; n\'activez pas pendant l\'utilisation normale du téléphone"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Désactiver les protections du partage d\'écran"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Désactivez les protections système pour le contenu sensible des applis pour les sessions de partage d\'écran à venir"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Commandes multimédias"</string>
@@ -6262,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"À propos des notifications lumineuses"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Désactivées – Recevez une alerte avec un flash d\'appareil photo ou un clignotement d\'écran pour les notifications et les alarmes"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Activées/Recevez une alerte avec un flash d\'appareil photo ou un clignotement d\'écran pour les notifications et les alarmes"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"L\'écran ou la lumière de l\'appareil photo clignotent lorsque vous recevez des notifications ou lorsque des alarmes retentissent"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"L\'écran clignote lorsque vous recevez des notifications ou lorsque des alarmes retentissent"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Utilisez les notifications lumineuses avec précaution si vous êtes sensible à la lumière"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"flash, lumière, malentendant, perte auditive"</string>
@@ -6337,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Nom"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Mot de passe"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Améliorer la compatibilité"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Aide certains appareils, comme les prothèses auditives, à se connecter en réduisant la qualité audio"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Désactivez le partage audio pour modifier les paramètres"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Écouter l\'audio à proximité"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Le partage audio prend en charge Auracast🅪"</string>
@@ -6375,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Vous ne partagerez plus l\'audio avec les écouteurs connectés"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Connecter"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Partage audio arrêté"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Connecter un appareil compatible"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Passer à <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Démarrage du flux audio en cours…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Partage avec <xliff:g id="DEVICE_NAME">%1$s</xliff:g> en cours…"</string>
@@ -6461,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Où enregistrer les contacts"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Encercler et rechercher"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Maintenez le doigt sur la touche d\'accueil ou sur la barre de navigation pour effectuer une recherche à l\'aide du contenu de votre écran."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Maintenez enfoncé le bouton d\'action de votre Barre des tâches ou appuyez sur la touche Action+A pour effectuer une recherche à partir du contenu de votre écran"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Configurer les détails de l\'appareil."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Contrôles parentaux"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Règles de base numériques et limites de temps d\'écran"</string>
@@ -6711,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Verrouillage de l\'écran requis"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Avant de configurer le verrouillage d\'appli, ajoutez d\'abord un NIP, un schéma ou un mot de passe à votre appareil"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Ajouter verrouillage d\'écran"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Ajoutez le déverrouillage par empreinte digitale ou par reconnaissance faciale"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Ajoutez le déverrouillage par empreinte digitale"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Ajoutez le déverrouillage par reconnaissance faciale"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Accédez rapidement à vos applis verrouillées, en toute sécurité"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Ajouter"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Non merci"</string>
@@ -6747,12 +6707,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Déverrouillage automatique non accessible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Un verrouillage de l\'écran est requis pour utiliser la protection de la carte SIM avec le déverrouillage automatique. Vous pouvez toujours utiliser le déverrouillage manuel pour protéger votre carte SIM."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Mode Porte-voix"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privé"</string>
-    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"L\'activation de cette option obligera les utilisateurs à saisir un mot de passe"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Nom de diffusion"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"L\'activation de cette option obligera les utilisateurs à entrer un mot de passe"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Mot de passe"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Microphone de l\'appareil"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Microphone filaire"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Mode Porte-voix"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Votre mot de passe doit contenir de 4 à 16 caractères et utiliser uniquement des lettres, des chiffres et des symboles"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Lancer la diffusion"</string>
@@ -6761,15 +6730,15 @@
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Réactiver le son"</string>
     <string name="auracast_mic_show_password" msgid="2499671121064239150">"Afficher le mot de passe"</string>
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth désactivé"</string>
-    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Vous utilisez le mode Porte-voix"</string>
-    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Les auditeurs peuvent entendre le son capté par le micro de votre téléphone, mais pas vos appels"</string>
+    <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Vous diffusez votre voix"</string>
+    <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Les auditeurs entendent le son capté par votre téléphone, mais pas vos appels"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"L\'application <xliff:g id="APP_NAME">%1$s</xliff:g> ne gérera plus <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="705288637627531284">"Appareils associés"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Contrôler des fonctionnalités, comme l\'automatisation de l\'écran"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automatisation de l\'écran multiappareil"</string>
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Autoriser l\'automat. par IA sensible au contexte"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Assistance proactive"</string>
-    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synchr. données de contexte pour personn. services"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synchr. données de contexte pour les services personnalisés"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Vos appareils"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automatisation de l\'écran multiappareil"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Autoriser l\'accès si le téléphone était déverrouillé"</string>
@@ -6782,8 +6751,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"S\'applique aux véhicules, aux téléviseurs et aux autres appareils sans authentification biométrique"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"L\'automatisation de l\'écran multiappareil vous aide à effectuer des tâches sur votre appareil, même lorsqu\'il est verrouillé.\nPour les appareils sans authentification biométrique, comme certaines télévisions et certains véhicules, vous pouvez exiger que votre appareil soit déverrouillé. Pour votre sécurité, vous pouvez "<annotation id="link">"modifier la limite de temps"</annotation>" à tout moment."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Identifiant de diffusion : <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Flux audio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Touchez pour écouter Auracast sur des écouteurs LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Aucun flux audio à proximité"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Mot de passe"</string>
@@ -6794,8 +6762,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Le Bluetooth est désactivé"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Écoute de <xliff:g id="STREAM_NAME">%1$s</xliff:g> en cours…"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Écoute en cours…"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Cet appareil ne prend pas en charge le partage audio"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Impossible de lancer les paramètres"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Erreur"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Flux audio ajouté"</string>
@@ -6811,9 +6778,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Choisissez les applis que l\'assistance proactive peut utiliser pour faire des suggestions"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Applis que l\'assistance proactive peut utiliser"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Informations sur la boutique"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"Cette boutique d\'applis est enregistrée auprès d\'Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Informations sur la boutique"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Conditions, politiques et assistance de la boutique"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"Cette boutique d\'applis est enregistrée auprès d\'Android et peut installer et gérer des applis sur votre appareil. Les avis, les téléchargements et les mises à jour des applis sont gérés par le développeur."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"En savoir plus"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

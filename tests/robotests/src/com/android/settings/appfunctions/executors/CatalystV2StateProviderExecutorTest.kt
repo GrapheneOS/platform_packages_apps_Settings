@@ -22,7 +22,9 @@ import android.platform.test.flag.junit.SetFlagsRule
 import androidx.fragment.app.Fragment
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
+import com.android.settings.appfunctions.PerScreenCatalystConfig
 import com.android.settingslib.catalyst.flags.Flags
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.getAppFunctionLaunchIntent
@@ -45,9 +47,9 @@ import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.AnyInt
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
-import com.android.settingslib.metadata.preferencesapi.types.DirectApiType
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
 import com.android.settingslib.metadata.preferencesapi.types.EType
+import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 import com.android.settingslib.testutils.GraphTestUtils.setRegistryFactories
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.Flow
@@ -71,6 +73,43 @@ class CatalystV2StateProviderExecutorTest {
     private lateinit var executor: CatalystV2StateProviderExecutor
     private lateinit var originalFactories: FixedArrayMap<String, PreferenceScreenMetadataFactory>
 
+    private val allTestScreenKeys = listOf(
+        "uncategorized_screen",
+        "none_screen",
+        "disabled_screen",
+        "bool_screen",
+        "int_screen",
+        "str_screen",
+        "null_val_screen",
+        "plain_screen",
+        "passing_screen",
+        "failing_screen",
+        "mixed_precond_screen",
+        "hint_screen",
+        "fail_hint_screen",
+        "item_screen",
+        "multi_pref_screen",
+        "param_screen",
+        "intent_screen",
+    )
+
+    private fun createExecutor(
+        vararg configs: PerScreenCatalystConfig,
+    ): CatalystV2StateProviderExecutor =
+        CatalystV2StateProviderExecutor(CatalystConfig(configs.toList()), context)
+
+    private fun createExecutor(
+        vararg screenKeys: String,
+    ): CatalystV2StateProviderExecutor =
+        CatalystV2StateProviderExecutor(
+            CatalystConfig(
+                screenKeys.map {
+                    PerScreenCatalystConfig(enabled = true, screenKey = it)
+                }
+            ),
+            context,
+        )
+
     @Before
     fun setUp() {
         setFlagsRule.enableFlags(Flags.FLAG_SETTINGS_CATALYST_INFRA_UPDATE_26Q4)
@@ -81,7 +120,7 @@ class CatalystV2StateProviderExecutorTest {
                 override fun getString(resId: Int): String = context.getString(resId)
             }
         }
-        executor = CatalystV2StateProviderExecutor(context)
+        executor = createExecutor(*allTestScreenKeys.toTypedArray())
     }
 
     @After
@@ -135,6 +174,19 @@ class CatalystV2StateProviderExecutorTest {
         }
         setRegistryFactories(batteryScreen, uncategorizedScreen)
 
+        val executor = createExecutor(
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "uncategorized_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_UNCATEGORIZED),
+            ),
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "battery_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_BATTERY),
+            ),
+        )
+
         val result = executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
 
         assertThat(result.states).hasSize(1)
@@ -171,6 +223,19 @@ class CatalystV2StateProviderExecutorTest {
         ) {}
         setRegistryFactories(storageScreen, systemScreen)
 
+        val executor = createExecutor(
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "storage_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_STORAGE),
+            ),
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "system_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_UNCATEGORIZED),
+            ),
+        )
+
         val result = executor.execute(DeviceStateAppFunctionType.GET_STORAGE)
 
         assertThat(result.states).hasSize(1)
@@ -199,6 +264,14 @@ class CatalystV2StateProviderExecutorTest {
             }
         }
         setRegistryFactories(batteryScreen)
+
+        val executor = createExecutor(
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "battery_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_BATTERY),
+            ),
+        )
 
         val result = executor.execute(DeviceStateAppFunctionType.GET_BATTERY)
 
@@ -229,6 +302,14 @@ class CatalystV2StateProviderExecutorTest {
         }
         setRegistryFactories(networkScreen)
 
+        val executor = createExecutor(
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "network_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
+            ),
+        )
+
         val result = executor.execute(DeviceStateAppFunctionType.GET_MOBILE_DATA)
 
         assertThat(result.states).hasSize(1)
@@ -257,6 +338,14 @@ class CatalystV2StateProviderExecutorTest {
             }
         }
         setRegistryFactories(notifScreen)
+
+        val executor = createExecutor(
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "notif_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+            ),
+        )
 
         val result = executor.execute(DeviceStateAppFunctionType.GET_NOTIFICATIONS)
 
@@ -287,6 +376,14 @@ class CatalystV2StateProviderExecutorTest {
         }
         setRegistryFactories(appsScreen)
 
+        val executor = createExecutor(
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "apps_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
+            ),
+        )
+
         val result = executor.execute(DeviceStateAppFunctionType.GET_APPS)
 
         assertThat(result.states).hasSize(1)
@@ -294,13 +391,18 @@ class CatalystV2StateProviderExecutorTest {
     }
 
     @Test
-    fun execute_withUnrecognizedAppFunctionType_throwsIllegalStateException() {
-        val exception = assertThrows(IllegalStateException::class.java) {
-            runTest {
-                executor.execute(DeviceStateAppFunctionType.GET_METADATA)
-            }
-        }
-        assertThat(exception.message).contains("Unrecognized app function type for device states")
+    fun execute_withUnconfiguredAppFunctionType_returnsEmptyStatesList() = runTest {
+        val executor = createExecutor(
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = "battery_screen",
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_BATTERY),
+            ),
+        )
+
+        val result = executor.execute(DeviceStateAppFunctionType.GET_METADATA)
+
+        assertThat(result.states).isEmpty()
     }
 
     // ============================================================================================
@@ -908,5 +1010,182 @@ class CatalystV2StateProviderExecutorTest {
         val result = executor.execute(DeviceStateAppFunctionType.GET_STORAGE)
 
         assertThat(result.states).isEmpty()
+    }
+
+    // ============================================================================================
+    // Screen Skipping Tests (shouldSkipScreen)
+    // ============================================================================================
+
+    @Test
+    fun execute_screenWithoutPreconditionsAndWithoutPreferences_isSkipped() = runTest {
+        val emptyScreen = object : PreferencesApiScreen(
+            key = "empty_screen",
+            topLevelSettingsCategory = Category.SYSTEM,
+            fragment = Fragment::class,
+            purpose = R.string.preference_screen_purpose,
+        ) {}
+        setRegistryFactories(emptyScreen)
+
+        val executor = createExecutor("empty_screen")
+        val result = executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+
+        assertThat(result.states).isEmpty()
+    }
+
+    @Test
+    fun execute_screenWithPreconditionsAndWithoutPreferences_isNotSkipped() = runTest {
+        val precondOnlyScreen = object : PreferencesApiScreen(
+            key = "precond_only_screen",
+            topLevelSettingsCategory = Category.SYSTEM,
+            fragment = Fragment::class,
+            purpose = R.string.preference_screen_purpose,
+        ) {
+            init {
+                precondition("Screen precondition") { Allowed }
+            }
+        }
+        setRegistryFactories(precondOnlyScreen)
+
+        val executor = createExecutor("precond_only_screen")
+        val result = executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+
+        assertThat(result.states).hasSize(1)
+        assertThat(result.states[0].deviceStateItems).isEmpty()
+        assertThat(result.states[0].description).contains("Passing screen access preconditions: Screen precondition")
+    }
+
+    @Test
+    fun execute_screenWithoutPreconditionsAndWithPreferences_isNotSkipped() = runTest {
+        val prefOnlyScreen = object : PreferencesApiScreen(
+            key = "pref_only_screen",
+            topLevelSettingsCategory = Category.SYSTEM,
+            fragment = Fragment::class,
+            purpose = R.string.preference_screen_purpose,
+        ) {
+            init {
+                preference(
+                    key = "pref_1",
+                    purpose = R.string.preference_purpose,
+                    type = AnyString,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { "val_1" } }
+                }
+            }
+        }
+        setRegistryFactories(prefOnlyScreen)
+
+        val executor = createExecutor("pref_only_screen")
+        val result = executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+
+        assertThat(result.states).hasSize(1)
+        assertThat(result.states[0].deviceStateItems).hasSize(1)
+        assertThat(result.states[0].deviceStateItems[0].key).isEqualTo("pref_only_screen/pref_1")
+    }
+
+    @Test
+    fun execute_screenWithPreconditionsAndWithPreferences_isNotSkipped() = runTest {
+        val precondAndPrefScreen = object : PreferencesApiScreen(
+            key = "precond_and_pref_screen",
+            topLevelSettingsCategory = Category.SYSTEM,
+            fragment = Fragment::class,
+            purpose = R.string.preference_screen_purpose,
+        ) {
+            init {
+                precondition("Screen precondition") { Allowed }
+                preference(
+                    key = "pref_1",
+                    purpose = R.string.preference_purpose,
+                    type = AnyString,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { "val_1" } }
+                }
+            }
+        }
+        setRegistryFactories(precondAndPrefScreen)
+
+        val executor = createExecutor("precond_and_pref_screen")
+        val result = executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+
+        assertThat(result.states).hasSize(1)
+        assertThat(result.states[0].deviceStateItems).hasSize(1)
+        assertThat(result.states[0].description).contains("Passing screen access preconditions: Screen precondition")
+    }
+
+    // ============================================================================================
+    // AppListRepository Caching Tests
+    // ============================================================================================
+
+    @Test
+    fun execute_enablesAndDisablesAppListRepositoryCaching_duringExecution() = runTest {
+        var cachingDuringExecution = false
+        val screen = object : PreferencesApiScreen(
+            key = "caching_screen",
+            topLevelSettingsCategory = Category.SYSTEM,
+            fragment = Fragment::class,
+            purpose = R.string.preference_screen_purpose,
+        ) {
+            init {
+                preference(
+                    key = "pref1",
+                    purpose = R.string.preference_purpose,
+                    type = AnyString,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get {
+                        execute {
+                            cachingDuringExecution = AppListRepositoryImpl.useCaching
+                            "val"
+                        }
+                    }
+                }
+            }
+        }
+        setRegistryFactories(screen)
+
+        val executor = createExecutor("caching_screen")
+        assertThat(AppListRepositoryImpl.useCaching).isFalse()
+        executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+        assertThat(cachingDuringExecution).isTrue()
+        assertThat(AppListRepositoryImpl.useCaching).isFalse()
+    }
+
+    @Test
+    fun execute_whenExceptionOccurs_resetsAppListRepositoryCaching() = runTest {
+        val screen = object : PreferencesApiScreen(
+            key = "caching_fail_screen",
+            topLevelSettingsCategory = Category.SYSTEM,
+            fragment = Fragment::class,
+            purpose = R.string.preference_screen_purpose,
+        ) {
+            init {
+                preference(
+                    key = "pref1",
+                    purpose = R.string.preference_purpose,
+                    type = AnyString,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get {
+                        execute {
+                            throw RuntimeException("Simulated error")
+                        }
+                    }
+                }
+            }
+        }
+        setRegistryFactories(screen)
+
+        val executor = createExecutor("caching_fail_screen")
+        assertThat(AppListRepositoryImpl.useCaching).isFalse()
+        try {
+            executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+        } catch (ignored: Exception) {
+        }
+        assertThat(AppListRepositoryImpl.useCaching).isFalse()
     }
 }

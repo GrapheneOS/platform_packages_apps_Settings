@@ -100,7 +100,10 @@ class SupervisionParentAppPreference(
                 }
             (preference as CardPreference).setAdditionalAction(
                 trailingIcon,
-                contentDescription = null,
+                contentDescription =
+                    context.resources.getString(
+                        R.string.supervision_parent_apps_link_content_description
+                    ),
                 action = null,
             )
         }

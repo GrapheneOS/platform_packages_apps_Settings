@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"System"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"In Service"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Out of Service"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Radio Off"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Roaming"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Not Roaming"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Disconnected"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Setup needed"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Face and fingerprints added"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Face and fingerprint added"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Ways to unlock"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Use face or fingerprint to"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Verify it’s you in apps"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Using face"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Use your face to unlock your private space or verify it’s you, like when you sign in to apps or approve a purchase"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Using your face to unlock your private space may be less secure than a strong pattern, PIN, or password"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"To unlock private space, your eyes must be open. For best results, take off sunglasses."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Ways to unlock"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Same as device screen lock"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Choose a new lock for private space?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Youll need to enter your device PIN, pattern, or password on the next screen"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Choose a new work lock"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"For added security, set a backup screen lock"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Choose your backup screen lock method"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"If you forget your screen lock, your IT admin can’t reset it."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Set a separate work lock"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"If you forget this lock, ask your IT admin to reset it"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Screen lock settings"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Remove profile protection?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Device protection features will not work without your screen lock."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Device protection features will not work without your screen lock.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>This also deletes the fingerprint model stored on your device. You won’t be able to use your fingerprint for authentication in apps."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Device protection features will not work without your screen lock.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Your face model will also be permanently and securely deleted. You won’t be able to use your face for authentication in apps."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Device protection features will not work without your screen lock.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>This deletes the fingerprint model stored on your device. Your face model will also be permanently and securely deleted. You won’t be able to use your face or fingerprint for authentication in apps."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Your screen lock will be removed.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Tap to pay won’t be available.<xliff:g id="EMPTY_LINE_1">
@@ -1579,6 +1569,9 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Confirm"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancel"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Save PIN to password manager"</string>
+    <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"SIM PIN saved"</string>
+    <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"Password manager required"</string>
+    <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"Can’t save SIM PIN"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM protection settings"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Require SIM PIN"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Require eSIM PIN"</string>
@@ -1596,10 +1589,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"PIN not required to use SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Unlock device to unlock SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Enter PIN to unlock SIM"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Lockscreen required for automatic SIM protection, manual only available now"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Enter PIN to turn on SIM protection"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Where to find your SIM PIN"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Enter your current SIM PIN to continue"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Enter PIN to turn off SIM protection"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Use carrier default"</string>
@@ -1848,7 +1839,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Hotspot on, tethering"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Hotspot on"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Tethering"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"Can’t tether or use portable hotspots while Data Saver is on"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Hotspot only"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"USB only"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Bluetooth only"</string>
@@ -2033,7 +2023,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Continue"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Unlock pattern"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Require pattern"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Must draw pattern to unlock screen"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Make pattern visible"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Enhanced PIN privacy"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Disable animations while entering the PIN"</string>
@@ -2465,7 +2454,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Accessibility settings"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Display, interaction, audio"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Vision settings"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"You can customize this device to fit your needs. These accessibility features can be changed later in Settings."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Change font size"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Screen reader"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Captions"</string>
@@ -2637,7 +2625,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Swipe up with 2 fingers"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Swipe up with 3 fingers"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Accessibility button"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Tap the floating button"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Select the floating button"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Accessibility gesture"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Tap the accessibility button <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> at the bottom of your screen. To switch between features, touch &amp; hold the accessibility button."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Swipe up from the bottom of your screen. To switch between features, swipe up and hold.}other{Swipe up with # fingers from the bottom of your screen. To switch between features, swipe up with # fingers and hold.}}"</string>
@@ -2646,13 +2634,13 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Quick Settings"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Swipe down from the top of your screen}other{Swipe down with # fingers from the top of your screen}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Swipe down from the top of your screen. This shortcut will be available after you finish device setup.}other{Swipe down with # fingers from the top of your screen. This shortcut will be available after you finish device setup.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Top Row Key"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Press the accessibility key in the keyboard top row"</string>
+    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"Top row key"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"Press the Accessibility key in the top row of your keyboard"</string>
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"top row key"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Quick Settings"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Volume keys"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"volume keys"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Press and hold both volume keys"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Press and hold both volume keys"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Triple tap"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Quickly tap the screen three times. This may slow down your device."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"triple tap"</string>
@@ -2785,7 +2773,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Control the vibration strength for different usages"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"On / Control vibration levels for calls, notifications, and alarms"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Off / Control vibration levels for calls, notifications, and alarms"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Setting disabled because device is set to silent"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Calls"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Notifications and alarms"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Interactive haptics"</string>
@@ -2920,7 +2907,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Make screen extra dim"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Extra dim shortcut"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"About extra dim"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Make your screen dimmer so it’s more comfortable to read"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Intensity"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Dimmer"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Brighter"</string>
@@ -3132,7 +3118,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Breakdown since last full charge"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Last full charge"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Full charge lasts about"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"Remaining battery life is approximate and can change based on usage"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Battery usage"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"No usage since last full charge"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"No usage for past 24 hr"</string>
@@ -3154,13 +3139,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Based on your routine"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"Will turn on based on your routine"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"Based on percentage"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"Battery Saver turns on if your battery is likely to run out before your next typical charge"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"Will turn on at <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Set a schedule"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Extend battery life"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Turn off when charged"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Turn off at <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Battery Saver turns off when battery charges above <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Turn on"</string>
@@ -3240,15 +3223,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Background"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"Foreground"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"Cached"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Voice input &amp; output"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Voice input &amp; output settings"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Voice search"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Voice input settings"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Voice input"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Voice input services"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Full hotword and interaction"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Simple speech to text"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"This voice input service will be able to perform always-on voice monitoring and control voice enabled applications on your behalf. It comes from the <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g> application. Enable the use of this service?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"On-device recognition settings"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"On-device recognition"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"On-device speech recognition"</string>
@@ -3319,7 +3296,6 @@
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI recorded"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI recorded"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI recorded"</string>
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Connected to encrypted network"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connected to unencrypted network"</string>
     <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Network downgrade"</string>
     <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Network 2G downgrade"</string>
@@ -3824,6 +3800,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Brightness, color, dark theme, lock screen, text, connected display"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Brightness, color, dark theme, lock screen, text, touch, connected display"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Keyboard selection, tools"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Firmware updates"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Available updates"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{No updates available}=1{# update available}other{# updates available}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Cursor speed, button customization, scrolling"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volume, speakers, microphones"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Cursor customization, click actions, scrolling"</string>
@@ -3891,7 +3870,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"apps, default"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"ignore optimizations, doze, app standby"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"vibrant, RGB, sRGB, color, natural, standard"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, resolution, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"color, temperature, D65, D73, white, yellow, blue, warm, cool"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"slide to unlock, password, pattern, PIN"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"screen pinning"</string>
@@ -4293,7 +4271,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"No sound or vibration"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"No sound or vibration and appears lower in conversation section"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"May ring or vibrate based on device settings"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"When device is unlocked, show notifications as a banner across the top of the screen"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"All \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" notifications"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"All <xliff:g id="APP_NAME">%1$s</xliff:g> notifications"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{About # notification per day}other{About # notifications per day}}"</string>
@@ -4599,7 +4576,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"On"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Off"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"App pinning"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"App pinning allows you to keep the current app in view until you unpin it. This feature can be used, for example, to let a trusted friend play a specific game."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"When an app is pinned, the pinned app may open other apps and personal data may be accessible. \n\nTo use app pinning: 	\n{0,number,integer}. Turn on app pinning 	\n{1,number,integer}. Open Overview 	\n{2,number,integer}. Tap the app icon at the top of the screen, then tap Pin"</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"When an app is pinned, the pinned app may open other apps and personal data may be accessible. \n\nIf you want to securely share your device with someone, try using a guest user instead. \n\nTo use app pinning: 	\n{0,number,integer}. Turn on app pinning 	\n{1,number,integer}. Open Overview 	\n{2,number,integer}. Tap the app icon at the top of the screen, then tap Pin"</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"When app is pinned: \n\n•		Personal data may be accessible \n		(such as contacts and email content) \n•		Pinned app may open other apps \n\nOnly use app pinning with people you trust."</string>
@@ -4766,6 +4742,9 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Summary logs"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"See summary"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Proactive Assistance logs"</string>
+    <string name="pcc_features_category_title" msgid="9094186200387521437">"Features using Private Compute Core"</string>
+    <string name="pcc_proactive_assistance_preference_title" msgid="7626540155570750046">"Proactive Assistance logs"</string>
+    <string name="pcc_proactive_assistance_preference_summary" msgid="3364667892790302318">"See data sent to your default digital assistant"</string>
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Download"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Logs downloading…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Logs downloaded"</string>
@@ -4775,6 +4754,7 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Failed to load log metadata"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Failed to update logging status"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Failed to clear logs"</string>
+    <string name="pcc_audit_log_cleared_msg" msgid="480536229407682511">"Logs deleted"</string>
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"No logs available"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Switch to detailed logging?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Detailed logging captures exhaustive raw data which may include sensitive information"</string>
@@ -4783,6 +4763,19 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"If you turn off logging, your current logs will be deleted."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Turn Off"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Query summary"</string>
+    <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Summary of data leaving Private Compute Core to your default digital assistant.\n\nProactive Assistance settings"</string>
+    <string name="pcc_audit_log_summary_details_request_sent" msgid="2462888313500332334">"Request Sent"</string>
+    <string name="pcc_audit_log_summary_details_response" msgid="3659251991604429212">"Response"</string>
+    <string name="pcc_audit_log_summary_details_foreground_app" msgid="5524997766188407115">"Foreground app"</string>
+    <string name="pcc_audit_log_summary_details_digital_assistant" msgid="4886949812927738741">"Default digital assistant"</string>
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4133900955183209381">"Request Sent"</string>
+    <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Response"</string>
+    <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"Foreground app"</string>
+    <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Default digital assistant"</string>
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Unknown"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Actor"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Entry Type"</string>
@@ -4798,6 +4791,8 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Logs have a maximum total file size of 100MB, after which newer logs will replace older ones\n\nLast Entry: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nFile size: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"No log entries recorded"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <string name="pcc_passcode_required_msg" msgid="141859776885489357">"Set a screen lock to enter"</string>
+    <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Verify it’s you"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tap to wake"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Double-tap anywhere on the screen to wake device"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Opening links"</string>
@@ -4895,7 +4890,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Allow the assist app to access an image of the screen"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Flash screen"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Flash edges of screen when assist app accesses text from screen or screenshot"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Assist apps can help you based on information from the screen you’re viewing. Some apps support both launcher and voice input services to give you integrated assistance."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Average memory use"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Maximum memory use"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Memory usage"</string>
@@ -5019,7 +5013,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Open the camera app by twisting your wrist twice"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Display size"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Make everything bigger or smaller"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"display density, screen zoom, scale, scaling"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Preview"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Decrease display size"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Increase display size"</string>
@@ -5332,15 +5325,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"reachability"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Swipe down to"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Use the shortcut to"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Pull down the top half of your screen so it’s easier to reach with one hand"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"How to use one-handed mode"</b>\n" • Make sure gesture navigation is selected in system navigation settings\n • Swipe down near the bottom edge of the screen"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Pull screen into reach"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"The top of the screen will move into reach of your thumb."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Show notifications"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Notifications and settings will appear."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"To check time, notifications, and other info, double-tap your screen."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Wake up display"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"To check time, notifications, and other info, tap your screen."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Emergency SOS"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Use Emergency SOS"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Press the Power button quickly 5 times or more to start the actions below"</string>
@@ -5692,7 +5682,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"subscription"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Automatic registration…"</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Allow data roaming?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Check with your network provider for pricing."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Invalid Network Mode <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. Ignore."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Satellite connectivity"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Send and receive text messages over satellite. Included with your account."</string>
@@ -5712,10 +5701,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"If you don’t have a mobile network, you’ll see an option to use satellite."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"After your phone connects to a satellite"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Follow steps to connect to the satellite"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"You can text anyone, including emergency services, and use supported apps. Your phone will reconnect to a mobile network when available."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"You can text anyone, including emergency services, and use data for apps. Your phone will reconnect to a mobile network when available."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"You can text anyone, including emergency services. Your phone will reconnect to a mobile network when available."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"After your phone is connected, you can text anyone, including emergency services."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Keep in mind"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"Satellite connectivity may take longer and is available only in some areas."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Weather and certain structures may affect the satellite connection."</string>
@@ -5734,9 +5719,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Use Satellite connectivity"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"Use of supported apps is included with your account"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Data for all apps is included with your account"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Supported apps on your phone"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"See all apps supported by satellite"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Supported apps on your phone"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"Can’t add a SIM"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"End the satellite connection before you add a SIM"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Something went wrong. Could not toggle on/off satellite connectivity."</string>
@@ -5959,7 +5942,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Access digital assistant"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Access power menu"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"To use, first set a screen lock"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Power menu:\nPress the power button and the volume up button at the same time"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Prevent ringing:\nPress a volume button for the shortcut"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Press and hold duration"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Adjust sensitivity by choosing how long to press and hold the power button"</string>
@@ -5995,7 +5977,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Allow screen overlays on Settings"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Allow apps that can display over other apps to overlay Settings screens"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Allow Mock Modem"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Allow this device to run Mock Modem service for instrumentation testing. Do not enable this during normal usage of the phone"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Disable screen share protections"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Turn off system protections for sensitive app content for upcoming screen share sessions"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Media"</string>
@@ -6226,7 +6207,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"About flash notifications"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Off / Get alerted with a camera or screen flash for notifications and alarms"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"On / Get alerted with a camera or screen flash for notifications and alarms"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Flash the camera light or the screen when you receive notifications or when alarms sound"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Flash the screen when you receive notifications or when alarms sound"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Use flash notifications with caution if you\'re light sensitive"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"flash, light, hard of hearing, hearing loss"</string>
@@ -6301,7 +6281,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Name"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Password"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Improve compatibility"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Helps some devices, like hearing aids, connect by reducing audio quality"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Turn off the audio sharing to change settings"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Listen to nearby audio"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Audio sharing supports Auracast™"</string>
@@ -6339,7 +6318,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"You\'ll stop sharing audio with the connected headphones"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Connect"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Audio sharing stopped"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Connect a compatible device"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Switch to <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Starting audio stream…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Sharing with <xliff:g id="DEVICE_NAME">%1$s</xliff:g>…"</string>
@@ -6707,12 +6685,15 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatic unlock unavailable"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Voice broadcast"</string>
+    <string name="auracast_mic_subheader" msgid="4086409139832855583">"Broadcast your voice to nearby users with your device microphone"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Private channel"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Turning this on will require users to enter a password"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Broadcast Name"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Broadcast name"</string>
+    <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Clear broadcast name"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Password"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Device Mic"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Wired Mic"</string>
+    <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Clear password"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"Device mic"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"Wired mic"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Voice broadcast"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Your password must contain 4–16 characters and use only letters, numbers and symbols"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Start broadcast"</string>
@@ -6769,9 +6750,7 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Choose which apps Proactive Assistance can use for suggestions"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Apps that Proactive Assistance can use"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Store details"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"This app store is registered with Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Store information"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Store terms, policies &amp; support"</string>
+    <string name="ras_store_details_summary" msgid="4454827046530351388">"Store terms, policies &amp; support"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"This app store is registered with Android and can install and manage apps on your device. Any app reviews, downloads and updates are managed by the developer."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Learn more"</string>
+    <string name="ras_store_learn_more_text" msgid="2597294879344351421">"Learn more about registered app stores"</string>
 </resources>

@@ -24,6 +24,7 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
@@ -31,9 +32,12 @@ import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
+import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
+
+import androidx.fragment.app.Fragment;
 
 import com.android.settings.security.simprotection.model.ShowAutoManagedSimPinViewModel;
 
@@ -158,5 +162,61 @@ public class ShowAutoManagedSimPinControllerTest {
 
         // Verify that the helper is not called for invalid subscription IDs
         verify(mAutoManagedSimPinHelper, never()).showAuthenticationPromptForCallback(any());
+    }
+
+    @Test
+    public void getCarrierName_showPinDialogRequested_hasSimNameExtra_returnsSimName() {
+        Fragment fragment = new Fragment();
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
+        args.putCharSequence(TelephonyManager.EXTRA_SIM_NAME, "Custom SIM Name");
+        fragment.setArguments(args);
+
+        mController.init(0, fragment);
+
+        String carrierName = ReflectionHelpers.callInstanceMethod(mController, "getCarrierName");
+        assertThat(carrierName).isEqualTo("Custom SIM Name");
+    }
+
+    @Test
+    public void getCarrierName_showRequested_noSimNameExtra_fallsBackToCarrier() {
+        ReflectionHelpers.setField(
+                mController, "mAutoManagedSimPinHelper", mAutoManagedSimPinHelper);
+        Fragment fragment = new Fragment();
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
+        // Do not add EXTRA_SIM_NAME
+        fragment.setArguments(args);
+
+        SubscriptionInfo info = mock(SubscriptionInfo.class);
+        when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(info);
+        when(mAutoManagedSimPinHelper.getSubscriptionName(any(), anyInt()))
+                .thenReturn("Default Carrier Name");
+
+        mController.init(0, fragment);
+
+        String carrierName = ReflectionHelpers.callInstanceMethod(mController, "getCarrierName");
+        assertThat(carrierName).isEqualTo("Default Carrier Name");
+    }
+
+    @Test
+    public void getCarrierName_showNotRequested_fallsBackToCarrier() {
+        ReflectionHelpers.setField(
+                mController, "mAutoManagedSimPinHelper", mAutoManagedSimPinHelper);
+        Fragment fragment = new Fragment();
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, false);
+        args.putCharSequence(TelephonyManager.EXTRA_SIM_NAME, "Custom SIM Name");
+        fragment.setArguments(args);
+
+        SubscriptionInfo info = mock(SubscriptionInfo.class);
+        when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(info);
+        when(mAutoManagedSimPinHelper.getSubscriptionName(any(), anyInt()))
+                .thenReturn("Default Carrier Name");
+
+        mController.init(0, fragment);
+
+        String carrierName = ReflectionHelpers.callInstanceMethod(mController, "getCarrierName");
+        assertThat(carrierName).isEqualTo("Default Carrier Name");
     }
 }

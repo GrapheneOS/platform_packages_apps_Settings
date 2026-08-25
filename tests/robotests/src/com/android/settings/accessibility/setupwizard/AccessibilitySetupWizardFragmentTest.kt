@@ -188,6 +188,20 @@ class AccessibilitySetupWizardFragmentTest {
         }
     }
 
+    @Test
+    fun onViewCreated_itemAnimator_isNull() {
+        launchFragment().use { scenario ->
+            scenario.onFragment { fragment ->
+                val layout =
+                    fragment
+                        .requireView()
+                        .findViewById<GlifRecyclerLayout>(R.id.accessibility_suw_screen_layout)
+
+                assertThat(layout.recyclerView.itemAnimator).isNull()
+            }
+        }
+    }
+
     private val viewModelFactory =
         object : ViewModelProvider.Factory {
             @Suppress("UNCHECKED_CAST")

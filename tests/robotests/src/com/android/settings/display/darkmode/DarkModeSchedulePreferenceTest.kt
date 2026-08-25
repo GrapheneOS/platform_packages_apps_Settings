@@ -28,6 +28,7 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.testutils.BedtimeSettingsUtils
 import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
@@ -107,6 +108,11 @@ class DarkModeSchedulePreferenceTest {
         shadowPowerManager!!.setIsPowerSaveMode(powerSaveModeEnabled)
 
         assertThat(preference.isEnabled(context)).isEqualTo(!powerSaveModeEnabled)
+    }
+
+    @Test
+    fun getWritePermit_returnsAllow() {
+        assertThat(preference.getWritePermit(context, 0, 0)).isEqualTo(ReadWritePermit.ALLOW)
     }
 
     @Test

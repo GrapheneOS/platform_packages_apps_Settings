@@ -1274,6 +1274,25 @@
       ]
     },
     {
+      "screenKey": "recently_opened_apps_screen",
+      "purpose": "Provides information about recently opened applications and their usage statistics.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "RecentAppPackage",
+          "purpose": "The package name of the recently opened application.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [
+        "android.permission.PACKAGE_USAGE_STATS"
+      ],
+      "preconditions": [
+        "The application must be among the top recently opened apps by the user."
+      ]
+    },
+    {
       "screenKey": "regional_preference_first_day_of_week",
       "purpose": "Allows users to choose which day is considered the first day of the week for apps and system features.",
       "parameters": [],
@@ -5206,6 +5225,31 @@
       "introducedVersion": "api_37"
     },
     {
+      "screenKey": "recently_opened_apps_screen",
+      "prefKey": "last_used_time",
+      "type": "TimeDuration",
+      "purpose": "The time since the application was last used",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "RecentAppPackage",
+          "purpose": "The package name of the recently opened application.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.PACKAGE_USAGE_STATS"
+        ],
+        "preconditions": [
+          "The application must be among the top recently opened apps by the user."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
       "screenKey": "regional_preference_first_day_of_week",
       "prefKey": "prf_first_day_of_week",
       "type": "CustomEnum:com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen.FirstDayOfWeekOptions",
@@ -6092,6 +6136,38 @@
     },
     {
       "screenKey": "wifi_details_settings",
+      "prefKey": "prf_allow_edit_network_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether other users on the device are allowed to edit this saved Wi-Fi network",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.READ_WIFI_CREDENTIAL"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.NETWORK_SETUP_WIZARD",
+          "android.permission.NETWORK_STACK",
+          "android.permission.OVERRIDE_WIFI_CONFIG"
+        ],
+        "preconditions": []
+      },
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "wifi_details_settings",
       "prefKey": "prf_auto_connect_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the device automatically connects to this Wi-Fi network",
@@ -6144,6 +6220,94 @@
         "preconditions": []
       },
       "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "wifi_details_settings",
+      "prefKey": "prf_network_usage",
+      "type": "CustomEnum:com.android.settings.wifi.details.NetworkUsage",
+      "purpose": "Whether the Wi-Fi network is treated as metered, unmetered, or determined automatically",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.READ_WIFI_CREDENTIAL"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.NETWORK_SETUP_WIZARD",
+          "android.permission.NETWORK_STACK",
+          "android.permission.OVERRIDE_WIFI_CONFIG"
+        ],
+        "preconditions": []
+      },
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "wifi_details_settings",
+      "prefKey": "prf_security",
+      "type": "AnyString",
+      "purpose": "The security type of the Wi-Fi network",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.READ_WIFI_CREDENTIAL"
+        ],
+        "preconditions": []
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "wifi_details_settings",
+      "prefKey": "prf_share_network_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether the Wi-Fi network is shared with other users on the device",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.READ_WIFI_CREDENTIAL"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.NETWORK_SETUP_WIZARD",
+          "android.permission.NETWORK_STACK",
+          "android.permission.OVERRIDE_WIFI_CONFIG"
+        ],
+        "preconditions": []
+      },
       "introducedVersion": "api_37"
     },
     {

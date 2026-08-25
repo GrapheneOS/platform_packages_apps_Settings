@@ -88,6 +88,38 @@ constructor(
     )
 
     /**
+     * Returns the current snapshot of SIM status dialog information for the given slot index.
+     *
+     * This function is open to allow for mocking in unit tests.
+     */
+    open fun getSimStatusDialogInfo(simSlotIndex: Int): SimStatusDialogInfo {
+        val subManager = context.getSystemService(SubscriptionManager::class.java)
+        val subInfo = subManager?.getActiveSubscriptionInfoForSimSlotIndex(simSlotIndex)
+        val subId = subInfo?.subscriptionId ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+        if (!SubscriptionManager.isValidSubscriptionId(subId)) {
+            return SimStatusDialogInfo()
+        }
+        val visibility = getVisibility(subId)
+        val tm = context.telephonyManager(subId)
+        val serviceState = tm.serviceState
+        val signalStrength = tm.signalStrength
+        val dbm = signalStrength?.cellSignalStrengths?.firstOrNull()?.dbm ?: signalStrength?.dbm
+        val asu =
+            signalStrength?.cellSignalStrengths?.firstOrNull()?.asuLevel ?: signalStrength?.asuLevel
+        return SimStatusDialogInfo(
+            signalStrength = if (visibility.signalStrengthShowUp) dbm?.let { "$it dBm" } else "0",
+            signalStrengthDbm = if (visibility.signalStrengthShowUp) dbm else null,
+            signalStrengthAsu = if (visibility.signalStrengthShowUp) asu else null,
+            imsRegistered = if (visibility.imsRegisteredShowUp) tm.isImsRegistered(subId) else null,
+            serviceState = SimServiceState.fromServiceState(serviceState),
+            isRoaming = serviceState?.roaming ?: false,
+            dataNetworkType = getDataNetworkType(subId, null),
+            voiceNetworkType = getVoiceNetworkType(subId),
+            iccid = if (visibility.iccidShowUp) getIccid(subId) else null,
+        )
+    }
+
+    /**
      * Collects the SIM status dialog information.
      *
      * This function is open to allow for mocking in unit tests.
@@ -148,25 +180,23 @@ constructor(
             }
         }
 
-    private fun showUpFlow(subId: Int) =
-        flowOf(
-            carrierConfigRepository.transformConfig(subId) {
-                SimStatusDialogVisibility(
-                    signalStrengthShowUp =
-                        getBoolean(
-                            CarrierConfigManager.KEY_SHOW_SIGNAL_STRENGTH_IN_SIM_STATUS_BOOL
-                        ),
-                    imsRegisteredShowUp =
-                        getBoolean(CarrierConfigManager.KEY_SHOW_IMS_REGISTRATION_STATUS_BOOL),
-                    iccidShowUp = getBoolean(CarrierConfigManager.KEY_SHOW_ICCID_IN_SIM_STATUS_BOOL),
-                )
-            }
-                ?: SimStatusDialogVisibility(
-                    signalStrengthShowUp = false,
-                    imsRegisteredShowUp = false,
-                    iccidShowUp = false,
-                )
-        )
+    private fun getVisibility(subId: Int): SimStatusDialogVisibility =
+        carrierConfigRepository.transformConfig(subId) {
+            SimStatusDialogVisibility(
+                signalStrengthShowUp =
+                    getBoolean(CarrierConfigManager.KEY_SHOW_SIGNAL_STRENGTH_IN_SIM_STATUS_BOOL),
+                imsRegisteredShowUp =
+                    getBoolean(CarrierConfigManager.KEY_SHOW_IMS_REGISTRATION_STATUS_BOOL),
+                iccidShowUp = getBoolean(CarrierConfigManager.KEY_SHOW_ICCID_IN_SIM_STATUS_BOOL),
+            )
+        }
+            ?: SimStatusDialogVisibility(
+                signalStrengthShowUp = false,
+                imsRegisteredShowUp = false,
+                iccidShowUp = false,
+            )
+
+    private fun showUpFlow(subId: Int) = flowOf(getVisibility(subId))
 
     private fun getDataNetworkType(subId: Int, displayInfo: TelephonyDisplayInfo?): SimNetworkType {
         val tm = context.telephonyManager(subId)

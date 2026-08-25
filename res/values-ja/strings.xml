@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"システム"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"圏内"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"圏外"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"無線通信 OFF"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"ローミング"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"ローミングなし"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"切断"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"セットアップが必要です"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"顔と指紋を登録しました"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"顔と指紋を登録しました"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"ロック解除方法"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"顔認証または指紋認証の用途:"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"アプリ内での本人確認に使う"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"顔認証を使用する"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"顔認証を使用して、プライベート スペースのロック解除や本人確認（アプリへのログインや購入の承認など）を行えます"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"顔認証によるプライベート スペースのロック解除は、複雑なパターン、PIN、安全なパスワードよりも安全面で劣る可能性があります"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"プライベート スペースのロックを解除する際に、目を開いていることを要求します。確実にロックが解除されるよう、サングラスを外してください。"</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"ロック解除方法"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"デバイスと同じ画面ロックを使用中"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"プライベート スペースのロックを新しく設定しますか？"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"次の画面でデバイスの PIN、パターン、またはパスワードを入力する必要があります"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"新しい仕事用ロックを選択"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"セキュリティ強化のため、予備の画面ロックを設定してください"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"予備の画面ロック方式を選択してください"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"画面ロックを忘れるとIT管理者もリセットできません。"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"仕事用に別のロックを設定"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"このロックを忘れた場合は、IT 管理者にリセットを依頼してください"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"画面ロックの設定"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"画面ロックを解除すると、顔認証と指紋認証がオフになります。デバイスを紛失したり盗まれたりした場合、データは保護されません。\n\n盗難保護、ウォレット、タッチ決済など、認証を必要とする機能やアプリが正しく動作しなくなる可能性があります。"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"プロファイル保護を削除しますか？"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"画面ロックがないと、デバイス保護機能は利用できません。"</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"画面ロックがないと、デバイス保護機能は利用できません。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>画面ロックを削除すると、デバイスに保存されている指紋モデルも削除されます。アプリでの認証に指紋を使用できなくなります。"</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"画面ロックがないと、デバイス保護機能は利用できません。<xliff:g id="EMPTY_LINE">
 
 </xliff:g>画面ロックを削除すると、顔モデルも安全かつ完全に削除されます。アプリでの認証に顔を使用できなくなります。"</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"画面ロックがないと、デバイス保護機能は利用できません。<xliff:g id="EMPTY_LINE">
-
-</xliff:g>画面ロックを削除すると、デバイスに保存されている指紋モデルが削除されます。顔モデルも安全かつ完全に削除されます。アプリでの認証に顔や指紋を使用できなくなります。"</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"画面ロックが削除されます。<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>タッチ決済が使用できなくなります。<xliff:g id="EMPTY_LINE_1">
@@ -1561,7 +1551,7 @@
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"SIM カードを PIN で保護すると、再起動、出荷時の設定へのリセット、SIM の取り外しを行ったときに SIM カードがロックされます。デフォルトでは、デバイスのロックを解除すると、SIM のロックも自動的に解除されます。\n\nPIN を入力して SIM カードを手動でロック解除することもできます。eSIM の場合も手動で保護できます。\n\nSIM がロックされている状態でも緊急通報は可能です。"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM をロックする"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN を変更"</string>
-    <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM カード用の新しい PIN を設定する"</string>
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM カード用の新しい PIN を設定します"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM PIN"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM をロックする"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM のロックを解除する"</string>
@@ -1579,15 +1569,21 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"確認"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"キャンセル"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"PIN をパスワード マネージャーに保存"</string>
-    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM の保護の設定"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN を必要とする"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM の保護設定"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN を必須にする"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN を必要とする"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android で管理されます"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android で管理されません"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"登録しました"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"登録できませんでした"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM PIN を表示する"</string>
-    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"デバイスで設定された PIN を表示する"</string>
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM PIN を表示"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"デバイスで設定された PIN を表示します"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM が保護されました"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM は PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> で保護されています。\n\nPIN は SIM 保護の設定でいつでも確認できます。"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN を取得できませんでした"</string>
@@ -1596,25 +1592,22 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM の使用に PIN は必要ありません"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"デバイスのロックを解除して SIM のロックを解除します"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"PIN を入力して SIM のロックを解除します"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM を自動で保護するにはロック画面が必要です（現在は手動でのみ利用できます）"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"PIN を入力して SIM の保護を有効化"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"続行するには、現在の SIM の PIN を入力してください"</string>
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"SIM PIN を確認する方法"</a></string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"続行するには、現在の SIM PIN を入力してください"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"PIN を入力して SIM の保護を OFF"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"携帯通信会社のデフォルトを使用"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM 保護モードを選択"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"手動でロック解除"</string>
-    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"SIM PIN を設定して、SIM カードのロックを解除する場合に入力します"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"ユーザーが SIM PIN を設定し、それを入力して SIM カードのロックを解除します"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"自動ロック解除"</string>
     <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"自動ロック解除に切り替えますか？"</string>
-    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"続行するには SIM の PIN を入力してください。"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"続行するには SIM PIN を入力してください。"</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"デバイスのロックを解除すると、デバイスで SIM PIN が設定され、SIM カードのロックが解除されます"</string>
-    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"新しい SIM の PIN を設定"</string>
-    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM の PIN は 4～8 桁で入力してください"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
-    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM の PIN を再入力してください"</string>
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"新しい SIM PIN を設定"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN は 4～8 桁で入力してください"</string>
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM PIN は 4～8 桁で入力してください"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN を再入力してください"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN が一致しません"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN が正しくありません。あと # 回試行できます。}other{PIN が正しくありません。あと # 回試行できます。}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"SIM PIN を入力してください"</string>
@@ -1849,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"アクセス ポイント ON、テザリング"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"アクセス ポイント ON"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"テザリング"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"データセーバーが ON のときは、テザリングやポータブル アクセス ポイントを使用できません"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"アクセス ポイントのみ"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"USB のみ"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Bluetooth のみ"</string>
@@ -2034,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"次へ"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"ロック解除パターン"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"パターン入力が必要"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"画面ロックを解除するにはパターンの入力が必要"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"パターンを表示する"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"PIN のプライバシーを強化する"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"PIN 入力中のアニメーションを無効にする"</string>
@@ -2466,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"ユーザー補助の設定"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"ディスプレイ、操作、音声"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"視覚補助"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"このデバイスを必要に応じてカスタマイズできます。このユーザー補助機能は後から [設定] で変更できます。"</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"フォントサイズを変更する"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"スクリーン リーダー"</string>
     <string name="captions_category_title" msgid="574490148949400274">"字幕"</string>
@@ -2638,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"2 本の指で上にスワイプ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"3 本の指で上にスワイプ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"ユーザー補助機能ボタン"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"フローティング ボタンをタップします"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"ユーザー補助操作"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"画面下部にあるユーザー補助機能ボタン <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> をタップします。機能を切り替えるには、ユーザー補助機能ボタンを長押しします。"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{画面の下部から上にスワイプします。機能を切り替えるには、上にスワイプしたまま長押しします。}other{# 本の指で画面の下部から上にスワイプします。機能を切り替えるには、# 本の指で上にスワイプしたまま長押しします。}}"</string>
@@ -2647,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"クイック設定"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{画面の上部から下にスワイプします}other{# 本の指で画面の上部から下にスワイプします}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{画面の上部から下にスワイプします。このショートカットは、デバイスのセットアップを完了すると利用できるようになります。}other{# 本の指で画面の上部から下にスワイプします。このショートカットは、デバイスのセットアップを完了すると利用できるようになります。}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"最上段のキー"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"キーボードの最上段にあるユーザー補助キーを押します"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"最上段のキー"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"クイック設定"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"音量ボタン"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"音量ボタン"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"音量大と音量小の両方のボタンを長押しします"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"トリプルタップ"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"画面をすばやく 3 回タップします。デバイスの反応が遅くなる場合があります。"</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"トリプルタップ"</string>
@@ -2674,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"ユーザー補助機能ボタンとジェスチャーの詳細"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"ユーザー補助機能ボタンを使用します。3 ボタン ナビゲーションでは操作は利用できません。"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"ユーザー補助機能にすばやくアクセスできます"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;使い始めるには&lt;/b&gt;&lt;br/&gt; {0,number,integer}. ユーザー補助設定に移動します&lt;br/&gt; {1,number,integer}. 機能を選んでショートカットを選択します&lt;br/&gt; {2,number,integer}. 機能にアクセスするためのボタンを選択します&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"場所"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"他のアプリの上にフローティング"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"ナビゲーション バー"</string>
@@ -2787,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"用途に合わせてバイブレーションの強さを調整します"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"ON / 着信、通知、アラームのバイブレーション レベルを設定します"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"OFF / 着信、通知、アラームのバイブレーション レベルを設定する"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"デバイスがマナーモードに設定されているため、設定は無効です"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"通話"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"通知とアラーム"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"操作時のハプティクス"</string>
@@ -2922,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"画面の輝度をさらに下げる"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"さらに輝度を下げる機能のショートカット"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"さらに輝度を下げる機能について"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"画面を暗くして表示を見やすくします"</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"輝度"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"暗い"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"明るい"</string>
@@ -3134,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"前回のフル充電以降の内訳"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"前回のフル充電"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"フル充電での推定待ち受け可能時間"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"バッテリー駆動時間は概算値であり、使用状況によって変わります"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"バッテリー使用量"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"使用なし（前回のフル充電以降）"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"使用: なし（過去 24 時間）"</string>
@@ -3156,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"普段の充電パターンを基に自動で ON"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"普段の充電パターンを基に自動で ON にします"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"残量に応じて自動で ON"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"次回のいつもの充電前にバッテリーが切れる可能性がある場合、バッテリー セーバーが ON になります"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"<xliff:g id="PERCENT">%1$s</xliff:g> で ON"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"スケジュールの設定"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"電池を長持ちさせる"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"充電時に OFF にする"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"<xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> 充電されたら OFF にする"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"バッテリーの充電率が <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> を超えたらバッテリー セーバーを OFF にします"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"ON にする"</string>
@@ -3242,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"バックグラウンド"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"フォアグラウンド"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"キャッシュ"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"音声入出力"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"音声入出力の設定"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"音声検索"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"音声入力の設定"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"音声入力"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"音声入力サービス"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"完全な起動ワードと対話"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"シンプルな音声認識"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"この音声入力サービスを使用すると、常時音声監視を実行し、音声対応アプリの管理をユーザーに代わって行えるようになります。これは<xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>の一部です。このサービスの使用を有効にしますか？"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"デバイス上の認識の設定"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"デバイスによる認識"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"デバイスによる音声認識"</string>
@@ -3291,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ネットワークの制限を有効にすると、安全性の低い 2G ネットワークは使用されません。一部の地域では接続が制限される場合があります。緊急通報では 2G が常に許可されますが、国際ローミング時は通話がつながらないことがあります。"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ネットワークの制限"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"モバイル ネットワーク接続のセキュリティ イベントを表示します"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ネットワーク セキュリティ イベントの詳細"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> のセキュリティ情報"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"この SIM を介した現在の接続の暗号化方式についての概要です。特定のネットワーク世代を使用した接続が一度も確立されていない場合、暗号は表示されない可能性があります。"</string>
@@ -3312,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"データ転送（AS）"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"暗号: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\n認証: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"なし"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"暗号化されたネットワークに接続しました"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ネットワーク セキュリティのタイムライン"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"モバイル ネットワーク接続で検出されたセキュリティ イベント。"</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"すべての SIM"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"不審な記録（不明）"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"不審な IMSI の記録"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"不審な IMEI の記録"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"不審な SUCI の記録"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"不明な識別番号を記録しました"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI を記録しました"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI を記録しました"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI を記録しました"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"接続先のネットワークが暗号化されていません"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"ネットワークのダウングレード"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"ネットワークの 2G へのダウングレード"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"ネットワークの 3G へのダウングレード"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"ネットワークの 4G へのダウングレード"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"基地局ロック"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"モバイル サービスのブロック"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"基地局の不審なアクティビティ"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"ネットワーク干渉"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"位置情報の追跡"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"未確認の SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"未確認の緊急速報メール"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"が検出されなくなりました。"</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"が検出されました。"</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"が検出され、ブロックされました。"</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"が検出され、回避されました。"</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"が検出され、回避されました。"</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"最近のセキュリティ イベントはありません"</string>
     <string name="today" msgid="4745902324209127449">"今日"</string>
     <string name="yesterday" msgid="1333394122332676491">"昨日"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"暗号化"</string>
@@ -3856,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"明るさ、色、ダークモード、ロック画面、テキスト、接続済みのディスプレイ"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"明るさ、色、ダークモード、ロック画面、テキスト、タップ、接続済みのディスプレイ"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"キーボードの選択、ツール"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"ファームウェア アップデート"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"利用可能なアップデート"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{利用可能なアップデートはありません}=1{利用可能なアップデートが # 件あります}other{利用可能なアップデートが # 件あります}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"カーソルの速度、ボタンのカスタマイズ、スクロール"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"音量、スピーカー、マイク"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"カーソルのカスタマイズ、クリック操作、スクロール"</string>
@@ -3923,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"アプリ、デフォルト"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"最適化を無視、Doze、アプリ スタンバイ"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"鮮やか、RGB、sRGB、色、自然、標準"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, 解像度, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"色, 温度, D65, D73, 白, 黄, 青, ウォーム, クール"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"スライドでロック解除、パスワード、パターン、PIN"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"画面固定"</string>
@@ -4325,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"着信音もバイブレーションも OFF になります"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"着信音もバイブレーションも OFF になり会話セクションの下に表示されます"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"デバイスの設定によっては、着信音やバイブレーションで通知します"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"デバイスのロックが解除されているとき、画面上部にバナーとして通知を表示します"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」のすべての通知"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"<xliff:g id="APP_NAME">%1$s</xliff:g> のすべての通知"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{1 日あたりの通知の数: 約 # 件}other{1 日あたりの通知の数: 約 # 件}}"</string>
@@ -4631,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"ON"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"OFF"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"アプリ固定"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"アプリ固定機能を使用すると、固定を解除するまで現在のアプリを表示したままにすることができます。たとえば、この機能を使用して、信頼できる友だちに特定のゲームをプレイすることを許可できます。"</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"アプリを固定していても、そのアプリで他のアプリを開いたり、個人データにアクセスしたりできる可能性があります。\n\nアプリ固定を使用するには: 	\n{0,number,integer}. アプリ固定をオンにする 	\n{1,number,integer}. [概要] を開く 	\n{2,number,integer}. 画面上部のアプリアイコンをタップし、[固定] をタップ"</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"アプリを固定していても、そのアプリで他のアプリを開いたり、個人データにアクセスしたりできる可能性があります。\n\nデバイスを他のユーザーと安全に共有するには、代わりにゲストユーザーを使用してみてください。\n\nアプリ固定を使用するには: 	\n{0,number,integer}. アプリ固定をオンにします 	\n{1,number,integer}. [概要] を開きます 	\n{2,number,integer}. 画面上部のアプリアイコンをタップし、[固定] をタップします"</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"アプリが固定されている場合: \n\n•	 個人データにアクセスされる可能性があります（連絡先、メールの内容など） \n•	 固定されたアプリが他のアプリを開く可能性があります \n\nアプリ固定機能は、相手を信頼できる場合にのみ使用してください。\n"</string>
@@ -4798,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"要約ログ"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"要約を見る"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"先回りアシストのログ"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"ダウンロード"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"ログをダウンロードしています…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"ログをダウンロードしました"</string>
@@ -4807,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"ログのメタデータを読み込めませんでした"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"ログのステータスを更新できませんでした"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"ログを消去できませんでした"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"ログがありません"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"詳細なログに切り替えますか？"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"詳細なログを指定すると、元データがすべて収集されます（機密情報も含まれる可能性があります）"</string>
@@ -4815,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"ログを OFF にすると、現在のログは削除されます。"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"OFF にする"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"クエリの要約"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"不明"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"俳優"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"エントリの種類"</string>
@@ -4830,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"ログは最大 100 MB で、上限に達すると古い順に上書きされます。\n\n最終エントリ: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nサイズ: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ログエントリは記録されていません"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"タップして復帰"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"画面をダブルタップするとデバイスが復帰します"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"リンクを開く"</string>
@@ -4927,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"表示中の画像にアクセスすることをアシストアプリに許可します"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"画面の点滅"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"アシストアプリが画面のテキストやスクリーンショットにアクセスしたときに画面の端を点滅させます"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"アシストアプリは、表示している画面の情報に基づいてサポートを提供します。一部のアプリはランチャーと音声入力サービスの両方に対応しており、統合されたサポートを提供します。"</string>
     <string name="average_memory_use" msgid="717313706368825388">"平均メモリ使用"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"最大メモリ使用"</string>
     <string name="memory_usage" msgid="5594133403819880617">"メモリ使用量"</string>
@@ -5051,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"手首を2回ひねる動作でカメラアプリを開きます"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"表示サイズ"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"すべてのサイズを変更します"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"表示間隔、画面のズーム、スケール、拡大縮小"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"プレビュー"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"表示サイズを小さくします"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"表示サイズを大きくします"</string>
@@ -5364,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"片手モード"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"下にスワイプ:"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"ショートカットの使用:"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"片手で操作しやすいよう、画面の上半分が下に移動します"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"片手モードの使い方"</b>\n" • システム ナビゲーションの設定でジェスチャー ナビゲーションが ON になっていることを確認してください\n • 画面の下端付近で下にスワイプします"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"片手操作用に画面を縮小する"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"親指が画面上部まで届くようになります。"</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"通知を表示"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"通知と設定が表示されます。"</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"画面をダブルタップして、時刻、通知などの情報を確認できます。"</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"ディスプレイの復帰"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"画面をタップして、時刻、通知などの情報を確認できます。"</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"緊急 SOS"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"緊急 SOS の使用"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"下記の操作を開始するには、電源ボタンをすばやく 5 回以上押してください"</string>
@@ -5724,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"登録"</string>
     <string name="register_automatically" msgid="5208258089316657167">"自動登録..."</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"データ ローミングを許可しますか？"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"価格設定については、ネットワーク プロバイダにお問い合わせください。"</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"ネットワーク モード <xliff:g id="NETWORKMODEID">%1$d</xliff:g> は無効です。無視してください。"</string>
     <string name="satellite_setting" msgid="4650503806634496443">"衛星接続"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"衛星経由でテキスト メッセージを送受信します。お客様のアカウントに含まれています。"</string>
@@ -5744,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"モバイル ネットワークを利用できない場合、衛星を使用するためのオプションが表示されます。"</string>
     <string name="title_supported_service" msgid="4275535165812691571">"スマートフォンが衛星通信に接続された後"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"手順に沿って衛星に接続します"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"緊急サービスを含め、誰にでもテキスト メッセージを送信できます。対応するアプリも使用できます。モバイル ネットワークが利用できる状態になると再接続されます。"</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"緊急サービスを含め、誰にでもテキスト メッセージを送信できます。アプリにもデータを使用できます。モバイル ネットワークが利用できる状態になると再接続されます。"</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"テキスト メッセージは、緊急サービスを含め誰にでも送信できます。モバイル ネットワークが利用できる状態になると再接続されます。"</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"スマートフォンが接続されたら、緊急サービスを含め誰にでもテキスト メッセージを送信できます。"</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"留意点"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"衛星接続は、利用できるエリアが制限され、通常より時間がかかることがあります。"</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"天候やなんらかの構造物が、衛星接続の接続に影響することがあります。"</string>
@@ -5766,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"衛星接続を使用する"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"お客様のアカウントでサポート対象アプリを使用できます"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"お客様のアカウントですべてのアプリにデータを使用できます"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"スマートフォンでサポートされているアプリ"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"衛星通信を利用できるアプリをすべて表示する"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"スマートフォンでサポートされているアプリ"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"SIM を追加できません"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"SIM を追加する前に衛星通信を終了してください"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"エラーが発生しました。衛星接続のオン / オフを切り替えられませんでした。"</string>
@@ -5991,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"デジタル アシスタントを起動する"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"電源ボタン メニューにアクセスする"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"使用するには、まず画面ロックを設定してください"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"電源ボタン メニュー:\n電源ボタンと音量大ボタンを同時に押します"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"着信音のミュート:\n音量ボタンを押します（ショートカット操作）"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"長押しの長さ"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"電源ボタンを長押しする長さを選んで、感度を調節します"</string>
@@ -6027,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"設定での画面オーバーレイを許可する"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"他のアプリの上に重ねて表示して設定画面をオーバーレイすることをアプリに許可します"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Mock Modem の許可"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"インストルメンテーション テストで Mock Modem サービスを実行することをこのデバイスに許可します。スマートフォンの通常の使用中はこの設定を有効にしないでください"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"画面共有の保護を無効にする"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"開始予定の画面共有セッションでアプリのデリケートなコンテンツに対するシステム保護を OFF にします"</string>
     <string name="media_controls_title" msgid="403271085636252597">"メディア"</string>
@@ -6258,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"点滅による通知について"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"OFF / 通知やアラームをカメラや画面の点滅でお知らせします"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"ON / 通知やアラームをカメラや画面の点滅でお知らせします"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"通知を受け取ったときやアラームが鳴ったときに、カメラのライトや画面を点滅させます"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"通知を受け取ったときやアラームが鳴ったときに画面が点滅します"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"光に敏感な方は、点滅による通知を慎重に使用してください"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"点滅, ライト, 難聴, 聴力の喪失"</string>
@@ -6333,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"名前"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"パスワード"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"互換性の向上"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"音質を下げることで、補聴器などのデバイスを接続できるようになります"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"設定を変更するには、音声の共有を OFF にしてください"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"近くの音声を聴く"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"音声の共有は Auracast™ に対応しています"</string>
@@ -6371,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"接続されているヘッドフォンとの音声の共有を停止します"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"接続"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"音声の共有を停止しました"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"対応デバイスを接続"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>に切り替える"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"音声ストリームを開始しています…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> と共有しています…"</string>
@@ -6457,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"連絡先の保存先"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"かこって検索"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"ホームボタンまたはナビゲーション ハンドルを長押しすると、画面上のコンテンツを使って検索できます。"</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"タスクバーのアクション ボタンを長押しするか、アクションキー + A キーを押すと、画面上のコンテンツを使って検索できます"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>。デバイスの詳細を設定してください。"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"保護者による使用制限"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"デバイス利用に関する基本ルールと利用時間の上限"</string>
@@ -6708,12 +6675,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"画面ロックが必要です"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"アプリのロックを設定する前に、まず PIN、パターン、またはパスワードをデバイスに追加してください"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"画面ロックを追加"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"指紋認証または顔認証を追加してください"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"指紋認証を追加してください"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"顔認証を追加してください"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"ロックされたアプリに安全かつ迅速にアクセスできます"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"追加"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"利用しない"</string>
@@ -6744,12 +6708,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自動ロック解除を利用できません"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"自動ロック解除で SIM 保護を使用するには、画面ロックが必要です。手動ロック解除を使用して SIM を保護することが可能です。"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"音声ブロードキャスト"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"非公開チャンネル"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"この設定を ON にすると、ユーザーはパスワードの入力を求められます"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ブロードキャストの名前"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"パスワード"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"デバイスのマイク"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"有線マイク"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"音声ブロードキャスト"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"パスワードは英字、数字、記号のみを使用し、4～16 文字で指定してください"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"ブロードキャストを開始"</string>
@@ -6769,18 +6742,17 @@
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"パーソナライズ用コンテキスト データを同期します"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"デバイス"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"クロスデバイスのスクリーン オートメーション"</string>
-    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"スマートフォンのロックが解除されている場合にアクセスを許可する"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"スマートフォンのロック解除時にアクセスを許可する"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 分"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 分"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 分"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 分"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分前"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"セキュリティ保護のため、このデバイスは、ユーザーが選択した期間に基づき、クロスデバイスのスクリーン オートメーション リクエスト以外は受け入れません。これによりデバイスは、使用されていないときも、保護された状態に保たれます。"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"セキュリティ保護のため、このデバイスがクロスデバイスのスクリーン オートメーション リクエストを受け付けるのは、設定した時間内のみとなります。これにより、使用していない間もデバイスを安全に保つことができます。"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"生体認証のない車両、テレビ、その他のデバイスに適用されます"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"クロスデバイスのスクリーン オートメーションを使用すると、デバイスがロックされている状態でもタスクを完了できます。\n一部のテレビや車両など、生体認証機能がないデバイスでは、デバイスのロック解除を必須に設定できます。セキュリティ保護のため、"<annotation id="link">"制限時間の変更"</annotation>"はいつでも可能です。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ブロードキャスト ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"音声ストリーム"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"タップして LE Audio イヤホンで Auracast を聴くことができます"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"付近に音声ストリームはありません"</string>
     <string name="auracast_password" msgid="3575326031431054652">"パスワード"</string>
@@ -6791,8 +6763,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth は OFF です"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> を聴いています"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"聴いています"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"このデバイスは音声の共有に対応していません"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"設定を起動できませんでした"</string>
     <string name="auracast_error" msgid="4710924875107357346">"エラー"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"音声ストリームが追加されました"</string>
@@ -6808,9 +6779,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"先回りアシストが提案に使用できるアプリを選択します"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"先回りアシストが使用できるアプリ"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"ストアの詳細"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"このアプリストアは Android に登録されています"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"ストア情報"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"ストアの利用規約、ポリシー、サポート"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"このアプリストアは Android に登録されており、デバイスにアプリをインストールして管理できます。アプリのレビュー、ダウンロード、更新はデベロッパーが管理します。"</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"詳細"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>

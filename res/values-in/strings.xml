@@ -33,7 +33,6 @@
     <string name="header_category_system" msgid="1665516346845259058">"Sistem"</string>
     <string name="radioInfo_service_in" msgid="9088637745836646271">"Dalam Layanan"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"Di Luar Area Layanan"</string>
-    <string name="radioInfo_service_off" msgid="6184928420860868571">"Radio Nonaktif"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"Roaming"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"Tidak Roaming"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"Tidak terhubung"</string>
@@ -558,7 +557,6 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Penyiapan diperlukan"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Wajah dan sidik jari ditambahkan"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Wajah dan sidik jari ditambahkan"</string>
-    <string name="biometric_settings_category_ways_to_unlock" msgid="3384767901580915266">"Cara membuka kunci"</string>
     <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Gunakan wajah atau sidik jari untuk"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Memverifikasi diri Anda di aplikasi"</string>
     <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Menggunakan wajah"</string>
@@ -688,7 +686,6 @@
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Gunakan wajah Anda untuk membuka ruang privasi atau memverifikasi diri Anda, seperti saat login ke aplikasi atau menyetujui pembelian"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"Menggunakan wajah Anda untuk membuka ruang privasi mungkin kurang aman dibandingkan dengan pola, PIN, atau sandi yang kuat"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Untuk membuka ruang privasi, mata Anda harus terbuka. Agar lebih lancar, lepas kacamata hitam."</string>
-    <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"Cara membuka kunci"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"Sama dengan kunci layar perangkat"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Pilih kunci baru untuk ruang privasi?"</string>
     <string name="private_space_new_lock_message" msgid="3117703578905489206">"Anda perlu memasukkan PIN, pola, atau sandi perangkat di layar berikutnya"</string>
@@ -799,7 +796,6 @@
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Pilih kunci baru profil kerja"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Agar lebih aman, setel kunci layar cadangan"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Pilih metode kunci layar cadangan"</string>
-    <string name="lock_settings_picker_admin_restricted_personal_message" msgid="3532653662159888328">"Jika Anda lupa kunci layar, admin IT tidak dapat meresetnya."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Setel kunci tersendiri untuk profil kerja"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Jika Anda lupa kunci ini, minta Admin IT meresetnya"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Setelan kunci layar"</string>
@@ -847,15 +843,9 @@
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Jika Anda menghapus kunci layar, Buka dengan Wajah dan Buka dengan Sidik Jari akan dinonaktifkan. Data Anda tidak akan terlindungi jika perangkat hilang atau dicuri.\n\nFitur dan aplikasi yang memerlukan autentikasi, seperti perlindungan dari pencurian, dompet digital, atau pembayaran nirsentuh, mungkin tidak akan berfungsi dengan baik."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Hapus perlindungan profil?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Fitur perlindungan perangkat tidak akan berfungsi tanpa kunci layar."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" msgid="6542744110902941189">"Fitur perlindungan perangkat tidak akan berfungsi tanpa kunci layar.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Fitur perlindungan perangkat ini juga menghapus model sidik jari yang disimpan di perangkat. Anda tidak akan dapat menggunakan sidik jari Anda untuk autentikasi dalam aplikasi."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Fitur perlindungan perangkat tidak akan berfungsi tanpa kunci layar.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Model wajah Anda juga akan dihapus secara permanen dan aman. Anda tidak akan dapat menggunakan wajah Anda untuk autentikasi dalam aplikasi."</string>
-    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" msgid="3779582301453677644">"Fitur perlindungan perangkat tidak akan berfungsi tanpa kunci layar.<xliff:g id="EMPTY_LINE">
-
-</xliff:g>Fitur perlindungan perangkat ini menghapus model sidik jari yang disimpan di perangkat. Model wajah Anda juga akan dihapus secara permanen dan aman. Anda tidak akan dapat menggunakan wajah atau sidik jari Anda untuk autentikasi dalam aplikasi."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"Kunci layar akan dihapus.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>Pembayaran nirsentuh tidak akan tersedia.<xliff:g id="EMPTY_LINE_1">
@@ -1507,8 +1497,7 @@
     <string name="screensaver_settings_title" msgid="3588535639672365395">"Screensaver"</string>
     <string name="keywords_screensaver" msgid="7249337959432229172">"screensaver"</string>
     <string name="screensaver_settings_when_to_dream_bedtime" msgid="3279310576803094771">"Tidak tersedia karena mode Waktu Tidur aktif"</string>
-    <!-- no translation found for screensaver_unavailable_due_to_mode (1761476736303222597) -->
-    <skip />
+    <string name="screensaver_unavailable_due_to_mode" msgid="1761476736303222597">"Saat ini tidak tersedia"</string>
     <string name="screensaver_settings_toggle_title" msgid="6194634226897244374">"Gunakan screensaver"</string>
     <string name="screensaver_settings_summary_either_long" msgid="371949139331896271">"Saat mengisi baterai atau terpasang di dok"</string>
     <string name="screensaver_settings_summary_dock_and_charging" msgid="8485905100159376156">"Saat dipasang ke dok &amp; mengisi daya"</string>
@@ -1580,6 +1569,12 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Konfirmasi"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Batal"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Simpan PIN ke pengelola sandi"</string>
+    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
+    <skip />
+    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Setelan perlindungan SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Perlu PIN SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Perlu PIN eSIM"</string>
@@ -1597,10 +1592,8 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"PIN tidak diperlukan untuk menggunakan SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Buka kunci perangkat untuk membuka kunci SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Masukkan PIN untuk membuka kunci SIM"</string>
-    <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Kunci layar diperlukan untuk menggunakan perlindungan SIM otomatis, saat ini hanya perlindungan manual yang tersedia"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Masukkan PIN untuk mengaktifkan perlindungan SIM"</string>
-    <!-- no translation found for where_to_find_sim_pin (935824044156940500) -->
-    <skip />
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Cara menemukan PIN SIM Anda"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Masukkan PIN SIM saat ini untuk melanjutkan"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Masukkan PIN untuk menonaktifkan perlindungan SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gunakan default operator"</string>
@@ -1613,8 +1606,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Perangkat Anda menyetel PIN SIM dan membuka kunci kartu SIM saat Anda membuka kunci perangkat"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Setel PIN SIM baru"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN SIM harus terdiri dari 4 hingga 8 digit"</string>
-    <!-- no translation found for invalid_sim_pin_length_hint (340809039527099635) -->
-    <skip />
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"PIN SIM harus terdiri dari 4 hingga 8 digit"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Masukkan kembali PIN SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN tidak cocok"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN salah. Tersisa # percobaan.}other{PIN salah. Tersisa # percobaan.}}"</string>
@@ -1850,7 +1842,6 @@
     <string name="tether_settings_summary_hotspot_on_tether_on" msgid="6110241048260139633">"Hotspot aktif, tethering"</string>
     <string name="tether_settings_summary_hotspot_on_tether_off" msgid="5057598961245943644">"Hotspot aktif"</string>
     <string name="tether_settings_summary_hotspot_off_tether_on" msgid="7181518138494995888">"Tethering"</string>
-    <string name="tether_settings_disabled_on_data_saver" msgid="9054069463426952689">"Tidak dapat tethering atau menggunakan hotspot portabel saat Penghemat Kuota Internet aktif"</string>
     <string name="tether_settings_summary_hotspot_only" msgid="8529008147731140279">"Hanya hotspot"</string>
     <string name="tether_settings_summary_usb_tethering_only" msgid="6351624505239356221">"Hanya USB"</string>
     <string name="tether_settings_summary_bluetooth_tethering_only" msgid="1451008625343274930">"Hanya Bluetooth"</string>
@@ -2035,7 +2026,6 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Lanjutkan"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Pola pembuka kunci"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Memerlukan pola"</string>
-    <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Harus membuat pola untuk membuka layar"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Perlihatkan pola"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Privasi PIN yang ditingkatkan"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Nonaktifkan animasi saat memasukkan PIN"</string>
@@ -2467,7 +2457,6 @@
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Setelan aksesibilitas"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Tampilan, interaksi, audio"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Setelan Pandangan"</string>
-    <string name="vision_settings_description" msgid="7614894785054441991">"Anda dapat menyesuaikan perangkat ini menurut kebutuhan. Fitur aksesibilitas ini dapat diubah nanti di Setelan."</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Ubah ukuran font"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Pembaca layar"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Teks"</string>
@@ -2639,7 +2628,8 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Geser layar ke atas dengan 2 jari"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Geser layar ke atas dengan 3 jari"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Tombol aksesibilitas"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="6266489864614886247">"Ketuk tombol mengambang"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
+    <skip />
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Gestur aksesibilitas"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Ketuk tombol aksesibilitas <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> di bagian bawah layar Anda. Sentuh lama tombol aksesibilitas untuk beralih ke fitur lain."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Geser ke atas dari bagian bawah layar. Untuk beralih ke fitur lain, geser ke atas dan tahan.}other{Geser ke atas dengan # jari dari bagian bawah layar. Geser ke atas dengan # jari dan tahan untuk beralih ke fitur lain.}}"</string>
@@ -2648,13 +2638,16 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Setelan Cepat"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Geser ke bawah dari bagian atas layar}other{Geser ke bawah dengan # jari dari bagian atas layar}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Geser ke bawah dari bagian atas layar. Pintasan ini akan tersedia setelah Anda menyelesaikan penyiapan perangkat.}other{Geser ke bawah dengan # jari dari bagian atas layar. Pintasan ini akan tersedia setelah Anda menyelesaikan penyiapan perangkat.}}"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tombol Baris Teratas"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Tekan tombol aksesibilitas di baris teratas pada keyboard"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
+    <skip />
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
+    <skip />
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"row key teratas"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Setelan Cepat"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tombol volume"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tombol volume"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"Tekan lama kedua tombol volume"</string>
+    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
+    <skip />
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Ketuk tiga kali"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Ketuk layar 3 kali dengan cepat. Tindakan ini mungkin memperlambat perangkat Anda."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"ketuk tiga kali"</string>
@@ -2675,8 +2668,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Pelajari tombol aksesibilitas &amp; gestur lebih lanjut"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Menggunakan tombol aksesibilitas. Gestur tidak tersedia dengan navigasi 3 tombol."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Akses fitur aksesibilitas dengan cepat"</string>
-    <!-- no translation found for accessibility_button_description (379663909194004052) -->
-    <skip />
+    <string name="accessibility_button_description" msgid="379663909194004052">"&lt;b&gt;Untuk memulai&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Buka setelan aksesibilitas&lt;br/&gt; {1,number,integer}. Pilih fitur dan pilih pintasan&lt;br/&gt; {2,number,integer}. Pilih tombol untuk mengakses fitur&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Lokasi"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Mengambang di atas aplikasi lain"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Menu navigasi"</string>
@@ -2735,12 +2727,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 detik"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 menit"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 menit"</string>
-    <!-- no translation found for accessibility_setting_item_control_timeout_title (440329006568158530) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_about_title (4623566336931917463) -->
-    <skip />
-    <!-- no translation found for accessibility_control_timeout_footer_learn_more_content_description (7670936958864741134) -->
-    <skip />
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Waktu untuk mengambil tindakan"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Tentang waktu untuk mengambil tindakan"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Pelajari lebih lanjut waktu untuk mengambil tindakan"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Preferensi waktu ini didukung di aplikasi tertentu"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Pilih durasi tampilan pesan sementara yang meminta Anda mengambil tindakan"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Jeda sentuh lama"</string>
@@ -2791,7 +2780,6 @@
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Kontrol kekuatan getaran untuk penggunaan yang berbeda"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Aktif / Kontrol tingkat getaran untuk panggilan, notifikasi, dan alarm"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Nonaktif / Kontrol tingkat getaran untuk panggilan, notifikasi, dan alarm"</string>
-    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Setelan dinonaktifkan karena perangkat disetel ke senyap"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Panggilan telepon"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Notifikasi dan alarm"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Haptik interaksi"</string>
@@ -2926,7 +2914,6 @@
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Buat layar ekstra redup"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Pintasan ekstra redup"</string>
     <string name="reduce_bright_colors_about_title" msgid="503655452544934393">"Tentang ekstra redup"</string>
-    <string name="reduce_bright_colors_preference_intro_text" msgid="3502290826747650566">"Buat layar lebih redup agar Anda dapat membaca dengan lebih nyaman."</string>
     <string name="reduce_bright_colors_intensity_preference_title" msgid="7455443033955118267">"Intensitas"</string>
     <string name="brightness_intensity_start_label" msgid="5156578219206443637">"Lebih redup"</string>
     <string name="brightness_intensity_end_label" msgid="2697495729534414164">"Lebih cerah"</string>
@@ -3138,7 +3125,6 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"Penggunaan baterai sejak terakhir kali terisi penuh"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Pengisian baterai penuh terakhir"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Baterai penuh bertahan sekitar"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"Sisa masa pakai baterai merupakan hasil perkiraan dan dapat berubah berdasarkan penggunaan"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Penggunaan baterai"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Tidak ada penggunaan sejak terakhir kali baterai terisi penuh"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Tidak ada penggunaan selama 24 jam terakhir"</string>
@@ -3160,13 +3146,11 @@
     <string name="battery_saver_auto_routine" msgid="4656495097900848608">"Berdasarkan rutinitas Anda"</string>
     <string name="battery_saver_pref_auto_routine_summary" msgid="4739240095966241508">"Akan diaktifkan berdasarkan rutinitas"</string>
     <string name="battery_saver_auto_percentage" msgid="558533724806281980">"Berdasarkan persentase"</string>
-    <string name="battery_saver_auto_routine_summary" msgid="3913145448299472628">"Penghemat Baterai akan aktif jika baterai kemungkinan akan habis sebelum waktu pengisian daya biasanya"</string>
     <string name="battery_saver_auto_percentage_summary" msgid="6190884450723824287">"Akan aktif saat baterai <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
     <string name="battery_saver_schedule_settings_title" msgid="3688019979950082237">"Setel jadwal"</string>
     <string name="battery_saver_turn_on_summary" msgid="1433919417587171160">"Memperpanjang masa pakai baterai"</string>
     <string name="battery_saver_sticky_title_new" msgid="5942813274115684599">"Nonaktifkan saat daya cukup terisi"</string>
     <string name="battery_saver_sticky_title_percentage" msgid="1178162022087559148">"Nonaktifkan pada <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="battery_saver_sticky_description_new" msgid="8543277078136947874">"Penghemat Baterai dinonaktifkan saat daya baterai terisi lebih dari <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <!-- no translation found for battery_saver_seekbar_title (3712266470054006641) -->
     <skip />
     <string name="battery_saver_seekbar_title_placeholder" msgid="7141264642540687540">"Aktifkan"</string>
@@ -3246,15 +3230,9 @@
     <string name="menu_proc_stats_type_background" msgid="6796434633192284607">"Latar Belakang"</string>
     <string name="menu_proc_stats_type_foreground" msgid="9011432748521890803">"Latar Depan"</string>
     <string name="menu_proc_stats_type_cached" msgid="1351321959600144622">"Dalam Cache"</string>
-    <string name="voice_input_output_settings" msgid="1055497319048272051">"Masukan suara &amp; keluaran"</string>
-    <string name="voice_input_output_settings_title" msgid="6449454483955543064">"Masukan suara &amp; setelan keluaran"</string>
     <string name="voice_search_settings_title" msgid="228743187532160069">"Penelusuran suara"</string>
-    <string name="voice_input_settings" msgid="105821652985768064">"Setelan masukan suara"</string>
-    <string name="voice_input_settings_title" msgid="3708147270767296322">"Input suara"</string>
-    <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Layanan masukan suara"</string>
     <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Frasa pengaktif dan interaksi lengkap"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Speech to text yang sederhana"</string>
-    <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Layanan masukan suara ini akan dapat melakukan pemantauan suara yang selalu aktif dan mengontrol aplikasi yang aktif untuk suara atas nama Anda. Layanan ini berasal dari aplikasi <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Aktifkan penggunaan layanan ini?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Setelan pengenalan di perangkat"</string>
     <string name="on_device_recognition_settings_title" msgid="7137599722039096545">"Pengenalan di perangkat"</string>
     <string name="on_device_recognition_settings_summary" msgid="3292736423223499348">"Pengenalan ucapan di perangkat"</string>
@@ -3295,10 +3273,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Perlindungan dari jaringan 2G menghindari jaringan 2G yang kurang aman. Setelan ini mungkin membatasi konektivitas di beberapa tempat. Jaringan 2G selalu diizinkan untuk panggilan darurat, tetapi panggilan mungkin tidak terhubung saat Anda menggunakan jaringan roaming internasional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Perlindungan jaringan 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <!-- no translation found for network_security_item_timeline_summary (8963654287025742651) -->
-    <skip />
-    <!-- no translation found for cellular_security_security_timeline_learn_more (5961128398583430945) -->
-    <skip />
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Lihat peristiwa keamanan di koneksi jaringan seluler Anda"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Pelajari peristiwa keamanan jaringan"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informasi keamanan <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ini adalah ringkasan cipher enkripsi untuk koneksi saat ini melalui SIM ini. Jika koneksi menggunakan generasi jaringan tertentu belum pernah dibuat, cipher mungkin tidak muncul."</string>
@@ -3316,65 +3292,36 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transfer data (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cipher: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerifikasi: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"T/A"</string>
-    <!-- no translation found for cellular_security_timeline_title (2151423696647708074) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_summary (4181188038797852223) -->
-    <skip />
-    <!-- no translation found for cellular_security_timeline_all_sim (3208831940486556978) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_unknown_recording (8241838342734432186) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imsi_recording (3078453416398114741) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_imei_recording (155712119534717949) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suspicious_suci_recording (8736477222532114351) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_unknown_recorded (5928169209170011820) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imsi_recorded (6572701120455388264) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_imei_recorded (1085820802733769839) -->
-    <skip />
-    <!-- no translation found for cellular_identifier_suci_recorded (2729916804232263619) -->
-    <skip />
-    <string name="cellular_security_encrypted_network" msgid="2116622097201651417">"Terhubung ke jaringan terenkripsi"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Linimasa keamanan jaringan"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Peristiwa keamanan terdeteksi di koneksi jaringan seluler Anda."</string>
+    <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Semua SIM"</string>
+    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Pencatatan tidak dikenal yang mencurigakan"</string>
+    <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Pencatatan IMSI yang mencurigakan"</string>
+    <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Pencatatan IMEI yang mencurigakan"</string>
+    <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Pencatatan SUCI yang mencurigakan"</string>
+    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Tidak dikenal dicatat"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI dicatat"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI dicatat"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI dicatat"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Terhubung ke jaringan yang tidak terenkripsi"</string>
-    <!-- no translation found for network_security_alert_downgrade (3031228692438000752) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_2g (6689365295653127398) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_3g (1605695371035190200) -->
-    <skip />
-    <!-- no translation found for network_security_alert_downgrade_4g (3630885381590703772) -->
-    <skip />
-    <!-- no translation found for network_security_alert_imprisonment (7894318649553749930) -->
-    <skip />
-    <!-- no translation found for network_security_alert_dos_attack (7711905542727103472) -->
-    <skip />
-    <!-- no translation found for network_security_alert_attractive_cell (1680581474078212419) -->
-    <skip />
-    <!-- no translation found for network_security_alert_jamming (6329917155847195984) -->
-    <skip />
-    <!-- no translation found for network_security_alert_location_tracking (9184240632674479690) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_sms (9150828274315545653) -->
-    <skip />
-    <!-- no translation found for network_security_alert_unauthenticated_emergency_msg (7595269109965935669) -->
-    <skip />
-    <!-- no translation found for network_security_alert_not_detected (3034041019140937952) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected (6710336717861644561) -->
-    <skip />
-    <!-- no translation found for network_security_alert_detected_blocked (4949696504668375552) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_cell_deprioritized (2543891551118899220) -->
-    <skip />
-    <!-- no translation found for network_security_alert_mitigated_unspecified (1334295652127309796) -->
-    <skip />
+    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Downgrade jaringan"</string>
+    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Downgrade jaringan ke 2G"</string>
+    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Downgrade jaringan ke 3G"</string>
+    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Downgrade jaringan ke 4G"</string>
+    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Kunci menara BTS"</string>
+    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Pemblokiran layanan seluler"</string>
+    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Aktivitas menara BTS yang mencurigakan"</string>
+    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Gangguan Jaringan"</string>
+    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Pelacakan lokasi"</string>
+    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS yang tidak terverifikasi"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Peringatan darurat yang tidak terverifikasi"</string>
+    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"tidak lagi terdeteksi."</string>
+    <string name="network_security_alert_detected" msgid="6710336717861644561">"terdeteksi."</string>
+    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"terdeteksi dan diblokir."</string>
+    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"terdeteksi dan dihindari."</string>
+    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"terdeteksi dan dihindari."</string>
     <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
-    <!-- no translation found for cellular_security_no_events_detected (7791137401423758762) -->
-    <skip />
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Tidak ada peristiwa keamanan terbaru"</string>
     <string name="today" msgid="4745902324209127449">"Hari ini"</string>
     <string name="yesterday" msgid="1333394122332676491">"Kemarin"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Enkripsi"</string>
@@ -3860,6 +3807,9 @@
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Kecerahan, warna, tema gelap, layar kunci, teks, layar terhubung"</string>
     <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Kecerahan, warna, tema gelap, layar kunci, teks, sentuh, layar terhubung"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Pilihan keyboard, alat"</string>
+    <string name="firmware_updates_title" msgid="4474291702930286303">"Update firmware"</string>
+    <string name="available_updates_title" msgid="8357066907761501139">"Update yang tersedia"</string>
+    <string name="available_updates_summary" msgid="572360334494908972">"{count,plural, =0{Tidak ada update yang tersedia}=1{# update tersedia}other{# update tersedia}}"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Kecepatan kursor, penyesuaian tombol, scroll"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volume, speaker, mikrofon"</string>
     <string name="device_trackpad_settings_summary" msgid="1658492396087895698">"Penyesuaian kursor, tindakan klik, scroll"</string>
@@ -3927,7 +3877,6 @@
     <string name="keywords_default_apps" msgid="4601664230800605416">"aplikasi, default"</string>
     <string name="keywords_ignore_optimizations" msgid="8967142288569785145">"abaikan, pengoptimalan, istirahatkan, aplikasi siaga"</string>
     <string name="keywords_color_mode" msgid="1193896024705705826">"terang, RGB, SRGB, warna, alami, standar"</string>
-    <string name="keywords_screen_resolution" msgid="6652125115386722875">"FHD, QHD, resolusi, 1080p, 1440p"</string>
     <string name="keywords_color_temperature" msgid="8159539138837118453">"warna, suhu, D65, D73 putih, kuning, biru, hangat, sejuk"</string>
     <string name="keywords_lockscreen" msgid="3656926961043485797">"geser untuk membuka kunci, sandi, pola, PIN"</string>
     <string name="keywords_app_pinning" msgid="1564144561464945019">"sematkan ke layar"</string>
@@ -4329,7 +4278,6 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Tidak ada suara atau getaran"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Tidak bersuara/bergetar dan muncul lebih rendah di bagian percakapan"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Mungkin berdering atau bergetar berdasarkan setelan perangkat"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Saat perangkat tidak terkunci, tampilkan notifikasi sebagai banner di bagian atas layar"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Semua notifikasi \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Semua notifikasi <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Sekitar # notifikasi per hari}other{Sekitar # notifikasi per hari}}"</string>
@@ -4635,7 +4583,6 @@
     <string name="screen_pinning_switch_on_text" msgid="6971386830247542552">"Aktif"</string>
     <string name="screen_pinning_switch_off_text" msgid="5032105155623003875">"Nonaktif"</string>
     <string name="screen_pinning_title" msgid="6927227272780208966">"Penyematan aplikasi"</string>
-    <string name="app_pinning_intro" msgid="6409063008733004245">"Penyematan aplikasi memungkinkan Anda terus menampilkan aplikasi saat ini hingga sematannya dilepas. Fitur ini dapat digunakan, misalnya, untuk mengizinkan teman tepercaya bermain game tertentu."</string>
     <string name="screen_pinning_description" msgid="5822120806426139396">"Aplikasi yang disematkan dapat membuka aplikasi lain dan data pribadi mungkin dapat diakses. \n\nUntuk menggunakan penyematan aplikasi: 	\n{0,number,integer}. Aktifkan penyematan aplikasi 	\n{1,number,integer}. Buka Ringkasan 	\n{2,number,integer}. Ketuk ikon aplikasi di bagian atas layar, lalu ketuk Sematkan"</string>
     <string name="screen_pinning_guest_user_description" msgid="2307270321127139579">"Aplikasi yang disematkan dapat membuka aplikasi lain dan data pribadi mungkin dapat diakses. \n\nJika Anda ingin berbagi perangkat dengan orang lain secara aman, coba gunakan pengguna tamu. \n\nUntuk menggunakan penyematan aplikasi: 	\n{0,number,integer}. Aktifkan penyematan aplikasi 	\n{1,number,integer}. Buka Ringkasan 	\n{2,number,integer}. Ketuk ikon aplikasi di bagian atas layar, lalu ketuk Sematkan"</string>
     <string name="screen_pinning_dialog_message" msgid="8144925258679476654">"Saat aplikasi disematkan:\n\n• Data pribadi mungkin dapat diakses \n (seperti kontak dan konten email) \n• Aplikasi yang disematkan mungkin dapat membuka aplikasi lain \n\nGunakan penyematan aplikasi hanya untuk orang yang Anda percayai."</string>
@@ -4802,6 +4749,12 @@
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Log ringkasan"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Lihat ringkasan"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"Log Bantuan Proaktif"</string>
+    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
+    <skip />
+    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
+    <skip />
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"Download"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"Mendownload log…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"Log didownload"</string>
@@ -4811,6 +4764,8 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Gagal memuat metadata log"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Gagal memperbarui status logging"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Gagal menghapus log"</string>
+    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
+    <skip />
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Tidak ada log yang tersedia"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Beralih ke logging terperinci?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Logging terperinci mencatat data mentah menyeluruh yang mungkin berisi informasi sensitif"</string>
@@ -4819,6 +4774,28 @@
     <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Jika Anda menonaktifkan logging, log Anda saat ini akan dihapus."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Nonaktifkan"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Ringkasan kueri"</string>
+    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Tidak diketahui"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Pelaku"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Jenis Entri"</string>
@@ -4834,6 +4811,10 @@
     <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Ukuran total file log dibatasi 100 MB. Setelahnya, log baru akan menggantikan log lama\n\nEntri Terakhir: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nUkuran file: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Tidak ada entri log yang dicatat"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
+    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <skip />
+    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Ketuk untuk membangunkan"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Ketuk layar dua kali di mana saja untuk membangunkan perangkat"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Membuka link"</string>
@@ -4931,7 +4912,6 @@
     <string name="assist_access_screenshot_summary" msgid="5276593070956201863">"Izinkan aplikasi bantuan mengakses gambar layar"</string>
     <string name="assist_flash_title" msgid="5449512572885550108">"Kedipkan layar"</string>
     <string name="assist_flash_summary" msgid="3032289860177784594">"Kedipkan tepi layar saat aplikasi bantuan mengakses teks dari layar atau screenshot"</string>
-    <string name="assist_footer" msgid="8248015363806299068">"Aplikasi bantuan dapat membantu Anda berdasarkan informasi dari layar yang sedang Anda lihat. Beberapa aplikasi mendukung peluncur dan layanan input suara untuk memberikan bantuan terintegrasi."</string>
     <string name="average_memory_use" msgid="717313706368825388">"Rata-rata penggunaan memori"</string>
     <string name="maximum_memory_use" msgid="2171779724001152933">"Penggunaan memori maksimum"</string>
     <string name="memory_usage" msgid="5594133403819880617">"Penggunaan memori"</string>
@@ -5055,7 +5035,6 @@
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Membuka aplikasi kamera dengan memutar pergelangan tangan dua kali"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Ukuran tampilan"</string>
     <string name="screen_zoom_short_summary" msgid="756254364808639194">"Perbesar atau perkecil semuanya"</string>
-    <string name="screen_zoom_keywords" msgid="5964023524422386592">"layar, kepadatan, zoom layar, skala, penskalaan"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Pratinjau"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Memperkecil ukuran tampilan"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"Memperbesar ukuran tampilan"</string>
@@ -5368,15 +5347,12 @@
     <string name="keywords_one_handed" msgid="969440592493034101">"jangkauan"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Geser ke bawah untuk"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Gunakan pintasan untuk"</string>
-    <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Tarik setengah layar bagian atas ke bawah agar lebih mudah dijangkau dengan satu tangan"</string>
     <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Cara menggunakan mode satu tangan"</b>\n" • Pastikan navigasi gestur dipilih di setelan navigasi sistem\n • Geser ke bawah di dekat tepi bawah layar"</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Menarik layar agar berada dalam jangkauan"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Bagian atas layar akan dapat Anda jangkau dengan ibu jari."</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Menampilkan notifikasi"</string>
     <string name="one_handed_action_show_notification_summary" msgid="8281689861222000436">"Notifikasi dan setelan akan muncul."</string>
-    <string name="ambient_display_summary" msgid="2650326740502690434">"Ketuk layar dua kali untuk memeriksa waktu, notifikasi, dan info lain."</string>
     <string name="ambient_display_wake_screen_title" msgid="7637678749035378085">"Aktifkan tampilan"</string>
-    <string name="ambient_display_tap_screen_summary" msgid="4480489179996521405">"Ketuk layar untuk memeriksa waktu, notifikasi, dan info lain."</string>
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"Darurat SOS"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"Gunakan Darurat SOS"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"Tekan tombol Daya dengan cepat 5 kali atau lebih untuk memulai tindakan di bawah ini"</string>
@@ -5728,7 +5704,6 @@
     <string name="cdma_subscription_dialogtitle" msgid="555971296756231647">"langganan"</string>
     <string name="register_automatically" msgid="5208258089316657167">"Pendaftaran otomatis..."</string>
     <string name="roaming_alert_title" msgid="9052791521868787985">"Izinkan roaming data?"</string>
-    <string name="roaming_check_price_warning" msgid="5876977438036791361">"Hubungi penyedia jaringan untuk mengetahui harganya."</string>
     <string name="mobile_network_mode_error" msgid="9222056129897416074">"Mode Jaringan Tidak Valid <xliff:g id="NETWORKMODEID">%1$d</xliff:g>. Abaikan."</string>
     <string name="satellite_setting" msgid="4650503806634496443">"Konektivitas satelit"</string>
     <string name="satellite_setting_enabled_summary" msgid="2114544331827193266">"Mengirim dan menerima pesan teks melalui satelit. Disertakan di akun Anda."</string>
@@ -5748,10 +5723,6 @@
     <string name="summary_satellite_connection_guide_for_manual_type" msgid="2106091974353287661">"Jika jaringan seluler tidak tersedia, Anda akan melihat opsi untuk menggunakan satelit."</string>
     <string name="title_supported_service" msgid="4275535165812691571">"Setelah ponsel Anda terhubung ke satelit"</string>
     <string name="title_supported_service_for_manual_type" msgid="6009284624466359864">"Ikuti langkah-langkah untuk terhubung ke satelit"</string>
-    <string name="summary_supported_service_with_constrained_data" msgid="8495750699335612848">"Anda dapat mengirim pesan kepada siapa pun, termasuk layanan darurat, dan menggunakan aplikasi yang didukung. Ponsel Anda akan terhubung kembali ke jaringan seluler jika tersedia."</string>
-    <string name="summary_supported_service_with_unconstrained_data" msgid="5010592489972147979">"Anda dapat mengirim pesan kepada siapa pun, termasuk layanan darurat, dan menggunakan data untuk aplikasi. Ponsel Anda akan terhubung kembali ke jaringan seluler jika tersedia."</string>
-    <string name="summary_supported_service_without_data_supported" msgid="179845377285866178">"Anda dapat mengirim pesan kepada siapa pun, termasuk layanan darurat. Ponsel Anda akan terhubung kembali ke jaringan seluler jika tersedia."</string>
-    <string name="summary_supported_service_for_manual_type" msgid="2147958362763058271">"Setelah ponsel terhubung, Anda dapat mengirim pesan kepada siapa pun, termasuk layanan darurat."</string>
     <string name="satellite_footer_content_section_0" msgid="4169483813004415556">"Perlu diingat"</string>
     <string name="satellite_footer_content_section_1" msgid="7925931577373229601">"Konektivitas satelit mungkin memakan waktu lebih lama dan hanya tersedia di wilayah tertentu."</string>
     <string name="satellite_footer_content_section_2" msgid="555594211014015682">"Cuaca dan struktur tertentu dapat memengaruhi koneksi satelit."</string>
@@ -5770,9 +5741,7 @@
     <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Gunakan konektivitas Satelit"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"Penggunaan aplikasi yang didukung disertakan dalam akun Anda"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"Data untuk semua aplikasi disertakan dalam akun Anda"</string>
-    <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Aplikasi yang didukung di ponsel Anda"</string>
     <string name="title_satellite_supported_app_list_entry" msgid="891155574898209245">"Lihat semua aplikasi yang didukung oleh satelit"</string>
-    <string name="title_satellite_supported_app_list_page" msgid="318806852682483512">"Aplikasi yang didukung di ponsel Anda"</string>
     <string name="title_satellite_dialog_for_sim_restriction" msgid="454718192423216397">"Tidak dapat menambahkan SIM"</string>
     <string name="description_satellite_dialog_for_sim_restriction" msgid="5465487347427595435">"Akhiri koneksi satelit sebelum Anda menambahkan SIM"</string>
     <string name="satellite_toggle_error" msgid="4533772077620854258">"Terjadi error. Tidak dapat mengaktifkan/menonaktifkan konektivitas satelit."</string>
@@ -5995,7 +5964,6 @@
     <string name="power_menu_summary_long_press_for_assistant" msgid="32706459458422952">"Akses asisten digital"</string>
     <string name="power_menu_summary_long_press_for_power_menu" msgid="7617247135239683710">"Mengakses menu daya"</string>
     <string name="lockscreen_privacy_not_secure" msgid="3251276389681975912">"Untuk menggunakannya, setel kunci layar terlebih dahulu"</string>
-    <string name="power_menu_power_volume_up_hint" msgid="5619917593676125759">"Menu daya:\nTekan tombol daya dan tombol naikkan volume secara bersamaan"</string>
     <string name="power_menu_power_prevent_ringing_hint" msgid="1169955014711158873">"Mencegah dering:\nTekan tombol volume untuk menggunakan pintasan"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_title" msgid="1626808509158422185">"Lama penekanan"</string>
     <string name="power_menu_long_press_for_assist_sensitivity_summary" msgid="7550610071666801935">"Sesuaikan sensitivitas dengan mengatur durasi penekanan tombol daya"</string>
@@ -6031,7 +5999,6 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"Izinkan overlay layar pada Setelan"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"Izinkan aplikasi yang boleh muncul menimpa aplikasi lain melakukan overlay layar Setelan"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"Izinkan Modem Simulasi"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"Izinkan perangkat ini menjalankan layanan Modem Simulasi untuk uji instrumentasi (jangan aktifkan selama penggunaan normal ponsel)"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"Nonaktifkan perlindungan berbagi layar"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Nonaktifkan perlindungan sistem untuk konten aplikasi sensitif pada sesi berbagi layar mendatang"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Media"</string>
@@ -6262,7 +6229,6 @@
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Tentang notifikasi flash"</string>
     <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Nonaktif / Dapatkan notifikasi dengan flash kamera atau layar untuk notifikasi dan alarm"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Aktif / Dapatkan notifikasi dengan flash kamera atau layar untuk notifikasi dan alarm"</string>
-    <string name="flash_notifications_intro" msgid="8409873413480928249">"Aktifkan lampu flash kamera atau layar saat Anda menerima notifikasi atau saat alarm berbunyi"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Aktifkan lampu flash layar saat Anda menerima notifikasi atau saat alarm berbunyi"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Gunakan notifikasi flash dengan hati-hati jika Anda sensitif terhadap cahaya"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"flash, lampu, gangguan pendengaran, kerusakan pendengaran"</string>
@@ -6337,7 +6303,6 @@
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Nama"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Sandi"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"Perluas kompatibilitas"</string>
-    <string name="audio_sharing_stream_compatibility_description" msgid="8170241188606110963">"Membantu mendukung perangkat tertentu, seperti alat bantu dengar, dengan mengurangi kualitas audio"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"Nonaktifkan berbagi audio untuk mengubah setelan"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"Dengarkan audio di sekitar"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"Berbagi audio mendukung Auracast™"</string>
@@ -6375,7 +6340,6 @@
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"Anda akan berhenti berbagi audio dengan headphone yang terhubung"</string>
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"Hubungkan"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"Berbagi audio dihentikan"</string>
-    <string name="audio_sharing_confirm_dialog_title" msgid="7655147122624691167">"Hubungkan perangkat yang kompatibel"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"Alihkan ke <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"Memulai streaming audio…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"Berbagi dengan <xliff:g id="DEVICE_NAME">%1$s</xliff:g>…"</string>
@@ -6461,8 +6425,7 @@
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Tempat untuk menyimpan kontak"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Lingkari untuk Menelusuri"</string>
     <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Sentuh lama tombol Layar utama atau tuas navigasi untuk menelusuri menggunakan konten di layar."</string>
-    <!-- no translation found for search_gesture_feature_summary_desktop (6425486443697126983) -->
-    <skip />
+    <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Tahan tombol Tindakan di Taskbar atau tekan tombol Tindakan + A untuk menelusuri menggunakan konten di layar"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Konfigurasi detail perangkat."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Kontrol orang tua"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Aturan penggunaan perangkat digital &amp; batas waktu pemakaian perangkat"</string>
@@ -6711,12 +6674,9 @@
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Kunci layar diperlukan"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Sebelum menyiapkan kunci aplikasi, tambahkan PIN, pola, atau sandi ke perangkat Anda terlebih dahulu"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Tambahkan kunci layar"</string>
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp_face (2884628856600370921) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_fp (3543856317581244783) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title_face (1814534754646409598) -->
-    <skip />
+    <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Tambahkan fitur Buka dengan Sidik Jari atau Buka dengan Wajah"</string>
+    <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Tambahkan fitur Buka dengan Sidik Jari"</string>
+    <string name="app_lock_promote_biometrics_banner_title_face" msgid="1814534754646409598">"Tambahkan fitur Buka dengan Wajah"</string>
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Akses aplikasi terkunci dengan aman dan cepat"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Tambahkan"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Lain kali"</string>
@@ -6747,12 +6707,21 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Buka kunci otomatis tidak tersedia"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Kunci layar diperlukan untuk menggunakan perlindungan SIM dengan buka kunci otomatis. Anda masih dapat menggunakan buka kunci manual untuk melindungi SIM."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Siaran suara"</string>
+    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
+    <skip />
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Saluran pribadi"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Jika setelan ini diaktifkan, pengguna harus memasukkan sandi"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Nama Siaran"</string>
+    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
+    <skip />
+    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
+    <skip />
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Sandi"</string>
-    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Mikrofon Perangkat"</string>
-    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Mikrofon Berkabel"</string>
+    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
+    <skip />
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Siaran suara"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Sandi Anda harus berisi 4–16 karakter dan hanya menggunakan huruf, angka, serta simbol"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Mulai siaran"</string>
@@ -6782,8 +6751,7 @@
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Berlaku untuk kendaraan, TV, dan perangkat lain tanpa autentikasi biometrik"</string>
     <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Otomatisasi layar lintas perangkat membantu Anda menyelesaikan tugas di perangkat, meskipun saat terkunci.\nUntuk perangkat tanpa autentikasi biometrik seperti beberapa TV dan kendaraan, Anda dapat mengharuskan agar perangkat dibuka kuncinya. Demi keamanan, Anda dapat "<annotation id="link">"mengubah batas waktu"</annotation>" kapan saja."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID Siaran: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (401558109289226139) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="401558109289226139">"Streaming audio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Ketuk untuk mendengarkan Auracast di earbud LE Audio"</string>
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Tidak ada streaming audio di sekitar"</string>
     <string name="auracast_password" msgid="3575326031431054652">"Sandi"</string>
@@ -6794,8 +6762,7 @@
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth nonaktif"</string>
     <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Mendengarkan <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Mendengarkan"</string>
-    <!-- no translation found for auracast_audio_sharing_not_supported (3633416769374932288) -->
-    <skip />
+    <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"Perangkat ini tidak mendukung berbagi audio"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Tidak dapat meluncurkan setelan"</string>
     <string name="auracast_error" msgid="4710924875107357346">"Error"</string>
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Streaming audio ditambahkan"</string>
@@ -6811,9 +6778,9 @@
     <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Pilih aplikasi yang dapat digunakan Bantuan Proaktif untuk memberikan saran"</string>
     <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Aplikasi untuk Bantuan Proaktif"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Detail app store"</string>
-    <string name="ras_store_details_summary" msgid="8900736891546561159">"App store ini terdaftar di Android"</string>
-    <string name="ras_store_info_title" msgid="739588340286900622">"Informasi app store"</string>
-    <string name="ras_store_info_summary" msgid="8665548671297148059">"Persyaratan, kebijakan &amp; dukungan app store"</string>
+    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
+    <skip />
     <string name="ras_store_description_text" msgid="2322267269546801065">"App store ini terdaftar di Android serta dapat menginstal dan mengelola aplikasi di perangkat Anda. Semua ulasan, download, dan update aplikasi dikelola oleh developer."</string>
-    <string name="ras_store_learn_more_text" msgid="5385508514493941614">"Selengkapnya"</string>
+    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
+    <skip />
 </resources>
