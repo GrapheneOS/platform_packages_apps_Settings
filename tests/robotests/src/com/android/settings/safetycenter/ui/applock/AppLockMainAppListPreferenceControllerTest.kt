@@ -75,6 +75,7 @@ import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
 import org.mockito.kotlin.any as kotlinAny
 import org.mockito.kotlin.argumentCaptor
+import org.mockito.kotlin.doAnswer
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
@@ -1713,7 +1714,12 @@ class AppLockMainAppListPreferenceControllerTest {
     ) {
         mController.setPermissionReviewLauncher(mLauncher)
 
-        setupMockApp(packageName, isSupported = true, isEnabled = initialEnabled)
+        setupMockApp(
+            packageName,
+            isSupported = true,
+            isEnabled = initialEnabled,
+            isSystem = mockAsPhotosApp || mockAsFilesApp,
+        )
         setupPermissionReviewApp(mockAsPhotosApp, mockAsFilesApp)
 
         val capturedPrefs = captureAddedPreferences()
@@ -1755,33 +1761,27 @@ class AppLockMainAppListPreferenceControllerTest {
 
     /** Stubs the package manager to simulate a Photos app or Files app for permission review. */
     private fun setupPermissionReviewApp(mockAsPhotosApp: Boolean, mockAsFilesApp: Boolean) {
-        if (mockAsPhotosApp) {
-            val resolveInfo = ResolveInfo()
-            doReturn(listOf(resolveInfo))
-                .whenever(mSpyPackageManager)
-                .queryIntentActivities(any(), anyInt())
-        } else {
-            doReturn(emptyList<ResolveInfo>())
-                .whenever(mSpyPackageManager)
-                .queryIntentActivities(any(), anyInt())
-        }
-
-        if (mockAsFilesApp) {
-            val resolveInfo = ResolveInfo()
-            doReturn(resolveInfo)
-                .whenever(mSpyPackageManager)
-                .resolveActivity(any(), any<PackageManager.ResolveInfoFlags>())
-        } else {
-            doReturn(null)
-                .whenever(mSpyPackageManager)
-                .resolveActivity(any(), any<PackageManager.ResolveInfoFlags>())
-        }
+        doAnswer { invocation ->
+                val intent = invocation.getArgument<Intent?>(/* index= */ 0)
+                val matchesPhotos =
+                    mockAsPhotosApp && intent?.hasCategory(Intent.CATEGORY_APP_GALLERY) == true
+                val matchesFiles =
+                    mockAsFilesApp && intent?.hasCategory(Intent.CATEGORY_APP_FILES) == true
+                if (matchesPhotos || matchesFiles) {
+                    ResolveInfo()
+                } else {
+                    null
+                }
+            }
+            .whenever(mSpyPackageManager)
+            .resolveActivity(any(), any<PackageManager.ResolveInfoFlags>())
     }
 
     private fun setupMockApp(
         packageName: String,
         isSupported: Boolean,
         isEnabled: Boolean,
+        isSystem: Boolean = false,
     ): ApplicationsState.AppEntry {
         val appEntry = mock(ApplicationsState.AppEntry::class.java)
         val appInfo =
@@ -1790,6 +1790,9 @@ class AppLockMainAppListPreferenceControllerTest {
                 this.uid = UserHandle.getUid(UserHandle.myUserId(), 12345)
                 this.isAppLockSupported = isSupported
                 this.isAppLockEnabled = isEnabled
+                if (isSystem) {
+                    this.flags = this.flags or ApplicationInfo.FLAG_SYSTEM
+                }
             }
         appEntry.info = appInfo
         appEntry.label = packageName
