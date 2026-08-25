@@ -469,7 +469,7 @@ public class DisplaySimPinDialogFragmentTest {
                     captor.getValue().onError(new CreateCredentialNoCreateOptionException());
 
                     assertThat(ShadowToast.getTextOfLatestToast()).isEqualTo(
-                            mContext.getString(R.string.sim_pin_saving_no_password_manager));
+                            mContext.getString(R.string.sim_pin_saving_generic_error));
                     assertThat(dialog.isShowing()).isTrue();
                 });
     }
