@@ -205,6 +205,41 @@ class CatalystStateGetterV2ExecutorTest {
     }
 
     @Test
+    fun execute_getDeviceState_screenWithAppFunctionNone_returnsNull() = runTest {
+        val screenKey = "test_screen_app_function_none"
+        val prefKey = "test_pref_none"
+
+        val screen = object : PreferencesApiScreen(
+            key = screenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                tags(APP_FUNCTION_NONE)
+                preference(
+                    key = prefKey,
+                    purpose = 1,
+                    type = AnyBoolean,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { true } }
+                }
+            }
+        }
+        registerScreens(screen)
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(prefKey, screenKey)
+
+        val params = createGetDeviceStateParams(prefKey)
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE,
+            params
+        ) as DeviceStateItemProviderExecutorResult
+
+        assertThat(result.result).isNull()
+    }
+
+    @Test
     fun execute_getDeviceStateItems_returnsMultiplePreferenceValues() = runTest {
         val screenKey = "test_screen"
         val prefBoolKey = "test_pref_bool"
@@ -375,6 +410,67 @@ class CatalystStateGetterV2ExecutorTest {
     }
 
     @Test
+    fun execute_getDeviceStateItems_screenWithAppFunctionNone_filtersOutPreference() = runTest {
+        val normalScreenKey = "test_screen_normal"
+        val noneScreenKey = "test_screen_none"
+        val prefNormalKey = "test_pref_normal"
+        val prefNoneKey = "test_pref_none"
+
+        val normalScreen = object : PreferencesApiScreen(
+            key = normalScreenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                preference(
+                    key = prefNormalKey,
+                    purpose = 1,
+                    type = AnyBoolean,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { true } }
+                }
+            }
+        }
+        val noneScreen = object : PreferencesApiScreen(
+            key = noneScreenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                tags(APP_FUNCTION_NONE)
+                preference(
+                    key = prefNoneKey,
+                    purpose = 1,
+                    type = AnyBoolean,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { false } }
+                }
+            }
+        }
+        registerScreens(normalScreen, noneScreen)
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(prefNormalKey, normalScreenKey)
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(prefNoneKey, noneScreenKey)
+
+        val params = createGetDeviceStateItemsParams(
+            createGetDeviceStateItemDoc(prefNormalKey),
+            createGetDeviceStateItemDoc(prefNoneKey),
+        )
+
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS,
+            params
+        ) as DeviceStateItemsProviderExecutorResult
+
+        assertThat(result.items).hasSize(1)
+        assertThat(result.items.first().key).isEqualTo(prefNormalKey)
+        assertThat(result.items.first().jsonValue).isEqualTo("true")
+    }
+
+    @Test
     fun execute_getScreens_returnsScreenDetails() = runTest {
         val screenKey = "test_screen"
         val screen = object : PreferencesApiScreen(
@@ -392,6 +488,37 @@ class CatalystStateGetterV2ExecutorTest {
 
         assertThat(result.screens).hasSize(1)
         assertThat(result.screens.first().screenKey).isEqualTo(screenKey)
+    }
+
+    @Test
+    fun execute_getScreens_screenWithAppFunctionNone_filtersOutScreen() = runTest {
+        val normalScreenKey = "test_screen_normal"
+        val noneScreenKey = "test_screen_none"
+
+        val normalScreen = object : PreferencesApiScreen(
+            key = normalScreenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = android.R.string.ok,
+        ) {}
+        val noneScreen = object : PreferencesApiScreen(
+            key = noneScreenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = android.R.string.ok,
+        ) {
+            init {
+                tags(APP_FUNCTION_NONE)
+            }
+        }
+        registerScreens(normalScreen, noneScreen)
+
+        val params = createGetDeviceStateScreensParams(normalScreenKey, noneScreenKey)
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS,
+            params
+        ) as DeviceStateScreensProviderExecutorResult
+
+        assertThat(result.screens).hasSize(1)
+        assertThat(result.screens.first().screenKey).isEqualTo(normalScreenKey)
     }
 
     @Test

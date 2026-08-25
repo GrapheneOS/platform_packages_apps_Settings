@@ -30,7 +30,6 @@ import com.android.settings.appfunctions.utils.determineParamName
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
 import com.android.settingslib.graph.GetFilter
-import com.android.settingslib.graph.GetPreferencesRequest
 import com.android.settingslib.graph.GetScreensRequest
 import com.android.settingslib.graph.LocalCatalystV2Provider
 import com.android.settingslib.graph.Parameter
@@ -38,14 +37,15 @@ import com.android.settingslib.graph.ParametersMap
 import com.android.settingslib.graph.getAppFunctionLaunchIntent
 import com.android.settingslib.ipc.ApiPermissionChecker
 import com.android.settingslib.metadata.PreferenceScreenRegistry
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItem
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemResponse
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateScreen
 
 /**
  * A [DeviceStateExecutor] that provides device state items and screens from Catalyst V2 API.
- * Uses [CatalystV2Provider.getPreferences] and [CatalystV2Provider.getScreens] to retrieve
- * preference details & values, and screen descriptions & intents respectively.
+ * Uses [CatalystV2Provider.getScreens] to retrieve preference details & values, and screen
+ * descriptions & intents respectively.
  */
 @Keep
 class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateExecutor {
@@ -132,6 +132,8 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
         val filters = screenKeys.map { screenKey -> GetFilter(key = screenKey) }.toSet()
         val request = GetScreensRequest(
             includeFilters = filters,
+            excludeFilters =
+                setOf(GetFilter(key = null, tag = PreferencesApiScreen.APP_FUNCTION_NONE)),
             includeDynamicData = true,
             includePreconditions = true,
             ignorePageLimit = true,
@@ -184,6 +186,7 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
     // Relevant data of a preference item from the executor call
     private data class PreferenceItemQuery(
         val key: String,
+        val screenKey: String?,
         val paramValue: String?,
         val parametersMap: ParametersMap?,
     )
@@ -212,6 +215,7 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
 
         return PreferenceItemQuery(
             key = key,
+            screenKey = screenKey,
             paramValue = paramValue,
             parametersMap = parametersMap,
         )
@@ -221,21 +225,31 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
         queries: List<PreferenceItemQuery>
     ): List<DeviceStateItem> {
         val filters =
-            queries.map { query ->
+            queries.mapNotNull { query ->
+                val screenKey = query.screenKey ?: return@mapNotNull null
                 GetFilter(
-                    key = query.key,
-                    parametersMaps = if (query.parametersMap != null) setOf(query.parametersMap) else emptySet(),
+                    key = screenKey,
+                    parametersMaps =
+                        if (query.parametersMap != null) setOf(query.parametersMap) else emptySet(),
                 )
             }.toSet()
 
-        val getRequest = GetPreferencesRequest(
+        if (filters.isEmpty()) {
+            return emptyList()
+        }
+
+        val getScreensRequest = GetScreensRequest(
             includeFilters = filters,
-            dynamicDataIncluded = true,
-            preconditionsIncluded = true,
+            excludeFilters =
+                setOf(GetFilter(key = null, tag = PreferencesApiScreen.APP_FUNCTION_NONE)),
+            includeDynamicData = true,
+            includePreferences = true,
+            includePreconditions = true,
+            ignorePageLimit = true,
         )
 
-        val response = provider.getPreferences(
-            request = getRequest,
+        val response = provider.getScreens(
+            request = getScreensRequest,
             callingPid = Binder.getCallingPid(),
             callingUid = Binder.getCallingUid(),
         )
