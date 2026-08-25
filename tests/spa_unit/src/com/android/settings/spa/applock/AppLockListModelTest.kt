@@ -50,6 +50,7 @@ import org.junit.runner.RunWith
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.mockito.kotlin.any
+import org.mockito.kotlin.doAnswer
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
@@ -125,6 +126,10 @@ class AppLockListModelTest {
             object : AppLockActivity.Injector() {
                 override fun getCallingUid(): Int {
                     return Process.SYSTEM_UID
+                }
+
+                override fun getRoleHolders(context: Context, roleName: String): List<String> {
+                    return emptyList()
                 }
             }
         AppLockActivity.setInjectorForTesting(injector)
@@ -642,7 +647,13 @@ class AppLockListModelTest {
                 this.uid = TEST_UID
                 this.isAppLockSupported = true
                 this.isAppLockEnabled = initialEnabled
+                if (mockAsPhotosApp || mockAsFilesApp) {
+                    this.flags = this.flags or ApplicationInfo.FLAG_SYSTEM
+                }
             }
+        doReturn(app)
+            .whenever(testPackageManager)
+            .getApplicationInfo(eq(packageName), any<PackageManager.ApplicationInfoFlags>())
 
         val controller = mock<AppLockController>()
         val record =
@@ -657,27 +668,20 @@ class AppLockListModelTest {
             whenever(controller.setEnabled(any())).thenReturn(result)
         }
 
-        if (mockAsPhotosApp) {
-            val resolveInfo = ResolveInfo()
-            doReturn(listOf(resolveInfo))
-                .whenever(testPackageManager)
-                .queryIntentActivities(any<Intent>(), any<Int>())
-        } else {
-            doReturn(emptyList<ResolveInfo>())
-                .whenever(testPackageManager)
-                .queryIntentActivities(any<Intent>(), any<Int>())
-        }
-
-        if (mockAsFilesApp) {
-            val resolveInfo = ResolveInfo()
-            doReturn(resolveInfo)
-                .whenever(testPackageManager)
-                .resolveActivity(any<Intent>(), any<PackageManager.ResolveInfoFlags>())
-        } else {
-            doReturn(null)
-                .whenever(testPackageManager)
-                .resolveActivity(any<Intent>(), any<PackageManager.ResolveInfoFlags>())
-        }
+        doAnswer { invocation ->
+                val intent = invocation.getArgument<Intent?>(/* index= */ 0)
+                val matchesPhotos =
+                    mockAsPhotosApp && intent?.hasCategory(Intent.CATEGORY_APP_GALLERY) == true
+                val matchesFiles =
+                    mockAsFilesApp && intent?.hasCategory(Intent.CATEGORY_APP_FILES) == true
+                if (matchesPhotos || matchesFiles) {
+                    ResolveInfo()
+                } else {
+                    null
+                }
+            }
+            .whenever(testPackageManager)
+            .resolveActivity(any<Intent>(), any<PackageManager.ResolveInfoFlags>())
 
         composeTestRule.setContent {
             CompositionLocalProvider(LocalContext provides context) {
