@@ -28,7 +28,7 @@ import com.android.settings.appfunctions.utils.determineParamName
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
 import com.android.settingslib.graph.GetFilter
-import com.android.settingslib.graph.GetPreferencesRequest
+import com.android.settingslib.graph.GetScreensRequest
 import com.android.settingslib.graph.LocalCatalystV2Provider
 import com.android.settingslib.graph.ParametersMap
 import com.android.settingslib.graph.SetPreferenceRequest
@@ -36,6 +36,7 @@ import com.android.settingslib.graph.SetPreferencesRequest
 import com.android.settingslib.graph.SetResult
 import com.android.settingslib.ipc.ApiPermissionChecker
 import com.android.settingslib.metadata.PreferenceScreenRegistry
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.google.android.appfunctions.schema.common.v1.devicestate.SetDeviceStateItemResponse
 
 /**
@@ -91,6 +92,11 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
         val preferenceKey = itemParams.key
         val rawValue = itemParams.value
         val expectedType = getExpectedBasicType(preferenceKey)
+            ?: return SetDeviceStateItemResponse(
+                isSuccessful = false,
+                currentValue = "N/A",
+                failureReason = "Preference key not found: $preferenceKey",
+            )
         val basicValue = parseBasicValue(rawValue, expectedType)
 
         val parametersMap = if (itemParams.itemizationKeys.isNotEmpty()) {
@@ -151,15 +157,24 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
 
     private suspend fun getExpectedBasicType(preferenceKey: String): BasicType? {
         return try {
-            val getRequest = GetPreferencesRequest(
-                includeFilters = setOf(GetFilter(key = preferenceKey)),
-                typeSpecsIncluded = true,
-            )
-            val getResponse = provider.getPreferences(
-                getRequest,
-                Binder.getCallingPid(),
-                Binder.getCallingUid(),
-            )
+            val screenKey =
+                PreferenceScreenRegistry.getScreenKeyForPreference(context, preferenceKey)
+                    ?: return null
+            val getRequest =
+                GetScreensRequest(
+                    includeFilters = setOf(GetFilter(key = screenKey)),
+                    excludeFilters =
+                        setOf(GetFilter(key = null, tag = PreferencesApiScreen.APP_FUNCTION_NONE)),
+                    includePreferences = true,
+                    includeTypeSpecs = true,
+                    ignorePageLimit = true,
+                )
+            val getResponse =
+                provider.getScreens(
+                    getRequest,
+                    Binder.getCallingPid(),
+                    Binder.getCallingUid(),
+                )
             val prefState =
                 getResponse.preferences.firstOrNull { it.definition.key == preferenceKey }
             val typeSpecKey = prefState?.definition?.type?.typeSpecKey ?: return null
