@@ -985,6 +985,14 @@
     <string name="wifi_network_name_purpose" translatable="false">The name of the Wi-Fi network</string>
     <string name="wifi_is_connected_purpose" translatable="false">Whether the device is currently connected to this Wi-Fi network</string>
     <string name="wifi_auto_connect_purpose" translatable="false">Whether the device automatically connects to this Wi-Fi network</string>
+    <string name="wifi_security_purpose" translatable="false">The security type of the Wi-Fi network</string>
+    <string name="wifi_network_usage_purpose" translatable="false">Whether the Wi-Fi network is treated as metered, unmetered, or determined automatically</string>
+    <string name="wifi_network_usage_customenum_description" translatable="false">Options for Wi-Fi network usage</string>
+    <string name="wifi_metered_auto_purpose" translatable="false">Detect automatically</string>
+    <string name="wifi_metered_metered_purpose" translatable="false">Treat as metered</string>
+    <string name="wifi_metered_unmetered_purpose" translatable="false">Treat as unmetered</string>
+    <string name="wifi_share_network_purpose" translatable="false">Whether the Wi-Fi network is shared with other users on the device</string>
+    <string name="wifi_allow_edit_network_purpose" translatable="false">Whether other users on the device are allowed to edit this saved Wi-Fi network</string>
     <string name="zen_mode_dnd_active_purpose" translatable="false">Whether Do Not Disturb mode is active</string>
     <string name="zen_mode_bedtime_active_purpose" translatable="false">Whether Bedtime mode is active</string>
     <string name="mobile_network_data_roaming_enabled_purpose" translatable="false">Whether data roaming is enabled for the mobile network.</string>

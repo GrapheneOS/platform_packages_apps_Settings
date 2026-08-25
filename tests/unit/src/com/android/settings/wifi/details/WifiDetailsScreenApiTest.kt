@@ -216,6 +216,136 @@ class WifiDetailsScreenApiTest {
         verify(mockSavedNetworkRepository).setWifiConfiguration(eq(TEST_LOOKUP_KEY), any())
     }
 
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getSecurity_returnsCorrectSecurity() = runTest {
+        wifiConfiguration.allowedKeyManagement.set(WifiConfiguration.KeyMgmt.WPA_PSK)
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        val security = tester.get<String>(WifiDetailsScreenApi.SECURITY_PREF_KEY)
+
+        assertThat(security).isNotEmpty()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getNetworkUsage_metered_returnsMetered() = runTest {
+        wifiConfiguration.meteredOverride = WifiConfiguration.METERED_OVERRIDE_METERED
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        val usage = tester.get<Int>(WifiDetailsScreenApi.NETWORK_USAGE_PREF_KEY)
+
+        assertThat(usage).isEqualTo(NetworkUsage.METERED.asApiValue)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getNetworkUsage_unmetered_returnsUnmetered() = runTest {
+        wifiConfiguration.meteredOverride = WifiConfiguration.METERED_OVERRIDE_NOT_METERED
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        val usage = tester.get<Int>(WifiDetailsScreenApi.NETWORK_USAGE_PREF_KEY)
+
+        assertThat(usage).isEqualTo(NetworkUsage.UNMETERED.asApiValue)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getNetworkUsage_auto_returnsAuto() = runTest {
+        wifiConfiguration.meteredOverride = WifiConfiguration.METERED_OVERRIDE_NONE
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        val usage = tester.get<Int>(WifiDetailsScreenApi.NETWORK_USAGE_PREF_KEY)
+
+        assertThat(usage).isEqualTo(NetworkUsage.AUTO.asApiValue)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun setNetworkUsage_setWifiConfiguration() = runTest {
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        tester.set(WifiDetailsScreenApi.NETWORK_USAGE_PREF_KEY, NetworkUsage.METERED.asApiValue)
+
+        verify(mockSavedNetworkRepository).setWifiConfiguration(eq(TEST_LOOKUP_KEY), any())
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getShareNetwork_valueIsTrue_returnsTrue() = runTest {
+        wifiConfiguration.shared = true
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        val shared = tester.get<Boolean>(WifiDetailsScreenApi.SHARE_NETWORK_PREF_KEY)
+
+        assertThat(shared).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getShareNetwork_valueIsFalse_returnsFalse() = runTest {
+        wifiConfiguration.shared = false
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        val shared = tester.get<Boolean>(WifiDetailsScreenApi.SHARE_NETWORK_PREF_KEY)
+
+        assertThat(shared).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun setShareNetwork_setWifiConfiguration() = runTest {
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        tester.set(WifiDetailsScreenApi.SHARE_NETWORK_PREF_KEY, true)
+
+        verify(mockSavedNetworkRepository).setWifiConfiguration(eq(TEST_LOOKUP_KEY), any())
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getAllowEditNetwork_valueIsTrue_returnsTrue() = runTest {
+        wifiConfiguration.shared = true
+        wifiConfiguration.setAllowedToUpdateByOtherUsers(true)
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        val allowEdit = tester.get<Boolean>(WifiDetailsScreenApi.ALLOW_EDIT_NETWORK_PREF_KEY)
+
+        assertThat(allowEdit).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getAllowEditNetwork_valueIsFalse_returnsFalse() = runTest {
+        wifiConfiguration.setAllowedToUpdateByOtherUsers(false)
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        val allowEdit = tester.get<Boolean>(WifiDetailsScreenApi.ALLOW_EDIT_NETWORK_PREF_KEY)
+
+        assertThat(allowEdit).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun setAllowEditNetwork_setWifiConfiguration() = runTest {
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+
+        tester.set(WifiDetailsScreenApi.ALLOW_EDIT_NETWORK_PREF_KEY, true)
+
+        verify(mockSavedNetworkRepository).setWifiConfiguration(eq(TEST_LOOKUP_KEY), any())
+    }
+
     private companion object {
         const val TEST_SSID = "SSID1"
         const val TEST_KEY = "key1"
