@@ -66,6 +66,7 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
     private static final String ARG_MESSAGE = "message";
     private static final String ARG_PIN = "pin";
     private static final String ARG_SUBSCRIPTION_ID = "subscription_id";
+    private static final String ARG_SHOW_SAVE_BUTTON = "show_save_button";
 
     /**
      * The number of characters to extract from the end of the SIM's ICCID to append to the
@@ -80,11 +81,18 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
     private String mMessage;
     private String mPin;
     private int mSubscriptionId;
+    private boolean mShowSaveButton;
 
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
     static DisplaySimPinDialogFragment newInstance(
             String title, String message, @Nullable String pin, int subscriptionId) {
+        return newInstance(title, message, pin, subscriptionId, /* showSaveButton= */ true);
+    }
+
+    static DisplaySimPinDialogFragment newInstance(
+            String title, String message, @Nullable String pin, int subscriptionId,
+            boolean showSaveButton) {
         DisplaySimPinDialogFragment f = new DisplaySimPinDialogFragment();
 
         Bundle args = new Bundle();
@@ -92,6 +100,7 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         args.putString(ARG_MESSAGE, message);
         args.putString(ARG_PIN, pin);
         args.putInt(ARG_SUBSCRIPTION_ID, subscriptionId);
+        args.putBoolean(ARG_SHOW_SAVE_BUTTON, showSaveButton);
         f.setArguments(args);
 
         return f;
@@ -107,6 +116,7 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         mPin = args.getString(ARG_PIN);
         mSubscriptionId =
                 args.getInt(ARG_SUBSCRIPTION_ID, SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        mShowSaveButton = args.getBoolean(ARG_SHOW_SAVE_BUTTON, true);
 
         mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(requireContext());
     }
@@ -130,7 +140,7 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         }
 
         Button saveToCredManButton = view.findViewById(R.id.save_to_credential_manager_button);
-        if (!TextUtils.isEmpty(mPin)) {
+        if (!TextUtils.isEmpty(mPin) && mShowSaveButton) {
             saveToCredManButton.setOnClickListener(v -> savePinToCredentialManager());
             saveToCredManButton.setVisibility(View.VISIBLE);
         } else {

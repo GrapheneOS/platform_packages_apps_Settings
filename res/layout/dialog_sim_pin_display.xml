@@ -51,20 +51,20 @@
             android:textAppearance="?android:attr/textAppearanceSmall"
             android:textColor="@color/materialColorOnSurfaceVariant" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/ok_button"
-            style="@style/SettingsLibButtonStyle.Expressive.Filled.Large"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@android:string/ok"
-            android:layout_marginBottom="10dp"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/ok_button"
+        style="@style/SettingsLibButtonStyle.Expressive.Filled.Large"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@android:string/ok" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/save_to_credential_manager_button"
-            style="@style/SettingsLibButtonStyle.Expressive.Filled.Large"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/sim_save_platform_managed_pin" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/save_to_credential_manager_button"
+        style="@style/SettingsLibButtonStyle.Expressive.Filled.Large"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/sim_save_platform_managed_pin" />
 
     </LinearLayout>
 </ScrollView>
