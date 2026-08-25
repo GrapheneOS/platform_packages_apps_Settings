@@ -206,6 +206,9 @@ public interface PowerUsageFeatureProvider {
     /** Whether the battery usage reattribute is enabled or not. */
     boolean isBatteryUsageReattributeEnabled();
 
+    /** Whether the accumulated battery usage stats dump is enabled or not. */
+    boolean isAccumulatedBatteryUsageStatsDumpEnabled();
+
     /** Whether the battery advance info is enabled or not. */
     boolean isBatteryAdvanceInfoEnabled();
 

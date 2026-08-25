@@ -309,6 +309,11 @@ public class PowerUsageFeatureProviderImpl implements PowerUsageFeatureProvider 
     }
 
     @Override
+    public boolean isAccumulatedBatteryUsageStatsDumpEnabled() {
+        return false;
+    }
+
+    @Override
     public boolean isBatteryAdvanceInfoEnabled() {
         return false;
     }
