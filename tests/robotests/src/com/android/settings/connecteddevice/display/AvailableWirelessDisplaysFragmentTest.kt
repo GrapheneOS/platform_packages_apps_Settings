@@ -168,6 +168,31 @@ class AvailableWirelessDisplaysFragmentTest {
         val displayPref =
             checkNotNull(category.findPreference<Preference>("wireless_display_test_id"))
         assertThat(displayPref.title).isEqualTo("Test TV")
+        assertThat(displayPref.summary.toString()).isEqualTo("Available")
+    }
+
+    @Test
+    fun showsAvailableStatusWhenDisplayIsDisconnected() {
+        val testDisplay =
+            WirelessDisplay(
+                id = "test_id",
+                name = "Test TV",
+                connectionStatus = WirelessDisplayConnectionStatus.DISCONNECTED,
+                type = WirelessDisplayType.TV,
+                isSuggested = true,
+            )
+
+        fragment.updateDisplayPreferences(listOf(testDisplay))
+
+        val category =
+            checkNotNull(
+                fragment.preferenceScreen.findPreference<PreferenceCategory>(
+                    AvailableWirelessDisplaysFragment.KEY_AVAILABLE_DISPLAYS_CATEGORY
+                )
+            )
+        val displayPref =
+            checkNotNull(category.findPreference<Preference>("wireless_display_test_id"))
+        assertThat(displayPref.summary.toString()).isEqualTo("Available")
     }
 
     @Test
@@ -219,6 +244,7 @@ class AvailableWirelessDisplaysFragmentTest {
         val displayPref =
             checkNotNull(category.findPreference<Preference>("wireless_display_test_id"))
         assertThat(displayPref.isEnabled).isFalse()
+        assertThat(displayPref.summary.toString()).isEqualTo("Connecting")
     }
 
     @Test

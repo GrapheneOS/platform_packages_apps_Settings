@@ -19,6 +19,7 @@ package com.android.settings.connecteddevice.display
 import android.app.settings.SettingsEnums
 import android.os.Bundle
 import android.view.View
+import androidx.annotation.DrawableRes
 import androidx.annotation.VisibleForTesting
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.Lifecycle
@@ -29,6 +30,7 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import com.android.app.displaylib.wireless.shared.model.WirelessDisplay
 import com.android.app.displaylib.wireless.shared.model.WirelessDisplayConnectionStatus
+import com.android.app.displaylib.wireless.shared.model.WirelessDisplayType
 import com.android.settings.R
 import com.android.settings.core.SubSettingLauncher
 import com.android.settings.dashboard.DashboardFragment
@@ -121,13 +123,10 @@ class AvailableWirelessDisplaysFragment : DashboardFragment() {
             val key = getPreferenceKey(display)
             var pref = category.findPreference<Preference>(key)
             if (pref == null) {
-                pref =
-                    Preference(category.context).apply {
-                        this.key = key
-                        setIcon(R.drawable.ic_cast_24dp)
-                    }
+                pref = Preference(category.context).apply { this.key = key }
                 category.addPreference(pref)
             }
+            pref.setIcon(getDisplayIconRes(display.type))
             pref.title = display.name
             pref.summary = getDisplayStatusSummary(display)
             pref.isEnabled = display.connectionStatus != WirelessDisplayConnectionStatus.CONNECTING
@@ -155,7 +154,16 @@ class AvailableWirelessDisplaysFragment : DashboardFragment() {
     private fun getPreferenceKey(display: WirelessDisplay): String =
         "wireless_display_${display.id}"
 
-    private fun getDisplayStatusSummary(display: WirelessDisplay): String {
+    @DrawableRes
+    private fun getDisplayIconRes(type: WirelessDisplayType): Int =
+        when (type) {
+            WirelessDisplayType.ANDROID_TABLET -> R.drawable.ic_tablet
+            WirelessDisplayType.ANDROID_LAPTOP -> R.drawable.ic_laptop
+            WirelessDisplayType.TV -> R.drawable.ic_tv
+            WirelessDisplayType.UNKNOWN -> R.drawable.ic_cast_24dp
+        }
+
+    private fun getDisplayStatusSummary(display: WirelessDisplay): CharSequence {
         val context = context ?: return ""
         val resId =
             if (display.connectionStatus == WirelessDisplayConnectionStatus.CONNECTING) {
