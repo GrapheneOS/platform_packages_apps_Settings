@@ -58,7 +58,6 @@ import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.wifi.WepLessSecureWarningController;
 import com.android.settings.wifi.WifiConfigUiBase2;
 import com.android.settings.wifi.WifiDialog2;
-import com.android.settings.wifi.WifiPickerTrackerHelper;
 import com.android.settings.wifi.WifiUtils;
 import com.android.settings.wifi.details2.AddDevicePreferenceController2;
 import com.android.settings.wifi.details2.CertificateDetailsPreferenceController;
@@ -72,6 +71,7 @@ import com.android.settings.wifi.details2.WifiPrivacyPreferenceController2;
 import com.android.settings.wifi.details2.WifiSecondSummaryController2;
 import com.android.settings.wifi.details2.WifiSharedPreferenceController;
 import com.android.settings.wifi.details2.WifiSubscriptionDetailPreferenceController2;
+import com.android.settings.wifi.helper.SavedWifiHelper;
 import com.android.settings.wifi.repository.SharedConnectivityRepository;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
@@ -124,7 +124,7 @@ public class WifiNetworkDetailsFragment extends RestrictedDashboardFragment impl
     @VisibleForTesting
     List<AbstractPreferenceController> mControllers;
     @VisibleForTesting
-    WifiPickerTrackerHelper mWifiPickerTrackerHelper;
+    SavedWifiHelper mSavedWifiHelper;
     private boolean mIsInstantHotspotFeatureEnabled =
             SharedConnectivityRepository.isDeviceConfigEnabled();
     @VisibleForTesting
@@ -332,12 +332,12 @@ public class WifiNetworkDetailsFragment extends RestrictedDashboardFragment impl
         }
         mControllers.add(wifiAutoConnectPreferenceController2);
 
-        mWifiPickerTrackerHelper =
-                new WifiPickerTrackerHelper(getSettingsLifecycle(), getContext(), null);
+        mSavedWifiHelper =
+                SavedWifiHelper.getInstance(getContext(), getSettingsLifecycle());
 
         final WifiSharedPreferenceController wifiSharedPreferenceController =
                 new WifiSharedPreferenceController(
-                        context, KEY_SHARED_TOGGLE, mWifiPickerTrackerHelper, wifiEntry);
+                        context, KEY_SHARED_TOGGLE, mSavedWifiHelper, wifiEntry);
         mControllers.add(wifiSharedPreferenceController);
 
         final WifiEditConfigPreferenceController wifiEditConfigPreferenceController =

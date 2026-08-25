@@ -28,16 +28,16 @@ import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
 import com.android.settings.flags.Flags
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat
-import com.android.settings.wifi.WifiPickerTrackerHelper
+import com.android.settings.wifi.helper.SavedWifiHelper
+import com.android.wifitrackerlib.SavedNetworkTracker
 import com.android.wifitrackerlib.WifiEntry
-import com.android.wifitrackerlib.WifiPickerTracker
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
-import org.mockito.ArgumentMatchers.any;
+import org.mockito.ArgumentMatchers.any
 import org.mockito.Mockito.never
 import org.mockito.Mockito.verify
 import org.mockito.kotlin.doReturn
@@ -57,20 +57,30 @@ class WifiSharedPreferenceControllerTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     private var mockWifiEntry = mock<WifiEntry>()
-    private var mockWifiConfig = mock<WifiConfiguration>()
+    private var mockWifiConfig =
+        WifiConfiguration().apply {
+            SSID = "\"testSSID\""
+            allowedKeyManagement.set(WifiConfiguration.KeyMgmt.WPA_PSK)
+        }
+
+    private var conflictingWifiEntry = mock<WifiEntry>()
+    private var conflictingWifiConfig =
+        WifiConfiguration().apply {
+            SSID = "\"testSSID\""
+            allowedKeyManagement.set(WifiConfiguration.KeyMgmt.WPA_PSK)
+        }
 
     private val context: Context = spy(RuntimeEnvironment.application)
 
-    private val mockWifiPickerTracker: WifiPickerTracker = mock<WifiPickerTracker>()
+    private val mockSavedNetworkTracker: SavedNetworkTracker = mock<SavedNetworkTracker>()
 
-    private val mockWifiPickerTrackerHelper: WifiPickerTrackerHelper =
-        mock<WifiPickerTrackerHelper>()
+    private val mockSavedWifiHelper: SavedWifiHelper = mock<SavedWifiHelper>()
 
     private var controller =
         WifiSharedPreferenceController(
             context,
             "share_configuration",
-            mockWifiPickerTrackerHelper,
+            mockSavedWifiHelper,
             mockWifiEntry,
         )
 
@@ -79,6 +89,17 @@ class WifiSharedPreferenceControllerTest {
         mockWifiEntry.stub { on { getWifiConfiguration() } doReturn mockWifiConfig }
         mockWifiEntry.stub { on { getSsid() } doReturn "testSSID" }
         mockWifiEntry.stub { on { getKey() } doReturn "testKey" }
+        mockWifiEntry.stub {
+            on { getConnectedState() } doReturn WifiEntry.CONNECTED_STATE_CONNECTED
+        }
+
+        conflictingWifiEntry.stub { on { getWifiConfiguration() } doReturn conflictingWifiConfig }
+        conflictingWifiEntry.stub { on { getSsid() } doReturn "testSSID" }
+        conflictingWifiEntry.stub { on { getKey() } doReturn "conflictingKey" }
+
+        mockSavedWifiHelper.stub { on { savedNetworkTracker } doReturn mockSavedNetworkTracker }
+        whenever(mockSavedNetworkTracker.savedWifiEntries).thenReturn(emptyList())
+        whenever(mockSavedNetworkTracker.subscriptionWifiEntries).thenReturn(emptyList())
 
         context.setTheme(R.style.Theme_Settings_Home)
     }
@@ -92,11 +113,9 @@ class WifiSharedPreferenceControllerTest {
 
     @Test
     fun setChecked_conflictingSharedEntry_showsAlertDialog_validateMessages() {
-        mockWifiConfig.shared = true
-        mockWifiPickerTrackerHelper.stub {
-            on { getWifiPickerTracker() } doReturn mockWifiPickerTracker
-        }
-        whenever(mockWifiPickerTracker.wifiEntries).thenReturn(listOf(mockWifiEntry))
+        mockWifiConfig.shared = false
+        conflictingWifiConfig.shared = true
+        whenever(mockSavedNetworkTracker.savedWifiEntries).thenReturn(listOf(conflictingWifiEntry))
         ShadowAlertDialogCompat.reset()
 
         controller.setChecked(true)
@@ -112,11 +131,9 @@ class WifiSharedPreferenceControllerTest {
 
     @Test
     fun setChecked_conflictingPrivateEntry_showsAlertDialog_validateMessages() {
-        mockWifiConfig.shared = false
-        mockWifiPickerTrackerHelper.stub {
-            on { getWifiPickerTracker() } doReturn mockWifiPickerTracker
-        }
-        whenever(mockWifiPickerTracker.wifiEntries).thenReturn(listOf(mockWifiEntry))
+        mockWifiConfig.shared = true
+        conflictingWifiConfig.shared = false
+        whenever(mockSavedNetworkTracker.savedWifiEntries).thenReturn(listOf(conflictingWifiEntry))
         ShadowAlertDialogCompat.reset()
 
         controller.setChecked(false)
@@ -131,13 +148,11 @@ class WifiSharedPreferenceControllerTest {
     }
 
     @Test
-    fun setChecked_conflictingConnectedEntry_showsAlertDialog() {
-        mockWifiConfig.shared = true
-        mockWifiPickerTrackerHelper.stub {
-            on { getWifiPickerTracker() } doReturn mockWifiPickerTracker
-        }
-        whenever(mockWifiPickerTracker.wifiEntries).thenReturn(listOf())
-        whenever(mockWifiPickerTracker.getConnectedWifiEntry()).thenReturn(mockWifiEntry)
+    fun setChecked_conflictingSubscriptionEntry_showsAlertDialog() {
+        mockWifiConfig.shared = false
+        conflictingWifiConfig.shared = true
+        whenever(mockSavedNetworkTracker.subscriptionWifiEntries)
+            .thenReturn(listOf(conflictingWifiEntry))
         ShadowAlertDialogCompat.reset()
 
         controller.setChecked(true)
@@ -148,11 +163,9 @@ class WifiSharedPreferenceControllerTest {
 
     @Test
     fun setChecked_conflictingEntry_showsAlertDialog_clickNegativeButton() {
-        mockWifiConfig.shared = true
-        mockWifiPickerTrackerHelper.stub {
-            on { getWifiPickerTracker() } doReturn mockWifiPickerTracker
-        }
-        whenever(mockWifiPickerTracker.wifiEntries).thenReturn(listOf(mockWifiEntry))
+        mockWifiConfig.shared = false
+        conflictingWifiConfig.shared = true
+        whenever(mockSavedNetworkTracker.savedWifiEntries).thenReturn(listOf(conflictingWifiEntry))
         ShadowAlertDialogCompat.reset()
 
         controller.setChecked(true)
@@ -167,21 +180,23 @@ class WifiSharedPreferenceControllerTest {
     }
 
     @Test
-    fun setChecked_conflictingEntry_showsAlertDialog_clickPositiveButton() {
+    fun setChecked_conflictingEntry_clickPositiveButton_whenConnected_connects() {
         val activity = Robolectric.buildActivity(Activity::class.java).setup().get()
         activity.setTheme(R.style.Theme_Settings_Home)
-        val controllerWithActivity = WifiSharedPreferenceController(
-            activity,
-            "share_configuration",
-            mockWifiPickerTrackerHelper,
-            mockWifiEntry
-        )
+        val controllerWithActivity =
+            WifiSharedPreferenceController(
+                activity,
+                "share_configuration",
+                mockSavedWifiHelper,
+                mockWifiEntry,
+            )
 
-        mockWifiConfig.shared = true
-        mockWifiPickerTrackerHelper.stub {
-            on { getWifiPickerTracker() } doReturn mockWifiPickerTracker
+        mockWifiConfig.shared = false
+        conflictingWifiConfig.shared = true
+        mockWifiEntry.stub {
+            on { getConnectedState() } doReturn WifiEntry.CONNECTED_STATE_CONNECTED
         }
-        whenever(mockWifiPickerTracker.wifiEntries).thenReturn(listOf(mockWifiEntry))
+        whenever(mockSavedNetworkTracker.savedWifiEntries).thenReturn(listOf(conflictingWifiEntry))
         ShadowAlertDialogCompat.reset()
 
         controllerWithActivity.setChecked(true)
@@ -191,16 +206,69 @@ class WifiSharedPreferenceControllerTest {
         dialog?.getButton(AlertDialog.BUTTON_POSITIVE)?.performClick()
         ShadowLooper.idleMainLooper()
 
-        verify(mockWifiEntry).connect(any())
+        verify(conflictingWifiEntry).connect(any())
         assertThat(activity.isFinishing).isTrue()
     }
 
     @Test
-    fun setChecked_noConflict_doesNotShowAlertDialog() {
-        mockWifiPickerTrackerHelper.stub {
-            on { getWifiPickerTracker() } doReturn mockWifiPickerTracker
+    fun setChecked_conflictingEntry_clickPositiveButton_whenNotConnected_doesNotConnect() {
+        val activity = Robolectric.buildActivity(Activity::class.java).setup().get()
+        activity.setTheme(R.style.Theme_Settings_Home)
+        val controllerWithActivity =
+            WifiSharedPreferenceController(
+                activity,
+                "share_configuration",
+                mockSavedWifiHelper,
+                mockWifiEntry,
+            )
+
+        mockWifiConfig.shared = false
+        conflictingWifiConfig.shared = true
+        mockWifiEntry.stub {
+            on { getConnectedState() } doReturn WifiEntry.CONNECTED_STATE_DISCONNECTED
         }
-        whenever(mockWifiPickerTracker.wifiEntries).thenReturn(listOf())
+        whenever(mockSavedNetworkTracker.savedWifiEntries).thenReturn(listOf(conflictingWifiEntry))
+        ShadowAlertDialogCompat.reset()
+
+        controllerWithActivity.setChecked(true)
+
+        val dialog: AlertDialog? = ShadowAlertDialogCompat.getLatestAlertDialog()
+        assertThat(dialog).isNotNull()
+        dialog?.getButton(AlertDialog.BUTTON_POSITIVE)?.performClick()
+        ShadowLooper.idleMainLooper()
+
+        verify(conflictingWifiEntry, never()).connect(any())
+        assertThat(activity.isFinishing).isTrue()
+    }
+
+    @Test
+    fun setChecked_differentSecurityType_doesNotShowAlertDialog() {
+        mockWifiConfig.shared = false
+        val otherSecurityWifiEntry = mock<WifiEntry>()
+        val otherSecurityWifiConfig =
+            WifiConfiguration().apply {
+                SSID = "\"testSSID\""
+                allowedKeyManagement.set(WifiConfiguration.KeyMgmt.NONE)
+                shared = true
+            }
+        otherSecurityWifiEntry.stub {
+            on { getWifiConfiguration() } doReturn otherSecurityWifiConfig
+        }
+        otherSecurityWifiEntry.stub { on { getSsid() } doReturn "testSSID" }
+        whenever(mockSavedNetworkTracker.savedWifiEntries)
+            .thenReturn(listOf(otherSecurityWifiEntry))
+        ShadowAlertDialogCompat.reset()
+
+        controller.setChecked(true)
+
+        val dialog = ShadowAlertDialogCompat.getLatestAlertDialog()
+        assertThat(dialog).isNull()
+    }
+
+    @Test
+    fun setChecked_noConflict_doesNotShowAlertDialog() {
+        whenever(mockSavedNetworkTracker.savedWifiEntries).thenReturn(listOf())
+        whenever(mockSavedNetworkTracker.subscriptionWifiEntries).thenReturn(listOf())
         ShadowAlertDialogCompat.reset()
 
         controller.setChecked(true)
@@ -211,10 +279,8 @@ class WifiSharedPreferenceControllerTest {
 
     @Test
     fun setChecked_noConflict_savesWifiEntry() {
-        mockWifiPickerTrackerHelper.stub {
-            on { getWifiPickerTracker() } doReturn mockWifiPickerTracker
-        }
-        whenever(mockWifiPickerTracker.wifiEntries).thenReturn(listOf())
+        whenever(mockSavedNetworkTracker.savedWifiEntries).thenReturn(listOf())
+        whenever(mockSavedNetworkTracker.subscriptionWifiEntries).thenReturn(listOf())
 
         controller.setChecked(false)
 
@@ -223,8 +289,21 @@ class WifiSharedPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER,
-            com.android.settings.connectivity.Flags.FLAG_WIFI_MULTIUSER)
+    fun setChecked_savedNetworkTrackerNull_doesNotShowAlertDialog() {
+        mockSavedWifiHelper.stub { on { savedNetworkTracker } doReturn null }
+        ShadowAlertDialogCompat.reset()
+
+        controller.setChecked(true)
+
+        val dialog = ShadowAlertDialogCompat.getLatestAlertDialog()
+        assertThat(dialog).isNull()
+    }
+
+    @Test
+    @DisableFlags(
+        com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER,
+        com.android.settings.connectivity.Flags.FLAG_WIFI_MULTIUSER,
+    )
     fun getAvailabilityStatus_flagDisabled() {
         assertThat(controller.getAvailabilityStatus())
             .isEqualTo(BasePreferenceController.CONDITIONALLY_UNAVAILABLE)
