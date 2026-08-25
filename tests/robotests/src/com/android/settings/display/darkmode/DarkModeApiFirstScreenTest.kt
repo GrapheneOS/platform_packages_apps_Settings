@@ -21,7 +21,10 @@ import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.app.Application
 import android.app.UiModeManager
 import android.content.Context
+import android.content.res.Configuration
+import android.location.LocationManager
 import android.os.PowerManager
+import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -29,10 +32,13 @@ import android.provider.Settings
 import android.provider.Settings.Secure.ACCESSIBILITY_FORCE_INVERT_COLOR_ENABLED
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.display.darkmode.DarkModeApiFirstScreen.Companion.DARK_THEME_ACTIVATED
+import com.android.settings.display.darkmode.DarkModeApiFirstScreen.Companion.DARK_THEME_AUTO_MODE
 import com.android.settings.display.darkmode.DarkModeApiFirstScreen.Companion.DARK_THEME_END_TIME
 import com.android.settings.display.darkmode.DarkModeApiFirstScreen.Companion.DARK_THEME_START_TIME
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.InvalidPreferenceException
 import com.android.settings.testutils2.MissingPermissionException
 import com.google.common.truth.Truth.assertThat
@@ -57,6 +63,7 @@ class DarkModeApiFirstScreenTest {
     private val context = ApplicationProvider.getApplicationContext<Context>()
     private val shadowPowerManager = shadowOf(context.getSystemService(PowerManager::class.java))
     private val shadowApplication = shadowOf(context as Application)
+    private val locationManager = context.getSystemService(LocationManager::class.java)
 
     private val mockUiModeManager = mock<UiModeManager>()
 
@@ -78,6 +85,8 @@ class DarkModeApiFirstScreenTest {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
 
         shadowApplication.grantPermissions(MODIFY_DAY_NIGHT_MODE)
+
+        locationManager.setLocationEnabledForUser(true, UserHandle.of(UserHandle.myUserId()))
 
         val shadowContext = extract<ShadowContextImpl>((context as Application).baseContext)
         shadowContext.setSystemService(Context.UI_MODE_SERVICE, mockUiModeManager)
@@ -261,5 +270,82 @@ class DarkModeApiFirstScreenTest {
         assertThat(failure)
             .hasMessageThat()
             .contains("Dark theme schedule is not set to custom time")
+    }
+
+    @Test
+    fun get_activated_returnsNightModeActivated() {
+        context.resources.configuration.uiMode = Configuration.UI_MODE_NIGHT_YES
+
+        val result = tester.get<Boolean>(DARK_THEME_ACTIVATED)
+        assertThat(result).isTrue()
+    }
+
+    @Test
+    fun get_activated_false_returnsNightModeDeactivated() {
+        context.resources.configuration.uiMode = Configuration.UI_MODE_NIGHT_NO
+
+        val result = tester.get<Boolean>(DARK_THEME_ACTIVATED)
+        assertThat(result).isFalse()
+    }
+
+    @Test
+    fun set_activated_setsNightModeActivated() {
+        tester.set(DARK_THEME_ACTIVATED, true)
+
+        verify(mockUiModeManager).setNightModeActivated(true)
+    }
+
+    @Test
+    fun set_activated_false_setsNightModeDeactivated() {
+        tester.set(DARK_THEME_ACTIVATED, false)
+
+        verify(mockUiModeManager).setNightModeActivated(false)
+    }
+
+    @Test
+    fun set_activated_powerSaveModeEnabled_throwsInvalidPreferenceException() {
+        shadowPowerManager.setIsPowerSaveMode(true)
+
+        assertFailsWith<InvalidPreferenceException> { tester.set(DARK_THEME_ACTIVATED, true) }
+    }
+
+    @Test
+    fun set_activated_missingPermission_throwsException() {
+        shadowApplication.denyPermissions(MODIFY_DAY_NIGHT_MODE)
+
+        assertFailsWith<MissingPermissionException> { tester.set(DARK_THEME_ACTIVATED, true) }
+    }
+
+    @Test
+    fun get_autoMode_returnsDarkThemeAutoMode() {
+        `when`(mockUiModeManager.nightMode).thenReturn(UiModeManager.MODE_NIGHT_AUTO)
+
+        val result = tester.get<Int>(DARK_THEME_AUTO_MODE)
+        assertThat(result).isEqualTo(DarkThemeAutoMode.TWILIGHT.asApiValue)
+    }
+
+    @Test
+    fun set_autoMode_setsNightMode() {
+        tester.set(DARK_THEME_AUTO_MODE, DarkThemeAutoMode.TWILIGHT.asApiValue)
+
+        verify(mockUiModeManager).nightMode = UiModeManager.MODE_NIGHT_AUTO
+    }
+
+    @Test
+    fun set_autoMode_powerSaveModeEnabled_throwsInvalidPreferenceException() {
+        shadowPowerManager.setIsPowerSaveMode(true)
+
+        assertFailsWith<InvalidPreferenceException> {
+            tester.set(DARK_THEME_AUTO_MODE, DarkThemeAutoMode.TWILIGHT.asApiValue)
+        }
+    }
+
+    @Test
+    fun set_autoMode_twilightModeWithLocationOff_failsPrecondition() {
+        locationManager.setLocationEnabledForUser(false, UserHandle.of(UserHandle.myUserId()))
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.set(DARK_THEME_AUTO_MODE, DarkThemeAutoMode.TWILIGHT.asApiValue)
+        }
     }
 }
