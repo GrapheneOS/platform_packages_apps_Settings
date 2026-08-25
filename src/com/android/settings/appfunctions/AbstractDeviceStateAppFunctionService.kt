@@ -40,6 +40,7 @@ import com.android.settings.appfunctions.executors.AndroidApiStateMetadataProvid
 import com.android.settings.appfunctions.executors.AndroidApiStateProviderExecutor
 import com.android.settings.appfunctions.executors.AndroidApiStateSetterExecutor
 import com.android.settings.appfunctions.executors.CatalystStateGetterExecutor
+import com.android.settings.appfunctions.executors.CatalystStateGetterV2Executor
 import com.android.settings.appfunctions.executors.CatalystStateMetadataProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateMetadataV2ProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateProviderExecutor
@@ -116,14 +117,26 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
     }
 
     open val deviceStateItemProviderExecutors: List<DeviceStateExecutor> by lazy {
-        listOf(CatalystStateGetterExecutor(englishContext))
+        val executor =
+            if (Flags.catalystSchema26q4()) {
+                CatalystStateGetterV2Executor(englishContext)
+            } else {
+                CatalystStateGetterExecutor(englishContext)
+            }
+        listOf(executor)
     }
     val deviceStateItemProviderAggregator by lazy {
         DeviceStateItemProviderAggregator(deviceStateItemProviderExecutors)
     }
 
     open val deviceStateScreenProviderExecutors: List<DeviceStateExecutor> by lazy {
-        listOf(CatalystStateGetterExecutor(englishContext))
+        val executor =
+            if (Flags.catalystSchema26q4()) {
+                CatalystStateGetterV2Executor(englishContext)
+            } else {
+                CatalystStateGetterExecutor(englishContext)
+            }
+        listOf(executor)
     }
     val deviceStateScreenProviderAggregator by lazy {
         DeviceStateScreenProviderAggregator(deviceStateScreenProviderExecutors)

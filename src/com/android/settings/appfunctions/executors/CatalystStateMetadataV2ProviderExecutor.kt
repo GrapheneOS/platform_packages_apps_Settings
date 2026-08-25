@@ -18,13 +18,12 @@ package com.android.settings.appfunctions.executors
 
 import android.app.appsearch.GenericDocument
 import android.content.Context
-import android.content.pm.ApplicationInfo
 import android.os.Binder
-import android.provider.Settings.Global
 import android.util.Log
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateMetadataProviderExecutorResult
 import com.android.settings.appfunctions.utils.buildDescriptionParagraph
+import com.android.settings.appfunctions.utils.buildScreenDescription
 import com.android.settingslib.graph.BasicType
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
@@ -135,7 +134,8 @@ class CatalystStateMetadataV2ProviderExecutor(private val context: Context) : De
                             }
                         }
 
-                        val description = buildScreenDescription(definition, preconditionStates)
+                        val description =
+                            buildScreenDescription(context, definition, preconditionStates)
                         val itemizationTypesList =
                             definition.params?.params?.values?.map { it.type.typeSpecKey }
                                 ?: emptyList()
@@ -336,73 +336,6 @@ class CatalystStateMetadataV2ProviderExecutor(private val context: Context) : De
         return buildDescriptionParagraph(*list.toTypedArray(), separator = "\n").takeIf {
             it.isNotEmpty()
         }
-    }
-
-    private fun buildScreenDescription(
-        screenDef: ScreenDefinition,
-        preconditionStates: Map<String, PreconditionState>,
-    ): String {
-        val list = mutableListOf<String>()
-        if (shouldIncludeScreenKey()) {
-            list.add("[key=${screenDef.key}]")
-        }
-        if (screenDef.purpose.isNotEmpty()) {
-            list.add(screenDef.purpose)
-        }
-
-        val accessRelations = screenDef.preconditions
-        val accessDescriptions =
-            accessRelations
-                .map { it.preconditionKey }
-                .mapNotNull { preconditionStates[it]?.definition?.description }
-                .filter { it.isNotEmpty() }
-        if (accessDescriptions.isNotEmpty()) {
-            list.add("Preconditions to accessing: ${accessDescriptions.joinToString(", ")}.")
-        }
-
-        val accessPrecondStates =
-            accessRelations.map { it.preconditionKey }.mapNotNull { preconditionStates[it] }
-        val stableAccessFailures =
-            accessPrecondStates
-                .mapNotNull { precondState ->
-                    val instances = precondState.instances ?: emptySet()
-                    if (instances.isEmpty()) {
-                        null
-                    } else {
-                        val failures = instances.filter {
-                            !it.allowed &&
-                                it.stabilityLevel ==
-                                    PreconditionStability.STABLE_UNTIL_APK_UPDATE.number
-                        }
-                        if (failures.size == instances.size) {
-                            failures
-                                .mapNotNull { it.disallowedReason }
-                                .firstOrNull { it.isNotEmpty() }
-                        } else {
-                            null
-                        }
-                    }
-                }
-                .toSet()
-        if (stableAccessFailures.isNotEmpty()) {
-            list.add(
-                "This is permanently unavailable on this device due to: ${stableAccessFailures.joinToString(", ")}."
-            )
-        }
-
-        return buildDescriptionParagraph(*list.toTypedArray())
-    }
-
-    private fun shouldIncludeScreenKey(): Boolean {
-        val isDebuggable =
-            (context.applicationContext.applicationInfo.flags and
-                ApplicationInfo.FLAG_DEBUGGABLE) != 0
-        return isDebuggable &&
-            Global.getInt(
-                context.contentResolver,
-                "com.android.settings.APP_FUNCTION_INCLUDE_SCREEN_KEY_IN_DESCRIPTION",
-                0,
-            ) == 1
     }
 
     private fun mapTypeSpecToItemizationType(typeSpecState: TypeSpecState): ItemizationType {
