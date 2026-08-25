@@ -27,6 +27,7 @@ import com.android.settings.regionalpreferences.NumberingSystemItemController.KE
 import com.android.settings.regionalpreferences.RegionalPreferencesDataUtils.updateSelectedLocale
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -107,6 +108,7 @@ class NumberingSystemLocaleListApiFirstScreen :
                 },
             introducedVersion = API_CINNAMON_BUN,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     val locales = LocaleList.getDefault()
