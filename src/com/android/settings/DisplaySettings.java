@@ -52,6 +52,8 @@ public class DisplaySettings extends DashboardFragment {
 
     @VisibleForTesting
     static final String KEY_CATEGORY_OTHER = "category_other";
+    @VisibleForTesting
+    static final String KEY_CATEGORY_BRIGHTNESS = "category_brightness";
 
     @Override
     public int getMetricsCategory() {
@@ -78,7 +80,7 @@ public class DisplaySettings extends DashboardFragment {
     void renameBrightnessCategory(PreferenceScreen screen) {
         if (screen != null) {
             final PreferenceCategory brightnessCategory =
-                screen.findPreference("category_brightness");
+                    screen.findPreference(KEY_CATEGORY_BRIGHTNESS);
             if (brightnessCategory != null && android.os.SystemProperties.getBoolean(
                     "persist.sys.settings.enable_desktop_ui", false)) {
                 brightnessCategory.setTitle(R.string.category_name_brightness_desktop);
@@ -89,6 +91,7 @@ public class DisplaySettings extends DashboardFragment {
     @Override
     public void onResume() {
         super.onResume();
+        updatePreferenceCategoryVisibility(KEY_CATEGORY_BRIGHTNESS);
         updatePreferenceCategoryVisibility(KEY_CATEGORY_OTHER);
     }
 
