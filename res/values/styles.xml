@@ -1302,4 +1302,14 @@
         <item name="focusRingsRadius" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@dimen/accessibility_preview_radius</item>
     </style>
 
+    <style name="PersonalContextIntroItem">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:drawableTint">?android:attr/colorControlNormal</item>
+        <item name="android:textAppearance">?android:attr/textAppearanceListItem</item>
+        <item name="android:textColor">@color/materialColorOnSurface</item>
+    </style>
+
 </resources>

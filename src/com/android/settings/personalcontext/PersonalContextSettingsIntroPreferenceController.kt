@@ -17,11 +17,8 @@
 package com.android.settings.personalcontext
 
 import android.content.Context
-import android.service.personalcontext.Flags
 import androidx.preference.PreferenceScreen
-import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
-import com.android.settingslib.widget.TopIntroPreference
 
 /** Preference controller for PersonalContext settings top intro preference. */
 class PersonalContextSettingsIntroPreferenceController(context: Context, preferenceKey: String) :
@@ -31,14 +28,5 @@ class PersonalContextSettingsIntroPreferenceController(context: Context, prefere
 
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
-        if (Flags.enableTopLevelSetting()) {
-            val introPref = screen.findPreference<TopIntroPreference>(preferenceKey)
-            introPref?.setLearnMoreText(
-                mContext.getString(R.string.personal_context_settings_learn_more)
-            )
-            introPref?.setLearnMoreAction {
-                // TODO(b/537019163): Add learn more link
-            }
-        }
     }
 }
