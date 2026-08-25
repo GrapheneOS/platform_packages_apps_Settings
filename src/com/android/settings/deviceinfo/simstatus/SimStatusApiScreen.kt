@@ -42,7 +42,6 @@ import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithString
 import com.android.settingslib.metadata.preferencesapi.types.PhoneNumber
 import com.android.settingslib.metadata.preferencesapi.types.SimSlotId
-import kotlinx.coroutines.flow.first
 
 // LINT.IfChange
 @ProvidePreferenceScreen(SimStatusApiScreen.KEY, parameterized = true)
@@ -147,7 +146,7 @@ class SimStatusApiScreen :
                     val slotIndex =
                         parameters[PARAM_SLOT_INDEX]?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SIM_SLOT_INDEX
-                    repository.simStatusDialogInfoBySlotFlow(slotIndex).first().serviceState
+                    repository.getSimStatusDialogInfo(slotIndex).serviceState
                 }
             }
         }
@@ -164,8 +163,7 @@ class SimStatusApiScreen :
                     val slotIndex =
                         parameters[PARAM_SLOT_INDEX]?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SIM_SLOT_INDEX
-                    repository.simStatusDialogInfoBySlotFlow(slotIndex).first().signalStrengthDbm
-                        ?: 0
+                    repository.getSimStatusDialogInfo(slotIndex).signalStrengthDbm ?: 0
                 }
             }
         }
@@ -182,8 +180,7 @@ class SimStatusApiScreen :
                     val slotIndex =
                         parameters[PARAM_SLOT_INDEX]?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SIM_SLOT_INDEX
-                    repository.simStatusDialogInfoBySlotFlow(slotIndex).first().signalStrengthAsu
-                        ?: 0
+                    repository.getSimStatusDialogInfo(slotIndex).signalStrengthAsu ?: 0
                 }
             }
         }
@@ -200,7 +197,7 @@ class SimStatusApiScreen :
                     val slotIndex =
                         parameters[PARAM_SLOT_INDEX]?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SIM_SLOT_INDEX
-                    repository.simStatusDialogInfoBySlotFlow(slotIndex).first().voiceNetworkType
+                    repository.getSimStatusDialogInfo(slotIndex).voiceNetworkType
                 }
             }
         }
@@ -217,7 +214,7 @@ class SimStatusApiScreen :
                     val slotIndex =
                         parameters[PARAM_SLOT_INDEX]?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SIM_SLOT_INDEX
-                    repository.simStatusDialogInfoBySlotFlow(slotIndex).first().dataNetworkType
+                    repository.getSimStatusDialogInfo(slotIndex).dataNetworkType
                 }
             }
         }
@@ -234,7 +231,7 @@ class SimStatusApiScreen :
                     val slotIndex =
                         parameters[PARAM_SLOT_INDEX]?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SIM_SLOT_INDEX
-                    repository.simStatusDialogInfoBySlotFlow(slotIndex).first().isRoaming
+                    repository.getSimStatusDialogInfo(slotIndex).isRoaming
                 }
             }
         }
@@ -251,7 +248,7 @@ class SimStatusApiScreen :
                     val slotIndex =
                         parameters[PARAM_SLOT_INDEX]?.toIntOrNull()
                             ?: SubscriptionManager.INVALID_SIM_SLOT_INDEX
-                    repository.simStatusDialogInfoBySlotFlow(slotIndex).first().iccid ?: ""
+                    repository.getSimStatusDialogInfo(slotIndex).iccid ?: ""
                 }
             }
         }
