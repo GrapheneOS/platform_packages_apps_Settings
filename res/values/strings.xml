@@ -1727,6 +1727,23 @@
     <!-- Generic Action label to set up biometrics [CHAR LIMIT=50] -->
     <string name="biometric_safety_issue_setup_action_title">Set up</string>
 
+    <!-- Title of the green coaxing card in Safety Center when Face is enrolled and Fingerprint is not [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_coax_fingerprint_title">Set up Fingerprint Unlock</string>
+    <!-- Subtitle of the green coaxing card when Face is enrolled and Fingerprint is not [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_coax_fingerprint_text">For extra convenience, set up Fingerprint Unlock as a backup for when you\u2019re wearing a mask or in a dark area</string>
+
+    <!-- Title of the green coaxing card in Safety Center when Fingerprint is enrolled and Face is not [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_coax_face_title">Set up Face Unlock</string>
+    <!-- Subtitle of the green coaxing card when Fingerprint is enrolled and Face is not [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_coax_face_text">For extra convenience, set up Face Unlock to unlock this device</string>
+
+    <!-- Title of the green coaxing card in Safety Center to prompt adding more fingerprints when 1 fingerprint is enrolled [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title">Add more fingerprints</string>
+    <!-- Subtitle of the green coaxing card to prompt adding more fingerprints when 1 fingerprint is enrolled [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text">To make unlocking more convenient, add more fingerprints</string>
+    <!-- Action label to add more fingerprints in green coaxing card [CHAR LIMIT=50] -->
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title">Add more</string>
+
 
     <!-- Unlock Picker Settings -->
     <skip />
