@@ -914,6 +914,34 @@ class SupervisionAppLimitEditorScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_MODES)
+    fun onCreate_updatesUnlimitedPreferenceVisibility_whenAllowedAndFlagEnabled() {
+        mockInstalledApps(
+            testPackageName,
+            ColorDrawable(Color.RED),
+            testLabel,
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_ALLOWED).build(),
+        )
+        val unlimitedTimePreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+            }
+
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+                )
+            } doReturn unlimitedTimePreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(unlimitedTimePreference.isVisible).isTrue()
+    }
+
+    @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
     fun updateLimitPolicy_nullLimit_reusesOriginalLimit() {
         runBlocking {
@@ -1070,6 +1098,95 @@ class SupervisionAppLimitEditorScreenTest {
         assertThat(preferenceScreenCreator.noLimitPreference).isNull()
         assertThat(preferenceScreenCreator.setLimitPreference).isNull()
         assertThat(preferenceScreenCreator.timePickerPreference).isNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_MODES)
+    fun onUnlimitedTimePreferenceClick_updatesCheckedStateAndSummary() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+        val noLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorNoLimitPreference.KEY
+            }
+        val setLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorSetLimitPreference.KEY
+            }
+        val unlimitedTimePreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+            }
+
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+                )
+            } doReturn unlimitedTimePreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        unlimitedTimePreference.onClick()
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(unlimitedTimePreference.isChecked).isTrue()
+        assertThat(unlimitedTimePreference.summary)
+            .isEqualTo(
+                context.getString(R.string.supervision_app_limit_editor_unlimited_time_summary)
+            )
+        assertThat(noLimitPreference.isChecked).isFalse()
+        assertThat(setLimitPreference.isChecked).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_MODES)
+    fun onNoLimitPreferenceClick_resetsUnlimitedTimePreferenceState() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+        val noLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorNoLimitPreference.KEY
+            }
+        val unlimitedTimePreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+            }
+
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorUnlimitedTimePreference.KEY
+                )
+            } doReturn unlimitedTimePreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        unlimitedTimePreference.onClick()
+        shadowOf(getMainLooper()).idle()
+
+        noLimitPreference.onClick()
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(unlimitedTimePreference.isChecked).isFalse()
+        assertThat(unlimitedTimePreference.summary).isNull()
     }
 
     private fun mockInstalledApps(

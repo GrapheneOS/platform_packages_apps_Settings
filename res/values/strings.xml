@@ -16053,6 +16053,10 @@
     <string name="supervision_app_limit_editor_app_blocked_text">This app is now blocked on this device. It can\u2019t be seen or used.</string>
     <!-- Title for app limit editor "No time limit" option [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_no_limit_title">No time limit</string>
+    <!-- Title for app limit editor "Unlimited time" option [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_unlimited_time_title">Unlimited time</string>
+    <!-- Summary for unlimited time preference in supervision app limit editor [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_unlimited_time_summary">Still available after daily limit reached</string>
     <!-- Title for app limit editor "Set time limit" option. [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_set_limit_title">Set time limit</string>
     <!-- Label for hours scroll field in supervision time picker. [CHAR LIMIT=20] -->

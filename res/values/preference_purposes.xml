@@ -552,6 +552,7 @@
     <string name="supervision_app_limit_editor_allow_switch_purpose" translatable="false">Switch to block or allow the selected app.</string>
     <string name="supervision_app_limit_editor_app_blocked_text_purpose" translatable="false">Text explaining that the app is currently blocked.</string>
     <string name="supervision_app_limit_editor_no_limit_purpose" translatable="false">Option to allow the app with no time limits.</string>
+    <string name="supervision_app_limit_editor_unlimited_time_purpose" translatable="false">Option to allow the app with unlimited time.</string>
     <string name="supervision_app_limit_editor_set_limit_purpose" translatable="false">Option to restrict the app usage with a daily time limit.</string>
     <string name="supervision_app_limit_editor_time_limit_category_purpose" translatable="false">Category grouping the time limit options.</string>
     <string name="supervision_app_limit_editor_app_details_category_purpose" translatable="false">Category grouping the app details.</string>
