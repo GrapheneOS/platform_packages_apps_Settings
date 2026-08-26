@@ -41,6 +41,18 @@
             android:fragment="com.android.settings.personalcontext.PersonalContextAppInclusionFragment" />
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="personal_context_assistant_apps_category"
+        android:title="@string/personal_context_assistant_apps_category_title">
+        <Preference
+            android:key="personal_context_default_assistant"
+            android:title="@string/personal_context_default_assistant_title"
+            android:summary="@string/personal_context_default_assistant_summary">
+            <intent
+                android:action="android.settings.VOICE_INPUT_SETTINGS" />
+        </Preference>
+    </PreferenceCategory>
+
     <com.android.settingslib.widget.FooterPreference
         android:key="personal_context_footer_off"
         android:title="@string/personal_context_settings_footer_off"

@@ -40,6 +40,7 @@ class PersonalContextMainSwitchPreferenceControllerTest {
     private val manager = mock<PersonalContextManager>()
     private val res = mock<Resources>()
     private val screen = mock<PreferenceScreen>()
+    private val assistantCategory = mock<PreferenceCategory>()
     private val category = mock<PreferenceCategory>()
     private val footer = mock<androidx.preference.Preference>()
     private lateinit var controller: PersonalContextMainSwitchPreferenceController
@@ -56,6 +57,11 @@ class PersonalContextMainSwitchPreferenceControllerTest {
             } doReturn true
         }
         screen.stub {
+            on {
+                findPreference<PreferenceCategory>(
+                    PersonalContextMainSwitchPreferenceController.KEY_ASSISTANT_APPS_CATEGORY
+                )
+            } doReturn assistantCategory
             on {
                 findPreference<PreferenceCategory>(
                     PersonalContextMainSwitchPreferenceController.KEY_APPS_CATEGORY
@@ -108,6 +114,7 @@ class PersonalContextMainSwitchPreferenceControllerTest {
     fun displayPreference_managerEnabled_showsCategoryAndHidesFooter() {
         manager.stub { on { isEnabled } doReturn true }
         controller.displayPreference(screen)
+        verify(assistantCategory).isVisible = true
         verify(category).isVisible = true
         verify(footer).isVisible = false
     }
@@ -116,6 +123,7 @@ class PersonalContextMainSwitchPreferenceControllerTest {
     fun displayPreference_managerDisabled_hidesCategoryAndShowsFooter() {
         manager.stub { on { isEnabled } doReturn false }
         controller.displayPreference(screen)
+        verify(assistantCategory).isVisible = false
         verify(category).isVisible = false
         verify(footer).isVisible = true
     }
@@ -126,6 +134,7 @@ class PersonalContextMainSwitchPreferenceControllerTest {
         controller.displayPreference(screen)
         controller.setChecked(true)
         verify(manager).isEnabled = true
+        verify(assistantCategory).isVisible = true
         verify(category).isVisible = true
         verify(footer).isVisible = false
     }
@@ -136,6 +145,7 @@ class PersonalContextMainSwitchPreferenceControllerTest {
         controller.displayPreference(screen)
         controller.setChecked(false)
         verify(manager).isEnabled = false
+        verify(assistantCategory).isVisible = false
         verify(category).isVisible = false
         verify(footer).isVisible = true
     }
