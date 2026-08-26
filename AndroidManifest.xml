@@ -268,6 +268,15 @@
             </intent-filter>
         </receiver>
 
+        <receiver
+            android:name=".development.VerboseVendorLoggingBootReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
         <service
             android:name=".development.PageAgnosticNotificationService"
             android:enabled="true"
