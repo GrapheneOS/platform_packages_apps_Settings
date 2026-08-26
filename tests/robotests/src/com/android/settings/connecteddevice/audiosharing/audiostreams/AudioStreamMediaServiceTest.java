@@ -100,8 +100,10 @@ import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
+import org.robolectric.shadows.ShadowSystemClock;
 import org.robolectric.util.ReflectionHelpers;
 
+import java.time.Duration;
 import java.util.HashSet;
 import java.util.List;
 
@@ -1485,5 +1487,100 @@ public class AudioStreamMediaServiceTest {
                         any(),
                         anyInt(),
                         eq(AudioStreamMediaService.ENTRY_POINT_UMO));
+    }
+
+    @Test
+    public void liveCaptionActive_onDestroy_logsDuration() {
+        setLiveCaptionEnabled(true);
+        mAudioStreamMediaService.onCreate();
+        Intent intent = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ShadowSystemClock.advanceBy(Duration.ofMillis(5000));
+
+        mAudioStreamMediaService.onDestroy();
+
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_DURATION),
+                        eq(5000));
+    }
+
+    @Test
+    public void liveCaptionActive_onCaptionStateChangedToFalse_logsDuration() throws Exception {
+        ArgumentCaptor<AudioStreamCaptionController.Callback> callbackCaptor =
+                ArgumentCaptor.forClass(AudioStreamCaptionController.Callback.class);
+        mAudioStreamMediaService.onCreate();
+        verify(mCaptionController).registerCallback(callbackCaptor.capture());
+        AudioStreamCaptionController.Callback callback = callbackCaptor.getValue();
+        assertThat(callback).isNotNull();
+
+        Intent intent = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        setLiveCaptionEnabled(true);
+        callback.onCaptionStateChanged(true);
+
+        ShadowSystemClock.advanceBy(Duration.ofMillis(3000));
+
+        setLiveCaptionEnabled(false);
+        callback.onCaptionStateChanged(false);
+
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_DURATION),
+                        eq(3000));
+    }
+
+    @Test
+    public void liveCaptionInactive_onDestroy_doesNotLogDuration() {
+        setLiveCaptionEnabled(false);
+        mAudioStreamMediaService.onCreate();
+        Intent intent = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ShadowSystemClock.advanceBy(Duration.ofMillis(5000));
+
+        mAudioStreamMediaService.onDestroy();
+
+        verify(mFeatureFactory.metricsFeatureProvider, never())
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_DURATION),
+                        anyInt());
+    }
+
+    @Test
+    public void liveCaptionActive_newBroadcastIdReceived_logsDurationAndRestarts() {
+        setLiveCaptionEnabled(true);
+        mAudioStreamMediaService.onCreate();
+        Intent intent = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ShadowSystemClock.advanceBy(Duration.ofMillis(4000));
+
+        // Switch to a new broadcast
+        Intent newIntent = setupReceiveDataIntent(2, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(newIntent, /* flags= */ 0, /* startId= */ 0);
+
+        // Verify first session is logged
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_DURATION),
+                        eq(4000));
+
+        ShadowSystemClock.advanceBy(Duration.ofMillis(2000));
+
+        mAudioStreamMediaService.onDestroy();
+
+        // Verify second session is also logged
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_DURATION),
+                        eq(2000));
     }
 }
