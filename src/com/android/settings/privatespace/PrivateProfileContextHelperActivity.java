@@ -63,6 +63,9 @@ public class PrivateProfileContextHelperActivity extends FragmentActivity {
     protected void onCreate(Bundle savedInstanceState) {
         setTheme(SetupWizardUtils.getTheme(this, getIntent()));
         ThemeHelper.trySetDynamicColor(this);
+        if (ThemeHelper.shouldApplyGlifExpressiveStyle(getApplicationContext())) {
+            ThemeHelper.trySetSuwTheme(this);
+        }
         super.onCreate(savedInstanceState);
         if (savedInstanceState == null) {
             int action = getIntent().getIntExtra(EXTRA_ACTION_TYPE, -1);
