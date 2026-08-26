@@ -178,6 +178,7 @@ import com.android.settings.input.gamecontroller.GameControllerListApiScreen
 import com.android.settings.inputmethod.AvailableVirtualKeyboardApiScreen
 import com.android.settings.inputmethod.KeyboardRepeatKeysApiScreen
 import com.android.settings.inputmethod.KeyboardSettingsApiScreen
+import com.android.settings.inputmethod.MouseKeysApi
 import com.android.settings.inputmethod.MouseKeysApiScreen
 import com.android.settings.inputmethod.NewKeyboardLayoutPickerApiScreen
 import com.android.settings.inputmethod.PhysicalKeyboardApiScreen
@@ -457,6 +458,7 @@ private fun getCatalystScreenConfigs() =
             screenKey = PowerUsageAdvancedScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_BATTERY),
         ),
+        PerScreenCatalystConfig(enabled = true, screenKey = MouseKeysApi.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = AdvancedPowerUsageDetailScreen.KEY,

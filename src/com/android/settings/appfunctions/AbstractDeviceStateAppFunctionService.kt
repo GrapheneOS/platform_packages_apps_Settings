@@ -143,16 +143,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
     }
 
     open val deviceStateMetadataProviderExecutors: List<DeviceStateExecutor> by lazy {
-        val catalystMetadataExecutor =
-            if (Flags.catalystSchema26q4()) {
-                CatalystStateMetadataV2ProviderExecutor(englishContext)
-            } else {
-                CatalystStateMetadataProviderExecutor(
-                    getSettingsCatalystConfig(),
-                    applicationContext,
-                    englishContext,
-                )
-            }
+        val catalystMetadataExecutor = CatalystStateMetadataV2ProviderExecutor(englishContext)
         listOf(catalystMetadataExecutor, AndroidApiStateMetadataProviderExecutor(englishContext))
     }
     val deviceStateMetadataProviderAggregator by lazy {
