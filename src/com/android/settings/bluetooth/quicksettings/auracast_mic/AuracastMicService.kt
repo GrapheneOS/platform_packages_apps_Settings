@@ -22,6 +22,7 @@ import android.annotation.SuppressLint
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
+import android.app.PendingIntent
 import android.app.Service
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothManager
@@ -470,11 +471,22 @@ open class AuracastMicService : Service() {
             Log.e(TAG, "Missing MEDIA_CONTENT_CONTROL permission to route remote playback info", e)
         }
 
+        val contentIntent =
+            PendingIntent.getActivity(
+                this,
+                0,
+                Intent(this, QsSetupActivity::class.java).apply {
+                    flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
+                },
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+
         val notification =
             Notification.Builder(this, CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_voice_selection)
                 .setContentTitle(broadcastName)
                 .setContentText(getString(R.string.auracast_mic_umo_artist))
+                .setContentIntent(contentIntent)
                 .setStyle(style)
                 .setOngoing(true)
                 .build()
