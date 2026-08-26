@@ -43,12 +43,25 @@ class PersonalContextAppListPreferenceController(context: Context, key: String) 
         ApplicationsState.getInstance(context.applicationContext as Application)
     private val session = applicationsState.newSession(this, null)
     private var category: PreferenceCategory? = null
+    var showSystem: Boolean = false
+        private set
+
+    fun setShowSystem(showSystem: Boolean): PersonalContextAppListPreferenceController {
+        this.showSystem = showSystem
+        return this
+    }
 
     fun rebuild() {
-        session.rebuild(
-            ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER_NOT_QUIET,
-            ApplicationsState.ALPHA_COMPARATOR,
-        )
+        val filter =
+            if (showSystem) {
+                ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER_NOT_QUIET
+            } else {
+                ApplicationsState.CompoundFilter(
+                    ApplicationsState.FILTER_THIRD_PARTY,
+                    ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER_NOT_QUIET,
+                )
+            }
+        session.rebuild(filter, ApplicationsState.ALPHA_COMPARATOR)
     }
 
     override fun getAvailabilityStatus(): Int = AVAILABLE
