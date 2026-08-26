@@ -26,6 +26,7 @@ import android.os.Bundle
 import android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES
 import androidx.core.net.toUri
 import com.android.settings.R
+import com.android.settings.applications.AppStoreUtil
 import com.android.settings.applications.CatalystAppListFragment.Companion.DEFAULT_SHOW_SYSTEM
 import com.android.settings.applications.getPackageInfoWithPermissions
 import com.android.settings.applications.isPermissionRequested
@@ -129,6 +130,9 @@ open class InstallUnknownAppsAppDetailScreen : SpecialAccessAppDetailScreen {
 
         fun installUnknownAppsFilter(context: Context, appInfo: ApplicationInfo?): Boolean {
             if (appInfo == null) return false
+            if (AppStoreUtil.isQualifiedRegisteredAppStore(context, appInfo.packageName)) {
+                return false
+            }
             val packageInfo =
                 context.getPackageInfoWithPermissions(appInfo.packageName) ?: return false
             return isPermissionRequested(packageInfo, PERMISSION)

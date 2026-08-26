@@ -25,6 +25,7 @@ import androidx.preference.Preference;
 
 import com.android.settings.SettingsPreferenceFragment;
 import com.android.settings.applications.AppStateInstallAppsBridge;
+import com.android.settings.applications.AppStoreUtil;
 
 public class ExternalSourceDetailPreferenceController extends AppInfoPreferenceControllerBase {
 
@@ -39,9 +40,7 @@ public class ExternalSourceDetailPreferenceController extends AppInfoPreferenceC
         if (UserManager.get(mContext).isManagedProfile()) {
             return DISABLED_FOR_USER;
         }
-        if (android.permission.flags.Flags.registeredAppStore()
-                && mPackageName != null
-                && mContext.getPackageManager().isQualifiedRegisteredAppStore(mPackageName)) {
+        if (AppStoreUtil.isQualifiedRegisteredAppStore(mContext, mPackageName)) {
             return DISABLED_FOR_USER;
         }
         return isPotentialAppSource() ? AVAILABLE : DISABLED_FOR_USER;

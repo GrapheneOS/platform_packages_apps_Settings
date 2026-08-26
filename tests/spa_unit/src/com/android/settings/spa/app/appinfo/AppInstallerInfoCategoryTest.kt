@@ -23,8 +23,6 @@ import android.content.pm.InstallSourceInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageInstaller
 import android.content.pm.PackageManager
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.util.Pair
 import androidx.compose.runtime.CompositionLocalProvider
@@ -41,7 +39,6 @@ import com.android.settings.Utils
 import com.android.settings.applications.AppStoreUtil
 import com.android.settingslib.applications.AppUtils
 import com.android.settingslib.spa.testutils.waitUntilExists
-import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.Dispatchers
 import org.junit.After
 import org.junit.Before
@@ -140,36 +137,6 @@ class AppInstallerInfoCategoryTest {
         composeTestRule
             .onNodeWithText(context.getString(R.string.ras_store_details_title))
             .assertIsNotDisplayed()
-    }
-
-    @Test
-    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
-    fun isRegisteredAppStore_flagEnabled_isRas_shouldReturnTrue() {
-        whenever(packageManager.isQualifiedRegisteredAppStore(PACKAGE_NAME)).thenReturn(true)
-
-        val result = context.isRegisteredAppStore(PACKAGE_NAME)
-
-        assertThat(result).isTrue()
-    }
-
-    @Test
-    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
-    fun isRegisteredAppStore_flagEnabled_isNotRas_shouldReturnFalse() {
-        whenever(packageManager.isQualifiedRegisteredAppStore(PACKAGE_NAME)).thenReturn(false)
-
-        val result = context.isRegisteredAppStore(PACKAGE_NAME)
-
-        assertThat(result).isFalse()
-    }
-
-    @Test
-    @DisableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
-    fun isRegisteredAppStore_flagDisabled_isRas_shouldReturnFalse() {
-        whenever(packageManager.isQualifiedRegisteredAppStore(PACKAGE_NAME)).thenReturn(true)
-
-        val result = context.isRegisteredAppStore(PACKAGE_NAME)
-
-        assertThat(result).isFalse()
     }
 
     private fun setContent(isRegisteredAppStore: Boolean) {

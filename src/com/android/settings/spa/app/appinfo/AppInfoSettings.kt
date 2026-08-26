@@ -18,7 +18,6 @@ package com.android.settings.spa.app.appinfo
 
 import android.app.Activity
 import android.app.settings.SettingsEnums
-import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.Build
 import android.os.Bundle
@@ -36,6 +35,7 @@ import androidx.navigation.NavType
 import androidx.navigation.navArgument
 import com.android.settings.R
 import com.android.settings.applications.AppInfoBase
+import com.android.settings.applications.AppStoreUtil
 import com.android.settings.applications.appinfo.AppInfoDashboardFragment
 import com.android.settings.flags.Flags
 import com.android.settings.personalcontext.PersonalContextAppPreference
@@ -154,7 +154,9 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
 
         val appInfoProvider = remember(packageInfo) { AppInfoProvider(packageInfo) }
         val isRegisteredAppStore =
-            remember(app.packageName) { context.isRegisteredAppStore(app.packageName) }
+            remember(app.packageName) {
+                AppStoreUtil.isQualifiedRegisteredAppStore(context, app.packageName)
+            }
         val isHibernationSwitchEnabledStateFlow = MutableStateFlow(false)
         val isContinueAcrossDevicesSwitchEnabledStateFlow = MutableStateFlow(false)
 
@@ -259,8 +261,3 @@ fun AppInstallerInfoCategory(app: ApplicationInfo, isRegisteredAppStore: Boolean
         }
     }
 }
-
-@VisibleForTesting
-fun Context.isRegisteredAppStore(packageName: String): Boolean =
-    android.permission.flags.Flags.registeredAppStore() &&
-        packageManager.isQualifiedRegisteredAppStore(packageName)
