@@ -54,7 +54,7 @@ public class BatteryManagerPreferenceController extends BasePreferenceController
             return UNSUPPORTED_ON_DEVICE;
         }
         if (!mContext.getResources().getBoolean(R.bool.config_battery_manager_consider_ac)) {
-            return AVAILABLE_UNSEARCHABLE;
+            return AVAILABLE;
         }
         return mPowerUsageFeatureProvider.isAdaptiveChargingSupported()
                 ? AVAILABLE_UNSEARCHABLE : UNSUPPORTED_ON_DEVICE;
