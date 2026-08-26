@@ -19,6 +19,7 @@ package com.android.settings.biometrics
 import android.content.Context
 import android.content.pm.PackageManager
 import android.hardware.face.FaceManager
+import android.hardware.fingerprint.Fingerprint
 import android.hardware.fingerprint.FingerprintManager
 import android.os.Process
 import android.os.UserManager
@@ -42,6 +43,7 @@ import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.ArgumentMatchers.anyString
 import org.mockito.Mock
 import org.mockito.Mockito.doReturn
+import org.mockito.Mockito.mock
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
@@ -109,9 +111,17 @@ class BiometricsSafetySourceIssueControllerTest {
         `when`(faceManager.isHardwareDetected).thenReturn(face)
     }
 
-    private fun setupEnrollment(fingerprintEnrolled: Boolean, faceEnrolled: Boolean) {
-        `when`(fingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(fingerprintEnrolled)
+    private fun setupEnrollment(fingerprintCount: Int, faceEnrolled: Boolean) {
+        val enrolledFingerprints = (1..fingerprintCount).map {
+            Fingerprint("fingerprint $it", it, 0L)
+        }
+        `when`(fingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(fingerprintCount > 0)
+        `when`(fingerprintManager.getEnrolledFingerprints(anyInt())).thenReturn(enrolledFingerprints)
         `when`(faceManager.hasEnrolledTemplates(anyInt())).thenReturn(faceEnrolled)
+    }
+
+    private fun setupEnrollment(fingerprintEnrolled: Boolean, faceEnrolled: Boolean) {
+        setupEnrollment(if (fingerprintEnrolled) 2 else 0, faceEnrolled)
     }
 
     @Test
@@ -203,13 +213,32 @@ class BiometricsSafetySourceIssueControllerTest {
     }
 
     @Test
-    fun getIssue_bothSupported_faceEnrolled_fpNotEnrolled_fpSource_returnsNull() {
+    fun getIssue_bothSupported_faceEnrolled_fpNotEnrolled_fpSource_returnsCoaxFpIssue() {
         setupHardware(true, true)
         setupEnrollment(false, true) // face enrolled, FP not
 
+        val expectedTitle = "Set up Fingerprint Unlock"
+        val expectedSummary =
+            "For extra convenience, set up Fingerprint Unlock as a backup for when you’re wearing a mask or in a dark area"
+        val expectedLabel = "Set up"
+
         val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
 
-        assertThat(issue).isNull()
+        assertThat(issue).isNotNull()
+        assertThat(issue!!.severityLevel).isEqualTo(SafetySourceData.SEVERITY_LEVEL_INFORMATION)
+        assertThat(issue.title.toString()).isEqualTo(expectedTitle)
+        assertThat(issue.summary.toString()).isEqualTo(expectedSummary)
+
+        // Only 1 action
+        assertThat(issue.actions).hasSize(1)
+        val action = issue.actions[0]
+        assertThat(action.id)
+            .isEqualTo(BiometricsSafetySourceIssueController.ACTION_SET_FINGERPRINT_UNLOCK)
+        assertThat(action.label.toString()).isEqualTo(expectedLabel)
+
+        // No push notification attached for green coaxing card
+        assertThat(issue.customNotification).isNull()
+        assertThat(issue.onDismissPendingIntent).isNull()
     }
 
     @Test
@@ -243,13 +272,95 @@ class BiometricsSafetySourceIssueControllerTest {
     }
 
     @Test
-    fun getIssue_bothSupported_fpEnrolled_faceNotEnrolled_faceSource_returnsNull() {
+    fun getIssue_bothSupported_fpEnrolled_faceNotEnrolled_faceSource_returnsCoaxFaceIssue() {
         setupHardware(true, true)
         setupEnrollment(true, false) // FP enrolled, face not
 
+        val expectedTitle = "Set up Face Unlock"
+        val expectedSummary = "For extra convenience, set up Face Unlock to unlock this device"
+        val expectedLabel = "Set up"
+
         val issue = controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID)
 
-        assertThat(issue).isNull()
+        assertThat(issue).isNotNull()
+        assertThat(issue!!.severityLevel).isEqualTo(SafetySourceData.SEVERITY_LEVEL_INFORMATION)
+        assertThat(issue.title.toString()).isEqualTo(expectedTitle)
+        assertThat(issue.summary.toString()).isEqualTo(expectedSummary)
+
+        // Only 1 action
+        assertThat(issue.actions).hasSize(1)
+        val action = issue.actions[0]
+        assertThat(action.id)
+            .isEqualTo(BiometricsSafetySourceIssueController.ACTION_SET_FACE_UNLOCK)
+        assertThat(action.label.toString()).isEqualTo(expectedLabel)
+
+        // No push notification attached for green coaxing card
+        assertThat(issue.customNotification).isNull()
+        assertThat(issue.onDismissPendingIntent).isNull()
+    }
+
+    @Test
+    fun getIssue_oneFpEnrolled_faceEnrolled_returnsCoaxAddMoreFingerprintsIssue() {
+        setupHardware(true, true)
+        setupEnrollment(1, true) // 1 FP enrolled, face enrolled
+
+        val expectedTitle = "Add more fingerprints"
+        val expectedSummary = "To make unlocking more convenient, add more fingerprints"
+        val expectedLabel = "Add more"
+
+        val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
+
+        assertThat(issue).isNotNull()
+        assertThat(issue!!.severityLevel).isEqualTo(SafetySourceData.SEVERITY_LEVEL_INFORMATION)
+        assertThat(issue.title.toString()).isEqualTo(expectedTitle)
+        assertThat(issue.summary.toString()).isEqualTo(expectedSummary)
+
+        assertThat(issue.actions).hasSize(1)
+        val action = issue.actions[0]
+        assertThat(action.id)
+            .isEqualTo(BiometricsSafetySourceIssueController.ACTION_SET_FINGERPRINT_UNLOCK)
+        assertThat(action.label.toString()).isEqualTo(expectedLabel)
+
+        assertThat(issue.customNotification).isNull()
+        assertThat(issue.onDismissPendingIntent).isNull()
+    }
+
+    @Test
+    fun getIssue_oneFpEnrolled_faceNotSupported_returnsCoaxAddMoreFingerprintsIssue() {
+        setupHardware(true, false)
+        setupEnrollment(1, false) // 1 FP enrolled, face not supported
+
+        val expectedTitle = "Add more fingerprints"
+        val expectedSummary = "To make unlocking more convenient, add more fingerprints"
+        val expectedLabel = "Add more"
+
+        val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
+
+        assertThat(issue).isNotNull()
+        assertThat(issue!!.severityLevel).isEqualTo(SafetySourceData.SEVERITY_LEVEL_INFORMATION)
+        assertThat(issue.title.toString()).isEqualTo(expectedTitle)
+        assertThat(issue.summary.toString()).isEqualTo(expectedSummary)
+        assertThat(issue.actions).hasSize(1)
+    }
+
+    @Test
+    fun getIssue_twoFpsEnrolled_faceEnrolled_returnsNull() {
+        setupHardware(true, true)
+        setupEnrollment(2, true) // 2 FPs enrolled, face enrolled
+
+        assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
+            .isNull()
+        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID))
+            .isNull()
+    }
+
+    @Test
+    fun getIssue_faceEnrolled_fpNotSupported_returnsNull() {
+        setupHardware(false, true)
+        setupEnrollment(0, true) // Face enrolled, FP not supported
+
+        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID))
+            .isNull()
     }
 
     @Test
@@ -517,5 +628,24 @@ class BiometricsSafetySourceIssueControllerTest {
         assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
             .isNull()
         assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID)).isNull()
+    }
+
+    @Test
+    fun getIssue_impressionCappedOnYellow_stillReturnsGreenCoaxingCard() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        prefs.edit().putInt("dismiss_count", 4).apply()
+
+        assertThat(controller.isImpressionCapped()).isTrue()
+        // Yellow warning is capped
+        assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)).isNull()
+
+        // User enrolls Face Unlock -> eligible for Green coaxing card for Fingerprint
+        setupEnrollment(false, true)
+        val coaxIssue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
+        assertThat(coaxIssue).isNotNull()
+        assertThat(coaxIssue!!.severityLevel)
+            .isEqualTo(SafetySourceData.SEVERITY_LEVEL_INFORMATION)
     }
 }

@@ -552,6 +552,7 @@
     <string name="supervision_app_limit_editor_allow_switch_purpose" translatable="false">Switch to block or allow the selected app.</string>
     <string name="supervision_app_limit_editor_app_blocked_text_purpose" translatable="false">Text explaining that the app is currently blocked.</string>
     <string name="supervision_app_limit_editor_no_limit_purpose" translatable="false">Option to allow the app with no time limits.</string>
+    <string name="supervision_app_limit_editor_unlimited_time_purpose" translatable="false">Option to allow the app with unlimited time.</string>
     <string name="supervision_app_limit_editor_set_limit_purpose" translatable="false">Option to restrict the app usage with a daily time limit.</string>
     <string name="supervision_app_limit_editor_time_limit_category_purpose" translatable="false">Category grouping the time limit options.</string>
     <string name="supervision_app_limit_editor_app_details_category_purpose" translatable="false">Category grouping the app details.</string>
@@ -674,6 +675,7 @@
     <string name="active_subscription_ids_description_for_primary_sim_mobile_data" translatable="false">A list representing the active subscription IDs and display names of available SIMs for primary SIM mobile data.</string>
     <string name="mobile_network_auto_data_switching_purpose" translatable="false">If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.</string>
     <string name="mobile_network_data_roaming_switching_purpose" translatable="false">If enabled, allows the device to connect to data services when roaming outside your primary network area.</string>
+    <string name="mobile_network_2g_network_protection_purpose" translatable="false">Whether 2G (Second Generation) mobile network protection is enabled to disable insecure 2G cellular connections.</string>
     <string name="device_state_bedtime_mode_screen_purpose" translatable="false">device_state_bedtime_mode_screen</string>
     <string name="device_state_dnd_mode_display_settings_purpose" translatable="false">device_state_dnd_mode_display_settings</string>
     <string name="device_state_dnd_mode_screen_purpose" translatable="false">device_state_dnd_mode_screen</string>

@@ -185,8 +185,9 @@ abstract class BaseDarkModeScreen(context: Context, val isUiOnly: Boolean) :
 // LINT.ThenChange(DarkModeApiFirstScreen.kt)
 
 @ProvidePreferenceScreen(DarkModeScreen.KEY)
-open class DarkModeScreen(context: Context) : BaseDarkModeScreen(context, false) {
-    override fun tags(context: Context) = arrayOf(APP_FUNCTION_UNCATEGORIZED, MUSTPASS_SET)
+open class DarkModeScreen(context: Context) : BaseDarkModeScreen(context, true) {
+    override fun tags(context: Context) =
+        arrayOf(APP_FUNCTION_UNCATEGORIZED, UI_ONLY_PREFERENCE, MUSTPASS_SET)
 
     override val key
         get() = KEY

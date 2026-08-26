@@ -89,12 +89,18 @@ class BluetoothPairingDeviceInfoDialogFragmentTest {
             AUDIO_DEVICE_CATEGORY_OTHER
     }
 
-    private fun launchDialogFragment(): FragmentScenario<BluetoothPairingDeviceInfoDialogFragment> {
+    private fun launchDialogFragment(
+        finishOnDismiss: Boolean = true
+    ): FragmentScenario<BluetoothPairingDeviceInfoDialogFragment> {
         val fragmentArgs =
             Bundle().apply {
                 putParcelable(
                     BluetoothDevice.EXTRA_DEVICE,
                     BluetoothAdapter.getDefaultAdapter().getRemoteDevice(fakeDeviceAddress),
+                )
+                putBoolean(
+                    BluetoothPairingDeviceInfoDialogFragment.ARG_FINISH_ON_DISMISS,
+                    finishOnDismiss,
                 )
             }
         val scenario =
@@ -289,6 +295,69 @@ class BluetoothPairingDeviceInfoDialogFragmentTest {
 
                 assertThat(dialog).isNotNull()
                 assertThat(dialog?.isShowing).isFalse()
+            }
+        }
+    }
+
+    @Test
+    fun dialog_isCancelable_andCanceledOnTouchOutside() {
+        launchDialogFragment().use { scenario ->
+            scenario.onFragment { fragment ->
+                val dialog = fragment.dialog as? AlertDialog
+                assertThat(dialog).isNotNull()
+                assertThat(fragment.isCancelable).isTrue()
+                val shadowDialog = shadowOf(dialog)
+                assertThat(shadowDialog.isCancelableOnTouchOutside).isTrue()
+            }
+        }
+    }
+
+    @Test
+    fun dismissDialog_whenFinishOnDismissTrue_finishesActivity() {
+        launchDialogFragment(finishOnDismiss = true).use { scenario ->
+            scenario.onFragment { fragment ->
+                val activity = fragment.activity
+                assertThat(activity?.isFinishing).isFalse()
+
+                fragment.dismiss()
+                ShadowLooper.idleMainLooper()
+
+                assertThat(activity?.isFinishing).isTrue()
+            }
+        }
+    }
+
+    @Test
+    fun dismissDialog_whenFinishOnDismissFalse_doesNotFinishActivity() {
+        launchDialogFragment(finishOnDismiss = false).use { scenario ->
+            scenario.onFragment { fragment ->
+                val activity = fragment.activity
+                assertThat(activity?.isFinishing).isFalse()
+
+                fragment.dismiss()
+                ShadowLooper.idleMainLooper()
+
+                assertThat(activity?.isFinishing).isFalse()
+            }
+        }
+    }
+
+    @Test
+    fun dialog_onRecreate_doesNotFinishActivity() {
+        launchDialogFragment(finishOnDismiss = true).use { scenario ->
+            scenario.onFragment { fragment ->
+                val activity = fragment.activity
+                assertThat(activity?.isFinishing).isFalse()
+            }
+
+            scenario.recreate()
+
+            scenario.onFragment { fragment ->
+                val activity = fragment.activity
+                assertThat(activity?.isFinishing).isFalse()
+                val dialog = fragment.dialog
+                assertThat(dialog).isNotNull()
+                assertThat(dialog?.isShowing).isTrue()
             }
         }
     }

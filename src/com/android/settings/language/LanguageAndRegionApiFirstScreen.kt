@@ -50,6 +50,8 @@ class LanguageAndRegionApiFirstScreen :
     init {
         flag { Flags.catalystMigration26q2() }
 
+        tags(APP_FUNCTION_NONE)
+
         preference(
             key = KEY_PREFERENCE,
             purpose = R.string.default_system_language_purpose,

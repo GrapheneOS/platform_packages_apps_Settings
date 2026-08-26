@@ -206,7 +206,7 @@ class CatalystStateSetterV2ExecutorTest {
         onSet: (String, String) -> Unit = { _, _ -> },
         onGet: (String) -> String = { "val" },
     ) {
-        val paramType = GeneratedParameterType(1) {
+        val paramType = GeneratedParameterType("test parameter description") {
             listOf(
                 GeneratedValue(
                     "parameter1".safe(),
@@ -455,6 +455,49 @@ class CatalystStateSetterV2ExecutorTest {
         assertThat(result.result?.isSuccessful).isFalse()
         assertThat(result.result?.currentValue).isEqualTo("N/A")
         assertThat(result.result?.failureReason).contains("Cannot determine parameter name for preference: $prefKey")
+    }
+
+    @Test
+    fun execute_singleRequest_appFunctionNoneScreen_returnsFailure() = runTest {
+        var setValue: String? = null
+        val screenKey = "none_screen"
+        val prefKey = "test_pref_none"
+
+        val screenFactory = PreferenceScreenMetadataFactory { _ ->
+            object : PreferencesApiScreen(
+                key = screenKey,
+                topLevelSettingsCategory = Category.SYSTEM,
+                purpose = 1,
+            ) {
+                init {
+                    tags(APP_FUNCTION_NONE)
+                    preference(
+                        key = prefKey,
+                        purpose = 1,
+                        type = AnyString,
+                        introducedVersion = IntroducedVersion.API_BAKLAVA,
+                    ) {
+                        sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                        get { execute { setValue ?: "default" } }
+                        set { execute { value -> setValue = value } }
+                    }
+                }
+            }
+        }
+
+        val factories = FixedArrayMap(1) { initializer ->
+            initializer.put(screenKey, screenFactory)
+        }
+        PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
+        PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(prefKey, screenKey)
+
+        val params = createSetDeviceStateParams(prefKey, "new_value")
+        val result = executor.execute(DeviceStateAppFunctionType.SET_DEVICE_STATE, params)
+
+        assertThat(result.result?.isSuccessful).isFalse()
+        assertThat(result.result?.currentValue).isEqualTo("N/A")
+        assertThat(setValue).isNull()
     }
 
     private fun createSetDeviceStateParams(

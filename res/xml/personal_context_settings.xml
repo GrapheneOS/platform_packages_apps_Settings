@@ -20,9 +20,9 @@
     android:key="personal_context_settings"
     android:title="@string/personal_context_dashboard_title">
 
-    <com.android.settingslib.widget.TopIntroPreference
+    <com.android.settingslib.widget.LayoutPreference
         android:key="personal_context_settings_summary_text"
-        android:title="@string/personal_context_settings_summary"
+        android:layout="@layout/personal_context_settings_intro"
         settings:controller="com.android.settings.personalcontext.PersonalContextSettingsIntroPreferenceController"
         settings:searchable="false"/>
 
@@ -33,14 +33,29 @@
 
     <PreferenceCategory
         android:key="personal_context_apps_category"
-        android:title="@string/personal_context_apps_category_title"
-        settings:dependency="prf_personal_context_enabled">
+        android:title="@string/personal_context_apps_category_title">
         <Preference
             android:key="personal_context_app_inclusion"
             android:title="@string/personal_context_app_inclusion_title"
             android:summary="@string/personal_context_app_inclusion_summary"
-            android:icon="@drawable/ic_apps"
             android:fragment="com.android.settings.personalcontext.PersonalContextAppInclusionFragment" />
     </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="personal_context_assistant_apps_category"
+        android:title="@string/personal_context_assistant_apps_category_title">
+        <Preference
+            android:key="personal_context_default_assistant"
+            android:title="@string/personal_context_default_assistant_title"
+            android:summary="@string/personal_context_default_assistant_summary">
+            <intent
+                android:action="android.settings.VOICE_INPUT_SETTINGS" />
+        </Preference>
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="personal_context_footer_off"
+        android:title="@string/personal_context_settings_footer_off"
+        settings:searchable="false"/>
 
 </PreferenceScreen>

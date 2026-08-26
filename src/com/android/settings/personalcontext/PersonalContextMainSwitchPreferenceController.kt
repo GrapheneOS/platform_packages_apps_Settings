@@ -18,6 +18,9 @@ package com.android.settings.personalcontext
 
 import android.content.Context
 import android.service.personalcontext.PersonalContextManager
+import androidx.preference.Preference
+import androidx.preference.PreferenceCategory
+import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.core.TogglePreferenceController
 
@@ -26,6 +29,23 @@ class PersonalContextMainSwitchPreferenceController(context: Context, key: Strin
 
     private val personalContextManager: PersonalContextManager? =
         context.getPersonalContextManager()
+
+    private var assistantAppsCategory: PreferenceCategory? = null
+    private var appsCategory: PreferenceCategory? = null
+    private var footerOffPreference: Preference? = null
+
+    override fun displayPreference(screen: PreferenceScreen) {
+        super.displayPreference(screen)
+        assistantAppsCategory = screen.findPreference(KEY_ASSISTANT_APPS_CATEGORY)
+        appsCategory = screen.findPreference(KEY_APPS_CATEGORY)
+        footerOffPreference = screen.findPreference(KEY_FOOTER_OFF)
+        updatePreferencesVisibility(isChecked)
+    }
+
+    override fun updateState(preference: Preference?) {
+        super.updateState(preference)
+        updatePreferencesVisibility(isChecked)
+    }
 
     override fun getAvailabilityStatus(): Int =
         if (mContext.isPersonalContextAvailable()) AVAILABLE else UNSUPPORTED_ON_DEVICE
@@ -39,9 +59,22 @@ class PersonalContextMainSwitchPreferenceController(context: Context, key: Strin
             return false
         }
         personalContextManager?.isEnabled = isChecked
+        updatePreferencesVisibility(isChecked)
         // TODO(b/528509291): Update dynamically once PersonalContextManager supports listeners.
         return true
     }
 
+    private fun updatePreferencesVisibility(isEnabled: Boolean) {
+        assistantAppsCategory?.isVisible = isEnabled
+        appsCategory?.isVisible = isEnabled
+        footerOffPreference?.isVisible = !isEnabled
+    }
+
     override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_personal_context
+
+    companion object {
+        internal const val KEY_ASSISTANT_APPS_CATEGORY = "personal_context_assistant_apps_category"
+        internal const val KEY_APPS_CATEGORY = "personal_context_apps_category"
+        internal const val KEY_FOOTER_OFF = "personal_context_footer_off"
+    }
 }

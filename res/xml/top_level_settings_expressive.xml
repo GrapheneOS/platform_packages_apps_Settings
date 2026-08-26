@@ -123,6 +123,7 @@
             android:key="top_level_personal_context"
             android:order="-5"
             android:title="@string/personal_context_dashboard_title"
+            android:summary="@string/personal_context_dashboard_summary"
             settings:highlightableMenuKey="@string/menu_key_personal_context"
             settings:controller="com.android.settings.personalcontext.TopLevelPersonalContextPreferenceController"/>
     </com.android.settingslib.widget.UntitledPreferenceCategory>

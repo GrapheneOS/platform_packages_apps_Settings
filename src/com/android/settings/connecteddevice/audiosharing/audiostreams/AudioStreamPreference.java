@@ -23,12 +23,15 @@ import android.content.Context;
 import android.util.AttributeSet;
 import android.view.View;
 
+import androidx.annotation.DrawableRes;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceViewHolder;
 
 import com.android.settings.R;
 import com.android.settingslib.utils.ThreadUtils;
+import com.android.settingslib.widget.SettingsThemeHelper;
 import com.android.settingslib.widget.TwoTargetPreference;
 
 /**
@@ -36,6 +39,11 @@ import com.android.settingslib.widget.TwoTargetPreference;
  * {@link TwoTargetPreference}.
  */
 class AudioStreamPreference extends TwoTargetPreference {
+    private static final int ITEM_POSITION_SINGLE = 0;
+    private static final int ITEM_POSITION_TOP = 1;
+    private static final int ITEM_POSITION_CENTER = 2;
+    private static final int ITEM_POSITION_BOTTOM = 3;
+
     private boolean mIsConnected = false;
     private boolean mIsEncrypted = true;
     @Nullable private AudioStream mAudioStream;
@@ -126,6 +134,66 @@ class AudioStreamPreference extends TwoTargetPreference {
         return R.layout.preference_widget_lock;
     }
 
+    private int getItemPosition() {
+        final PreferenceGroup parent = getParent();
+        final int count = parent == null ? 0 : parent.getPreferenceCount();
+        if (count > 0) {
+            if (count == 1) {
+                return ITEM_POSITION_SINGLE;
+            } else if (this == parent.getPreference(0)) {
+                return ITEM_POSITION_TOP;
+            } else if (this == parent.getPreference(count - 1)) {
+                return ITEM_POSITION_BOTTOM;
+            } else {
+                return ITEM_POSITION_CENTER;
+            }
+        }
+        return -1;
+    }
+
+    @VisibleForTesting
+    @DrawableRes
+    int getBackgroundRes(boolean isHighlighted) {
+        if (SettingsThemeHelper.isExpressiveTheme(getContext())) {
+            final int pos = getItemPosition();
+            if (pos == ITEM_POSITION_SINGLE) {
+                return isHighlighted
+                        ? com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_highlighted
+                        : com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background;
+            } else if (pos == ITEM_POSITION_TOP) {
+                return isHighlighted
+                        ? com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_top_highlighted
+                        : com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_top;
+            } else if (pos == ITEM_POSITION_BOTTOM) {
+                return isHighlighted
+                        ? com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_bottom_highlighted
+                        : com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_bottom;
+            } else if (pos == ITEM_POSITION_CENTER) {
+                return isHighlighted
+                        ? com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_center_highlighted
+                        : com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_center;
+            } else {
+                return isHighlighted
+                        ? com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background_highlighted
+                        : com.android.settingslib.widget.theme.R.drawable
+                                .settingslib_round_background;
+            }
+        } else {
+            return isHighlighted
+                    ? R.drawable.preference_background_highlighted
+                    : R.drawable.preference_background;
+        }
+    }
+
     @Override
     public void onBindViewHolder(PreferenceViewHolder holder) {
         super.onBindViewHolder(holder);
@@ -135,6 +203,10 @@ class AudioStreamPreference extends TwoTargetPreference {
                                 .two_target_divider);
         if (divider != null) {
             divider.setVisibility(View.GONE);
+        }
+        int backgroundRes = getBackgroundRes(mIsConnected);
+        if (backgroundRes != 0) {
+            holder.itemView.setBackgroundResource(backgroundRes);
         }
     }
 

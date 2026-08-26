@@ -19,6 +19,8 @@ package com.android.settings.personalcontext
 import android.content.Context
 import android.content.res.Resources
 import android.service.personalcontext.PersonalContextManager
+import androidx.preference.PreferenceCategory
+import androidx.preference.PreferenceScreen
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE
 import com.google.common.truth.Truth.assertThat
@@ -37,6 +39,10 @@ class PersonalContextMainSwitchPreferenceControllerTest {
     private val context = mock<Context>()
     private val manager = mock<PersonalContextManager>()
     private val res = mock<Resources>()
+    private val screen = mock<PreferenceScreen>()
+    private val assistantCategory = mock<PreferenceCategory>()
+    private val category = mock<PreferenceCategory>()
+    private val footer = mock<androidx.preference.Preference>()
     private lateinit var controller: PersonalContextMainSwitchPreferenceController
 
     @Before
@@ -49,6 +55,23 @@ class PersonalContextMainSwitchPreferenceControllerTest {
             on {
                 getBoolean(com.android.internal.R.bool.config_enablePersonalContextManagerService)
             } doReturn true
+        }
+        screen.stub {
+            on {
+                findPreference<PreferenceCategory>(
+                    PersonalContextMainSwitchPreferenceController.KEY_ASSISTANT_APPS_CATEGORY
+                )
+            } doReturn assistantCategory
+            on {
+                findPreference<PreferenceCategory>(
+                    PersonalContextMainSwitchPreferenceController.KEY_APPS_CATEGORY
+                )
+            } doReturn category
+            on {
+                findPreference<androidx.preference.Preference>(
+                    PersonalContextMainSwitchPreferenceController.KEY_FOOTER_OFF
+                )
+            } doReturn footer
         }
         controller = PersonalContextMainSwitchPreferenceController(context, PREF_KEY)
     }
@@ -88,15 +111,43 @@ class PersonalContextMainSwitchPreferenceControllerTest {
     }
 
     @Test
-    fun setChecked_true_callsEnabledTrue() {
-        controller.setChecked(true)
-        verify(manager).isEnabled = true
+    fun displayPreference_managerEnabled_showsCategoryAndHidesFooter() {
+        manager.stub { on { isEnabled } doReturn true }
+        controller.displayPreference(screen)
+        verify(assistantCategory).isVisible = true
+        verify(category).isVisible = true
+        verify(footer).isVisible = false
     }
 
     @Test
-    fun setChecked_false_callsEnabledFalse() {
+    fun displayPreference_managerDisabled_hidesCategoryAndShowsFooter() {
+        manager.stub { on { isEnabled } doReturn false }
+        controller.displayPreference(screen)
+        verify(assistantCategory).isVisible = false
+        verify(category).isVisible = false
+        verify(footer).isVisible = true
+    }
+
+    @Test
+    fun setChecked_true_callsEnabledTrueAndShowsCategoryAndHidesFooter() {
+        manager.stub { on { isEnabled } doReturn false }
+        controller.displayPreference(screen)
+        controller.setChecked(true)
+        verify(manager).isEnabled = true
+        verify(assistantCategory).isVisible = true
+        verify(category).isVisible = true
+        verify(footer).isVisible = false
+    }
+
+    @Test
+    fun setChecked_false_callsEnabledFalseAndHidesCategoryAndShowsFooter() {
+        manager.stub { on { isEnabled } doReturn true }
+        controller.displayPreference(screen)
         controller.setChecked(false)
         verify(manager).isEnabled = false
+        verify(assistantCategory).isVisible = false
+        verify(category).isVisible = false
+        verify(footer).isVisible = true
     }
 
     companion object {

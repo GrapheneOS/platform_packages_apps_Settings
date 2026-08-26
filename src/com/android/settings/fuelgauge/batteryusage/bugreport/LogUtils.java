@@ -59,6 +59,11 @@ public final class LogUtils {
 
     /** Dumps the accumulated battery usage stats to the given {@link PrintWriter}. */
     public static void dumpBatteryUsageStats(Context context, PrintWriter writer) {
+        if (!FeatureFactory.getFeatureFactory().getPowerUsageFeatureProvider()
+                .isAccumulatedBatteryUsageStatsDumpEnabled()) {
+            writer.println("\n\tBatteryUsageStats dump is disabled!");
+            return;
+        }
         try {
             dumpBatteryUsageStats(getBatteryUsageStatsForDump(context), writer);
         } catch (Exception e) {

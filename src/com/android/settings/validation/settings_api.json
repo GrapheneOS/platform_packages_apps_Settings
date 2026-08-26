@@ -918,6 +918,29 @@
       "preconditions": []
     },
     {
+      "screenKey": "install_unknown_apps_detail",
+      "purpose": "Allows users to toggle the permission for an app to install other applications from sources outside of official app stores, such as files downloaded from the web or received via email.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:android.permission.REQUEST_INSTALL_PACKAGES:all",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "install_unknown_apps_list_screen",
+      "purpose": "Allows users to manage which apps are permitted to install other applications from sources outside of official app stores, such as files downloaded from the web or received via email.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "key_system_language_picker_page",
       "purpose": "Allows users to select a new language to add to the system's list of preferred languages.",
       "parameters": [],
@@ -2644,6 +2667,53 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
+      "prefKey": "prf_dark_theme_activated",
+      "type": "AnyBoolean",
+      "purpose": "Allows users to enable and customize the system-wide dark theme, including options for forcing dark theme on unsupported apps and setting an automatic schedule. This screen is identical on device with: api_dark_ui_mode",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MODIFY_DAY_NIGHT_MODE"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_DAY_NIGHT_MODE"
+        ],
+        "preconditions": [
+          "Battery Saver must be off."
+        ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_dark_ui_mode",
+      "prefKey": "prf_dark_theme_auto_mode",
+      "type": "CustomEnum:com.android.settings.display.darkmode.DarkThemeAutoMode",
+      "purpose": "The schedule for switching dark mode on and off.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MODIFY_DAY_NIGHT_MODE"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_DAY_NIGHT_MODE"
+        ],
+        "preconditions": [
+          "Battery Saver must be off.",
+          "Device location is not enabled."
+        ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_dark_ui_mode",
       "prefKey": "prf_dark_theme_end_time",
       "type": "TimeOfDay",
       "purpose": "The time when dark theme is scheduled to turn off",
@@ -3151,6 +3221,39 @@
         ],
         "preconditions": [
           "The device must have multiple active SIMs to select a primary texts preference."
+        ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_mobile_network_pref_screen",
+      "prefKey": "prf_2g_network_protection_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether 2G (Second Generation) mobile network protection is enabled to disable insecure 2G cellular connections.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device must support 2G network mode and a valid SIM must be present."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_PHONE_STATE"
+        ],
+        "preconditions": [
+          "2G protection settings cannot be changed while airplane mode is on, restricted by work policy, or when preferred network mode is 2G only.",
+          "The device must support 2G network mode and a valid SIM must be present."
         ]
       },
       "introducedVersion": "api_37"
@@ -5296,7 +5399,7 @@
           "required": false
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [

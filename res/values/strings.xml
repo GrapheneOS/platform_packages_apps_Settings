@@ -1727,6 +1727,23 @@
     <!-- Generic Action label to set up biometrics [CHAR LIMIT=50] -->
     <string name="biometric_safety_issue_setup_action_title">Set up</string>
 
+    <!-- Title of the green coaxing card in Safety Center when Face is enrolled and Fingerprint is not [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_coax_fingerprint_title">Set up Fingerprint Unlock</string>
+    <!-- Subtitle of the green coaxing card when Face is enrolled and Fingerprint is not [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_coax_fingerprint_text">For extra convenience, set up Fingerprint Unlock as a backup for when you\u2019re wearing a mask or in a dark area</string>
+
+    <!-- Title of the green coaxing card in Safety Center when Fingerprint is enrolled and Face is not [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_coax_face_title">Set up Face Unlock</string>
+    <!-- Subtitle of the green coaxing card when Fingerprint is enrolled and Face is not [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_coax_face_text">For extra convenience, set up Face Unlock to unlock this device</string>
+
+    <!-- Title of the green coaxing card in Safety Center to prompt adding more fingerprints when 1 fingerprint is enrolled [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title">Add more fingerprints</string>
+    <!-- Subtitle of the green coaxing card to prompt adding more fingerprints when 1 fingerprint is enrolled [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text">To make unlocking more convenient, add more fingerprints</string>
+    <!-- Action label to add more fingerprints in green coaxing card [CHAR LIMIT=50] -->
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title">Add more</string>
+
 
     <!-- Unlock Picker Settings -->
     <skip />
@@ -15383,9 +15400,9 @@
     <!-- [CHAR LIMIT=40] Label for category for AI Assistance settings for an app. -->
     <string name="ai_assist_category">Screen access</string>
     <!-- [CHAR LIMIT=60] translatable="false" [SCREENSHOT=snipit/6vuENK4ewHAWrK9] Placeholder title for preference controlling app participation in Personal Context. -->
-    <string name="personal_context_title">Personal Context Manager</string>
+    <string name="personal_context_title">Use app content for suggestions</string>
     <!-- [CHAR LIMIT=NONE] [SCREENSHOT=snipit/7yPCAShXrm86kew] Personal Context summary to toggle whether app content contributed. -->
-    <string name="personal_context_switch_summary">Allow access to this app\'s screen content to get proactive help</string>
+    <string name="personal_context_switch_summary">Choose if this app can share screen content and notifications with Proactive Assistance for suggestions</string>
 
     <!-- App Aspect Ratio (User Aspect Ratio Override) -->
     <!-- [CHAR LIMIT=60] Aspect ratio title setting to choose app aspect ratio -->
@@ -16053,6 +16070,10 @@
     <string name="supervision_app_limit_editor_app_blocked_text">This app is now blocked on this device. It can\u2019t be seen or used.</string>
     <!-- Title for app limit editor "No time limit" option [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_no_limit_title">No time limit</string>
+    <!-- Title for app limit editor "Unlimited time" option [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_unlimited_time_title">Unlimited time</string>
+    <!-- Summary for unlimited time preference in supervision app limit editor [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_unlimited_time_summary">Still available after daily limit reached</string>
     <!-- Title for app limit editor "Set time limit" option. [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_set_limit_title">Set time limit</string>
     <!-- Label for hours scroll field in supervision time picker. [CHAR LIMIT=20] -->
@@ -16752,9 +16773,20 @@
     <!-- PersonalContext Settings -->
     <!-- Title for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=40] -->
     <string name="personal_context_dashboard_title">Proactive Assistance</string>
+    <!-- Summary for the top level PersonalContext / Proactive Assistance settings item [CHAR LIMIT=60] -->
+    <string name="personal_context_dashboard_summary">Get personalized suggestions at the right time</string>
 
     <!-- Summary for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=NONE] -->
-    <string name="personal_context_settings_summary">Proactive Assistance uses what\'s on your screen, your notifications, and info from apps you choose to show you suggestions at the right moment.</string>
+    <string name="personal_context_settings_summary">You can use Proactive Assistance to get personalized suggestions at the right time. Proactive Assistance can access info like:</string>
+
+    <!-- Label for screen content item in the PersonalContext / Proactive Assistance intro [CHAR LIMIT=40] -->
+    <string name="personal_context_intro_screen_content">What\’s on your screen</string>
+
+    <!-- Label for notifications item in the PersonalContext / Proactive Assistance intro [CHAR LIMIT=40] -->
+    <string name="personal_context_intro_notifications">Notifications</string>
+
+    <!-- Label for location item in the PersonalContext / Proactive Assistance intro [CHAR LIMIT=40] -->
+    <string name="personal_context_intro_location">Location</string>
 
     <!-- Text for link to learn more about the PersonalContext / Proactive Assistance [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_learn_more">Learn more about features that use Proactive Assistance</string>
@@ -16768,13 +16800,25 @@
     <!-- Error message shown when PersonalContext / Proactive Assistance is unavailable [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_unavailable">Proactive Assistance is not available on this device</string>
 
-    <!-- Title for the personal context app inclusion settings screen [CHAR LIMIT=35] -->
-    <string name="personal_context_app_inclusion_title">Connected apps</string>
+    <!-- Title for the personal context app inclusion settings screen [CHAR LIMIT=45] -->
+    <string name="personal_context_app_inclusion_title">Use app content for suggestions</string>
     <!-- Description for the personal context app inclusion settings screen [CHAR LIMIT=NONE] -->
-    <string name="personal_context_app_inclusion_summary">Choose which apps Proactive Assistance can use for suggestions</string>
+    <string name="personal_context_app_inclusion_summary">Choose which apps can share screen content and notifications with Proactive Assistance for suggestions</string>
+
+    <!-- Category title for Personal Context assistant apps [CHAR LIMIT=60] -->
+    <string name="personal_context_assistant_apps_category_title">Assistant apps</string>
+
+    <!-- Title for Personal Context default digital assistant preference [CHAR LIMIT=40] -->
+    <string name="personal_context_default_assistant_title">Default digital assistant</string>
+
+    <!-- Summary for Personal Context default digital assistant preference [CHAR LIMIT=60] -->
+    <string name="personal_context_default_assistant_summary">Change your default digital assistant</string>
 
     <!-- Category title for Personal Context app inclusion [CHAR LIMIT=60] -->
-    <string name="personal_context_apps_category_title">Apps that Proactive Assistance can use</string>
+    <string name="personal_context_apps_category_title">Other info used for suggestions</string>
+
+    <!-- Footer text shown when PersonalContext / Proactive Assistance is turned off [CHAR LIMIT=NONE] -->
+    <string name="personal_context_settings_footer_off">When Proactive Assistance is off, it can\’t use your data for suggestions</string>
 
     <!-- Registered App Store Settings UI -->
     <!-- Title of the preference row in App Info settings that links to the store details screen. [CHAR LIMIT=30] -->

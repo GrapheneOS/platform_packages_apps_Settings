@@ -71,6 +71,8 @@ import com.android.settings.applications.specialaccess.FullScreenNotificationsAp
 import com.android.settings.applications.specialaccess.FullScreenNotificationsAppListScreen
 import com.android.settings.applications.specialaccess.InstallUnknownAppsAppDetailScreen
 import com.android.settings.applications.specialaccess.InstallUnknownAppsAppListScreen
+import com.android.settings.applications.specialaccess.InstallUnknownAppsDetailApiScreen
+import com.android.settings.applications.specialaccess.InstallUnknownAppsListApiFirstScreen
 import com.android.settings.applications.specialaccess.InteractAcrossProfilesAppDetailScreen
 import com.android.settings.applications.specialaccess.InteractAcrossProfilesAppListScreen
 import com.android.settings.applications.specialaccess.ManageWriteSettingsAppDetailScreen
@@ -176,6 +178,7 @@ import com.android.settings.input.gamecontroller.GameControllerListApiScreen
 import com.android.settings.inputmethod.AvailableVirtualKeyboardApiScreen
 import com.android.settings.inputmethod.KeyboardRepeatKeysApiScreen
 import com.android.settings.inputmethod.KeyboardSettingsApiScreen
+import com.android.settings.inputmethod.MouseKeysApi
 import com.android.settings.inputmethod.MouseKeysApiScreen
 import com.android.settings.inputmethod.NewKeyboardLayoutPickerApiScreen
 import com.android.settings.inputmethod.PhysicalKeyboardApiScreen
@@ -455,6 +458,7 @@ private fun getCatalystScreenConfigs() =
             screenKey = PowerUsageAdvancedScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_BATTERY),
         ),
+        PerScreenCatalystConfig(enabled = true, screenKey = MouseKeysApi.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = AdvancedPowerUsageDetailScreen.KEY,
@@ -746,6 +750,11 @@ private fun getCatalystScreenConfigs() =
             screenKey = AlarmsAndRemindersAppDetailApiFirstScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = InstallUnknownAppsListApiFirstScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
+        ),
         PerScreenCatalystConfig(enabled = true, screenKey = SpecialAccessSettingsScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
@@ -755,6 +764,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = MediaManagementAppsDetailApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = InstallUnknownAppsDetailApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
         PerScreenCatalystConfig(
