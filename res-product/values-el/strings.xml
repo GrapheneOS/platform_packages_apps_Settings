@@ -53,10 +53,8 @@
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"Μικρόφωνο αυτής της συσκευής"</string>
     <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"Επιλέξτε αν οι ήχοι θα ακούγονται από τη συσκευή ακοής ή το ηχείο του τηλεφώνου σας"</string>
     <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"Επιλέξτε αν οι ήχοι θα ακούγονται από τη συσκευή ακοής ή το ηχείο της συσκευής σας"</string>
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (8789905516658822169) -->
-    <skip />
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (7728820294372687235) -->
-    <skip />
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="default" msgid="8789905516658822169">"Οι γκριζαρισμένες επιλογές δεν υποστηρίζονται από τηλέφωνο ή ακουστικά"</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="desktop" msgid="7728820294372687235">"Οι γκριζαρισμένες επιλογές δεν υποστηρίζονται από τη συσκευή ή τα ακουστικά"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"Το τηλέφωνο είναι κρυπτογραφημένο"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"Η συσκευή είναι κρυπτογραφημένη"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"Η συσκευή είναι κρυπτογραφημένη"</string>
@@ -765,168 +763,94 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Απεριόριστα δεδομένα κινητής τηλεφωνίας και Wi-Fi με ογκοχρέωση"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Μετά το ξεκλείδωμα, μετάβαση στην τελευταία οθόνη που χρησιμοποιήθηκε. Δεν θα βλέπετε ειδοποιήσεις στην οθόνη κλειδ. Σύρετε προς τα κάτω για εμφάνιση."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Μετά το ξεκλείδωμα, μετάβαση στην τελευταία οθόνη που χρησιμοποιήθηκε. Δεν θα βλέπετε ειδοποιήσεις στην οθόνη κλειδώματος"</string>
-    <!-- no translation found for allow_mock_modem_summary (8013471191675735292) -->
-    <skip />
-    <!-- no translation found for allow_mock_modem_summary (7392081342604439774) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (2582187819137892995) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (5582218689393501131) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (2661442552868440516) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (1059310047316209330) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (6394079372616373612) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (5681612586963972960) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (1662035105359311046) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (8115979796471003763) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4870209399354141945) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4915421313692864043) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1616603737108940684) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1661815651447662782) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
+    <string name="allow_mock_modem_summary" product="default" msgid="8013471191675735292">"Να επιτρέπεται σε αυτή τη συσκευή η εκτέλεση της υπηρεσίας Προσομοίωση μόντεμ για δοκιμή ενορχήστρωσης. Μην ενεργοποιείτε αυτή την επιλογή κατά την κανονική χρήση του τηλεφώνου."</string>
+    <string name="allow_mock_modem_summary" product="desktop" msgid="7392081342604439774">"Να επιτρέπεται σε αυτήν τη συσκευή η εκτέλεση της υπηρεσίας Προσομοίωση μόντεμ για δοκιμή ενορχήστρωσης. Μην ενεργοποιείτε αυτή την επιλογή κατά την κανονική χρήση της συσκευής"</string>
+    <string name="summary_supported_service_with_constrained_data" product="default" msgid="2582187819137892995">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης, καθώς και να χρησιμοποιείτε υποστηριζόμενες εφαρμογές. Το τηλέφωνό σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
+    <string name="summary_supported_service_with_constrained_data" product="desktop" msgid="5582218689393501131">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης, καθώς και να χρησιμοποιείτε υποστηριζόμενες εφαρμογές. Η συσκευή σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="default" msgid="2661442552868440516">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης, καθώς και να χρησιμοποιείτε δεδομένα για εφαρμογές. Το τηλέφωνό σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="desktop" msgid="1059310047316209330">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης, καθώς και να χρησιμοποιείτε δεδομένα για εφαρμογές. Η συσκευή σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
+    <string name="summary_supported_service_without_data_supported" product="default" msgid="6394079372616373612">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης. Το τηλέφωνό σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
+    <string name="summary_supported_service_without_data_supported" product="desktop" msgid="5681612586963972960">"Μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, ακόμα και στις υπηρεσίες έκτακτης ανάγκης. Η συσκευή σας θα συνδεθεί ξανά σε ένα δίκτυο κινητής τηλεφωνίας όταν είναι διαθέσιμο."</string>
+    <string name="summary_supported_service_for_manual_type" product="default" msgid="1662035105359311046">"Αφού συνδεθεί το τηλέφωνό σας, μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, συμπεριλαμβανομένων των υπηρεσιών έκτακτης ανάγκης."</string>
+    <string name="summary_supported_service_for_manual_type" product="desktop" msgid="8115979796471003763">"Αφού συνδεθεί η συσκευή σας, μπορείτε να στέλνετε μηνύματα σε οποιονδήποτε, συμπεριλαμβανομένων των υπηρεσιών έκτακτης ανάγκης."</string>
+    <string name="category_title_satellite_supported_apps" product="default" msgid="4870209399354141945">"Υποστηριζόμενες εφαρμογές στο τηλέφωνό σας"</string>
+    <string name="category_title_satellite_supported_apps" product="desktop" msgid="4915421313692864043">"Υποστηριζόμενες εφαρμογές στη συσκευή σας"</string>
+    <string name="title_satellite_supported_app_list_page" product="default" msgid="1616603737108940684">"Υποστηριζόμενες εφαρμογές στο τηλέφωνό σας"</string>
+    <string name="title_satellite_supported_app_list_page" product="desktop" msgid="1661815651447662782">"Υποστηριζόμενες εφαρμογές στη συσκευή σας"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default" msgid="5064735512845814513">"Η ρύθμιση απενεργοποιήθηκε επειδή η συσκευή βρίσκεται σε σίγαση"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop" msgid="5064735512845814513">"Η ρύθμιση απενεργοποιήθηκε επειδή η συσκευή βρίσκεται σε σίγαση"</string>
+    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"Για να ελέγξετε την ώρα, τις ειδοποιήσεις και άλλες πληροφορίες, πατήστε δύο φορές στην οθόνη."</string>
+    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"Για να ελέγξετε την ώρα, τις ειδοποιήσεις και άλλες πληροφορίες, πατήστε δύο φορές στην οθόνη."</string>
+    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"Πατήστε την οθόνη για να ελέγξετε την ώρα, τις ειδοποιήσεις και άλλες πληροφορίες."</string>
+    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"Πατήστε την οθόνη για να ελέγξετε την ώρα, τις ειδοποιήσεις και άλλες πληροφορίες."</string>
+    <string name="app_pinning_intro" product="default" msgid="749561998670952286">"Το καρφίτσωμα εφαρμογών σάς επιτρέπει να διατηρείτε την τρέχουσα εφαρμογή ορατή έως ότου την ξεκαρφιτσώσετε. Για παράδειγμα, αυτή η λειτουργία μπορεί να χρησιμοποιηθεί για να επιτρέψετε σε έναν έμπιστο φίλο να παίξει ένα συγκεκριμένο παιχνίδι."</string>
+    <string name="app_pinning_intro" product="desktop" msgid="749561998670952286">"Το καρφίτσωμα εφαρμογών σάς επιτρέπει να διατηρείτε την τρέχουσα εφαρμογή ορατή έως ότου την ξεκαρφιτσώσετε. Για παράδειγμα, αυτή η λειτουργία μπορεί να χρησιμοποιηθεί για να επιτρέψετε σε έναν έμπιστο φίλο να παίξει ένα συγκεκριμένο παιχνίδι."</string>
+    <string name="assist_footer" product="default" msgid="2093344587091660083">"Οι βοηθητικές εφαρμογές σάς προσφέρουν βοήθεια βάσει των πληροφοριών από την οθόνη που προβάλετε. Ορισμένες εφαρμογές υποστηρίζουν τόσο την εφαρμογή εκκίνησης όσο και τις υπηρεσίες εισόδου φωνής για να λαμβάνετε ολοκληρωμένη βοήθεια στο περιβάλλον εργασίας σας."</string>
+    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"Οι βοηθητικές εφαρμογές σάς προσφέρουν βοήθεια βάσει των πληροφοριών από την οθόνη που προβάλετε. Ορισμένες εφαρμογές υποστηρίζουν τόσο την εφαρμογή εκκίνησης όσο και τις υπηρεσίες εισόδου φωνής για να λαμβάνετε ολοκληρωμένη βοήθεια στο περιβάλλον εργασίας σας."</string>
+    <string name="audio_sharing_confirm_dialog_title" product="default" msgid="509115326949889865">"Σύνδεση συμβατής συσκευής"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"Σύνδεση συμβατής συσκευής"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"Βοηθά ορισμένες συσκευές να συνδεθούν, όπως τα βοηθήματα ακοής, μειώνοντας την ποιότητα του ήχου"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"Βοηθά ορισμένες συσκευές να συνδεθούν, όπως τα βοηθήματα ακοής, μειώνοντας την ποιότητα του ήχου"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"Η υπολειπόμενη διάρκεια ζωής της μπαταρίας υπολογίζεται κατά προσέγγιση και μπορεί να αλλάξει ανάλογα με τη χρήση"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"Η υπολειπόμενη διάρκεια ζωής της μπαταρίας υπολογίζεται κατά προσέγγιση και μπορεί να αλλάξει ανάλογα με τη χρήση"</string>
+    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"Η εξοικονόμηση μπαταρίας ενεργοποιείται όταν υπάρχει σημαντική πιθανότητα εξάντλησης της μπαταρίας σας πριν την επόμενη κανονική φόρτιση"</string>
+    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"Η εξοικονόμηση μπαταρίας ενεργοποιείται όταν υπάρχει σημαντική πιθανότητα εξάντλησης της μπαταρίας σας πριν την επόμενη κανονική φόρτιση"</string>
+    <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"Η Εξοικονόμηση μπαταρίας απενεργοποιείται όταν το επίπεδο φόρτισης της μπαταρίας είναι πάνω από <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"Η Εξοικονόμηση μπαταρίας απενεργοποιείται όταν το επίπεδο φόρτισης της μπαταρίας είναι πάνω από <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"Τρόποι ξεκλειδώματος"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"Τρόποι ξεκλειδώματος"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Έγινε σύνδεση στο κρυπτογραφημένο δίκτυο"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Έγινε σύνδεση στο κρυπτογραφημένο δίκτυο"</string>
+    <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"Το φως της κάμερας ή η οθόνη αναβοσβήνει όταν λαμβάνετε ειδοποιήσεις ή όταν ακούγεται ο ήχος των ξυπνητηριών"</string>
+    <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"Το φως της κάμερας ή η οθόνη αναβοσβήνει όταν λαμβάνετε ειδοποιήσεις ή όταν ακούγεται ο ήχος των ξυπνητηριών"</string>
+    <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, ανάλυση, 1080p, 1440p"</string>
+    <string name="keywords_screen_resolution" product="desktop" msgid="6686332859953408308">"FHD, QHD, ανάλυση, 1080p, 1440p"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="default" msgid="6554432917090691315">"Αν ξεχάσετε το κλείδωμα οθόνης, ο διαχειριστής IT δεν μπορεί να το επαναφέρει."</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"Αν ξεχάσετε το κλείδωμα οθόνης, ο διαχειριστής IT δεν μπορεί να το επαναφέρει."</string>
+    <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"Πρέπει να σχεδιάσετε το μοτίβο για το ξεκλείδωμα της οθόνης"</string>
+    <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"Πρέπει να σχεδιάσετε το μοτίβο για το ξεκλείδωμα της οθόνης"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"Όταν η συσκευή είναι ξεκλειδωμένη, οι ειδοποιήσεις εμφανίζονται ως banner επάνω στην οθόνη"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"Όταν η συσκευή είναι ξεκλειδωμένη, οι ειδοποιήσεις εμφανίζονται ως banner επάνω στην οθόνη"</string>
+    <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"Σύρετε προς τα κάτω το επάνω μισό της οθόνης σας, έτσι ώστε να είναι πιο εύκολη η πρόσβαση με το ένα χέρι"</string>
+    <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"Σύρετε προς τα κάτω το επάνω μισό της οθόνης σας, έτσι ώστε να είναι πιο εύκολη η πρόσβαση με το ένα χέρι"</string>
+    <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"Μενού λειτουργίας:\nΠατήστε ταυτόχρονα το κουμπί λειτουργίας και το κουμπί αύξησης έντασης ήχου"</string>
+    <string name="power_menu_power_volume_up_hint" product="desktop" msgid="2422187190279579298">"Μενού λειτουργίας:\nΠατήστε ταυτόχρονα το κουμπί λειτουργίας και το κουμπί αύξησης έντασης ήχου"</string>
+    <string name="private_space_category_ways_to_unlock" product="default" msgid="5760034930242427029">"Τρόποι ξεκλειδώματος"</string>
+    <string name="private_space_category_ways_to_unlock" product="desktop" msgid="5760034930242427029">"Τρόποι ξεκλειδώματος"</string>
+    <string name="radioInfo_service_off" product="default" msgid="1814940548289430423">"Απενεργοποίηση ραδιοφώνου"</string>
+    <string name="radioInfo_service_off" product="desktop" msgid="1814940548289430423">"Απενεργοποίηση ραδιοφώνου"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="default" msgid="302515827680575072">"Μειώστε τη φωτεινότητα της οθόνης προκειμένου η ανάγνωση να είναι πιο άνετη"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="desktop" msgid="302515827680575072">"Μειώστε τη φωτεινότητα της οθόνης προκειμένου η ανάγνωση να είναι πιο άνετη"</string>
+    <string name="roaming_check_price_warning" product="default" msgid="7331090192173926017">"Επικοινωνήστε με τον πάροχο του δικτύου για πληροφορίες σχετικά με τις τιμές."</string>
+    <string name="roaming_check_price_warning" product="desktop" msgid="7331090192173926017">"Επικοινωνήστε με τον πάροχο του δικτύου για πληροφορίες σχετικά με τις τιμές."</string>
+    <string name="screen_zoom_keywords" product="default" msgid="2507099814235541828">"πυκνότητα προβολής, εστίαση οθόνης, κλίμακα, κλιμάκωση"</string>
+    <string name="screen_zoom_keywords" product="desktop" msgid="2507099814235541828">"πυκνότητα προβολής, εστίαση οθόνης, κλίμακα, κλιμάκωση"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"Δεν είναι δυνατή η σύνδεση σε φορητό σημείο πρόσβασης Wi-Fi, ενώ είναι ενεργοποιημένη η Εξοικονόμηση δεδομένων"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"Δεν είναι δυνατή η σύνδεση σε φορητό σημείο πρόσβασης Wi-Fi, ενώ είναι ενεργοποιημένη η Εξοικονόμηση δεδομένων"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default" msgid="2286354705393379746">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>Αυτή η ενέργεια θα διαγράψει το μοντέλο δακτυλικού αποτυπώματος που είναι αποθηκευμένο στη συσκευή σας. Επίσης, το μοντέλο προσώπου θα διαγραφεί οριστικά και με ασφάλεια. Δεν θα μπορείτε να χρησιμοποιείτε το πρόσωπο ή το δακτυλικό σας αποτύπωμα για τον έλεγχο ταυτότητας σε εφαρμογές."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="desktop" msgid="2286354705393379746">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>Αυτή η ενέργεια θα διαγράψει το μοντέλο δακτυλικού αποτυπώματος που είναι αποθηκευμένο στη συσκευή σας. Επίσης, το μοντέλο προσώπου θα διαγραφεί οριστικά και με ασφάλεια. Δεν θα μπορείτε να χρησιμοποιείτε το πρόσωπο ή το δακτυλικό σας αποτύπωμα για τον έλεγχο ταυτότητας σε εφαρμογές."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="default" msgid="4843534484848526817">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>Επίσης, αυτή η ενέργεια θα διαγράψει το μοντέλο δακτυλικού αποτυπώματος που είναι αποθηκευμένο στη συσκευή σας. Δεν θα μπορείτε να χρησιμοποιείτε το δακτυλικό σας αποτύπωμα για τον έλεγχο ταυτότητας σε εφαρμογές."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>Επίσης, αυτή η ενέργεια θα διαγράψει το μοντέλο δακτυλικού αποτυπώματος που είναι αποθηκευμένο στη συσκευή σας. Δεν θα μπορείτε να χρησιμοποιείτε το δακτυλικό σας αποτύπωμα για τον έλεγχο ταυτότητας σε εφαρμογές."</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"Μπορείτε να προσαρμόσετε αυτή τη συσκευή σύμφωνα με τις ανάγκες σας. Οι λειτουργίες προσβασιμότητας μπορούν να τροποποιηθούν αργότερα από τις ρυθμίσεις."</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"Μπορείτε να προσαρμόσετε αυτή τη συσκευή σύμφωνα με τις ανάγκες σας. Οι λειτουργίες προσβασιμότητας μπορούν να τροποποιηθούν αργότερα από τις ρυθμίσεις."</string>
+    <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"Φωνητική είσοδος/έξοδος"</string>
+    <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"Φωνητική είσοδος/έξοδος"</string>
+    <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"Ρυθμίσεις φωνητικής εισόδου και εξόδου"</string>
+    <string name="voice_input_output_settings_title" product="desktop" msgid="5631229960370781588">"Ρυθμίσεις φωνητικής εισόδου και εξόδου"</string>
+    <string name="voice_input_settings" product="default" msgid="668362277490236821">"Ρυθμίσεις φωνητικών εντολών"</string>
+    <string name="voice_input_settings" product="desktop" msgid="668362277490236821">"Ρυθμίσεις φωνητικών εντολών"</string>
+    <string name="voice_input_settings_title" product="default" msgid="1856793158306338936">"Φωνητική εντολή"</string>
+    <string name="voice_input_settings_title" product="desktop" msgid="1856793158306338936">"Φωνητική εντολή"</string>
+    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"Αυτή η υπηρεσία φωνητικής εισαγωγής θα έχει τη δυνατότητα να εκτελεί διαρκώς ενεργή παρακολούθηση φωνητικών εντολών και να ελέγχει τις εφαρμογές με ενεργοποιημένες τις φωνητικές εντολές εκ μέρους σας. Προέρχεται από την εφαρμογή <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Ενεργοποίηση της χρήσης αυτής της υπηρεσίας;"</string>
+    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"Αυτή η υπηρεσία φωνητικής εισαγωγής θα έχει τη δυνατότητα να εκτελεί διαρκώς ενεργή παρακολούθηση φωνητικών εντολών και να ελέγχει τις εφαρμογές με ενεργοποιημένες τις φωνητικές εντολές εκ μέρους σας. Προέρχεται από την εφαρμογή <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Ενεργοποίηση της χρήσης αυτής της υπηρεσίας;"</string>
+    <string name="voice_service_preference_section_title" product="default" msgid="7298539505624772707">"Υπηρεσίες φωνητικών εντολών"</string>
+    <string name="voice_service_preference_section_title" product="desktop" msgid="7298539505624772707">"Υπηρεσίες φωνητικών εντολών"</string>
 </resources>
