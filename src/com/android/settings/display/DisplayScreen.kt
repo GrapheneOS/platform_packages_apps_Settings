@@ -22,6 +22,7 @@ import com.android.settings.DisplaySettings
 import com.android.settings.R
 import com.android.settings.Settings.DisplaySettingsActivity
 import com.android.settings.accessibility.textreading.ui.TextReadingScreen
+import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.display.darkmode.DarkModeScreen
 import com.android.settings.dream.ScreensaverScreen
@@ -73,15 +74,20 @@ open class DisplayScreen :
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
-            +Category(
-                "category_brightness",
-                R.string.category_brightness_purpose,
-                R.string.category_name_brightness,
-            ) order -200 +=
-                {
-                    +BrightnessLevelPreference()
-                    +AutoBrightnessScreen.KEY
-                }
+            if (
+                context.isBrightnessLevelSettingsAvailable ||
+                    context.autoBrightnessAvailabilityStatus == AVAILABLE
+            ) {
+                +Category(
+                    "category_brightness",
+                    R.string.category_brightness_purpose,
+                    R.string.category_name_brightness,
+                ) order -200 +=
+                    {
+                        +BrightnessLevelPreference()
+                        +AutoBrightnessScreen.KEY
+                    }
+            }
             +Category(
                 "category_lock_display",
                 R.string.category_lock_display_purpose,
