@@ -17,6 +17,8 @@
 package com.android.settings.personalcontext
 
 import android.app.settings.SettingsEnums
+import android.content.Context
+import android.service.personalcontext.Flags
 import com.android.settings.R
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settings.search.BaseSearchIndexProvider
@@ -36,8 +38,18 @@ class PersonalContextSettings : DashboardFragment() {
     companion object {
         private const val TAG = "PersonalContextSettings"
 
+        fun isPageSearchEnabled(context: Context): Boolean {
+            return Flags.enableTopLevelSetting() &&
+                context.isPersonalContextAvailable() &&
+                context.resources.getBoolean(R.bool.config_personalContextSystemSettings)
+        }
+
         @JvmField
-        val SEARCH_INDEX_DATA_PROVIDER = BaseSearchIndexProvider(R.xml.personal_context_settings)
+        val SEARCH_INDEX_DATA_PROVIDER =
+            object : BaseSearchIndexProvider(R.xml.personal_context_settings) {
+                override fun isPageSearchEnabled(context: Context): Boolean =
+                    PersonalContextSettings.isPageSearchEnabled(context)
+            }
     }
 }
 // LINT.ThenChange(PersonalContextSettingsApiScreen.kt)

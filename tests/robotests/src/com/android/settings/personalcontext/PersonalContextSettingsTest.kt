@@ -17,17 +17,40 @@
 package com.android.settings.personalcontext
 
 import android.app.settings.SettingsEnums
+import android.content.Context
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import android.service.personalcontext.Flags
+import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settingslib.drawer.CategoryKey
 import com.google.common.truth.Truth.assertThat
+import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
+@Config(shadows = [SettingsShadowResources::class])
 class PersonalContextSettingsTest {
 
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
+    private val context: Context = ApplicationProvider.getApplicationContext()
     private val fragment = PersonalContextSettings()
+
+    @Before
+    fun setUp() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.bool.config_enablePersonalContextManagerService,
+            true,
+        )
+        SettingsShadowResources.overrideResource(R.bool.config_personalContextSystemSettings, true)
+    }
 
     @Test
     fun getMetricsCategory_returnsPersonalContext() {
@@ -54,5 +77,43 @@ class PersonalContextSettingsTest {
     @Test
     fun getCategoryKey_returnsCategoryPersonalContext() {
         assertThat(fragment.categoryKey).isEqualTo(CategoryKey.CATEGORY_PERSONAL_CONTEXT)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_TOP_LEVEL_SETTING)
+    fun isPageSearchEnabled_allConditionsMet_returnsTrue() {
+        assertThat(PersonalContextSettings.isPageSearchEnabled(context)).isTrue()
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_TOP_LEVEL_SETTING)
+    fun isPageSearchEnabled_flagDisabled_returnsFalse() {
+        assertThat(PersonalContextSettings.isPageSearchEnabled(context)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_TOP_LEVEL_SETTING)
+    fun isPageSearchEnabled_personalContextDisabled_returnsFalse() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.bool.config_enablePersonalContextManagerService,
+            false,
+        )
+        assertThat(PersonalContextSettings.isPageSearchEnabled(context)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_TOP_LEVEL_SETTING)
+    fun isPageSearchEnabled_systemSettingsConfigDisabled_returnsFalse() {
+        SettingsShadowResources.overrideResource(R.bool.config_personalContextSystemSettings, false)
+        assertThat(PersonalContextSettings.isPageSearchEnabled(context)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_TOP_LEVEL_SETTING)
+    fun getNonIndexableKeys_systemSettingsConfigDisabled_containsXmlKeys() {
+        SettingsShadowResources.overrideResource(R.bool.config_personalContextSystemSettings, false)
+        val nonIndexableKeys =
+            PersonalContextSettings.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeys(context)
+        assertThat(nonIndexableKeys).contains("personal_context_settings")
     }
 }

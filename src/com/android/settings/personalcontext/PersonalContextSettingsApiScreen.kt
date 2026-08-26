@@ -41,7 +41,10 @@ class PersonalContextSettingsApiScreen :
         flag { Flags.enableTopLevelSetting() }
 
         precondition(R.string.personal_context_settings_preconditions) {
-            if (context.isPersonalContextAvailable()) {
+            if (
+                context.isPersonalContextAvailable() &&
+                    context.resources.getBoolean(R.bool.config_personalContextSystemSettings)
+            ) {
                 Allowed
             } else {
                 HardwareUnsupported(R.string.personal_context_settings_unavailable)
