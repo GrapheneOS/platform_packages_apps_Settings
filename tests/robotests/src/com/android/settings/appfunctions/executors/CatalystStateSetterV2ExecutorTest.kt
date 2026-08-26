@@ -198,6 +198,49 @@ class CatalystStateSetterV2ExecutorTest {
         assertThat(setStringValue).isEqualTo("test_value")
     }
 
+    @Test
+    fun execute_singleRequest_slashFormattedKey_returnsSuccess() = runTest {
+        var setBoolValue: Boolean? = null
+        val screenKey = "test_screen_slash"
+        val prefKey = "test_pref_slash"
+
+        val screenFactory = PreferenceScreenMetadataFactory { _ ->
+            object : PreferencesApiScreen(
+                key = screenKey,
+                topLevelSettingsCategory = Category.SYSTEM,
+                purpose = 1,
+            ) {
+                init {
+                    preference(
+                        key = prefKey,
+                        purpose = 1,
+                        type = AnyBoolean,
+                        introducedVersion = IntroducedVersion.API_BAKLAVA,
+                    ) {
+                        sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                        get { execute { setBoolValue ?: false } }
+                        set { execute { value -> setBoolValue = value } }
+                    }
+                }
+            }
+        }
+
+        val factories = FixedArrayMap(1) { initializer ->
+            initializer.put(screenKey, screenFactory)
+        }
+        PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
+        PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(prefKey, screenKey)
+
+        val fullKey = "$screenKey/$prefKey"
+        val params = createSetDeviceStateParams(fullKey, "true")
+        val result = executor.execute(DeviceStateAppFunctionType.SET_DEVICE_STATE, params)
+
+        assertThat(result.result?.isSuccessful).isTrue()
+        assertThat(result.result?.currentValue).isEqualTo("true")
+        assertThat(setBoolValue).isTrue()
+    }
+
     private fun setupParameterizedScreen(
         screenKey: String = "param_screen_with_set",
         prefKey: String = "param_pref",
@@ -431,6 +474,31 @@ class CatalystStateSetterV2ExecutorTest {
         )
 
         val params = createSetDeviceStateParams(prefKey, "new_val", listOf("parameter2"))
+        val result = executor.execute(DeviceStateAppFunctionType.SET_DEVICE_STATE, params)
+
+        assertThat(result.result?.isSuccessful).isTrue()
+        assertThat(result.result?.currentValue).isEqualTo("new_val")
+
+        // check that only the requested parameter's associated value changed
+        assertThat(paramPrefValue["parameter1"]).isEqualTo("default")
+        assertThat(paramPrefValue["parameter2"]).isEqualTo("new_val")
+    }
+
+    @Test
+    fun execute_singleRequest_slashFormattedKey_withItemizationKeys_returnsSuccess() = runTest {
+        val paramPrefValue =
+            mutableMapOf("parameter1" to "default", "parameter2" to "default")
+        val screenKey = "param_screen_with_set"
+        val prefKey = "param_pref"
+        setupParameterizedScreen(
+            screenKey = screenKey,
+            prefKey = prefKey,
+            onSet = { param, value -> paramPrefValue[param] = value },
+            onGet = { param -> paramPrefValue[param]!! },
+        )
+
+        val fullKey = "$screenKey/$prefKey"
+        val params = createSetDeviceStateParams(fullKey, "new_val", listOf("parameter2"))
         val result = executor.execute(DeviceStateAppFunctionType.SET_DEVICE_STATE, params)
 
         assertThat(result.result?.isSuccessful).isTrue()
