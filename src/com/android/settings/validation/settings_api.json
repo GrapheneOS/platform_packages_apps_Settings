@@ -5384,7 +5384,7 @@
           "required": false
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
