@@ -152,6 +152,36 @@ class AuracastMicServiceTest {
     }
 
     @Test
+    fun onStartCommand_actionStartBroadcast_setsContentIntentToQsSetupActivityInNotification() {
+        val audioManager = mock<AudioManager>()
+        doReturn(audioManager).whenever(service).getSystemService(Context.AUDIO_SERVICE)
+        doReturn(12345).whenever(audioManager).generateAudioSessionId()
+
+        val intent =
+            Intent(AuracastMicService.ACTION_START_BROADCAST).apply {
+                putExtra(AuracastMicService.EXTRA_BROADCAST_NAME, "TestBroadcast")
+                putExtra(AuracastMicService.EXTRA_MIC_DEVICE_ID, 1)
+                putExtra(AuracastMicService.EXTRA_MIC_DEVICE_NAME, "Builtin Mic")
+            }
+
+        service.onStartCommand(intent, 0, 1)
+
+        val shadowService = shadowOf(service as Service)
+        val notification = shadowService.lastForegroundNotification
+        assertThat(notification).isNotNull()
+
+        val contentIntent = notification.contentIntent
+        assertThat(contentIntent).isNotNull()
+
+        val shadowPendingIntent = shadowOf(contentIntent)
+        val savedIntent = shadowPendingIntent.savedIntent
+        assertThat(savedIntent).isNotNull()
+        assertThat(savedIntent.component?.className).isEqualTo(QsSetupActivity::class.java.name)
+        assertThat(savedIntent.flags and Intent.FLAG_ACTIVITY_NEW_TASK).isNotEqualTo(0)
+        assertThat(savedIntent.flags and Intent.FLAG_ACTIVITY_CLEAR_TOP).isNotEqualTo(0)
+    }
+
+    @Test
     fun onStartCommand_unknownAction() {
         val intent = Intent("UNKNOWN_ACTION")
         val result = service.onStartCommand(intent, 0, 1)
