@@ -359,24 +359,6 @@ open class AuracastMicService : Service() {
     private fun setupMediaSessionCallbacks() {
         mediaSession?.setCallback(
             object : MediaSession.Callback() {
-                override fun onPlay() {
-                    Log.i(TAG, "MediaSession Callback: onPlay (Unmute)")
-                    if (loopbackManager.isMuted) {
-                        loopbackManager.isMuted = false
-                        updatePlaybackState()
-                        updateUmoNotification(lastBroadcastName, lastMicDeviceName)
-                    }
-                }
-
-                override fun onPause() {
-                    Log.i(TAG, "MediaSession Callback: onPause (Mute)")
-                    if (!loopbackManager.isMuted) {
-                        loopbackManager.isMuted = true
-                        updatePlaybackState()
-                        updateUmoNotification(lastBroadcastName, lastMicDeviceName)
-                    }
-                }
-
                 override fun onCustomAction(action: String, extras: Bundle?) {
                     Log.i(TAG, "MediaSession Callback: onCustomAction=$action")
                     when (action) {
@@ -419,8 +401,6 @@ open class AuracastMicService : Service() {
                 PlaybackState.STATE_PLAYING
             }
 
-        val actions = (PlaybackState.ACTION_PLAY or PlaybackState.ACTION_PAUSE)
-
         // Declare CustomAction for Stop/Terminate button
         val stopCustomAction =
             PlaybackState.CustomAction.Builder(
@@ -438,7 +418,7 @@ open class AuracastMicService : Service() {
                     24.hours.inWholeMilliseconds,
                     1.0f,
                 )
-                .setActions(actions)
+                .setActions(0L)
                 .addCustomAction(stopCustomAction)
                 .build()
         session.setPlaybackState(playbackState)
