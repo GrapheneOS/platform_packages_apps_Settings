@@ -251,4 +251,9 @@ public class PowerUsageFeatureProviderImplTest {
     public void isBatteryAdvanceInfoEnabled_returnFalse() {
         assertThat(mPowerFeatureProvider.isBatteryAdvanceInfoEnabled()).isFalse();
     }
+
+    @Test
+    public void isAccumulatedBatteryUsageStatsDumpEnabled_returnFalse() {
+        assertThat(mPowerFeatureProvider.isAccumulatedBatteryUsageStatsDumpEnabled()).isFalse();
+    }
 }

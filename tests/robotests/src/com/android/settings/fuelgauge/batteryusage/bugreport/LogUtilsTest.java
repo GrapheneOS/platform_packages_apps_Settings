@@ -119,4 +119,15 @@ public final class LogUtilsTest {
         assertThat(result).contains("BatteryReattribute is disabled!");
         assertThat(result.contains("BatteryReattribute DatabaseHistory:")).isFalse();
     }
+
+    @Test
+    public void dumpBatteryUsageStats_featureDisabled_printDisabledMessage() {
+        when(mPowerUsageFeatureProvider.isAccumulatedBatteryUsageStatsDumpEnabled())
+                .thenReturn(false);
+
+        LogUtils.dumpBatteryUsageStats(mContext, mTestPrintWriter);
+
+        final String result = mTestStringWriter.toString();
+        assertThat(result).contains("BatteryUsageStats dump is disabled!");
+    }
 }
