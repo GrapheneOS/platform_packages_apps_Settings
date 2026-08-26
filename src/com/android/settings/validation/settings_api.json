@@ -918,6 +918,21 @@
       "preconditions": []
     },
     {
+      "screenKey": "install_unknown_apps_detail",
+      "purpose": "Allows users to toggle the permission for an app to install other applications from sources outside of official app stores, such as files downloaded from the web or received via email.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:android.permission.REQUEST_INSTALL_PACKAGES:all",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "install_unknown_apps_list_screen",
       "purpose": "Allows users to manage which apps are permitted to install other applications from sources outside of official app stores, such as files downloaded from the web or received via email.",
       "parameters": [],

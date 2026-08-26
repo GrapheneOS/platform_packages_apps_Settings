@@ -71,6 +71,7 @@ import com.android.settings.applications.specialaccess.FullScreenNotificationsAp
 import com.android.settings.applications.specialaccess.FullScreenNotificationsAppListScreen
 import com.android.settings.applications.specialaccess.InstallUnknownAppsAppDetailScreen
 import com.android.settings.applications.specialaccess.InstallUnknownAppsAppListScreen
+import com.android.settings.applications.specialaccess.InstallUnknownAppsDetailApiScreen
 import com.android.settings.applications.specialaccess.InstallUnknownAppsListApiFirstScreen
 import com.android.settings.applications.specialaccess.InteractAcrossProfilesAppDetailScreen
 import com.android.settings.applications.specialaccess.InteractAcrossProfilesAppListScreen
@@ -761,6 +762,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = MediaManagementAppsDetailApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = InstallUnknownAppsDetailApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
         PerScreenCatalystConfig(
