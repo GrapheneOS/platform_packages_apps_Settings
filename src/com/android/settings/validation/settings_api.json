@@ -918,6 +918,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "install_unknown_apps_list_screen",
+      "purpose": "Allows users to manage which apps are permitted to install other applications from sources outside of official app stores, such as files downloaded from the web or received via email.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "key_system_language_picker_page",
       "purpose": "Allows users to select a new language to add to the system's list of preferred languages.",
       "parameters": [],
