@@ -195,10 +195,12 @@ public class InteractAcrossProfilesSettings extends EmptyTextSettings {
 
     /**
      * Returns the work profile in the profile group of the calling user.
-     * Returns null if not found.
+     *
+     * @param userManager the {@link UserManager} used to query user profiles
+     * @return the {@link UserHandle} of the work profile, or {@code null} if not found
      */
     @Nullable
-    static UserHandle getWorkProfile(UserManager userManager) {
+    public static UserHandle getWorkProfile(UserManager userManager) {
         for (UserInfo user : userManager.getProfiles(UserHandle.myUserId())) {
             if (userManager.isManagedProfile(user.id)) {
                 return user.getUserHandle();
