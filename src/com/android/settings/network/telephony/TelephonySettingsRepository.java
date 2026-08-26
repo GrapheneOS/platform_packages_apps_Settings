@@ -24,6 +24,8 @@ import android.net.Uri;
 import android.telecom.PhoneAccount;
 import android.telecom.PhoneAccountHandle;
 import android.telecom.TelecomManager;
+import android.telephony.RadioAccessFamily;
+import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
 import androidx.annotation.NonNull;
@@ -91,6 +93,67 @@ public class TelephonySettingsRepository {
         if (tm != null) {
             tm.setDataRoamingEnabled(isEnabled);
         }
+    }
+
+    /** Checks whether 2G network protection is enabled (2G disabled in modem). */
+    public boolean is2gProtectionEnabled(int subId) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm == null) {
+            return false;
+        }
+        long allowed = tm.getAllowedNetworkTypesForReason(
+                TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_ENABLE_2G);
+        return (allowed & TelephonyManager.NETWORK_CLASS_BITMASK_2G) == 0;
+    }
+
+    /** Sets 2G network protection enabled or not. */
+    public void set2gProtectionEnabled(int subId, boolean isEnabled) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm != null) {
+            long currentlyAllowed = tm.getAllowedNetworkTypesForReason(
+                    TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_ENABLE_2G);
+            long newAllowed = isEnabled
+                    ? (currentlyAllowed & ~TelephonyManager.NETWORK_CLASS_BITMASK_2G)
+                    : (currentlyAllowed | TelephonyManager.NETWORK_CLASS_BITMASK_2G);
+            tm.setAllowedNetworkTypesForReason(
+                    TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_ENABLE_2G,
+                    newAllowed);
+        }
+    }
+
+    /** Checks whether 2G is supported on this device hardware and modem capabilities. */
+    public boolean is2gSupportedOnDevice(int subId) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm == null) {
+            return false;
+        }
+        if ((tm.getSupportedRadioAccessFamily() & TelephonyManager.NETWORK_CLASS_BITMASK_2G) == 0) {
+            return false;
+        }
+        return tm.isRadioInterfaceCapabilitySupported(
+                TelephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK);
+    }
+
+    /** Checks whether 2G is available for the given subscription. */
+    public boolean is2gAvailable(int subId) {
+        return is2gSupportedOnDevice(subId) && SubscriptionManager.isUsableSubscriptionId(subId);
+    }
+
+    /**
+     * Checks whether the user's preferred network mode is 2G only.
+     *
+     * @param subId The subscription id.
+     * @return {@code true} if preferred network mode is GSM only.
+     */
+    public boolean is2gOnlyPreferredNetworkMode(int subId) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm == null) {
+            return false;
+        }
+        int networkMode = RadioAccessFamily.getNetworkTypeFromRaf(
+                (int) tm.getAllowedNetworkTypesForReason(
+                        TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_USER));
+        return networkMode == TelephonyManager.NETWORK_MODE_GSM_ONLY;
     }
 
     /**

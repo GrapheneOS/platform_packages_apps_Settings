@@ -140,6 +140,8 @@
     <string name="set_primary_sim_texts_precondition" translatable="false">The device must have multiple active SIMs to select a primary texts preference.</string>
     <string name="get_primary_sim_mobile_data_precondition" translatable="false">The device must have one active SIM to get a primary mobile data information.</string>
     <string name="set_primary_sim_mobile_data_precondition" translatable="false">The device must have multiple active SIMs to select a primary mobile data preference.</string>
+    <string name="enable_2g_network_protection_preconditions" translatable="false">The device must support 2G network mode and a valid SIM must be present.</string>
+    <string name="enable_2g_network_protection_set_preconditions" translatable="false">2G protection settings cannot be changed while airplane mode is on, restricted by work policy, or when preferred network mode is 2G only.</string>
     <string name="sensor_toggle_unsupported" translatable="false">This device does not support hardware toggles for this sensor.</string>
     <string name="safety_source_unavailable" translatable="false">These settings are not supported.</string>
     <string name="content_capture_unavailable" translatable="false">This feature is not available on your device or has been disabled by your administrator.</string>

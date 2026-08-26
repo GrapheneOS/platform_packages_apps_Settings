@@ -27,6 +27,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.api.SettingsApiContext
 import com.android.settings.flags.Flags
+import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_2G_NETWORK_PROTECTION
 import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_AUTO_DATA_SWITCHING
 import com.android.settings.network.telephony.MobileNetworkScreenApi.Companion.KEY_ROAMING_SWITCHING
 import com.android.settings.testutils.FakeFeatureFactory
@@ -38,6 +39,7 @@ import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.After
+import org.junit.Assert.assertThrows
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -185,6 +187,103 @@ class MobileNetworkScreenApiTest {
         tester.set(KEY_ROAMING_SWITCHING, true, parameters)
 
         verify(mockTelephonyRepository).setDataRoamingEnabled(TEST_SUB_ID, true)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_2gNetworkProtection_flag26Q4Disabled_throwsException() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+
+        assertThrows(Exception::class.java) {
+            apiTester.get<Boolean>(KEY_2G_NETWORK_PROTECTION, parameters)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_2gNetworkProtection_returnsRepositoryValue() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+        mockTelephonyRepository.stub {
+            on { is2gSupportedOnDevice(TEST_SUB_ID) } doReturn true
+            on { is2gAvailable(TEST_SUB_ID) } doReturn true
+            on { is2gOnlyPreferredNetworkMode(TEST_SUB_ID) } doReturn false
+            on { is2gProtectionEnabled(TEST_SUB_ID) } doReturn true
+        }
+
+        val result = apiTester.get<Boolean>(KEY_2G_NETWORK_PROTECTION, parameters)
+
+        assertThat(result).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_2gNetworkProtection_set_callsRepository() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+        mockTelephonyRepository.stub {
+            on { is2gSupportedOnDevice(TEST_SUB_ID) } doReturn true
+            on { is2gAvailable(TEST_SUB_ID) } doReturn true
+            on { is2gOnlyPreferredNetworkMode(TEST_SUB_ID) } doReturn false
+        }
+
+        apiTester.set(KEY_2G_NETWORK_PROTECTION, true, parameters)
+
+        verify(mockTelephonyRepository).set2gProtectionEnabled(TEST_SUB_ID, true)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_2gNetworkProtection_unsupportedOnDevice_throwsException() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+        mockTelephonyRepository.stub { on { is2gSupportedOnDevice(TEST_SUB_ID) } doReturn false }
+
+        assertThrows(Exception::class.java) {
+            apiTester.get<Boolean>(KEY_2G_NETWORK_PROTECTION, parameters)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun preference_2gNetworkProtection_unavailable_throwsException() = runTest {
+        val screen = MobileNetworkScreenApi()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
+        screen.initializeParameters(allParameters)
+        val apiTester = ApiTester(screen)
+
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        apiTester.initializeScreenParameters(parameters)
+        mockTelephonyRepository.stub {
+            on { is2gSupportedOnDevice(TEST_SUB_ID) } doReturn true
+            on { is2gAvailable(TEST_SUB_ID) } doReturn false
+        }
+
+        assertThrows(Exception::class.java) {
+            apiTester.get<Boolean>(KEY_2G_NETWORK_PROTECTION, parameters)
+        }
     }
 
     companion object {
