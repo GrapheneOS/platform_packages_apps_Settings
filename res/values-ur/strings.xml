@@ -788,6 +788,20 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"چہرے سے غیر مقفل کرنا سیٹ اپ کریں"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"اپنی سیکیورٹی کے لیے، اس آلہ کو غیر مقفل کرنے کے لیے ایک چہرہ سیٹ کریں"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"سیٹ اپ کریں"</string>
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"غیر مقفل کرنے کے لئے فنگر پرنٹ شامل کریں"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"اسکرین لاک منتخب کریں"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"اسکرین لاک منتخب کریں"</string>
@@ -837,10 +851,14 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"پاس ورڈ"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"اسکرین لاک کو ہٹائیں؟"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"آپ کے اپنا اسکرین لاک ہٹانے پر، آپ کا آلہ گم یا چوری ہونے کی صورت میں آپ کا ڈیٹا محفوظ نہیں رہے گا۔\n\nایسی خصوصیات اور ایپس جن کے لیے توثیق کی ضرورت ہوتی ہے، جیسے چوری سے تحفظ، آپ کا والٹ یا کنٹیکٹ لیس ادائیگی کریں، ہو سکتا ہے ٹھیک سے کام نہ کریں۔"</string>
-    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"آپ کے اپنا اسکرین لاک ہٹانے پر، فیس اَنلاک آف ہو جائے گا۔ اگر آپ کا آلہ گم یا چوری ہو جاتا ہے تو آپ کا ڈیٹا محفوظ نہیں رہے گا۔\n\nچوری سے تحفظ، آپ کا والٹ یا کنٹیکٹ لیس ادائیگی کریں جیسی خصوصیات اور ایپس جن کے لیے تصدیق کی ضرورت ہوتی ہے، ہو سکتا ہے ٹھیک سے کام نہ کریں۔"</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"آپ کے اپنا اسکرین لاک ہٹانے پر، فنگر پرنٹ اَن لاک آف ہو جائے گا۔ اگر آپ کا آلہ گم یا چوری ہو جاتا ہے تو آپ کا ڈیٹا محفوظ نہیں رہے گا۔\n\nایسی خصوصیات اور ایپس جن کے لیے تصدیق کی ضرورت ہوتی ہے، جیسے چوری سے تحفظ، آپ کا والٹ یا کنٹیکٹ لیس ادائیگی کریں، ہو سکتا ہے ٹھیک سے کام نہ کریں۔"</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"آپ کے اپنا اسکرین لاک ہٹانے پر، فیس اور فنگر پرنٹ اَن لاک آف ہو جائیں گے۔ اگر آپ کا آلہ گم یا چوری ہو جاتا ہے تو آپ کا ڈیٹا محفوظ نہیں رہے گا۔\n\nوہ خصوصیات اور ایپس جن کے لیے تصدیق کی ضرورت ہوتی ہے، جیسے چوری سے تحفظ، آپ کا والٹ یا کنٹیکٹ لیس ادائیگی کریں، ہو سکتا ہے ٹھیک سے کام نہ کریں۔"</string>
+    <!-- no translation found for unlock_disable_warning_content_screen_lock (8534589430106176774) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_face (9029239202673647070) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_fingerprint (8342084937771346033) -->
+    <skip />
+    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (8654116998283779520) -->
+    <skip />
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"پروفائل کے تحفظ کو ہٹا دیں؟"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"آلہ کے تحفظ کی خصوصیات آپ کے اسکرین قفل کے بغیر کام نہیں کریں گی۔"</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"آلے کے تحفظ کی خصوصیات آپ کے اسکرین لاک کے بغیر کام نہیں کریں گی۔<xliff:g id="EMPTY_LINE">
@@ -978,6 +996,10 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"دستیاب ڈسپلیز"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"کوئی وائرلیس ڈسپلے نہیں ہے"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"‏چیک کریں کہ آپ کا ڈسپلے قریب ہی ہے اور مماثل Wi-Fi نیٹ ورک پر ہے"</string>
+    <!-- no translation found for wireless_display_available (3917755695406365516) -->
+    <skip />
+    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"پہلے سے شامل ڈسپلے"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"یونیورسل کرسر"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"اپنے ماؤس کو ایک ڈسپلے سے دوسرے ڈسپلے پر منتقل کریں"</string>
@@ -1585,7 +1607,8 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"‏SIM PIN دیکھیں"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"‏اپنے آلے کے ذریعے سیٹ کردہ PIN دیکھیں"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"‏آپ کی SIM اب محفوظ ہے"</string>
-    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"‏آپ کی SIM <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> ‏PIN کے ساتھ محفوظ ہے۔\n\nآپ SIM تحفظ کی ترتیبات میں کسی بھی وقت PIN دیکھ سکتے ہیں۔"</string>
+    <!-- no translation found for sim_platform_managed_pin_value (7464572521257954461) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"‏‫PIN حاصل کرنے میں ناکام"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"‏‫<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM کا PIN"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"‏‫PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nاس PIN کا اشتراک کسی کے ساتھ نہ کریں۔"</string>
@@ -2554,7 +2577,6 @@
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"میگنیفکیشن کے بارے میں مزید جانیں"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"میگنیفکیشن کی قسم"</string>
     <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"فلوٹنگ ترتیبات کا پینل دکھائیں"</string>
-    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"میگنیفیکیشن کی ترتیبات کو تیزی سے سوئچ کرنے کے لیے ایک بٹن دکھاتا ہے"</string>
     <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"جس مواد کو آپ بڑا کر رہے ہیں اس کے اوپر پینل دکھائیں"</string>
     <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"اسکرین کے صرف میگنفائی کرنے والے حصے کے دوران دستیاب نہیں ہے"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"اپنی فُل اسکرین، کسی مخصوص حصے کو بڑا کریں یا دونوں اختیارات کے درمیان سوئچ کریں"</string>
@@ -4138,8 +4160,10 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"اسٹیٹس بار"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"اسٹیٹس بار پر سسٹم اور اطلاع کے آئیکنز کو کنٹرول کریں"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"ڈیجیٹل اسسٹنٹ"</string>
-    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"اسٹیٹس بار میں اسسٹنٹ ایجنٹ دکھائیں"</string>
-    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"اسسٹنٹ ایجنٹ کو اسٹیٹس بار میں ٹاسک کی پیشرفت اور اپ ڈیٹس ڈسپلے کرنے کی اجازت دیں"</string>
+    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
+    <skip />
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"سبھی"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"صرف ترجیحی"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"کوئی نہیں"</string>
@@ -4737,14 +4761,19 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{‫0 ایپس کو اجازت دی گئی}=1{‫1 ایپ کو اجازت دی گئی}other{‫# ایپس کی اجازت ہے}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"پرائیویٹ کمپیوٹر کور"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"حذف کریں"</string>
-    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"ڈیٹا لاگنگ کی اجازت دیں"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"پرائیویٹ کمپیوٹ کور سے باہر جانے والے ڈیٹا کو لاگ کریں اور اس کا جائزہ لیں۔ \n\n "<annotation id="url">"‫پرائیویٹ کمپیوٹ کور کے بارے میں مزید جانیں"</annotation></string>
+    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
+    <skip />
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"محدود"</string>
-    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"‏‫3 دن یا 100MB تک کے ڈیٹا کا لاگز سب سیٹ"</string>
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
+    <skip />
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"تفصیلی"</string>
-    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"‏‫12 گھنٹے یا 100MB تک کے لیے مکمل خام ڈیٹا لاگ کرتا ہے"</string>
-    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"لاگز ڈاؤن لوڈ کریں"</string>
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
+    <skip />
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"لاگز ڈاؤن لوڈ کریں"</string>
+    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
+    <skip />
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"لاگز ڈاؤن لوڈ کریں"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"خلاصہ لاگز"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"خلاصہ دیکھیں"</string>
@@ -4770,21 +4799,15 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"تفصیلی لاگنگ پر سوئچ کریں؟"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"تفصیلی لاگنگ جامع خام ڈیٹا کیپچر کرتی ہے جس میں حساس معلومات شامل ہو سکتی ہیں"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"سوئچ کریں"</string>
-    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"ڈیٹا لاگنگ کو آف کریں؟"</string>
-    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"اگر آپ لاگنگ کو آف کرتے ہیں تو آپ کے موجودہ لاگز حذف ہو جائیں گے۔"</string>
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
+    <skip />
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"آف کریں"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"استفسار کا خلاصہ"</string>
     <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
     <skip />
     <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
     <skip />
@@ -4794,7 +4817,7 @@
     <skip />
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
     <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"نامعلوم"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"اداکار"</string>
@@ -4808,10 +4831,11 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"‏‫PCC گیٹ وے نیٹ ورک"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"فعال معاونت"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"ترتیب ختم کریں"</string>
-    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"‏لاگز کی زیادہ سے زیادہ کل فائل کا سائز 100MB ہے، جس کے بعد نئے لاگز پرانے لاگز کو تبدیل کر دیں گے\n\nآخری اندراج: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nفائل کا سائز: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
+    <skip />
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"کوئی لاگ اندراج ریکارڈ نہیں کیا گیا"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"‫0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
     <skip />
     <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
     <skip />
@@ -5031,6 +5055,8 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"ہر بار پوچھیں"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"فعال کال کے دوران ان ترتیبات کو تبدیل نہیں کیا جا سکتا۔"</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"اس ماخذ کو ایپس انسٹال کرنے کی اجازت دینے سے آپ کے آلے اور ڈیٹا کو خطرہ لاحق ہو سکتا ہے۔"</string>
+    <!-- no translation found for install_apps (8377745566047304320) -->
+    <skip />
     <string name="camera_gesture_title" msgid="5559439253128696180">"کیمرا کیلئے دو بار مروڑیں"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"اپنی کلائی کو دو بار مروڑ کر کیمرا ایپ کھولیں"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"ڈسپلے کا سائز"</string>
@@ -6203,8 +6229,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ایپس گزشتہ # ماہ میں انسٹال کی گئیں}other{ایپس گزشتہ # ماہ میں انسٹال کی گئیں}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ایپس # ماہ سے زیادہ پہلے انسٹال کی گئیں}other{ایپس # ماہ سے زیادہ پہلے انسٹال کی گئیں}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"اسکرین تک رسائی"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"ذاتی سیاق و سباق کا مینیجر"</string>
-    <string name="personal_context_switch_summary" msgid="1766362196303258988">"فعال مدد حاصل کرنے کے لیے اس ایپ کی اسکرین کے مواد تک رسائی کی اجازت دیں"</string>
+    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"تناسبی شرح"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"اگر اسے آپ کے <xliff:g id="DEVICE_NAME">%1$s</xliff:g> کے مطابق ڈیزائن نہیں کیا گیا ہے تو اس ایپ کو دیکھنے کے لیے نئی تناسبی شرح آزمائیں"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"اگر اسے آپ کے <xliff:g id="DEVICE_NAME">%1$s</xliff:g> کے مطابق ڈیزائن نہیں کیا گیا ہے تو اس ایپ کو دیکھنے کے لیے ایک نئی تناسبی شرح آزمائیں۔ ہو سکتا ہے کہ کچھ ایپس مخصوص تناسبی شرحوں کے لیے آپٹمائز نہ کی گئی ہوں۔"</string>
@@ -6485,6 +6513,10 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"وقت ختم ہو گیا"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"اس ایپ کو اب اس آلے پر بلاک کر دیا گیا ہے۔ اسے دیکھا یا استعمال نہیں کیا جا سکتا۔"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"وقت کی کوئی حد نہیں ہے"</string>
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
+    <skip />
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"وقت کی حد سیٹ کریں"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"اوقات"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"منٹ"</string>
@@ -6532,6 +6564,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"واپس جائیں"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"دستیاب ایپس اور سروسز"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"آپ کی پیرنٹ ایپس"</string>
+    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ایک تصدیق کا طریقہ منتخب کریں"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"آپ کو توثیق کرنی ضرروری ہے کہ آپ والد/والدہ ہیں"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"\'شناخت کی تصدیق\' مزید ایپس کے ساتھ کام کرتی ہے"</string>
@@ -6769,14 +6803,28 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"آڈیو سلسلہ رک گیا"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"آڈیو سلسلہ ختم ہو گیا"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"فعال معاونت"</string>
-    <string name="personal_context_settings_summary" msgid="2245630093843987548">"فعال معاونت آپ کی اسکرین پر موجود چیزوں، آپ کی اطلاعات اور آپ کی منتخب کردہ ایپس کی معلومات کا استعمال کرتی ہے تاکہ آپ کو صحیح وقت پر تجاویز دکھائی جا سکیں۔"</string>
+    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
+    <skip />
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"ان خصوصیات کے بارے میں مزید جانیں جو فعال معاونت کا استعمال کرتی ہیں"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"فعال معاونت کا استعمال کریں"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"آلہ کو فعال معاونت کو سپورٹ کرنا چاہیے"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"فعال معاونت اس آلہ پر دستیاب نہیں ہے"</string>
-    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"منسلک ایپس"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"منتخب کریں کہ فعال معاون تجاویز کے لیے کون سی ایپس استعمال کر سکتا ہے"</string>
-    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"وہ ایپس جنہیں فعال معاون استعمال کر سکتا ہے"</string>
+    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <skip />
+    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
+    <skip />
     <string name="ras_store_details_title" msgid="6596931503438352871">"اسٹور کی تفصیلات"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"اسٹور کی شرائط، پالیسیاں اور سپورٹ"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"‏یہ ایپ اسٹور Android کے ساتھ رجسٹرڈ ہے اور آپ کے آلے پر ایپس انسٹال اور ان کا نظم کر سکتا ہے۔ ایپ کے کسی بھی جائزے، ڈاؤن لوڈز اور اپ ڈیٹس کا نظم ڈویلپر کے ذریعے کیا جاتا ہے۔"</string>
