@@ -73,6 +73,7 @@ public class AudioStreamScanHelperTest {
 
     @Before
     public void setUp() {
+        when(mLeBroadcastAssistant.isProfileReady()).thenReturn(true);
         mScanHelper = new AudioStreamScanHelper(mContext.getMainExecutor(), mLeBroadcastAssistant,
                 mScanStateChangedListener);
     }
@@ -86,6 +87,16 @@ public class AudioStreamScanHelperTest {
         ArgumentCaptor<Boolean> captor = ArgumentCaptor.forClass(Boolean.class);
         verify(mScanStateChangedListener).accept(captor.capture());
         assertThat(captor.getValue()).isTrue();
+    }
+
+    @Test
+    public void startScanning_assistantNotReady_doesNothing() {
+        when(mLeBroadcastAssistant.isProfileReady()).thenReturn(false);
+        mScanHelper.startScanning();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mLeBroadcastAssistant, never()).startSearchingForSources(any());
+        verify(mScanStateChangedListener, never()).accept(any());
     }
 
     @Test
@@ -342,5 +353,112 @@ public class AudioStreamScanHelperTest {
         verify(mLeBroadcastAssistant, never()).stopSearchingForSources();
         verify(mLeBroadcastAssistant, never()).startSearchingForSources(any());
         verify(mScanStateChangedListener, never()).accept(anyBoolean());
+    }
+
+    @Test
+    public void startScanningWithFilter_assistantNotReady_doesNothing() {
+        when(mLeBroadcastAssistant.isProfileReady()).thenReturn(false);
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+
+        mScanHelper.startScanningWithFilter(metadata);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mLeBroadcastAssistant, never()).startSearchingForSources(any());
+        verify(mScanStateChangedListener, never()).accept(anyBoolean());
+    }
+
+    @Test
+    public void startScanningWithFilter_assistantNull_doesNothing() {
+        AudioStreamScanHelper scanHelperWithoutAssistant = new AudioStreamScanHelper(
+                mContext.getMainExecutor(),
+                null, mScanStateChangedListener);
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+
+        scanHelperWithoutAssistant.startScanningWithFilter(metadata);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mLeBroadcastAssistant, never()).startSearchingForSources(any());
+        verify(mScanStateChangedListener, never()).accept(anyBoolean());
+    }
+
+    @Test
+    public void restartScanningWithoutFilter_assistantNotReady_doesNothing() {
+        mScanHelper.scanningStarted();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        when(mLeBroadcastAssistant.isProfileReady()).thenReturn(false);
+        mScanHelper.restartScanningWithoutFilter();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mLeBroadcastAssistant, never()).stopSearchingForSources();
+        verify(mLeBroadcastAssistant, never()).startSearchingForSources(any());
+    }
+
+    @Test
+    public void stopScanning_assistantNotReady_setsStateOff() {
+        mScanHelper.scanningStarted();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        when(mLeBroadcastAssistant.isProfileReady()).thenReturn(false);
+        mScanHelper.stopScanning();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mLeBroadcastAssistant, never()).stopSearchingForSources();
+        ArgumentCaptor<Boolean> captor = ArgumentCaptor.forClass(Boolean.class);
+        verify(mScanStateChangedListener, times(2)).accept(captor.capture());
+        assertThat(captor.getValue()).isFalse();
+    }
+
+    @Test
+    public void restartScanningWithoutFilter_scanningTurningOn_stopsScanning() {
+        mScanHelper.startScanning();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        mScanHelper.restartScanningWithoutFilter();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mLeBroadcastAssistant).stopSearchingForSources();
+    }
+
+    @Test
+    public void restartScanningWithoutFilter_assistantNull_doesNothing() {
+        AudioStreamScanHelper scanHelperWithoutAssistant = new AudioStreamScanHelper(
+                mContext.getMainExecutor(),
+                null, mScanStateChangedListener);
+        scanHelperWithoutAssistant.scanningStarted();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        scanHelperWithoutAssistant.restartScanningWithoutFilter();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mScanStateChangedListener, times(1)).accept(anyBoolean());
+    }
+
+    @Test
+    public void stopScanning_alreadyTurningOff_doesNothing() {
+        mScanHelper.scanningStarted();
+        mScanHelper.stopScanning();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        mScanHelper.stopScanning();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mLeBroadcastAssistant, times(1)).stopSearchingForSources();
+    }
+
+    @Test
+    public void stopScanning_assistantNull_whenScanningOn_setsStateOff() {
+        AudioStreamScanHelper scanHelperWithoutAssistant = new AudioStreamScanHelper(
+                mContext.getMainExecutor(),
+                null, mScanStateChangedListener);
+        scanHelperWithoutAssistant.scanningStarted();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        scanHelperWithoutAssistant.stopScanning();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        ArgumentCaptor<Boolean> captor = ArgumentCaptor.forClass(Boolean.class);
+        verify(mScanStateChangedListener, times(2)).accept(captor.capture());
+        assertThat(captor.getValue()).isFalse();
     }
 }

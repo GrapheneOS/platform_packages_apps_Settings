@@ -94,7 +94,7 @@ public class AudioStreamScanHelper implements
                 Log.d(TAG, "startScanning() : do nothing, state = " + mState);
                 return;
             }
-            if (mLeBroadcastAssistant != null) {
+            if (mLeBroadcastAssistant != null && mLeBroadcastAssistant.isProfileReady()) {
                 Log.d(TAG, "startScanning()");
                 mLeBroadcastAssistant.startSearchingForSources(emptyList());
                 setState(STATE_TURNING_ON);
@@ -127,7 +127,7 @@ public class AudioStreamScanHelper implements
                 useFilter = true;
             }
             var filter = builder.build();
-            if (mLeBroadcastAssistant != null) {
+            if (mLeBroadcastAssistant != null && mLeBroadcastAssistant.isProfileReady()) {
                 Log.d(TAG, "startScanningWithFilter() : scanFilter applied : " + filter);
                 mLeBroadcastAssistant.startSearchingForSources(
                         useFilter ? List.of(filter) : emptyList());
@@ -146,7 +146,7 @@ public class AudioStreamScanHelper implements
                 Log.d(TAG, "restartScanningWithoutFilter() : do nothing, state = " + mState);
                 return;
             }
-            if (mLeBroadcastAssistant != null) {
+            if (mLeBroadcastAssistant != null && mLeBroadcastAssistant.isProfileReady()) {
                 Log.d(TAG, "restartScanningWithoutFilter() : stop scanning");
                 mLeBroadcastAssistant.stopSearchingForSources();
                 setState(STATE_WAITING_TO_RESTART_WITH_NO_FILTER);
@@ -174,10 +174,12 @@ public class AudioStreamScanHelper implements
                 Log.d(TAG, "stopScanning() : do nothing, state = " + mState);
                 return;
             }
-            if (mLeBroadcastAssistant != null) {
+            if (mLeBroadcastAssistant != null && mLeBroadcastAssistant.isProfileReady()) {
                 Log.d(TAG, "stopScanning()");
                 mLeBroadcastAssistant.stopSearchingForSources();
                 setState(STATE_TURNING_OFF);
+            } else {
+                setState(STATE_OFF);
             }
         });
     }

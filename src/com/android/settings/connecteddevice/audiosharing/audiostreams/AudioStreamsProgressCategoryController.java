@@ -60,6 +60,7 @@ import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
+import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.utils.ThreadUtils;
 
 import java.util.Comparator;
@@ -75,6 +76,7 @@ import javax.annotation.Nullable;
 
 public class AudioStreamsProgressCategoryController extends BasePreferenceController
         implements DefaultLifecycleObserver,
+                LocalBluetoothProfileManager.ServiceListener,
                 AudioStreamsProgressCategoryCallback.SourceStateListener {
     private static final String TAG = "AudioStreamsProgressCategoryController";
     private static final boolean DEBUG = BluetoothUtils.D;
@@ -186,6 +188,10 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
     public void onStart(@NonNull LifecycleOwner owner) {
         if (mBluetoothManager != null) {
             mBluetoothManager.getEventManager().registerCallback(mBluetoothCallback);
+            LocalBluetoothProfileManager profileManager = mBluetoothManager.getProfileManager();
+            if (profileManager != null) {
+                profileManager.addServiceListener(this);
+            }
         }
         if (mAccessibilityManager != null) {
             mAccessibilityManager.addAccessibilityServicesStateChangeListener(
@@ -198,12 +204,31 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
     public void onStop(@NonNull LifecycleOwner owner) {
         if (mBluetoothManager != null) {
             mBluetoothManager.getEventManager().unregisterCallback(mBluetoothCallback);
+            LocalBluetoothProfileManager profileManager = mBluetoothManager.getProfileManager();
+            if (profileManager != null) {
+                profileManager.removeServiceListener(this);
+            }
         }
         if (mAccessibilityManager != null) {
             mAccessibilityManager.removeAccessibilityServicesStateChangeListener(
                     mAccessibilityListener);
         }
         mExecutor.execute(this::stopScanningAndCleanUp);
+    }
+
+    @Override
+    public void onServiceConnected() {
+        if (DEBUG) {
+            Log.d(TAG, "onServiceConnected()");
+        }
+        mExecutor.execute(this::init);
+    }
+
+    @Override
+    public void onServiceDisconnected() {
+        if (DEBUG) {
+            Log.d(TAG, "onServiceDisconnected()");
+        }
     }
 
     void setFragment(Fragment fragment) {
@@ -682,8 +707,8 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
     }
 
     private void startScanningIfNeeded() {
-        if (mLeBroadcastAssistant == null) {
-            Log.w(TAG, "startScanningIfNeeded(): LeBroadcastAssistant is null!");
+        if (mLeBroadcastAssistant == null || !mLeBroadcastAssistant.isProfileReady()) {
+            Log.w(TAG, "startScanningIfNeeded(): LeBroadcastAssistant is null or not ready!");
             return;
         }
         mLeBroadcastAssistant.registerServiceCallBack(mExecutor, mBroadcastAssistantCallback);
