@@ -114,6 +114,7 @@ class WirelessDisplaysPreferenceViewModel(
         }
     }
 
+    // LINT.IfChange(is_matching_wireless_display)
     /**
      * Checks whether a display's [uniqueId] matches the target wireless display [targetId].
      *
@@ -127,6 +128,7 @@ class WirelessDisplaysPreferenceViewModel(
         }
         return uniqueId.endsWith(":$targetId") || uniqueId.split(",").contains(targetId)
     }
+    // LINT.ThenChange(/frameworks/base/services/core/java/com/android/server/display/VirtualDisplayAdapter.java:generate_display_unique_id)
 
     companion object {
         val Factory: ViewModelProvider.Factory = viewModelFactory {
