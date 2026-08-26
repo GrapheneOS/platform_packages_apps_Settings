@@ -788,19 +788,33 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"הגדרה של פתיחה בזיהוי הפנים"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"מטעמי אבטחה, צריך להגדיר זיהוי פנים כדי לפתוח את הנעילה של המכשיר הזה"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"הגדרה"</string>
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"הוספת טביעת אצבע לביטול הנעילה"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"בחירת שיטה לפתיחת הנעילה"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"בחירת שיטה לפתיחת הנעילה"</string>
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"בחירת שיטה לפתיחת הנעילה"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"נעילת אפליקציות לעבודה"</string>
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"בחירת נעילה חדשה לפרופיל העבודה"</string>
-    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"כדי לשפר את האבטחה, מומלץ להגדיר שיטת גיבוי לנעילת המסך"</string>
+    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"כדי לשפר את האבטחה, מומלץ להגדיר שיטה נוספת לפתיחת הנעילה של המסך בתור גיבוי"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"צריך לבחור שיטת גיבוי לפתיחת המסך"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"אפשר להגדיר נעילה נפרדת לפרופיל העבודה"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"‏שכחת איך לפתוח? צריך לבקש מאדמין ממחלקת IT לאפס אותה"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"ההגדרות של נעילת המסך"</string>
-    <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"אפשרויות לנעילת המסך"</string>
-    <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"אפשרויות לנעילת המסך"</string>
+    <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"אפשרויות לפתיחת הנעילה של המסך"</string>
+    <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"אפשרויות לפתיחת הנעילה של המסך"</string>
     <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"הגדרת קוד סודי במקום זאת"</string>
     <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"הגדרת סיסמה במקום זאת"</string>
     <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"הגדרת קו פתיחת נעילה במקום זאת"</string>
@@ -837,10 +851,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"קוד סודי"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"סיסמה"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"להסיר את נעילת המסך?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"‏אם מסירים את נעילת המסך, הנתונים לא יהיו מוגנים במקרה של אובדן או גניבה של המכשיר.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, Wallet או תשלום בטאץ\', לא יפעלו כמו שצריך."</string>
-    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"‏אם מסירים את נעילת המסך, התכונה ״פתיחה בזיהוי פנים״ תושבת. אם המכשיר יאבד או ייגנב, הנתונים שלך לא יהיו מוגנים.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, Wallet או תשלום בטאץ\', לא יפעלו כמו שצריך."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"‏אם מסירים את נעילת המסך, התכונה ״פתיחה בטביעת אצבע״ תושבת. אם המכשיר יאבד או ייגנב, הנתונים שלך לא יהיו מוגנים.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, Wallet או תשלום בטאץ\', לא יפעלו כמו שצריך."</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"‏אם מסירים את נעילת המסך, התכונות \"פתיחה בזיהוי הפנים״ ו\"פתיחה בטביעת אצבע\" יושבתו. אם המכשיר יאבד או ייגנב, הנתונים שלך לא יהיו מוגנים.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, Wallet או תשלום בטאץ\', לא יפעלו כמו שצריך."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"אם נעילת המסך תבוטל, יכול להיות שלאנשים אחרים יהיה קל יותר לגשת לנתונים שלך.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות לא יפעלו כמו שצריך, למשל \"אמצעי הגנה למקרה גניבה\", הארנק שלך או תשלום בטאץ\'."</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"אם נעילת המסך תבוטל, התכונה \"פתיחה בזיהוי פנים\" תושבת. יכול להיות שלאחרים יהיה קל יותר לגשת לנתונים שלך.\n\nתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, הארנק שלך או תשלום בטאץ\', אולי לא יפעלו כמו שצריך."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"אם נעילת המסך תבוטל, התכונה \"פתיחה בטביעת אצבע\" תושבת. יכול להיות שלאחרים יהיה קל יותר לגשת לנתונים שלך.\n\nתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, הארנק שלך או תשלום בטאץ\', אולי לא יפעלו כמו שצריך."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"אם נעילת המסך תבוטל, \"פתיחה בזיהוי פנים\" ו\"פתיחה בטביעת אצבע\" יושבתו. יכול להיות שלאחרים יהיה קל יותר לגשת לנתונים שלך.\n\nתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, הארנק שלך או תשלום בטאץ\', אולי לא יפעלו כמו שצריך."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"להסיר את הגנת הפרופיל?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"התכונות להגנת המכשיר לא יפעלו בלי נעילת המסך."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"התכונות להגנת המכשיר לא יפעלו בלי נעילת המסך.<xliff:g id="EMPTY_LINE">
@@ -978,6 +992,10 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"המסכים הזמינים"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"‏אין תצוגות Wi-Fi"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"‏צריך לוודא שהמסך קרוב ומחובר לאותה רשת Wi-Fi"</string>
+    <!-- no translation found for wireless_display_available (3917755695406365516) -->
+    <skip />
+    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"מסך מובנה"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"סמן אוניברסלי"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"הזזת העכבר בין מסכים"</string>
@@ -1092,7 +1110,7 @@
     <string name="wifi_cellular_data_fallback_summary" msgid="7039944853033554386">"‏יש להשתמש בחבילת הגלישה כשאין גישה לאינטרנט ברשת Wi-Fi. ייתכנו חיובים על שימוש בחבילת הגלישה."</string>
     <string name="wifi_add_network" msgid="4178564862173751181">"הוספת רשת"</string>
     <string name="wifi_configure_settings_preference_title" msgid="2536725796700696566">"‏העדפות Wi‑Fi"</string>
-    <string name="wifi_configure_settings_preference_summary_wakeup_on" msgid="7822368955551467382">"‏Wi‑Fi חוזר לפעול באופן אוטומטי"</string>
+    <string name="wifi_configure_settings_preference_summary_wakeup_on" msgid="7822368955551467382">"‏ה-Wi‑Fi חוזר לפעול באופן אוטומטי"</string>
     <string name="wifi_configure_settings_preference_summary_wakeup_off" msgid="5710203586018223864">"‏ה-Wi‑Fi לא חוזר לפעול באופן אוטומטי"</string>
     <string name="wifi_menu_p2p" msgid="5234165837732940385">"‏Wi-Fi ישיר"</string>
     <string name="wifi_empty_list_wifi_off" msgid="7697422506708419298">"‏כדי לראות רשתות זמינות יש להפעיל Wi-Fi."</string>
@@ -1569,12 +1587,9 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"אישור"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ביטול"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"שמירת קוד האימות במנהל הסיסמאות"</string>
-    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
-    <skip />
+    <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"‏הקוד הסודי של כרטיס ה-SIM נשמר"</string>
+    <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"נדרש מנהל הסיסמאות"</string>
+    <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"‏לא נשמר הקוד הסודי של כרטיס ה-SIM"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"‏הגדרות ההגנה על כרטיס ה-SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"‏דרישת קוד סודי לכרטיס ה-SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"‏נדרש קוד סודי ל-eSIM"</string>
@@ -1585,7 +1600,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"‏הצגת הקוד הסודי של כרטיס ה-SIM"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"הצגת הקוד הסודי שהוגדר במכשיר"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"‏כרטיס ה-SIM שלך מוגן עכשיו"</string>
-    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"‏כרטיס ה-SIM שלך מוגן באמצעות הקוד הסודי <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nתמיד אפשר לראות את הקוד הסודי בהגדרות ההגנה של כרטיס ה-SIM."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"‏כרטיס ה-SIM שלך מוגן באמצעות הקוד הסודי <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nתמיד אפשר לראות את הקוד הסודי בהגדרות ההגנה של כרטיס ה-SIM. מומלץ לשמור עותק כתוב במקום בטוח, למקרה שלא תהיה לך גישה למכשיר.\n\nיש לך אפשרות גם לשמור את הקוד הזה במנהל הסיסמאות. חשוב: תופיע בקשה לשמור את הקוד הסודי כסיסמה להגדרות, ויהיה עליך להעתיק את הקוד כשהוא יידרש."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"הקוד הסודי לא התקבל"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"‏הקוד הסודי לכרטיס ה-SIM של <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"הקוד הסודי: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nאסור לשתף את הקוד הזה עם אף אחד."</string>
@@ -2554,7 +2569,6 @@
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"מידע נוסף על הגדלה"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"סוג ההגדלה"</string>
     <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"הצגת חלונית הגדרות צפה"</string>
-    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"הצגת כפתור למעבר מהיר בין הגדרות ההגדלה"</string>
     <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"הצגת החלונית מעל התוכן שמגדילים"</string>
     <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"האפשרות לא זמינה כשמגדילים רק חלק מהמסך"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"אפשר להגדיל את המסך כולו או אזור ספציפי במסך, או לעבור בין שתי האפשרויות"</string>
@@ -2628,8 +2642,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"יש להחליק למעלה בעזרת שתי אצבעות"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"יש להחליק למעלה בעזרת שלוש אצבעות"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"כפתור הנגישות"</string>
-    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
-    <skip />
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"לחיצה על הכפתור הצף"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"תנועה להפעלת תכונות הנגישות"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"צריך ללחוץ על כפתור הנגישות <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> בחלק התחתון של המסך. כדי לעבור בין תכונות, צריך ללחוץ לחיצה ארוכה על כפתור הנגישות."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{החלקה למעלה מתחתית המסך. כדי לעבור בין תכונות, צריך להחליק למעלה ולהחזיק לרגע את האצבע.}one{החלקה למעלה עם # אצבעות מתחתית המסך. כדי לעבור בין תכונות, צריך להחליק למעלה עם # אצבעות ולהחזיק אותן לרגע על המסך.}two{החלקה למעלה עם # אצבעות מתחתית המסך. כדי לעבור בין תכונות, צריך להחליק למעלה עם # אצבעות ולהחזיק אותן לרגע על המסך.}other{החלקה למעלה עם # אצבעות מתחתית המסך. כדי לעבור בין תכונות, צריך להחליק למעלה עם # אצבעות ולהחזיק אותן לרגע על המסך.}}"</string>
@@ -2638,16 +2651,13 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"הגדרות מהירות"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{החלקה למטה מהחלק העליון של המסך}one{החלקה למטה עם # אצבעות מהחלק העליון של המסך}two{החלקה למטה עם # אצבעות מהחלק העליון של המסך}other{החלקה למטה עם # אצבעות מהחלק העליון של המסך}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{מחליקים למטה מהחלק העליון של המסך. קיצור הדרך יהיה זמין כשהגדרת המכשיר תסתיים.}one{מחליקים למטה עם # אצבעות מהחלק העליון של המסך. קיצור הדרך יהיה זמין כשהגדרת המכשיר תסתיים.}two{מחליקים למטה עם # אצבעות מהחלק העליון של המסך. קיצור הדרך יהיה זמין כשהגדרת המכשיר תסתיים.}other{מחליקים למטה עם # אצבעות מהחלק העליון של המסך. קיצור הדרך יהיה זמין כשהגדרת המכשיר תסתיים.}}"</string>
-    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
-    <skip />
-    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
-    <skip />
+    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"מקש בשורה העליונה"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"לחיצה על מקש הנגישות בשורה העליונה של המקלדת"</string>
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"מקש בשורה העליונה"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"הגדרות מהירות"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"כפתורי עוצמת הקול"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"כפתורי עוצמת הקול"</string>
-    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
-    <skip />
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"לחיצה ארוכה על שני הכפתורים של עוצמת הקול"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"לחיצה מהירה 3 פעמים"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"צריך ללחוץ במהירות על המסך 3 פעמים. זה עלול להאט את פעולת המכשיר."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"לחיצה מהירה 3 פעמים"</string>
@@ -4138,8 +4148,10 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"שורת סטטוס"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"שליטה בסמלי המערכת וההתראות בשורת הסטטוס"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"העוזר האישי"</string>
-    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"הצגת סוכן עוזר אישי בשורת הסטטוס"</string>
-    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"מתן הרשאה לסוכן עוזר אישי להציג את התקדמות המשימה ועדכונים בשורת הסטטוס"</string>
+    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
+    <skip />
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"כל ההתראות"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"רק התראות בעדיפות גבוהה"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"ללא"</string>
@@ -4737,24 +4749,26 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{אין אפליקציות עם הרשאה}=1{אפליקציה אחת קיבלה הרשאה}one{‫# אפליקציות קיבלו הרשאה}two{‫# אפליקציות קיבלו הרשאה}other{‫# אפליקציות קיבלו הרשאה}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"מחיקה"</string>
-    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"אישור רישום נתונים ביומן"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"‏תיעוד ובדיקה של נתונים שיוצאים מ-Private Compute Core. \n\n "<annotation id="url">"מידע נוסף על Private Compute Core"</annotation></string>
+    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
+    <skip />
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"מוגבלת"</string>
-    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"‏היומנים מתעדים קבוצת משנה של נתונים למשך עד 3 ימים או 100MB"</string>
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
+    <skip />
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"מפורט"</string>
-    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"‏היומנים מתעדים נתונים גולמיים מפורטים למשך עד 12 שעות או עד 100MB"</string>
-    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"הורדת היומנים"</string>
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
+    <skip />
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"הורדת היומנים"</string>
+    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
+    <skip />
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"הורדת היומנים"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"יומני סיכום"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"לעיון בסיכום"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"יומנים של \"הצעות שימושיות\""</string>
-    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
-    <skip />
-    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
-    <skip />
-    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
-    <skip />
+    <string name="pcc_features_category_title" msgid="9094186200387521437">"‏תכונות שמשתמשות ב-Private Compute Core"</string>
+    <string name="pcc_proactive_assistance_preference_title" msgid="7626540155570750046">"יומנים של \"הצעות שימושיות\""</string>
+    <string name="pcc_proactive_assistance_preference_summary" msgid="3364667892790302318">"הצגת הנתונים שנשלחים לעוזר האישי שמוגדר כברירת מחדל"</string>
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"הורדה"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"הורדת היומנים מתבצעת…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"היומנים הורדו"</string>
@@ -4764,37 +4778,26 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"המטא-נתונים של היומן לא נטענו"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"עדכון סטטוס הרישום ביומן לא בוצע"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"ניקוי היומנים לא בוצע"</string>
-    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
-    <skip />
+    <string name="pcc_audit_log_cleared_msg" msgid="480536229407682511">"היומנים נמחקו"</string>
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"אין יומנים זמינים"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"לעבור לרישום מפורט ביומן?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"רישום מפורט ביומן מתעד נתונים גולמיים מקיפים שעשויים לכלול מידע רגיש"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"החלפה"</string>
-    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"להשבית את רישום הנתונים ביומן?"</string>
-    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"אם משביתים את הרישום ביומן, היומנים הנוכחיים יימחקו."</string>
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
+    <skip />
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"השבתה"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"סיכום השאילתה"</string>
-    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"‏סיכום הנתונים שמקבלים מ-Private Compute Core לעוזר הדיגיטלי שמוגדר כברירת מחדל.\n\nהגדרות של \"הצעות שימושיות\""</string>
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
-    <skip />
+    <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"תשובה"</string>
+    <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"אפליקציה שפועלת בחזית"</string>
+    <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"העוזר האישי שמוגדר כברירת מחדל"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
     <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"לא ידוע"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Actor"</string>
@@ -4808,13 +4811,13 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"‏רשת שער PCC"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"הצעות שימושיות"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"ביטול הגדרות"</string>
-    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"‏הגודל הכולל המקסימלי של קובצי היומנים הוא 100MB. כשמגיעים למגבלה הזו, יומנים חדשים מחליפים את הישנים\n\nהרשומה האחרונה: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nגודל הקובץ: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
+    <skip />
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"לא תועדו רשומות ביומן"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
     <skip />
-    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
-    <skip />
+    <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"אימות הזהות שלך"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"יש ללחוץ כדי להעיר"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"יש ללחוץ פעמיים בנקודה כלשהי במסך כדי להעיר את המכשיר"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"פתיחת קישורים"</string>
@@ -5031,6 +5034,8 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"אני רוצה לבחור בכל פעם"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"אי אפשר לשנות את ההגדרות האלה במהלך שיחה פעילה."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"אם המקור הזה יקבל הרשאה להתקין אפליקציות, המכשיר והנתונים שלך עלולים להיות בסיכון."</string>
+    <!-- no translation found for install_apps (8377745566047304320) -->
+    <skip />
     <string name="camera_gesture_title" msgid="5559439253128696180">"סיבוב כפול להפעלת המצלמה"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"התכונה הזו מאפשרת לפתוח את אפליקציית המצלמה על ידי סיבוב כפול של פרק כף היד"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"גודל התצוגה"</string>
@@ -6204,8 +6209,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{אפליקציות שהותקנו במהלך החודש האחרון}one{אפליקציות שהותקנו במהלך # החודשים האחרונים}two{האפליקציות הותקנו במהלך החודשיים האחרונים}other{אפליקציות שהותקנו במהלך # החודשים האחרונים}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{האפליקציות הותקנו לפני יותר מחודש אחד (#)}one{האפליקציות הותקנו לפני יותר מ-# חודשים}two{האפליקציות הותקנו לפני יותר מחודשיים (#)}other{האפליקציות הותקנו לפני יותר מ-# חודשים}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"גישה למסך"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"ניהול ההקשר האישי"</string>
-    <string name="personal_context_switch_summary" msgid="1766362196303258988">"תוכן המסך באפליקציה הזו ישמש כדי להציע לך מידע ועזרה"</string>
+    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"יחס גובה-רוחב"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש. יש אפליקציות שלא עובדות טוב ביחסי גובה-רוחב מסוימים."</string>
@@ -6382,7 +6389,7 @@
     <string name="audio_streams_dialog_learn_more" msgid="6711241053442211345">"מידע נוסף"</string>
     <string name="audio_streams_dialog_cannot_play" msgid="1358828316927479091">"לא ניתן להפעיל את שידור האודיו הזה ב-<xliff:g id="DEVICE_NAME">%1$s</xliff:g>."</string>
     <string name="audio_streams_dialog_cannot_play_with_link" msgid="3433981166714801237">"לא ניתן להפעיל את שידור האודיו הזה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. "<annotation id="link">"מידע נוסף"</annotation></string>
-    <string name="audio_streams_listening_now" msgid="4205614429222949176">"אפשר להאזין עכשיו"</string>
+    <string name="audio_streams_listening_now" msgid="4205614429222949176">"בהאזנה"</string>
     <string name="audio_streams_present_now" msgid="7519818719382756366">"השידור הושהה"</string>
     <string name="audio_streams_media_service_notification_leave_broadcast_text" msgid="4938656134300913647">"עצירת ההאזנה"</string>
     <string name="audio_streams_dialog_no_le_device_title" msgid="3931163990976742282">"חיבור אוזניות תואמות"</string>
@@ -6404,7 +6411,7 @@
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"חיבור אוזניות תואמות"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"שידורי אודיו באזור"</string>
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"‏סריקת קוד QR"</string>
-    <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"‏אפשר להתחיל להאזין על ידי סריקת קוד ה-QR של השידור"</string>
+    <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"‏כדי להתחיל להאזין, צריך לסרוק את קוד ה-QR של השידור"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"האזנה לשידור"</string>
     <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"‏צריך לסרוק קוד QR של שידור אודיו כדי להאזין עם <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_streams_main_page_password_dialog_cannot_edit" msgid="9020898619297520153">"אי אפשר לערוך את הסיסמה בזמן השיתוף. כדי לשנות את הסיסמה, קודם צריך להשבית את שיתוף האודיו."</string>
@@ -6486,6 +6493,10 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"עבר הזמן"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"האפליקציה הזו חסומה במכשיר. אי אפשר לראות אותה או להשתמש בה."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"ללא מגבלת זמן"</string>
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
+    <skip />
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"הגדרה של מגבלת זמן"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"שעות"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"דקות"</string>
@@ -6533,6 +6544,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"חזרה"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"אפליקציות ושירותים זמינים"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"אפליקציות פיקוח הורים"</string>
+    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"צריך לבחור שיטת אימות"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"עליך לאמת את הסטטוס שלך כהורה"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"התכונה \"בדיקת הזהות\" פועלת עם יותר אפליקציות"</string>
@@ -6708,21 +6721,15 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"אי אפשר להשתמש בפתיחת נעילה אוטומטית"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏כדי להשתמש בהגנה על כרטיס ה-SIM עם פתיחת נעילה אוטומטית, צריך להגדיר נעילת מסך. עדיין אפשר להשתמש בפתיחת נעילה ידנית כדי להגן על כרטיס ה-SIM."</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"מגבר קול"</string>
-    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
-    <skip />
+    <string name="auracast_mic_subheader" msgid="4086409139832855583">"שידור הקול שלך למשתמשים בקרבת מקום באמצעות המיקרופון של המכשיר"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ערוץ פרטי"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"כשמפעילים את ההגדרה הזו, המשתמשים צריכים להזין סיסמה"</string>
-    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
-    <skip />
-    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
-    <skip />
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"שם השידור"</string>
+    <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"מחיקת שם השידור"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"סיסמה"</string>
-    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
-    <skip />
+    <string name="auracast_mic_clear_password" msgid="1355933941309578461">"מחיקת הסיסמה"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"המיקרופון של המכשיר"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"מיקרופון בחיבור קווי"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"מגבר קול"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"הסיסמה חייבת להיות באורך 4 עד 16 תווים, ולהכיל רק אותיות, מספרים וסמלים"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"התחלת השידור"</string>
@@ -6770,18 +6777,30 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"שידור האודיו הופסק"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"שידור האודיו הסתיים"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"הצעות שימושיות"</string>
-    <string name="personal_context_settings_summary" msgid="2245630093843987548">"התכונה \"הצעות שימושיות\" משתמשת בתוכן שמוצג במסך שלך, בהתראות ובמידע מאפליקציות שבחרת כדי להציג לך הצעות ברגע הנכון."</string>
+    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
+    <skip />
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"מידע נוסף על תכונות שמשתמשות ב\"הצעות שימושיות\""</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"הפעלת ההצעות השימושיות"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"המכשיר חייב לתמוך בתכונה \"הצעות שימושיות\""</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"התכונה \"הצעות שימושיות\" לא זמינה במכשיר הזה"</string>
-    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"אפליקציות מקושרות"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"אפשר לבחור את האפליקציות שישמשו את ההצעות השימושיות כדי להציע הצעות"</string>
-    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"אפליקציות שישמשו את ההצעות השימושיות"</string>
+    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <skip />
+    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
+    <skip />
     <string name="ras_store_details_title" msgid="6596931503438352871">"פרטי החנות"</string>
-    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
-    <skip />
+    <string name="ras_store_details_summary" msgid="4454827046530351388">"תנאים, מדיניות ותמיכה לגבי החנות"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"‏חנות האפליקציות הזו רשומה ב-Android ויכולה להתקין ולנהל אפליקציות במכשיר שלך המפתח מנהל את כל הביקורות, ההורדות והעדכונים של האפליקציה."</string>
-    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
-    <skip />
+    <string name="ras_store_learn_more_text" msgid="2597294879344351421">"מידע נוסף על חנויות אפליקציות רשומות"</string>
 </resources>

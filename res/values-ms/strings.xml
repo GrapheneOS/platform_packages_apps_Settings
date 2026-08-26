@@ -788,6 +788,20 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Sediakan buka kunci dengan wajah"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Untuk keselamatan anda, tetapkan Wajah untuk membuka kunci peranti ini"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Sediakan"</string>
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Tambahkan cap jari untuk membuka kunci"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Pilih kunci skrin"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Pilih kunci skrin"</string>
@@ -837,10 +851,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Kata laluan"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Alih keluar kunci skrin?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"Jika anda mengalih keluar kunci skrin anda, data anda tidak akan dilindungi jika peranti anda hilang atau dicuri.\n\nCiri dan apl yang memerlukan pengesahan, seperti perlindungan kecurian, Wallet anda atau bayar tanpa sentuhan, mungkin tidak berfungsi dengan betul."</string>
-    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"Jika anda mengalih keluar kunci skrin anda, Buka Kunci Wajah akan dimatikan. Data anda tidak akan dilindungi jika peranti anda hilang atau dicuri.\n\nCiri dan apl yang memerlukan pengesahan, seperti perlindungan kecurian, dompet anda atau bayar tanpa sentuhan, mungkin tidak berfungsi dengan betul."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"Jika anda mengalih keluar kunci skrin anda, Buka Kunci Cap Jari akan dimatikan. Data anda tidak akan dilindungi jika peranti anda hilang atau dicuri.\n\nCiri dan apl yang memerlukan pengesahan, seperti perlindungan kecurian, Wallet anda atau bayar tanpa sentuhan, mungkin tidak berfungsi dengan betul."</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"Jika anda mengalih keluar kunci skrin anda, Buka Kunci Wajah dan Cap Jari akan dimatikan. Data anda tidak akan dilindungi jika peranti anda hilang atau dicuri.\n\nCiri dan apl yang memerlukan pengesahan, seperti perlindungan kecurian, Wallet anda atau bayar tanpa sentuhan, mungkin tidak berfungsi dengan betul."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Jika anda mengalih keluar kunci skrin anda, data anda mungkin lebih mudah diakses oleh orang lain.\n\nCiri dan apl yang memerlukan pengesahan mungkin tidak berfungsi dengan betul. Ciri ini mungkin termasuk perlindungan kecurian, dompet anda atau bayar tanpa sentuhan."</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Jika anda mengalih keluar kunci skrin anda, Buka Kunci Wajah akan dimatikan. Data anda mungkin lebih mudah diakses oleh orang lain.\n\nCiri dan apl yang memerlukan pengesahan, seperti perlindungan kecurian, dompet anda atau bayar tanpa sentuhan, mungkin tidak berfungsi dengan betul."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Jika anda mengalih keluar kunci skrin anda, Buka Kunci Cap Jari akan dimatikan. Data anda mungkin lebih mudah diakses oleh orang lain.\n\nCiri dan apl yang memerlukan pengesahan, seperti perlindungan kecurian, Wallet anda atau bayar tanpa sentuhan, mungkin tidak berfungsi dengan betul."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Jika anda mengalih keluar kunci skrin anda, Buka Kunci Wajah dan Cap Jari akan dimatikan. Data anda mungkin lebih mudah diakses oleh orang lain.\n\nCiri dan apl yang memerlukan pengesahan, seperti perlindungan kecurian, Wallet anda atau bayar tanpa sentuhan, mungkin tidak berfungsi dengan betul."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Alih keluar perlindungan profil?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Ciri perlindungan peranti tidak akan berfungsi tanpa kunci skrin anda."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Ciri perlindungan peranti tidak akan berfungsi tanpa kunci skrin anda.<xliff:g id="EMPTY_LINE">
@@ -978,6 +992,10 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Paparan yang tersedia"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Tiada paparan wayarles"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Pastikan paparan anda berada berdekatan dan menggunakan rangkaian Wi-Fi yang sama"</string>
+    <!-- no translation found for wireless_display_available (3917755695406365516) -->
+    <skip />
+    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Paparan terbina dalam"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Kursor universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Gerakkan tetikus antara paparan"</string>
@@ -1585,7 +1603,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Lihat PIN SIM"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Lihat PIN yang ditetapkan oleh peranti anda"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Kini SIM anda dilindungi"</string>
-    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM anda dilindungi dengan PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nAnda boleh melihat PIN pada bila-bila masa dalam tetapan perlindungan SIM."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM anda dilindungi dengan PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nAnda boleh melihat PIN pada bila-bila masa dalam tetapan perlindungan SIM. Anda juga disyorkan untuk menyimpan salinan bertulis di tempat yang selamat, sekiranya anda tidak mempunyai akses kepada peranti anda.\n\nAnda juga boleh menyimpan PIN SIM pada pengurus kata laluan anda. Harap maklum bahawa anda akan diminta untuk menyimpan PIN sebagai kata laluan untuk Tetapan dan perlu menyalin PIN apabila anda memerlukan PIN tersebut."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Gagal mendapatkan PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN SIM <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nJangan kongsi PIN ini dengan sesiapa."</string>
@@ -2554,7 +2572,6 @@
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Ketahui pembesaran lebih lanjut"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Jenis pembesaran"</string>
     <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"Memaparkan panel tetapan terapung"</string>
-    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"Memaparkan butang untuk menukar tetapan pembesaran dengan pantas"</string>
     <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"Memaparkan panel di atas kandungan yang anda besarkan"</string>
     <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"Tidak tersedia semasa hanya membesarkan sebahagian daripada skrin"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Besarkan skrin penuh, kawasan tertentu atau beralih antara kedua-dua pilihan"</string>
@@ -4134,8 +4151,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Bar status"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kawal ikon sistem dan pemberitahuan pada bar status"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Pembantu digital"</string>
-    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Tunjukkan ejen pembantu dalam bar status"</string>
-    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Benarkan ejen pembantu memaparkan kemajuan dan kemaskinian tugas dalam bar status"</string>
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Pembantu digital dalam bar status"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Tunjukkan atau sembunyikan ikon dan kemaskinian daripada pembantu digital lalai anda pada bahagian atas skrin anda"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Semua"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Keutamaan sahaja"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Tiada"</string>
@@ -4733,14 +4750,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apl dibenarkan}=1{1 apl dibenarkan}other{# apl dibenarkan}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Padam"</string>
-    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Benarkan pengelogan data"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Log dan semak data yang meninggalkan Private Compute Core. \n\n "<annotation id="url">"Ketahui perihal Private Compute Core dengan lebih lanjut"</annotation></string>
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Gunakan pengelogan data"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core memproses data secara peribadi pada peranti.\nLog data membolehkan semakan data bagi ciri AI \n\n "<annotation id="url">"Ketahui lebih lanjut"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Terhad"</string>
-    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Log subset data hingga 3 hari atau 100MB"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Log ringkasan data hingga 72 jam. Disyorkan untuk menyemak butiran penting."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Terperinci"</string>
-    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Log data mentah yang menyeluruh hingga 12 jam atau 100MB"</string>
-    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Muat turun log"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Log data mentah terperinci hingga 12 jam."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Muat turun log"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Bantuan Proaktif"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Muat turun log"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Log ringkasan"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Lihat ringkasan"</string>
@@ -4762,23 +4779,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Beralih kepada pengelogan terperinci?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Pengelogan terperinci menangkap data mentah yang menyeluruh yang mungkin termasuk maklumat sensitif"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Tukar"</string>
-    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Matikan pengelogan data?"</string>
-    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"Jika anda mematikan pengelogan, log semasa anda akan dipadamkan."</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Matikan pengelogan data?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Tindakan ini akan menghentikan pengelogan data dan log semasa anda akan dipadamkan"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Matikan"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Ringkasan pertanyaan"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Data PCC ke pembantu.\n\nTetapan Bantuan Proaktif"</string>
-    <string name="pcc_audit_log_summary_details_request_sent" msgid="2462888313500332334">"Permintaan Dihantar"</string>
-    <string name="pcc_audit_log_summary_details_response" msgid="3659251991604429212">"Respons"</string>
-    <string name="pcc_audit_log_summary_details_foreground_app" msgid="5524997766188407115">"Apl latar depan"</string>
-    <string name="pcc_audit_log_summary_details_digital_assistant" msgid="4886949812927738741">"Pembantu digital lalai"</string>
-    <string name="pcc_audit_log_details_request_sent_header" msgid="4133900955183209381">"Permintaan Dihantar"</string>
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"Permintaan dihantar"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Respons"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"Apl latar depan"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Pembantu digital lalai"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{<xliff:g id="COUNT_0">{count}</xliff:g> Lagi item}other{<xliff:g id="COUNT_1">{count}</xliff:g> Lagi item}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Tidak diketahui"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Pelaku"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Jenis Entri"</string>
@@ -4791,10 +4803,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"Rangkaian Get Laluan PCC"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Bantuan Proaktif"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Nyahtetapkan"</string>
-    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Log memiliki saiz fail maksimum sebanyak 100MB, selepas itu log yang lebih baharu akan menggantikan log yang lebih lama\n\nEntri Terakhir: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nSaiz fail: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"Saiz log maksimum ialah 100 MB. Entri yang lebih lama digantikan secara automatik.\n\nEntri Terakhir: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nSaiz fail: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Tiada entri log direkodkan"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <string name="pcc_passcode_required_msg" msgid="141859776885489357">"Tetapkan kunci skrin untuk mengakses"</string>
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Tetapkan kunci skrin untuk meneruskan proses"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Sahkan identiti anda"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Ketik untuk bangkit"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Ketik dua kali di mana-mana bahagian skrin untuk membangkitkan peranti"</string>
@@ -5012,6 +5024,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Tanya setiap kali"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Tetapan ini tidak boleh diubah semasa panggilan aktif."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Tindakan membenarkan sumber ini memasang apl boleh mendatangkan risiko kepada peranti dan data anda."</string>
+    <string name="install_apps" msgid="8377745566047304320">"Pasang apl"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Pusing dua kali untuk membuka kamera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Buka apl kamera dengan memusingkan pergelangan tangan anda dua kali"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Saiz paparan"</string>
@@ -6184,8 +6197,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apl dipasang dalam tempoh # bulan yang lalu}other{Apl dipasang dalam tempoh # bulan yang lalu}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apl dipasang lebih dari # bulan yang lalu}other{Apl dipasang lebih dari # bulan yang lalu}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Akses skrin"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"Pengurus Konteks Peribadi"</string>
-    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Benarkan akses kepada kandungan skrin apl ini untuk mendapatkan bantuan proaktif"</string>
+    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Nisbah bidang"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Cuba nisbah bidang baharu untuk melihat apl ini jika apl ini tidak direka bentuk untuk dimuatkan pada skrin <xliff:g id="DEVICE_NAME">%1$s</xliff:g> anda"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Cuba nisbah bidang baharu untuk melihat apl ini jika apl tidak direka bentuk agar sesuai dengan <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Sesetengah apl mungkin tidak dioptimumkan untuk nisbah bidang tertentu."</string>
@@ -6466,6 +6481,10 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Masa tamat"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Apl ini kini disekat pada peranti ini. Apl ini tidak dapat dilihat atau digunakan."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Tiada had masa"</string>
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
+    <skip />
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Tetapkan had masa"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Jam"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minit"</string>
@@ -6513,6 +6532,7 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Kembali"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Apl &amp; perkhidmatan yang tersedia"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Apl ibu bapa anda"</string>
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Dibuka pada apl lain"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Pilih kaedah pengesahan"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Anda perlu mengesahkan bahawa anda seorang ibu atau bapa"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Semakan Identiti berfungsi dengan lebih banyak apl"</string>
@@ -6749,14 +6769,28 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Strim audio dihentikan"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Strim audio ditamatkan"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Bantuan Proaktif"</string>
-    <string name="personal_context_settings_summary" msgid="2245630093843987548">"Bantuan Proaktif menggunakan perkara yang dipaparkan pada skrin anda, pemberitahuan anda dan maklumat daripada apl yang anda pilih untuk menunjukkan cadangan kepada anda pada masa yang sesuai."</string>
+    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
+    <skip />
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Ketahui perihal ciri yang menggunakan Bantuan Proaktif dengan lebih lanjut"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Gunakan Bantuan Proaktif"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Peranti mestilah menyokong Bantuan Proaktif"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Bantuan Proaktif tidak tersedia pada peranti ini"</string>
-    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Apl yang disambungkan"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Pilih apl yang boleh digunakan oleh Bantuan Proaktif untuk mendapatkan cadangan"</string>
-    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Apl yg boleh digunakan Bantuan Proaktif"</string>
+    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <skip />
+    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
+    <skip />
     <string name="ras_store_details_title" msgid="6596931503438352871">"Butiran kedai"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Syarat, dasar &amp; sokongan gedung"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Gedung apl ini didaftarkan dengan Android dan boleh memasang serta mengurus apl pada peranti anda. Sebarang ulasan apl, muat turun dan kemaskinian diurus oleh pembangun."</string>

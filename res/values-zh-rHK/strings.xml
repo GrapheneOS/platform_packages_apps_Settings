@@ -788,6 +788,20 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"設定容貌解鎖功能"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"為安全起見，請設定面孔以解鎖此裝置"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"設定"</string>
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"新增用於解鎖的指紋"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"選擇螢幕鎖定方式"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"選擇螢幕鎖定方式"</string>
@@ -837,10 +851,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"密碼"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"要移除螢幕鎖定嗎？"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"移除螢幕鎖定後，如果裝置遺失或被盜，你的資料將失去保護。\n\n此外，防盜、錢包或感應式付款等需要驗證的功能和應用程式，可能無法正常運作。"</string>
-    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"移除螢幕鎖定後，「面孔解鎖」將會關閉。如果裝置遺失或被盜，你的資料將失去保護。\n\n此外，防盜、錢包或感應式付款等需要驗證的功能和應用程式，可能無法正常運作。"</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"移除螢幕鎖定後，「指紋解鎖」將會關閉。如果裝置遺失或被盜，你的資料將失去保護。\n\n此外，防盜、錢包或感應式付款等需要驗證的功能和應用程式，可能無法正常運作。"</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"移除螢幕鎖定後，「面孔解鎖」和「指紋解鎖」將會關閉。如果裝置遺失或被盜，你的資料將失去保護。\n\n此外，防盜、錢包或感應式付款等需要驗證的功能和應用程式，可能無法正常運作。"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"移除螢幕鎖定後，其他人可能更容易存取你的資料。\n\n需要驗證的功能和應用程式，可能無法正常運作，當中可能包括防盜、錢包或感應式付款。"</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"移除螢幕鎖定後，「面孔解鎖」將會關閉，其他人可能更容易存取你的資料。\n\n此外，防盜、錢包或感應式付款等需要驗證的功能和應用程式，可能無法正常運作。"</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"移除螢幕鎖定後，「指紋解鎖」將會關閉，其他人可能更容易存取你的資料。\n\n此外，防盜、錢包或感應式付款等需要驗證的功能和應用程式，可能無法正常運作。"</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"移除螢幕鎖定後，「面孔解鎖」和「指紋解鎖」將會關閉，其他人可能更容易存取你的資料。\n\n此外，防盜、錢包或感應式付款等需要驗證的功能和應用程式，可能無法正常運作。"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"要移除設定檔保護功能嗎？"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"如沒有啟用螢幕鎖定，裝置保護功能將無法運作。"</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"如果你移除螢幕鎖定，裝置保護功能將無法運作。<xliff:g id="EMPTY_LINE">
@@ -978,6 +992,10 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"可供使用的顯示屏"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"沒有無線顯示屏"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"請檢查顯示屏是否在附近，並已連線至相同的 Wi-Fi 網絡"</string>
+    <!-- no translation found for wireless_display_available (3917755695406365516) -->
+    <skip />
+    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"內置顯示屏"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"通用游標"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"在不同顯示屏間移動滑鼠"</string>
@@ -1585,7 +1603,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"查看 SIM 卡 PIN"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"查看裝置設定的 PIN"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"你的 SIM 卡現已受保護"</string>
-    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM 卡目前受 PIN「<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>」保護。\n\n你可隨時在 SIM 卡保護設定中查看 PIN。"</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM 卡目前受 PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> 保護。\n\n你可隨時在 SIM 卡保護設定中查看 PIN。建議你另外將 PIN 寫在紙上並妥善保存，以防無法使用裝置。\n\n你也可以將 SIM 卡 PIN 儲存至密碼管理工具。請注意，系統會要求你將 PIN 儲存為「設定」的密碼，你可在需要時複製 PIN。"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"無法取得 PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM 卡 PIN"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN：<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\n請勿與任何人分享此 PIN。"</string>
@@ -2554,7 +2572,6 @@
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"進一步瞭解放大功能"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"放大類型"</string>
     <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"顯示懸浮動設定面板"</string>
-    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"顯示快速切換放大設定的按鈕"</string>
     <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"在放大內容上面顯示面板"</string>
     <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"只放大部分畫面時無法使用"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"你可以放大整個畫面或局部放大，亦都可隨時切換模式"</string>
@@ -2628,8 +2645,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"用兩指向上掃"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"用 3 隻手指向上掃"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"無障礙功能按鈕"</string>
-    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_floating_button (1178960332248007363) -->
-    <skip />
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"選取浮動按鈕"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"無障礙手勢"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"輕按畫面底部的無障礙功能按鈕 <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g>。如要切換功能，請按住無障礙功能按鈕。"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{由螢幕底部向上滑動。如要切換功能，請向上滑動並按住。}other{用 # 隻手指由螢幕底部向上滑動。如要切換功能，請用 # 隻手指向上滑動並按住。}}"</string>
@@ -2638,16 +2654,13 @@
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"快速設定"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{從螢幕頂部向下滑動}other{用 # 隻手指從螢幕頂部向下滑動}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{由螢幕頂部向下掃。完成裝置設定之後就可以用呢個捷徑。}other{用 # 隻手指由螢幕頂部向下掃。完成裝置設定之後就可以用呢個捷徑。}}"</string>
-    <!-- no translation found for accessibility_shortcut_edit_dialog_title_top_row_key (9022115060607425597) -->
-    <skip />
-    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_top_row_key (8774906725220342116) -->
-    <skip />
+    <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"頂列鍵"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"按下鍵盤頂列的無障礙功能鍵"</string>
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"頂列鍵"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"快速設定"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"音量鍵"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"音量鍵"</string>
-    <!-- no translation found for accessibility_shortcut_edit_dialog_summary_hardware (1341248971498381886) -->
-    <skip />
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"同時按住兩個音量鍵"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"輕按三下"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"快速輕按螢幕 3 次。這樣做可能會減慢裝置運作速度。"</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"輕按三下"</string>
@@ -4138,8 +4151,10 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"狀態列"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"控制狀態列上的系統和通知圖示"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"數碼助理"</string>
-    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"在狀態列顯示數碼助理代理程式"</string>
-    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"允許數碼助理代理程式在狀態列顯示工作進度和更新"</string>
+    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
+    <skip />
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"全部"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"只限優先"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"無"</string>
@@ -4737,24 +4752,26 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{已允許 0 個應用程式}=1{已允許 1 個應用程式}other{已允許 # 個應用程式}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"刪除"</string>
-    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"允許資料記錄"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"記錄並查看從 Private Compute Core 傳出的資料。\n\n "<annotation id="url">"進一步瞭解 Private Compute Core"</annotation></string>
+    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
+    <skip />
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"有限制"</string>
-    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"記錄最多 3 天或 100MB 的資料子集"</string>
+    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
+    <skip />
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"詳細"</string>
-    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"記錄詳盡的原始資料，最多 12 小時或 100MB"</string>
-    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"下載記錄"</string>
+    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
+    <skip />
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"下載記錄"</string>
+    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
+    <skip />
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"下載記錄"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"摘要記錄"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"查看摘要"</string>
     <string name="pcc_audit_log_viewer_view_button_text" msgid="1469655987482633266">"「主動協助」記錄"</string>
-    <!-- no translation found for pcc_features_category_title (9094186200387521437) -->
-    <skip />
-    <!-- no translation found for pcc_proactive_assistance_preference_title (7626540155570750046) -->
-    <skip />
-    <!-- no translation found for pcc_proactive_assistance_preference_summary (3364667892790302318) -->
-    <skip />
+    <string name="pcc_features_category_title" msgid="9094186200387521437">"使用 Private Compute Core 的功能"</string>
+    <string name="pcc_proactive_assistance_preference_title" msgid="7626540155570750046">"「主動協助」記錄"</string>
+    <string name="pcc_proactive_assistance_preference_summary" msgid="3364667892790302318">"查看傳送至預設數碼助理的資料"</string>
     <string name="pcc_audit_log_viewer_download_button_text" msgid="1225455990048903913">"下載"</string>
     <string name="pcc_audit_log_downloading_msg" msgid="8749526225475070614">"正在下載記錄…"</string>
     <string name="pcc_audit_log_downloaded_msg" msgid="3790368830757651264">"已下載記錄"</string>
@@ -4764,37 +4781,26 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"無法載入記錄元數據"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"無法更新記錄狀態"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"無法清除記錄"</string>
-    <!-- no translation found for pcc_audit_log_cleared_msg (480536229407682511) -->
-    <skip />
+    <string name="pcc_audit_log_cleared_msg" msgid="480536229407682511">"記錄已刪除"</string>
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"沒有可用的記錄"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"要切換至詳細記錄嗎？"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"詳細記錄會擷取詳盡的原始資料，當中可能包含敏感資料"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"切換"</string>
-    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"要關閉資料記錄嗎？"</string>
-    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"關閉記錄功能後，目前的記錄將會刪除。"</string>
+    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
+    <skip />
+    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
+    <skip />
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"關閉"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"查詢摘要"</string>
-    <!-- no translation found for pcc_audit_log_summary_introduction (1793202327318648396) -->
+    <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"從 Private Compute Core 傳送至預設數碼助理的資料摘要。\n\n「主動協助」設定"</string>
+    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_request_sent (2462888313500332334) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_response (3659251991604429212) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_foreground_app (5524997766188407115) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_summary_details_digital_assistant (4886949812927738741) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4133900955183209381) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_response_header (5371626668401086392) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_foreground_app_header (2459532004531541435) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_details_digital_assistant_header (3364529959460524887) -->
-    <skip />
+    <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"回應"</string>
+    <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"前景應用程式"</string>
+    <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"預設數碼助理"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
+    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
     <skip />
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"不明"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"執行者"</string>
@@ -4808,13 +4814,13 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC 閘道網絡"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"主動協助"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"取消設定"</string>
-    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"記錄檔案的大小上限為 100MB，超過上限後，較新的記錄會取代舊記錄\n\n最後記錄項目：<xliff:g id="DATE_TIME">%1$s</xliff:g>\n檔案大小：<xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
+    <skip />
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"沒有記錄任何記錄項目"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (141859776885489357) -->
+    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
     <skip />
-    <!-- no translation found for pcc_passcode_verification_subtitle (1067413089818222364) -->
-    <skip />
+    <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"驗證你的身分"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"輕按以喚醒"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"在螢幕上任何地方連按兩下即可喚醒裝置"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"開啟連結"</string>
@@ -5031,6 +5037,8 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"每次都詢問"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"通話期間無法變更這些設定。"</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"允許此來源安裝應用程式，可能會危害你的裝置和資料安全。"</string>
+    <!-- no translation found for install_apps (8377745566047304320) -->
+    <skip />
     <string name="camera_gesture_title" msgid="5559439253128696180">"轉動兩下即可使用相機功能"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"轉動手腕兩下即可開啟相機應用程式"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"顯示大小"</string>
@@ -6203,8 +6211,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{過去 # 個月安裝的應用程式}other{過去 # 個月安裝的應用程式}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{超過 # 個月前安裝的應用程式}other{超過 # 個月前安裝的應用程式}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"螢幕存取權"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"個人背景管理工具"</string>
-    <string name="personal_context_switch_summary" msgid="1766362196303258988">"允許存取此應用程式的畫面內容以便主動提供協助"</string>
+    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"長寬比"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果此應用程式未提供適合「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」的設計，請試用新的長寬比查看應用程式"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"如果此應用程式未提供適合「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」的設計，請試用新的長寬比查看應用程式。部分應用程式可能並未針對特定長寬比進行優化。"</string>
@@ -6485,6 +6495,10 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"時間已到"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"這個應用程式已在此裝置上封鎖，因此無法查看或使用。"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"沒有時限"</string>
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
+    <skip />
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"設定時限"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"小時"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"分鐘"</string>
@@ -6532,6 +6546,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"返回"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"可用的應用程式和服務"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"家長應用程式"</string>
+    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"選取一個驗證方法"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"你必須驗證家長身分"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"「身分檢查」可配搭更多應用程式使用"</string>
@@ -6707,8 +6723,7 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"無法使用自動解鎖功能"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必須啟用螢幕鎖定，才能使用具備自動解鎖功能的 SIM 卡保護功能。你仍可透過手動解鎖來保護 SIM 卡。"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"語音廣播"</string>
-    <!-- no translation found for auracast_mic_subheader (4086409139832855583) -->
-    <skip />
+    <string name="auracast_mic_subheader" msgid="4086409139832855583">"透過裝置麥克風向附近的使用者廣播語音"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私人頻道"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"開啟此設定後，使用者將需要輸入密碼"</string>
     <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
@@ -6769,18 +6784,30 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"音訊串流已停止"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音訊串流已結束"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"主動協助"</string>
-    <string name="personal_context_settings_summary" msgid="2245630093843987548">"「主動協助」會使用畫面內容、通知以及你所選應用程式的資料，適時向你提供建議。"</string>
+    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
+    <skip />
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"進一步瞭解使用「主動協助」的功能"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"使用「主動協助」"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"裝置必須支援「主動協助」"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"此裝置無法使用「主動協助」"</string>
-    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"已連結的應用程式"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"選擇「主動協助」功能可用於提供建議的應用程式"</string>
-    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"「主動協助」功能可使用的應用程式"</string>
+    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <skip />
+    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
+    <skip />
     <string name="ras_store_details_title" msgid="6596931503438352871">"商店詳細資料"</string>
-    <!-- no translation found for ras_store_details_summary (4454827046530351388) -->
-    <skip />
+    <string name="ras_store_details_summary" msgid="4454827046530351388">"商店條款、政策及支援"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"此應用程式商店已向 Android 註冊，可在裝置上安裝及管理應用程式。任何應用程式評論、下載和更新均由開發人員管理。"</string>
-    <!-- no translation found for ras_store_learn_more_text (2597294879344351421) -->
-    <skip />
+    <string name="ras_store_learn_more_text" msgid="2597294879344351421">"進一步瞭解已註冊的應用程式商店"</string>
 </resources>

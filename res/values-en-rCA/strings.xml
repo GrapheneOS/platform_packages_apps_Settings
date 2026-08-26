@@ -788,6 +788,20 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Set up unlocking with face"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"For your security, set a Face to unlock this device"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Set up"</string>
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Add fingerprint to unlock"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Choose screen lock"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Choose a screen lock"</string>
@@ -837,10 +851,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Password"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Remove screen lock?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="7298291567480397045">"If you remove your screen lock, your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
-    <string name="unlock_disable_warning_content_face" msgid="7647540083442037801">"If you remove your screen lock, Face Unlock will be turned off. Your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="5488612664896646879">"If you remove your screen lock, Fingerprint Unlock will be turned off. Your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="2323894579488547221">"If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data won’t be protected if your device is lost or stolen.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"If you remove your screen lock, your data may be easier for others to access.\n\nFeatures and apps that require authentication may not work properly. These may include theft protection, your wallet, or tap to pay."</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"If you remove your screen lock, Face Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"If you remove your screen lock, Fingerprint Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"If you remove your screen lock, Face and Fingerprint Unlock will be turned off. Your data may be easier for others to access.\n\nFeatures and apps that require authentication, like theft protection, your wallet, or tap to pay, may not work properly."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Remove profile protection?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Device protection features will not work without your screen lock."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Device protection features will not work without your screen lock.<xliff:g id="EMPTY_LINE">
@@ -978,6 +992,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Available displays"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"No wireless displays"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Check that your display is nearby and on the same Wi-Fi network"</string>
+    <string name="wireless_display_available" msgid="3917755695406365516">"Available"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Connecting"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Built-in display"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universal cursor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Move your mouse between displays"</string>
@@ -1582,7 +1598,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"View SIM PIN"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"View the PIN set by your device"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Your SIM is now protected"</string>
-    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Your SIM is protected with PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nYou can view the PIN anytime in the SIM protection settings."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"Your SIM is protected with PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nYou can view the PIN anytime in SIM protection settings. It’s recommended you also keep a written copy in a safe place, in case you don’t have access to your device.\n\nYou can also save the SIM PIN to your password manager. Note you’ll be asked to save the PIN as a password for Settings and will need to copy the PIN when you need it."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Failed getting PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM PIN"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nDon’t share this PIN with anyone."</string>
@@ -2551,7 +2567,6 @@
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Learn more about magnification"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Magnification type"</string>
     <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"Show floating settings panel"</string>
-    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"Shows a button to quickly switch magnification settings"</string>
     <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"Show panel on top of content you are magnifying"</string>
     <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"Unavailable while only magnifying part of the screen"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Magnify your full screen, a specific area, or switch between both options"</string>
@@ -4131,8 +4146,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Status bar"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Control system and notification icons on status bar"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Digital assistant"</string>
-    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Show assistant agent in status bar"</string>
-    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Allow assistant agent to display task progress and updates in the status bar"</string>
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Digital assistant in status bar"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Show or hide the icon and updates from your default digital assistant at the top of your screen"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"All"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Priority only"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"None"</string>
@@ -4730,14 +4745,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apps allowed}=1{1 app allowed}other{# apps allowed}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Delete"</string>
-    <string name="pcc_audit_log_enable_title" msgid="7384766605838634147">"Allow data logging"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="4911407082111966802">"Log and review data that is leaving Private Compute Core. \n\n "<annotation id="url">"Learn more about Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Use data logging"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core processes data in a private, dedicated space on your device, keeping you in control of what gets shared.\nData logging lets you review the data you allowed to leave this space to power AI features \n\n "<annotation id="url">"Learn more about Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Limited"</string>
-    <string name="pcc_audit_log_scope_limited_summary" msgid="7632657245259032920">"Logs subset of data for up to 3 days or 100MB"</string>
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Logs a data summary for up to 72 hours. Recommended for reviewing essential details."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detailed"</string>
-    <string name="pcc_audit_log_scope_detailed_summary" msgid="7224836015189103338">"Logs exhaustive raw data for up to 12 hours or 100MB"</string>
-    <string name="pcc_audit_log_viewer_title" msgid="4892855624670170282">"Download logs"</string>
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Logs detailed raw data for up to 12 hours."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Download logs"</string>
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Proactive Assistance"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Download logs"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Summary logs"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"See summary"</string>
@@ -4759,23 +4774,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Switch to detailed logging?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Detailed logging captures exhaustive raw data which may include sensitive information"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Switch"</string>
-    <string name="pcc_audit_log_disable_confirm_title" msgid="1622223165777609159">"Turn of data logging?"</string>
-    <string name="pcc_audit_log_disable_confirm_message" msgid="336722369415686559">"If you turn off logging, your current logs will be deleted."</string>
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Turn off data logging?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"This will stop logging data and your current logs will be deleted"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Turn Off"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Query summary"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Summary of data leaving Private Compute Core to your default digital assistant.\n\nProactive Assistance settings"</string>
-    <string name="pcc_audit_log_summary_details_request_sent" msgid="2462888313500332334">"Request Sent"</string>
-    <string name="pcc_audit_log_summary_details_response" msgid="3659251991604429212">"Response"</string>
-    <string name="pcc_audit_log_summary_details_foreground_app" msgid="5524997766188407115">"Foreground app"</string>
-    <string name="pcc_audit_log_summary_details_digital_assistant" msgid="4886949812927738741">"Default digital assistant"</string>
-    <string name="pcc_audit_log_details_request_sent_header" msgid="4133900955183209381">"Request Sent"</string>
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"Request sent"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Response"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"Foreground app"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Default digital assistant"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (7474283270884191400) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{<xliff:g id="COUNT_0">{count}</xliff:g> More item}other{<xliff:g id="COUNT_1">{count}</xliff:g> More items}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Unknown"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Actor"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Entry Type"</string>
@@ -4788,10 +4798,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway Network"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proactive Assistance"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Unset"</string>
-    <string name="pcc_audit_log_metadata_info" msgid="2877607254115406738">"Logs have a maximum total file size of 100MB, after which newer logs will replace older ones\n\nLast Entry: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nFile size: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"Maximum log size is 100 MB. Older entries are replaced automatically.\n\nLast Entry: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nFile size: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"No log entries recorded"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <string name="pcc_passcode_required_msg" msgid="141859776885489357">"Set a screen lock to enter"</string>
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Set a screen lock to continue"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Verify it’s you"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tap to wake"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Double-tap anywhere on the screen to wake device"</string>
@@ -5009,6 +5019,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Ask every time"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"These settings cannot be changed during an active call."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Allowing this source to install apps may put your device and data at risk."</string>
+    <string name="install_apps" msgid="8377745566047304320">"Install apps"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Double twist for camera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Open the camera app by twisting your wrist twice"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Display size"</string>
@@ -6181,8 +6192,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps installed in the last # month}other{Apps installed in the last # months}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps installed more than # month ago}other{Apps installed more than # months ago}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Screen access"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"Personal Context Manager"</string>
-    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Allow access to this app\'s screen content to get proactive help"</string>
+    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspect ratio"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Try a new aspect ratio to view this app if it hasn\'t been designed to fit your <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Try a new aspect ratio to view this app if it hasn\'t been designed to fit your <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Some apps may not be optimized for certain aspect ratios."</string>
@@ -6463,6 +6476,10 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Time’s up"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"This app is now blocked on this device. It can’t be seen or used."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"No time limit"</string>
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
+    <skip />
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Set time limit"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Hours"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minutes"</string>
@@ -6510,6 +6527,7 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Go back"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Available apps &amp; services"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Your parent apps"</string>
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Opens in a different app"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Choose a verification method"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"You must verify you’re a parent"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identity Check works with more apps"</string>
@@ -6741,14 +6759,28 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Audio stream stopped"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audio stream ended"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive Assistance"</string>
-    <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proactive Assistance uses what\'s on your screen, your notifications, and info from apps you choose to show you suggestions at the right moment."</string>
+    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
+    <skip />
+    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
+    <skip />
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Learn more about features that use Proactive Assistance"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Use Proactive Assistance"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"The device must support Proactive Assistance"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proactive Assistance is not available on this device"</string>
-    <string name="personal_context_app_inclusion_title" msgid="6989971709658915140">"Connected apps"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="4752064406886906643">"Choose which apps Proactive Assistance can use for suggestions"</string>
-    <string name="personal_context_apps_category_title" msgid="2608806861948503807">"Apps that Proactive Assistance can use"</string>
+    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <skip />
+    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
+    <skip />
     <string name="ras_store_details_title" msgid="6596931503438352871">"Store details"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Store terms, policies &amp; support"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"This app store is registered with Android and can install and manage apps on your device. Any app reviews, downloads and updates are managed by the developer."</string>
