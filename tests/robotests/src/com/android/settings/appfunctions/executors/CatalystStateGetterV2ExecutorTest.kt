@@ -158,17 +158,21 @@ class CatalystStateGetterV2ExecutorTest {
     }
 
     @Test
-    fun execute_getDeviceState_invalidKey_returnsNull() = runTest {
+    fun execute_getDeviceState_invalidKey_returnsError() = runTest {
         val params = createGetDeviceStateParams("nonexistent_pref")
         val result = executor.execute(
             DeviceStateAppFunctionType.GET_DEVICE_STATE, params
         ) as DeviceStateItemProviderExecutorResult
 
-        assertThat(result.result).isNull()
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo("nonexistent_pref")
+        assertThat(result.result?.deviceStateItem?.purpose).isEqualTo("N/A")
+        assertThat(result.result?.deviceStateItem?.jsonValue)
+            .isEqualTo("Error: Preference key not found")
     }
 
     @Test
-    fun execute_getDeviceState_failingPrecondition_returnsNull() = runTest {
+    fun execute_getDeviceState_failingPrecondition_returnsError() = runTest {
         val screenKey = "test_screen_precondition"
         val prefKey = "test_pref_failing_precondition"
 
@@ -201,11 +205,50 @@ class CatalystStateGetterV2ExecutorTest {
             params
         ) as DeviceStateItemProviderExecutorResult
 
-        assertThat(result.result).isNull()
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo(prefKey)
+        assertThat(result.result?.deviceStateItem?.jsonValue)
+            .isEqualTo("Error: Access precondition failure")
     }
 
     @Test
-    fun execute_getDeviceState_screenWithAppFunctionNone_returnsNull() = runTest {
+    fun execute_getDeviceState_readError_returnsError() = runTest {
+        val screenKey = "test_screen_read_error"
+        val prefKey = "test_pref_read_error"
+
+        val screen = object : PreferencesApiScreen(
+            key = screenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                preference(
+                    key = prefKey,
+                    purpose = 1,
+                    type = AnyString,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { error("Read error") } }
+                }
+            }
+        }
+        registerScreens(screen)
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(prefKey, screenKey)
+
+        val params = createGetDeviceStateParams(prefKey)
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE,
+            params
+        ) as DeviceStateItemProviderExecutorResult
+
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo(prefKey)
+        assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("Error: Invalid value")
+    }
+
+    @Test
+    fun execute_getDeviceState_screenWithAppFunctionNone_returnsError() = runTest {
         val screenKey = "test_screen_app_function_none"
         val prefKey = "test_pref_none"
 
@@ -236,7 +279,11 @@ class CatalystStateGetterV2ExecutorTest {
             params
         ) as DeviceStateItemProviderExecutorResult
 
-        assertThat(result.result).isNull()
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo(prefKey)
+        assertThat(result.result?.deviceStateItem?.purpose).isEqualTo("N/A")
+        assertThat(result.result?.deviceStateItem?.jsonValue)
+            .isEqualTo("Error: Preference key not found")
     }
 
     @Test
@@ -316,9 +363,10 @@ class CatalystStateGetterV2ExecutorTest {
     }
 
     @Test
-    fun execute_getDeviceStateItems_invalidKey_silentlyRemoved() = runTest {
+    fun execute_getDeviceStateItems_invalidKey_returnsError() = runTest {
         val screenKey = "test_screen"
         val prefBoolKey = "test_pref_bool"
+        val nonexistentKey = "nonexistent_pref"
 
         val screen = object : PreferencesApiScreen(
             key = screenKey,
@@ -342,7 +390,7 @@ class CatalystStateGetterV2ExecutorTest {
 
         val params = createGetDeviceStateItemsParams(
             createGetDeviceStateItemDoc(prefBoolKey),
-            createGetDeviceStateItemDoc("nonexistent_pref"),
+            createGetDeviceStateItemDoc(nonexistentKey),
         )
 
         val result = executor.execute(
@@ -350,12 +398,16 @@ class CatalystStateGetterV2ExecutorTest {
             params
         ) as DeviceStateItemsProviderExecutorResult
 
-        assertThat(result.items).hasSize(1)
-        assertThat(result.items[0].key).isEqualTo(prefBoolKey)
+        assertThat(result.items).hasSize(2)
+        val item1 = result.items.find { it.key == prefBoolKey }
+        assertThat(item1?.jsonValue).isEqualTo("false")
+        val item2 = result.items.find { it.key == nonexistentKey }
+        assertThat(item2?.purpose).isEqualTo("N/A")
+        assertThat(item2?.jsonValue).isEqualTo("Error: Preference key not found")
     }
 
     @Test
-    fun execute_getDeviceStateItems_failingPrecondition_filtersOutDisallowedPreference() = runTest {
+    fun execute_getDeviceStateItems_failingPrecondition_returnsError() = runTest {
         val screenKey = "test_screen_preconditions"
         val prefAllowedKey = "test_pref_allowed"
         val prefDisallowedKey = "test_pref_disallowed"
@@ -404,13 +456,15 @@ class CatalystStateGetterV2ExecutorTest {
             params
         ) as DeviceStateItemsProviderExecutorResult
 
-        assertThat(result.items).hasSize(1)
-        assertThat(result.items.first().key).isEqualTo(prefAllowedKey)
-        assertThat(result.items.first().jsonValue).isEqualTo("true")
+        assertThat(result.items).hasSize(2)
+        val allowedItem = result.items.find { it.key == prefAllowedKey }
+        assertThat(allowedItem?.jsonValue).isEqualTo("true")
+        val disallowedItem = result.items.find { it.key == prefDisallowedKey }
+        assertThat(disallowedItem?.jsonValue).isEqualTo("Error: Disallowed reason")
     }
 
     @Test
-    fun execute_getDeviceStateItems_screenWithAppFunctionNone_filtersOutPreference() = runTest {
+    fun execute_getDeviceStateItems_screenWithAppFunctionNone_returnsError() = runTest {
         val normalScreenKey = "test_screen_normal"
         val noneScreenKey = "test_screen_none"
         val prefNormalKey = "test_pref_normal"
@@ -465,9 +519,12 @@ class CatalystStateGetterV2ExecutorTest {
             params
         ) as DeviceStateItemsProviderExecutorResult
 
-        assertThat(result.items).hasSize(1)
-        assertThat(result.items.first().key).isEqualTo(prefNormalKey)
-        assertThat(result.items.first().jsonValue).isEqualTo("true")
+        assertThat(result.items).hasSize(2)
+        val normalItem = result.items.find { it.key == prefNormalKey }
+        assertThat(normalItem?.jsonValue).isEqualTo("true")
+        val noneItem = result.items.find { it.key == prefNoneKey }
+        assertThat(noneItem?.purpose).isEqualTo("N/A")
+        assertThat(noneItem?.jsonValue).isEqualTo("Error: Preference key not found")
     }
 
     @Test
@@ -491,7 +548,7 @@ class CatalystStateGetterV2ExecutorTest {
     }
 
     @Test
-    fun execute_getScreens_screenWithAppFunctionNone_filtersOutScreen() = runTest {
+    fun execute_getScreens_screenWithAppFunctionNone_returnsError() = runTest {
         val normalScreenKey = "test_screen_normal"
         val noneScreenKey = "test_screen_none"
 
@@ -517,8 +574,12 @@ class CatalystStateGetterV2ExecutorTest {
             params
         ) as DeviceStateScreensProviderExecutorResult
 
-        assertThat(result.screens).hasSize(1)
-        assertThat(result.screens.first().screenKey).isEqualTo(normalScreenKey)
+        assertThat(result.screens).hasSize(2)
+        val normalResult = result.screens.find { it.screenKey == normalScreenKey }
+        assertThat(normalResult?.description).contains("OK")
+        val noneResult = result.screens.find { it.screenKey == noneScreenKey }
+        assertThat(noneResult?.description).isEqualTo("Error: Screen key not found")
+        assertThat(noneResult?.intentUri).isEqualTo("N/A")
     }
 
     @Test
@@ -603,14 +664,18 @@ class CatalystStateGetterV2ExecutorTest {
     }
 
     @Test
-    fun execute_getScreens_invalidKey_silentlyRemoved() = runTest {
+    fun execute_getScreens_invalidKey_returnsError() = runTest {
         val params = createGetDeviceStateScreensParams("nonexistent_screen")
         val result = executor.execute(
             DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS,
             params
         ) as DeviceStateScreensProviderExecutorResult
 
-        assertThat(result.screens).isEmpty()
+        assertThat(result.screens).hasSize(1)
+        val screen = result.screens.first()
+        assertThat(screen.screenKey).isEqualTo("nonexistent_screen")
+        assertThat(screen.description).isEqualTo("Error: Screen key not found")
+        assertThat(screen.intentUri).isEqualTo("N/A")
     }
 
     @Test
