@@ -36,14 +36,12 @@ import android.os.Trace
 import android.provider.Settings
 import android.util.Log
 import androidx.annotation.Keep
+import androidx.annotation.VisibleForTesting
 import com.android.settings.appfunctions.executors.AndroidApiStateMetadataProviderExecutor
 import com.android.settings.appfunctions.executors.AndroidApiStateProviderExecutor
 import com.android.settings.appfunctions.executors.AndroidApiStateSetterExecutor
-import com.android.settings.appfunctions.executors.CatalystStateGetterExecutor
 import com.android.settings.appfunctions.executors.CatalystStateGetterV2Executor
 import com.android.settings.appfunctions.executors.CatalystStateMetadataV2ProviderExecutor
-import com.android.settings.appfunctions.executors.CatalystStateProviderExecutor
-import com.android.settings.appfunctions.executors.CatalystStateSetterExecutor
 import com.android.settings.appfunctions.executors.CatalystStateSetterV2Executor
 import com.android.settings.appfunctions.executors.CatalystV2StateProviderExecutor
 import com.android.settings.appfunctions.executors.DeviceStateExecutor
@@ -52,7 +50,6 @@ import com.android.settings.metrics.AppFunctionMetricsLogger
 import com.android.settings.metrics.toMetricsId
 import com.android.settings.utils.getLocale
 import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
-import com.android.settingslib.utils.applications.AppUtils
 import java.util.Locale
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -127,10 +124,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
 
     open val deviceStateSetterExecutors: List<DeviceStateExecutor> by lazy {
         val catalystSetterExecutor = CatalystStateSetterV2Executor(applicationContext)
-        listOf(
-            catalystSetterExecutor,
-            AndroidApiStateSetterExecutor(applicationContext),
-        )
+        listOf(catalystSetterExecutor, AndroidApiStateSetterExecutor(applicationContext))
     }
     val deviceStateSetterAggregator by lazy {
         DeviceStateSetterAggregator(deviceStateSetterExecutors)
@@ -175,12 +169,15 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
         callback: OutcomeReceiver<ExecuteAppFunctionResponse, AppFunctionException>,
     ) {
         val appFunctionType = DeviceStateAppFunctionType.fromId(request.functionIdentifier)
+        val targetKeys =
+            appFunctionType?.let { extractTargetKeys(it, request.parameters) } ?: emptyList()
         if (appFunctionType == null) {
             metricsLogger.logAppFunctionError(
                 callingPackage,
                 ERROR_FUNCTION_NOT_FOUND,
                 applicationContext,
                 null,
+                targetKeys,
             )
             callback.onError(
                 AppFunctionException(
@@ -200,6 +197,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                 ERROR_DENIED,
                 applicationContext,
                 appFunctionType.toMetricsId(),
+                targetKeys,
             )
 
             // Any code beyond this point will not execute
@@ -227,6 +225,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                     ERROR_FUNCTION_NOT_FOUND,
                     applicationContext,
                     appFunctionType.toMetricsId(),
+                    targetKeys,
                 )
                 // Any code beyond this point will not execute
                 callback.onError(
@@ -267,6 +266,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                                 callingPackage,
                                 executeDurationMs,
                                 applicationContext,
+                                targetKeys,
                             )
 
                             callback.onResult(response)
@@ -279,6 +279,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                     ERROR_SYSTEM_ERROR,
                     applicationContext,
                     appFunctionType.toMetricsId(),
+                    targetKeys,
                 )
                 Log.e(TAG, "device state app function ${request.functionIdentifier} timed out.")
                 callback.onError(AppFunctionException(ERROR_SYSTEM_ERROR, "Request timed out"))
@@ -288,6 +289,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                     ERROR_CANCELLED,
                     applicationContext,
                     appFunctionType.toMetricsId(),
+                    targetKeys,
                 )
                 Log.d(TAG, "device state app function ${request.functionIdentifier} cancelled.")
                 callback.onError(AppFunctionException(ERROR_CANCELLED, "Request cancelled"))
@@ -298,6 +300,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                     ERROR_SYSTEM_ERROR,
                     applicationContext,
                     appFunctionType.toMetricsId(),
+                    targetKeys,
                 )
 
                 Log.e(TAG, "device state app function ${request.functionIdentifier} failed.", e)
@@ -343,8 +346,47 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
         appFunctionType: DeviceStateAppFunctionType,
     ): Boolean {
         return params
-            .getPropertyDocument(appFunctionType.functionId + "Params")
-            ?.getPropertyBoolean("requestInitiatedWhileUnlocked") != true
+            .getPropertyDocument(appFunctionType.functionId + PARAMS_SUFFIX)
+            ?.getPropertyBoolean(PROPERTY_REQUEST_INITIATED_WHILE_UNLOCKED) != true
+    }
+
+    @VisibleForTesting
+    open fun extractTargetKeys(
+        appFunctionType: DeviceStateAppFunctionType,
+        params: GenericDocument,
+    ): List<String> {
+        val paramPropertyName = "${appFunctionType.functionId}$PARAMS_SUFFIX"
+        return when (appFunctionType) {
+            DeviceStateAppFunctionType.GET_DEVICE_STATE -> {
+                val doc = params.getPropertyDocument(paramPropertyName)
+                listOfNotNull(doc?.getPropertyString(PROPERTY_KEY))
+            }
+            DeviceStateAppFunctionType.SET_DEVICE_STATE,
+            DeviceStateAppFunctionType.OFFSET_DEVICE_STATE_BY_VALUE,
+            DeviceStateAppFunctionType.ADJUST_DEVICE_STATE_BY_PERCENTAGE -> {
+                runCatching {
+                        listOf(GenericDeviceStateItemSetterParams(appFunctionType, params).getKey())
+                    }
+                    .getOrDefault(emptyList())
+            }
+            DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS -> {
+                params.getPropertyDocumentArray(paramPropertyName)?.mapNotNull {
+                    it.getPropertyString(PROPERTY_KEY)
+                } ?: emptyList()
+            }
+            DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS -> {
+                params.getPropertyDocumentArray(paramPropertyName)?.mapNotNull {
+                    it.getPropertyString(PROPERTY_SCREEN_KEY)
+                } ?: emptyList()
+            }
+            DeviceStateAppFunctionType.GET_METADATA,
+            DeviceStateAppFunctionType.GET_UNCATEGORIZED,
+            DeviceStateAppFunctionType.GET_STORAGE,
+            DeviceStateAppFunctionType.GET_BATTERY,
+            DeviceStateAppFunctionType.GET_MOBILE_DATA,
+            DeviceStateAppFunctionType.GET_NOTIFICATIONS,
+            DeviceStateAppFunctionType.GET_APPS -> emptyList()
+        }
     }
 
     companion object {
@@ -353,5 +395,10 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
         private const val DEFAULT_EXECUTION_TIMEOUT_MS = 30000L
         private const val SETTING_EXECUTION_TIMEOUT_MS =
             "com.android.settings.APP_FUNCTION_EXECUTION_TIMEOUT_MS"
+        private const val PARAMS_SUFFIX = "Params"
+        private const val PROPERTY_KEY = "key"
+        private const val PROPERTY_SCREEN_KEY = "screenKey"
+        private const val PROPERTY_REQUEST_INITIATED_WHILE_UNLOCKED =
+            "requestInitiatedWhileUnlocked"
     }
 }
