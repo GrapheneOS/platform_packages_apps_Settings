@@ -19,6 +19,7 @@ import android.Manifest
 import android.app.Dialog
 import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothDevice
+import android.content.DialogInterface
 import android.media.AudioManager
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_CARKIT
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_HEADPHONES
@@ -40,9 +41,17 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
         return SettingsEnums.DIALOG_BLUETOOTH_DEVICE_TYPE
     }
 
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        isCancelable = false
+    private val finishOnDismiss: Boolean
+        get() = arguments?.getBoolean(ARG_FINISH_ON_DISMISS, true) ?: true
+
+    override fun onDismiss(dialog: DialogInterface) {
+        super.onDismiss(dialog)
+        val currentActivity = activity
+        if (
+            finishOnDismiss && currentActivity != null && !currentActivity.isChangingConfigurations
+        ) {
+            currentActivity.finish()
+        }
     }
 
     private var audioManager: AudioManager? = null
@@ -77,8 +86,6 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
             LayoutInflater.from(context)
                 .inflate(R.layout.bluetooth_pairing_device_info_dialog, null)
 
-        val finishOnDismiss = arguments?.getBoolean(ARG_FINISH_ON_DISMISS, true) ?: true
-
         val builder =
             AlertDialog.Builder(context)
                 .setCustomTitle(headerView)
@@ -87,25 +94,16 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
                     val selectedType = DEVICE_TYPE_MAPPING[selectedIndex].first
                     writeDeviceTypeMetadata(selectedType)
                     dismiss()
-                    if (finishOnDismiss) {
-                        activity?.finish()
-                    } else {
+                    if (!finishOnDismiss) {
                         parentFragmentManager.setFragmentResult(
                             REQUEST_KEY_DEVICE_TYPE,
                             Bundle().apply { putInt(BUNDLE_KEY_DEVICE_TYPE, selectedType) },
                         )
                     }
                 }
-                .setNegativeButton(R.string.cancel) { _, _ ->
-                    dismiss()
-                    if (finishOnDismiss) {
-                        activity?.finish()
-                    }
-                }
+                .setNegativeButton(R.string.cancel) { _, _ -> dismiss() }
 
-        val dialog = builder.create()
-        dialog.setCanceledOnTouchOutside(false)
-        return dialog
+        return builder.create()
     }
 
     private fun getInitialDeviceType(): Int {
