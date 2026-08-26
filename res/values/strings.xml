@@ -15400,9 +15400,9 @@
     <!-- [CHAR LIMIT=40] Label for category for AI Assistance settings for an app. -->
     <string name="ai_assist_category">Screen access</string>
     <!-- [CHAR LIMIT=60] translatable="false" [SCREENSHOT=snipit/6vuENK4ewHAWrK9] Placeholder title for preference controlling app participation in Personal Context. -->
-    <string name="personal_context_title">Proactive Assistance</string>
+    <string name="personal_context_title">Use app content for suggestions</string>
     <!-- [CHAR LIMIT=NONE] [SCREENSHOT=snipit/7yPCAShXrm86kew] Personal Context summary to toggle whether app content contributed. -->
-    <string name="personal_context_switch_summary">Show you suggestions and share this app\’s screen content and notifications with Proactive Assistance</string>
+    <string name="personal_context_switch_summary">Choose if this app can share screen content and notifications with Proactive Assistance for suggestions</string>
 
     <!-- App Aspect Ratio (User Aspect Ratio Override) -->
     <!-- [CHAR LIMIT=60] Aspect ratio title setting to choose app aspect ratio -->
@@ -16774,7 +16774,7 @@
     <!-- Title for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=40] -->
     <string name="personal_context_dashboard_title">Proactive Assistance</string>
     <!-- Summary for the top level PersonalContext / Proactive Assistance settings item [CHAR LIMIT=60] -->
-    <string name="personal_context_dashboard_summary">Personalized suggestions and actions</string>
+    <string name="personal_context_dashboard_summary">Get personalized suggestions at the right time</string>
 
     <!-- Summary for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_summary">You can use Proactive Assistance to get personalized suggestions at the right time. Proactive Assistance can access info like:</string>
@@ -16800,10 +16800,19 @@
     <!-- Error message shown when PersonalContext / Proactive Assistance is unavailable [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_unavailable">Proactive Assistance is not available on this device</string>
 
-    <!-- Title for the personal context app inclusion settings screen [CHAR LIMIT=35] -->
-    <string name="personal_context_app_inclusion_title">App suggestions &amp; content</string>
+    <!-- Title for the personal context app inclusion settings screen [CHAR LIMIT=45] -->
+    <string name="personal_context_app_inclusion_title">Use app content for suggestions</string>
     <!-- Description for the personal context app inclusion settings screen [CHAR LIMIT=NONE] -->
-    <string name="personal_context_app_inclusion_summary">Choose which apps can show you suggestions and share their screen content and notifications with Proactive Assistance</string>
+    <string name="personal_context_app_inclusion_summary">Choose which apps can share screen content and notifications with Proactive Assistance for suggestions</string>
+
+    <!-- Category title for Personal Context assistant apps [CHAR LIMIT=60] -->
+    <string name="personal_context_assistant_apps_category_title">Assistant apps</string>
+
+    <!-- Title for Personal Context default digital assistant preference [CHAR LIMIT=40] -->
+    <string name="personal_context_default_assistant_title">Default digital assistant</string>
+
+    <!-- Summary for Personal Context default digital assistant preference [CHAR LIMIT=60] -->
+    <string name="personal_context_default_assistant_summary">Change your default digital assistant</string>
 
     <!-- Category title for Personal Context app inclusion [CHAR LIMIT=60] -->
     <string name="personal_context_apps_category_title">Other info used for suggestions</string>
