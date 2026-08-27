@@ -27,8 +27,10 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.anyInt;
 import static org.mockito.Mockito.anyString;
 import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.doThrow;
 import static org.mockito.Mockito.eq;
 import static org.mockito.Mockito.isA;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
@@ -40,6 +42,7 @@ import android.content.ContentValues;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.content.pm.PackageManager;
 import android.content.pm.UserInfo;
 import android.os.BatteryConsumer;
 import android.os.BatteryManager;
@@ -74,6 +77,7 @@ import java.util.TimeZone;
 @RunWith(RobolectricTestRunner.class)
 public final class DataProcessorTest {
     private static final String FAKE_ENTRY_KEY = "fake_entry_key";
+    private static final String ANDROID_CORE_APPS_SHARED_USER_ID = "android.uid.shared";
     private static final long DURATION_FOR_UNMATCHED_EVENT = Duration.ofSeconds(30).toMillis();
 
     private Context mContext;
@@ -3500,6 +3504,32 @@ public final class DataProcessorTest {
                 String.format("[SCREEN_ON] userId=%d, pkg=%s", userId, packageName));
         assertThat(mergedErrorMsg.toString()).contains("[0, 5],");
         assertThat(mergedErrorMsg.toString()).contains("[6, 7],");
+    }
+
+    @Test
+    public void getSystemAppsUids_withSharedUser_returnsAppId() throws Exception {
+        final PackageManager packageManager = mock(PackageManager.class);
+        doReturn(packageManager).when(mContext).getPackageManager();
+        doReturn(1010086)
+                .when(packageManager)
+                .getUidForSharedUser(ANDROID_CORE_APPS_SHARED_USER_ID);
+
+        final Set<Integer> uids = DataProcessor.getSystemAppsUids(mContext);
+
+        assertThat(uids).containsExactly(10086);
+    }
+
+    @Test
+    public void getSystemAppsUids_sharedUserNotFound_returnsEmpty() throws Exception {
+        final PackageManager packageManager = mock(PackageManager.class);
+        doReturn(packageManager).when(mContext).getPackageManager();
+        doThrow(new PackageManager.NameNotFoundException())
+                .when(packageManager)
+                .getUidForSharedUser(ANDROID_CORE_APPS_SHARED_USER_ID);
+
+        final Set<Integer> uids = DataProcessor.getSystemAppsUids(mContext);
+
+        assertThat(uids).isEmpty();
     }
 
     private static Map<Long, Map<String, BatteryHistEntry>> createHistoryMap(

@@ -1054,9 +1054,10 @@ public final class DataProcessor {
     static Set<Integer> getSystemAppsUids(Context context) {
         Set<Integer> result = new ArraySet<>(1);
         try {
-            result.add(
+            final int uid =
                     context.getPackageManager()
-                            .getUidForSharedUser(ANDROID_CORE_APPS_SHARED_USER_ID));
+                            .getUidForSharedUser(ANDROID_CORE_APPS_SHARED_USER_ID);
+            result.add(UserHandle.getAppId(uid));
         } catch (PackageManager.NameNotFoundException e) {
             // No Android Core Apps
         }
