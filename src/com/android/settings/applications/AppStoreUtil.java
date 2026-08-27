@@ -123,4 +123,17 @@ public class AppStoreUtil {
         return initiatingPackageName != null
                 && !TextUtils.equals(source.getInstallingPackageName(), initiatingPackageName);
     }
+
+    /**
+     * Returns {@code true} if the given package is a qualified Registered App Store and the
+     * feature flag is enabled.
+     */
+    public static boolean isQualifiedRegisteredAppStore(
+            @Nullable Context context, @Nullable String packageName) {
+        return android.permission.flags.Flags.registeredAppStore()
+                && context != null
+                && packageName != null
+                && context.getPackageManager() != null
+                && context.getPackageManager().isQualifiedRegisteredAppStore(packageName);
+    }
 }

@@ -29,6 +29,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.res.stringResource
 import com.android.settings.R
+import com.android.settings.applications.AppStoreUtil
 import com.android.settingslib.spa.lifecycle.collectAsCallbackWithLifecycle
 import com.android.settingslib.spa.widget.preference.ListPreferenceModel
 import com.android.settingslib.spa.widget.preference.ListPreferenceOption
@@ -140,16 +141,21 @@ class InstallUnknownAppsListModel(private val context: Context) :
         }
     }
 
+    private fun isChangeable(
+        record: InstallUnknownAppsRecord,
+        potentialPackageNames: Set<String>,
+    ): Boolean {
+        if (AppStoreUtil.isQualifiedRegisteredAppStore(context, record.app.packageName)) {
+            return false
+        }
+        return record.appOpsController.getMode() != MODE_DEFAULT ||
+            record.app.packageName in potentialPackageNames
+    }
+
     companion object {
         private val APP_OPS = AppOps(AppOpsManager.OP_REQUEST_INSTALL_PACKAGES)
         private const val ALWAYS_ALLOW = 1
         private const val ASK_EVERY_TIME = 0
-
-        private fun isChangeable(
-            record: InstallUnknownAppsRecord,
-            potentialPackageNames: Set<String>,
-        ) = record.appOpsController.getMode() != MODE_DEFAULT ||
-            record.app.packageName in potentialPackageNames
 
         private fun getPotentialPackageNames(userId: Int): Set<String> =
             AppGlobals.getPackageManager()
