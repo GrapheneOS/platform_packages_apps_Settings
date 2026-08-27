@@ -22,6 +22,7 @@ import android.content.Context
 import android.content.DialogInterface
 import android.media.AudioManager
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_CARKIT
+import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_GLASSES
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_HEADPHONES
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_HEARING_AID
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_OTHER
@@ -72,6 +73,7 @@ class BluetoothPairingDeviceInfoDialogFragmentTest {
             AUDIO_DEVICE_CATEGORY_HEARING_AID to
                 R.string.bluetooth_details_audio_device_type_hearing_aid,
             AUDIO_DEVICE_CATEGORY_WATCH to R.string.bluetooth_details_audio_device_type_watch,
+            AUDIO_DEVICE_CATEGORY_GLASSES to R.string.bluetooth_details_audio_device_type_glasses,
             AUDIO_DEVICE_CATEGORY_OTHER to R.string.bluetooth_details_audio_device_type_other,
         )
 
@@ -249,11 +251,31 @@ class BluetoothPairingDeviceInfoDialogFragmentTest {
     }
 
     @Test
+    fun saveButton_whenGlassesSelected_dismissesDialog() {
+        testSaveButtonAction(
+            R.string.bluetooth_details_audio_device_type_glasses,
+            AUDIO_DEVICE_CATEGORY_GLASSES,
+        )
+    }
+
+    @Test
     fun saveButton_whenOtherSelected_dismissesDialog() {
         testSaveButtonAction(
             R.string.bluetooth_details_audio_device_type_other,
             AUDIO_DEVICE_CATEGORY_OTHER,
         )
+    }
+
+    @Test
+    fun getAudioDeviceCategoryStringRes_returnsCorrectStringRes() {
+        deviceTypeToStringRes.forEach { (category, stringRes) ->
+            assertThat(
+                    BluetoothPairingDeviceInfoDialogFragment.getAudioDeviceCategoryStringRes(
+                        category
+                    )
+                )
+                .isEqualTo(stringRes)
+        }
     }
 
     private fun verifyItemChecked(stringResId: Int, checked: Boolean) {

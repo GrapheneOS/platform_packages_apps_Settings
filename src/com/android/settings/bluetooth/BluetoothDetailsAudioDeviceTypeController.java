@@ -17,6 +17,7 @@
 package com.android.settings.bluetooth;
 
 import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_CARKIT;
+import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_GLASSES;
 import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_HEADPHONES;
 import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_HEARING_AID;
 import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_OTHER;
@@ -230,6 +231,7 @@ public class BluetoothDetailsAudioDeviceTypeController extends BluetoothDetailsC
                     mContext.getString(R.string.bluetooth_details_audio_device_type_carkit),
                     mContext.getString(R.string.bluetooth_details_audio_device_type_hearing_aid),
                     mContext.getString(R.string.bluetooth_details_audio_device_type_watch),
+                    mContext.getString(R.string.bluetooth_details_audio_device_type_glasses),
                     mContext.getString(R.string.bluetooth_details_audio_device_type_other),
                 });
         listPref.setEntryValues(
@@ -240,6 +242,7 @@ public class BluetoothDetailsAudioDeviceTypeController extends BluetoothDetailsC
                     Integer.toString(AUDIO_DEVICE_CATEGORY_CARKIT),
                     Integer.toString(AUDIO_DEVICE_CATEGORY_HEARING_AID),
                     Integer.toString(AUDIO_DEVICE_CATEGORY_WATCH),
+                    Integer.toString(AUDIO_DEVICE_CATEGORY_GLASSES),
                     Integer.toString(AUDIO_DEVICE_CATEGORY_OTHER),
                 });
         if (mAudioManager.isBluetoothAudioDeviceCategoryFixed(mCachedDevice.getAddress())) {
