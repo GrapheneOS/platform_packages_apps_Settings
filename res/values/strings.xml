@@ -16696,7 +16696,7 @@
     <!-- Associated Device start -->
     <!-- Dialog message for confirming that a user wishes to forget an associated device. -->
     <string name="associated_device_unpair_dialog_body">Application <xliff:g id="app_name">%1$s</xliff:g> will no longer manage <xliff:g id="device_name">%2$s</xliff:g></string>
-    <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] -->
+    <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] [BACKUP_MESSAGE_ID=705288637627531284] -->
     <string name="associated_device_title">Companion devices</string>
     <!-- The summary of the associated devices in connection preference page [CHAR LIMIT=100] -->
     <string name="associated_devices_summary">Control features like screen automation</string>
@@ -16705,8 +16705,8 @@
     <!-- TODO(b/553120837): Remove associated_device_screen_automation_summary once cleaned up -->
     <!-- Summary of UI Automation [CHAR LIMIT=NONE] -->
     <string name="associated_device_screen_automation_summary">Allow context-aware AI automation</string>
-    <!-- Subtitle for Cross-device screen automation toggle [CHAR LIMIT=NONE] -->
-    <string name="associated_device_screen_automation_subtitle">Allow AI assistants on your <xliff:g id="remote_device_name" example="Pixel Watch">%1$s</xliff:g> to complete tasks on your locked <xliff:g id="local_device_name" example="Pixel phone">%2$s</xliff:g></string>
+    <!-- Subtitle for Cross-device screen automation toggle [CHAR LIMIT=NONE] [BACKUP_MESSAGE_ID=4642804789010224165] -->
+    <string name="associated_device_screen_automation_subtitle">Allow AI assistants on your <xliff:g id="remote_device_name" example="My Watch">%1$s</xliff:g> to complete tasks on your locked <xliff:g id="local_device_name" example="My phone">%2$s</xliff:g></string>
     <!-- Title of Personal Context Sync [CHAR LIMIT=30] -->
     <string name="associated_device_proactive_assistance_title">Proactive Assistance</string>
     <!-- Summary of Personal Context Sync [CHAR LIMIT=60] -->
@@ -16717,22 +16717,22 @@
     <string name="cross_device_screen_automation_title">Cross-device screen automation</string>
     <!-- Title for device access since last time unlock preference [CHAR LIMIT=50] -->
     <string name="device_access_since_last_unlock_title">Allow access if phone was unlocked</string>
-    <!-- Option for 5 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
-    <string name="device_access_since_last_unlock_5_minutes">5 minutes</string>
-    <!-- Option for 10 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
-    <string name="device_access_since_last_unlock_10_minutes">10 minutes</string>
-    <!-- Option for 30 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
-    <string name="device_access_since_last_unlock_30_minutes">30 minutes</string>
-    <!-- Option for 60 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
-    <string name="device_access_since_last_unlock_60_minutes">60 minutes</string>
+    <!-- Option for 5 minutes in device access since last unlock preference [CHAR LIMIT=20] [BACKUP_MESSAGE_ID=2056089243791420868] -->
+    <string name="device_access_since_last_unlock_5_minutes">5 minutes ago</string>
+    <!-- Option for 10 minutes in device access since last unlock preference [CHAR LIMIT=20] [BACKUP_MESSAGE_ID=7361588764900156173] -->
+    <string name="device_access_since_last_unlock_10_minutes">10 minutes ago</string>
+    <!-- Option for 30 minutes in device access since last unlock preference [CHAR LIMIT=20] [BACKUP_MESSAGE_ID=7304958659413016130] -->
+    <string name="device_access_since_last_unlock_30_minutes">30 minutes ago</string>
+    <!-- Option for 60 minutes in device access since last unlock preference [CHAR LIMIT=20] [BACKUP_MESSAGE_ID=1387608144785601090] -->
+    <string name="device_access_since_last_unlock_60_minutes">60 minutes ago</string>
     <!-- Summary for device access since last unlock preference [CHAR LIMIT=100] -->
     <string name="device_access_since_last_unlock_summary">%1$d minutes ago</string>
-    <!-- Footer text for the device access since last unlock preference page [CHAR LIMIT=NONE] -->
+    <!-- Footer text for the device access since last unlock preference page [CHAR LIMIT=NONE] [BACKUP_MESSAGE_ID=4107301758809157478] -->
     <string name="device_access_since_last_unlock_footer">For your security, this device only accepts cross-device screen automation requests based on the duration you choose. This ensures that your device remains protected when not in active use.</string>
     <!-- Footer text describing devices without biometric authentication [CHAR LIMIT=NONE] -->
     <string name="device_access_since_last_unlock_footer_devices">Applies to vehicles, TVs, and other devices without biometric authentication</string>
     <!-- Footer text describing cross device screen automation settings with a link to change the time limit [CHAR LIMIT=NONE] -->
-    <string name="cross_device_screen_automation_footer">For devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can <annotation id="link">change the time limit</annotation> anytime.\nYou can also control whether AI assistants on your <xliff:g id="local_device_name" example="My phone">^1</xliff:g> can use <annotation id="screen_automation_link">screen automation</annotation>.</string>
+    <string name="cross_device_screen_automation_footer">For devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can <annotation id="link">change the time limit</annotation> anytime.\n\nYou can also control whether AI assistants on your <xliff:g id="local_device_name" example="My phone">^1</xliff:g> can use <annotation id="screen_automation_link">screen automation</annotation>.</string>
     <!-- Associated Device end -->
 
     <!-- Auracast Dialog Activity UX Strings -->

@@ -122,7 +122,7 @@ class CrossDeviceScreenAutomationFooterPreferenceControllerTest {
             .isEqualTo(
                 "For devices without biometric authentication like some TVs and vehicles, you can" +
                     " require your device to be unlocked. For your security, you can change the" +
-                    " time limit anytime.\nYou can also control whether AI assistants on your My" +
+                    " time limit anytime.\n\nYou can also control whether AI assistants on your My" +
                     " Pixel can use screen automation."
             )
     }
