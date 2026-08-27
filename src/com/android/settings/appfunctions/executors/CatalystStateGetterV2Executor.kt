@@ -287,8 +287,12 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
             }
             val value = instance?.value
 
+            val screenDefinition = response.screens.find { it.definition.key == query.screenKey }
             val targetPreconditionKeys =
-                (preferenceState.definition.accessPreconditions + preferenceState.definition.getPreconditions).map { it.preconditionKey }
+                (screenDefinition?.definition?.preconditions.orEmpty() +
+                    preferenceState.definition.accessPreconditions +
+                    preferenceState.definition.getPreconditions)
+                    .map { it.preconditionKey }
                     .toSet()
 
             // check if the preference has failing preconditions
