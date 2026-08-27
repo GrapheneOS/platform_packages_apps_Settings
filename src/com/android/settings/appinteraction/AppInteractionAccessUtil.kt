@@ -23,9 +23,9 @@ import android.permission.flags.Flags
 
 /** AppInteractionAccess specific utility functions */
 object AppInteractionAccessUtil {
-    fun isAppInteractionAccessEnabled(context: Context): Boolean {
-        val packageManager = context.getPackageManager()
-        val userManager = context.getSystemService(Context.USER_SERVICE) as UserManager
+    fun isAppInteractionAccessEnabled(userContext: Context): Boolean {
+        val packageManager = userContext.getPackageManager()
+        val userManager = userContext.getSystemService(Context.USER_SERVICE) as UserManager
         return Flags.appInteractionAccessControlEnabled() &&
             !userManager.isProfile &&
             !packageManager.hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE) &&

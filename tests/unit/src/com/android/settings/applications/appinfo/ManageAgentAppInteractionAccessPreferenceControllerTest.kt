@@ -41,6 +41,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
 import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
 import org.mockito.Mockito
 import org.mockito.Mockito.mock
@@ -75,6 +76,7 @@ class ManageAgentAppInteractionAccessPreferenceControllerTest {
         doReturn(packageManager).whenever(context).packageManager
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
         doReturn(false).whenever(userManager).isProfile
+        doReturn(context).whenever(context).createContextAsUser(any(), anyInt())
 
         controller = ManageAgentAppInteractionAccessPreferenceController(context, PREFERENCE_KEY)
 
