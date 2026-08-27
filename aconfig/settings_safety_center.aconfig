@@ -41,13 +41,3 @@ flag {
     purpose: PURPOSE_BUGFIX
   }
 }
-
-flag {
-  name: "safety_center_lock_screen_notification_fix"
-  namespace: "safety_center"
-  description: "Update Safety Center when an LSKF is set"
-  bug: "538744146"
-  metadata {
-    purpose: PURPOSE_BUGFIX
-  }
-}

@@ -26,7 +26,6 @@ import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_COMPLEX;
 import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_SOMETHING;
 
 import static com.android.internal.widget.LockPatternUtils.CREDENTIAL_TYPE_NONE;
-import static com.android.settings.flags.Flags.FLAG_SAFETY_CENTER_LOCK_SCREEN_NOTIFICATION_FIX;
 import static com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment.KEY_LOCK_SETTINGS_FOOTER;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_CALLER_APP_NAME;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_CHOOSE_LOCK_SCREEN_DESCRIPTION;
@@ -41,10 +40,6 @@ import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_R
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.never;
-import static org.mockito.Mockito.times;
-import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 import static org.robolectric.RuntimeEnvironment.application;
 import static org.robolectric.Shadows.shadowOf;
@@ -75,8 +70,6 @@ import com.android.settings.R;
 import com.android.settings.biometrics.BiometricEnrollBase;
 import com.android.settings.biometrics.BiometricUtils;
 import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment;
-import com.android.settings.safetycenter.LockScreenSafetySource;
-import com.android.settings.safetycenter.SafetyCenterManagerWrapper;
 import com.android.settings.search.SearchFeatureProvider;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowInteractionJankMonitor;
@@ -134,7 +127,6 @@ public class ChooseLockGenericTest {
     private FingerprintManager mFingerprintManager;
     @Mock
     private FaceManager mFaceManager;
-    @Mock private SafetyCenterManagerWrapper mSafetyCenterManagerWrapper;
 
     @Before
     public void setUp() {
@@ -157,8 +149,6 @@ public class ChooseLockGenericTest {
                 true);
         ShadowUtils.setFingerprintManager(mFingerprintManager);
         ShadowUtils.setFaceManager(mFaceManager);
-        SafetyCenterManagerWrapper.sInstance = mSafetyCenterManagerWrapper;
-        when(mSafetyCenterManagerWrapper.isEnabled(any())).thenReturn(true);
     }
 
     @After
@@ -761,66 +751,6 @@ public class ChooseLockGenericTest {
         mShadowBiometricManager.setAuthenticatorType(
                 BiometricManager.Authenticators.BIOMETRIC_STRONG);
         mShadowBiometricManager.setCanAuthenticate(false);
-    }
-
-    @Test
-    public void onActivityResult_chooseLockRequest_flagEnabled_updatesSafetyCenter() {
-        mSetFlagsRule.enableFlags(FLAG_SAFETY_CENTER_LOCK_SCREEN_NOTIFICATION_FIX);
-        initActivity(/* intent= */ null);
-
-        mFragment.onActivityResult(
-                ChooseLockGenericFragment.CHOOSE_LOCK_REQUEST,
-                Activity.RESULT_OK,
-                /* data= */ null);
-
-        verify(mSafetyCenterManagerWrapper, times(1))
-                .setSafetySourceData(
-                        any(), eq(LockScreenSafetySource.SAFETY_SOURCE_ID), any(), any());
-    }
-
-    @Test
-    public void onActivityResult_chooseLockRequest_flagDisabled_doesNotUpdateSafetyCenter() {
-        mSetFlagsRule.disableFlags(FLAG_SAFETY_CENTER_LOCK_SCREEN_NOTIFICATION_FIX);
-        initActivity(/* intent= */ null);
-
-        mFragment.onActivityResult(
-                ChooseLockGenericFragment.CHOOSE_LOCK_REQUEST,
-                Activity.RESULT_OK,
-                /* data= */ null);
-
-        verify(mSafetyCenterManagerWrapper, never())
-                .setSafetySourceData(
-                        any(), eq(LockScreenSafetySource.SAFETY_SOURCE_ID), any(), any());
-    }
-
-    @Test
-    public void onActivityResult_chooseLockBeforeBiometric_flagEnabled_updatesSafetyCenter() {
-        mSetFlagsRule.enableFlags(FLAG_SAFETY_CENTER_LOCK_SCREEN_NOTIFICATION_FIX);
-        initActivity(/* intent= */ null);
-
-        mFragment.onActivityResult(
-                ChooseLockGenericFragment.CHOOSE_LOCK_BEFORE_BIOMETRIC_REQUEST,
-                BiometricEnrollBase.RESULT_FINISHED,
-                /* data= */ null);
-
-        verify(mSafetyCenterManagerWrapper, times(1))
-                .setSafetySourceData(
-                        any(), eq(LockScreenSafetySource.SAFETY_SOURCE_ID), any(), any());
-    }
-
-    @Test
-    public void onActivityResult_chooseLockBeforeBiometric_flagDisabled_noSafetyCenterUpdate() {
-        mSetFlagsRule.disableFlags(FLAG_SAFETY_CENTER_LOCK_SCREEN_NOTIFICATION_FIX);
-        initActivity(/* intent= */ null);
-
-        mFragment.onActivityResult(
-                ChooseLockGenericFragment.CHOOSE_LOCK_BEFORE_BIOMETRIC_REQUEST,
-                BiometricEnrollBase.RESULT_FINISHED,
-                /* data= */ null);
-
-        verify(mSafetyCenterManagerWrapper, never())
-                .setSafetySourceData(
-                        any(), eq(LockScreenSafetySource.SAFETY_SOURCE_ID), any(), any());
     }
 
     private static String capitalize(final String input) {
