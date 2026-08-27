@@ -650,6 +650,16 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=install_certificate, :settings:fragment_args_key=install_certificate}"
   },
   {
+    "file_name": "InstallUnknownAppsDetailApiScreen.kt",
+    "item_name": "install_unknown_apps_detail",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=install_unknown_apps_detail, :settings:fragment_args_key=install_unknown_apps_detail}"
+  },
+  {
+    "file_name": "InstallUnknownAppsListApiFirstScreen.kt",
+    "item_name": "install_unknown_apps_list_screen",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=install_unknown_apps_list_screen, :settings:fragment_args_key=install_unknown_apps_list_screen}"
+  },
+  {
     "item_name": "installed_app_detail_settings_screen",
     "file_name": "AppInfoScreen.kt",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=installed_app_detail_settings_screen, :settings:fragment_args_key=installed_app_detail_settings_screen}"
@@ -791,7 +801,12 @@
   },
   {
     "file_name": "MouseKeysApiScreen.kt",
+    "item_name": "mouse_keys",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=mouse_keys, :settings:fragment_args_key=mouse_keys}"
+  },
+  {
     "item_name": "mouse_keys_main_page",
+    "file_name": "MouseKeysApiScreen.kt",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=mouse_keys_main_page, :settings:fragment_args_key=mouse_keys_main_page}"
   },
   {
@@ -925,6 +940,11 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=private_space_authentication, :settings:fragment_args_key=private_space_authentication}"
   },
   {
+    "file_name": "RecentAppsApiScreen.kt",
+    "item_name": "recently_opened_apps_screen",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=recently_opened_apps_screen, :settings:fragment_args_key=recently_opened_apps_screen}"
+  },
+  {
     "item_name": "reduce_bright_colors_preference",
     "file_name": "ExtraDimScreen.kt",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=reduce_bright_colors_preference, :settings:fragment_args_key=reduce_bright_colors_preference}"
@@ -1003,6 +1023,11 @@
     "file_name": "FaceSettingsApiScreen.kt",
     "item_name": "security_settings_face",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=security_settings_face, :settings:fragment_args_key=security_settings_face}"
+  },
+  {
+    "file_name": "FingerprintSettingsApiScreen.kt",
+    "item_name": "security_settings_fingerprint",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=security_settings_fingerprint, :settings:fragment_args_key=security_settings_fingerprint}"
   },
   {
     "item_name": "see_all_apps",
