@@ -1173,4 +1173,7 @@
     <!-- Whether to hide Network & internet menu in retail demo mode. -->
     <bool name="config_hide_network_and_internet_in_demo_mode">false</bool>
 
+    <!-- Whether Personal Context system settings are enabled on this device -->
+    <bool name="config_personalContextSystemSettings">true</bool>
+
 </resources>
