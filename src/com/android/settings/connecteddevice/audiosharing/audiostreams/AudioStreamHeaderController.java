@@ -41,13 +41,12 @@ import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.widget.EntityHeaderController;
 import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
-import com.android.settingslib.flags.Flags;
 import com.android.settingslib.utils.ThreadUtils;
 import com.android.settingslib.widget.LayoutPreference;
 
+import java.util.Objects;
 import java.util.concurrent.Executor;
 import java.util.concurrent.Executors;
-import java.util.Objects;
 
 import javax.annotation.Nullable;
 
@@ -108,8 +107,8 @@ public class AudioStreamHeaderController extends BasePreferenceController
         mExecutor = Executors.newSingleThreadExecutor();
         mAudioStreamsHelper = new AudioStreamsHelper(Utils.getLocalBtManager(context));
         mLeBroadcastAssistant = mAudioStreamsHelper.getLeBroadcastAssistant();
-        mHysteresisModeFixAvailable = BluetoothUtils.isAudioSharingHysteresisModeFixAvailable(
-                context);
+        mHysteresisModeFixAvailable =
+                BluetoothUtils.isAudioSharingHysteresisModeFixAvailable(context);
     }
 
     @Override
@@ -160,18 +159,24 @@ public class AudioStreamHeaderController extends BasePreferenceController
         var unused =
                 ThreadUtils.postOnBackgroundThread(
                         () -> {
-                            var sourceState = state != null
-                                    ? getLocalSourceState(state)
-                                    : mAudioStreamsHelper.getConnectedBroadcastIdAndState(
-                                            mHysteresisModeFixAvailable).get(mBroadcastId);
+                            var sourceState =
+                                    state != null
+                                            ? getLocalSourceState(state)
+                                            : mAudioStreamsHelper
+                                                    .getConnectedBroadcastIdAndState(
+                                                            mHysteresisModeFixAvailable)
+                                                    .get(mBroadcastId);
 
                             String programInfo = null;
                             if (state != null) {
-                                programInfo = state.getSubgroupMetadata().stream()
-                                        .map(BluetoothLeAudioContentMetadata::getProgramInfo)
-                                        .filter(i -> i != null && !i.isEmpty())
-                                        .findFirst()
-                                        .orElse(null);
+                                programInfo =
+                                        state.getSubgroupMetadata().stream()
+                                                .map(
+                                                        BluetoothLeAudioContentMetadata
+                                                                ::getProgramInfo)
+                                                .filter(i -> i != null && !i.isEmpty())
+                                                .findFirst()
+                                                .orElse(null);
                             }
                             if (programInfo == null) {
                                 programInfo = mAudioStreamsHelper.getProgramInfo(mBroadcastId);
@@ -209,8 +214,7 @@ public class AudioStreamHeaderController extends BasePreferenceController
     }
 
     private String getLatestSummary(
-            @Nullable LocalBluetoothLeBroadcastSourceState state,
-            @Nullable String programInfo) {
+            @Nullable LocalBluetoothLeBroadcastSourceState state, @Nullable String programInfo) {
         if (state == null) {
             return AUDIO_STREAM_HEADER_NOT_LISTENING_SUMMARY;
         }
