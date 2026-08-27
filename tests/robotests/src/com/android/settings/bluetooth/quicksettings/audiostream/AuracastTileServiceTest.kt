@@ -17,6 +17,8 @@
 package com.android.settings.bluetooth.quicksettings.audiostream
 
 import android.app.Application
+import android.app.PendingIntent
+import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothDevice
 import android.bluetooth.BluetoothLeAudioContentMetadata
@@ -34,11 +36,13 @@ import android.service.quicksettings.TileService
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settings.testutils.MetricsRule
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant
 import com.android.settingslib.bluetooth.LocalBluetoothManager
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
+import com.android.settingslib.core.instrumentation.MetricsFeatureProvider
 import com.android.settingslib.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -50,10 +54,11 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
-import org.mockito.ArgumentMatchers.any
 import org.mockito.Mockito.atLeastOnce
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.verify
+import org.mockito.kotlin.any
+import org.mockito.kotlin.eq
 import org.mockito.kotlin.whenever
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
@@ -80,6 +85,7 @@ import org.robolectric.shadows.ShadowService
 class AuracastTileServiceTest {
 
     @get:Rule val mSetFlagsRule = SetFlagsRule()
+    @get:Rule val metricsRule = MetricsRule()
 
     private lateinit var context: Context
     private lateinit var controller: ServiceController<AuracastTileService>
@@ -267,6 +273,61 @@ class AuracastTileServiceTest {
 
     @Test
     @EnableFlags(FLAG_ENABLE_LE_AUDIO_SHARING)
+    fun onTileAdded_logsTileAdded() {
+        service.onTileAdded()
+
+        verify(metricsRule.metricsFeatureProvider)
+            .action(
+                eq(SettingsEnums.PAGE_UNKNOWN),
+                eq(SettingsEnums.QS_AURACAST_TILE_ADDED),
+                eq(SettingsEnums.PAGE_UNKNOWN),
+                eq(""),
+                eq(0),
+            )
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_LE_AUDIO_SHARING)
+    fun onTileRemoved_logsTileRemoved() {
+        service.onTileRemoved()
+
+        verify(metricsRule.metricsFeatureProvider)
+            .action(
+                eq(SettingsEnums.PAGE_UNKNOWN),
+                eq(SettingsEnums.QS_AURACAST_TILE_REMOVED),
+                eq(SettingsEnums.PAGE_UNKNOWN),
+                eq(""),
+                eq(0),
+            )
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_LE_AUDIO_SHARING)
+    fun onClick_logsTileClickedAndSetsSourceCategory() {
+        service.onClick()
+
+        // Verify the action itself is logged
+        verify(metricsRule.metricsFeatureProvider)
+            .action(
+                eq(SettingsEnums.PAGE_UNKNOWN),
+                eq(SettingsEnums.ACTION_QS_AURACAST_TILE_CLICK),
+                eq(SettingsEnums.PAGE_UNKNOWN),
+                eq(""),
+                eq(0),
+            )
+
+        // Verify that the launch activities capture has the extra source metrics category attached
+        val shadowApp = shadowOf(ApplicationProvider.getApplicationContext<Application>())
+        val startedIntent = shadowApp.nextStartedActivity
+        assertNotNull(startedIntent)
+        assertEquals(
+            SettingsEnums.ACTION_QS_AURACAST_TILE_CLICK,
+            startedIntent.getIntExtra(MetricsFeatureProvider.EXTRA_SOURCE_METRICS_CATEGORY, -1),
+        )
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_LE_AUDIO_SHARING)
     fun onStartListening_auracastStreamSynced_hasStreamName_setsListeningToStreamSubtitleAndActiveState() {
         val mockDevice = mock(BluetoothDevice::class.java)
         val mockReceiveState = mock(BluetoothLeBroadcastReceiveState::class.java)
@@ -401,6 +462,15 @@ class AuracastTileServiceTest {
         @Implementation
         fun startActivityAndCollapse(intent: Intent) {
             realTileService.startActivity(intent)
+        }
+
+        @Implementation
+        fun startActivityAndCollapse(pendingIntent: PendingIntent) {
+            try {
+                pendingIntent.send()
+            } catch (e: PendingIntent.CanceledException) {
+                // Ignore
+            }
         }
     }
 
