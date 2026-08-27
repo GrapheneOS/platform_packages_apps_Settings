@@ -2646,7 +2646,7 @@
       "screenKey": "api_dark_ui_mode",
       "prefKey": "prf_dark_theme_activated",
       "type": "AnyBoolean",
-      "purpose": "Allows users to enable and customize the system-wide dark theme, including options for forcing dark theme on unsupported apps and setting an automatic schedule. This screen is identical on device with: api_dark_ui_mode",
+      "purpose": "Whether the system dark theme is manually enabled",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "get": {
