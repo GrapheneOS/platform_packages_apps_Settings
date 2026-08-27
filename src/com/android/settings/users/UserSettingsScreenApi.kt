@@ -160,7 +160,7 @@ class UserSettingsScreenApi :
             type = AnyString,
             introducedVersion = API_CINNAMON_BUN,
         ) {
-            // TODO b/515703123 add sensitivity after review
+            sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             // System > Users > [edit guest name]
             get {
                 permissions(anyOf(MANAGE_USERS, CREATE_USERS, QUERY_USERS, GET_ACCOUNTS_PRIVILEGED))

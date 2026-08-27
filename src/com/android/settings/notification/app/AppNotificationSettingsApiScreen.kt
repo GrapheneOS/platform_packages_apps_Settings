@@ -142,6 +142,7 @@ class AppNotificationSettingsApiScreen :
             type = AnyString,
             introducedVersion = API_CINNAMON_BUN,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             flag { Flags.catalystMigration26q4() }
 
             get {

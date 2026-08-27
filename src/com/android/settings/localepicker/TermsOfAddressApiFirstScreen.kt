@@ -19,6 +19,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.localepicker.LocaleUtils.isTermsOfAddressAvailable
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -63,7 +64,7 @@ class TermsOfAddressApiFirstScreen :
                 },
             introducedVersion = API_CINNAMON_BUN,
         ) {
-            // TODO b/515703123 add sensitivity after review
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             // System > Languages & region > Choose how you're addressed
             get {
                 execute {
