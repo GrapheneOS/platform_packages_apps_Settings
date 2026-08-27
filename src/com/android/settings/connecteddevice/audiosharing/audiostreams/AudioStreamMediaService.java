@@ -21,6 +21,7 @@ import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssista
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState.PAUSED;
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState.PAUSED_BY_RECEIVER;
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState.STREAMING;
+import static android.app.settings.SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_DURATION;
 import static android.app.settings.SettingsEnums.ACTION_BROADCAST_SINK_CAPTION_ENABLED;
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.UNKNOWN_CHANNEL;
 
@@ -45,6 +46,7 @@ import android.os.Handler;
 import android.os.HandlerThread;
 import android.os.IBinder;
 import android.os.Process;
+import android.os.SystemClock;
 import android.util.Log;
 import android.view.KeyEvent;
 
@@ -95,6 +97,7 @@ public class AudioStreamMediaService extends Service {
     private static final int STATIC_PLAYBACK_DURATION = 100;
     private static final int STATIC_PLAYBACK_POSITION = 30;
     private static final int ZERO_PLAYBACK_SPEED = 0;
+    private static final int UNKNOWN_BROADCAST_ID = -1;
     @VisibleForTesting @Nullable AudioStreamCaptionController mCaptionController;
     @VisibleForTesting @Nullable BluetoothDevice mActiveDevice;
 
@@ -114,7 +117,7 @@ public class AudioStreamMediaService extends Service {
     // override this value. Otherwise, we raise the volume to 25 when the play button is clicked.
     @VisibleForTesting int mLatestPositiveVolume = 25;
     private boolean mHysteresisModeFixAvailable;
-    private int mBroadcastId;
+    private int mBroadcastId = UNKNOWN_BROADCAST_ID;
     private int mSourceId;
     private String mCurrentProgramInfo = "";
 
@@ -135,6 +138,7 @@ public class AudioStreamMediaService extends Service {
     @VisibleForTesting @Nullable BluetoothVolumeControl.Callback mVolumeControlCallback;
     @VisibleForTesting @Nullable MediaSession.Callback mMediaSessionCallback;
     private boolean mIsTogglingCaptionFromUmo = false;
+    private long mCaptionSessionStartTime = 0;
 
     @Override
     public void onCreate() {
@@ -217,6 +221,7 @@ public class AudioStreamMediaService extends Service {
                                                         );
                                                 }
                                                 mIsTogglingCaptionFromUmo = false;
+                                                updateCaptionSession();
                                                 updateMediaSession();
                                             });
                                         });
@@ -240,6 +245,7 @@ public class AudioStreamMediaService extends Service {
         getHandler()
                 .post(
                         () -> {
+                            stopAndLogCaptionSession();
                             if (mStateByDevice != null) {
                                 mStateByDevice.clear();
                                 mStateByDevice = null;
@@ -305,7 +311,7 @@ public class AudioStreamMediaService extends Service {
         Set<Integer> selectedChannelIndex = data.getSelectedChannelIndex();
 
         // Service not running yet.
-        if (mBroadcastId == 0) {
+        if (mBroadcastId == UNKNOWN_BROADCAST_ID) {
             Log.d(TAG, "handleIntentData(): sending " + data + " to handleInitialSetup()");
             handleInitialSetup(
                     broadcastId, device, state, sourceId, programInfo, selectedChannelIndex);
@@ -367,6 +373,7 @@ public class AudioStreamMediaService extends Service {
         startForeground(
                 NOTIFICATION_ID, buildNotification(token, resolvedProgramInfo, broadcastName));
         checkAndLogCaptionEnabledMetric(ENTRY_POINT_SETTINGS);
+        updateCaptionSession();
     }
 
     private void handleNewBroadcastId(
@@ -380,6 +387,7 @@ public class AudioStreamMediaService extends Service {
             Log.d(TAG, "handleNewBroadcastId() : decryption failed. Ignore.");
             return;
         }
+        stopAndLogCaptionSession();
         mBroadcastId = broadcastId;
         mSourceId = sourceId;
         mActiveDevice = device;
@@ -387,6 +395,7 @@ public class AudioStreamMediaService extends Service {
         mStateByDevice.put(device, state);
         cacheSelectedChannelIndex(selectedChannelIndex, device);
         updateMediaSessionAndNotify(device, sourceId, programInfo);
+        updateCaptionSession();
     }
 
     private void handleNewDeviceOrState(
@@ -955,6 +964,36 @@ public class AudioStreamMediaService extends Service {
                     ACTION_BROADCAST_SINK_CAPTION_ENABLED,
                     entryPoint
                 );
+        }
+    }
+
+    private void updateCaptionSession() {
+        boolean isCaptioningEnabled =
+                mCaptionController != null
+                        && mCaptionController.isLiveCaptionEnabled()
+                        && mBroadcastId != UNKNOWN_BROADCAST_ID;
+
+        if (isCaptioningEnabled) {
+            if (mCaptionSessionStartTime == 0) {
+                mCaptionSessionStartTime = SystemClock.elapsedRealtime();
+                Log.d(TAG, "Caption session started at " + mCaptionSessionStartTime);
+            }
+        } else {
+            stopAndLogCaptionSession();
+        }
+    }
+
+    private void stopAndLogCaptionSession() {
+        if (mCaptionSessionStartTime > 0) {
+            long durationMs = SystemClock.elapsedRealtime() - mCaptionSessionStartTime;
+            Log.d(TAG, "Logging Live Caption session duration: " + durationMs + " ms");
+
+            mMetricsFeatureProvider.action(
+                    getApplicationContext(),
+                    ACTION_BROADCAST_SINK_CAPTION_DURATION,
+                    (int) durationMs);
+
+            mCaptionSessionStartTime = 0;
         }
     }
 }
