@@ -16187,6 +16187,8 @@
     <string name="supervision_parent_apps_title">Your parent apps</string>
     <!-- Content description for the parent apps preference in the supervision dashboard. [CHAR LIMIT=NONE]-->
     <string name="supervision_parent_apps_link_content_description">Opens in a different app</string>
+    <!-- Content action description for the clickable preferences in the supervision dashboard. [CHAR LIMIT=NONE]-->
+    <string name="supervision_click_action_content_description">activate</string>
 
     <!-- Auth method chooser dialog title text. [CHAR LIMIT=80] -->
     <string name="supervision_approval_method_chooser_title">Choose a verification method</string>
