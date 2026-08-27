@@ -523,11 +523,12 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
 
                     // If already in SOURCE_ADDED, update summary if programInfo changed
                     if (existingPreference.getAudioStreamState() == AudioStreamState.SOURCE_ADDED) {
-                        String newProgramInfo = receiveState.getSubgroupMetadata().stream()
-                                .map(BluetoothLeAudioContentMetadata::getProgramInfo)
-                                .filter(i -> i != null && !i.isEmpty())
-                                .findFirst()
-                                .orElse(null);
+                        String newProgramInfo =
+                                receiveState.getSubgroupMetadata().stream()
+                                        .map(BluetoothLeAudioContentMetadata::getProgramInfo)
+                                        .filter(i -> i != null && !i.isEmpty())
+                                        .findFirst()
+                                        .orElse(null);
 
                         if (newProgramInfo != null
                                 && !newProgramInfo.equals(
@@ -662,14 +663,13 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
     }
 
     private void init() {
-        boolean isBtOn = mBluetoothManager != null
-                && mBluetoothManager.getBluetoothAdapter().isEnabled();
+        boolean isBtOn =
+                mBluetoothManager != null && mBluetoothManager.getBluetoothAdapter().isEnabled();
         boolean hasConnected =
                 AudioStreamsHelper.getCachedBluetoothDeviceInSharingOrLeConnected(mBluetoothManager)
                         .isPresent();
         Set<ComponentName> screenReaderServices = getEnabledScreenReaderServices(mContext);
-        boolean canScan =
-                Flags.enableLeAudioSharingDiscoveryFirst() ? isBtOn : hasConnected;
+        boolean canScan = Flags.enableLeAudioSharingDiscoveryFirst() ? isBtOn : hasConnected;
         if (canScan && screenReaderServices.isEmpty()) {
             startScanningIfNeeded();
             AudioSharingUtils.postOnMainThread(
