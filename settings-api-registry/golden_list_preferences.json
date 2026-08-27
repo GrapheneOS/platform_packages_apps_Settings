@@ -1,24 +1,10 @@
 [
   {
-    "preference_key": "KEY_COLOR_FILTER_ENABLED",
-    "file_name": "ColorFilterApiScreen.kt",
-    "screen_key": "api_color_filter_settings",
+    "preference_key": "accessibility_allow_diagonal_scrolling",
+    "screen_key": "magnification_preference_screen",
+    "file_name": "AllowDiagonalScrollingSwitchPreference.kt",
     "writable": true,
     "type": "boolean"
-  },
-  {
-    "preference_key": "KEY_COLOR_FILTER_HUE",
-    "file_name": "ColorFilterApiScreen.kt",
-    "screen_key": "api_color_filter_settings",
-    "writable": true,
-    "type": "integer"
-  },
-  {
-    "preference_key": "KEY_COLOR_FILTER_INTENSITY",
-    "file_name": "ColorFilterApiScreen.kt",
-    "screen_key": "api_color_filter_settings",
-    "writable": true,
-    "type": "integer"
   },
   {
     "preference_key": "accessibility_autoclick_cursor_area_size",
@@ -406,20 +392,6 @@
     "type": "boolean"
   },
   {
-    "preference_key": "dark_ui_activated",
-    "screen_key": "dark_ui_mode",
-    "file_name": "DarkModeMainSwitchPreference.kt",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
-    "preference_key": "dark_ui_auto_mode",
-    "screen_key": "dark_ui_mode",
-    "file_name": "DarkModeSchedulePreference.kt",
-    "writable": true,
-    "type": "string"
-  },
-  {
     "preference_key": "device_state_interact_across_profiles_settings_switch",
     "screen_key": "special_access_interact_across_profiles_app_detail",
     "file_name": "InteractAcrossProfilesMainSwitch.kt",
@@ -588,6 +560,13 @@
     "type": "integer"
   },
   {
+    "preference_key": "last_used_time",
+    "file_name": "RecentAppsApiScreen.kt",
+    "screen_key": "recently_opened_apps_screen",
+    "writable": false,
+    "type": "string"
+  },
+  {
     "preference_key": "location_main_switch",
     "screen_key": "location_settings",
     "file_name": "LocationMainSwitch.kt",
@@ -700,6 +679,13 @@
     "type": "boolean"
   },
   {
+    "preference_key": "prf_2g_network_protection_enabled",
+    "file_name": "MobileNetworkScreenApi.kt",
+    "screen_key": "api_mobile_network_pref_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
     "preference_key": "prf_accessibility_control_timeout",
     "file_name": "ActionTimeoutApiScreen.kt",
     "screen_key": "api_accessibility_control_timeout_preference_fragment",
@@ -738,6 +724,13 @@
     "preference_key": "prf_allow_app_notification_enabled",
     "file_name": "AppNotificationSettingsApiScreen.kt",
     "screen_key": "app_notifications",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "prf_allow_edit_network_enabled",
+    "file_name": "WifiDetailsScreenApi.kt",
+    "screen_key": "wifi_details_settings",
     "writable": true,
     "type": "boolean"
   },
@@ -945,6 +938,27 @@
     "type": "enum<DaltonizerMode>"
   },
   {
+    "preference_key": "prf_color_filter_enabled",
+    "file_name": "ColorFilterApiScreen.kt",
+    "screen_key": "api_color_filter_settings",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "prf_color_filter_hue",
+    "file_name": "ColorFilterApiScreen.kt",
+    "screen_key": "api_color_filter_settings",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "prf_color_filter_intensity",
+    "file_name": "ColorFilterApiScreen.kt",
+    "screen_key": "api_color_filter_settings",
+    "writable": true,
+    "type": "integer"
+  },
+  {
     "preference_key": "prf_color_mode",
     "file_name": "ColorModeApiScreen.kt",
     "screen_key": "api_color_mode_settings",
@@ -964,6 +978,20 @@
     "screen_key": "more_security_privacy_settings",
     "writable": true,
     "type": "boolean"
+  },
+  {
+    "preference_key": "prf_dark_theme_activated",
+    "file_name": "DarkModeApiFirstScreen.kt",
+    "screen_key": "api_dark_ui_mode",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "prf_dark_theme_auto_mode",
+    "file_name": "DarkModeApiFirstScreen.kt",
+    "screen_key": "api_dark_ui_mode",
+    "writable": true,
+    "type": "enum<DarkThemeAutoMode>"
   },
   {
     "preference_key": "prf_dark_theme_end_time",
@@ -1325,35 +1353,35 @@
   {
     "preference_key": "prf_mouse_keys_acceleration",
     "file_name": "MouseKeysApiScreen.kt",
-    "screen_key": "mouse_keys_main_page",
+    "screen_key": "mouse_keys",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "prf_mouse_keys_enabled",
     "file_name": "MouseKeysApiScreen.kt",
-    "screen_key": "mouse_keys_main_page",
+    "screen_key": "mouse_keys",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "prf_mouse_keys_max_speed",
     "file_name": "MouseKeysApiScreen.kt",
-    "screen_key": "mouse_keys_main_page",
+    "screen_key": "mouse_keys",
     "writable": true,
     "type": "integer"
   },
   {
     "preference_key": "prf_mouse_keys_shortcut_enabled",
     "file_name": "MouseKeysApiScreen.kt",
-    "screen_key": "mouse_keys_main_page",
+    "screen_key": "mouse_keys",
     "writable": true,
     "type": "boolean"
   },
   {
     "preference_key": "prf_mouse_keys_use_primary_keys_enabled",
     "file_name": "MouseKeysApiScreen.kt",
-    "screen_key": "mouse_keys_main_page",
+    "screen_key": "mouse_keys",
     "writable": true,
     "type": "boolean"
   },
@@ -1377,6 +1405,13 @@
     "screen_key": "api_sim_status",
     "writable": false,
     "type": "string"
+  },
+  {
+    "preference_key": "prf_network_usage",
+    "file_name": "WifiDetailsScreenApi.kt",
+    "screen_key": "wifi_details_settings",
+    "writable": true,
+    "type": "enum<NetworkUsage>"
   },
   {
     "preference_key": "prf_next_scheduled_time_zone_offset_change",
@@ -1659,6 +1694,13 @@
     "type": "boolean"
   },
   {
+    "preference_key": "prf_security",
+    "file_name": "WifiDetailsScreenApi.kt",
+    "screen_key": "wifi_details_settings",
+    "writable": false,
+    "type": "string"
+  },
+  {
     "preference_key": "prf_serial_number",
     "file_name": "HardwareInfoApiScreen.kt",
     "screen_key": "api_device_model",
@@ -1671,6 +1713,13 @@
     "screen_key": "api_sim_status",
     "writable": false,
     "type": "enum<SimServiceState>"
+  },
+  {
+    "preference_key": "prf_share_network_enabled",
+    "file_name": "WifiDetailsScreenApi.kt",
+    "screen_key": "wifi_details_settings",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "prf_show_snooze_options_enabled",
@@ -1937,6 +1986,13 @@
     "screen_key": "api_sim_status",
     "writable": false,
     "type": "enum<SimNetworkType>"
+  },
+  {
+    "preference_key": "prf_wifi_ip_address",
+    "file_name": "MyDeviceInfoApiFirstScreen.kt",
+    "screen_key": "api_my_device_info_pref_screen",
+    "writable": false,
+    "type": "string"
   },
   {
     "preference_key": "prf_wifi_privacy_send_device_name_enabled",
