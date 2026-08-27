@@ -185,7 +185,7 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
                     public void onError(CreateCredentialException e) {
                         if (e instanceof CreateCredentialNoCreateOptionException) {
                             Log.w(TAG, "No credential manager available to save the PIN.");
-                            Toast.makeText(appContext, R.string.sim_pin_saving_no_password_manager,
+                            Toast.makeText(appContext, R.string.sim_pin_saving_generic_error,
                                     Toast.LENGTH_SHORT).show();
                         } else if (e instanceof CreateCredentialCancellationException) {
                             Log.d(TAG, "User cancelled saving PIN to Credential Manager.");
