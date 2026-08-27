@@ -26,6 +26,7 @@ import android.app.appfunctions.AppFunctionService
 import android.app.appfunctions.ExecuteAppFunctionRequest
 import android.app.appfunctions.ExecuteAppFunctionResponse
 import android.app.appsearch.GenericDocument
+import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.pm.SigningInfo
 import android.content.res.Configuration
@@ -50,6 +51,7 @@ import com.android.settings.metrics.AppFunctionMetricsLogger
 import com.android.settings.metrics.toMetricsId
 import com.android.settings.utils.getLocale
 import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
+import com.android.settingslib.metadata.SettingsApiCallerSourceContext
 import java.util.Locale
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -216,7 +218,12 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
         // we always release the mutex, log metrics, and invoke the callback (preventing client
         // hangs). Inside, we use a cancellable coroutineScope to still support client-triggered
         // cancellation (via cancellationSignal) and timeouts (via withTimeout).
-        backgroundScope.launch(NonCancellable) {
+        backgroundScope.launch(
+            NonCancellable +
+                SettingsApiCallerSourceContext(
+                    SettingsEnums.SETTINGS_API_CALLER_SOURCE_APP_FUNCTION
+                )
+        ) {
             Trace.beginAsyncSection("DeviceStateAppFunction ${request.functionIdentifier}", 0)
             Log.d(TAG, "device state app function ${request.functionIdentifier} called.")
             if (!aggregators.containsKey(appFunctionType)) {
