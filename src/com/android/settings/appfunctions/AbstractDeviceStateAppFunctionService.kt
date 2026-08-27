@@ -41,7 +41,6 @@ import com.android.settings.appfunctions.executors.AndroidApiStateProviderExecut
 import com.android.settings.appfunctions.executors.AndroidApiStateSetterExecutor
 import com.android.settings.appfunctions.executors.CatalystStateGetterExecutor
 import com.android.settings.appfunctions.executors.CatalystStateGetterV2Executor
-import com.android.settings.appfunctions.executors.CatalystStateMetadataProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateMetadataV2ProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateSetterExecutor
@@ -239,6 +238,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                         "the device is locked.",
                 )
             )
+            return
         }
 
         // Use NonCancellable to ensure that once execution starts, it runs to completion

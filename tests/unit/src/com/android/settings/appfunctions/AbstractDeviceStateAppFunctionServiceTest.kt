@@ -16,16 +16,20 @@
 
 package com.android.settings.appfunctions
 
+import android.app.KeyguardManager
 import android.app.appfunctions.AppFunctionException
 import android.app.appfunctions.ExecuteAppFunctionRequest
 import android.app.appfunctions.ExecuteAppFunctionResponse
+import android.app.appsearch.GenericDocument
 import android.content.Context
+import android.content.ContextWrapper
 import android.content.pm.SigningInfo
 import android.os.CancellationSignal
 import android.os.OutcomeReceiver
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.appfunctions.executors.DeviceStateExecutor
+import com.android.settings.appfunctions.executors.DeviceStateExecutorResult
 import com.android.settings.metrics.toMetricsId
 import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
 import com.google.common.truth.Truth.assertThat
@@ -33,6 +37,7 @@ import java.util.Locale
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
@@ -41,10 +46,13 @@ import org.junit.runner.RunWith
 import org.mockito.Mock
 import org.mockito.Mockito.doAnswer
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.verifyNoMoreInteractions
 import org.mockito.junit.MockitoJUnit
 import org.mockito.kotlin.any
 import org.mockito.kotlin.anyOrNull
+import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.eq
+import org.mockito.kotlin.mock
 import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
@@ -60,19 +68,41 @@ class AbstractDeviceStateAppFunctionServiceTest {
 
     private lateinit var service: TestDeviceStateAppFunctionService
 
+    private class TestExecutor : DeviceStateExecutor {
+        val executedLatch = CountDownLatch(1)
+        var executeCalled = false
+
+        override suspend fun execute(
+            appFunctionType: DeviceStateAppFunctionType,
+            params: GenericDocument?,
+        ): DeviceStateExecutorResult {
+            executeCalled = true
+            executedLatch.countDown()
+            return DeviceStateProviderExecutorResult(emptyList())
+        }
+    }
+
     // Test implementation of the abstract class that allows injecting mocks
     private class TestDeviceStateAppFunctionService(
         override val deviceStateProviderExecutors: List<DeviceStateExecutor>,
         private val logger: AppFunctionMetricsLoggerInterface,
+        context: Context = createDeviceStateContext(isDeviceLocked = false),
     ) : AbstractDeviceStateAppFunctionService() {
         override val metricsLogger: AppFunctionMetricsLoggerInterface
             get() = logger
 
         override var executionTimeoutMs: Long = 30000L
 
+        override val aggregators: Map<DeviceStateAppFunctionType, DeviceStateAggregator> by lazy {
+            mapOf(
+                DeviceStateAppFunctionType.GET_UNCATEGORIZED to deviceStateProviderAggregator,
+                DeviceStateAppFunctionType.GET_STORAGE to deviceStateProviderAggregator,
+            )
+        }
+
         init {
             // Attach a base context to allow applicationContext to be used
-            attachBaseContext(ApplicationProvider.getApplicationContext<Context>())
+            attachBaseContext(context)
         }
     }
 
@@ -143,6 +173,186 @@ class AbstractDeviceStateAppFunctionServiceTest {
                 any(),
                 eq(service.applicationContext),
             )
+    }
+
+    @Test
+    fun onExecuteFunction_deviceLocked_logsError() {
+        val testExecutor = TestExecutor()
+        val lockedService =
+            TestDeviceStateAppFunctionService(
+                listOf(testExecutor),
+                mockMetricsLogger,
+                createDeviceStateContext(isDeviceLocked = true),
+            )
+        lockedService.onCreate()
+
+        val request =
+            ExecuteAppFunctionRequest.Builder("test.package", "getUncategorizedDeviceState").build()
+        val latch = CountDownLatch(1)
+        doAnswer {
+                latch.countDown()
+                null
+            }
+            .whenever(mockCallback)
+            .onError(any())
+
+        lockedService.onExecuteFunction(
+            request,
+            "test.package",
+            SigningInfo(),
+            CancellationSignal(),
+            mockCallback,
+        )
+        assertTrue("Callback timed out", latch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS))
+
+        assertFalse(
+            "Provider must not execute when device is locked",
+            testExecutor.executedLatch.await(500, TimeUnit.MILLISECONDS),
+        )
+        assertThat(testExecutor.executeCalled).isFalse()
+
+        val captor = argumentCaptor<AppFunctionException>()
+        verify(mockCallback).onError(captor.capture())
+        assertThat(captor.firstValue.errorCode).isEqualTo(AppFunctionException.ERROR_DENIED)
+        assertThat(captor.firstValue.errorMessage)
+            .isEqualTo(
+                "Attempting to execute a device state app function while the device is locked."
+            )
+        verifyNoMoreInteractions(mockCallback)
+
+        verify(mockMetricsLogger)
+            .logAppFunctionError(
+                "test.package",
+                AppFunctionException.ERROR_DENIED,
+                lockedService.applicationContext,
+                DeviceStateAppFunctionType.GET_UNCATEGORIZED.toMetricsId(),
+            )
+        verifyNoMoreInteractions(mockMetricsLogger)
+    }
+
+    @Test
+    fun onExecuteFunction_deviceLocked_requestInitiatedWhileUnlockedTrue_executesFunction() {
+        val testExecutor = TestExecutor()
+        val lockedService =
+            TestDeviceStateAppFunctionService(
+                listOf(testExecutor),
+                mockMetricsLogger,
+                createDeviceStateContext(isDeviceLocked = true),
+            )
+        lockedService.onCreate()
+
+        val innerParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyBoolean("requestInitiatedWhileUnlocked", true)
+                .build()
+        val topLevelParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("getUncategorizedDeviceStateParams", innerParams)
+                .build()
+        val request =
+            ExecuteAppFunctionRequest.Builder("test.package", "getUncategorizedDeviceState")
+                .setParameters(topLevelParams)
+                .build()
+
+        val latch = CountDownLatch(1)
+        doAnswer {
+                latch.countDown()
+                null
+            }
+            .whenever(mockCallback)
+            .onResult(any())
+
+        lockedService.onExecuteFunction(
+            request,
+            "test.package",
+            SigningInfo(),
+            CancellationSignal(),
+            mockCallback,
+        )
+        assertTrue("Callback timed out", latch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS))
+
+        assertTrue(
+            "Provider must execute when request was initiated while unlocked",
+            testExecutor.executedLatch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS),
+        )
+        assertThat(testExecutor.executeCalled).isTrue()
+
+        verify(mockCallback).onResult(any())
+        verifyNoMoreInteractions(mockCallback)
+
+        verify(mockMetricsLogger)
+            .logAppFunction(
+                eq(DeviceStateAppFunctionType.GET_UNCATEGORIZED.toMetricsId()),
+                eq("test.package"),
+                any(),
+                eq(lockedService.applicationContext),
+            )
+    }
+
+    @Test
+    fun onExecuteFunction_deviceLocked_requestInitiatedWhileUnlockedFalse_logsError() {
+        val testExecutor = TestExecutor()
+        val lockedService =
+            TestDeviceStateAppFunctionService(
+                listOf(testExecutor),
+                mockMetricsLogger,
+                createDeviceStateContext(isDeviceLocked = true),
+            )
+        lockedService.onCreate()
+
+        val innerParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyBoolean("requestInitiatedWhileUnlocked", false)
+                .build()
+        val topLevelParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("getUncategorizedDeviceStateParams", innerParams)
+                .build()
+        val request =
+            ExecuteAppFunctionRequest.Builder("test.package", "getUncategorizedDeviceState")
+                .setParameters(topLevelParams)
+                .build()
+
+        val latch = CountDownLatch(1)
+        doAnswer {
+                latch.countDown()
+                null
+            }
+            .whenever(mockCallback)
+            .onError(any())
+
+        lockedService.onExecuteFunction(
+            request,
+            "test.package",
+            SigningInfo(),
+            CancellationSignal(),
+            mockCallback,
+        )
+        assertTrue("Callback timed out", latch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS))
+
+        assertFalse(
+            "Provider must not execute when device is locked",
+            testExecutor.executedLatch.await(500, TimeUnit.MILLISECONDS),
+        )
+        assertThat(testExecutor.executeCalled).isFalse()
+
+        val captor = argumentCaptor<AppFunctionException>()
+        verify(mockCallback).onError(captor.capture())
+        assertThat(captor.firstValue.errorCode).isEqualTo(AppFunctionException.ERROR_DENIED)
+        assertThat(captor.firstValue.errorMessage)
+            .isEqualTo(
+                "Attempting to execute a device state app function while the device is locked."
+            )
+        verifyNoMoreInteractions(mockCallback)
+
+        verify(mockMetricsLogger)
+            .logAppFunctionError(
+                "test.package",
+                AppFunctionException.ERROR_DENIED,
+                lockedService.applicationContext,
+                DeviceStateAppFunctionType.GET_UNCATEGORIZED.toMetricsId(),
+            )
+        verifyNoMoreInteractions(mockMetricsLogger)
     }
 
     @Test
@@ -457,5 +667,17 @@ class AbstractDeviceStateAppFunctionServiceTest {
         private const val FUNCTION_GET_UNCATEGORIZED = "getUncategorizedDeviceState"
         private const val FUNCTION_GET_STORAGE = "getStorageDeviceState"
         private const val LATCH_TIMEOUT_SECONDS = 20L
+
+        private fun createDeviceStateContext(isDeviceLocked: Boolean): Context {
+            val mockKeyguardManager = mock<KeyguardManager>()
+            whenever(mockKeyguardManager.isDeviceLocked).thenReturn(isDeviceLocked)
+            return object : ContextWrapper(ApplicationProvider.getApplicationContext()) {
+                override fun getSystemService(name: String): Any? =
+                    if (name == KEYGUARD_SERVICE) mockKeyguardManager
+                    else super.getSystemService(name)
+
+                override fun getApplicationContext(): Context = this
+            }
+        }
     }
 }
