@@ -25,6 +25,7 @@ import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeBroadcastAssistant;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
+import android.bluetooth.BluetoothProfile;
 import android.content.Context;
 import android.util.Log;
 import android.util.Pair;
@@ -41,8 +42,12 @@ import com.android.settings.R;
 import com.android.settings.bluetooth.Utils;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.overlay.FeatureFactory;
+import com.android.settingslib.bluetooth.BluetoothCallback;
+import com.android.settingslib.bluetooth.BluetoothEventManager;
 import com.android.settingslib.bluetooth.BluetoothUtils;
+import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
+import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 import com.android.settingslib.utils.ThreadUtils;
 import com.android.settingslib.widget.ActionButtonsPreference;
@@ -53,7 +58,7 @@ import java.util.concurrent.Executor;
 import java.util.concurrent.Executors;
 
 public class AudioStreamButtonController extends BasePreferenceController
-        implements DefaultLifecycleObserver {
+        implements DefaultLifecycleObserver, BluetoothCallback {
     private static final String TAG = "AudioStreamButtonController";
     private static final String KEY = "audio_stream_button";
     private static final int SOURCE_ORIGIN_BT_API =
@@ -118,6 +123,8 @@ public class AudioStreamButtonController extends BasePreferenceController
             };
 
     private final Executor mExecutor;
+    private final @Nullable LocalBluetoothManager mBluetoothManager;
+    private final @Nullable BluetoothEventManager mEventManager;
     private final AudioStreamsHelper mAudioStreamsHelper;
     private final @Nullable LocalBluetoothLeBroadcastAssistant mLeBroadcastAssistant;
     private final MetricsFeatureProvider mMetricsFeatureProvider;
@@ -129,7 +136,9 @@ public class AudioStreamButtonController extends BasePreferenceController
     public AudioStreamButtonController(Context context, String preferenceKey) {
         super(context, preferenceKey);
         mExecutor = Executors.newSingleThreadExecutor();
-        mAudioStreamsHelper = new AudioStreamsHelper(Utils.getLocalBtManager(context));
+        mBluetoothManager = Utils.getLocalBtManager(context);
+        mEventManager = mBluetoothManager != null ? mBluetoothManager.getEventManager() : null;
+        mAudioStreamsHelper = new AudioStreamsHelper(mBluetoothManager);
         mLeBroadcastAssistant = mAudioStreamsHelper.getLeBroadcastAssistant();
         mHysteresisModeFixAvailable =
                 BluetoothUtils.isAudioSharingHysteresisModeFixAvailable(context);
@@ -143,6 +152,9 @@ public class AudioStreamButtonController extends BasePreferenceController
             return;
         }
         mLeBroadcastAssistant.registerServiceCallBack(mExecutor, mBroadcastAssistantCallback);
+        if (mEventManager != null) {
+            mEventManager.registerCallback(this);
+        }
     }
 
     @Override
@@ -152,6 +164,44 @@ public class AudioStreamButtonController extends BasePreferenceController
             return;
         }
         mLeBroadcastAssistant.unregisterServiceCallBack(mBroadcastAssistantCallback);
+        if (mEventManager != null) {
+            mEventManager.unregisterCallback(this);
+        }
+    }
+
+    @Override
+    public void onProfileConnectionStateChanged(
+            @NonNull CachedBluetoothDevice cachedDevice, int state, int bluetoothProfile) {
+        if (bluetoothProfile == BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT
+                || bluetoothProfile == BluetoothProfile.LE_AUDIO) {
+            var unused = ThreadUtils.postOnBackgroundThread(this::updateButton);
+        }
+    }
+
+    @Override
+    public void onAclConnectionStateChanged(
+            @NonNull CachedBluetoothDevice cachedDevice, int state) {
+        if (isLeAudioDevice(cachedDevice)) {
+            var unused = ThreadUtils.postOnBackgroundThread(this::updateButton);
+        }
+    }
+
+    private boolean isLeAudioDevice(@NonNull CachedBluetoothDevice cachedDevice) {
+        return cachedDevice.getProfiles().stream()
+                .anyMatch(
+                        profile ->
+                                profile.getProfileId()
+                                                == BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT
+                                        || profile.getProfileId() == BluetoothProfile.LE_AUDIO);
+    }
+
+    @Override
+    public void onActiveDeviceChanged(
+            @Nullable CachedBluetoothDevice activeDevice, int bluetoothProfile) {
+        if (bluetoothProfile == BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT
+                || bluetoothProfile == BluetoothProfile.LE_AUDIO) {
+            var unused = ThreadUtils.postOnBackgroundThread(this::updateButton);
+        }
     }
 
     @Override
