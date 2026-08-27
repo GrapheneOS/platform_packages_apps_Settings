@@ -31,6 +31,15 @@ flag {
   bug: "505638004"
 }
 
+
+flag {
+  name: "catalyst_migration_27q1"
+  namespace: "android_settings"
+  description: "Flag for Settings API migration for 27Q1"
+  bug: "553380576"
+}
+
+
 flag {
   name: "catalyst_migration_27q2"
   namespace: "android_settings"
