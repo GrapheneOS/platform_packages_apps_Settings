@@ -36,9 +36,9 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyBoolean;
-import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
@@ -54,13 +54,10 @@ import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
-import android.bluetooth.BluetoothManager;
 import android.bluetooth.BluetoothProfile;
-import android.bluetooth.BluetoothStatusCodes;
 import android.content.ComponentName;
 import android.content.Context;
 import android.os.Looper;
-import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.view.View;
@@ -102,7 +99,6 @@ import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
-import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.androidx.fragment.FragmentController;
 
 import java.util.ArrayList;
@@ -112,17 +108,15 @@ import java.util.Map;
 @RunWith(RobolectricTestRunner.class)
 @Config(
         shadows = {
-                ShadowBluetoothUtils.class,
-                ShadowAudioStreamsHelper.class,
-                ShadowAudioStreamScanHelper.class,
-                ShadowThreadUtils.class,
-                ShadowAlertDialogCompat.class,
+            ShadowBluetoothUtils.class,
+            ShadowAudioStreamsHelper.class,
+            ShadowAudioStreamScanHelper.class,
+            ShadowThreadUtils.class,
+            ShadowAlertDialogCompat.class,
         })
 public class AudioStreamsProgressCategoryControllerTest {
-    @Rule
-    public final MockitoRule mMockitoRule = MockitoJUnit.rule();
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+    @Rule public final MockitoRule mMockitoRule = MockitoJUnit.rule();
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final String VALID_METADATA =
             "BLUETOOTH:UUID:184F;BN:VGVzdA==;AT:1;AD:00A1A1A1A1A1;BI:1E240;BC:VGVzdENvZGU=;"
@@ -133,34 +127,21 @@ public class AudioStreamsProgressCategoryControllerTest {
     private static final int NEWLY_FOUND_BROADCAST_ID = 3;
     private static final String BROADCAST_NAME_1 = "name_1";
     private static final String BROADCAST_NAME_2 = "name_2";
-    private static final byte[] BROADCAST_CODE = new byte[]{1};
+    private static final byte[] BROADCAST_CODE = new byte[] {1};
     private final Context mContext = spy(ApplicationProvider.getApplicationContext());
-    @Mock
-    private LocalBluetoothManager mLocalBtManager;
-    @Mock
-    private LocalBluetoothProfileManager mLocalBtProfileManager;
-    @Mock
-    private LocalBluetoothAdapter mLocalBluetoothAdapter;
-    @Mock
-    private BluetoothEventManager mBluetoothEventManager;
-    @Mock
-    private AccessibilityManager mAccessibilityManager;
-    @Mock
-    private PreferenceScreen mScreen;
-    @Mock
-    private AudioStreamsHelper mAudioStreamsHelper;
-    @Mock
-    private AudioStreamScanHelper mAudioStreamScanHelper;
-    @Mock
-    private LocalBluetoothLeBroadcastAssistant mLeBroadcastAssistant;
-    @Mock
-    private BluetoothLeBroadcastMetadata mMetadata;
-    @Mock
-    private CachedBluetoothDevice mDevice;
-    @Mock
-    private AudioStreamsProgressCategoryPreference mPreference;
-    @Mock
-    private BluetoothDevice mSourceDevice;
+    @Mock private LocalBluetoothManager mLocalBtManager;
+    @Mock private LocalBluetoothProfileManager mLocalBtProfileManager;
+    @Mock private LocalBluetoothAdapter mLocalBluetoothAdapter;
+    @Mock private BluetoothEventManager mBluetoothEventManager;
+    @Mock private AccessibilityManager mAccessibilityManager;
+    @Mock private PreferenceScreen mScreen;
+    @Mock private AudioStreamsHelper mAudioStreamsHelper;
+    @Mock private AudioStreamScanHelper mAudioStreamScanHelper;
+    @Mock private LocalBluetoothLeBroadcastAssistant mLeBroadcastAssistant;
+    @Mock private BluetoothLeBroadcastMetadata mMetadata;
+    @Mock private CachedBluetoothDevice mDevice;
+    @Mock private AudioStreamsProgressCategoryPreference mPreference;
+    @Mock private BluetoothDevice mSourceDevice;
     private Lifecycle mLifecycle;
     private LifecycleOwner mLifecycleOwner;
     private Fragment mFragment;
@@ -173,6 +154,8 @@ public class AudioStreamsProgressCategoryControllerTest {
         ShadowAudioStreamScanHelper.setUseMock(mAudioStreamScanHelper);
         when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(mLeBroadcastAssistant);
         when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(emptyMap());
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
         when(mLeBroadcastAssistant.isProfileReady()).thenReturn(true);
         mSetFlagsRule.disableFlags(FLAG_AUDIO_SHARING_HYSTERESIS_MODE_FIX);
 
@@ -181,8 +164,8 @@ public class AudioStreamsProgressCategoryControllerTest {
         when(mLocalBluetoothAdapter.isEnabled()).thenReturn(true);
         when(mLocalBtManager.getEventManager()).thenReturn(mBluetoothEventManager);
         when(mLocalBtManager.getProfileManager()).thenReturn(mLocalBtProfileManager);
-        when(mContext.getSystemService(AccessibilityManager.class)).thenReturn(
-                mAccessibilityManager);
+        when(mContext.getSystemService(AccessibilityManager.class))
+                .thenReturn(mAccessibilityManager);
 
         when(mScreen.findPreference(anyString())).thenReturn(mPreference);
 
@@ -461,8 +444,9 @@ public class AudioStreamsProgressCategoryControllerTest {
         TextView subtitle2 = dialog.findViewById(R.id.dialog_subtitle_2);
         assertThat(subtitle2).isNotNull();
         assertThat(subtitle2.getText())
-                .isEqualTo(mContext.getString(
-                        R.string.audio_streams_dialog_turn_off_talkback_subtitle));
+                .isEqualTo(
+                        mContext.getString(
+                                R.string.audio_streams_dialog_turn_off_talkback_subtitle));
         View leftButton = dialog.findViewById(android.R.id.button2);
         assertThat(leftButton).isNotNull();
         assertThat(leftButton.getVisibility()).isEqualTo(View.VISIBLE);
@@ -506,9 +490,7 @@ public class AudioStreamsProgressCategoryControllerTest {
     @Test
     public void testDeviceConnectionStateChanged_otherProfile_doesNothing() {
         mController.mBluetoothCallback.onProfileConnectionStateChanged(
-                mDevice,
-                BluetoothAdapter.STATE_CONNECTED,
-                BluetoothProfile.A2DP);
+                mDevice, BluetoothAdapter.STATE_CONNECTED, BluetoothProfile.A2DP);
 
         verify(mController.mExecutor, never()).execute(any());
     }
@@ -607,6 +589,8 @@ public class AudioStreamsProgressCategoryControllerTest {
         when(mMetadata.getBroadcastName()).thenReturn(BROADCAST_NAME_2);
         when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(mMetadata);
         when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(Map.of(mSourceDevice, list));
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(ALREADY_CONNECTED_BROADCAST_ID, STREAMING));
 
         // Handle already connected source in onStart
         mController.displayPreference(mScreen);
@@ -699,6 +683,8 @@ public class AudioStreamsProgressCategoryControllerTest {
         when(data.getProgramInfo()).thenReturn("Initial Program Info");
         list.add(connected);
         when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(Map.of(mSourceDevice, list));
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(ALREADY_CONNECTED_BROADCAST_ID, STREAMING));
         when(mAudioStreamsHelper.getProgramInfo(ALREADY_CONNECTED_BROADCAST_ID))
                 .thenReturn("Different Info");
         when(mDevice.getDevice()).thenReturn(mSourceDevice);
@@ -903,6 +889,8 @@ public class AudioStreamsProgressCategoryControllerTest {
                 createConnectedMock(ALREADY_CONNECTED_BROADCAST_ID);
         when(mAudioStreamsHelper.getAllSourcesByDevice())
                 .thenReturn(Map.of(mSourceDevice, List.of(connected)));
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(ALREADY_CONNECTED_BROADCAST_ID, STREAMING));
         // Handle source already connected in onStart
         mController.displayPreference(mScreen);
         mController.onStart(mLifecycleOwner);
@@ -982,8 +970,8 @@ public class AudioStreamsProgressCategoryControllerTest {
         shadowOf(Looper.getMainLooper()).idle();
 
         // A new source found is lost, but the source is still connected
-        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean())).thenReturn(
-                Map.of(NEWLY_FOUND_BROADCAST_ID, STREAMING));
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(NEWLY_FOUND_BROADCAST_ID, STREAMING));
         mController.handleSourceLost(NEWLY_FOUND_BROADCAST_ID);
         shadowOf(Looper.getMainLooper()).idle();
 
@@ -1014,6 +1002,8 @@ public class AudioStreamsProgressCategoryControllerTest {
                 createConnectedMock(ALREADY_CONNECTED_BROADCAST_ID);
         when(mAudioStreamsHelper.getAllSourcesByDevice())
                 .thenReturn(Map.of(mSourceDevice, List.of(connected)));
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(ALREADY_CONNECTED_BROADCAST_ID, STREAMING));
 
         // Handle connected source in onStart
         mController.displayPreference(mScreen);
@@ -1022,6 +1012,8 @@ public class AudioStreamsProgressCategoryControllerTest {
 
         // The connect source is no longer connected
         when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(emptyMap());
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
         mController.handleSourceRemoved();
         shadowOf(Looper.getMainLooper()).idle();
 
@@ -1058,6 +1050,8 @@ public class AudioStreamsProgressCategoryControllerTest {
                 createConnectedMock(ALREADY_CONNECTED_BROADCAST_ID);
         when(mAudioStreamsHelper.getAllSourcesByDevice())
                 .thenReturn(Map.of(mSourceDevice, List.of(connected)));
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(ALREADY_CONNECTED_BROADCAST_ID, STREAMING));
 
         // Handle connected source in onStart
         mController.displayPreference(mScreen);
@@ -1271,16 +1265,16 @@ public class AudioStreamsProgressCategoryControllerTest {
 
     @Test
     public void testGetStateHandler_AddSourceWaitForResponseState() {
-        AudioStreamStateHandler handler = getStateHandler(
-                AudioStreamState.ADD_SOURCE_WAIT_FOR_RESPONSE);
+        AudioStreamStateHandler handler =
+                getStateHandler(AudioStreamState.ADD_SOURCE_WAIT_FOR_RESPONSE);
         assertThat(handler).isNotNull();
         assertThat(handler).isInstanceOf(AddSourceWaitForResponseState.class);
     }
 
     @Test
     public void testGetStateHandler_AddSourceWaitForResponseFromQrState() {
-        AudioStreamStateHandler handler = getStateHandler(
-                AudioStreamState.ADD_SOURCE_WAIT_FOR_RESPONSE_FROM_QR);
+        AudioStreamStateHandler handler =
+                getStateHandler(AudioStreamState.ADD_SOURCE_WAIT_FOR_RESPONSE_FROM_QR);
         assertThat(handler).isNotNull();
         assertThat(handler).isInstanceOf(AddSourceWaitForResponseFromQrState.class);
     }
@@ -1358,8 +1352,8 @@ public class AudioStreamsProgressCategoryControllerTest {
                 .thenReturn(emptyMap());
         when(mMetadata.getBroadcastId()).thenReturn(NEWLY_FOUND_BROADCAST_ID);
         mController.handleSourceFound(mMetadata);
-        mController.handleSourceStreaming(mSourceDevice,
-            createConnectedMock(NEWLY_FOUND_BROADCAST_ID));
+        mController.handleSourceStreaming(
+                mSourceDevice, createConnectedMock(NEWLY_FOUND_BROADCAST_ID));
 
         assertThat(mController.isUserConnectedToAudioStream()).isTrue();
     }
@@ -1372,8 +1366,7 @@ public class AudioStreamsProgressCategoryControllerTest {
                 .thenReturn(emptyMap());
         when(mMetadata.getBroadcastId()).thenReturn(NEWLY_FOUND_BROADCAST_ID);
         mController.handleSourceFound(mMetadata);
-        mController.handleSourcePaused(
-                mSourceDevice, createPausedMock(NEWLY_FOUND_BROADCAST_ID));
+        mController.handleSourcePaused(mSourceDevice, createPausedMock(NEWLY_FOUND_BROADCAST_ID));
 
         assertThat(mController.isUserConnectedToAudioStream()).isTrue();
     }
@@ -1496,6 +1489,62 @@ public class AudioStreamsProgressCategoryControllerTest {
         shadowOf(Looper.getMainLooper()).idle();
 
         verify(mController, times(3)).moveToState(any(), any());
+    }
+
+    @Test
+    public void testHandleSourceRemoved_multipleDisconnectedSources_allMovedBackToSynced() {
+        BluetoothLeBroadcastMetadata metadata2 = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata2.getBroadcastId()).thenReturn(ALREADY_CONNECTED_BROADCAST_ID);
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+
+        when(mMetadata.getBroadcastId()).thenReturn(NEWLY_FOUND_BROADCAST_ID);
+        mController.handleSourceFound(mMetadata);
+        mController.handleSourceStreaming(
+                mSourceDevice, createConnectedMock(NEWLY_FOUND_BROADCAST_ID));
+
+        mController.handleSourceFound(metadata2);
+        mController.handleSourceStreaming(
+                mSourceDevice, createConnectedMock(ALREADY_CONNECTED_BROADCAST_ID));
+
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+        mController.handleSourceRemoved();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // 2 from handleSourceFound (SYNCED), 2 from handleSourceStreaming (SOURCE_ADDED), 2 from
+        // handleSourceRemoved (SYNCED)
+        verify(mController, times(6)).moveToState(any(), any());
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
+    public void testStartScanningIfNeeded_connectedSourceDisconnected_movesBackToSynced() {
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(emptyMap());
+        when(mMetadata.getBroadcastId()).thenReturn(NEWLY_FOUND_BROADCAST_ID);
+        mController.handleSourceFound(mMetadata);
+        mController.handleSourceStreaming(
+                mSourceDevice, createConnectedMock(NEWLY_FOUND_BROADCAST_ID));
+
+        // Headset disconnected, getAllSourcesByDevice returns empty
+        when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(emptyMap());
+        mController.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        ArgumentCaptor<AudioStreamPreference> preferenceCaptor =
+                ArgumentCaptor.forClass(AudioStreamPreference.class);
+        ArgumentCaptor<AudioStreamsProgressCategoryController.AudioStreamState> stateCaptor =
+                ArgumentCaptor.forClass(
+                        AudioStreamsProgressCategoryController.AudioStreamState.class);
+
+        verify(mController, times(3))
+                .moveToState(preferenceCaptor.capture(), stateCaptor.capture());
+        List<AudioStreamsProgressCategoryController.AudioStreamState> states =
+                stateCaptor.getAllValues();
+        assertThat(states.get(0)).isEqualTo(SYNCED);
+        assertThat(states.get(1)).isEqualTo(SOURCE_ADDED);
+        assertThat(states.get(2)).isEqualTo(SYNCED);
     }
 
     private static BluetoothLeBroadcastReceiveState createConnectedMock(int id) {
