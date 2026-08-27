@@ -4142,7 +4142,7 @@
           "required": true
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
           "android.permission.PACKAGE_USAGE_STATS"
@@ -4195,7 +4195,7 @@
           "required": true
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "RequiresConfirmation",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -4223,7 +4223,7 @@
           "required": true
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "RequiresConfirmation",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -4676,7 +4676,7 @@
       "type": "AnyBoolean",
       "purpose": "Allows users to show or hide the input method switcher button in the navigation bar.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": []
@@ -5896,7 +5896,7 @@
       "type": "GeneratedType:default_system_grammatical_gender_description",
       "purpose": "Set how you’re addressed",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -6136,7 +6136,7 @@
       "type": "AnyString",
       "purpose": "Updates a name for a user.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "DeepLinkOnly",
       "get": {
         "permissions": [
           "android.permission.CREATE_USERS",
