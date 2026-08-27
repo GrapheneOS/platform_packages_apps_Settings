@@ -16,6 +16,7 @@
 
 package com.android.settings.privatespace.delete;
 
+import static android.os.UserManager.USER_TYPE_PROFILE_PRIVATE;
 import static com.android.settings.privatespace.PrivateSpaceMaintainer.ErrorDeletingPrivateSpace.DELETE_PS_ERROR_INTERNAL;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -94,7 +95,8 @@ public class PrivateSpaceDeletionProgressFragmentTest {
     public void deletePrivateSpace_deletesPS() {
         PrivateSpaceDeletionProgressFragment spyFragment = spy(mFragment);
         doNothing().when(spyFragment).showSuccessfulDeletionToast();
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
 
         mPrivateSpaceMaintainer.createPrivateSpace();
         spyFragment.deletePrivateSpace();
@@ -107,7 +109,8 @@ public class PrivateSpaceDeletionProgressFragmentTest {
     public void deletePrivateSpace_onDeletion_showsDeletedToast() {
         PrivateSpaceDeletionProgressFragment spyFragment = spy(mFragment);
         doNothing().when(spyFragment).showSuccessfulDeletionToast();
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
 
         mPrivateSpaceMaintainer.createPrivateSpace();
         spyFragment.deletePrivateSpace();
@@ -130,7 +133,8 @@ public class PrivateSpaceDeletionProgressFragmentTest {
         spyFragment.setPrivateSpaceMaintainer(injector);
         doReturn(DELETE_PS_ERROR_INTERNAL).when(mPrivateSpaceMaintainerMock).deletePrivateSpace();
         doNothing().when(spyFragment).showDeletionInternalErrorToast();
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
 
         spyFragment.deletePrivateSpace();
 

@@ -16,6 +16,8 @@
 
 package com.android.settings.privatespace;
 
+import static android.os.UserManager.USER_TYPE_PROFILE_PRIVATE;
+
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.junit.Assume.assumeTrue;
@@ -49,7 +51,7 @@ public class PrivateSpaceAuthenticationActivityTest {
     public final CheckFlagsRule mCheckFlagsRule =
             DeviceFlagsValueProvider.createCheckFlagsRule();
     @Mock private PrivateSpaceMaintainer mPrivateSpaceMaintainer;
-    @Mock private Context mContext;
+    private Context mContext;
     private PrivateSpaceAuthenticationActivity mPrivateSpaceAuthenticationActivity;
     private Intent mDefaultIntent;
 
@@ -89,7 +91,8 @@ public class PrivateSpaceAuthenticationActivityTest {
     //TODO(b/307729746) Plan to add more tests for complete setup flow
     @Test
     public void whenPrivateProfileDoesNotExist_triggersSetupFlow() {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         when(mPrivateSpaceMaintainer.doesPrivateSpaceExist()).thenReturn(false);
 
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);

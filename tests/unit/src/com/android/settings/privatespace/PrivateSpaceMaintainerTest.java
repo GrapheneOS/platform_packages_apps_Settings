@@ -16,6 +16,7 @@
 
 package com.android.settings.privatespace;
 
+import static android.os.UserManager.USER_TYPE_PROFILE_PRIVATE;
 import static android.provider.Settings.Secure.LOCK_SCREEN_ALLOW_PRIVATE_NOTIFICATIONS;
 import static android.provider.Settings.Secure.PRIVATE_SPACE_AUTO_LOCK;
 
@@ -31,6 +32,7 @@ import static org.junit.Assume.assumeTrue;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
+import android.Manifest;
 import android.app.ActivityManager;
 import android.app.IActivityManager;
 import android.content.ComponentName;
@@ -46,6 +48,7 @@ import android.provider.Settings;
 
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
+import androidx.test.platform.app.InstrumentationRegistry;
 
 import com.android.compatibility.common.util.BlockingBroadcastReceiver;
 import com.android.compatibility.common.util.PollingCheck;
@@ -122,7 +125,8 @@ public class PrivateSpaceMaintainerTest {
     /** Tests that {@link PrivateSpaceMaintainer#deletePrivateSpace()} deletes PS when PS exists. */
     @Test
     public void deletePrivateSpace_psExists_deletesPS() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -153,7 +157,8 @@ public class PrivateSpaceMaintainerTest {
     /** Tests that {@link PrivateSpaceMaintainer#createPrivateSpace()} when PS exists creates PS. */
     @Test
     public void createPrivateSpace_psDoesNotExist_createsPS() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         deletePrivateSpaceAndWait(privateSpaceMaintainer);
@@ -167,7 +172,8 @@ public class PrivateSpaceMaintainerTest {
      */
     @Test
     public void createPrivateSpace_psExists_returnsTrue() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         deletePrivateSpaceAndWait(privateSpaceMaintainer);
@@ -182,7 +188,8 @@ public class PrivateSpaceMaintainerTest {
      */
     @Test
     public void createPrivateSpace_psDoesNotExist_resetsHidePSSettings() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         Settings.Secure.putInt(
@@ -203,7 +210,8 @@ public class PrivateSpaceMaintainerTest {
     @Test
     public void createPrivateSpace_psDoesNotExist_setsDefaultPsSensitiveNotificationsValue()
             throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         deletePrivateSpaceAndWait(privateSpaceMaintainer);
@@ -219,7 +227,8 @@ public class PrivateSpaceMaintainerTest {
      */
     @Test
     public void createPrivateSpace_psExists_doesNotResetHidePSSettings() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -261,7 +270,8 @@ public class PrivateSpaceMaintainerTest {
     @Test
     public void lockPrivateSpace_psExistsAndPrivateProfileRunning_locksCreatedPrivateSpace()
             throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -279,7 +289,8 @@ public class PrivateSpaceMaintainerTest {
     @Test
     public void lockPrivateSpace_psExistsAndPrivateProfileNotRunning_returnsFalse()
             throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -312,7 +323,8 @@ public class PrivateSpaceMaintainerTest {
      */
     @Test
     public void createPrivateSpace_psDoesNotExist_setsUserSetupComplete() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -325,7 +337,8 @@ public class PrivateSpaceMaintainerTest {
      */
     @Test
     public void createPrivateSpace_pSExists_doesNotChangeUserSetupSetting() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -340,7 +353,8 @@ public class PrivateSpaceMaintainerTest {
      */
     @Test
     public void createPrivateSpace_psDoesNotExist_resetsPSAutoLockSettings() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         final int autoLockOption = 2;
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
@@ -361,7 +375,8 @@ public class PrivateSpaceMaintainerTest {
      */
     @Test
     public void createPrivateSpace_psExists_doesNotResetPSAutoLockSettings() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         final int privateSpaceAutLockValue = 1;
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
@@ -379,7 +394,8 @@ public class PrivateSpaceMaintainerTest {
     @Test
     public void isPrivateSpaceEntryPointEnabled_psExistCanAddProfileTrue_returnsTrue()
             throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -391,7 +407,8 @@ public class PrivateSpaceMaintainerTest {
     @Test
     public void isPrivateSpaceEntryPointEnabled_psNotExistsCanAddProfileTrue_returnsTrue()
             throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         deletePrivateSpaceAndWait(privateSpaceMaintainer);
@@ -402,7 +419,8 @@ public class PrivateSpaceMaintainerTest {
 
     @Test
     public void isPrivateSpaceEntryPointEnabled_psExistsCanAddProfileFalse_returnsTrue() {
-        assumeFalse(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeFalse(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 spy(PrivateSpaceMaintainer.getInstance(mContext));
         when(privateSpaceMaintainer.doesPrivateSpaceExist()).thenReturn(true);
@@ -413,7 +431,8 @@ public class PrivateSpaceMaintainerTest {
     @Test
     public void isPrivateSpaceEntryPointEnabled_psNotExistsCanAddProfileFalse_returnsFalse()
             throws Exception {
-        assumeFalse(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeFalse(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         deletePrivateSpaceAndWait(privateSpaceMaintainer);
@@ -423,8 +442,55 @@ public class PrivateSpaceMaintainerTest {
     }
 
     @Test
+    public void isPrivateSpaceEntryPointEnabled_disallowAddPrivateProfile_returnsFalse()
+            throws Exception {
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
+        UserManager userManager = mContext.getSystemService(UserManager.class);
+        PrivateSpaceMaintainer privateSpaceMaintainer =
+                PrivateSpaceMaintainer.getInstance(mContext);
+        deletePrivateSpaceAndWait(privateSpaceMaintainer);
+        assertThat(privateSpaceMaintainer.doesPrivateSpaceExist()).isFalse();
+
+        try {
+            InstrumentationRegistry.getInstrumentation().getUiAutomation()
+                    .adoptShellPermissionIdentity(Manifest.permission.MANAGE_USERS);
+            userManager.setUserRestriction(UserManager.DISALLOW_ADD_PRIVATE_PROFILE, true);
+            assertThat(privateSpaceMaintainer.isPrivateSpaceEntryPointEnabled()).isFalse();
+        } finally {
+            userManager.setUserRestriction(UserManager.DISALLOW_ADD_PRIVATE_PROFILE, false);
+            InstrumentationRegistry.getInstrumentation().getUiAutomation()
+                    .dropShellPermissionIdentity();
+        }
+    }
+
+    @Test
+    public void isPrivateSpaceEntryPointEnabled_psExistsDisallowAddPrivateProfile_returnsTrue()
+            throws Exception {
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
+        UserManager userManager = mContext.getSystemService(UserManager.class);
+        PrivateSpaceMaintainer privateSpaceMaintainer =
+                PrivateSpaceMaintainer.getInstance(mContext);
+        createPrivateSpaceAndWait(privateSpaceMaintainer);
+        assertThat(privateSpaceMaintainer.doesPrivateSpaceExist()).isTrue();
+
+        try {
+            InstrumentationRegistry.getInstrumentation().getUiAutomation()
+                    .adoptShellPermissionIdentity(Manifest.permission.MANAGE_USERS);
+            userManager.setUserRestriction(UserManager.DISALLOW_ADD_PRIVATE_PROFILE, true);
+            assertThat(privateSpaceMaintainer.isPrivateSpaceEntryPointEnabled()).isTrue();
+        } finally {
+            userManager.setUserRestriction(UserManager.DISALLOW_ADD_PRIVATE_PROFILE, false);
+            InstrumentationRegistry.getInstrumentation().getUiAutomation()
+                    .dropShellPermissionIdentity();
+        }
+    }
+
+    @Test
     public void createPrivateSpace_psDoesNotExist_setsSkipFirstUseHints() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -434,7 +500,8 @@ public class PrivateSpaceMaintainerTest {
     @Test
     public void createPrivateSpace_psDoesNotExist_setsPrivateSpaceSettingsComponentDisabled()
             throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -462,7 +529,8 @@ public class PrivateSpaceMaintainerTest {
 
     @Test
     public void createPrivateSpace_pSExists_doesNotChangeSkipFirstUseHints() throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
         createPrivateSpaceAndWait(privateSpaceMaintainer);
@@ -529,7 +597,8 @@ public class PrivateSpaceMaintainerTest {
     @Test
     public void profileBroadcastReceiverUnregister_notRegistered_doesNotThrowException()
             throws Exception {
-        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddMoreProfilesToUser(
+                USER_TYPE_PROFILE_PRIVATE, mContext.getUserId()));
         PrivateSpaceMaintainer privateSpaceMaintainer =
                 PrivateSpaceMaintainer.getInstance(mContext);
 
