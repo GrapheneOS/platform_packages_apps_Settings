@@ -26,6 +26,7 @@ import com.android.settingslib.deviceinfo.AbstractWifiMacAddressPreferenceContro
 /**
  * Concrete subclass of WIFI MAC address preference controller
  */
+// LINT.IfChange
 public class WifiMacAddressPreferenceController extends AbstractWifiMacAddressPreferenceController
         implements PreferenceControllerMixin {
     public WifiMacAddressPreferenceController(Context context, Lifecycle lifecycle) {
@@ -39,3 +40,4 @@ public class WifiMacAddressPreferenceController extends AbstractWifiMacAddressPr
 
     // This space intentionally left blank
 }
+// LINT.ThenChange(aboutphone/MyDeviceInfoApiFirstScreen.kt)

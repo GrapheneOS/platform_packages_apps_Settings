@@ -22,12 +22,14 @@ import android.Manifest.permission.NETWORK_SETTINGS
 import android.Manifest.permission.OVERRIDE_WIFI_CONFIG
 import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.app.Application
+import android.bluetooth.BluetoothAdapter
 import android.content.Context
 import android.net.ConnectivityManager
 import android.net.LinkAddress
 import android.net.LinkProperties
 import android.net.NetworkInfo
 import android.net.wifi.SoftApConfiguration
+import android.net.wifi.WifiInfo
 import android.net.wifi.WifiManager
 import android.os.Build
 import android.os.Looper
@@ -59,6 +61,8 @@ import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements
+import org.robolectric.shadow.api.Shadow
+import org.robolectric.shadows.ShadowBluetoothAdapter
 import org.robolectric.shadows.ShadowNetworkInfo
 import org.robolectric.util.ReflectionHelpers
 
@@ -76,6 +80,7 @@ class MyDeviceInfoApiFirstScreenTest {
     fun setUp() {
         SettingsShadowResources.overrideResource(R.bool.config_show_device_name, true)
         SettingsShadowResources.overrideResource(R.bool.config_show_wifi_ip_address, true)
+        SettingsShadowResources.overrideResource(R.bool.config_show_wifi_mac_address, true)
     }
 
     @Test
@@ -270,6 +275,143 @@ class MyDeviceInfoApiFirstScreenTest {
         }
     }
 
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowWifiManager::class])
+    fun getWifiMacAddress_returnsFormattedValue() {
+        val wifiMacAddressResult =
+            tester.get<String>(MyDeviceInfoApiFirstScreen.WIFI_MAC_ADDRESS_KEY)
+        assertThat(wifiMacAddressResult).isEqualTo("00:11:22:33:44:55")
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowWifiManager::class])
+    fun getWifiMacAddress_nullMacAddress_returnsUnavailable() {
+        val wifiManager = context.getSystemService(WifiManager::class.java)
+        val shadowWifiManager = Shadow.extract<MyShadowWifiManager>(wifiManager)
+        shadowWifiManager.macAddresses = null
+
+        val wifiMacAddressResult =
+            tester.get<String>(MyDeviceInfoApiFirstScreen.WIFI_MAC_ADDRESS_KEY)
+        assertThat(wifiMacAddressResult)
+            .isEqualTo(context.getString(com.android.settingslib.R.string.status_unavailable))
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowWifiManager::class])
+    fun getWifiMacAddress_emptyMacAddresses_returnsUnavailable() {
+        val wifiManager = context.getSystemService(WifiManager::class.java)
+        val shadowWifiManager = Shadow.extract<MyShadowWifiManager>(wifiManager)
+        shadowWifiManager.macAddresses = emptyArray()
+
+        val wifiMacAddressResult =
+            tester.get<String>(MyDeviceInfoApiFirstScreen.WIFI_MAC_ADDRESS_KEY)
+        assertThat(wifiMacAddressResult)
+            .isEqualTo(context.getString(com.android.settingslib.R.string.status_unavailable))
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowWifiManager::class])
+    fun getWifiMacAddress_defaultMacAddress_returnsUnavailable() {
+        val wifiManager = context.getSystemService(WifiManager::class.java)
+        val shadowWifiManager = Shadow.extract<MyShadowWifiManager>(wifiManager)
+        shadowWifiManager.macAddresses = arrayOf(WifiInfo.DEFAULT_MAC_ADDRESS)
+
+        val wifiMacAddressResult =
+            tester.get<String>(MyDeviceInfoApiFirstScreen.WIFI_MAC_ADDRESS_KEY)
+        assertThat(wifiMacAddressResult)
+            .isEqualTo(context.getString(com.android.settingslib.R.string.status_unavailable))
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getWifiMacAddress_flagDisabled_throwsFailedFlagCheckException() {
+        assertFailsWith<FailedFlagCheckException> {
+            tester.get<String>(MyDeviceInfoApiFirstScreen.WIFI_MAC_ADDRESS_KEY)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getWifiMacAddress_withoutConfig_throwsException() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_wifi_mac_address, false)
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<String>(MyDeviceInfoApiFirstScreen.WIFI_MAC_ADDRESS_KEY)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowBluetoothAdapter::class])
+    fun getBluetoothAddress_returnsFormattedValue() {
+        val bluetoothAddressResult =
+            tester.get<String>(MyDeviceInfoApiFirstScreen.BLUETOOTH_ADDRESS_KEY)
+        assertThat(bluetoothAddressResult).isEqualTo("00:11:22:33:aa:bb")
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowBluetoothAdapter::class])
+    fun getBluetoothAddress_bluetoothDisabled_returnsUnavailable() {
+        val bluetoothAdapter = BluetoothAdapter.getDefaultAdapter()
+        val shadowBluetoothAdapter = Shadow.extract<MyShadowBluetoothAdapter>(bluetoothAdapter)
+        shadowBluetoothAdapter.mockEnabled = false
+
+        val bluetoothAddressResult =
+            tester.get<String>(MyDeviceInfoApiFirstScreen.BLUETOOTH_ADDRESS_KEY)
+        assertThat(bluetoothAddressResult)
+            .isEqualTo(context.getString(com.android.settingslib.R.string.status_unavailable))
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowBluetoothAdapter::class])
+    fun getBluetoothAddress_nullAddress_returnsUnavailable() {
+        val bluetoothAdapter = BluetoothAdapter.getDefaultAdapter()
+        val shadowBluetoothAdapter = Shadow.extract<MyShadowBluetoothAdapter>(bluetoothAdapter)
+        shadowBluetoothAdapter.mockAddress = null
+
+        val bluetoothAddressResult =
+            tester.get<String>(MyDeviceInfoApiFirstScreen.BLUETOOTH_ADDRESS_KEY)
+        assertThat(bluetoothAddressResult)
+            .isEqualTo(context.getString(com.android.settingslib.R.string.status_unavailable))
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowBluetoothAdapter::class])
+    fun getBluetoothAddress_emptyAddress_returnsUnavailable() {
+        val bluetoothAdapter = BluetoothAdapter.getDefaultAdapter()
+        val shadowBluetoothAdapter = Shadow.extract<MyShadowBluetoothAdapter>(bluetoothAdapter)
+        shadowBluetoothAdapter.mockAddress = ""
+
+        val bluetoothAddressResult =
+            tester.get<String>(MyDeviceInfoApiFirstScreen.BLUETOOTH_ADDRESS_KEY)
+        assertThat(bluetoothAddressResult)
+            .isEqualTo(context.getString(com.android.settingslib.R.string.status_unavailable))
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getBluetoothAddress_flagDisabled_throwsFailedFlagCheckException() {
+        assertFailsWith<FailedFlagCheckException> {
+            tester.get<String>(MyDeviceInfoApiFirstScreen.BLUETOOTH_ADDRESS_KEY)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    @Config(shadows = [MyShadowEmptyBluetoothAdapter::class])
+    fun getBluetoothAddress_withoutBluetooth_throwsException() {
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<String>(MyDeviceInfoApiFirstScreen.BLUETOOTH_ADDRESS_KEY)
+        }
+    }
+
     companion object {
         private const val TEST_DEVICE_NAME = "Terepan_Device"
         private const val INVALID_DEVICE_NAME = "    "
@@ -278,11 +420,34 @@ class MyDeviceInfoApiFirstScreenTest {
 }
 
 @Implements(WifiManager::class)
-class MyShadowWifiManager {
+internal class MyShadowWifiManager {
     private val configuration = SoftApConfiguration.Builder().setSsid("test-ssid").build()
+    var macAddresses: Array<String>? = arrayOf("00:11:22:33:44:55")
 
     @Implementation
     protected fun getSoftApConfiguration(): SoftApConfiguration? {
         return configuration
+    }
+
+    @Implementation
+    protected fun getFactoryMacAddresses(): Array<String>? {
+        return macAddresses
+    }
+}
+
+@Implements(BluetoothAdapter::class)
+internal class MyShadowBluetoothAdapter : ShadowBluetoothAdapter() {
+    var mockAddress: String? = "00:11:22:33:AA:BB"
+    var mockEnabled: Boolean = true
+
+    @Implementation override fun getAddress(): String? = mockAddress
+
+    @Implementation override fun isEnabled(): Boolean = mockEnabled
+}
+
+@Implements(BluetoothAdapter::class)
+internal class MyShadowEmptyBluetoothAdapter {
+    companion object {
+        @Implementation @JvmStatic fun getDefaultAdapter(): BluetoothAdapter? = null
     }
 }

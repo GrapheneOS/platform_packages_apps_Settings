@@ -21,8 +21,12 @@ import android.Manifest.permission.BLUETOOTH_CONNECT
 import android.Manifest.permission.NETWORK_SETTINGS
 import android.Manifest.permission.OVERRIDE_WIFI_CONFIG
 import android.Manifest.permission.WRITE_SECURE_SETTINGS
+import android.annotation.SuppressLint
+import android.bluetooth.BluetoothAdapter
 import android.net.ConnectivityManager
 import android.net.LinkProperties
+import android.net.wifi.WifiInfo
+import android.net.wifi.WifiManager
 import android.os.Build
 import android.os.SystemClock
 import android.provider.Settings.Global.DEVICE_NAME
@@ -163,6 +167,58 @@ class MyDeviceInfoApiFirstScreen :
                 }
             }
         }
+
+        preference(
+            key = WIFI_MAC_ADDRESS_KEY,
+            purpose = R.string.my_device_info_wifi_mac_address_purpose,
+            type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
+
+            precondition(R.string.wifi_mac_address_config_precondition) {
+                if (!context.resources.getBoolean(R.bool.config_show_wifi_mac_address)) {
+                    HardwareUnsupported(R.string.wifi_mac_address_not_available)
+                } else {
+                    Allowed
+                }
+            }
+
+            get {
+                execute {
+                    val wifiManager = context.getSystemService(WifiManager::class.java)
+                    getWifiMacAddress(wifiManager)
+                        ?: context.getString(com.android.settingslib.R.string.status_unavailable)
+                }
+            }
+        }
+
+        preference(
+            key = BLUETOOTH_ADDRESS_KEY,
+            purpose = R.string.my_device_info_bt_address_purpose,
+            type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
+
+            precondition(R.string.bt_address_precondition) {
+                if (BluetoothAdapter.getDefaultAdapter() == null) {
+                    HardwareUnsupported(R.string.bt_address_not_available)
+                } else {
+                    Allowed
+                }
+            }
+
+            get {
+                execute {
+                    val bluetoothAdapter = BluetoothAdapter.getDefaultAdapter()
+                    getBluetoothAddress(bluetoothAdapter)
+                        ?: context.getString(com.android.settingslib.R.string.status_unavailable)
+                }
+            }
+        }
     }
 
     private fun getDefaultIpAddresses(cm: ConnectivityManager?): String? {
@@ -176,12 +232,37 @@ class MyDeviceInfoApiFirstScreen :
         return addresses.joinToString("\n") { it.address.hostAddress }
     }
 
+    @SuppressLint("HardwareIds")
+    private fun getWifiMacAddress(wifiManager: WifiManager?): String? {
+        val macAddresses = wifiManager?.factoryMacAddresses ?: return null
+        if (macAddresses.isEmpty()) return null
+        val macAddress = macAddresses[0]
+        if (macAddress.isNullOrEmpty() || macAddress == WifiInfo.DEFAULT_MAC_ADDRESS) {
+            return null
+        }
+        return macAddress
+    }
+
+    @SuppressLint("HardwareIds")
+    private fun getBluetoothAddress(bluetoothAdapter: BluetoothAdapter?): String? {
+        if (bluetoothAdapter == null || !bluetoothAdapter.isEnabled) {
+            return null
+        }
+        val address = bluetoothAdapter.address
+        if (address.isNullOrEmpty()) {
+            return null
+        }
+        return address.lowercase()
+    }
+
     companion object {
         const val KEY = "api_my_device_info_pref_screen"
         const val DEVICE_NAME_KEY = "prf_device_name"
         const val BUILD_NUMBER_KEY = "prf_build_number"
         const val UPTIME_KEY = "prf_uptime"
         const val IP_ADDRESS_KEY = "prf_wifi_ip_address"
+        const val WIFI_MAC_ADDRESS_KEY = "prf_wifi_mac_address"
+        const val BLUETOOTH_ADDRESS_KEY = "prf_bt_address"
     }
 }
 // LINT.ThenChange(MyDeviceInfoFragment.java,
@@ -190,4 +271,6 @@ class MyDeviceInfoApiFirstScreen :
 //                 ../BuildNumberPreferenceController.java,
 //                 ../UptimePreferenceController.java,
 //                 ../PhoneNumberPreferenceController.java,
-//                 ../IpAddressPreferenceController.java)
+//                 ../IpAddressPreferenceController.java,
+//                 ../WifiMacAddressPreferenceController.java,
+//                 ../BluetoothAddressPreferenceController.java)
