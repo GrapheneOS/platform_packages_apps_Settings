@@ -124,6 +124,6 @@ public class BatteryManagerPreferenceControllerTest {
         when(mPowerUsageFeatureProvider.isAdaptiveChargingSupported()).thenReturn(false);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(
-                BatteryManagerPreferenceController.AVAILABLE_UNSEARCHABLE);
+                BatteryManagerPreferenceController.AVAILABLE);
     }
 }
