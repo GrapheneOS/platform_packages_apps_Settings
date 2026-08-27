@@ -3318,6 +3318,22 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
+      "prefKey": "prf_bt_address",
+      "type": "AnyString",
+      "purpose": "The Bluetooth address of the device.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the Bluetooth address."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_my_device_info_pref_screen",
       "prefKey": "prf_build_number",
       "type": "AnyString",
       "purpose": "The Android build number currently running on the device.",
@@ -3385,6 +3401,22 @@
         "permissions": [],
         "preconditions": [
           "The device must support showing the IP address."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_my_device_info_pref_screen",
+      "prefKey": "prf_wifi_mac_address",
+      "type": "AnyString",
+      "purpose": "The Wi-Fi MAC address of the device.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the Wi-Fi MAC address."
         ]
       },
       "set": null,
