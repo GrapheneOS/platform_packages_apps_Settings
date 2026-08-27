@@ -268,6 +268,46 @@ class CatalystStateGetterV2ExecutorTest {
     }
 
     @Test
+    fun execute_getDeviceState_failingScreenPrecondition_returnsError() = runTest {
+        val screenKey = "test_screen_failing_screen_precondition"
+        val prefKey = "test_pref_on_failing_screen"
+
+        val screen = object : PreferencesApiScreen(
+            key = screenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                precondition("Test screen access precondition failure") {
+                    Custom("Screen access precondition failure", Stability.UNSTABLE)
+                }
+                preference(
+                    key = prefKey,
+                    purpose = 1,
+                    type = AnyBoolean,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { true } }
+                }
+            }
+        }
+        registerScreens(screen)
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(prefKey, screenKey)
+
+        val params = createGetDeviceStateParams(prefKey)
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE,
+            params
+        ) as DeviceStateItemProviderExecutorResult
+
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo(prefKey)
+        assertThat(result.result?.deviceStateItem?.jsonValue)
+            .isEqualTo("Error: Screen access precondition failure")
+    }
+
+    @Test
     fun execute_getDeviceState_readError_returnsError() = runTest {
         val screenKey = "test_screen_read_error"
         val prefKey = "test_pref_read_error"
@@ -556,6 +596,78 @@ class CatalystStateGetterV2ExecutorTest {
         assertThat(allowedItem?.jsonValue).isEqualTo("true")
         val disallowedItem = result.items.find { it.key == prefDisallowedKey }
         assertThat(disallowedItem?.jsonValue).isEqualTo("Error: Disallowed reason")
+    }
+
+    @Test
+    fun execute_getDeviceStateItems_failingScreenPrecondition_returnsError() = runTest {
+        val failingScreenKey = "test_screen_failing_preconditions"
+        val allowedScreenKey = "test_screen_allowed_preconditions"
+        val prefOnFailingScreen = "test_pref_on_failing_screen"
+        val prefOnAllowedScreen = "test_pref_on_allowed_screen"
+
+        val failingScreen = object : PreferencesApiScreen(
+            key = failingScreenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                precondition("Failing screen precondition") {
+                    Custom("Screen precondition disallowed", Stability.UNSTABLE)
+                }
+                preference(
+                    key = prefOnFailingScreen,
+                    purpose = 1,
+                    type = AnyBoolean,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { true } }
+                }
+            }
+        }
+        val allowedScreen = object : PreferencesApiScreen(
+            key = allowedScreenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                precondition("Allowed screen precondition") { Allowed }
+                preference(
+                    key = prefOnAllowedScreen,
+                    purpose = 1,
+                    type = AnyBoolean,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { true } }
+                }
+            }
+        }
+        registerScreens(failingScreen, allowedScreen)
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(
+            prefOnFailingScreen,
+            failingScreenKey,
+        )
+        PreferenceScreenRegistry.registerPreferenceToScreenMapping(
+            prefOnAllowedScreen,
+            allowedScreenKey,
+        )
+
+        val params = createGetDeviceStateItemsParams(
+            createGetDeviceStateItemDoc(prefOnAllowedScreen),
+            createGetDeviceStateItemDoc(prefOnFailingScreen),
+        )
+
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS,
+            params,
+        ) as DeviceStateItemsProviderExecutorResult
+
+        assertThat(result.items).hasSize(2)
+        val allowedItem = result.items.find { it.key == prefOnAllowedScreen }
+        assertThat(allowedItem?.jsonValue).isEqualTo("true")
+        val disallowedItem = result.items.find { it.key == prefOnFailingScreen }
+        assertThat(disallowedItem?.jsonValue).isEqualTo("Error: Screen precondition disallowed")
     }
 
     @Test
