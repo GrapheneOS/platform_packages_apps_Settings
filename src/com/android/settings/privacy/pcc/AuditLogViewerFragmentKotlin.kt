@@ -31,6 +31,8 @@ class AuditLogViewerFragmentKotlin : DashboardFragment() {
 
     @VisibleForTesting @JvmField var viewModelFactory: ViewModelProvider.Factory? = null
 
+    @VisibleForTesting @JvmField var doNotFinishActivity = false
+
     private var viewModel: PccDashboardViewModel? = null
 
     override fun getMetricsCategory(): Int = SettingsEnums.PCC_AUDIT_LOG_VIEWER
@@ -63,6 +65,14 @@ class AuditLogViewerFragmentKotlin : DashboardFragment() {
     override fun onResume() {
         super.onResume()
         updateTitleFromArgs()
+    }
+
+    override fun onStop() {
+        super.onStop()
+        val act = activity ?: return
+        if (!act.isChangingConfigurations && !doNotFinishActivity) {
+            act.finish()
+        }
     }
 
     private fun updateTitleFromArgs() {
