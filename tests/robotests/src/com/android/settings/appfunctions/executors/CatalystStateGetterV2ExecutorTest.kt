@@ -158,6 +158,62 @@ class CatalystStateGetterV2ExecutorTest {
     }
 
     @Test
+    fun execute_getDeviceState_slashFormattedKey_returnsPreferenceValue() = runTest {
+        val screenKey = "test_screen_slash"
+        val prefKey = "test_pref_slash"
+
+        val screen = object : PreferencesApiScreen(
+            key = screenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                preference(
+                    key = prefKey,
+                    purpose = 1,
+                    type = AnyBoolean,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { true } }
+                }
+            }
+        }
+        registerScreens(screen)
+
+        val fullKey = "$screenKey/$prefKey"
+        val params = createGetDeviceStateParams(fullKey)
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE,
+            params
+        ) as DeviceStateItemProviderExecutorResult
+
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo(fullKey)
+        assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("true")
+    }
+
+    @Test
+    fun execute_getDeviceState_slashFormattedKey_itemized_returnsPreferenceValue() = runTest {
+        val screenKey = "test_screen_slash_itemized"
+        val prefKey = "test_pref_slash_itemized"
+
+        setupParameterizedScreen(screenKey = screenKey, prefKey = prefKey)
+
+        val fullKey = "$screenKey/$prefKey"
+        val params = createGetDeviceStateParams(fullKey, listOf("com.android.chrome"))
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE,
+            params
+        ) as DeviceStateItemProviderExecutorResult
+
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key)
+            .isEqualTo("$fullKey:itemized[\"com.android.chrome\"]")
+        assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("com.android.chrome")
+    }
+
+    @Test
     fun execute_getDeviceState_invalidKey_returnsError() = runTest {
         val params = createGetDeviceStateParams("nonexistent_pref")
         val result = executor.execute(
@@ -360,6 +416,45 @@ class CatalystStateGetterV2ExecutorTest {
         assertThat(item1?.jsonValue).isEqualTo("com.android.chrome")
         val item2 = result.items.find { it.key == "$prefKey:itemized[\"com.android.youtube\"]" }
         assertThat(item2?.jsonValue).isEqualTo("com.android.youtube")
+    }
+
+    @Test
+    fun execute_getDeviceStateItems_slashFormattedKey_returnsPreferenceValue() = runTest {
+        val screenKey = "test_screen_slash_items"
+        val prefKey = "test_pref_slash_items"
+
+        val screen = object : PreferencesApiScreen(
+            key = screenKey,
+            topLevelSettingsCategory = Category.SYSTEM,
+            purpose = 1,
+        ) {
+            init {
+                preference(
+                    key = prefKey,
+                    purpose = 1,
+                    type = AnyBoolean,
+                    introducedVersion = IntroducedVersion.API_BAKLAVA,
+                ) {
+                    sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                    get { execute { true } }
+                }
+            }
+        }
+        registerScreens(screen)
+
+        val fullKey = "$screenKey/$prefKey"
+        val params = createGetDeviceStateItemsParams(
+            createGetDeviceStateItemDoc(fullKey),
+        )
+
+        val result = executor.execute(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS,
+            params
+        ) as DeviceStateItemsProviderExecutorResult
+
+        assertThat(result.items).hasSize(1)
+        assertThat(result.items.first().key).isEqualTo(fullKey)
+        assertThat(result.items.first().jsonValue).isEqualTo("true")
     }
 
     @Test

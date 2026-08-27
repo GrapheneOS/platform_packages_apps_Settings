@@ -25,6 +25,7 @@ import com.android.settings.appfunctions.DeviceStateSetterExecutorResult
 import com.android.settings.appfunctions.GenericDeviceStateItemSetterParams
 import com.android.settingslib.graph.BasicType
 import com.android.settings.appfunctions.utils.determineParamName
+import com.android.settings.appfunctions.utils.resolveScreenAndPreferenceKey
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
 import com.android.settingslib.graph.GetFilter
@@ -35,7 +36,6 @@ import com.android.settingslib.graph.SetPreferenceRequest
 import com.android.settingslib.graph.SetPreferencesRequest
 import com.android.settingslib.graph.SetResult
 import com.android.settingslib.ipc.ApiPermissionChecker
-import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.google.android.appfunctions.schema.common.v1.devicestate.SetDeviceStateItemResponse
 
@@ -89,26 +89,25 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
     ): SetDeviceStateItemResponse {
         val parsedParams = GenericDeviceStateItemSetterParams(appFunctionType, params)
         val itemParams = parsedParams.getSetDeviceStateItemParams()
-        val preferenceKey = itemParams.key
+        val rawKey = itemParams.key
+        val (screenKey, preferenceKey) = resolveScreenAndPreferenceKey(context, rawKey)
         val rawValue = itemParams.value
-        val expectedType = getExpectedBasicType(preferenceKey)
+        val expectedType = getExpectedBasicType(screenKey, preferenceKey)
             ?: return SetDeviceStateItemResponse(
                 isSuccessful = false,
                 currentValue = "N/A",
-                failureReason = "Preference key not found: $preferenceKey",
+                failureReason = "Preference key not found: $rawKey",
             )
         val basicValue = parseBasicValue(rawValue, expectedType)
 
         val parametersMap = if (itemParams.itemizationKeys.isNotEmpty()) {
-            val screenKey =
-                PreferenceScreenRegistry.getScreenKeyForPreference(context, preferenceKey)
             val paramName = screenKey?.let { determineParamName(it) }
             if (paramName == null) {
-                Log.e(TAG, "Cannot determine parameter name for preference: $preferenceKey")
+                Log.e(TAG, "Cannot determine parameter name for preference: $rawKey")
                 return SetDeviceStateItemResponse(
                     isSuccessful = false,
                     currentValue = "N/A",
-                    failureReason = "Cannot determine parameter name for preference: $preferenceKey",
+                    failureReason = "Cannot determine parameter name for preference: $rawKey",
                 )
             }
             ParametersMap.ofStatic(
@@ -155,11 +154,15 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
         }
     }
 
-    private suspend fun getExpectedBasicType(preferenceKey: String): BasicType? {
+    private suspend fun getExpectedBasicType(
+        screenKey: String?,
+        preferenceKey: String,
+    ): BasicType? {
+        if (screenKey == null) {
+            return null
+        }
+
         return try {
-            val screenKey =
-                PreferenceScreenRegistry.getScreenKeyForPreference(context, preferenceKey)
-                    ?: return null
             val getRequest =
                 GetScreensRequest(
                     includeFilters = setOf(GetFilter(key = screenKey)),

@@ -27,6 +27,7 @@ import com.android.settings.appfunctions.DeviceStateItemsProviderExecutorResult
 import com.android.settings.appfunctions.DeviceStateScreensProviderExecutorResult
 import com.android.settings.appfunctions.utils.buildScreenDescription
 import com.android.settings.appfunctions.utils.determineParamName
+import com.android.settings.appfunctions.utils.resolveScreenAndPreferenceKey
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
 import com.android.settingslib.graph.GetFilter
@@ -36,7 +37,6 @@ import com.android.settingslib.graph.Parameter
 import com.android.settingslib.graph.ParametersMap
 import com.android.settingslib.graph.getAppFunctionLaunchIntent
 import com.android.settingslib.ipc.ApiPermissionChecker
-import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItem
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemResponse
@@ -192,6 +192,7 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
 
     // Relevant data of a preference item from the executor call
     private data class PreferenceItemQuery(
+        val rawKey: String,
         val key: String,
         val screenKey: String?,
         val paramValue: String?,
@@ -199,9 +200,8 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
     )
 
     private suspend fun parsePreferenceQuery(itemParams: GenericDocument): PreferenceItemQuery? {
-        val key = itemParams.getPropertyString(PREFERENCE_KEY) ?: return null
-        val prefToScreenMap = PreferenceScreenRegistry.getPreferenceToScreenMap(context)
-        val screenKey = prefToScreenMap[key]
+        val rawKey = itemParams.getPropertyString(PREFERENCE_KEY) ?: return null
+        val (screenKey, key) = resolveScreenAndPreferenceKey(context, rawKey)
 
         val itemizationKeys =
             itemParams.getPropertyStringArray(ITEMIZATION_KEYS)?.toList() ?: emptyList()
@@ -221,6 +221,7 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
         }
 
         return PreferenceItemQuery(
+            rawKey = rawKey,
             key = key,
             screenKey = screenKey,
             paramValue = paramValue,
@@ -263,9 +264,9 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
 
         return queries.map { query ->
             val responseKey = if (query.paramValue != null) {
-                "${query.key}:itemized[\"${query.paramValue}\"]"
+                "${query.rawKey}:itemized[\"${query.paramValue}\"]"
             } else {
-                query.key
+                query.rawKey
             }
 
             val preferenceState =
