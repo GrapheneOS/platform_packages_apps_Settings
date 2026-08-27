@@ -16,7 +16,11 @@
 
 package com.android.settings.applications.appinfo;
 
+import static java.util.Objects.requireNonNull;
+
 import android.app.Activity;
+import android.app.AppInteractionManager;
+import android.app.OnAppInteractionAccessChangedListener;
 import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
@@ -30,6 +34,7 @@ import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
 
 import com.android.settings.R;
+import com.android.settings.appinteraction.AppInteractionAccessUtil;
 import com.android.settingslib.applications.PermissionsSummaryHelper;
 import com.android.settingslib.core.lifecycle.LifecycleObserver;
 import com.android.settingslib.core.lifecycle.events.OnStart;
@@ -96,6 +101,13 @@ public class AppPermissionPreferenceController extends AppInfoPreferenceControll
     private final PackageManager.OnPermissionsChangedListener mOnPermissionsChangedListener =
             uid -> updateState(mPreference);
 
+    private final OnAppInteractionAccessChangedListener mOnAppInteractionAccessChangedListener =
+            uid -> {
+                if (uid == mAppEntry.info.uid) {
+                    updateState(mPreference);
+                }
+            };
+
     public AppPermissionPreferenceController(Context context, String key) {
         super(context, key);
         mPackageManager = context.getPackageManager();
@@ -104,11 +116,25 @@ public class AppPermissionPreferenceController extends AppInfoPreferenceControll
     @Override
     public void onStart() {
         mPackageManager.addOnPermissionsChangeListener(mOnPermissionsChangedListener);
+        if (AppInteractionAccessUtil.INSTANCE.isAppInteractionAccessEnabled(mContext)) {
+            AppInteractionManager appInteractionManager = requireNonNull(
+                    mContext.getSystemService(AppInteractionManager.class),
+                    "AppInteractionManager service must exist when feature flag is enabled.");
+            appInteractionManager.addAccessChangedListener(
+                    mContext.getMainExecutor(), mOnAppInteractionAccessChangedListener);
+        }
     }
 
     @Override
     public void onStop() {
         mPackageManager.removeOnPermissionsChangeListener(mOnPermissionsChangedListener);
+        if (AppInteractionAccessUtil.INSTANCE.isAppInteractionAccessEnabled(mContext)) {
+            AppInteractionManager appInteractionManager = requireNonNull(
+                    mContext.getSystemService(AppInteractionManager.class),
+                    "AppInteractionManager service must exist when feature flag is enabled.");
+            appInteractionManager.removeAccessChangedListener(
+                    mOnAppInteractionAccessChangedListener);
+        }
     }
 
     @Override

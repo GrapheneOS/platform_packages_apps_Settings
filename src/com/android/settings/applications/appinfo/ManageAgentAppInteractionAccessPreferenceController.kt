@@ -16,6 +16,7 @@
 package com.android.settings.applications.appinfo
 
 import android.app.AppInteractionManager
+import android.app.OnAppInteractionAccessChangedListener
 import android.content.Context
 import android.content.Intent
 import android.os.UserHandle
@@ -26,9 +27,13 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.preference.Preference
 import com.android.settings.R
+import com.android.settings.appinteraction.AppInteractionAccessUtil
 import com.android.settings.appinteraction.AppInteractionManagerWrapper
 import com.android.settings.appinteraction.AppInteractionManagerWrapperImpl
 import com.android.settingslib.utils.StringUtil
+import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 
 /** A PreferenceController handling the logic for Agent access settings. */
@@ -44,9 +49,33 @@ class ManageAgentAppInteractionAccessPreferenceController(context: Context, key:
             viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
                 val userHandle = UserHandle.getUserHandleForUid(mAppEntry.info.uid)
                 val userContext = mContext.createContextAsUser(userHandle, 0)
-                updateAvailability(AppInteractionManagerWrapperImpl(userContext))
+                observeAppInteractionAccess(userContext)
             }
         }
+    }
+
+    private suspend fun observeAppInteractionAccess(userContext: Context) {
+        val wrapper = AppInteractionManagerWrapperImpl(userContext)
+        if (!AppInteractionAccessUtil.isAppInteractionAccessEnabled(userContext)) {
+            updateAvailability(wrapper)
+            return
+        }
+        val appInteractionManager =
+            checkNotNull(userContext.getSystemService(AppInteractionManager::class.java)) {
+                "AppInteractionManager service must exist when feature flag is enabled."
+            }
+
+        callbackFlow {
+                val listener = OnAppInteractionAccessChangedListener { uid ->
+                    if (uid == mAppEntry.info.uid) {
+                        trySend(Unit)
+                    }
+                }
+                appInteractionManager.addAccessChangedListener(userContext.mainExecutor, listener)
+                trySend(Unit)
+                awaitClose { appInteractionManager.removeAccessChangedListener(listener) }
+            }
+            .collectLatest { updateAvailability(wrapper) }
     }
 
     @VisibleForTesting
