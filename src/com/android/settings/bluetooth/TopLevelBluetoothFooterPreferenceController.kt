@@ -16,7 +16,6 @@
 
 package com.android.settings.bluetooth
 
-import android.app.Activity
 import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothManager
@@ -34,12 +33,9 @@ import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.preference.PreferenceScreen
 import com.android.settings.R
-import com.android.settings.Utils as SettingsUtils
 import com.android.settings.core.BasePreferenceController
 import com.android.settings.core.SubSettingLauncher
 import com.android.settings.location.BluetoothScanningFragment
-import com.android.settings.password.PasswordUtils
-import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settingslib.widget.FooterPreference
 
 /** Controller to show and update footer preference on the top-level Bluetooth settings page. */
@@ -53,10 +49,6 @@ class TopLevelBluetoothFooterPreferenceController(context: Context, preferenceKe
         context.getSystemService(BluetoothManager::class.java)?.adapter
 
     @VisibleForTesting var preference: FooterPreference? = null
-
-    @VisibleForTesting var alwaysDiscoverable: AlwaysDiscoverable? = null
-
-    @VisibleForTesting var isAlwaysDiscoverable: Boolean = false
 
     @VisibleForTesting
     val bluetoothStateIntentFilter = IntentFilter(BluetoothAdapter.ACTION_STATE_CHANGED)
@@ -81,29 +73,16 @@ class TopLevelBluetoothFooterPreferenceController(context: Context, preferenceKe
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
         preference = screen.findPreference(preferenceKey)
-
-        val activity = mContext as? Activity
-        val callingAppPackageName = activity?.let {
-            PasswordUtils.getCallingAppPackageName(it.activityToken)
-        }
-        val action = activity?.intent?.action ?: ""
-        isAlwaysDiscoverable = isAlwaysDiscoverable(callingAppPackageName, action)
-        if (isAlwaysDiscoverable) {
-            alwaysDiscoverable = AlwaysDiscoverable(mContext)
-        }
-
         updateFooterPreference(bluetoothAdapter?.state ?: BluetoothAdapter.STATE_OFF)
     }
 
     override fun onStart(owner: LifecycleOwner) {
         mContext.registerReceiver(receiver, bluetoothStateIntentFilter, Context.RECEIVER_EXPORTED)
-        alwaysDiscoverable?.start()
         updateFooterPreference(bluetoothAdapter?.state ?: BluetoothAdapter.STATE_OFF)
     }
 
     override fun onStop(owner: LifecycleOwner) {
         mContext.unregisterReceiver(receiver)
-        alwaysDiscoverable?.stop()
     }
 
     override fun onClick(v: View?) {
@@ -169,19 +148,7 @@ class TopLevelBluetoothFooterPreferenceController(context: Context, preferenceKe
         }
     }
 
-    @VisibleForTesting
-    fun isAlwaysDiscoverable(callingAppPackageName: String?, action: String?): Boolean {
-        if (!DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
-            return false
-        }
-        return if (TextUtils.equals(SLICE_ACTION, action)) false
-        else
-            TextUtils.equals(SettingsUtils.SETTINGS_PACKAGE_NAME, callingAppPackageName) ||
-                TextUtils.equals(SettingsUtils.SYSTEMUI_PACKAGE_NAME, callingAppPackageName)
-    }
-
     companion object {
         private const val TAG = "TopLevelBtFooterPref"
-        private const val SLICE_ACTION = "com.android.settings.SEARCH_RESULT_TRAMPOLINE"
     }
 }

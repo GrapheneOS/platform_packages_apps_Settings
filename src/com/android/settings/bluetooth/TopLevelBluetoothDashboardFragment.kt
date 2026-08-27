@@ -23,15 +23,10 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.net.Uri
 import android.provider.SearchIndexableResource
-import android.text.TextUtils
-import android.util.Log
-import androidx.annotation.VisibleForTesting
 import com.android.settings.R
-import com.android.settings.Utils
 import com.android.settings.connecteddevice.AvailableMediaDeviceGroupController
 import com.android.settings.connecteddevice.audiosharing.AudioSharingDevicePreferenceController
 import com.android.settings.dashboard.DashboardFragment
-import com.android.settings.password.PasswordUtils
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settingslib.bluetooth.BluetoothUtils
@@ -40,8 +35,6 @@ import com.android.settingslib.search.SearchIndexable
 // LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL and SearchIndexable.ARC.inv())
 class TopLevelBluetoothDashboardFragment : DashboardFragment() {
-
-    private var alwaysDiscoverable: AlwaysDiscoverable? = null
 
     override fun getMetricsCategory(): Int = SettingsEnums.BLUETOOTH_FRAGMENT
 
@@ -63,40 +56,8 @@ class TopLevelBluetoothDashboardFragment : DashboardFragment() {
         use(BluetoothDeviceRenamePreferenceController::class.java).setFragment(this)
     }
 
-    override fun onStart() {
-        super.onStart()
-        val activity = requireActivity()
-        val callingAppPackageName = PasswordUtils.getCallingAppPackageName(activity.activityToken)
-        val action = activity.intent?.action ?: ""
-        Log.i(TAG, "onStart() calling package name is : $callingAppPackageName, action : $action")
-        if (isAlwaysDiscoverable(callingAppPackageName, action)) {
-            alwaysDiscoverable = AlwaysDiscoverable(activity)
-            alwaysDiscoverable?.start()
-        }
-    }
-
-    override fun onStop() {
-        super.onStop()
-        alwaysDiscoverable?.stop()
-        alwaysDiscoverable = null
-    }
-
-    @VisibleForTesting
-    fun isAlwaysDiscoverable(callingAppPackageName: String?, action: String?): Boolean {
-        Log.i(TAG, "Dashboard Fragment Always Discoverable: $callingAppPackageName, $action")
-        if (!DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
-            return false
-        }
-        return if (TextUtils.equals(SLICE_ACTION, action)) false
-        else
-            TextUtils.equals(Utils.SETTINGS_PACKAGE_NAME, callingAppPackageName) ||
-                TextUtils.equals(Utils.SYSTEMUI_PACKAGE_NAME, callingAppPackageName)
-    }
-
     companion object {
         private const val TAG = "TopLevelBluetoothDashboardFrag"
-        private const val SLICE_ACTION = "com.android.settings.SEARCH_RESULT_TRAMPOLINE"
-        private val DEBUG = Log.isLoggable(TAG, Log.DEBUG)
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER =

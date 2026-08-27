@@ -21,15 +21,12 @@ import android.content.Context
 import android.content.ContextWrapper
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.lifecycle.LifecycleOwner
 import androidx.preference.PreferenceScreen
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
-import com.android.settings.Utils as SettingsUtils
 import com.android.settings.core.BasePreferenceController.AVAILABLE
-import com.android.settings.flags.Flags
 import com.android.settingslib.widget.MainSwitchPreference
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
@@ -189,33 +186,6 @@ class TopLevelBluetoothMainSwitchPreferenceControllerTest {
         controller.receiver.onReceive(context, intent)
 
         assertThat(mainSwitchPref.isChecked).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
-    fun isAlwaysDiscoverable_flagEnabled_returnsExpected() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
-
-        assertThat(controller.isAlwaysDiscoverable(SettingsUtils.SETTINGS_PACKAGE_NAME, ""))
-            .isTrue()
-        assertThat(controller.isAlwaysDiscoverable(SettingsUtils.SYSTEMUI_PACKAGE_NAME, ""))
-            .isTrue()
-        assertThat(controller.isAlwaysDiscoverable("other.package", "")).isFalse()
-        assertThat(
-                controller.isAlwaysDiscoverable(
-                    SettingsUtils.SETTINGS_PACKAGE_NAME,
-                    "com.android.settings.SEARCH_RESULT_TRAMPOLINE",
-                )
-            )
-            .isFalse()
-    }
-
-    @Test
-    fun isAlwaysDiscoverable_flagDisabled_returnsFalse() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
-
-        assertThat(controller.isAlwaysDiscoverable(SettingsUtils.SETTINGS_PACKAGE_NAME, ""))
-            .isFalse()
     }
 
     @Test
