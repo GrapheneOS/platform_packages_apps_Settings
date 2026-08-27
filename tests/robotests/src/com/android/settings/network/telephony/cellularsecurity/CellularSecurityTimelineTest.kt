@@ -16,6 +16,7 @@
 package com.android.settings.network.telephony.cellularsecurity
 
 import android.content.Context
+import android.os.Bundle
 import android.os.Looper
 import android.telephony.CellularIdentifierDisclosure
 import android.telephony.NetworkSecurityEvent
@@ -46,6 +47,10 @@ class CellularSecurityTimelineTest {
         MockitoAnnotations.initMocks(this)
     }
 
+    // =========================================================================
+    // CellularIdentifierDisclosure Info Tests
+    // =========================================================================
+
     @Test
     fun testCellularSecurityTimeline_CellularIdentifierDisclosure() {
         // Validating CellularIdentifierDisclosure object with IMSI identifier.
@@ -58,8 +63,8 @@ class CellularSecurityTimelineTest {
         assertEquals(SUB_ID, identifierImsiTimeline.subscriptionId)
         assertEquals(timestamp, identifierImsiTimeline.timestampMillis)
         assertEquals(
-            identifierImsiTimeline.getCellularInfo(context),
             context.resources.getString(R.string.cellular_identifier_imsi_recorded),
+            identifierImsiTimeline.getCellularInfo(context),
         )
 
         // Validating CellularIdentifierDisclosure object with unknown identifier.
@@ -82,8 +87,8 @@ class CellularSecurityTimelineTest {
             )
 
         assertEquals(
-            identifierImeiTimeline.getCellularInfo(context),
             context.resources.getString(R.string.cellular_identifier_imei_recorded),
+            identifierImeiTimeline.getCellularInfo(context),
         )
 
         // Validating CellularIdentifierDisclosure object with SUCI identifier.
@@ -94,8 +99,8 @@ class CellularSecurityTimelineTest {
             )
 
         assertEquals(
-            identifierSuciTimeline.getCellularInfo(context),
             context.resources.getString(R.string.cellular_identifier_suci_recorded),
+            identifierSuciTimeline.getCellularInfo(context),
         )
     }
 
@@ -114,8 +119,8 @@ class CellularSecurityTimelineTest {
         assertEquals(SUB_ID, identifierImsiTimeline.subscriptionId)
         assertEquals(timestamp, identifierImsiTimeline.timestampMillis)
         assertEquals(
-            identifierImsiTimeline.getCellularInfo(context),
             context.resources.getString(R.string.cellular_identifier_suspicious_imsi_recording),
+            identifierImsiTimeline.getCellularInfo(context),
         )
 
         // Validating CellularIdentifierDisclosure object with unknown identifier.
@@ -144,8 +149,8 @@ class CellularSecurityTimelineTest {
             )
 
         assertEquals(
-            identifierImeiTimeline.getCellularInfo(context),
             context.resources.getString(R.string.cellular_identifier_suspicious_imei_recording),
+            identifierImeiTimeline.getCellularInfo(context),
         )
 
         // Validating CellularIdentifierDisclosure object with SUCI identifier.
@@ -159,10 +164,14 @@ class CellularSecurityTimelineTest {
             )
 
         assertEquals(
-            identifierSuciTimeline.getCellularInfo(context),
             context.resources.getString(R.string.cellular_identifier_suspicious_suci_recording),
+            identifierSuciTimeline.getCellularInfo(context),
         )
     }
+
+    // =========================================================================
+    // SecurityAlgorithmUpdate Info Tests
+    // =========================================================================
 
     @Test
     fun testCellularSecurityTimeline_SecurityAlgorithmUpdate() {
@@ -170,34 +179,43 @@ class CellularSecurityTimelineTest {
         val securityEncryptedTimeline =
             CellularSecurityTimeline(
                 SUB_ID,
-                getSecurityAlgorithm(SecurityAlgorithmUpdate.SECURITY_ALGORITHM_RTP),
+                getSecurityAlgorithm(
+                    SecurityAlgorithmUpdate.SECURITY_ALGORITHM_RTP,
+                    SecurityAlgorithmUpdate.SECURITY_LEVEL_SECURE,
+                ),
             )
 
         assertEquals(SUB_ID, securityEncryptedTimeline.subscriptionId)
         assertEquals(timestamp, securityEncryptedTimeline.timestampMillis)
         assertEquals(
-            securityEncryptedTimeline.getCellularInfo(context),
             context.resources.getString(R.string.cellular_security_encrypted_network),
+            securityEncryptedTimeline.getCellularInfo(context),
         )
 
-        // Validating SecurityAlgorithmUpdate object with security unencrypted.
+        // Validating SecurityAlgorithmUpdate object with security unencrypted (INSECURE).
         val securityUnencryptedTimeline =
             CellularSecurityTimeline(
                 SUB_ID,
-                getSecurityAlgorithm(SecurityAlgorithmUpdate.SECURITY_ALGORITHM_A50),
+                getSecurityAlgorithm(
+                    SecurityAlgorithmUpdate.SECURITY_ALGORITHM_A50,
+                    SecurityAlgorithmUpdate.SECURITY_LEVEL_INSECURE,
+                ),
             )
 
         assertEquals(
-            securityUnencryptedTimeline.getCellularInfo(context),
             context.resources.getString(R.string.cellular_security_unencrypted_network),
+            securityUnencryptedTimeline.getCellularInfo(context),
         )
     }
 
+    // =========================================================================
+    // NetworkSecurityEvent Info Tests (Updated Mapping)
+    // =========================================================================
+
     @Test
     fun testCellularSecurityTimeline_NetworkSecurityEvent() {
-        // Validating NetworkSecurityEvent object with alert category downgrade and alert status not
-        // detected.
-        var networkSecurityTimeline =
+        // DOWNGRADE
+        var timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -205,19 +223,13 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_NOT_DETECTED,
                 ),
             )
-
-        assertEquals(SUB_ID, networkSecurityTimeline.subscriptionId)
-        assertEquals(timestamp, networkSecurityTimeline.timestampMillis)
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_downgrade)
-                } ${context.resources.getString(R.string.network_security_alert_not_detected)}",
+            context.resources.getString(R.string.network_security_alert_downgrade_not_detected),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category downgrade 2G and alert status
-        // detected.
-        networkSecurityTimeline =
+        // DOWNGRADE 2G
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -225,17 +237,13 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_DETECTED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_downgrade_2g)
-                } ${context.resources.getString(R.string.network_security_alert_detected)}",
+            context.resources.getString(R.string.network_security_alert_downgrade_2g_detected),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category downgrade 3G and alert status
-        // mitigated cell barred.
-        networkSecurityTimeline =
+        // DOWNGRADE 3G
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -243,17 +251,15 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_BARRED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_downgrade_3g)
-                } ${context.resources.getString(R.string.network_security_alert_detected_blocked)}",
+            context.resources.getString(
+                R.string.network_security_alert_downgrade_3g_detected_blocked
+            ),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category downgrade 4G and alert status
-        // mitigated cell deprioritized.
-        networkSecurityTimeline =
+        // DOWNGRADE 4G
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -261,20 +267,15 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_DEPRIORITIZED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_downgrade_4g)
-                } ${
-                    context.resources.getString(
-                            R.string.network_security_alert_mitigated_cell_deprioritized)
-                }",
+            context.resources.getString(
+                R.string.network_security_alert_downgrade_4g_detected_avoided
+            ),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category imprisonment and alert status
-        // mitigated unspecified.
-        networkSecurityTimeline =
+        // IMPRISONMENT
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -282,20 +283,15 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_imprisonment)
-                } ${
-                    context.resources.getString(
-                            R.string.network_security_alert_mitigated_unspecified)
-                }",
+            context.resources.getString(
+                R.string.network_security_alert_imprisonment_detected_resolved
+            ),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category dos network and alert status
-        // mitigated unspecified.
-        networkSecurityTimeline =
+        // DOS NETWORK
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -303,20 +299,15 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_dos_attack)
-                } ${
-                    context.resources.getString(
-                            R.string.network_security_alert_mitigated_unspecified)
-                }",
+            context.resources.getString(
+                R.string.network_security_alert_dos_attack_detected_resolved
+            ),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category attractive cell and alert
-        // status mitigated unspecified.
-        networkSecurityTimeline =
+        // ATTRACTIVE CELL
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -324,20 +315,15 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_attractive_cell)
-                } ${
-                    context.resources.getString(
-                            R.string.network_security_alert_mitigated_unspecified)
-                }",
+            context.resources.getString(
+                R.string.network_security_alert_attractive_cell_detected_resolved
+            ),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category jamming and alert status
-        // mitigated unspecified.
-        networkSecurityTimeline =
+        // JAMMING
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -345,20 +331,13 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_jamming)
-                } ${
-                    context.resources.getString(
-                            R.string.network_security_alert_mitigated_unspecified)
-                }",
+            context.resources.getString(R.string.network_security_alert_jamming_detected_resolved),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category location tracking and alert
-        // status mitigated unspecified.
-        networkSecurityTimeline =
+        // LOCATION TRACKING
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -366,20 +345,15 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_location_tracking)
-                } ${
-                    context.resources.getString(
-                            R.string.network_security_alert_mitigated_unspecified)
-                }",
+            context.resources.getString(
+                R.string.network_security_alert_location_tracking_detected_resolved
+            ),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category unauth sms and alert status
-        // mitigated unspecified.
-        networkSecurityTimeline =
+        // UNAUTH SMS
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -387,20 +361,15 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(R.string.network_security_alert_unauthenticated_sms)
-                } ${
-                    context.resources.getString(
-                            R.string.network_security_alert_mitigated_unspecified)
-                }",
+            context.resources.getString(
+                R.string.network_security_alert_unauthenticated_sms_detected_resolved
+            ),
+            timeline.getCellularInfo(context),
         )
 
-        // Validating NetworkSecurityEvent object with alert category unauth emergency msg and alert
-        // status mitigated unspecified.
-        networkSecurityTimeline =
+        // UNAUTH EMERGENCY MSG
+        timeline =
             CellularSecurityTimeline(
                 SUB_ID,
                 getNetworkSecurity(
@@ -408,22 +377,29 @@ class CellularSecurityTimelineTest {
                     NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED,
                 ),
             )
-
         assertEquals(
-            networkSecurityTimeline.getCellularInfo(context),
-            "${
-                    context.resources.getString(
-                            R.string.network_security_alert_unauthenticated_emergency_msg)
-                } ${
-                    context.resources.getString(
-                            R.string.network_security_alert_mitigated_unspecified)
-                }",
+            context.resources.getString(
+                R.string.network_security_alert_unauthenticated_emergency_msg_detected_resolved
+            ),
+            timeline.getCellularInfo(context),
         )
     }
 
     @Test
-    fun icon_cellularIdentifierDisclosure_whenSuspicious_returnsSuspiciousDrawable() {
+    fun getCellularInfo_unrecognizedPayload_returnsEmptyString() {
+        val dummyPayload = Bundle()
+        val timeline = CellularSecurityTimeline(SUB_ID, dummyPayload)
 
+        assertEquals("", timeline.getCellularInfo(context))
+        assertEquals(0L, timeline.timestampMillis)
+    }
+
+    // =========================================================================
+    // Icon Resource Tests
+    // =========================================================================
+
+    @Test
+    fun icon_cellularIdentifierDisclosure_whenSuspicious_returnsSuspiciousDrawable() {
         val event =
             CellularSecurityTimeline(
                 SUB_ID,
@@ -433,9 +409,7 @@ class CellularSecurityTimelineTest {
                 ),
             )
 
-        val drawableRes = event.icon
-
-        assertEquals(R.drawable.ic_cellular_identifier_suspicious, drawableRes)
+        assertEquals(R.drawable.ic_cellular_identifier_suspicious, event.icon)
     }
 
     @Test
@@ -446,9 +420,7 @@ class CellularSecurityTimelineTest {
                 getIdentifier(CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_IMSI),
             )
 
-        val drawableRes = event.icon
-
-        assertEquals(R.drawable.ic_cellular_identifier_disclosure, drawableRes)
+        assertEquals(R.drawable.ic_cellular_identifier_disclosure, event.icon)
     }
 
     @Test
@@ -456,12 +428,13 @@ class CellularSecurityTimelineTest {
         val event =
             CellularSecurityTimeline(
                 SUB_ID,
-                getSecurityAlgorithm(SecurityAlgorithmUpdate.SECURITY_ALGORITHM_RTP),
+                getSecurityAlgorithm(
+                    SecurityAlgorithmUpdate.SECURITY_ALGORITHM_RTP,
+                    SecurityAlgorithmUpdate.SECURITY_LEVEL_SECURE,
+                ),
             )
 
-        val drawableRes = event.icon
-
-        assertEquals(R.drawable.ic_encrypted_network, drawableRes)
+        assertEquals(R.drawable.ic_encrypted_network, event.icon)
     }
 
     @Test
@@ -469,12 +442,13 @@ class CellularSecurityTimelineTest {
         val event =
             CellularSecurityTimeline(
                 SUB_ID,
-                getSecurityAlgorithm(SecurityAlgorithmUpdate.SECURITY_ALGORITHM_A50),
+                getSecurityAlgorithm(
+                    SecurityAlgorithmUpdate.SECURITY_ALGORITHM_A50,
+                    SecurityAlgorithmUpdate.SECURITY_LEVEL_INSECURE,
+                ),
             )
 
-        val drawableRes = event.icon
-
-        assertEquals(R.drawable.ic_unencrypted_network, drawableRes)
+        assertEquals(R.drawable.ic_unencrypted_network, event.icon)
     }
 
     @Test
@@ -489,12 +463,10 @@ class CellularSecurityTimelineTest {
 
         for (alertCategory in downgradeCategories) {
             val event = CellularSecurityTimeline(SUB_ID, getNetworkSecurity(alertCategory))
-            val drawableRes = event.icon
-
             assertEquals(
                 "Failed for alert category: $alertCategory",
                 R.drawable.ic_network_security,
-                drawableRes,
+                event.icon,
             )
         }
     }
@@ -576,6 +548,16 @@ class CellularSecurityTimelineTest {
         assertEquals(R.drawable.ic_unverified_emergency_security, event.icon)
     }
 
+    @Test
+    fun icon_unknownPayload_returnsDefaultDisclosureDrawable() {
+        val event = CellularSecurityTimeline(SUB_ID, Bundle())
+        assertEquals(R.drawable.ic_cellular_identifier_disclosure, event.icon)
+    }
+
+    // =========================================================================
+    // Helper Methods
+    // =========================================================================
+
     private fun getIdentifier(
         cellularIdentifier: Int,
         protocolMessage: Int = CellularIdentifierDisclosure.NAS_PROTOCOL_MESSAGE_ATTACH_REQUEST,
@@ -589,7 +571,10 @@ class CellularSecurityTimelineTest {
         )
     }
 
-    private fun getSecurityAlgorithm(encryption: Int): SecurityAlgorithmUpdate {
+    private fun getSecurityAlgorithm(
+        encryption: Int,
+        securityLevel: Int = SecurityAlgorithmUpdate.SECURITY_LEVEL_SECURE,
+    ): SecurityAlgorithmUpdate {
         return SecurityAlgorithmUpdate(
             SecurityAlgorithmUpdate.CONNECTION_EVENT_CS_SIGNALLING_GSM,
             encryption,
