@@ -32,6 +32,8 @@ import com.android.settings.appfunctions.executors.DeviceStateExecutor
 import com.android.settings.appfunctions.executors.DeviceStateExecutorResult
 import com.android.settings.metrics.toMetricsId
 import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
+import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItem
+import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemResponse
 import com.google.common.truth.Truth.assertThat
 import java.util.Locale
 import java.util.concurrent.CountDownLatch
@@ -91,12 +93,25 @@ class AbstractDeviceStateAppFunctionServiceTest {
         override val metricsLogger: AppFunctionMetricsLoggerInterface
             get() = logger
 
+        override val deviceStateItemProviderExecutors: List<DeviceStateExecutor>
+            get() = deviceStateProviderExecutors
+
+        override val deviceStateScreenProviderExecutors: List<DeviceStateExecutor>
+            get() = deviceStateProviderExecutors
+
+        override val deviceStateMetadataProviderExecutors: List<DeviceStateExecutor>
+            get() = deviceStateProviderExecutors
+
+        override val deviceStateSetterExecutors: List<DeviceStateExecutor>
+            get() = deviceStateProviderExecutors
+
         override var executionTimeoutMs: Long = 30000L
 
         override val aggregators: Map<DeviceStateAppFunctionType, DeviceStateAggregator> by lazy {
             mapOf(
                 DeviceStateAppFunctionType.GET_UNCATEGORIZED to deviceStateProviderAggregator,
                 DeviceStateAppFunctionType.GET_STORAGE to deviceStateProviderAggregator,
+                DeviceStateAppFunctionType.GET_DEVICE_STATE to deviceStateItemProviderAggregator,
             )
         }
 
@@ -138,6 +153,7 @@ class AbstractDeviceStateAppFunctionServiceTest {
                 AppFunctionException.ERROR_FUNCTION_NOT_FOUND,
                 service.applicationContext,
                 null,
+                emptyList(),
             )
     }
 
@@ -172,6 +188,7 @@ class AbstractDeviceStateAppFunctionServiceTest {
                 eq("test.package"),
                 any(),
                 eq(service.applicationContext),
+                eq(emptyList()),
             )
     }
 
@@ -226,6 +243,7 @@ class AbstractDeviceStateAppFunctionServiceTest {
                 AppFunctionException.ERROR_DENIED,
                 lockedService.applicationContext,
                 DeviceStateAppFunctionType.GET_UNCATEGORIZED.toMetricsId(),
+                emptyList(),
             )
         verifyNoMoreInteractions(mockMetricsLogger)
     }
@@ -286,6 +304,7 @@ class AbstractDeviceStateAppFunctionServiceTest {
                 eq("test.package"),
                 any(),
                 eq(lockedService.applicationContext),
+                eq(emptyList()),
             )
     }
 
@@ -351,8 +370,213 @@ class AbstractDeviceStateAppFunctionServiceTest {
                 AppFunctionException.ERROR_DENIED,
                 lockedService.applicationContext,
                 DeviceStateAppFunctionType.GET_UNCATEGORIZED.toMetricsId(),
+                emptyList(),
             )
         verifyNoMoreInteractions(mockMetricsLogger)
+    }
+
+    @Test
+    fun onExecuteFunction_getDeviceState_extractsTargetKey() {
+        val paramDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("key", "display/dark_ui_mode")
+                .build()
+        val requestParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("getDeviceStateItemParams", paramDoc)
+                .build()
+        val request =
+            ExecuteAppFunctionRequest.Builder("test.package", "getDeviceStateItem")
+                .setParameters(requestParams)
+                .build()
+
+        val itemResponse =
+            DeviceStateItemResponse(
+                deviceStateItem =
+                    DeviceStateItem(
+                        key = "display/dark_ui_mode",
+                        purpose = "purpose",
+                        jsonValue = "value",
+                    )
+            )
+        runBlocking {
+            whenever(mockProvider.execute(any<DeviceStateAppFunctionType>(), anyOrNull()))
+                .thenReturn(DeviceStateItemProviderExecutorResult(itemResponse))
+        }
+        val latch = CountDownLatch(1)
+        doAnswer {
+                latch.countDown()
+                null
+            }
+            .whenever(mockCallback)
+            .onResult(any())
+
+        service.onExecuteFunction(
+            request,
+            "test.package",
+            SigningInfo(),
+            CancellationSignal(),
+            mockCallback,
+        )
+        assertTrue("Callback timed out", latch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS))
+
+        verify(mockMetricsLogger)
+            .logAppFunction(
+                eq(DeviceStateAppFunctionType.GET_DEVICE_STATE.toMetricsId()),
+                eq("test.package"),
+                any(),
+                eq(service.applicationContext),
+                eq(listOf("display/dark_ui_mode")),
+            )
+    }
+
+    @Test
+    fun extractTargetKeys_getDeviceState_returnsKey() {
+        val paramDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("key", "display/dark_ui_mode")
+                .build()
+        val requestParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("getDeviceStateItemParams", paramDoc)
+                .build()
+
+        val keys =
+            service.extractTargetKeys(DeviceStateAppFunctionType.GET_DEVICE_STATE, requestParams)
+
+        assertThat(keys).containsExactly("display/dark_ui_mode")
+    }
+
+    @Test
+    fun extractTargetKeys_getDeviceState_missingParams_returnsEmptyList() {
+        val emptyParams = GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "").build()
+
+        val keys =
+            service.extractTargetKeys(DeviceStateAppFunctionType.GET_DEVICE_STATE, emptyParams)
+
+        assertThat(keys).isEmpty()
+    }
+
+    @Test
+    fun extractTargetKeys_getDeviceStateItems_returnsKeys() {
+        val itemDoc1 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("key", "display/dark_ui_mode")
+                .build()
+        val itemDoc2 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("key", "sound/volume")
+                .build()
+        val requestParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("getDeviceStateItemsParams", itemDoc1, itemDoc2)
+                .build()
+
+        val keys =
+            service.extractTargetKeys(
+                DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS,
+                requestParams,
+            )
+
+        assertThat(keys).containsExactly("display/dark_ui_mode", "sound/volume").inOrder()
+    }
+
+    @Test
+    fun extractTargetKeys_getDeviceStateScreens_returnsScreenKeys() {
+        val screenDoc1 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("screenKey", "display_settings")
+                .build()
+        val screenDoc2 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("screenKey", "sound_settings")
+                .build()
+        val requestParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("getDeviceStateScreensParams", screenDoc1, screenDoc2)
+                .build()
+
+        val keys =
+            service.extractTargetKeys(
+                DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS,
+                requestParams,
+            )
+
+        assertThat(keys).containsExactly("display_settings", "sound_settings").inOrder()
+    }
+
+    @Test
+    fun extractTargetKeys_setDeviceState_returnsKey() {
+        val setterDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("key", "display/dark_ui_mode")
+                .setPropertyString("value", "true")
+                .build()
+        val requestParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("setDeviceStateItemParams", setterDoc)
+                .build()
+
+        val keys =
+            service.extractTargetKeys(DeviceStateAppFunctionType.SET_DEVICE_STATE, requestParams)
+
+        assertThat(keys).containsExactly("display/dark_ui_mode")
+    }
+
+    @Test
+    fun extractTargetKeys_offsetNumericDeviceStateItemByValue_returnsKey() {
+        val setterDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("key", "volume/media")
+                .setPropertyDouble("valueAdjustment", 1.0)
+                .build()
+        val requestParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("offsetNumericDeviceStateItemByValueParams", setterDoc)
+                .build()
+
+        val keys =
+            service.extractTargetKeys(
+                DeviceStateAppFunctionType.OFFSET_DEVICE_STATE_BY_VALUE,
+                requestParams,
+            )
+
+        assertThat(keys).containsExactly("volume/media")
+    }
+
+    @Test
+    fun extractTargetKeys_adjustNumericDeviceStateItemByPercentage_returnsKey() {
+        val setterDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyString("key", "display/brightness")
+                .setPropertyLong("percentageAdjustment", 10L)
+                .build()
+        val requestParams =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+                .setPropertyDocument("adjustNumericDeviceStateItemByPercentageParams", setterDoc)
+                .build()
+
+        val keys =
+            service.extractTargetKeys(
+                DeviceStateAppFunctionType.ADJUST_DEVICE_STATE_BY_PERCENTAGE,
+                requestParams,
+            )
+
+        assertThat(keys).containsExactly("display/brightness")
+    }
+
+    @Test
+    fun extractTargetKeys_nonTargetKeyFunctions_returnsEmptyList() {
+        val params = GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "").build()
+
+        assertThat(service.extractTargetKeys(DeviceStateAppFunctionType.GET_UNCATEGORIZED, params))
+            .isEmpty()
+        assertThat(service.extractTargetKeys(DeviceStateAppFunctionType.GET_STORAGE, params))
+            .isEmpty()
+        assertThat(service.extractTargetKeys(DeviceStateAppFunctionType.GET_METADATA, params))
+            .isEmpty()
+        assertThat(service.extractTargetKeys(DeviceStateAppFunctionType.GET_BATTERY, params))
+            .isEmpty()
     }
 
     @Test

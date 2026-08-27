@@ -39,7 +39,7 @@ class AppFunctionMetricsLogger : AppFunctionMetricsLoggerInterface {
             latencyMs,
             0, /* errorCode */
             intArrayOf(),
-            emptyArray(),
+            keys.toTypedArray(),
         )
     }
 
@@ -58,7 +58,7 @@ class AppFunctionMetricsLogger : AppFunctionMetricsLoggerInterface {
             0, /* latencyMillis */
             errorCode,
             intArrayOf(),
-            emptyArray(),
+            keys.toTypedArray(),
         )
     }
 
