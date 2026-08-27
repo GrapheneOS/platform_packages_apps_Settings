@@ -21,6 +21,7 @@ import android.content.Context;
 import android.media.Ringtone;
 import android.media.RingtoneManager;
 import android.net.Uri;
+import android.provider.DeviceConfig;
 import android.telecom.PhoneAccount;
 import android.telecom.PhoneAccountHandle;
 import android.telecom.TelecomManager;
@@ -154,6 +155,56 @@ public class TelephonySettingsRepository {
                 (int) tm.getAllowedNetworkTypesForReason(
                         TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_USER));
         return networkMode == TelephonyManager.NETWORK_MODE_GSM_ONLY;
+    }
+
+    /** Checks whether cellular encryption is required (null cipher and integrity disabled). */
+    public boolean isCellularEncryptionRequired(int subId) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm == null) {
+            return true;
+        }
+        try {
+            return !tm.isNullCipherAndIntegrityPreferenceEnabled();
+        } catch (Exception e) {
+            return true;
+        }
+    }
+
+    /** Sets whether cellular encryption is required or not. */
+    public void setCellularEncryptionRequired(int subId, boolean isRequired) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm != null) {
+            try {
+                tm.setNullCipherAndIntegrityEnabled(!isRequired);
+            } catch (Exception e) {
+                // Logged in controller
+            }
+        }
+    }
+
+    /** Checks whether cellular encryption controls are supported on this device. */
+    public boolean isCellularEncryptionSupportedOnDevice(int subId) {
+        TelephonyManager tm = getTelephonyManagerForSubId(subId);
+        if (tm == null) {
+            return false;
+        }
+        try {
+            tm.isNullCipherAndIntegrityPreferenceEnabled();
+            return true;
+        } catch (UnsupportedOperationException e) {
+            return false;
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    /** Checks whether cellular encryption toggle is enabled by device configuration. */
+    public boolean isCellularEncryptionAvailable(int subId) {
+        if (!isCellularEncryptionSupportedOnDevice(subId)) {
+            return false;
+        }
+        return DeviceConfig.getBoolean(DeviceConfig.NAMESPACE_CELLULAR_SECURITY,
+                TelephonyManager.PROPERTY_ENABLE_NULL_CIPHER_TOGGLE, true);
     }
 
     /**

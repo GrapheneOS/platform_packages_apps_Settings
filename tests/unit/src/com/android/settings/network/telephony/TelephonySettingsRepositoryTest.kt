@@ -26,6 +26,7 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.doThrow
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
@@ -197,6 +198,68 @@ class TelephonySettingsRepositoryTest {
         }
 
         assertThat(repository.is2gOnlyPreferredNetworkMode(SUB_ID)).isFalse()
+    }
+
+    // --- Cellular Encryption Tests ---
+
+    @Test
+    fun isCellularEncryptionRequired_nullCipherDisabled_returnsTrue() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doReturn false
+        }
+
+        assertThat(repository.isCellularEncryptionRequired(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun isCellularEncryptionRequired_nullCipherEnabled_returnsFalse() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doReturn true
+        }
+
+        assertThat(repository.isCellularEncryptionRequired(SUB_ID)).isFalse()
+    }
+
+    @Test
+    fun isCellularEncryptionRequired_exceptionThrown_returnsTrueFallback() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doThrow RuntimeException("Modem error")
+        }
+
+        assertThat(repository.isCellularEncryptionRequired(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun setCellularEncryptionRequired_require_disablesNullCipher() {
+        repository.setCellularEncryptionRequired(SUB_ID, true)
+
+        verify(mockTelephonyManagerForSub).setNullCipherAndIntegrityEnabled(false)
+    }
+
+    @Test
+    fun setCellularEncryptionRequired_notRequired_enablesNullCipher() {
+        repository.setCellularEncryptionRequired(SUB_ID, false)
+
+        verify(mockTelephonyManagerForSub).setNullCipherAndIntegrityEnabled(true)
+    }
+
+    @Test
+    fun isCellularEncryptionSupportedOnDevice_supported_returnsTrue() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doReturn false
+        }
+
+        assertThat(repository.isCellularEncryptionSupportedOnDevice(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun isCellularEncryptionSupportedOnDevice_unsupportedOperation_returnsFalse() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doThrow
+                UnsupportedOperationException("Unsupported")
+        }
+
+        assertThat(repository.isCellularEncryptionSupportedOnDevice(SUB_ID)).isFalse()
     }
 
     private companion object {

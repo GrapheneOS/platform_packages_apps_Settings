@@ -277,6 +277,63 @@ class MobileNetworkScreenApi :
                 }
             }
         }
+
+        // Require cellular encryption (Null cipher) toggle
+        preference(
+            key = KEY_REQUIRE_CELLULAR_ENCRYPTION,
+            purpose = R.string.mobile_network_require_cellular_encryption_purpose,
+            type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            precondition(R.string.require_cellular_encryption_preconditions) {
+                val subId =
+                    parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                        ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                if (!telephonyRepository.isCellularEncryptionSupportedOnDevice(subId)) {
+                    return@precondition Custom(
+                        "Null cipher enablement is unsupported on this device",
+                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                    )
+                }
+                if (!telephonyRepository.isCellularEncryptionAvailable(subId)) {
+                    return@precondition Custom(
+                        "Null cipher toggle is disabled by DeviceConfig",
+                        stability = Stability.UNSTABLE,
+                    )
+                }
+                Allowed
+            }
+            get {
+                permissions(Manifest.permission.READ_PHONE_STATE)
+                execute {
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    telephonyRepository.isCellularEncryptionRequired(subId)
+                }
+            }
+            set {
+                permissions(Manifest.permission.MODIFY_PHONE_STATE)
+                precondition(R.string.require_cellular_encryption_set_preconditions) {
+                    if (WirelessUtils.isAirplaneModeOn(context)) {
+                        return@precondition Custom(
+                            "Airplane mode is on",
+                            stability = Stability.UNSTABLE,
+                        )
+                    }
+                    Allowed
+                }
+                execute { value ->
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    telephonyRepository.setCellularEncryptionRequired(subId, value)
+                }
+            }
+        }
     }
 
     companion object {
@@ -285,6 +342,7 @@ class MobileNetworkScreenApi :
         const val KEY_AUTO_DATA_SWITCHING = "prf_auto_data_enabled"
         const val KEY_ROAMING_SWITCHING = "prf_data_roaming_enabled"
         const val KEY_2G_NETWORK_PROTECTION = "prf_2g_network_protection_enabled"
+        const val KEY_REQUIRE_CELLULAR_ENCRYPTION = "prf_require_cellular_encryption_enabled"
     }
 }
 // LINT.ThenChange(MobileNetworkSettings.java,
