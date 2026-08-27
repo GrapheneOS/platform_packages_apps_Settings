@@ -21,44 +21,46 @@ import android.content.Context
 import android.graphics.drawable.Drawable
 import android.os.UserHandle
 import android.security.authenticationpolicy.AuthenticationPolicyManager
+import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.widget.RadioButtonPickerFragment
 import com.android.settingslib.widget.CandidateInfo
-import androidx.preference.PreferenceScreen
 import com.android.settingslib.widget.FooterPreference
 
-
-/**
- * Picker Fragment for "Device access since last time unlock".
- */
+/** Picker Fragment for "Device access since last time unlock". */
 open class DeviceAccessSinceLastUnlockFragment : RadioButtonPickerFragment() {
 
     private var authenticationPolicyManager: AuthenticationPolicyManager? = null
 
     override fun onAttach(context: Context) {
         super.onAttach(context)
-        authenticationPolicyManager = context.getSystemService(AuthenticationPolicyManager::class.java)
+        authenticationPolicyManager =
+            context.getSystemService(AuthenticationPolicyManager::class.java)
     }
 
     override fun getCandidates(): List<CandidateInfo> {
         val context = context ?: return emptyList()
-        val candidates = listOf(
-            "5" to R.string.device_access_since_last_unlock_5_minutes,
-            "10" to R.string.device_access_since_last_unlock_10_minutes,
-            "30" to R.string.device_access_since_last_unlock_30_minutes,
-            "60" to R.string.device_access_since_last_unlock_60_minutes
-        )
+        val candidates =
+            listOf(
+                "5" to R.string.device_access_since_last_unlock_5_minutes,
+                "10" to R.string.device_access_since_last_unlock_10_minutes,
+                "30" to R.string.device_access_since_last_unlock_30_minutes,
+                "60" to R.string.device_access_since_last_unlock_60_minutes,
+            )
         return candidates.map { (key, resId) ->
             AccessCandidateInfo(context.getString(resId), key, enabled = true)
         }
     }
 
     override fun getDefaultKey(): String {
-        val manager = authenticationPolicyManager
-            ?: return DeviceAccessSinceLastUnlockPreferenceController.DEFAULT_INTERVAL_MINUTES.toString()
-        val minutes = manager.getCrossDeviceLastStrongAuthenticationIntervalMinutes(
-            UserHandle.of(UserHandle.myUserId())
-        )
+        val manager =
+            authenticationPolicyManager
+                ?: return DeviceAccessSinceLastUnlockPreferenceController.DEFAULT_INTERVAL_MINUTES
+                    .toString()
+        val minutes =
+            manager.getCrossDeviceLastStrongAuthenticationIntervalMinutes(
+                UserHandle.of(UserHandle.myUserId())
+            )
         return minutes.toString()
     }
 
@@ -67,7 +69,7 @@ open class DeviceAccessSinceLastUnlockFragment : RadioButtonPickerFragment() {
         val minutes = key.toIntOrNull() ?: return false
         manager.setCrossDeviceLastStrongAuthenticationIntervalMinutes(
             UserHandle.of(UserHandle.myUserId()),
-            minutes
+            minutes,
         )
         return true
     }
@@ -81,18 +83,18 @@ open class DeviceAccessSinceLastUnlockFragment : RadioButtonPickerFragment() {
     }
 
     override fun addStaticPreferences(screen: PreferenceScreen) {
-        val footer = FooterPreference(screen.context).apply {
-            setTitle(R.string.device_access_since_last_unlock_footer)
-            isSelectable = false
-        }
+        val footer =
+            FooterPreference(screen.context).apply {
+                title = screen.context.getText(R.string.device_access_since_last_unlock_footer)
+                isSelectable = false
+            }
         screen.addPreference(footer)
     }
-
 
     private class AccessCandidateInfo(
         private val label: CharSequence,
         private val key: String,
-        enabled: Boolean
+        enabled: Boolean,
     ) : CandidateInfo(enabled) {
 
         override fun loadLabel(): CharSequence = label
