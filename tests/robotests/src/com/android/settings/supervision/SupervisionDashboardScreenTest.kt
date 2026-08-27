@@ -15,7 +15,6 @@
  */
 package com.android.settings.supervision
 
-import android.app.Activity
 import android.app.Application
 import android.app.role.OnRoleHoldersChangedListener
 import android.app.role.RoleManager
@@ -37,15 +36,18 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.text.SpannableString
 import android.text.style.TtsSpan
+import android.view.View
+import androidx.core.view.ViewCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceGroup
 import androidx.preference.PreferenceManager
+import androidx.preference.PreferenceViewHolder
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.flags.Flags.FLAG_HIDE_SUPERVISION_SETTING_IN_DEMO_MODE
-import com.android.settings.supervision.SupervisionMainSwitchPreference.Companion.REQUEST_CODE_CONFIRM_SUPERVISION_CREDENTIALS
 import com.android.settings.supervision.credentialmanagement.SupervisionPinManagementScreen
 import com.android.settings.supervision.ipc.PreferenceData
 import com.android.settings.supervision.ipc.SupervisionMessengerClient
@@ -56,7 +58,6 @@ import com.android.settingslib.ipc.MessengerServiceRule
 import com.android.settingslib.ipc.PermissionChecker
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.preference.launchFragmentScenario
-import com.android.settingslib.widget.MainSwitchPreference
 import com.google.common.truth.Truth.assertThat
 import java.util.concurrent.Executor
 import kotlinx.coroutines.Dispatchers
@@ -77,7 +78,6 @@ import org.mockito.kotlin.any
 import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
-import org.mockito.kotlin.never
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
@@ -510,6 +510,7 @@ class SupervisionDashboardScreenTest {
             val testLabel = "testLabel"
             val testActivity = "com.android.settings.test.TestActivity"
             val testIcon = ColorDrawable(Color.RED)
+            val testActionLabel = "testActionLabel"
 
             mockRoleManager.stub { on { getRoleHolders(any()) } doReturn listOf(testPackageName) }
 
@@ -537,6 +538,10 @@ class SupervisionDashboardScreenTest {
                     )
                 } doReturn supervisionAppsGroup
             }
+            mockResources.stub {
+                on { getString(R.string.supervision_click_action_content_description) } doReturn
+                    testActionLabel
+            }
 
             preferenceScreenCreator.onCreate(mockLifeCycleContext)
             preferenceScreenCreator.onResume(mockLifeCycleContext)
@@ -548,6 +553,20 @@ class SupervisionDashboardScreenTest {
                 .isEqualTo(Settings.MANAGE_SUPERVISION_APP_SETTINGS)
             assertThat(preference.widgetLayoutResource)
                 .isEqualTo(R.layout.preference_external_action_icon)
+
+            val holder = PreferenceViewHolder.createInstanceForTests(View(context))
+            preference.onBindViewHolder(holder)
+            val info = AccessibilityNodeInfoCompat.obtain()
+            try {
+                ViewCompat.onInitializeAccessibilityNodeInfo(holder.itemView, info)
+                val clickAction =
+                    info.actionList.firstOrNull {
+                        it.id == AccessibilityNodeInfoCompat.ACTION_CLICK
+                    }
+                assertThat(clickAction?.label).isEqualTo(testActionLabel)
+            } finally {
+                info.recycle()
+            }
         }
 
     @Test
