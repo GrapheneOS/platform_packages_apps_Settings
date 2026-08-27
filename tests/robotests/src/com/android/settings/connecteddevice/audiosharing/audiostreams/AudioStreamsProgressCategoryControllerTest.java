@@ -86,6 +86,7 @@ import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.LocalBluetoothAdapter;
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
+import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.core.lifecycle.Lifecycle;
 
 import com.google.common.collect.ImmutableList;
@@ -137,6 +138,8 @@ public class AudioStreamsProgressCategoryControllerTest {
     @Mock
     private LocalBluetoothManager mLocalBtManager;
     @Mock
+    private LocalBluetoothProfileManager mLocalBtProfileManager;
+    @Mock
     private LocalBluetoothAdapter mLocalBluetoothAdapter;
     @Mock
     private BluetoothEventManager mBluetoothEventManager;
@@ -170,12 +173,14 @@ public class AudioStreamsProgressCategoryControllerTest {
         ShadowAudioStreamScanHelper.setUseMock(mAudioStreamScanHelper);
         when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(mLeBroadcastAssistant);
         when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(emptyMap());
+        when(mLeBroadcastAssistant.isProfileReady()).thenReturn(true);
         mSetFlagsRule.disableFlags(FLAG_AUDIO_SHARING_HYSTERESIS_MODE_FIX);
 
         ShadowBluetoothUtils.sLocalBluetoothManager = mLocalBtManager;
         when(mLocalBtManager.getBluetoothAdapter()).thenReturn(mLocalBluetoothAdapter);
         when(mLocalBluetoothAdapter.isEnabled()).thenReturn(true);
         when(mLocalBtManager.getEventManager()).thenReturn(mBluetoothEventManager);
+        when(mLocalBtManager.getProfileManager()).thenReturn(mLocalBtProfileManager);
         when(mContext.getSystemService(AccessibilityManager.class)).thenReturn(
                 mAccessibilityManager);
 
@@ -223,11 +228,109 @@ public class AudioStreamsProgressCategoryControllerTest {
     }
 
     @Test
+    public void testOnStart_register() {
+        mController.onStart(mLifecycleOwner);
+
+        verify(mBluetoothEventManager).registerCallback(any());
+        verify(mLocalBtProfileManager).addServiceListener(mController);
+    }
+
+    @Test
     public void testOnStop_unregister() {
         mController.onStop(mLifecycleOwner);
 
         verify(mBluetoothEventManager).unregisterCallback(any());
+        verify(mLocalBtProfileManager).removeServiceListener(mController);
         verify(mAccessibilityManager).removeAccessibilityServicesStateChangeListener(any());
+    }
+
+    @Test
+    public void testOnServiceConnected_reInit() {
+        mController.displayPreference(mScreen);
+        mController.onServiceConnected();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mAudioStreamScanHelper).startScanning();
+    }
+
+    @Test
+    public void testOnServiceDisconnected_noCrash() {
+        mController.onServiceDisconnected();
+    }
+
+    @Test
+    public void testOnStart_nullProfileManager_noCrash() {
+        when(mLocalBtManager.getProfileManager()).thenReturn(null);
+        mController.onStart(mLifecycleOwner);
+
+        verify(mBluetoothEventManager).registerCallback(any());
+        verify(mLocalBtProfileManager, never()).addServiceListener(any());
+    }
+
+    @Test
+    public void testOnStop_nullProfileManager_noCrash() {
+        when(mLocalBtManager.getProfileManager()).thenReturn(null);
+        mController.onStop(mLifecycleOwner);
+
+        verify(mBluetoothEventManager).unregisterCallback(any());
+        verify(mLocalBtProfileManager, never()).removeServiceListener(any());
+    }
+
+    @Test
+    public void testOnStart_nullBluetoothManager_noCrash() {
+        ShadowBluetoothUtils.sLocalBluetoothManager = null;
+        AudioStreamsProgressCategoryController controller =
+                new AudioStreamsProgressCategoryController(mContext, KEY);
+        controller.onStart(mLifecycleOwner);
+    }
+
+    @Test
+    public void testOnStop_nullBluetoothManager_noCrash() {
+        ShadowBluetoothUtils.sLocalBluetoothManager = null;
+        AudioStreamsProgressCategoryController controller =
+                new AudioStreamsProgressCategoryController(mContext, KEY);
+        controller.onStop(mLifecycleOwner);
+    }
+
+    @Test
+    public void testOnStop_assistantNull_doesNotCrash() {
+        when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(null);
+        TestController controllerWithNullAssistant = spy(new TestController(mContext, KEY));
+        controllerWithNullAssistant.onStop(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mLeBroadcastAssistant, never()).unregisterServiceCallBack(any());
+    }
+
+    @Test
+    public void testOnServiceConnected_assistantNotReady_doesNotScan() {
+        when(mLeBroadcastAssistant.isProfileReady()).thenReturn(false);
+        mController.displayPreference(mScreen);
+        mController.onServiceConnected();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mAudioStreamScanHelper, never()).startScanning();
+    }
+
+    @Test
+    public void testStartScanningIfNeeded_assistantNotReady_doesNothing() {
+        when(mLeBroadcastAssistant.isProfileReady()).thenReturn(false);
+        mController.displayPreference(mScreen);
+        mController.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mAudioStreamScanHelper, never()).startScanning();
+    }
+
+    @Test
+    public void testStartScanningIfNeeded_assistantNull_doesNothing() {
+        when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(null);
+        TestController controllerWithNullAssistant = spy(new TestController(mContext, KEY));
+        controllerWithNullAssistant.displayPreference(mScreen);
+        controllerWithNullAssistant.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mAudioStreamScanHelper, never()).startScanning();
     }
 
     @Test
@@ -388,6 +491,36 @@ public class AudioStreamsProgressCategoryControllerTest {
                 BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT);
 
         verify(mController.mExecutor).execute(any());
+    }
+
+    @Test
+    public void testDeviceConnectionStateChanged_connected_triggerRunnable() {
+        mController.mBluetoothCallback.onProfileConnectionStateChanged(
+                mDevice,
+                BluetoothAdapter.STATE_CONNECTED,
+                BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT);
+
+        verify(mController.mExecutor).execute(any());
+    }
+
+    @Test
+    public void testDeviceConnectionStateChanged_otherProfile_doesNothing() {
+        mController.mBluetoothCallback.onProfileConnectionStateChanged(
+                mDevice,
+                BluetoothAdapter.STATE_CONNECTED,
+                BluetoothProfile.A2DP);
+
+        verify(mController.mExecutor, never()).execute(any());
+    }
+
+    @Test
+    public void testDeviceConnectionStateChanged_otherState_doesNothing() {
+        mController.mBluetoothCallback.onProfileConnectionStateChanged(
+                mDevice,
+                BluetoothAdapter.STATE_CONNECTING,
+                BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT);
+
+        verify(mController.mExecutor, never()).execute(any());
     }
 
     @Test

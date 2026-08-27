@@ -53,10 +53,8 @@
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"Micro de cet appareil"</string>
     <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"Envoyer le son vers votre appareil auditif ou le haut-parleur de votre téléphone"</string>
     <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"Envoyer le son vers votre appareil auditif ou le haut-parleur de votre appareil"</string>
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (8789905516658822169) -->
-    <skip />
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (7728820294372687235) -->
-    <skip />
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="default" msgid="8789905516658822169">"Si le codec est grisé, il n\'est pas compatible avec le téléphone ou le casque"</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="desktop" msgid="7728820294372687235">"Si le codec est grisé, il n\'est pas compatible avec l\'appareil ou le casque"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"Téléphone chiffré"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"Appareil chiffré"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"Appareil chiffré"</string>
@@ -765,168 +763,94 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Données mobiles et données Wi-Fi facturées à l\'usage illimitées"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Après le déverrouillage, accédez directement au dernier écran utilisé. Pour voir les notifications, balayez vers le bas."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Après le déverrouillage, vous accéderez directement au dernier écran utilisé. Aucune notification sur l\'écran de verrouillage."</string>
-    <!-- no translation found for allow_mock_modem_summary (8013471191675735292) -->
-    <skip />
-    <!-- no translation found for allow_mock_modem_summary (7392081342604439774) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (2582187819137892995) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (5582218689393501131) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (2661442552868440516) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (1059310047316209330) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (6394079372616373612) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (5681612586963972960) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (1662035105359311046) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (8115979796471003763) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4870209399354141945) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4915421313692864043) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1616603737108940684) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1661815651447662782) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
+    <string name="allow_mock_modem_summary" product="default" msgid="8013471191675735292">"Autoriser cet appareil à exécuter le service de modem fictif pour les tests d\'instrumentation. Ne pas activer pendant l\'utilisation normale du téléphone"</string>
+    <string name="allow_mock_modem_summary" product="desktop" msgid="7392081342604439774">"Autorisez cet appareil à exécuter le service de modem fictif pour les tests d\'instrumentation. Ne pas activer pendant l\'utilisation normale de l\'appareil"</string>
+    <string name="summary_supported_service_with_constrained_data" product="default" msgid="2582187819137892995">"Vous pouvez envoyer un message à n\'importe qui, y compris aux services d\'urgence, et utiliser les applis compatibles. Votre téléphone se reconnectera à un réseau mobile lorsque ce sera possible."</string>
+    <string name="summary_supported_service_with_constrained_data" product="desktop" msgid="5582218689393501131">"Vous pouvez envoyer un message à n\'importe qui, y compris aux services d\'urgence, et utiliser les applis compatibles. Votre appareil se reconnectera à un réseau mobile lorsque ce sera possible."</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="default" msgid="2661442552868440516">"Vous pouvez envoyer un message à n\'importe qui, y compris aux services d\'urgence, et utiliser les données mobiles pour les applis. Votre téléphone se reconnectera à un réseau mobile lorsque ce sera possible."</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="desktop" msgid="1059310047316209330">"Vous pouvez envoyer un message à n\'importe qui, y compris aux services d\'urgence, et utiliser les données mobiles pour les applis. Votre appareil se reconnectera à un réseau mobile lorsque ce sera possible."</string>
+    <string name="summary_supported_service_without_data_supported" product="default" msgid="6394079372616373612">"Vous pouvez envoyer un message à n\'importe qui, y compris aux services d\'urgence. Votre téléphone se reconnectera à un réseau mobile lorsque ce sera possible."</string>
+    <string name="summary_supported_service_without_data_supported" product="desktop" msgid="5681612586963972960">"Vous pouvez envoyer un message à n\'importe qui, y compris aux services d\'urgence. Votre appareil se reconnectera à un réseau mobile lorsque ce sera possible."</string>
+    <string name="summary_supported_service_for_manual_type" product="default" msgid="1662035105359311046">"Une fois votre téléphone connecté, vous pouvez envoyer un message à n\'importe qui, y compris aux services d\'urgence."</string>
+    <string name="summary_supported_service_for_manual_type" product="desktop" msgid="8115979796471003763">"Une fois votre appareil connecté, vous pouvez envoyer un message à n\'importe qui, y compris aux services d\'urgence."</string>
+    <string name="category_title_satellite_supported_apps" product="default" msgid="4870209399354141945">"Applis compatibles sur votre téléphone"</string>
+    <string name="category_title_satellite_supported_apps" product="desktop" msgid="4915421313692864043">"Applis compatibles sur votre appareil"</string>
+    <string name="title_satellite_supported_app_list_page" product="default" msgid="1616603737108940684">"Applis compatibles sur votre téléphone"</string>
+    <string name="title_satellite_supported_app_list_page" product="desktop" msgid="1661815651447662782">"Applis compatibles sur votre appareil"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default" msgid="5064735512845814513">"Paramètre désactivé, car l\'appareil est en mode silencieux"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop" msgid="5064735512845814513">"Paramètre désactivé, car l\'appareil est en mode silencieux"</string>
+    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"Pour afficher l\'heure, les notifications et d\'autres infos, appuyer deux fois sur l\'écran."</string>
+    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"Pour afficher l\'heure, les notifications et d\'autres infos, appuyer deux fois sur l\'écran."</string>
+    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"Pour afficher l\'heure, les notifications et d\'autres informations, appuyez sur l\'écran."</string>
+    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"Pour afficher l\'heure, les notifications et d\'autres informations, appuyez sur l\'écran."</string>
+    <string name="app_pinning_intro" product="default" msgid="749561998670952286">"Avec l\'épinglage d\'appli, l\'appli actuelle reste affichée jusqu\'à ce que vous la retiriez. Cette fonctionnalité vous permet, par exemple, de laisser une personne de confiance jouer à un jeu spécifique."</string>
+    <string name="app_pinning_intro" product="desktop" msgid="749561998670952286">"Avec l\'épinglage d\'appli, l\'appli actuelle reste affichée jusqu\'à ce que vous la retiriez. Cette fonctionnalité vous permet, par exemple, de laisser une personne de confiance jouer à un jeu spécifique."</string>
+    <string name="assist_footer" product="default" msgid="2093344587091660083">"Les applis d\'assistance peuvent vous aider en fonction des informations affichées à l\'écran. Certaines applis sont compatibles à la fois avec le lanceur d\'applis et les services de saisie vocale, ce qui vous permet de bénéficier d\'une assistance intégrée."</string>
+    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"Les applis d\'assistance peuvent vous aider en fonction des informations affichées à l\'écran. Certaines applis sont compatibles à la fois avec le lanceur d\'applis et les services de saisie vocale, ce qui vous permet de bénéficier d\'une assistance intégrée."</string>
+    <string name="audio_sharing_confirm_dialog_title" product="default" msgid="509115326949889865">"Connecter un appareil compatible"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"Connecter un appareil compatible"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"Aide certains appareils, comme les appareils auditifs, à se connecter en réduisant la qualité audio"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"Aide certains appareils, comme les appareils auditifs, à se connecter en réduisant la qualité audio"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"L\'autonomie restante de batterie est approximative et peut changer en fonction de l\'utilisation"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"L\'autonomie restante de batterie est approximative et peut changer en fonction de l\'utilisation"</string>
+    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"L\'économiseur de batterie s\'active si la batterie est susceptible de se décharger avant le moment où vous mettez généralement votre appareil en charge"</string>
+    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"L\'économiseur de batterie s\'active si la batterie est susceptible de se décharger avant le moment où vous mettez généralement votre appareil en charge"</string>
+    <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"L\'économiseur de batterie est désactivé lorsque la batterie atteint un niveau de charge de plus de <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"L\'économiseur de batterie est désactivé lorsque la batterie atteint un niveau de charge de plus de <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"Méthodes de déverrouillage"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"Méthodes de déverrouillage"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Connecté au réseau chiffré"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Connecté au réseau chiffré"</string>
+    <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"Le flash de l\'appareil photo ou l\'écran clignote lorsque vous recevez des notifications ou que des alarmes retentissent"</string>
+    <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"Le flash de l\'appareil photo ou l\'écran clignote lorsque vous recevez des notifications ou que des alarmes retentissent"</string>
+    <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, résolution, 1080p, 1440p"</string>
+    <string name="keywords_screen_resolution" product="desktop" msgid="6686332859953408308">"FHD, QHD, résolution, 1080p, 1440p"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="default" msgid="6554432917090691315">"Si vous oubliez le verrouillage de l\'écran, votre administrateur informatique ne peut pas le réinitialiser."</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"Si vous oubliez le verrouillage de l\'écran, votre administrateur informatique ne peut pas le réinitialiser."</string>
+    <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"Dessiner un schéma pour déverrouiller l\'écran"</string>
+    <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"Dessiner un schéma pour déverrouiller l\'écran"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"Lorsque l\'appareil est déverrouillé, afficher les notifications dans une bannière en haut de l\'écran"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"Lorsque l\'appareil est déverrouillé, afficher les notifications dans une bannière en haut de l\'écran"</string>
+    <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"Abaissez la moitié supérieure de l\'écran pour l\'atteindre plus facilement d\'une main"</string>
+    <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"Abaissez la moitié supérieure de l\'écran pour l\'atteindre plus facilement d\'une main"</string>
+    <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"Menu Marche/Arrêt :\nAppuyez simultanément sur les boutons Marche/Arrêt et volume+"</string>
+    <string name="power_menu_power_volume_up_hint" product="desktop" msgid="2422187190279579298">"Menu Marche/Arrêt :\nAppuyez simultanément sur les boutons Marche/Arrêt et volume+"</string>
+    <string name="private_space_category_ways_to_unlock" product="default" msgid="5760034930242427029">"Méthodes de déverrouillage"</string>
+    <string name="private_space_category_ways_to_unlock" product="desktop" msgid="5760034930242427029">"Méthodes de déverrouillage"</string>
+    <string name="radioInfo_service_off" product="default" msgid="1814940548289430423">"Signal radio désactivé"</string>
+    <string name="radioInfo_service_off" product="desktop" msgid="1814940548289430423">"Signal radio désactivé"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="default" msgid="302515827680575072">"Réduisez encore la luminosité de l\'écran pour lire plus facilement"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="desktop" msgid="302515827680575072">"Réduisez encore la luminosité de l\'écran pour lire plus facilement"</string>
+    <string name="roaming_check_price_warning" product="default" msgid="7331090192173926017">"Vérifiez le tarif auprès de votre opérateur."</string>
+    <string name="roaming_check_price_warning" product="desktop" msgid="7331090192173926017">"Vérifiez le tarif auprès de votre opérateur."</string>
+    <string name="screen_zoom_keywords" product="default" msgid="2507099814235541828">"densité d\'affichage, zoom sur l\'écran, échelle, mise à l\'échelle"</string>
+    <string name="screen_zoom_keywords" product="desktop" msgid="2507099814235541828">"densité d\'affichage, zoom sur l\'écran, échelle, mise à l\'échelle"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"Impossible de partager la connexion ou d\'utiliser des points d\'accès mobiles lorsque l\'Économiseur de données est activé"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"Impossible de partager la connexion ou d\'utiliser des points d\'accès mobiles lorsque l\'Économiseur de données est activé"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default" msgid="2286354705393379746">"Les fonctionnalités de protection de l\'appareil ne fonctionnent pas sans le verrouillage de l\'écran.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>L\'empreinte digitale stockée sur votre appareil sera supprimée. Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez pas vous authentifier dans les applis à l\'aide de votre empreinte faciale ou digitale."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="desktop" msgid="2286354705393379746">"Les fonctionnalités de protection de l\'appareil ne fonctionnent pas sans le verrouillage de l\'écran.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>L\'empreinte digitale stockée sur votre appareil sera supprimée. Votre empreinte faciale sera également supprimée définitivement de façon sécurisée. Vous ne pourrez pas vous authentifier dans les applis à l\'aide de votre empreinte faciale ou digitale."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="default" msgid="4843534484848526817">"Les fonctionnalités de protection de l\'appareil ne fonctionnent pas sans le verrouillage de l\'écran.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>L\'empreinte digitale stockée sur votre appareil sera également supprimée. Vous ne pourrez pas vous authentifier dans les applis à l\'aide de votre empreinte digitale."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"Les fonctionnalités de protection de l\'appareil ne fonctionnent pas sans le verrouillage de l\'écran.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>L\'empreinte digitale stockée sur votre appareil sera également supprimée. Vous ne pourrez pas vous authentifier dans les applis à l\'aide de votre empreinte digitale."</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"Vous pouvez personnaliser cet appareil en fonction de vos besoins et modifier ces fonctionnalités d\'accessibilité par la suite dans Paramètres."</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"Vous pouvez personnaliser cet appareil en fonction de vos besoins et modifier ces fonctionnalités d\'accessibilité par la suite dans Paramètres."</string>
+    <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"Saisie et sortie vocales"</string>
+    <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"Saisie et sortie vocales"</string>
+    <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"Paramètres de saisie et de sortie vocales"</string>
+    <string name="voice_input_output_settings_title" product="desktop" msgid="5631229960370781588">"Paramètres de saisie et de sortie vocales"</string>
+    <string name="voice_input_settings" product="default" msgid="668362277490236821">"Paramètres de saisie vocale"</string>
+    <string name="voice_input_settings" product="desktop" msgid="668362277490236821">"Paramètres de saisie vocale"</string>
+    <string name="voice_input_settings_title" product="default" msgid="1856793158306338936">"Saisie vocale"</string>
+    <string name="voice_input_settings_title" product="desktop" msgid="1856793158306338936">"Saisie vocale"</string>
+    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"Ce service de saisie vocale pourra effectuer une écoute vocale permanente et utiliser en votre nom les applis commandées par la voix. Il provient de l\'appli : <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Autoriser l\'utilisation de ce service ?"</string>
+    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"Ce service de saisie vocale pourra effectuer une écoute vocale permanente et utiliser en votre nom les applis commandées par la voix. Il provient de l\'appli : <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Autoriser l\'utilisation de ce service ?"</string>
+    <string name="voice_service_preference_section_title" product="default" msgid="7298539505624772707">"Services de saisie vocale"</string>
+    <string name="voice_service_preference_section_title" product="desktop" msgid="7298539505624772707">"Services de saisie vocale"</string>
 </resources>

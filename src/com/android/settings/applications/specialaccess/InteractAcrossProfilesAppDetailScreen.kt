@@ -19,8 +19,11 @@ package com.android.settings.applications.specialaccess
 import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ApplicationInfo
 import android.content.pm.CrossProfileApps
+import android.content.pm.PackageManager
 import android.os.Bundle
+import android.os.UserHandle
 import android.os.UserManager
 import android.provider.Settings.ACTION_MANAGE_CROSS_PROFILE_ACCESS
 import androidx.core.net.toUri
@@ -126,11 +129,21 @@ private constructor(
             // Only one switch so no need to highlight it with [IntentUtils.highlightPreference].
         }
 
-    override val availabilityDescription = "The app must be enabled."
+    override val availabilityDescription = "Work profile must be enabled and app needs " +
+            "to be installed and able to configure across profiles settings."
 
     override fun getAvailabilityStability() = Stability.UNSTABLE
 
-    override fun isAvailable(context: Context) = appInfo != null
+    override fun isAvailable(context: Context): Boolean {
+        val userManager = context.getSystemService(UserManager::class.java)
+        val workProfile: UserHandle = InteractAcrossProfilesSettings.getWorkProfile(userManager) ?: return false
+        userManager.getProfileParent(workProfile) ?: return false
+        appInfo ?: return false
+        val crossProfileApps = context.getSystemService(CrossProfileApps::class.java)
+        return crossProfileApps.canUserAttemptToConfigureInteractAcrossProfiles(
+            appInfo.packageName
+        )
+    }
 
     override fun extras(context: Context): Bundle? =
         Bundle(1).apply {

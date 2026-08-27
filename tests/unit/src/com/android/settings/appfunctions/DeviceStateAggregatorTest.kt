@@ -22,6 +22,7 @@ import com.android.settings.appfunctions.executors.DeviceStateExecutor
 import com.google.android.appfunctions.schema.common.v1.devicestate.PerScreenDeviceStates
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertThrows
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -81,4 +82,52 @@ class DeviceStateAggregatorTest {
         assertThat(response.perScreenDeviceStates).isEmpty()
         assertThat(response.deviceLocale).isEqualTo("en-US")
     }
+
+    @Test
+    fun aggregate_whenOneProviderFails_returnsResultsFromSuccessfulProviders() = runTest {
+        // Arrange
+        val states1 = listOf(PerScreenDeviceStates(description = "State from Provider 1"))
+        val result1 = DeviceStateProviderExecutorResult(states = states1, hintText = "Hint 1")
+        `when`(provider1.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)).thenReturn(result1)
+
+        `when`(provider2.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED))
+            .thenThrow(RuntimeException("Provider 2 encountered a binder failure"))
+
+        val aggregator = DeviceStateProviderAggregator(executors = listOf(provider1, provider2))
+
+        // Act
+        val response =
+            aggregator.aggregate(
+                DeviceStateAppFunctionType.GET_UNCATEGORIZED,
+                GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "").build(),
+                "en-US",
+            )
+
+        // Assert
+        assertThat(response.perScreenDeviceStates).containsExactlyElementsIn(states1)
+        assertThat(response.deviceLocale).isEqualTo("en-US")
+    }
+
+    @Test
+    fun aggregate_whenAllProvidersFail_throwsException() = runTest {
+        // Arrange
+        `when`(provider1.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED))
+            .thenThrow(RuntimeException("Provider 1 failure"))
+        `when`(provider2.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED))
+            .thenThrow(RuntimeException("Provider 2 failure"))
+
+        val aggregator = DeviceStateProviderAggregator(executors = listOf(provider1, provider2))
+
+        // Act & Assert
+        assertThrows(RuntimeException::class.java) {
+            runTest {
+                aggregator.aggregate(
+                    DeviceStateAppFunctionType.GET_UNCATEGORIZED,
+                    GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "").build(),
+                    "en-US",
+                )
+            }
+        }
+    }
 }
+

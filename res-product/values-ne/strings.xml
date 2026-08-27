@@ -53,10 +53,8 @@
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"यो डिभाइसको माइक्रोफोन"</string>
     <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"आफ्नो श्रवण यन्त्र वा फोनको स्पिकरबाट आवाज सुन्नुहोस्"</string>
     <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"आफ्नो श्रवण यन्त्र वा डिभाइसको स्पिकरबाट आवाज सुन्नुहोस्"</string>
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (8789905516658822169) -->
-    <skip />
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (7728820294372687235) -->
-    <skip />
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="default" msgid="8789905516658822169">"मधुरो देखिनुको अर्थ यो फोन वा हेडसेटमा प्रयोग गर्न मिल्दैन भन्ने हो"</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="desktop" msgid="7728820294372687235">"मधुरो देखिनुको अर्थ यो डिभाइस वा हेडसेटमा प्रयोग गर्न मिल्दैन भन्ने हो"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"फोन इन्क्रिप्ट गरिएको छ"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"यन्त्रलाई इन्क्रिप्ट गरिएको छ"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"यन्त्रलाई इन्क्रिप्ट गरिएको छ"</string>
@@ -765,168 +763,94 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"असीमित मोबाइल डेटा र सीमा तोकिएको Wi-Fi डेटा"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"अनलक गरेपछि सीधै पछिल्लो पटक प्रयोग गरिएकै स्क्रिनमा पुग्नुहोस्। लक स्क्रिनमा नोटिफिकेसनहरू देखाइने छैनन्। नोटिफिकेसनहरू हेर्न सिरानबाट तलतिर स्वाइप गर्नुहोस्।"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"अनलक गरेपछि सीधै पछिल्लो पटक प्रयोग गरिएकै स्क्रिनमा पुगियोस्। लक स्क्रिनमा सूचनाहरू देखाइने छैनन्।"</string>
-    <!-- no translation found for allow_mock_modem_summary (8013471191675735292) -->
-    <skip />
-    <!-- no translation found for allow_mock_modem_summary (7392081342604439774) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (2582187819137892995) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (5582218689393501131) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (2661442552868440516) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (1059310047316209330) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (6394079372616373612) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (5681612586963972960) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (1662035105359311046) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (8115979796471003763) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4870209399354141945) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4915421313692864043) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1616603737108940684) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1661815651447662782) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
+    <string name="allow_mock_modem_summary" product="default" msgid="8013471191675735292">"उपकरणहरूको परीक्षण गर्ने प्रयोजनका लागि यो डिभाइसलाई मक मोडेम सेवा प्रयोग गर्ने अनुमति दिनुहोस्। फोन सामान्य रूपमा प्रयोग गर्दा यो सेवा अन नगर्नुहोस्"</string>
+    <string name="allow_mock_modem_summary" product="desktop" msgid="7392081342604439774">"उपकरणहरूको परीक्षण गर्ने प्रयोजनका लागि यो डिभाइसलाई मक मोडेम सेवा प्रयोग गर्ने अनुमति दिनुहोस्। डिभाइस सामान्य रूपमा प्रयोग गर्दा यो सेवा अन नगर्नुहोस्"</string>
+    <string name="summary_supported_service_with_constrained_data" product="default" msgid="2582187819137892995">"तपाईं आपत्‌कालीन सेवालगायत सबै जनालाई टेक्स्ट म्यासेज पठाउन र कम्प्याटिबल एपहरू प्रयोग गर्न सक्नुहुन्छ। मोबाइल नेटवर्क उपलब्ध भएका बेला तपाईंको फोन उक्त नेटवर्कमा पुनः कनेक्ट हुने छ।"</string>
+    <string name="summary_supported_service_with_constrained_data" product="desktop" msgid="5582218689393501131">"तपाईं आपत्‌कालीन सेवालगायत सबै जनालाई टेक्स्ट म्यासेज पठाउन र कम्प्याटिबल एपहरू प्रयोग गर्न सक्नुहुन्छ। मोबाइल नेटवर्क उपलब्ध भएका बेला तपाईंको डिभाइस उक्त नेटवर्कमा पुनः कनेक्ट हुने छ।"</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="default" msgid="2661442552868440516">"तपाईं आपत्‌कालीन सेवालगायत सबै जनालाई टेक्स्ट म्यासेज पठाउन र एपहरू चलाउन मोबाइल डेटा प्रयोग गर्न सक्नुहुन्छ। मोबाइल नेटवर्क उपलब्ध भएका बेला तपाईंको फोन उक्त नेटवर्कमा पुनः कनेक्ट हुने छ।"</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="desktop" msgid="1059310047316209330">"तपाईं आपत्‌कालीन सेवालगायत सबै जनालाई टेक्स्ट म्यासेज पठाउन र एपहरू चलाउन मोबाइल डेटा प्रयोग गर्न सक्नुहुन्छ। मोबाइल नेटवर्क उपलब्ध भएका बेला तपाईंको डिभाइस उक्त नेटवर्कमा पुनः कनेक्ट हुने छ।"</string>
+    <string name="summary_supported_service_without_data_supported" product="default" msgid="6394079372616373612">"तपाईं आपत्‌कालीन सेवाहरूलगायत सबै जनालाई टेक्स्ट म्यासेज पठाउन सक्नुहुन्छ। मोबाइल नेटवर्क उपलब्ध भएका बेला तपाईंको फोन उक्त नेटवर्कमा पुनः कनेक्ट हुने छ।"</string>
+    <string name="summary_supported_service_without_data_supported" product="desktop" msgid="5681612586963972960">"तपाईं आपत्‌कालीन सेवाहरूलगायत सबै जनालाई टेक्स्ट म्यासेज पठाउन सक्नुहुन्छ। मोबाइल नेटवर्क उपलब्ध भएका बेला तपाईंको डिभाइस उक्त नेटवर्कमा पुनः कनेक्ट हुने छ।"</string>
+    <string name="summary_supported_service_for_manual_type" product="default" msgid="1662035105359311046">"तपाईंको फोन कनेक्ट भएपछि तपाईं आपत्‌कालीन सेवाहरूलगायत सबै जनालाई टेक्स्ट म्यासेज पठाउन सक्नुहुन्छ।"</string>
+    <string name="summary_supported_service_for_manual_type" product="desktop" msgid="8115979796471003763">"तपाईंको डिभाइस कनेक्ट भएपछि तपाईं आपत्‌कालीन सेवाहरूलगायत सबै जनालाई टेक्स्ट म्यासेज पठाउन सक्नुहुन्छ।"</string>
+    <string name="category_title_satellite_supported_apps" product="default" msgid="4870209399354141945">"तपाईंको फोनमा प्रयोग गर्न मिल्ने एपहरू"</string>
+    <string name="category_title_satellite_supported_apps" product="desktop" msgid="4915421313692864043">"तपाईंको डिभाइसमा प्रयोग गर्न मिल्ने एपहरू"</string>
+    <string name="title_satellite_supported_app_list_page" product="default" msgid="1616603737108940684">"तपाईंको फोनमा प्रयोग गर्न मिल्ने एपहरू"</string>
+    <string name="title_satellite_supported_app_list_page" product="desktop" msgid="1661815651447662782">"तपाईंको डिभाइसमा प्रयोग गर्न मिल्ने एपहरू"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default" msgid="5064735512845814513">"डिभाइस साइलेन्ट मोडमा भएकाले सेटिङ अफ गरिएको छ"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop" msgid="5064735512845814513">"डिभाइस साइलेन्ट मोडमा भएकाले सेटिङ अफ गरिएको छ"</string>
+    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"समय, नोटिफिकेसन र अन्य जानकारी हेर्न आफ्नो डिभाइसको स्क्रिनमा डबल ट्याप गर्नुहोस्।"</string>
+    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"समय, नोटिफिकेसन र अन्य जानकारी हेर्न आफ्नो डिभाइसको स्क्रिनमा डबल ट्याप गर्नुहोस्।"</string>
+    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"समय, नोटिफिकेसन र अन्य जानकारी हेर्न आफ्नो डिभाइसको स्क्रिनमा ट्याप गर्नुहोस्।"</string>
+    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"समय, नोटिफिकेसन र अन्य जानकारी हेर्न आफ्नो डिभाइसको स्क्रिनमा ट्याप गर्नुहोस्।"</string>
+    <string name="app_pinning_intro" product="default" msgid="749561998670952286">"एप पिनिङ प्रयोग गरेर तपाईं हाल प्रयोगमा रहेको कुनै एपलाई अनपिन नगर्दासम्म स्क्रिनमा उक्त एप मात्र देखिने गरी पिन गर्न सक्नुहुन्छ। उदाहरणका लागि, तपाईं आफूले विश्वास गर्ने कुनै साथीलाई कुनै निश्चित गेम खेल्न दिँदा यो सुविधा प्रयोग गर्न सक्नुहुन्छ।"</string>
+    <string name="app_pinning_intro" product="desktop" msgid="749561998670952286">"एप पिनिङ प्रयोग गरेर तपाईं हाल प्रयोगमा रहेको कुनै एपलाई अनपिन नगर्दासम्म स्क्रिनमा उक्त एप मात्र देखिने गरी पिन गर्न सक्नुहुन्छ। उदाहरणका लागि, तपाईं आफूले विश्वास गर्ने कुनै साथीलाई कुनै निश्चित गेम खेल्न दिँदा यो सुविधा प्रयोग गर्न सक्नुहुन्छ।"</string>
+    <string name="assist_footer" product="default" msgid="2093344587091660083">"तपाईंले हेरिरहनुभएको स्क्रिनको जानकारीको आधारमा एसिस्ट एपहरूले तपाईंलाई मद्दत गर्न सक्छन्। तपाईंलाई एकीकृत सहायता दिने प्रयोजनका लागि केही एपहरूमा लन्चर र भ्वाइस इन्पुट दुवै सेवाहरू प्रयोग गर्न मिल्छ।"</string>
+    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"तपाईंले हेरिरहनुभएको स्क्रिनको जानकारीको आधारमा एसिस्ट एपहरूले तपाईंलाई मद्दत गर्न सक्छन्। तपाईंलाई एकीकृत सहायता दिने प्रयोजनका लागि केही एपहरूमा लन्चर र भ्वाइस इन्पुट दुवै सेवाहरू प्रयोग गर्न मिल्छ।"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="default" msgid="509115326949889865">"कुनै कम्प्याटिबल डिभाइस कनेक्ट गर्नुहोस्"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"कुनै कम्प्याटिबल डिभाइस कनेक्ट गर्नुहोस्"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"अडियोको गुणस्तर कम गरेर श्रवण यन्त्रहरू जस्ता केही डिभाइसहरू कनेक्ट गर्न मद्दत गर्छ"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"अडियोको गुणस्तर कम गरेर श्रवण यन्त्रहरू जस्ता केही डिभाइसहरू कनेक्ट गर्न मद्दत गर्छ"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"डिभाइसमा बाँकी रहेको ब्याट्रीको स्तर अनुमानित हुन्छ र यो मान प्रयोगका आधारमा बदलिन सक्छ"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"डिभाइसमा बाँकी रहेको ब्याट्रीको स्तर अनुमानित हुन्छ र यो मान प्रयोगका आधारमा बदलिन सक्छ"</string>
+    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"तपाईंले सामान्यतया ब्याट्री चार्ज गर्ने आगामी समयअगावै ब्याट्री सकिने सम्भावना भएमा ब्याट्री सेभर अन हुन्छ"</string>
+    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"तपाईंले सामान्यतया ब्याट्री चार्ज गर्ने आगामी समयअगावै ब्याट्री सकिने सम्भावना भएमा ब्याट्री सेभर अन हुन्छ"</string>
+    <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"ब्याट्रीको चार्ज <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> भन्दा माथि पुगेपछि ब्याट्री सेभर स्वतः अफ हुन्छ"</string>
+    <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"ब्याट्रीको चार्ज <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> भन्दा माथि पुगेपछि ब्याट्री सेभर स्वतः अफ हुन्छ"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"अनलक गर्ने तरिकाहरू"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"अनलक गर्ने तरिकाहरू"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"इन्क्रिप्ट गरिएको नेटवर्कमा कनेक्ट गरिएको छ"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"इन्क्रिप्ट गरिएको नेटवर्कमा कनेक्ट गरिएको छ"</string>
+    <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"नोटिफिकेसनहरू आउँदा वा अलार्मको घण्टी बज्दा क्यामेराको लाइट वा स्क्रिन फ्ल्यास हुने बनाउनुहोस्"</string>
+    <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"नोटिफिकेसनहरू आउँदा वा अलार्मको घण्टी बज्दा क्यामेराको लाइट वा स्क्रिन फ्ल्यास हुने बनाउनुहोस्"</string>
+    <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, रिजोल्युसन, १०८० पिक्सेल, १४४० पिक्सेल"</string>
+    <string name="keywords_screen_resolution" product="desktop" msgid="6686332859953408308">"FHD, QHD, रिजोल्युसन, १०८० पिक्सेल, १४४० पिक्सेल"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="default" msgid="6554432917090691315">"तपाईंले आफ्नो स्क्रिन लक बिर्सनुभयो भने तपाईंका IT एड्मिन यसलाई रिसेट गर्न सक्नुहुन्न।"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"तपाईंले आफ्नो स्क्रिन लक बिर्सनुभयो भने तपाईंका IT एड्मिन यसलाई रिसेट गर्न सक्नुहुन्न।"</string>
+    <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"स्क्रिन अनलक गर्न अनिवार्य रूपमा प्याटर्न कोर्नु पर्छ"</string>
+    <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"स्क्रिन अनलक गर्न अनिवार्य रूपमा प्याटर्न कोर्नु पर्छ"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"डिभाइस अनलक गरिएका बेला नोटिफिकेसन देखाउँदा स्क्रिनको सिरानमा ब्यानरका रूपमा देखाउनुहोस्"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"डिभाइस अनलक गरिएका बेला नोटिफिकेसन देखाउँदा स्क्रिनको सिरानमा ब्यानरका रूपमा देखाउनुहोस्"</string>
+    <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"एक हातले सजिलैसँग पुग्न सकियोस् भन्नाका लागि स्क्रिनको माथिल्लो आधा भागबाट तलतिर स्वाइप गर्नुहोस्"</string>
+    <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"एक हातले सजिलैसँग पुग्न सकियोस् भन्नाका लागि स्क्रिनको माथिल्लो आधा भागबाट तलतिर स्वाइप गर्नुहोस्"</string>
+    <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"पावर मेनु:\nपावर बटन र भोल्युम बढाउने बटन एकै चोटि थिच्नुहोस्"</string>
+    <string name="power_menu_power_volume_up_hint" product="desktop" msgid="2422187190279579298">"पावर मेनु:\nपावर बटन र भोल्युम बढाउने बटन एकै चोटि थिच्नुहोस्"</string>
+    <string name="private_space_category_ways_to_unlock" product="default" msgid="5760034930242427029">"अनलक गर्ने तरिकाहरू"</string>
+    <string name="private_space_category_ways_to_unlock" product="desktop" msgid="5760034930242427029">"अनलक गर्ने तरिकाहरू"</string>
+    <string name="radioInfo_service_off" product="default" msgid="1814940548289430423">"रेडियो अफ छ"</string>
+    <string name="radioInfo_service_off" product="desktop" msgid="1814940548289430423">"रेडियो अफ छ"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="default" msgid="302515827680575072">"पढ्न अझ सहज होस् भन्नाका लागि आफ्नो डिभाइसको स्क्रिन अझ मधुरो बनाउनुहोस्"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="desktop" msgid="302515827680575072">"पढ्न अझ सहज होस् भन्नाका लागि आफ्नो डिभाइसको स्क्रिन अझ मधुरो बनाउनुहोस्"</string>
+    <string name="roaming_check_price_warning" product="default" msgid="7331090192173926017">"मूल्यसम्बन्धी जानकारीका लागि आफ्नो नेटवर्क प्रदायकलाई सोध्नुहोस्।"</string>
+    <string name="roaming_check_price_warning" product="desktop" msgid="7331090192173926017">"मूल्यसम्बन्धी जानकारीका लागि आफ्नो नेटवर्क प्रदायकलाई सोध्नुहोस्।"</string>
+    <string name="screen_zoom_keywords" product="default" msgid="2507099814235541828">"डिस्प्लेको घनत्व, स्क्रिन जुम, स्केल, स्केलिङ"</string>
+    <string name="screen_zoom_keywords" product="desktop" msgid="2507099814235541828">"डिस्प्लेको घनत्व, स्क्रिन जुम, स्केल, स्केलिङ"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"डेटा सेभर अन भएका बेला टेदरिङ वा पोर्टेबल हटस्पट प्रयोग गर्न सकिँदैन।"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"डेटा सेभर अन भएका बेला टेदरिङ वा पोर्टेबल हटस्पट प्रयोग गर्न सकिँदैन।"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default" msgid="2286354705393379746">"डिभाइसको सुरक्षासम्बन्धी सुविधाहरूले तपाईंको स्क्रिन लकविना काम गर्ने छैनन्।<xliff:g id="EMPTY_LINE">
+
+</xliff:g>तपाईंले यो स्क्रिन लक हटाउनुभयो भने तपाईंको डिभाइसमा भण्डारण गरिएको फिंगरप्रिन्ट मोडेल पनि मेटिने छ। साथै, तपाईंको फेस मोडेल पनि सुरक्षित रूपले सदाको लागि मेटिने छ। तपाईं एपहरूमा आफ्नो पहिचान पुष्टि गर्नका निम्ति आफ्नो अनुहार वा फिंगरप्रिन्ट प्रयोग गर्न सक्नु हुने छैन।"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="desktop" msgid="2286354705393379746">"डिभाइसको सुरक्षासम्बन्धी सुविधाहरूले तपाईंको स्क्रिन लकविना काम गर्ने छैनन्।<xliff:g id="EMPTY_LINE">
+
+</xliff:g>तपाईंले यो स्क्रिन लक हटाउनुभयो भने तपाईंको डिभाइसमा भण्डारण गरिएको फिंगरप्रिन्ट मोडेल पनि मेटिने छ। साथै, तपाईंको फेस मोडेल पनि सुरक्षित रूपले सदाको लागि मेटिने छ। तपाईं एपहरूमा आफ्नो पहिचान पुष्टि गर्नका निम्ति आफ्नो अनुहार वा फिंगरप्रिन्ट प्रयोग गर्न सक्नु हुने छैन।"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="default" msgid="4843534484848526817">"डिभाइसको सुरक्षासम्बन्धी सुविधाहरूले तपाईंको स्क्रिन लकविना काम गर्ने छैनन्।<xliff:g id="EMPTY_LINE">
+
+</xliff:g>तपाईंले यो स्क्रिन लक हटाउनुभयो भने तपाईंको डिभाइसमा भण्डारण गरिएको फिंगरप्रिन्ट मोडेल पनि मेटिने छ। तपाईं एपहरूमा आफ्नो पहिचान पुष्टि गर्नका निम्ति आफ्नो फिंगरप्रिन्ट प्रयोग गर्न सक्नु हुने छैन।"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"डिभाइसको सुरक्षासम्बन्धी सुविधाहरूले तपाईंको स्क्रिन लकविना काम गर्ने छैनन्।<xliff:g id="EMPTY_LINE">
+
+</xliff:g>तपाईंले यो स्क्रिन लक हटाउनुभयो भने तपाईंको डिभाइसमा भण्डारण गरिएको फिंगरप्रिन्ट मोडेल पनि मेटिने छ। तपाईं एपहरूमा आफ्नो पहिचान पुष्टि गर्नका निम्ति आफ्नो फिंगरप्रिन्ट प्रयोग गर्न सक्नु हुने छैन।"</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"तपाईं यो डिभाइस आफ्नो आवश्यकताअनुसार कस्टमाइज गर्न सक्नुहुन्छ। एक्सेसिबिलिटीसम्बन्धी यी सुविधाहरू पछि सेटिङमा गई परिवर्तन गर्न सकिन्छ।"</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"तपाईं यो डिभाइस आफ्नो आवश्यकताअनुसार कस्टमाइज गर्न सक्नुहुन्छ। एक्सेसिबिलिटीसम्बन्धी यी सुविधाहरू पछि सेटिङमा गई परिवर्तन गर्न सकिन्छ।"</string>
+    <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"भ्वाइस इन्पुट र आउटपुट"</string>
+    <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"भ्वाइस इन्पुट र आउटपुट"</string>
+    <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"भ्वाइस इन्पुट र आउटपुटसम्बन्धी सेटिङ"</string>
+    <string name="voice_input_output_settings_title" product="desktop" msgid="5631229960370781588">"भ्वाइस इन्पुट र आउटपुटसम्बन्धी सेटिङ"</string>
+    <string name="voice_input_settings" product="default" msgid="668362277490236821">"भ्वाइस इन्पुटसम्बन्धी सेटिङ"</string>
+    <string name="voice_input_settings" product="desktop" msgid="668362277490236821">"भ्वाइस इन्पुटसम्बन्धी सेटिङ"</string>
+    <string name="voice_input_settings_title" product="default" msgid="1856793158306338936">"भ्वाइस इन्पुट"</string>
+    <string name="voice_input_settings_title" product="desktop" msgid="1856793158306338936">"भ्वाइस इन्पुट"</string>
+    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"यो भ्वाइस इन्पुट सेवाले तपाईंका तर्फबाट सधैँ आवाजको अनुगमन गर्न र आवाजमार्फत चल्ने एपहरू नियन्त्रण गर्न सक्छ। यो <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g> एपबाट प्राप्त भएको हो। यो सेवा प्रयोग गर्न अनुमति दिने हो?"</string>
+    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"यो भ्वाइस इन्पुट सेवाले तपाईंका तर्फबाट सधैँ आवाजको अनुगमन गर्न र आवाजमार्फत चल्ने एपहरू नियन्त्रण गर्न सक्छ। यो <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g> एपबाट प्राप्त भएको हो। यो सेवा प्रयोग गर्न अनुमति दिने हो?"</string>
+    <string name="voice_service_preference_section_title" product="default" msgid="7298539505624772707">"भ्वाइस इन्पुट सेवाहरू"</string>
+    <string name="voice_service_preference_section_title" product="desktop" msgid="7298539505624772707">"भ्वाइस इन्पुट सेवाहरू"</string>
 </resources>

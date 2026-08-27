@@ -1807,7 +1807,5 @@
         <item>com.android.providers.settings</item>
         <item>com.android.systemui</item>
         <item>com.android.settings</item>
-        <!-- TODO(b/427300899): Remove telephony dependency (com.android.phone) -->
-        <item>com.android.phone</item>
     </string-array>
 </resources>

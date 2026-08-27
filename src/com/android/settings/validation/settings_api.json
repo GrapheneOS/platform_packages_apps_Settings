@@ -2669,7 +2669,7 @@
       "screenKey": "api_dark_ui_mode",
       "prefKey": "prf_dark_theme_activated",
       "type": "AnyBoolean",
-      "purpose": "Allows users to enable and customize the system-wide dark theme, including options for forcing dark theme on unsupported apps and setting an automatic schedule. This screen is identical on device with: api_dark_ui_mode",
+      "purpose": "Whether the system dark theme is manually enabled",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "get": {
@@ -3318,6 +3318,22 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
+      "prefKey": "prf_bt_address",
+      "type": "AnyString",
+      "purpose": "The Bluetooth address of the device.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the Bluetooth address."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_my_device_info_pref_screen",
       "prefKey": "prf_build_number",
       "type": "AnyString",
       "purpose": "The Android build number currently running on the device.",
@@ -3385,6 +3401,22 @@
         "permissions": [],
         "preconditions": [
           "The device must support showing the IP address."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_my_device_info_pref_screen",
+      "prefKey": "prf_wifi_mac_address",
+      "type": "AnyString",
+      "purpose": "The Wi-Fi MAC address of the device.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the Wi-Fi MAC address."
         ]
       },
       "set": null,
@@ -4142,7 +4174,7 @@
           "required": true
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
           "android.permission.PACKAGE_USAGE_STATS"
@@ -4195,7 +4227,7 @@
           "required": true
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "RequiresConfirmation",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -4223,7 +4255,7 @@
           "required": true
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "RequiresConfirmation",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -4676,7 +4708,7 @@
       "type": "AnyBoolean",
       "purpose": "Allows users to show or hide the input method switcher button in the navigation bar.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": []
@@ -5896,7 +5928,7 @@
       "type": "GeneratedType:default_system_grammatical_gender_description",
       "purpose": "Set how you’re addressed",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -6136,7 +6168,7 @@
       "type": "AnyString",
       "purpose": "Updates a name for a user.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "DeepLinkOnly",
       "get": {
         "permissions": [
           "android.permission.CREATE_USERS",

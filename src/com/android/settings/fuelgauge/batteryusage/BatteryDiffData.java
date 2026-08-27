@@ -20,6 +20,7 @@ import static com.android.settings.fuelgauge.batteryusage.ConvertUtils.utcToLoca
 
 import android.content.Context;
 import android.os.BatteryConsumer;
+import android.os.UserHandle;
 
 import androidx.annotation.NonNull;
 
@@ -296,8 +297,8 @@ public class BatteryDiffData {
             return true;
         }
 
-        int uid = (int) batteryDiffEntry.mUid;
-        return systemAppsPackageNames.contains(packageName) || systemAppsUids.contains(uid);
+        final int appId = UserHandle.getAppId((int) batteryDiffEntry.mUid);
+        return systemAppsPackageNames.contains(packageName) || systemAppsUids.contains(appId);
     }
 
     /**

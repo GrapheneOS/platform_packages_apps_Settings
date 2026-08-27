@@ -72,7 +72,6 @@ class EnabledNetworkModePreference(
         }
 
     private var isEnabled: Boolean = true
-
     private lateinit var lifecycleOwner: LifecycleOwner
 
     override val key: String
@@ -112,11 +111,16 @@ class EnabledNetworkModePreference(
                 context.notifyPreferenceChange(KEY)
             }
         }
+
+        data.coroutineScope?.launch {
+            context.allowedNetworkTypesFlow(data.subId).collect { onResume(context) }
+        }
     }
 
     override fun onResume(context: PreferenceLifecycleContext) {
         val listPreference = context.findPreference<ListPreference>(KEY) ?: return
         val builder = data.enabledNetworkModeEntriesBuilder
+        builder.updateConfig()
         builder.updateListPreference(listPreference)
     }
 

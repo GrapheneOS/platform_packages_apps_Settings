@@ -78,7 +78,12 @@ fun Context.getPolicyEnforcingAdmin(policyIdentifiers: List<PolicyIdentifier<*>>
 
     val dpm = getSystemService(DevicePolicyManager::class.java) ?: return null
     return policyIdentifiers.firstNotNullOfOrNull { policyId ->
-        val info = dpm.getEnforcingAdminsForPolicy(policyId.id, UserHandle.myUserId())
+        val info =
+            dpm.getEnforcingAdminsForPolicy(
+                policyId,
+                UserHandle.myUserId(),
+                /* ignoreDefaultValue= */ true,
+            )
         if (!info.allAdmins.isEmpty() && !info.isOnlyEnforcedBySystem) {
             info.mostImportantEnforcingAdmin
         } else {

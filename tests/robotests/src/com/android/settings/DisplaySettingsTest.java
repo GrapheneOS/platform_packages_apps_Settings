@@ -92,7 +92,8 @@ public class DisplaySettingsTest {
         final DisplaySettings fragment = new DisplaySettings();
         final PreferenceScreen mockScreen = Mockito.mock(PreferenceScreen.class);
         final PreferenceCategory mockCategory = Mockito.mock(PreferenceCategory.class);
-        Mockito.doReturn(mockCategory).when(mockScreen).findPreference("category_brightness");
+        Mockito.doReturn(mockCategory).when(mockScreen)
+                .findPreference(DisplaySettings.KEY_CATEGORY_BRIGHTNESS);
 
         fragment.renameBrightnessCategory(mockScreen);
 
@@ -106,7 +107,8 @@ public class DisplaySettingsTest {
         final DisplaySettings fragment = new DisplaySettings();
         final PreferenceScreen mockScreen = Mockito.mock(PreferenceScreen.class);
         final PreferenceCategory mockCategory = Mockito.mock(PreferenceCategory.class);
-        Mockito.doReturn(mockCategory).when(mockScreen).findPreference("category_brightness");
+        Mockito.doReturn(mockCategory).when(mockScreen)
+                .findPreference(DisplaySettings.KEY_CATEGORY_BRIGHTNESS);
 
         fragment.renameBrightnessCategory(mockScreen);
 

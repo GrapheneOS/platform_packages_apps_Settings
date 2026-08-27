@@ -141,6 +141,9 @@ public class ExternalSourcesDetails extends AppInfoWithHeader
             return true;
         }
         mSwitchPref.setChecked(mInstallAppsState.canInstallApps());
+        mSwitchPref.checkEcmRestrictionAndSetDisabled(
+                AppOpsManager.OPSTR_REQUEST_INSTALL_PACKAGES, mPackageName,
+                mInstallAppsState.canInstallApps());
         return true;
     }
 

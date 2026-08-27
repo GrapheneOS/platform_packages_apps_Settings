@@ -368,6 +368,8 @@
     <string name="my_device_info_build_number_purpose" translatable="false">The Android build number currently running on the device.</string>
     <string name="my_device_info_uptime_purpose" translatable="false">How long the device has been running since the last reboot.</string>
     <string name="my_device_info_ip_address_purpose" translatable="false">The IP address of the device.</string>
+    <string name="my_device_info_wifi_mac_address_purpose" translatable="false">The Wi-Fi MAC address of the device.</string>
+    <string name="my_device_info_bt_address_purpose" translatable="false">The Bluetooth address of the device.</string>
     <string name="eid_info_purpose" translatable="false">The Embedded Identity Document (EID) unique to the device\'s eSIM</string>
     <string name="imei_info_purpose" translatable="false">The International Mobile Equipment Identity (IMEI) for the first SIM slot</string>
     <string name="my_device_info_pref_screen_purpose" translatable="false">Allows users to view comprehensive information about their device, such as the device name, model, IMEI, Android version, hardware identifiers, and uptime. This screen is identical on device with: api_my_device_info_pref_screen</string>
@@ -658,7 +660,7 @@
     <string name="wifi_tether_purpose" translatable="false">Allows users to configure and manage the Wi-Fi hotspot settings for their device, including the network name, password, and security protocol.</string>
     <string name="vibration_intensity_screen_purpose" translatable="false">Allows users to customize the vibration intensity of their device. This includes adjusting the vibration intensity for call, notification, alarm, media, and keyboard. This screen is only available on devices with adjustable vibration motors and is mutually exclusive with vibration_screen screen.</string>
     <string name="edit_shortcuts_screen_purpose" translatable="false">Allows the user to enable or disable various accessibility shortcuts, including the accessibility button, accessibility gesture, and volume keys.</string>
-    <string name="special_access_write_system_preferences_app_detail_purpose" translatable="false">special_access_write_system_preferences_app_detail</string>
+    <string name="special_access_write_system_preferences_app_detail_purpose" translatable="false">Allows users to manage if current privileged app is permitted to modify system settings.</string>
     <string name="billing_preference_catalyst_purpose" translatable="false">Allows users to configure mobile data usage cycles, set data usage warnings, and establish hard data limits to manage cellular data consumption.</string>
     <string name="data_usage_summary_purpose" translatable="false">This SIM data usage screen shows the amount of data each app has consumed from a specific SIM card</string>
     <string name="telephony_apn_key_purpose" translatable="false">Allows users to view, select, and manage Access Point Names (APNs) required for the device to connect to the carrier\'s data network.</string>

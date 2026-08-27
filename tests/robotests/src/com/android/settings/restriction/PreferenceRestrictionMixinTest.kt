@@ -49,8 +49,7 @@ import org.robolectric.shadows.ShadowContextImpl
 @Config(shadows = [ShadowRestrictedLockUtilsInternal::class])
 class PreferenceRestrictionMixinTest {
 
-    @get:Rule
-    val setFlagsRule = SetFlagsRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private lateinit var context: Context
     private val mockDevicePolicyManager = mock<DevicePolicyManager>()
@@ -74,7 +73,7 @@ class PreferenceRestrictionMixinTest {
     // Dummy implementation of PreferenceRestrictionMixin for testing
     private class TestPreferenceRestrictionMixin(
         override val restrictionKeys: Array<String> = emptyArray(),
-        override val restrictionPolicyIdentifiers: List<PolicyIdentifier<*>> = emptyList()
+        override val restrictionPolicyIdentifiers: List<PolicyIdentifier<*>> = emptyList(),
     ) : PreferenceRestrictionMixin
 
     @Test
@@ -112,12 +111,13 @@ class PreferenceRestrictionMixinTest {
         val mixin = TestPreferenceRestrictionMixin(restrictionPolicyIdentifiers = listOf(policyId))
 
         val mockAdmin = mock<EnforcingAdmin>()
-        val mockInfo = mock<PolicyEnforcementInfo> {
-            on { allAdmins } doReturn listOf(mockAdmin)
-            on { isOnlyEnforcedBySystem } doReturn false
-            on { mostImportantEnforcingAdmin } doReturn mockAdmin
-        }
-        whenever(mockDevicePolicyManager.getEnforcingAdminsForPolicy(eq("TEST_POLICY"), any()))
+        val mockInfo =
+            mock<PolicyEnforcementInfo> {
+                on { allAdmins } doReturn listOf(mockAdmin)
+                on { isOnlyEnforcedBySystem } doReturn false
+                on { mostImportantEnforcingAdmin } doReturn mockAdmin
+            }
+        whenever(mockDevicePolicyManager.getEnforcingAdminsForPolicy(eq(policyId), any(), eq(true)))
             .thenReturn(mockInfo)
 
         assertThat(mixin.isRestricted(context)).isTrue()
@@ -132,12 +132,13 @@ class PreferenceRestrictionMixinTest {
         val mixin = TestPreferenceRestrictionMixin(restrictionPolicyIdentifiers = listOf(policyId))
 
         val mockAdmin = mock<EnforcingAdmin>()
-        val mockInfo = mock<PolicyEnforcementInfo> {
-            on { allAdmins } doReturn listOf(mockAdmin)
-            on { isOnlyEnforcedBySystem } doReturn false
-            on { mostImportantEnforcingAdmin } doReturn mockAdmin
-        }
-        whenever(mockDevicePolicyManager.getEnforcingAdminsForPolicy(eq("TEST_POLICY"), any()))
+        val mockInfo =
+            mock<PolicyEnforcementInfo> {
+                on { allAdmins } doReturn listOf(mockAdmin)
+                on { isOnlyEnforcedBySystem } doReturn false
+                on { mostImportantEnforcingAdmin } doReturn mockAdmin
+            }
+        whenever(mockDevicePolicyManager.getEnforcingAdminsForPolicy(eq(policyId), any(), eq(true)))
             .thenReturn(mockInfo)
 
         assertThat(mixin.isRestricted(context)).isFalse()
@@ -151,11 +152,12 @@ class PreferenceRestrictionMixinTest {
         val policyId = PolicyIdentifier<Int>("TEST_POLICY")
         val mixin = TestPreferenceRestrictionMixin(restrictionPolicyIdentifiers = listOf(policyId))
 
-        val mockInfo = mock<PolicyEnforcementInfo> {
-            on { allAdmins } doReturn emptyList()
-            on { isOnlyEnforcedBySystem } doReturn false
-        }
-        whenever(mockDevicePolicyManager.getEnforcingAdminsForPolicy(eq("TEST_POLICY"), any()))
+        val mockInfo =
+            mock<PolicyEnforcementInfo> {
+                on { allAdmins } doReturn emptyList()
+                on { isOnlyEnforcedBySystem } doReturn false
+            }
+        whenever(mockDevicePolicyManager.getEnforcingAdminsForPolicy(eq(policyId), any(), eq(true)))
             .thenReturn(mockInfo)
 
         assertThat(mixin.isRestricted(context)).isFalse()

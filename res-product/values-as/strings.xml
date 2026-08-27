@@ -53,10 +53,8 @@
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"এই ডিভাইচটোৰ মাইক্ৰ’ফ’ন"</string>
     <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"আপোনাৰ শুনাৰ ডিভাইচ অথবা ফ’নৰ স্পীকাৰলৈ ধ্বনি পঠিয়াওক"</string>
     <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"আপোনাৰ শুনাৰ ডিভাইচ অথবা ডিভাইচৰ স্পীকাৰলৈ ধ্বনি পঠিয়াওক"</string>
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (8789905516658822169) -->
-    <skip />
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (7728820294372687235) -->
-    <skip />
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="default" msgid="8789905516658822169">"ধূসৰ হৈ থকা মানে এয়া ফ’ন বা হেডছেটটোৱে সমৰ্থন নকৰে"</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="desktop" msgid="7728820294372687235">"ধূসৰ হৈ থকা মানে এয়া ডিভাইচ বা হেডছেটটোৱে সমৰ্থন নকৰে"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"ফ\'ন এনক্ৰিপ্ট কৰা হ’ল"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"ডিভাইচ এনক্ৰিপ্ট কৰা হ’ল"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"ডিভাইচ এনক্ৰিপ্ট কৰা হ’ল"</string>
@@ -765,168 +763,94 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"বাধা-নিষেধহীন ম’বাইল আৰু নিৰিখ-নিৰ্দিষ্ট ৱাই-ফাই ডেটা"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"আনলক কৰাৰ পাছত পোনপটীয়াকৈ অন্তিমবাৰ ব্যৱহাৰ কৰা স্ক্ৰীনখনলৈ যাওক। জাননীসমূহ লক স্ক্ৰীনত দেখুওৱা নহ’ব। সেইসমূহ চাবলৈ তললৈ ছোৱাইপ কৰক।"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"আনলক কৰাৰ পাছত পোনপটীয়াকৈ অন্তিমবাৰ ব্যৱহাৰ কৰা স্ক্ৰীনখনলৈ যাওক। জাননীসমূহ লক স্ক্ৰীনত দেখুওৱা নহ’ব।"</string>
-    <!-- no translation found for allow_mock_modem_summary (8013471191675735292) -->
-    <skip />
-    <!-- no translation found for allow_mock_modem_summary (7392081342604439774) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (2582187819137892995) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (5582218689393501131) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (2661442552868440516) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (1059310047316209330) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (6394079372616373612) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (5681612586963972960) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (1662035105359311046) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (8115979796471003763) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4870209399354141945) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4915421313692864043) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1616603737108940684) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1661815651447662782) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
+    <string name="allow_mock_modem_summary" product="default" msgid="8013471191675735292">"ইনষ্ট্ৰুমেণ্টেশ্বন পৰীক্ষণৰ বাবে এই ডিভাইচটোক নকল মডেম সেৱা ব্যৱহাৰ কৰাৰ অনুমতি দিয়ক। ফ’নটো স্বাভাৱিকভাৱে ব্যৱহাৰ কৰাৰ সময়ত এইটো সক্ষম নকৰিব"</string>
+    <string name="allow_mock_modem_summary" product="desktop" msgid="7392081342604439774">"ইনষ্ট্ৰুমেণ্টেশ্বন পৰীক্ষণৰ বাবে এই ডিভাইচটোক নকল মডেম সেৱা ব্যৱহাৰ কৰাৰ অনুমতি দিয়ক। ডিভাইচটো স্বাভাৱিকভাৱে ব্যৱহাৰ কৰাৰ সময়ত এইটো সক্ষম নকৰিব"</string>
+    <string name="summary_supported_service_with_constrained_data" product="default" msgid="2582187819137892995">"জৰুৰীকালীন সেৱাকে ধৰি আপুনি যিকোনো ব্যক্তিকে পাঠ বাৰ্তা পঠিয়াব আৰু সমৰ্থিত এপ্‌সমূহ ব্যৱহাৰ কৰিব পাৰে। উপলব্ধ হ’লে, আপোনাৰ ফ’নটোৱে এটা ম’বাইল নেটৱৰ্কৰ সৈতে পুনৰ সংযোগ কৰিব।"</string>
+    <string name="summary_supported_service_with_constrained_data" product="desktop" msgid="5582218689393501131">"জৰুৰীকালীন সেৱাকে ধৰি আপুনি যিকোনো ব্যক্তিকে পাঠ বাৰ্তা পঠিয়াব আৰু সমৰ্থিত এপ্‌সমূহ ব্যৱহাৰ কৰিব পাৰে। উপলব্ধ হ’লে, আপোনাৰ ডিভাইচটোৱে এটা ম’বাইল নেটৱৰ্কৰ সৈতে পুনৰ সংযোগ কৰিব।"</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="default" msgid="2661442552868440516">"জৰুৰীকালীন সেৱাকে ধৰি আপুনি যিকোনো ব্যক্তিকে পাঠ বাৰ্তা পঠিয়াব আৰু এপৰ ডেটা ব্যৱহাৰ কৰিব পাৰে। উপলব্ধ হ’লে, আপোনাৰ ফ’নটোৱে এটা ম’বাইল নেটৱৰ্কৰ সৈতে পুনৰ সংযোগ কৰিব।"</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="desktop" msgid="1059310047316209330">"জৰুৰীকালীন সেৱাকে ধৰি আপুনি যিকোনো ব্যক্তিকে পাঠ বাৰ্তা পঠিয়াব আৰু এপৰ ডেটা ব্যৱহাৰ কৰিব পাৰে। উপলব্ধ হ’লে, আপোনাৰ ডিভাইচটোৱে এটা ম’বাইল নেটৱৰ্কৰ সৈতে পুনৰ সংযোগ কৰিব।"</string>
+    <string name="summary_supported_service_without_data_supported" product="default" msgid="6394079372616373612">"আপুনি জৰুৰীকালীন সেৱাকে ধৰি যিকোনো ব্যক্তিকে পাঠ বাৰ্তা পঠিয়াব পাৰে। উপলব্ধ হ’লে, আপোনাৰ ফ’নটোৱে এটা ম’বাইল নেটৱৰ্কৰ সৈতে পুনৰ সংযোগ কৰিব।"</string>
+    <string name="summary_supported_service_without_data_supported" product="desktop" msgid="5681612586963972960">"আপুনি জৰুৰীকালীন সেৱাকে ধৰি যিকোনো ব্যক্তিকে পাঠ বাৰ্তা পঠিয়াব পাৰে। উপলব্ধ হ’লে, আপোনাৰ ডিভাইচটোৱে এটা ম’বাইল নেটৱৰ্কৰ সৈতে পুনৰ সংযোগ কৰিব।"</string>
+    <string name="summary_supported_service_for_manual_type" product="default" msgid="1662035105359311046">"আপোনাৰ ফ’নটো সংযুক্ত হোৱাৰ পাছত আপুনি জৰুৰীকালীন সেৱাকে ধৰি যিকোনো ব্যক্তিলৈ পাঠ বাৰ্তা পঠিয়াব পাৰিব।"</string>
+    <string name="summary_supported_service_for_manual_type" product="desktop" msgid="8115979796471003763">"আপোনাৰ ডিভাইচটো সংযুক্ত হোৱাৰ পাছত, আপুনি জৰুৰীকালীন সেৱাকে ধৰি যিকোনো ব্যক্তিলৈ পাঠ বাৰ্তা পঠিয়াব পাৰিব।"</string>
+    <string name="category_title_satellite_supported_apps" product="default" msgid="4870209399354141945">"আপোনাৰ ফ’নৰ সমৰ্থিত এপ্‌সমূহ"</string>
+    <string name="category_title_satellite_supported_apps" product="desktop" msgid="4915421313692864043">"আপোনাৰ ডিভাইচৰ সমৰ্থিত এপ্‌সমূহ"</string>
+    <string name="title_satellite_supported_app_list_page" product="default" msgid="1616603737108940684">"আপোনাৰ ফ’নৰ সমৰ্থিত এপ্‌সমূহ"</string>
+    <string name="title_satellite_supported_app_list_page" product="desktop" msgid="1661815651447662782">"আপোনাৰ ডিভাইচৰ সমৰ্থিত এপ্‌সমূহ"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default" msgid="5064735512845814513">"ডিভাইচটো নীৰৱ হিচাপে ছেট কৰি থোৱাৰ কাৰণে ছেটিং অক্ষম হৈ আছে"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop" msgid="5064735512845814513">"ডিভাইচটো নীৰৱ হিচাপে ছেট কৰি থোৱাৰ কাৰণে ছেটিং অক্ষম হৈ আছে"</string>
+    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"সময়, জাননী আৰু অন্য তথ্য চাবলৈ আপোনাৰ স্ক্ৰীনত দুবাৰ টিপক।"</string>
+    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"সময়, জাননী আৰু অন্য তথ্য চাবলৈ আপোনাৰ স্ক্ৰীনত দুবাৰ টিপক।"</string>
+    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"সময়, জাননী আৰু অন্য তথ্য চাবলৈ আপোনাৰ স্ক্ৰীনত টিপক।"</string>
+    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"সময়, জাননী আৰু অন্য তথ্য চাবলৈ আপোনাৰ স্ক্ৰীনত টিপক।"</string>
+    <string name="app_pinning_intro" product="default" msgid="749561998670952286">"এপ্‌ পিন কৰা সুবিধাটোৱে আপোনাক আপুনি বর্তমানৰ এপ্‌টো আনপিন নকৰা পর্যন্ত সেইটোক দেখা পোৱা কৰি ৰাখিবলৈ দিয়ে। এই সুবিধাটো ব্যৱহাৰ কৰিব পৰা যায়, যেনে - কোনো বিশ্বাসী বন্ধুক এটা নির্দিষ্ট গে’ম খেলিবলৈ দিবলৈ।"</string>
+    <string name="app_pinning_intro" product="desktop" msgid="749561998670952286">"এপ্‌ পিন কৰা সুবিধাটোৱে আপোনাক আপুনি বর্তমানৰ এপ্‌টো আনপিন নকৰা পর্যন্ত সেইটোক দেখা পোৱা কৰি ৰাখিবলৈ দিয়ে। এই সুবিধাটো ব্যৱহাৰ কৰিব পৰা যায়, যেনে - কোনো বিশ্বাসী বন্ধুক এটা নির্দিষ্ট গে’ম খেলিবলৈ দিবলৈ।"</string>
+    <string name="assist_footer" product="default" msgid="2093344587091660083">"আপুনি চাই থকা স্ক্ৰীনৰ তথ্য অনুসৰি সহায়ক এপে আপোনাক সহায় কৰিব পাৰে। আপোনাক একীকৃত সহায় প্ৰদান কৰিবলৈ কিছুমান এপে লঞ্চাৰ আৰু ভইচ ইনপুট দুয়োটা সেৱা সমৰ্থন কৰিব পাৰে।"</string>
+    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"আপুনি চাই থকা স্ক্ৰীনৰ তথ্য অনুসৰি সহায়ক এপে আপোনাক সহায় কৰিব পাৰে। আপোনাক একীকৃত সহায় প্ৰদান কৰিবলৈ কিছুমান এপে লঞ্চাৰ আৰু ভইচ ইনপুট দুয়োটা সেৱা সমৰ্থন কৰিব পাৰে।"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="default" msgid="509115326949889865">"এটা সমিল ডিভাইচ সংযোগ কৰক"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"এটা সমিল ডিভাইচ সংযোগ কৰক"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"শ্ৰৱণ যন্ত্ৰৰ দৰে কিছুমান ডিভাইচক সহায় কৰে, অডিঅ’ৰ মান কম কৰি সংযোগ কৰক"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"শ্ৰৱণ যন্ত্ৰৰ দৰে কিছুমান ডিভাইচক সহায় কৰে, অডিঅ’ৰ মান কম কৰি সংযোগ কৰক"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"বাকী থকা বেটাৰীৰ অৱস্থা আনুমানিক আৰু সেয়া ব্যৱহাৰ অনুসৰি সলনি হ’ব পাৰে"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"বাকী থকা বেটাৰীৰ অৱস্থা আনুমানিক আৰু সেয়া ব্যৱহাৰ অনুসৰি সলনি হ’ব পাৰে"</string>
+    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"আপুনি সাধাৰণতে যি সময়ত চাৰ্জ কৰে তাৰ আগতেই যদি বেটাৰী শেষ হোৱাৰ সম্ভাৱনা থাকে, তেনেহ’লে বেটাৰী সঞ্চয়কাৰী অন হয়"</string>
+    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"আপুনি সাধাৰণতে যি সময়ত চাৰ্জ কৰে তাৰ আগতেই যদি বেটাৰী শেষ হোৱাৰ সম্ভাৱনা থাকে, তেনেহ’লে বেটাৰী সঞ্চয়কাৰী অন হয়"</string>
+    <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"বেটাৰী <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>তকৈ অধিক চাৰ্জ হ’লে বেটাৰী সঞ্চয়কাৰী অফ হয়"</string>
+    <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"বেটাৰী <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>তকৈ অধিক চাৰ্জ হ’লে বেটাৰী সঞ্চয়কাৰী অফ হয়"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"আনলক কৰাৰ উপায়"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"আনলক কৰাৰ উপায়"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"এনক্ৰিপ্ট কৰা নেটৱৰ্কৰ সৈতে সংযুক্ত কৰা হৈছে"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"এনক্ৰিপ্ট কৰা নেটৱৰ্কৰ সৈতে সংযুক্ত কৰা হৈছে"</string>
+    <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"আপুনি জাননী পালে বা এলাৰ্ম বাজিলে কেমেৰাৰ লাইট বা স্ক্ৰীনখন ফ্লেশ্ব কৰক"</string>
+    <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"আপুনি জাননী পালে বা এলাৰ্ম বাজিলে কেমেৰাৰ লাইট বা স্ক্ৰীনখন ফ্লেশ্ব কৰক"</string>
+    <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, ৰিজ’লিউশ্বন, 1080p, 1440p"</string>
+    <string name="keywords_screen_resolution" product="desktop" msgid="6686332859953408308">"FHD, QHD, ৰিজ’লিউশ্বন, 1080p, 1440p"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="default" msgid="6554432917090691315">"যদি আপুনি নিজৰ স্ক্ৰীন লক পাহৰে, আপোনাৰ আইটি প্ৰশাসকে সেইটো ৰিছেট কৰিব নোৱাৰে।"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"যদি আপুনি নিজৰ স্ক্ৰীন লক পাহৰে, আপোনাৰ আইটি প্ৰশাসকে সেইটো ৰিছেট কৰিব নোৱাৰে।"</string>
+    <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"স্ক্ৰীন আনলক কৰিবলৈ আৰ্হি অংকন কৰিব লাগিব"</string>
+    <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"স্ক্ৰীন আনলক কৰিবলৈ আৰ্হি অংকন কৰিব লাগিব"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"ডিভাইচটো আনলক কৰি ৰাখিলে, স্ক্ৰীনৰ একেবাৰে ওপৰ অংশত বেনাৰ হিচাপে জাননীসমূহ দেখুৱাওক"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"ডিভাইচটো আনলক কৰি ৰাখিলে, স্ক্ৰীনৰ একেবাৰে ওপৰ অংশত বেনাৰ হিচাপে জাননীসমূহ দেখুৱাওক"</string>
+    <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"আপোনাৰ স্ক্ৰীনখনৰ একেবাৰে ওপৰৰ অৰ্ধভাগ তললৈ টানি আনক যাতে এখন হাতেৰে ঢুকি পোৱাটো সহজ হয়"</string>
+    <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"আপোনাৰ স্ক্ৰীনখনৰ একেবাৰে ওপৰৰ অৰ্ধভাগ তললৈ টানি আনক যাতে এখন হাতেৰে ঢুকি পোৱাটো সহজ হয়"</string>
+    <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"পাৱাৰ মেনু:\nপাৱাৰ বুটাম আৰু ভলিউম বঢ়োৱা বুটামটোত একেলগে টিপক"</string>
+    <string name="power_menu_power_volume_up_hint" product="desktop" msgid="2422187190279579298">"পাৱাৰ মেনু:\nপাৱাৰ বুটাম আৰু ভলিউম বঢ়োৱা বুটামটোত একেলগে টিপক"</string>
+    <string name="private_space_category_ways_to_unlock" product="default" msgid="5760034930242427029">"আনলক কৰাৰ উপায়"</string>
+    <string name="private_space_category_ways_to_unlock" product="desktop" msgid="5760034930242427029">"আনলক কৰাৰ উপায়"</string>
+    <string name="radioInfo_service_off" product="default" msgid="1814940548289430423">"ৰেডিঅ’ অফ হৈ আছে"</string>
+    <string name="radioInfo_service_off" product="desktop" msgid="1814940548289430423">"ৰেডিঅ’ অফ হৈ আছে"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="default" msgid="302515827680575072">"আপোনাৰ স্ক্ৰীনখনৰ পোহৰ কমাওক যাতে পঢ়িবলৈ অধিক আৰামদায়ক হয়"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="desktop" msgid="302515827680575072">"আপোনাৰ স্ক্ৰীনখনৰ পোহৰ কমাওক যাতে পঢ়িবলৈ অধিক আৰামদায়ক হয়"</string>
+    <string name="roaming_check_price_warning" product="default" msgid="7331090192173926017">"দাম জানিবলৈ আপোনাৰ নেটৱৰ্ক প্ৰদানকাৰীৰ সৈতে যোগাযোগ কৰক।"</string>
+    <string name="roaming_check_price_warning" product="desktop" msgid="7331090192173926017">"দাম জানিবলৈ আপোনাৰ নেটৱৰ্ক প্ৰদানকাৰীৰ সৈতে যোগাযোগ কৰক।"</string>
+    <string name="screen_zoom_keywords" product="default" msgid="2507099814235541828">"ডিছপ্লে’ৰ ঘনত্ব, স্ক্ৰীনৰ জুম, স্কেল, স্কেলিং"</string>
+    <string name="screen_zoom_keywords" product="desktop" msgid="2507099814235541828">"ডিছপ্লে’ৰ ঘনত্ব, স্ক্ৰীনৰ জুম, স্কেল, স্কেলিং"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"ডেটা সঞ্চয়কাৰী অন হৈ থাকিলে, টেডাৰ কৰিব বা প’ৰ্টেবল হ\'টস্প\'ট ব্যৱহাৰ কৰিব নোৱাৰি"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"ডেটা সঞ্চয়কাৰী অন হৈ থাকিলে, টেডাৰ কৰিব বা প’ৰ্টেবল হ\'টস্প\'ট ব্যৱহাৰ কৰিব নোৱাৰি"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default" msgid="2286354705393379746">"আপোনাৰ স্ক্ৰীন লকৰ অবিহনে ডিভাইচৰ সুৰক্ষা সম্পৰ্কীয় সুবিধাসমূহে কাম নকৰিব।<xliff:g id="EMPTY_LINE">
+
+</xliff:g>ই আপোনাৰ ডিভাইচত ষ্ট’ৰ হৈ থকা ফিংগাৰপ্ৰিণ্টৰ মডেলটো মচে। আপোনাৰ মুখাৱয়বৰ মডেলটোও স্থায়ী তথা সুৰক্ষিতভাৱে মচা হ’ব। আপুনি এপত বিশ্বাসযোগ্যতা প্ৰমাণীকৰণৰ বাবে আপোনাৰ মুখাৱয়ব বা ফিংগাৰপ্ৰিণ্ট ব্যৱহাৰ কৰিব নোৱাৰিব।"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="desktop" msgid="2286354705393379746">"আপোনাৰ স্ক্ৰীন লকৰ অবিহনে ডিভাইচৰ সুৰক্ষা সম্পৰ্কীয় সুবিধাসমূহে কাম নকৰিব।<xliff:g id="EMPTY_LINE">
+
+</xliff:g>ই আপোনাৰ ডিভাইচত ষ্ট’ৰ হৈ থকা ফিংগাৰপ্ৰিণ্টৰ মডেলটো মচে। আপোনাৰ মুখাৱয়বৰ মডেলটোও স্থায়ী তথা সুৰক্ষিতভাৱে মচা হ’ব। আপুনি এপত বিশ্বাসযোগ্যতা প্ৰমাণীকৰণৰ বাবে আপোনাৰ মুখাৱয়ব বা ফিংগাৰপ্ৰিণ্ট ব্যৱহাৰ কৰিব নোৱাৰিব।"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="default" msgid="4843534484848526817">"আপোনাৰ স্ক্ৰীন লকৰ অবিহনে ডিভাইচৰ সুৰক্ষা সম্পৰ্কীয় সুবিধাসমূহে কাম নকৰিব।<xliff:g id="EMPTY_LINE">
+
+</xliff:g>ই আপোনাৰ ডিভাইচত ষ্ট’ৰ হৈ থকা ফিংগাৰপ্ৰিণ্টৰ মডেলটোও মচে। আপুনি এপত বিশ্বাসযোগ্যতা প্ৰমাণীকৰণৰ বাবে আপোনাৰ ফিংগাৰপ্ৰিণ্ট ব্যৱহাৰ কৰিব নোৱাৰিব।"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"আপোনাৰ স্ক্ৰীন লকৰ অবিহনে ডিভাইচৰ সুৰক্ষা সম্পৰ্কীয় সুবিধাসমূহে কাম নকৰিব।<xliff:g id="EMPTY_LINE">
+
+</xliff:g>ই আপোনাৰ ডিভাইচত ষ্ট’ৰ হৈ থকা ফিংগাৰপ্ৰিণ্টৰ মডেলটোও মচে। আপুনি এপত বিশ্বাসযোগ্যতা প্ৰমাণীকৰণৰ বাবে আপোনাৰ ফিংগাৰপ্ৰিণ্ট ব্যৱহাৰ কৰিব নোৱাৰিব।"</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"আপুনি আপোনাৰ প্ৰয়োজনীতাসমূহৰ সৈতে মিলাকৈ এই ডিভাইচটো কাষ্টমাইজ কৰিব পাৰে। এই সাধ্য সুবিধাসমূহ পাছত ছেটিঙত সলনি কৰিব পাৰি।"</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"আপুনি আপোনাৰ প্ৰয়োজনীতাসমূহৰ সৈতে মিলাকৈ এই ডিভাইচটো কাষ্টমাইজ কৰিব পাৰে। এই সাধ্য সুবিধাসমূহ পাছত ছেটিঙত সলনি কৰিব পাৰি।"</string>
+    <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"ভইচ ইনপুট আৰু আউটপুট"</string>
+    <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"ভইচ ইনপুট আৰু আউটপুট"</string>
+    <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"ভইচ ইনপুট আৰু আউটপুটৰ ছেটিং"</string>
+    <string name="voice_input_output_settings_title" product="desktop" msgid="5631229960370781588">"ভইচ ইনপুট আৰু আউটপুটৰ ছেটিং"</string>
+    <string name="voice_input_settings" product="default" msgid="668362277490236821">"ভইচ ইনপুটৰ ছেটিং"</string>
+    <string name="voice_input_settings" product="desktop" msgid="668362277490236821">"ভইচ ইনপুটৰ ছেটিং"</string>
+    <string name="voice_input_settings_title" product="default" msgid="1856793158306338936">"ভইচ ইনপুট"</string>
+    <string name="voice_input_settings_title" product="desktop" msgid="1856793158306338936">"ভইচ ইনপুট"</string>
+    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"এই ভইচ ইনপুট সেৱাটোৱে আপোনাৰ হৈ সদায় অন হৈ থকা ভইচ নিৰীক্ষণ আৰু ভইচ সক্ষম কৰা এপ্লিকেশ্বনবিলাক নিয়ন্ত্ৰণ কৰিব পাৰিব। এইটো <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>ৰ পৰা লাভ কৰা হৈছে। এই সেৱাটো সক্ষম কৰিব বিচাৰেনে?"</string>
+    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"এই ভইচ ইনপুট সেৱাটোৱে আপোনাৰ হৈ সদায় অন হৈ থকা ভইচ নিৰীক্ষণ আৰু ভইচ সক্ষম কৰা এপ্লিকেশ্বনবিলাক নিয়ন্ত্ৰণ কৰিব পাৰিব। এইটো <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>ৰ পৰা লাভ কৰা হৈছে। এই সেৱাটো সক্ষম কৰিব বিচাৰেনে?"</string>
+    <string name="voice_service_preference_section_title" product="default" msgid="7298539505624772707">"ভইচ ইনপুট সেৱা"</string>
+    <string name="voice_service_preference_section_title" product="desktop" msgid="7298539505624772707">"ভইচ ইনপুট সেৱা"</string>
 </resources>

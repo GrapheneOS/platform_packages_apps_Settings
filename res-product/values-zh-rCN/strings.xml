@@ -53,10 +53,8 @@
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"此设备的麦克风"</string>
     <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"将声音发送到助听设备或手机扬声器"</string>
     <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"将声音发送到助听设备或设备扬声器"</string>
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (8789905516658822169) -->
-    <skip />
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (7728820294372687235) -->
-    <skip />
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="default" msgid="8789905516658822169">"灰显意味着手机或耳机不支持该功能"</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="desktop" msgid="7728820294372687235">"灰显意味着设备或耳机不支持该功能"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"手机已加密"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"设备已加密"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"设备已加密"</string>
@@ -765,168 +763,94 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"不受限地使用移动数据网络和按流量计费的 WLAN 网络"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"解锁后直接进入上次使用的界面。锁屏状态下不会显示通知。从屏幕顶部向下滑动可查看通知。"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"解锁后直接进入上次使用的页面。锁屏状态下不会显示通知。"</string>
-    <!-- no translation found for allow_mock_modem_summary (8013471191675735292) -->
-    <skip />
-    <!-- no translation found for allow_mock_modem_summary (7392081342604439774) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (2582187819137892995) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (5582218689393501131) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (2661442552868440516) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (1059310047316209330) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (6394079372616373612) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (5681612586963972960) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (1662035105359311046) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (8115979796471003763) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4870209399354141945) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4915421313692864043) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1616603737108940684) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1661815651447662782) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
+    <string name="allow_mock_modem_summary" product="default" msgid="8013471191675735292">"允许此设备运行 Mock Modem 服务以进行插桩测试。正常使用手机时不得启用该服务"</string>
+    <string name="allow_mock_modem_summary" product="desktop" msgid="7392081342604439774">"允许此设备运行 Mock Modem 服务以进行插桩测试。正常使用设备时不得启用该服务"</string>
+    <string name="summary_supported_service_with_constrained_data" product="default" msgid="2582187819137892995">"您不仅能给任何对象（包括应急服务机构）发短信，还能使用受支持的应用。当有可用的移动网络时，您的手机会重新联网。"</string>
+    <string name="summary_supported_service_with_constrained_data" product="desktop" msgid="5582218689393501131">"您不仅能给任何对象（包括应急服务机构）发短信，还能使用受支持的应用。当有可用的移动网络时，您的设备会重新联网。"</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="default" msgid="2661442552868440516">"您不仅能给任何对象（包括应急服务机构）发短信，还能利用卫星数据使用相关应用。当有可用的移动网络时，您的手机会重新联网。"</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="desktop" msgid="1059310047316209330">"您不仅能给任何对象（包括应急服务机构）发短信，还能利用卫星数据使用相关应用。当有可用的移动网络时，您的设备会重新联网。"</string>
+    <string name="summary_supported_service_without_data_supported" product="default" msgid="6394079372616373612">"您可以给任何对象（包括应急服务机构）发短信。当有可用的移动网络时，您的手机会重新联网。"</string>
+    <string name="summary_supported_service_without_data_supported" product="desktop" msgid="5681612586963972960">"您可以给任何对象（包括应急服务机构）发短信。当有可用的移动网络时，您的设备会重新联网。"</string>
+    <string name="summary_supported_service_for_manual_type" product="default" msgid="1662035105359311046">"手机连接后，您可以给任何对象（包括应急服务机构）发短信。"</string>
+    <string name="summary_supported_service_for_manual_type" product="desktop" msgid="8115979796471003763">"设备连接后，您可以给任何对象（包括应急服务机构）发短信。"</string>
+    <string name="category_title_satellite_supported_apps" product="default" msgid="4870209399354141945">"您的手机上支持的应用"</string>
+    <string name="category_title_satellite_supported_apps" product="desktop" msgid="4915421313692864043">"您的设备上支持的应用"</string>
+    <string name="title_satellite_supported_app_list_page" product="default" msgid="1616603737108940684">"您的手机上支持的应用"</string>
+    <string name="title_satellite_supported_app_list_page" product="desktop" msgid="1661815651447662782">"您的设备上支持的应用"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default" msgid="5064735512845814513">"设备已设为静音，因此该设置已停用"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop" msgid="5064735512845814513">"设备已设为静音，因此该设置已停用"</string>
+    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"点按两次屏幕即可查看时间、通知和其他信息。"</string>
+    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"点按两次屏幕即可查看时间、通知和其他信息。"</string>
+    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"点按屏幕即可查看时间、通知和其他信息。"</string>
+    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"点按屏幕即可查看时间、通知和其他信息。"</string>
+    <string name="app_pinning_intro" product="default" msgid="749561998670952286">"通过固定应用功能，您可以固定显示当前应用，直到取消固定该应用为止。例如，您可以使用此功能让信任的好友用您的设备玩特定的游戏。"</string>
+    <string name="app_pinning_intro" product="desktop" msgid="749561998670952286">"通过固定应用功能，您可以固定显示当前应用，直到取消固定该应用为止。例如，您可以使用此功能让信任的好友用您的设备玩特定的游戏。"</string>
+    <string name="assist_footer" product="default" msgid="2093344587091660083">"辅助应用可根据您当前浏览的屏幕内容为您提供帮助。部分应用同时支持启动器和语音输入服务，可为您提供更全面的协助。"</string>
+    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"辅助应用可根据您当前浏览的屏幕内容为您提供帮助。部分应用同时支持启动器和语音输入服务，可为您提供更全面的协助。"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="default" msgid="509115326949889865">"连接兼容设备"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"连接兼容设备"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"通过降低音质，帮助某些设备（例如助听器）连接"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"通过降低音质，帮助某些设备（例如助听器）连接"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"剩余电池续航时间为大致数据，可能会因使用情况而变化"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"剩余电池续航时间为大致数据，可能会因使用情况而变化"</string>
+    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"如果电池的电量可能会在下次的例行充电时间之前耗尽，系统会开启省电模式"</string>
+    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"如果电池的电量可能会在下次的例行充电时间之前耗尽，系统会开启省电模式"</string>
+    <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"电量充至 <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> 以上时，关闭省电模式"</string>
+    <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"电量充至 <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> 以上时，关闭省电模式"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"解锁方式"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"解锁方式"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"已连接到加密网络"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"已连接到加密网络"</string>
+    <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"收到通知或闹钟响铃时，闪烁相机闪光灯或屏幕"</string>
+    <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"收到通知或闹钟响铃时，闪烁相机闪光灯或屏幕"</string>
+    <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, 分辨率, 1080p, 1440p, FHD, QHD, resolution, 1080p, 1440p"</string>
+    <string name="keywords_screen_resolution" product="desktop" msgid="6686332859953408308">"FHD, QHD, 分辨率, 1080p, 1440p, FHD, QHD, resolution, 1080p, 1440p"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="default" msgid="6554432917090691315">"如果您忘记屏锁，IT 管理员将无法为您重置。"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"如果您忘记屏锁，IT 管理员将无法为您重置。"</string>
+    <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"必须绘制图案才能解锁屏幕"</string>
+    <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"必须绘制图案才能解锁屏幕"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"设备处于解锁状态时，在屏幕顶端以横幅形式显示通知"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"设备处于解锁状态时，在屏幕顶端以横幅形式显示通知"</string>
+    <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"将屏幕上半部分的画面往下拉，更方便单手操作"</string>
+    <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"将屏幕上半部分的画面往下拉，更方便单手操作"</string>
+    <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"电源菜单：\n同时按下电源按钮和音量调高按钮"</string>
+    <string name="power_menu_power_volume_up_hint" product="desktop" msgid="2422187190279579298">"电源菜单：\n同时按下电源按钮和音量调高按钮"</string>
+    <string name="private_space_category_ways_to_unlock" product="default" msgid="5760034930242427029">"解锁方式"</string>
+    <string name="private_space_category_ways_to_unlock" product="desktop" msgid="5760034930242427029">"解锁方式"</string>
+    <string name="radioInfo_service_off" product="default" msgid="1814940548289430423">"无线装置已关闭"</string>
+    <string name="radioInfo_service_off" product="desktop" msgid="1814940548289430423">"无线装置已关闭"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="default" msgid="302515827680575072">"调暗屏幕，看手机时会更舒适"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="desktop" msgid="302515827680575072">"调暗屏幕，看手机时会更舒适"</string>
+    <string name="roaming_check_price_warning" product="default" msgid="7331090192173926017">"请与您的网络服务提供商联系以了解定价。"</string>
+    <string name="roaming_check_price_warning" product="desktop" msgid="7331090192173926017">"请与您的网络服务提供商联系以了解定价。"</string>
+    <string name="screen_zoom_keywords" product="default" msgid="2507099814235541828">"显示密度, 屏幕缩放, 比例, 调整比例, display density, screen zoom, scale, scaling"</string>
+    <string name="screen_zoom_keywords" product="desktop" msgid="2507099814235541828">"显示密度, 屏幕缩放, 比例, 调整比例, display density, screen zoom, scale, scaling"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"开启流量节省模式时，无法使用网络共享功能或便携式热点"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"开启流量节省模式时，无法使用网络共享功能或便携式热点"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default" msgid="2286354705393379746">"如果您移除屏锁，设备保护功能将无法使用。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>这样做会删除您的设备上存储的指纹模型。系统也会安全地永久删除您的脸部模型。您将无法使用面孔或指纹在应用内验证自己的身份。"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="desktop" msgid="2286354705393379746">"如果您移除屏锁，设备保护功能将无法使用。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>这样做会删除您的设备上存储的指纹模型。系统也会安全地永久删除您的脸部模型。您将无法使用面孔或指纹在应用内验证自己的身份。"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="default" msgid="4843534484848526817">"如果您移除屏锁，设备保护功能将无法使用。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>这样做也会删除您的设备上存储的指纹模型。您将无法使用指纹在应用内验证自己的身份。"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"如果您移除屏锁，设备保护功能将无法使用。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>这样做也会删除您的设备上存储的指纹模型。您将无法使用指纹在应用内验证自己的身份。"</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"您可以根据自己的需求对此设备进行自定义。之后，您可以在“设置”中更改这些无障碍功能。"</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"您可以根据自己的需求对此设备进行自定义。之后，您可以在“设置”中更改这些无障碍功能。"</string>
+    <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"语音输入与输出"</string>
+    <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"语音输入与输出"</string>
+    <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"语音输入与输出设置"</string>
+    <string name="voice_input_output_settings_title" product="desktop" msgid="5631229960370781588">"语音输入与输出设置"</string>
+    <string name="voice_input_settings" product="default" msgid="668362277490236821">"语音输入设置"</string>
+    <string name="voice_input_settings" product="desktop" msgid="668362277490236821">"语音输入设置"</string>
+    <string name="voice_input_settings_title" product="default" msgid="1856793158306338936">"语音输入"</string>
+    <string name="voice_input_settings_title" product="desktop" msgid="1856793158306338936">"语音输入"</string>
+    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"此语音输入服务能够始终进行语音监测，并能代表您控制支持语音功能的应用。该服务来自“<xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>”应用。要启用此服务吗？"</string>
+    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"此语音输入服务能够始终进行语音监测，并能代表您控制支持语音功能的应用。该服务来自“<xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>”应用。要启用此服务吗？"</string>
+    <string name="voice_service_preference_section_title" product="default" msgid="7298539505624772707">"语音输入服务"</string>
+    <string name="voice_service_preference_section_title" product="desktop" msgid="7298539505624772707">"语音输入服务"</string>
 </resources>

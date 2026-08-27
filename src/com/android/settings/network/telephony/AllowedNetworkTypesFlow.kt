@@ -25,15 +25,18 @@ import kotlinx.coroutines.flow.Flow
 private const val TAG = "AllowedNetworkTypesFlow"
 
 /** Creates an instance of a cold Flow for Allowed Network Types of given [subId]. */
-fun Context.allowedNetworkTypesFlow(subId: Int): Flow<Long> = telephonyCallbackFlow(subId) {
-    object : TelephonyCallback(), TelephonyCallback.AllowedNetworkTypesListener {
-        override fun onAllowedNetworkTypesChanged(reason: Int, allowedNetworkType: Long) {
-            if (reason == TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_USER ||
-                reason == TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_CARRIER
-            ) {
-                trySend(allowedNetworkType)
-                Log.d(TAG, "[$subId] reason: $reason, allowedNetworkType: $allowedNetworkType")
+fun Context.allowedNetworkTypesFlow(subId: Int): Flow<Long> =
+    telephonyCallbackFlow(subId) {
+        object : TelephonyCallback(), TelephonyCallback.AllowedNetworkTypesListener {
+            override fun onAllowedNetworkTypesChanged(reason: Int, allowedNetworkType: Long) {
+                if (
+                    reason == TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_USER ||
+                        reason == TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_CARRIER ||
+                        reason == TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_ENABLE_2G
+                ) {
+                    trySend(allowedNetworkType)
+                    Log.d(TAG, "[$subId] reason: $reason, allowedNetworkType: $allowedNetworkType")
+                }
             }
         }
     }
-}

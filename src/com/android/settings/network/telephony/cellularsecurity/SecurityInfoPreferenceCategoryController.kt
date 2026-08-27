@@ -116,84 +116,84 @@ class SecurityInfoPreferenceCategoryController(context: Context, prefKey: String
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_4G),
                     securityAlgorithmUpdate,
-                    R.string.call_initiation_encryption_title,
+                    R.string.data_authentication_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_AS_SIGNALLING_LTE ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_4G),
                     securityAlgorithmUpdate,
-                    R.string.call_data_encryption_title,
+                    R.string.data_transfer_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_VOLTE_SIP ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_4G),
                     securityAlgorithmUpdate,
-                    R.string.emergency_call_initiation_encryption_title,
+                    R.string.call_initiation_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_VOLTE_SIP_SOS ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_4G),
                     securityAlgorithmUpdate,
-                    R.string.emergency_call_data_encryption_title,
+                    R.string.emergency_call_initiation_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_VOLTE_RTP ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_4G),
                     securityAlgorithmUpdate,
-                    R.string.data_authentication_encryption_title,
+                    R.string.call_data_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_VOLTE_RTP_SOS ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_4G),
                     securityAlgorithmUpdate,
-                    R.string.data_transfer_encryption_title,
+                    R.string.emergency_call_data_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_NAS_SIGNALLING_5G ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_5G),
                     securityAlgorithmUpdate,
-                    R.string.call_initiation_encryption_title,
+                    R.string.data_authentication_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_AS_SIGNALLING_5G ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_5G),
                     securityAlgorithmUpdate,
-                    R.string.call_data_encryption_title,
+                    R.string.data_transfer_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_VONR_SIP ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_5G),
                     securityAlgorithmUpdate,
-                    R.string.emergency_call_initiation_encryption_title,
+                    R.string.call_initiation_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_VONR_SIP_SOS ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_5G),
                     securityAlgorithmUpdate,
-                    R.string.emergency_call_data_encryption_title,
+                    R.string.emergency_call_initiation_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_VONR_RTP ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_5G),
                     securityAlgorithmUpdate,
-                    R.string.data_authentication_encryption_title,
+                    R.string.call_data_encryption_title,
                 )
 
             SecurityAlgorithmUpdate.CONNECTION_EVENT_VONR_RTP_SOS ->
                 addSecurityInfoPreference(
                     getPreferenceCategory(Type.NETWORK_5G),
                     securityAlgorithmUpdate,
-                    R.string.data_transfer_encryption_title,
+                    R.string.emergency_call_data_encryption_title,
                 )
         }
     }

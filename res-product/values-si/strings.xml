@@ -53,10 +53,8 @@
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"මෙම උපාංගයේ මයික්‍රොෆෝනය"</string>
     <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"හඬ ඔබේ ශ්‍රවණ උපාංගයට හෝ දුරකථන ස්පීකරයට ගෙන යන්න"</string>
     <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"හඬ ඔබේ ශ්‍රවණ උපාංගයට හෝ උපාංගය ස්පීකරයට ගෙන යන්න"</string>
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (8789905516658822169) -->
-    <skip />
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (7728820294372687235) -->
-    <skip />
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="default" msgid="8789905516658822169">"අළු පැහැ ගැන්වී ඇත යන්නෙන් අදහස් කරන්නේ දුරකථනය හෝ හෙඩ්සෙට් එක මගින් සහාය නොදක්වන බවයි"</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="desktop" msgid="7728820294372687235">"අළු පැහැයෙන් දිස්වීම යනු උපාංගය හෝ හෙඩ්සෙට් එක මගින් සහාය නොදක්වන බවයි"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"දුරකතනය සංකේතනය කර ඇත"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"උපාංගය සංකේතිතයි"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"උපාංගය සංකේතිතයි"</string>
@@ -765,168 +763,94 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"සීමා රහිත ජංගම සහ මනුගත Wi-Fi දත්ත"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"අගුලු හැරීමෙන් පසු, අවසන් වරට භාවිත කළ තිරය වෙත කෙළින්ම යන්න. අගුලු තිරයේ දැනුම්දීම් නොපෙන්වයි. ඒවා බැලීමට ඉහළ සිට පහළට ස්වයිප් කරන්න."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"අගුලු හැරීමෙන් පසු, අවසන් වරට භාවිත කළ තිරය වෙත කෙළින්ම යන්න. අගුළු තිරයේ දැනුම්දීම් නොපෙන්වයි."</string>
-    <!-- no translation found for allow_mock_modem_summary (8013471191675735292) -->
-    <skip />
-    <!-- no translation found for allow_mock_modem_summary (7392081342604439774) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (2582187819137892995) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (5582218689393501131) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (2661442552868440516) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (1059310047316209330) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (6394079372616373612) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (5681612586963972960) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (1662035105359311046) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (8115979796471003763) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4870209399354141945) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4915421313692864043) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1616603737108940684) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1661815651447662782) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
+    <string name="allow_mock_modem_summary" product="default" msgid="8013471191675735292">"උපකරණ පරීක්ෂාව සඳහා Mock Modem සේවාව ධාවනය කිරීමට මෙම උපාංගයට ඉඩ දෙන්න. දුරකථනයේ සාමාන්‍ය භාවිතයේදී මෙය සබල නොකරන්න"</string>
+    <string name="allow_mock_modem_summary" product="desktop" msgid="7392081342604439774">"උපකරණ පරීක්ෂාව සඳහා Mock Modem සේවාව ධාවනය කිරීමට මෙම උපාංගයට ඉඩ දෙන්න. උපාංගයේ සාමාන්‍ය භාවිතයේදී මෙය සබල නොකරන්න"</string>
+    <string name="summary_supported_service_with_constrained_data" product="default" msgid="2582187819137892995">"ඔබට හදිසි සේවා ඇතුළුව ඕනෑම කෙනෙකුට කෙටි පණිවිඩ යැවිය හැකි අතර සහාය දක්වන යෙදුම් භාවිතා කළ හැක. ජංගම ජාලය ඇති විට ඔබේ දුරකථනය නැවත ජංගම ජාලයකට සම්බන්ධ වනු ඇත."</string>
+    <string name="summary_supported_service_with_constrained_data" product="desktop" msgid="5582218689393501131">"ඔබට හදිසි සේවා ඇතුළුව ඕනෑම කෙනෙකුට කෙටි පණිවිඩ යැවිය හැකි අතර සහාය දක්වන යෙදුම් භාවිතා කළ හැක. ජංගම ජාලය ඇති විට ඔබේ උපාංගය නැවත ජංගම ජාලයකට සම්බන්ධ වනු ඇත."</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="default" msgid="2661442552868440516">"ඔබට හදිසි සේවා ඇතුළු ඕනෑම කෙනෙකුට කෙටි පණිවිඩ යැවිය හැකි අතර යෙදුම් සඳහා දත්ත භාවිත කළ හැක. ජංගම ජාලය ඇති විට ඔබේ දුරකථනය නැවත ජංගම ජාලයකට සම්බන්ධ වනු ඇත."</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="desktop" msgid="1059310047316209330">"ඔබට හදිසි සේවා ඇතුළු ඕනෑම කෙනෙකුට කෙටි පණිවිඩ යැවිය හැකි අතර යෙදුම් සඳහා දත්ත භාවිත කළ හැක. ජංගම ජාලය ඇති විට ඔබේ උපාංගය නැවත ජංගම ජාලයකට සම්බන්ධ වනු ඇත."</string>
+    <string name="summary_supported_service_without_data_supported" product="default" msgid="6394079372616373612">"හදිසි සේවා ඇතුළුව ඔබට ඕනෑම කෙනෙකුට කෙටි පණිවුඩයක් යැවිය හැක. ජංගම ජාලය ඇති විට ඔබේ දුරකථනය නැවත ජංගම ජාලයකට සම්බන්ධ වනු ඇත."</string>
+    <string name="summary_supported_service_without_data_supported" product="desktop" msgid="5681612586963972960">"හදිසි සේවා ඇතුළුව ඔබට ඕනෑම කෙනෙකුට කෙටි පණිවුඩයක් යැවිය හැක. ජංගම ජාලය ඇති විට ඔබේ උපාංගය නැවත ජංගම ජාලයකට සම්බන්ධ වනු ඇත."</string>
+    <string name="summary_supported_service_for_manual_type" product="default" msgid="1662035105359311046">"ඔබේ දුරකථනය සම්බන්ධ වූ පසු, ඔබට හදිසි සේවා ඇතුළු ඕනෑම කෙනෙකුට කෙටි පණිවිඩ යැවිය හැක."</string>
+    <string name="summary_supported_service_for_manual_type" product="desktop" msgid="8115979796471003763">"ඔබේ උපාංගය සම්බන්ධ වූ පසු, හදිසි සේවා ඇතුළු ඕනෑම අයෙකුට කෙටි පණිවිඩ යැවීමට ඔබට හැකියාව ඇත."</string>
+    <string name="category_title_satellite_supported_apps" product="default" msgid="4870209399354141945">"ඔබේ දුරකථනයෙහි සහාය දක්වන යෙදුම්"</string>
+    <string name="category_title_satellite_supported_apps" product="desktop" msgid="4915421313692864043">"ඔබේ උපාංගයෙහි සහාය දක්වන යෙදුම්"</string>
+    <string name="title_satellite_supported_app_list_page" product="default" msgid="1616603737108940684">"ඔබේ දුරකථනයෙහි සහාය දක්වන යෙදුම්"</string>
+    <string name="title_satellite_supported_app_list_page" product="desktop" msgid="1661815651447662782">"ඔබේ උපාංගයෙහි සහාය දක්වන යෙදුම්"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default" msgid="5064735512845814513">"උපාංගය නිහඬ ලෙස සකසා ඇති නිසා සැකසීම අබල කර ඇත"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop" msgid="5064735512845814513">"උපාංගය නිහඬ ලෙස සකසා ඇති නිසා සැකසීම අබල කර ඇත"</string>
+    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"වේලාව, දැනුම්දීම් සහ වෙනත් තොරතුරු පරීක්ෂා කිරීමට, ඔබේ තිරය දෙවරක් තට්ටු කරන්න."</string>
+    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"වේලාව, දැනුම්දීම් සහ වෙනත් තොරතුරු පරීක්ෂා කිරීමට, ඔබේ තිරය දෙවරක් තට්ටු කරන්න."</string>
+    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"වේලාව, දැනුම්දීම් සහ වෙනත් තොරතුරු පරීක්ෂා කිරීමට, ඔබේ තිරයට තට්ටු කරන්න."</string>
+    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"වේලාව, දැනුම්දීම් සහ වෙනත් තොරතුරු පරීක්ෂා කිරීමට, ඔබේ තිරයට තට්ටු කරන්න."</string>
+    <string name="app_pinning_intro" product="default" msgid="749561998670952286">"යෙදුම ඇමිණීම මඟින්, ඔබ එය ගලවන තෙක් වත්මන් යෙදුම තිරය මත දිගටම තබා ගැනීමට ඔබට ඉඩ සලසයි. උදාහරණයක් ලෙස, විශ්වාසවන්ත මිතුරෙකුට යම් විශේෂිත ක්‍රීඩාවක් කිරීමට ඉඩ දීම සඳහා මෙම විශේෂාංගය භාවිත කළ හැක."</string>
+    <string name="app_pinning_intro" product="desktop" msgid="749561998670952286">"යෙදුම ඇමිණීම මඟින්, ඔබ එය ගලවන තෙක් වත්මන් යෙදුම තිරය මත දිගටම තබා ගැනීමට ඔබට ඉඩ සලසයි. උදාහරණයක් ලෙස, විශ්වාසවන්ත මිතුරෙකුට යම් විශේෂිත ක්‍රීඩාවක් කිරීමට ඉඩ දීම සඳහා මෙම විශේෂාංගය භාවිත කළ හැක."</string>
+    <string name="assist_footer" product="default" msgid="2093344587091660083">"ඔබ නරඹන තිරයේ ඇති තොරතුරු පදනම් කරගෙන සහාය යෙදුම්වලට ඔබට උදවු කළ හැක. ඔබට ඒකාබද්ධ සහායක් ලබා දීම සඳහා සමහර යෙදුම් දියත්කරණය සහ හඬ ආදාන සේවා යන දෙකටම සහාය දක්වයි."</string>
+    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"ඔබ නරඹන තිරයේ ඇති තොරතුරු පදනම් කරගෙන සහාය යෙදුම්වලට ඔබට උදවු කළ හැක. ඔබට ඒකාබද්ධ සහායක් ලබා දීම සඳහා සමහර යෙදුම් දියත්කරණය සහ හඬ ආදාන සේවා යන දෙකටම සහාය දක්වයි."</string>
+    <string name="audio_sharing_confirm_dialog_title" product="default" msgid="509115326949889865">"ගැළපෙන උපාංගයක් සම්බන්‍ධ කරන්න"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"ගැළපෙන උපාංගයක් සම්බන්‍ධ කරන්න"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"ශ්‍රව්‍ය තත්ත්වය අඩු කිරීම මඟින්, ශ්‍රවණාධාරක වැනි සමහර උපාංගවලට සම්බන්ධ වීමට මෙය උදවු කරයි"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"ශ්‍රව්‍ය තත්ත්වය අඩු කිරීම මඟින්, ශ්‍රවණාධාරක වැනි සමහර උපාංගවලට සම්බන්ධ වීමට මෙය උදවු කරයි"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"ඉතිරි බැටරි ආයු කාලය දළ අගයක් වන අතර, භාවිතය අනුව එය වෙනස් විය හැකිය"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"ඉතිරි බැටරි ආයු කාලය දළ අගයක් වන අතර, භාවිතය අනුව එය වෙනස් විය හැකිය"</string>
+    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"ඔබේ ඊළඟ සාමාන්‍ය ආරෝපණයට පෙර බැටරි බලය අවසන් වීමට ඉඩ ඇති බව පෙනෙන්නේ නම් බැටරි සුරැකුම ක්‍රියාත්මක වනු ඇත"</string>
+    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"ඔබේ ඊළඟ සාමාන්‍ය ආරෝපණයට පෙර බැටරි බලය අවසන් වීමට ඉඩ ඇති බව පෙනෙන්නේ නම් බැටරි සුරැකුම ක්‍රියාත්මක වනු ඇත"</string>
+    <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"බැටරිය <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>ට වඩා ආරෝපණය වන විට බැටරි සුරැකුම ක්‍රියා විරහිත වේ"</string>
+    <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"බැටරිය <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>ට වඩා ආරෝපණය වන විට බැටරි සුරැකුම ක්‍රියා විරහිත වේ"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"අගුලු හැරීමට ක්‍රම"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"අගුලු හැරීමට ක්‍රම"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"සංකේතිත ජාලයට සම්බන්ධ කර ඇත"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"සංකේතිත ජාලයට සම්බන්ධ කර ඇත"</string>
+    <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"ඔබට දැනුම්දීම් ලැබෙන විට හෝ එලාම් ශබ්ද කරන විට කැමරා ආලෝකය හෝ තිරය ක්ෂණික දීප්ත කරන්න"</string>
+    <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"ඔබට දැනුම්දීම් ලැබෙන විට හෝ එලාම් ශබ්ද කරන විට කැමරා ආලෝකය හෝ තිරය ක්ෂණික දීප්ත කරන්න"</string>
+    <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, විභේදනය, 1080p, 1440p"</string>
+    <string name="keywords_screen_resolution" product="desktop" msgid="6686332859953408308">"FHD, QHD, විභේදනය, 1080p, 1440p"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="default" msgid="6554432917090691315">"ඔබට ඔබගේ තිර අගුල අමතක වුවහොත්, ඔබගේ IT පරිපාලකට එය යළි සැකසිය නොහැකිය."</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"ඔබට ඔබගේ තිර අගුල අමතක වුවහොත්, ඔබගේ IT පරිපාලකට එය යළි සැකසිය නොහැකිය."</string>
+    <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"තිරයේ අගුලු හැරීමට රටාව ඇඳිය යුතුය"</string>
+    <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"තිරයේ අගුලු හැරීමට රටාව ඇඳිය යුතුය"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"උපාංගය අගුළු හැර ඇති විට, තිරයේ ඉහළින් බැනරයක් ලෙස දැනුම්දීම් පෙන්වන්න"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"උපාංගය අගුළු හැර ඇති විට, තිරයේ ඉහළින් බැනරයක් ලෙස දැනුම්දීම් පෙන්වන්න"</string>
+    <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"එක් අතකින් පහසුවෙන් භාවිත කළ හැකි වන පරිදි, ඔබේ තිරයේ ඉහළ භාගය පහළට අදින්න"</string>
+    <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"එක් අතකින් පහසුවෙන් භාවිත කළ හැකි වන පරිදි, ඔබේ තිරයේ ඉහළ භාගය පහළට අදින්න"</string>
+    <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"බල මෙනුව:\nබල බොත්තම සහ ශබ්දය වැඩි කරන බොත්තම එකවර ඔබන්න"</string>
+    <string name="power_menu_power_volume_up_hint" product="desktop" msgid="2422187190279579298">"බල මෙනුව:\nබල බොත්තම සහ ශබ්දය වැඩි කරන බොත්තම එකවර ඔබන්න"</string>
+    <string name="private_space_category_ways_to_unlock" product="default" msgid="5760034930242427029">"අගුලු හැරීමට ක්‍රම"</string>
+    <string name="private_space_category_ways_to_unlock" product="desktop" msgid="5760034930242427029">"අගුලු හැරීමට ක්‍රම"</string>
+    <string name="radioInfo_service_off" product="default" msgid="1814940548289430423">"රේඩියෝව ක්‍රියාවිරහිතයි"</string>
+    <string name="radioInfo_service_off" product="desktop" msgid="1814940548289430423">"රේඩියෝව ක්‍රියාවිරහිතයි"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="default" msgid="302515827680575072">"කියවීමට වඩාත් පහසු වන පරිදි ඔබේ තිරයේ දීප්තිය අඩු කරන්න"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="desktop" msgid="302515827680575072">"කියවීමට වඩාත් පහසු වන පරිදි ඔබේ තිරයේ දීප්තිය අඩු කරන්න"</string>
+    <string name="roaming_check_price_warning" product="default" msgid="7331090192173926017">"ගාස්තු පිළිබඳ විස්තර දැනගැනීම සඳහා ඔබේ ජාල සේවා සපයන්නාගෙන් විමසන්න."</string>
+    <string name="roaming_check_price_warning" product="desktop" msgid="7331090192173926017">"ගාස්තු පිළිබඳ විස්තර දැනගැනීම සඳහා ඔබේ ජාල සේවා සපයන්නාගෙන් විමසන්න."</string>
+    <string name="screen_zoom_keywords" product="default" msgid="2507099814235541828">"සංදර්ශක ඝනත්වය, තිර විශාලනය, පරිමාණය, පරිමාණ කිරීම"</string>
+    <string name="screen_zoom_keywords" product="desktop" msgid="2507099814235541828">"සංදර්ශක ඝනත්වය, තිර විශාලනය, පරිමාණය, පරිමාණ කිරීම"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"දත්ත සුරැකුම ක්‍රියාත්මක විට ටෙදර් කිරීමට හෝ අතේ ගෙන යා හැකි හොට්ස්පොට් භාවිත කිරීමට නොහැකිය"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"දත්ත සුරැකුම ක්‍රියාත්මක විට ටෙදර් කිරීමට හෝ අතේ ගෙන යා හැකි හොට්ස්පොට් භාවිත කිරීමට නොහැකිය"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default" msgid="2286354705393379746">"තිර අගුල නොමැතිව උපාංග ආරක්ෂණ විශේෂාංග ක්‍රියා නොකරනු ඇත.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>මෙමඟින් ඔබේ උපාංගයේ ගබඩා කර ඇති ඇඟිලි සලකුණු ආකෘතිය මකා දැමෙනු ඇත. ඔබගේ මුහුණු ආකෘතියද ස්ථිරව සහ ආරක්ෂිතව මකනු ඇත. ඔබට යෙදුම්වල සත්‍යාපනය සඳහා ඔබගේ මුහුණ හෝ ඇඟිලි සලකුණ භාවිත කළ නොහැකි වනු ඇත."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="desktop" msgid="2286354705393379746">"තිර අගුල නොමැතිව උපාංග ආරක්ෂණ විශේෂාංග ක්‍රියා නොකරනු ඇත.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>මෙමඟින් ඔබේ උපාංගයේ ගබඩා කර ඇති ඇඟිලි සලකුණු ආකෘතිය මකා දැමෙනු ඇත. ඔබගේ මුහුණු ආකෘතියද ස්ථිරව සහ ආරක්ෂිතව මකනු ඇත. ඔබට යෙදුම්වල සත්‍යාපනය සඳහා ඔබගේ මුහුණ හෝ ඇඟිලි සලකුණ භාවිත කළ නොහැකි වනු ඇත."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="default" msgid="4843534484848526817">"ඔබේ තිර අගුල නොමැතිව උපාංග ආරක්ෂණ විශේෂාංග ක්‍රියා නොකරනු ඇත.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>මෙමඟින් ඔබේ උපාංගයේ ගබඩා කර ඇති ඇඟිලි සලකුණු ආකෘතිය ද මැකී යනු ඇත. ඔබට යෙදුම්වල සත්‍යාපනය සඳහා ඔබගේ ඇඟිලි සලකුණ භාවිත කළ නොහැකි වනු ඇත."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"ඔබේ තිර අගුල නොමැතිව උපාංග ආරක්ෂණ විශේෂාංග ක්‍රියා නොකරනු ඇත.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>මෙමඟින් ඔබේ උපාංගයේ ගබඩා කර ඇති ඇඟිලි සලකුණු ආකෘතිය ද මැකී යනු ඇත. ඔබට යෙදුම්වල සත්‍යාපනය සඳහා ඔබගේ ඇඟිලි සලකුණ භාවිත කළ නොහැකි වනු ඇත."</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"ඔබේ අවශ්‍යතාවලට ගැළපෙන අයුරින් මෙම උපාංගය අභිරුචි කිරීමට ඔබට හැකිය. මෙම ප්‍රවේශ්‍යතා විශේෂාංග පසුව සැකසීම් වෙත ගොස් වෙනස් කළ හැකිය."</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"ඔබේ අවශ්‍යතාවලට ගැළපෙන අයුරින් මෙම උපාංගය අභිරුචි කිරීමට ඔබට හැකිය. මෙම ප්‍රවේශ්‍යතා විශේෂාංග පසුව සැකසීම් වෙත ගොස් වෙනස් කළ හැකිය."</string>
+    <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"හඬ ආදානය සහ ප්‍රතිදානය"</string>
+    <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"හඬ ආදානය සහ ප්‍රතිදානය"</string>
+    <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"හඬ ආදාන සහ ප්‍රතිදාන සැකසීම්"</string>
+    <string name="voice_input_output_settings_title" product="desktop" msgid="5631229960370781588">"හඬ ආදාන සහ ප්‍රතිදාන සැකසීම්"</string>
+    <string name="voice_input_settings" product="default" msgid="668362277490236821">"හඬ ආදාන සැකසීම්"</string>
+    <string name="voice_input_settings" product="desktop" msgid="668362277490236821">"හඬ ආදාන සැකසීම්"</string>
+    <string name="voice_input_settings_title" product="default" msgid="1856793158306338936">"හඬ ආදානය"</string>
+    <string name="voice_input_settings_title" product="desktop" msgid="1856793158306338936">"හඬ ආදානය"</string>
+    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"මෙම හඬ ආදාන සේවාවට සැමවිටම සක්‍රීය හඬ නිරීක්ෂණයක් සිදු කිරීමටත්, ඔබ වෙනුවෙන් හඬ සබල කළ යෙදුම් පාලනය කිරීමටත් හැකියාව ඇත. මෙය <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g> යෙදුම මඟින් සපයනු ලබයි. මෙම සේවාව භාවිත කිරීම සබල කරන්නද?"</string>
+    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"මෙම හඬ ආදාන සේවාවට සැමවිටම සක්‍රීය හඬ නිරීක්ෂණයක් සිදු කිරීමටත්, ඔබ වෙනුවෙන් හඬ සබල කළ යෙදුම් පාලනය කිරීමටත් හැකියාව ඇත. මෙය <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g> යෙදුම මඟින් සපයනු ලබයි. මෙම සේවාව භාවිත කිරීම සබල කරන්නද?"</string>
+    <string name="voice_service_preference_section_title" product="default" msgid="7298539505624772707">"හඬ ආදානය සේවා"</string>
+    <string name="voice_service_preference_section_title" product="desktop" msgid="7298539505624772707">"හඬ ආදානය සේවා"</string>
 </resources>

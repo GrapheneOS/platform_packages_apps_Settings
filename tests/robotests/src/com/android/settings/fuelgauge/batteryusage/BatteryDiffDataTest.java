@@ -103,6 +103,26 @@ public class BatteryDiffDataTest {
     }
 
     @Test
+    public void needsCombineInSystemApp_isSystemAppUidDifferentProfile_returnTrue() {
+        final BatteryDiffEntry batteryDiffEntry =
+                createBatteryDiffEntry(
+                        mContext,
+                        /* consumePower= */ 0,
+                        /* isHidden= */ false,
+                        /* key= */ null,
+                        /* uid= */ 1010086L);
+
+        final boolean needsCombineInSystemApp =
+                BatteryDiffData.needsCombineInSystemApp(
+                        batteryDiffEntry,
+                        List.of(),
+                        Set.of(),
+                        Set.of(10086));
+
+        assertThat(needsCombineInSystemApp).isTrue();
+    }
+
+    @Test
     public void processPercentsAndSort_sumLessThan100_adjustTo100() {
         List<BatteryDiffEntry> batteryDiffEntries = new ArrayList<>();
         batteryDiffEntries.add(
@@ -180,6 +200,11 @@ public class BatteryDiffDataTest {
 
     private static BatteryDiffEntry createBatteryDiffEntry(
             Context context, double consumePower, boolean isHidden, String key) {
+        return createBatteryDiffEntry(context, consumePower, isHidden, key, /* uid= */ 0L);
+    }
+
+    private static BatteryDiffEntry createBatteryDiffEntry(
+            Context context, double consumePower, boolean isHidden, String key, long uid) {
         final int currentUserId = context.getUserId();
         final BatteryHistEntry batteryHistEntry =
                 createBatteryHistEntry(
@@ -190,7 +215,7 @@ public class BatteryDiffDataTest {
                         /* foregroundServiceUsageConsumePower= */ 0,
                         /* backgroundUsageConsumePower= */ 0,
                         /* cachedUsageConsumePower= */ 0,
-                        /* uid= */ 0L,
+                        uid,
                         currentUserId,
                         ConvertUtils.CONSUMER_TYPE_UID_BATTERY,
                         /* foregroundUsageTimeInMs= */ 0L,

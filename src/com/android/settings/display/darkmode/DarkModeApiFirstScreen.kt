@@ -209,7 +209,7 @@ class DarkModeApiFirstScreen :
 
         preference(
             key = DARK_THEME_ACTIVATED,
-            purpose = R.string.dark_ui_mode_purpose,
+            purpose = R.string.dark_ui_activated_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,
         ) {

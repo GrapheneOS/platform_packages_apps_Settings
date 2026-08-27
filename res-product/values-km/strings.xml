@@ -53,10 +53,8 @@
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"មីក្រូហ្វូនរបស់ឧបករណ៍នេះ"</string>
     <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"បញ្ជូនសំឡេងទៅកាន់ឧបករណ៍ជំនួយការស្ដាប់ ឬឧបករណ៍បំពងសំឡេងទូរសព្ទរបស់អ្នក"</string>
     <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"បញ្ជូនសំឡេងទៅកាន់ឧបករណ៍ជំនួយការស្ដាប់ ឬឧបករណ៍បំពងសំឡេងឧបករណ៍របស់អ្នក"</string>
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (8789905516658822169) -->
-    <skip />
-    <!-- no translation found for bluetooth_select_a2dp_codec_type_help_info (7728820294372687235) -->
-    <skip />
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="default" msgid="8789905516658822169">"ការកំណត់ជា​ពណ៌ប្រផេះ​មានន័យថា​ទូរសព្ទ ឬ​កាស​មិនអាចប្រើបានទេ"</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info" product="desktop" msgid="7728820294372687235">"ការកំណត់ជា​ពណ៌ប្រផេះ​មានន័យថា​ឧបករណ៍ ឬ​កាស​មិនអាចប្រើបានទេ"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"បានអ៊ិនគ្រីបទូរសព្ទ"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"ឧបករណ៍​ត្រូវបានអ៊ិនគ្រីប"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"ឧបករណ៍​ត្រូវបានអ៊ិនគ្រីប"</string>
@@ -765,168 +763,94 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"ទិន្នន័យទូរសព្ទចល័ត និងទិន្នន័យ Wi-Fi ផ្អែកតាមទិន្នន័យដែលប្រើដែលគ្មានដែនកំណត់"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"ចូលទៅអេក្រង់ដែលបានប្រើចុងក្រោយតែម្ដង បន្ទាប់ពីដោះសោ។ ការជូនដំណឹងនឹងមិនបង្ហាញនៅលើអេក្រង់ចាក់សោទេ។ សូមអូសពីលើចុះក្រោម ដើម្បីមើលការជូនដំណឹងទាំងនេះ។"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"ចូលទៅអេក្រង់ដែលបានប្រើចុងក្រោយតែម្ដង បន្ទាប់ពីដោះសោ។ ការជូនដំណឹងនឹងមិនបង្ហាញនៅលើអេក្រង់ចាក់សោទេ។"</string>
-    <!-- no translation found for allow_mock_modem_summary (8013471191675735292) -->
-    <skip />
-    <!-- no translation found for allow_mock_modem_summary (7392081342604439774) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (2582187819137892995) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_constrained_data (5582218689393501131) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (2661442552868440516) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_with_unconstrained_data (1059310047316209330) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (6394079372616373612) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_without_data_supported (5681612586963972960) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (1662035105359311046) -->
-    <skip />
-    <!-- no translation found for summary_supported_service_for_manual_type (8115979796471003763) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4870209399354141945) -->
-    <skip />
-    <!-- no translation found for category_title_satellite_supported_apps (4915421313692864043) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1616603737108940684) -->
-    <skip />
-    <!-- no translation found for title_satellite_supported_app_list_page (1661815651447662782) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for accessibility_vibration_setting_disabled_for_silent_mode_summary (5064735512845814513) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_summary (6524641184129957585) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for ambient_display_tap_screen_summary (7134522705365562989) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for app_pinning_intro (749561998670952286) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for assist_footer (2093344587091660083) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_confirm_dialog_title (509115326949889865) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for audio_sharing_stream_compatibility_description (3727259710447025842) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_footer_summary (6638230665593997107) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_auto_routine_summary (8139283707516971579) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for battery_saver_sticky_description_new (1277312690589020281) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for biometric_settings_category_ways_to_unlock (4528555354529849205) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for cellular_security_encrypted_network (165063733811731483) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for flash_notifications_intro (513485861672612311) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for keywords_screen_resolution (6686332859953408308) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lock_settings_picker_admin_restricted_personal_message (6554432917090691315) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for lockpattern_settings_enable_summary (7682618552542717700) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for notification_channel_summary_high (2977916474761603673) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for one_handed_mode_intro_text (4488524712604873639) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for power_menu_power_volume_up_hint (2422187190279579298) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for private_space_category_ways_to_unlock (5760034930242427029) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for radioInfo_service_off (1814940548289430423) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for reduce_bright_colors_preference_intro_text (302515827680575072) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for roaming_check_price_warning (7331090192173926017) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for screen_zoom_keywords (2507099814235541828) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for tether_settings_disabled_on_data_saver (6373530342982336705) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_face_fingerprint (2286354705393379746) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for unlock_disable_frp_warning_content_unknown_fingerprint (4843534484848526817) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for vision_settings_description (6128374776761021496) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings (6296096380756236834) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_output_settings_title (5631229960370781588) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings (668362277490236821) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_input_settings_title (1856793158306338936) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_interaction_security_warning (2843847065370789672) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
-    <!-- no translation found for voice_service_preference_section_title (7298539505624772707) -->
-    <skip />
+    <string name="allow_mock_modem_summary" product="default" msgid="8013471191675735292">"អនុញ្ញាតឱ្យឧបករណ៍នេះដំណើរការសេវាកម្ម Mock Modem សម្រាប់ការធ្វើតេស្តតាមដានដំណើរការ។ កុំបើកមុខងារនេះក្នុងអំឡុងពេលប្រើប្រាស់ទូរសព្ទជាធម្មតា"</string>
+    <string name="allow_mock_modem_summary" product="desktop" msgid="7392081342604439774">"អនុញ្ញាតឱ្យឧបករណ៍នេះដំណើរការសេវាកម្ម Mock Modem សម្រាប់ការធ្វើតេស្តតាមដានដំណើរការ។ កុំបើកមុខងារនេះក្នុងអំឡុងពេលប្រើប្រាស់ឧបករណ៍ជាធម្មតា"</string>
+    <string name="summary_supported_service_with_constrained_data" product="default" msgid="2582187819137892995">"អ្នកអាចផ្ញើសារជាអក្សរទៅអ្នកណាក៏បាន រួមទាំងសេវាសង្គ្រោះបន្ទាន់ និងប្រើប្រាស់កម្មវិធីដែលអាចប្រើបាន។ ទូរសព្ទរបស់អ្នកនឹងភ្ជាប់ទៅបណ្ដាញ​ទូរសព្ទ​ចល័តឡើងវិញ នៅពេលមាន។"</string>
+    <string name="summary_supported_service_with_constrained_data" product="desktop" msgid="5582218689393501131">"អ្នកអាចផ្ញើសារជាអក្សរទៅអ្នកណាក៏បាន រួមទាំងសេវាសង្គ្រោះបន្ទាន់ និងប្រើប្រាស់កម្មវិធីដែលអាចប្រើបាន។ ឧបករណ៍របស់អ្នកនឹងភ្ជាប់ទៅបណ្ដាញ​ទូរសព្ទ​ចល័តឡើងវិញ នៅពេលមាន។"</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="default" msgid="2661442552868440516">"អ្នកអាចផ្ញើសារជាអក្សរទៅអ្នកណាក៏បាន រួមទាំងសេវាសង្គ្រោះបន្ទាន់ និងប្រើប្រាស់ទិន្នន័យសម្រាប់កម្មវិធី។ ទូរសព្ទរបស់អ្នកនឹងភ្ជាប់ទៅបណ្ដាញ​ទូរសព្ទ​ចល័តឡើងវិញ នៅពេលមាន។"</string>
+    <string name="summary_supported_service_with_unconstrained_data" product="desktop" msgid="1059310047316209330">"អ្នកអាចផ្ញើសារជាអក្សរទៅអ្នកណាក៏បាន រួមទាំងសេវាសង្គ្រោះបន្ទាន់ និងប្រើប្រាស់ទិន្នន័យសម្រាប់កម្មវិធី។ ឧបករណ៍របស់អ្នកនឹងភ្ជាប់ទៅបណ្ដាញ​ទូរសព្ទ​ចល័តឡើងវិញ នៅពេលមាន។"</string>
+    <string name="summary_supported_service_without_data_supported" product="default" msgid="6394079372616373612">"អ្នកអាចផ្ញើសារជាអក្សរទៅអ្នកណាក៏បាន រួមទាំងសេវាសង្គ្រោះបន្ទាន់។ ទូរសព្ទរបស់អ្នកនឹងភ្ជាប់ទៅបណ្ដាញ​ទូរសព្ទ​ចល័តឡើងវិញ នៅពេលមាន។"</string>
+    <string name="summary_supported_service_without_data_supported" product="desktop" msgid="5681612586963972960">"អ្នកអាចផ្ញើសារជាអក្សរទៅអ្នកណាក៏បាន រួមទាំងសេវាសង្គ្រោះបន្ទាន់។ ឧបករណ៍របស់អ្នកនឹងភ្ជាប់ទៅបណ្ដាញ​ទូរសព្ទ​ចល័តឡើងវិញ នៅពេលមាន។"</string>
+    <string name="summary_supported_service_for_manual_type" product="default" msgid="1662035105359311046">"បន្ទាប់ពីទូរសព្ទរបស់អ្នកត្រូវបានភ្ជាប់ អ្នកអាចផ្ញើសារជាអក្សរទៅអ្នកណាក៏បាន រួមទាំងសេវាសង្គ្រោះបន្ទាន់។"</string>
+    <string name="summary_supported_service_for_manual_type" product="desktop" msgid="8115979796471003763">"បន្ទាប់ពីឧបករណ៍របស់អ្នកត្រូវបានភ្ជាប់ អ្នកអាចផ្ញើសារជាអក្សរទៅអ្នកណាក៏បាន រួមទាំងសេវាសង្គ្រោះបន្ទាន់។"</string>
+    <string name="category_title_satellite_supported_apps" product="default" msgid="4870209399354141945">"កម្មវិធី​ដែលអាច​ប្រើបាននៅលើទូរសព្ទរបស់អ្នក"</string>
+    <string name="category_title_satellite_supported_apps" product="desktop" msgid="4915421313692864043">"កម្មវិធីដែលអាចប្រើបាននៅលើឧបករណ៍របស់អ្នក"</string>
+    <string name="title_satellite_supported_app_list_page" product="default" msgid="1616603737108940684">"កម្មវិធី​ដែលអាច​ប្រើបាននៅលើទូរសព្ទរបស់អ្នក"</string>
+    <string name="title_satellite_supported_app_list_page" product="desktop" msgid="1661815651447662782">"កម្មវិធីដែលអាចប្រើបាននៅលើឧបករណ៍របស់អ្នក"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default" msgid="5064735512845814513">"ការកំណត់ត្រូវបានបិទ ដោយសារឧបករណ៍ត្រូវបានកំណត់ឱ្យស្ងាត់"</string>
+    <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop" msgid="5064735512845814513">"ការកំណត់ត្រូវបានបិទ ដោយសារឧបករណ៍ត្រូវបានកំណត់ឱ្យស្ងាត់"</string>
+    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"ដើម្បី​ពិនិត្យមើលពេលវេលា ការជូន​ដំណឹង និងព័ត៌មាន​ផ្សេងទៀត សូម​ចុចអេក្រង់​របស់អ្នក​ពីរដង។"</string>
+    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"ដើម្បី​ពិនិត្យមើលពេលវេលា ការជូន​ដំណឹង និងព័ត៌មាន​ផ្សេងទៀត សូម​ចុចអេក្រង់​របស់អ្នក​ពីរដង។"</string>
+    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"ដើម្បី​ពិនិត្យមើល​ពេលវេលា ការជូន​ដំណឹង និងព័ត៌មាន​ផ្សេងទៀត សូម​ចុចអេក្រង់​របស់អ្នក។"</string>
+    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"ដើម្បី​ពិនិត្យមើល​ពេលវេលា ការជូន​ដំណឹង និងព័ត៌មាន​ផ្សេងទៀត សូម​ចុចអេក្រង់​របស់អ្នក។"</string>
+    <string name="app_pinning_intro" product="default" msgid="749561998670952286">"ការខ្ទាស់​កម្មវិធី​អាចឱ្យអ្នក​បន្តមើល​ឃើញកម្មវិធីបច្ចុប្បន្ន រហូតទាល់តែ​អ្នកដកខ្ទាស់​កម្មវិធីនោះ។ ឧទាហរណ៍ មុខងារនេះ​អាចត្រូវបានប្រើ ដើម្បីឱ្យ​មិត្តភក្ដិដែលទុកចិត្ត​អាចលេងហ្គេម​ជាក់លាក់បាន។"</string>
+    <string name="app_pinning_intro" product="desktop" msgid="749561998670952286">"ការខ្ទាស់​កម្មវិធី​អាចឱ្យអ្នក​បន្តមើល​ឃើញកម្មវិធីបច្ចុប្បន្ន រហូតទាល់តែ​អ្នកដកខ្ទាស់​កម្មវិធីនោះ។ ឧទាហរណ៍ មុខងារនេះ​អាចត្រូវបានប្រើ ដើម្បីឱ្យ​មិត្តភក្ដិដែលទុកចិត្ត​អាចលេងហ្គេម​ជាក់លាក់បាន។"</string>
+    <string name="assist_footer" product="default" msgid="2093344587091660083">"កម្មវិធីជំនួយអាចជួយអ្នកដោយផ្អែកលើព័ត៌មានពីអេក្រង់ដែលអ្នកកំពុងមើល។ កម្មវិធីមួយចំនួនអាចប្រើបាន​ទាំង​កម្មវិធី​ចាប់ផ្ដើម និងសេវាកម្ម​បញ្ចូលសំឡេង ដើម្បី​ផ្ដល់ជំនួយ​ដែលបានរួមបញ្ចូលដល់អ្នក។"</string>
+    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"កម្មវិធីជំនួយអាចជួយអ្នកដោយផ្អែកលើព័ត៌មានពីអេក្រង់ដែលអ្នកកំពុងមើល។ កម្មវិធីមួយចំនួនអាចប្រើបាន​ទាំង​កម្មវិធី​ចាប់ផ្ដើម និងសេវាកម្ម​បញ្ចូលសំឡេង ដើម្បី​ផ្ដល់ជំនួយ​ដែលបានរួមបញ្ចូលដល់អ្នក។"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="default" msgid="509115326949889865">"ភ្ជាប់ឧបករណ៍ដែលត្រូវគ្នា"</string>
+    <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"ភ្ជាប់ឧបករណ៍ដែលត្រូវគ្នា"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"ជួយឧបករណ៍មួយចំនួន ដូចជាឧបករណ៍ជំនួយការស្ដាប់ ភ្ជាប់ដោយកាត់បន្ថយគុណភាពសំឡេង"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"ជួយឧបករណ៍មួយចំនួន ដូចជាឧបករណ៍ជំនួយការស្ដាប់ ភ្ជាប់ដោយកាត់បន្ថយគុណភាពសំឡេង"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"កម្រិតថាមពលថ្មនៅសល់គឺជាកម្រិត​ប្រហាក់ប្រហែល និងអាច​មានការប្រែប្រួលទៅតាមការប្រើប្រាស់"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"កម្រិតថាមពលថ្មនៅសល់គឺជាកម្រិត​ប្រហាក់ប្រហែល និងអាច​មានការប្រែប្រួលទៅតាមការប្រើប្រាស់"</string>
+    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"មុខងារ​សន្សំ​ថ្មនឹង​បើក ប្រសិនបើ​ថ្មរបស់អ្នកទំនង​ជាអស់ មុនពេល​សាកថ្ម​បន្ទាប់តាមធម្មតារបស់អ្នក"</string>
+    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"មុខងារ​សន្សំ​ថ្មនឹង​បើក ប្រសិនបើ​ថ្មរបស់អ្នកទំនង​ជាអស់ មុនពេល​សាកថ្ម​បន្ទាប់តាមធម្មតារបស់អ្នក"</string>
+    <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"មុខងារ​សន្សំ​ថ្មនឹងបិទ នៅពេលសាកថ្មលើសពី <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"មុខងារ​សន្សំ​ថ្មនឹងបិទ នៅពេលសាកថ្មលើសពី <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"វិធី​ដោះសោ"</string>
+    <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"វិធី​ដោះសោ"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"បានភ្ជាប់ទៅបណ្ដាញដែលបានអ៊ីនគ្រីប"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"បានភ្ជាប់ទៅបណ្ដាញដែលបានអ៊ីនគ្រីប"</string>
+    <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"ពន្លឺកាមេរ៉ា ឬអេក្រង់លោតភ្លឹបភ្លែត នៅពេលអ្នក​ទទួលបានការជូនដំណឹង ឬនៅពេល​ម៉ោងរោទ៍បន្លឺសំឡេង"</string>
+    <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"ពន្លឺកាមេរ៉ា ឬអេក្រង់លោតភ្លឹបភ្លែត នៅពេលអ្នក​ទទួលបានការជូនដំណឹង ឬនៅពេល​ម៉ោងរោទ៍បន្លឺសំឡេង"</string>
+    <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, កម្រិតច្បាស់, 1080p, 1440p"</string>
+    <string name="keywords_screen_resolution" product="desktop" msgid="6686332859953408308">"FHD, QHD, កម្រិតច្បាស់, 1080p, 1440p"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="default" msgid="6554432917090691315">"ប្រសិនបើអ្នកភ្លេចការចាក់សោអេក្រង់ អ្នកគ្រប់គ្រងផ្នែកព័ត៌មានវិទ្យារបស់អ្នកមិនអាចកំណត់វាឡើងវិញបានទេ។"</string>
+    <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"ប្រសិនបើអ្នកភ្លេចការចាក់សោអេក្រង់ អ្នកគ្រប់គ្រងផ្នែកព័ត៌មានវិទ្យារបស់អ្នកមិនអាចកំណត់វាឡើងវិញបានទេ។"</string>
+    <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"ត្រូវ​តែ​គូរ​លំនាំ ដើម្បី​ដោះ​សោ​អេក្រង់"</string>
+    <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"ត្រូវ​តែ​គូរ​លំនាំ ដើម្បី​ដោះ​សោ​អេក្រង់"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"បង្ហាញការជូនដំណឹងជា​បដានៅផ្នែក​ខាងលើ​អេក្រង់ នៅពេល​ឧបករណ៍ត្រូវបានដោះសោ"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"បង្ហាញការជូនដំណឹងជា​បដានៅផ្នែក​ខាងលើ​អេក្រង់ នៅពេល​ឧបករណ៍ត្រូវបានដោះសោ"</string>
+    <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"អូសផ្នែកពាក់កណ្ដាលខាងលើនៃអេក្រង់របស់អ្នកចុះក្រោម ដើម្បីឱ្យកាន់តែងាយស្រួលចុចដល់ដោយប្រើដៃម្ខាង"</string>
+    <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"អូសផ្នែកពាក់កណ្ដាលខាងលើនៃអេក្រង់របស់អ្នកចុះក្រោម ដើម្បីឱ្យកាន់តែងាយស្រួលចុចដល់ដោយប្រើដៃម្ខាង"</string>
+    <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"ម៉ឺនុយ​ថាមពល៖\nចុច​ប៊ូតុង​ថាមពល និង​ប៊ូតុង​ដំឡើង​កម្រិត​សំឡេង​ដំណាលគ្នា"</string>
+    <string name="power_menu_power_volume_up_hint" product="desktop" msgid="2422187190279579298">"ម៉ឺនុយ​ថាមពល៖\nចុច​ប៊ូតុង​ថាមពល និង​ប៊ូតុង​ដំឡើង​កម្រិត​សំឡេង​ដំណាលគ្នា"</string>
+    <string name="private_space_category_ways_to_unlock" product="default" msgid="5760034930242427029">"វិធី​ដោះសោ"</string>
+    <string name="private_space_category_ways_to_unlock" product="desktop" msgid="5760034930242427029">"វិធី​ដោះសោ"</string>
+    <string name="radioInfo_service_off" product="default" msgid="1814940548289430423">"វិទ្យុបិទ"</string>
+    <string name="radioInfo_service_off" product="desktop" msgid="1814940548289430423">"វិទ្យុបិទ"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="default" msgid="302515827680575072">"បន្ថយពន្លឺអេក្រង់របស់អ្នក ដើម្បីឱ្យកាន់តែស្រួលអាន"</string>
+    <string name="reduce_bright_colors_preference_intro_text" product="desktop" msgid="302515827680575072">"បន្ថយពន្លឺអេក្រង់របស់អ្នក ដើម្បីឱ្យកាន់តែស្រួលអាន"</string>
+    <string name="roaming_check_price_warning" product="default" msgid="7331090192173926017">"ផ្ទៀងផ្ទាត់តម្លៃ​ជាមួយ​ក្រុមហ៊ុន​ផ្ដល់​សេវា​បណ្ដាញរបស់​អ្នក។"</string>
+    <string name="roaming_check_price_warning" product="desktop" msgid="7331090192173926017">"ផ្ទៀងផ្ទាត់តម្លៃ​ជាមួយ​ក្រុមហ៊ុន​ផ្ដល់​សេវា​បណ្ដាញរបស់​អ្នក។"</string>
+    <string name="screen_zoom_keywords" product="default" msgid="2507099814235541828">"កម្រិតច្បាស់ផ្ទាំងអេក្រង់, ការពង្រីកបង្រួមអេក្រង់, សមាមាត្រ, ការកំណត់សមាមាត្រ"</string>
+    <string name="screen_zoom_keywords" product="desktop" msgid="2507099814235541828">"កម្រិតច្បាស់ផ្ទាំងអេក្រង់, ការពង្រីកបង្រួមអេក្រង់, សមាមាត្រ, ការកំណត់សមាមាត្រ"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"មិនអាចភ្ជាប់ ឬប្រើហតស្ពតចល័តបានទេ នៅពេលបើកមុខងារសន្សំសំចៃទិន្នន័យ"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"មិនអាចភ្ជាប់ ឬប្រើហតស្ពតចល័តបានទេ នៅពេលបើកមុខងារសន្សំសំចៃទិន្នន័យ"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default" msgid="2286354705393379746">"មុខងារ​ការពារ​ឧបករណ៍​នឹងមិន​ដំណើរការ​ដោយគ្មាន​ការចាក់សោ​អេក្រង់របស់​អ្នកទេ។<xliff:g id="EMPTY_LINE">
+
+</xliff:g>សកម្មភាពនេះលុបគំរូស្នាមម្រាមដៃ ដែលបានរក្សាទុកនៅលើឧបករណ៍របស់អ្នក។ គំរូមុខ​របស់អ្នកក៏​នឹងត្រូវបានលុប​ដោយសុវត្ថិភាព និង​ជាអចិន្ត្រៃយ៍ផងដែរ។ អ្នក​នឹង​មិនអាច​ប្រើ​មុខ ឬស្នាមម្រាមដៃរបស់អ្នក ដើម្បីផ្ទៀងផ្ទាត់នៅក្នុងកម្មវិធីបានទេ។"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="desktop" msgid="2286354705393379746">"មុខងារ​ការពារ​ឧបករណ៍​នឹងមិន​ដំណើរការ​ដោយគ្មាន​ការចាក់សោ​អេក្រង់របស់​អ្នកទេ។<xliff:g id="EMPTY_LINE">
+
+</xliff:g>សកម្មភាពនេះលុបគំរូស្នាមម្រាមដៃ ដែលបានរក្សាទុកនៅលើឧបករណ៍របស់អ្នក។ គំរូមុខ​របស់អ្នកក៏​នឹងត្រូវបានលុប​ដោយសុវត្ថិភាព និង​ជាអចិន្ត្រៃយ៍ផងដែរ។ អ្នក​នឹង​មិនអាច​ប្រើ​មុខ ឬស្នាមម្រាមដៃរបស់អ្នក ដើម្បីផ្ទៀងផ្ទាត់នៅក្នុងកម្មវិធីបានទេ។"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="default" msgid="4843534484848526817">"មុខងារ​ការពារ​ឧបករណ៍​នឹងមិន​ដំណើរការ​ដោយគ្មាន​ការចាក់សោ​អេក្រង់របស់​អ្នកទេ។<xliff:g id="EMPTY_LINE">
+
+</xliff:g>សកម្មភាពនេះក៏លុបគំរូស្នាមម្រាមដៃ ដែលបានរក្សាទុកនៅលើឧបករណ៍របស់អ្នកផងដែរ។ អ្នក​នឹង​មិនអាច​ប្រើ​ស្នាមម្រាមដៃរបស់អ្នក ដើម្បីផ្ទៀងផ្ទាត់នៅក្នុងកម្មវិធីបានទេ។"</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"មុខងារ​ការពារ​ឧបករណ៍​នឹងមិន​ដំណើរការ​ដោយគ្មាន​ការចាក់សោ​អេក្រង់របស់​អ្នកទេ។<xliff:g id="EMPTY_LINE">
+
+</xliff:g>សកម្មភាពនេះក៏លុបគំរូស្នាមម្រាមដៃ ដែលបានរក្សាទុកនៅលើឧបករណ៍របស់អ្នកផងដែរ។ អ្នក​នឹង​មិនអាច​ប្រើ​ស្នាមម្រាមដៃរបស់អ្នក ដើម្បីផ្ទៀងផ្ទាត់នៅក្នុងកម្មវិធីបានទេ។"</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"អ្នកអាចប្ដូរឧបករណ៍នេះតាមបំណងឱ្យសមតាម​តម្រូវការរបស់អ្នក។ អាចផ្លាស់ប្ដូរមុខងារភាពងាយស្រួលទាំងនេះនៅពេលក្រោយបាននៅក្នុង \"ការកំណត់\"។"</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"អ្នកអាចប្ដូរឧបករណ៍នេះតាមបំណងឱ្យសមតាម​តម្រូវការរបស់អ្នក។ អាចផ្លាស់ប្ដូរមុខងារភាពងាយស្រួលទាំងនេះនៅពេលក្រោយបាននៅក្នុង \"ការកំណត់\"។"</string>
+    <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"ការបញ្ចូល និងការបញ្ចេញ​សំឡេង"</string>
+    <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"ការបញ្ចូល និងការបញ្ចេញ​សំឡេង"</string>
+    <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"ការកំណត់​ការបញ្ចូល និងការបញ្ចេញ​សំឡេង"</string>
+    <string name="voice_input_output_settings_title" product="desktop" msgid="5631229960370781588">"ការកំណត់​ការបញ្ចូល និងការបញ្ចេញ​សំឡេង"</string>
+    <string name="voice_input_settings" product="default" msgid="668362277490236821">"ការកំណត់​ការបញ្ចូល​សំឡេង"</string>
+    <string name="voice_input_settings" product="desktop" msgid="668362277490236821">"ការកំណត់​ការបញ្ចូល​សំឡេង"</string>
+    <string name="voice_input_settings_title" product="default" msgid="1856793158306338936">"ការបញ្ចូល​សំឡេង"</string>
+    <string name="voice_input_settings_title" product="desktop" msgid="1856793158306338936">"ការបញ្ចូល​សំឡេង"</string>
+    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"សេវាកម្ម​បញ្ចូល​សំឡេង​នេះ​នឹង​អាច​ធ្វើការតាមដាន​សំឡេង​ជានិច្ច និង​គ្រប់គ្រង​កម្មវិធីដែលដំណើរការដោយសំឡេង​ជំនួសអ្នក។ វា​មានប្រភពមកពី​កម្មវិធី <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>។ បើក​ការប្រើ​សេវាកម្ម​នេះឬ?"</string>
+    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"សេវាកម្ម​បញ្ចូល​សំឡេង​នេះ​នឹង​អាច​ធ្វើការតាមដាន​សំឡេង​ជានិច្ច និង​គ្រប់គ្រង​កម្មវិធីដែលដំណើរការដោយសំឡេង​ជំនួសអ្នក។ វា​មានប្រភពមកពី​កម្មវិធី <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>។ បើក​ការប្រើ​សេវាកម្ម​នេះឬ?"</string>
+    <string name="voice_service_preference_section_title" product="default" msgid="7298539505624772707">"សេវាកម្ម​បញ្ចូល​សំឡេង"</string>
+    <string name="voice_service_preference_section_title" product="desktop" msgid="7298539505624772707">"សេវាកម្ម​បញ្ចូល​សំឡេង"</string>
 </resources>

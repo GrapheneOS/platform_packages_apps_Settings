@@ -292,6 +292,36 @@ fun determineParamName(screenKey: String): String? {
     return schema?.getParameters()?.keys?.firstOrNull()
 }
 
+/**
+ * Resolves the screen key and preference key from a raw preference key.
+ *
+ * The supported [rawKey] format can be either "<screenKey>/<preferenceKey>", or "<preferenceKey>".
+ * This utility function checks if [rawKey] contains a slash (`/`) to decide which format was
+ * passed to it.
+ * If [rawKey] is preference key, the screen key is resolved from the [PreferenceScreenRegistry]
+ * mapping.
+ *
+ * @param context The Android context.
+ * @param rawKey The raw key string (e.g. "<screenKey>/<preferenceKey>" or "<preferenceKey>").
+ * @return A [Pair] of `(screenKey, preferenceKey)`.
+ */
+suspend fun resolveScreenAndPreferenceKey(
+    context: Context,
+    rawKey: String,
+): Pair<String?, String> {
+    return if (rawKey.contains("/")) {
+        val keyParts = rawKey.split("/", limit = 2)
+        val screenKey = keyParts[0].ifEmpty { null }
+        val key = keyParts.getOrElse(1) { rawKey }
+
+        Pair(screenKey, key)
+    } else {
+        val screenKey = PreferenceScreenRegistry.getScreenKeyForPreference(context, rawKey)
+
+        Pair(screenKey, rawKey)
+    }
+}
+
 private fun PreferenceProto.toPreferenceDetails(context: Context): PreferenceDetails {
     val result = toSettingsPreferenceValue()
     val sensitivityLevelString = getSensitivityLevelString(this)

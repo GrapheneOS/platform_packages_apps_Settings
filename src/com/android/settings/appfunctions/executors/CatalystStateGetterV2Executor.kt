@@ -27,6 +27,7 @@ import com.android.settings.appfunctions.DeviceStateItemsProviderExecutorResult
 import com.android.settings.appfunctions.DeviceStateScreensProviderExecutorResult
 import com.android.settings.appfunctions.utils.buildScreenDescription
 import com.android.settings.appfunctions.utils.determineParamName
+import com.android.settings.appfunctions.utils.resolveScreenAndPreferenceKey
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
 import com.android.settingslib.graph.GetFilter
@@ -36,7 +37,6 @@ import com.android.settingslib.graph.Parameter
 import com.android.settingslib.graph.ParametersMap
 import com.android.settingslib.graph.getAppFunctionLaunchIntent
 import com.android.settingslib.ipc.ApiPermissionChecker
-import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItem
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemResponse
@@ -147,10 +147,16 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
         val preconditionStates =
             response.preconditions.associateBy { it.definition.preconditionKey ?: "" }
 
-        val screens =
-            response.screens.map { screenDefResponse ->
+        val screens = screenKeys.map { screenKey ->
+            val screenDefResponse = response.screens.find { it.definition.key == screenKey }
+            if (screenDefResponse == null) {
+                DeviceStateScreen(
+                    description = "Error: Screen key not found",
+                    intentUri = "N/A",
+                    screenKey = screenKey,
+                )
+            } else {
                 val screenDef = screenDefResponse.definition
-                val screenKey = screenDef.key
                 val isParameterized = screenDef.params != null
 
                 // appfunction response uses ITEMIZATION_PLACEHOLDER instead of the direct
@@ -179,12 +185,14 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
                     screenKey = screenKey,
                 )
             }
+        }
 
         return DeviceStateScreensProviderExecutorResult(screens = screens)
     }
 
     // Relevant data of a preference item from the executor call
     private data class PreferenceItemQuery(
+        val rawKey: String,
         val key: String,
         val screenKey: String?,
         val paramValue: String?,
@@ -192,9 +200,8 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
     )
 
     private suspend fun parsePreferenceQuery(itemParams: GenericDocument): PreferenceItemQuery? {
-        val key = itemParams.getPropertyString(PREFERENCE_KEY) ?: return null
-        val prefToScreenMap = PreferenceScreenRegistry.getPreferenceToScreenMap(context)
-        val screenKey = prefToScreenMap[key]
+        val rawKey = itemParams.getPropertyString(PREFERENCE_KEY) ?: return null
+        val (screenKey, key) = resolveScreenAndPreferenceKey(context, rawKey)
 
         val itemizationKeys =
             itemParams.getPropertyStringArray(ITEMIZATION_KEYS)?.toList() ?: emptyList()
@@ -214,6 +221,7 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
         }
 
         return PreferenceItemQuery(
+            rawKey = rawKey,
             key = key,
             screenKey = screenKey,
             paramValue = paramValue,
@@ -234,30 +242,44 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
                 )
             }.toSet()
 
-        if (filters.isEmpty()) {
-            return emptyList()
+        val response = if (filters.isNotEmpty()) {
+            val getScreensRequest = GetScreensRequest(
+                includeFilters = filters,
+                excludeFilters =
+                    setOf(GetFilter(key = null, tag = PreferencesApiScreen.APP_FUNCTION_NONE)),
+                includeDynamicData = true,
+                includePreferences = true,
+                includePreconditions = true,
+                ignorePageLimit = true,
+            )
+
+            provider.getScreens(
+                request = getScreensRequest,
+                callingPid = Binder.getCallingPid(),
+                callingUid = Binder.getCallingUid(),
+            )
+        } else {
+            null
         }
 
-        val getScreensRequest = GetScreensRequest(
-            includeFilters = filters,
-            excludeFilters =
-                setOf(GetFilter(key = null, tag = PreferencesApiScreen.APP_FUNCTION_NONE)),
-            includeDynamicData = true,
-            includePreferences = true,
-            includePreconditions = true,
-            ignorePageLimit = true,
-        )
+        return queries.map { query ->
+            val responseKey = if (query.paramValue != null) {
+                "${query.rawKey}:itemized[\"${query.paramValue}\"]"
+            } else {
+                query.rawKey
+            }
 
-        val response = provider.getScreens(
-            request = getScreensRequest,
-            callingPid = Binder.getCallingPid(),
-            callingUid = Binder.getCallingUid(),
-        )
-
-        return queries.mapNotNull { query ->
             val preferenceState =
-                response.preferences.find { it.definition.key == query.key }
-                    ?: return@mapNotNull null
+                response?.preferences?.find { it.definition.key == query.key }
+
+            if (preferenceState == null) {
+                return@map DeviceStateItem(
+                    key = responseKey,
+                    purpose = "N/A",
+                    jsonValue = "Error: Preference key not found",
+                )
+            }
+
             val instance = if (query.parametersMap != null) {
                 preferenceState.instances?.find { it.parametersMap == query.parametersMap }
             } else {
@@ -265,18 +287,16 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
             }
             val value = instance?.value
 
-            // check if value is not valid
-            if (value == null || value == BasicValue.UnknownValue) {
-                Log.d(TAG, "Invalid value for preference ${preferenceState.definition.key}")
-
-                return@mapNotNull null
-            }
-
+            val screenDefinition = response.screens.find { it.definition.key == query.screenKey }
             val targetPreconditionKeys =
-                (preferenceState.definition.accessPreconditions + preferenceState.definition.getPreconditions).map { it.preconditionKey }
+                (screenDefinition?.definition?.preconditions.orEmpty() +
+                    preferenceState.definition.accessPreconditions +
+                    preferenceState.definition.getPreconditions)
+                    .map { it.preconditionKey }
                     .toSet()
 
             // check if the preference has failing preconditions
+            var failingPreconditionReason: String? = null
             for ((preconditionDefinition, preconditionInstances) in response.preconditions) {
                 if (preconditionDefinition.preconditionKey in targetPreconditionKeys) {
                     val preconditionInstance =
@@ -291,22 +311,23 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
                             TAG,
                             "Preconditions failing for preference ${preferenceState.definition.key}"
                         )
-
-                        return@mapNotNull null
+                        failingPreconditionReason =
+                            preconditionInstance.disallowedReason ?: "Precondition not met"
+                        break
                     }
                 }
             }
 
-            val responseKey = if (query.paramValue != null) {
-                "${query.key}:itemized[\"${query.paramValue}\"]"
-            } else {
-                query.key
+            val jsonValue = when {
+                failingPreconditionReason != null -> "Error: $failingPreconditionReason"
+                value == null || value == BasicValue.UnknownValue -> "Error: Invalid value"
+                else -> basicValueToString(value)
             }
 
             DeviceStateItem(
                 key = responseKey,
                 purpose = preferenceState.definition.purpose.ifEmpty { responseKey },
-                jsonValue = basicValueToString(value),
+                jsonValue = jsonValue,
             )
         }
     }
