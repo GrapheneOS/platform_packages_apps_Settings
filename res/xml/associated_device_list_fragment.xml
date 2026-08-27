@@ -32,6 +32,7 @@
             android:key="device_access_since_last_unlock"
             android:title="@string/device_access_since_last_unlock_title"
             android:summary="@string/device_access_since_last_unlock_summary"
+            android:singleLineTitle="false"
             android:fragment="com.android.settings.connecteddevice.associateddevice.DeviceAccessSinceLastUnlockFragment"
             settings:controller="com.android.settings.connecteddevice.associateddevice.DeviceAccessSinceLastUnlockPreferenceController" />
     </PreferenceCategory>

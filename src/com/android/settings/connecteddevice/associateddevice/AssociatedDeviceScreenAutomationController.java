@@ -20,9 +20,12 @@ import android.companion.AssociationInfo;
 import android.companion.CompanionDeviceManager;
 import android.companion.Flags;
 import android.content.Context;
+import android.os.Build;
+import android.provider.Settings;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.preference.Preference;
 
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
@@ -86,7 +89,35 @@ public class AssociatedDeviceScreenAutomationController extends TogglePreference
         return true;
     }
 
+    @Override
+    public void updateState(@NonNull Preference preference) {
+        super.updateState(preference);
+        refreshSummary(preference);
+    }
 
+    @Override
+    @NonNull
+    public CharSequence getSummary() {
+        if (mAssociationInfo == null) {
+            return super.getSummary();
+        }
+        CharSequence remoteDeviceName = mAssociationInfo.getDisplayName();
+        if (remoteDeviceName == null && mAssociationInfo.getDeviceMacAddress() != null) {
+            remoteDeviceName = mAssociationInfo.getDeviceMacAddress().toString();
+        }
+        if (remoteDeviceName == null) {
+            remoteDeviceName = "";
+        }
+        String localDeviceName = Settings.Global.getString(
+                mContext.getContentResolver(), Settings.Global.DEVICE_NAME);
+        if (localDeviceName == null) {
+            localDeviceName = Build.MODEL;
+        }
+        return mContext.getString(
+                R.string.associated_device_screen_automation_subtitle,
+                remoteDeviceName,
+                localDeviceName);
+    }
 
     @Override
     public int getAvailabilityStatus() {

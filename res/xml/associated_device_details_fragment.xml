@@ -35,6 +35,7 @@
             android:key="trust_screen_automation"
             android:order="1"
             android:title="@string/associated_device_screen_automation_title"
+            android:summary="@string/associated_device_screen_automation_subtitle"
             settings:controller="com.android.settings.connecteddevice.associateddevice.AssociatedDeviceScreenAutomationController"/>
 
         <com.android.settingslib.widget.FooterPreference
