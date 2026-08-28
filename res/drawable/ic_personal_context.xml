@@ -13,8 +13,7 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-<!-- TODO(b/535397248): Update asset based on final specs. -->
 <com.android.settings.widget.TintDrawable
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:drawable="@drawable/ic_lightbulb_outline_24"
+    android:drawable="@drawable/ic_device_spark_24"
     android:tint="@color/homepage_personal_context_foreground" />

@@ -120,16 +120,6 @@
             android:summary="@string/wallpaper_dashboard_summary"
             settings:highlightableMenuKey="@string/menu_key_wallpaper"
             settings:controller="com.android.settings.display.TopLevelWallpaperPreferenceController"/>
-
-        <com.android.settings.widget.HomepagePreference
-            android:fragment="com.android.settings.personalcontext.PersonalContextSettings"
-            android:icon="@drawable/ic_homepage_personal_context"
-            android:key="top_level_personal_context"
-            android:order="-5"
-            android:title="@string/personal_context_dashboard_title"
-            android:summary="@string/personal_context_dashboard_summary"
-            settings:highlightableMenuKey="@string/menu_key_personal_context"
-            settings:controller="com.android.settings.personalcontext.TopLevelPersonalContextPreferenceController"/>
     </PreferenceCategory>
 
     <PreferenceCategory
@@ -248,6 +238,16 @@
             android:order="5"
             settings:highlightableMenuKey="@string/menu_key_supervision"
             settings:controller="com.android.settings.supervision.TopLevelSupervisionPreferenceController"/>
+
+        <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.personalcontext.PersonalContextSettings"
+            android:icon="@drawable/ic_homepage_personal_context"
+            android:key="top_level_personal_context"
+            android:order="7"
+            android:title="@string/personal_context_dashboard_title"
+            android:summary="@string/personal_context_dashboard_summary"
+            settings:highlightableMenuKey="@string/menu_key_personal_context"
+            settings:controller="com.android.settings.personalcontext.TopLevelPersonalContextPreferenceController"/>
 
         <com.android.settings.widget.HomepagePreference
             android:key="top_level_emergency"
