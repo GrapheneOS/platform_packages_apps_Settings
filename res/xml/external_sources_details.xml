@@ -21,6 +21,16 @@
         android:key="external_sources_settings_switch"
         android:title="@string/external_source_switch_title" />
 
+    <com.android.settingslib.RestrictedSelectorWithWidgetPreference
+        android:key="external_sources_settings_always_allow"
+        android:title="@string/external_source_always_allow"
+        android:visibility="gone" />
+
+    <com.android.settingslib.RestrictedSelectorWithWidgetPreference
+        android:key="external_sources_settings_ask_every_time"
+        android:title="@string/external_source_ask_every_time"
+        android:visibility="gone" />
+
     <com.android.settingslib.widget.FooterPreference
         android:key="external_sources_settings_description"
         android:title="@string/install_all_warning" />
