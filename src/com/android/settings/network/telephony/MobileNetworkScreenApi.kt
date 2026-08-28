@@ -28,6 +28,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.RestrictedLockUtilsInternal
 import com.android.settingslib.WirelessUtils
+import com.android.settingslib.datastore.Permissions.Companion.allOf
 import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -42,6 +43,7 @@ import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
+import com.android.settingslib.metadata.preferencesapi.types.ListType
 import com.android.settingslib.metadata.preferencesapi.unsafe
 
 // LINT.IfChange
@@ -334,6 +336,107 @@ class MobileNetworkScreenApi :
                 }
             }
         }
+
+        // Voice over 5G (Vo5G / VoNR) toggle
+        preference(
+            key = KEY_VO5G,
+            purpose = R.string.mobile_network_vo5g_purpose,
+            type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            precondition(R.string.enable_vo5g_preconditions) {
+                val subId =
+                    parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                        ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                if (!telephonyRepository.isVo5gSupportedOnDevice(subId)) {
+                    return@precondition Custom(
+                        "Vo5G is not supported on this device",
+                        stability = Stability.STABLE_UNTIL_APK_UPDATE,
+                    )
+                }
+                if (!telephonyRepository.isVo5gAvailable(subId)) {
+                    return@precondition Custom(
+                        "Vo5G is not available for this carrier/subscription",
+                        stability = Stability.UNSTABLE,
+                    )
+                }
+                Allowed
+            }
+            get {
+                permissions(Manifest.permission.READ_PHONE_STATE)
+                execute {
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    telephonyRepository.isVo5gEnabled(subId)
+                }
+            }
+            set {
+                permissions(Manifest.permission.MODIFY_PHONE_STATE)
+                precondition(R.string.enable_vo5g_set_preconditions) {
+                    if (WirelessUtils.isAirplaneModeOn(context)) {
+                        return@precondition Custom(
+                            "Airplane mode is on",
+                            stability = Stability.UNSTABLE,
+                        )
+                    }
+                    if (telephonyRepository.isInCall()) {
+                        return@precondition Custom(
+                            "Cannot change Vo5G setting while in a call",
+                            stability = Stability.UNSTABLE,
+                        )
+                    }
+                    Allowed
+                }
+                execute { value ->
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    telephonyRepository.setVo5gEnabled(subId, value)
+                }
+            }
+        }
+
+        // App data usage list preference
+        preference(
+            key = KEY_APP_DATA_USAGE_LIST,
+            purpose = R.string.mobile_network_app_data_usage_list_purpose,
+            type = ListType.withString,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            precondition(R.string.enable_app_data_usage_list_preconditions) {
+                val subId =
+                    parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                        ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                if (!telephonyRepository.isDataUsageAvailable(subId)) {
+                    return@precondition Custom(
+                        "Mobile data usage is not available for this subscription",
+                        stability = Stability.UNSTABLE,
+                    )
+                }
+                Allowed
+            }
+            get {
+                permissions(
+                    allOf(
+                        Manifest.permission.READ_PHONE_STATE,
+                        Manifest.permission.PACKAGE_USAGE_STATS,
+                    )
+                )
+                execute {
+                    val subId =
+                        parameters[Settings.EXTRA_SUB_ID]?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    telephonyRepository.getAppDataUsage(subId).map { (pkg, bytes) -> "$pkg:$bytes" }
+                }
+            }
+        }
     }
 
     companion object {
@@ -343,6 +446,8 @@ class MobileNetworkScreenApi :
         const val KEY_ROAMING_SWITCHING = "prf_data_roaming_enabled"
         const val KEY_2G_NETWORK_PROTECTION = "prf_2g_network_protection_enabled"
         const val KEY_REQUIRE_CELLULAR_ENCRYPTION = "prf_require_cellular_encryption_enabled"
+        const val KEY_VO5G = "prf_vo5g_enabled"
+        const val KEY_APP_DATA_USAGE_LIST = "prf_app_data_usage_list"
     }
 }
 // LINT.ThenChange(MobileNetworkSettings.java,

@@ -3260,6 +3260,32 @@
     },
     {
       "screenKey": "api_mobile_network_pref_screen",
+      "prefKey": "prf_app_data_usage_list",
+      "type": "List(AnyString)",
+      "purpose": "The cellular data usage for applications on this SIM subscription during the current monthly billing cycle (approximately the last 30 days), formatted as package_name:usage_bytes.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.PACKAGE_USAGE_STATS",
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device must support mobile data and a valid SIM must be present."
+        ]
+      },
+      "set": null,
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_mobile_network_pref_screen",
       "prefKey": "prf_auto_data_enabled",
       "type": "AnyBoolean",
       "purpose": "If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.",
@@ -3345,6 +3371,39 @@
         "preconditions": [
           "Cellular encryption settings cannot be changed while airplane mode is on.",
           "The device must support null cipher and integrity controls, and the feature must be enabled by device configuration."
+        ]
+      },
+      "introducedVersion": "api_37"
+    },
+    {
+      "screenKey": "api_mobile_network_pref_screen",
+      "prefKey": "prf_vo5g_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether Voice over 5G (Vo5G / VoNR) is enabled to improve voice call quality over 5G Standalone networks.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device and carrier must support Voice over 5G (Vo5G / VoNR) and a valid SIM must be present."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_PHONE_STATE"
+        ],
+        "preconditions": [
+          "The device and carrier must support Voice over 5G (Vo5G / VoNR) and a valid SIM must be present.",
+          "Voice over 5G settings cannot be changed while in a call or when airplane mode is on."
         ]
       },
       "introducedVersion": "api_37"

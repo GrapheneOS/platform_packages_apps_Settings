@@ -679,6 +679,8 @@
     <string name="mobile_network_data_roaming_switching_purpose" translatable="false">If enabled, allows the device to connect to data services when roaming outside your primary network area.</string>
     <string name="mobile_network_2g_network_protection_purpose" translatable="false">Whether 2G (Second Generation) mobile network protection is enabled to disable insecure 2G cellular connections.</string>
     <string name="mobile_network_require_cellular_encryption_purpose" translatable="false">Whether cellular encryption is required to prevent unencrypted (null cipher) cellular connections.</string>
+    <string name="mobile_network_vo5g_purpose" translatable="false">Whether Voice over 5G (Vo5G / VoNR) is enabled to improve voice call quality over 5G Standalone networks.</string>
+    <string name="mobile_network_app_data_usage_list_purpose" translatable="false">The cellular data usage for applications on this SIM subscription during the current monthly billing cycle (approximately the last 30 days), formatted as package_name:usage_bytes.</string>
     <string name="device_state_bedtime_mode_screen_purpose" translatable="false">device_state_bedtime_mode_screen</string>
     <string name="device_state_dnd_mode_display_settings_purpose" translatable="false">device_state_dnd_mode_display_settings</string>
     <string name="device_state_dnd_mode_screen_purpose" translatable="false">device_state_dnd_mode_screen</string>
