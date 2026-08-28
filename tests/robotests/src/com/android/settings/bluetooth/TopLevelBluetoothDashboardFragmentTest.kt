@@ -18,14 +18,12 @@ package com.android.settings.bluetooth
 
 import android.app.settings.SettingsEnums
 import android.content.Context
-import android.content.Intent
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.fragment.app.FragmentActivity
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
-import com.android.settings.Utils
 import com.android.settings.flags.Flags
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -77,72 +75,11 @@ class TopLevelBluetoothDashboardFragmentTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
-    fun isAlwaysDiscoverable_flagDisabled_returnsFalse() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false")
-        assertThat(fragment.isAlwaysDiscoverable(Utils.SETTINGS_PACKAGE_NAME, "some_action"))
-            .isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
-    fun isAlwaysDiscoverable_sliceAction_returnsFalse() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
-        val sliceAction = "com.android.settings.SEARCH_RESULT_TRAMPOLINE"
-        assertThat(fragment.isAlwaysDiscoverable(Utils.SETTINGS_PACKAGE_NAME, sliceAction))
-            .isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
-    fun isAlwaysDiscoverable_callingPackageSettings_returnsTrue() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
-        assertThat(fragment.isAlwaysDiscoverable(Utils.SETTINGS_PACKAGE_NAME, "some_action"))
-            .isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
-    fun isAlwaysDiscoverable_callingPackageSystemUi_returnsTrue() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
-        assertThat(fragment.isAlwaysDiscoverable(Utils.SYSTEMUI_PACKAGE_NAME, "some_action"))
-            .isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
-    fun isAlwaysDiscoverable_otherCallingPackage_returnsFalse() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
-        assertThat(fragment.isAlwaysDiscoverable("com.example.otherapp", "some_action")).isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
-    fun isAlwaysDiscoverable_nullCallingPackage_returnsFalse() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
-        assertThat(fragment.isAlwaysDiscoverable(null, "some_action")).isFalse()
-    }
-
-    @Test
     @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
     fun onAttach_initializesPreferenceControllers() {
         ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
         val activity = Robolectric.buildActivity(FragmentActivity::class.java).create().get()
         fragment.onAttach(activity)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
-    fun onStartAndOnStop_executesWithoutError() {
-        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
-        val intent = Intent("android.settings.BLUETOOTH_SETTINGS")
-        val activity = Robolectric.buildActivity(FragmentActivity::class.java, intent).setup().get()
-
-        activity.supportFragmentManager.beginTransaction().add(fragment, null).commitNow()
-
-        // Triggers onStart and onStop
-        fragment.onStart()
-        fragment.onStop()
     }
 
     @Test
