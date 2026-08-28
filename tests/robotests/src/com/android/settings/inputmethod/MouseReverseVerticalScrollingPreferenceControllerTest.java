@@ -91,4 +91,11 @@ public class MouseReverseVerticalScrollingPreferenceControllerTest {
 
         assertThat(result).isFalse();
     }
+
+    @Test
+    public void isChecked_default_returnFalse() {
+        boolean result = mController.isChecked();
+
+        assertThat(result).isFalse();
+    }
 }

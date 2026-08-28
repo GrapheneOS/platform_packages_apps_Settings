@@ -143,4 +143,11 @@ public class TouchpadReverseScrollingPreferenceControllerTest {
 
         assertThat(result).isTrue();
     }
+
+    @Test
+    public void isChecked_default_returnFalse() {
+        boolean result = mController.isChecked();
+
+        assertThat(result).isFalse();
+    }
 }
