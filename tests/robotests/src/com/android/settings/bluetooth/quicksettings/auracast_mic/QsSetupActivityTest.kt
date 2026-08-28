@@ -110,6 +110,7 @@ class QsSetupActivityTest {
             val startBtnText =
                 ApplicationProvider.getApplicationContext<Context>()
                     .getString(R.string.auracast_mic_start_btn)
+            composeTestRule.onNodeWithTag("chipPreview").assertExists().assertIsDisplayed()
             composeTestRule.onNodeWithTag("layoutName").assertExists()
             composeTestRule.onNodeWithTag("btnStart").assertExists().assertTextEquals(startBtnText)
         }
@@ -196,6 +197,7 @@ class QsSetupActivityTest {
             codeNode.performTextClearance()
             composeTestRule
                 .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .performScrollTo()
                 .assertIsDisplayed()
                 .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
@@ -203,6 +205,7 @@ class QsSetupActivityTest {
             codeNode.performTextInput("invalid pass")
             composeTestRule
                 .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .performScrollTo()
                 .assertIsDisplayed()
                 .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
@@ -212,12 +215,14 @@ class QsSetupActivityTest {
             codeNode.performTextInput("ab") // Still invalid (length < 4)
             composeTestRule
                 .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .performScrollTo()
                 .assertIsDisplayed()
 
             codeNode.performTextClearance()
             codeNode.performTextInput("123")
             composeTestRule
                 .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .performScrollTo()
                 .assertIsDisplayed()
                 .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()
@@ -226,6 +231,7 @@ class QsSetupActivityTest {
             codeNode.performTextInput("a".repeat(17))
             composeTestRule
                 .onNodeWithTag("tvPasswordError", useUnmergedTree = true)
+                .performScrollTo()
                 .assertIsDisplayed()
                 .assertTextEquals(errorText)
             startBtn.assertIsNotEnabled()

@@ -16655,6 +16655,8 @@
     <string name="sim_protection_screen_lock_missing_summary">A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM.</string>
 
     <!-- Auracast mic tile service -->
+    <!-- Label for the preview badge on the Auracast mic setup screen [CHAR LIMIT=20] -->
+    <string name="auracast_mic_preview">Preview</string>
     <!-- Title for the Quick Settings tile and setup screen for broadcasting voice via Auracast [CHAR LIMIT=30] -->
     <string name="auracast_mic_title">Voice broadcast</string>
     <!-- Subheader for the setup screen for broadcasting voice via Auracast [CHAR LIMIT=NONE] -->
