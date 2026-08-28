@@ -35,6 +35,7 @@ import android.view.Window
 import android.widget.FrameLayout
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -76,6 +77,7 @@ import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.dimensionResource
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
@@ -462,6 +464,41 @@ fun QsSetupContent(
                 .verticalScroll(rememberScrollState()),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
+        Row(
+            modifier =
+                Modifier.padding(
+                        bottom = dimensionResource(id = R.dimen.auracast_mic_setup_margin_normal)
+                    )
+                    .background(
+                        color = MaterialTheme.colorScheme.secondaryContainer,
+                        shape = RoundedCornerShape(percent = 50),
+                    )
+                    .padding(
+                        horizontal =
+                            dimensionResource(id = R.dimen.auracast_mic_setup_padding_small),
+                        vertical = dimensionResource(id = R.dimen.auracast_mic_setup_padding_tiny),
+                    )
+                    .testTag("chipPreview"),
+            horizontalArrangement =
+                Arrangement.spacedBy(
+                    dimensionResource(id = R.dimen.auracast_mic_setup_padding_xsmall)
+                ),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(
+                painter = painterResource(id = R.drawable.gs_google_labs_vd_theme_24),
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSecondaryContainer,
+                modifier =
+                    Modifier.size(dimensionResource(id = R.dimen.auracast_mic_setup_margin_normal)),
+            )
+            Text(
+                text = stringResource(id = R.string.auracast_mic_preview),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSecondaryContainer,
+            )
+        }
+
         Text(
             text = stringResource(id = R.string.auracast_mic_title),
             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
