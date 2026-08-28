@@ -16698,6 +16698,12 @@
     <string name="auracast_mic_notification_title">You\'re broadcasting your voice</string>
     <!-- Content text for auracast mic notification [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_notification_content">Listeners can hear audio captured by your phone mic but not your calls</string>
+    <!-- Title for the dialog to turn off TalkBack before starting voice broadcast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_dialog_turn_off_talkback_title">Turn off TalkBack temporarily</string>
+    <!-- Subtitle for the dialog to turn off TalkBack before starting voice broadcast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle">TalkBack can\'t be used during voice broadcasts. Turn it off to start broadcasting.</string>
+    <!-- Button to turn off TalkBack and start voice broadcast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_dialog_turn_off_talkback_button">Turn off</string>
 
     <!-- Associated Device start -->
     <!-- Dialog message for confirming that a user wishes to forget an associated device. -->
