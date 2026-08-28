@@ -4148,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Sehemu ya arifa"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kudhibiti aikoni za mfumo na arifa kwenye sehemu ya arifa"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Kiratibu dijitali"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Kiratibu dijitali katika sehemu ya arifa"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Onyesha au ufiche aikoni na taarifa kutoka kwenye kiratibu chako dijitali chaguomsingi katika sehemu ya juu ya skrini yako"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Zote"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Kipaumbele pekee"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Hamna"</string>
@@ -4749,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Hakuna programu zilizoruhusiwa}=1{Programu 1 imeruhusiwa}other{Programu # zimeruhusiwa}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Futa"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Tumia kipengele cha kuweka kumbukumbu za data"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core huchakata data katika sehemu maalum ya faragha kwenye kifaa chako, hivyo kukuwezesha kudhibiti data inayofikiwa.\nKipengele cha kuweka kumbukumbu za data hukuwezesha kukagua data uliyoruhusu iondoke sehemu hii ili kuendesha vipengele vya AI \n\n "<annotation id="url">"Pata maelezo zaidi kuhusu Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Unaodhibitiwa"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Hurekodi muhtasari wa data kwa hadi saa 72. Inapendekezwa kwa ukaguzi wa maelezo muhimu."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Wa kina"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Hurekodi data ghafi ya kina kwa hadi saa 12."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Pakua kumbukumbu"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Usaidizi Unaojituma"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Pakua kumbukumbu"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Kumbukumbu za muhtasari"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Angalia muhtasari"</string>
@@ -4783,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Ungependa kubadilisha utumie uwekaji wa kumbukumbu za kina?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Kipengele cha kuweka kumbukumbu za kina hurekodi data ghafi kamili ambayo inaweza kujumuisha taarifa nyeti"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Badilisha"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Ungependa kuzima uwekaji wa kumbukumbu za data?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Hatua hii itasitisha uwekaji wa kumbukumbu za data na kumbukumbu zako za sasa zitafutwa"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Zima"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Muhtasari wa hoja"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Muhtasari wa data inayotoka kwenye Private Compute Core kwenda katika kiratibu chako dijitali chaguomsingi.\n\nMipangilio ya Usaidizi Unaojituma"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"Ombi limetumwa"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Jibu"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"Programu inayotumika"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Kiratibu dijitali chaguomsingi"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{Kipengee <xliff:g id="COUNT_0">{count}</xliff:g> zaidi}other{Vipengee <xliff:g id="COUNT_1">{count}</xliff:g> zaidi}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Haijulikani"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Mtekelezaji"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Aina ya Kipengee"</string>
@@ -4811,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"Mtandao wa Lango wa PCC"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Usaidizi Unaojituma"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Haijawekwa"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"Ukubwa wa juu zaidi wa kumbukumbu ni MB 100. Data ya zamani hubadilishwa kiotomatiki.\n\nIngizo la Mwisho: Tarehe <xliff:g id="DATE_TIME">%1$s</xliff:g>\nUkubwa wa faili: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Hakuna vipengee vya kumbukumbu vilivyorekodiwa"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"B 0"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Weka mbinu ya kufunga skrini ili uendelee"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Thibitisha kuwa ni wewe"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Gusa ili uanze kutumia"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Gusa mara mbili mahali popote kwenye skrini ili uanze kutumia kifaa"</string>
@@ -5034,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Uliza kila wakati"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Mipangilio hii haiwezi kubadilishwa wakati simu inaendelea."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Kuruhusu chanzo hiki kiweke programu kwenye kifaa kunaweza kuhatarisha kifaa na data yako."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"Weka programu kwenye kifaa"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Kunja mkon mara mbili ili ufungue kamera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Fungua programu ya kamera kwa kukunja kifundo cha mkono wako mara mbili"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Ukubwa wa vipengee"</string>
@@ -6207,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Ondoa programu"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Programu zilizosakinishwa mwezi # uliopita}other{Programu zilizosakinishwa miezi # iliyopita}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Programu zilizosakinishwa zaidi ya mwezi # uliopita}other{Programu zilizosakinishwa zaidi ya miezi # iliyopita}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Uwezo wa kufikia skrini"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Uwiano"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Jaribu uwiano tofauti kuangalia maudhui kwenye programu hii endapo haijasanidiwa kuendana na <xliff:g id="DEVICE_NAME">%1$s</xliff:g> yako"</string>
@@ -6543,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Rudi nyuma"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Programu na huduma zinazopatikana"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Programu zako kama mzazi"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Hufunguka katika programu tofauti"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Chagua mbinu ya kuthibitisha"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Ni lazima uthibitishe kuwa wewe ni mzazi"</string>
@@ -6740,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Unasambaza sauti yako"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Wasikilizaji wanaweza kusikia sauti iliyorekodiwa kwa maikrofoni ya simu yako lakini hawawezi kusikia mazungumzo ya simu"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Programu ya <xliff:g id="APP_NAME">%1$s</xliff:g> haitadhibiti <xliff:g id="DEVICE_NAME">%2$s</xliff:g> tena"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Vifaa Vinavyotumiwa Pamoja"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Kudhibiti vipengele kama vile mfumo otomatiki wa skrini"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Mfumo otomatiki wa skrini kwenye kifaa kilichounganishwa kwingine"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Ruhusu uwekaji otomatiki wa AI unaotambua muktadha"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Usaidizi Unaojituma"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sawazisha data ya muktadha ili upate huduma zilizowekewa mapendeleo"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Vifaa vyako"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Mfumo otomatiki wa skrini kwenye kifaa kilichounganishwa kwingine"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Ruhusu ufikiaji ikiwa simu imefunguliwa"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"Dakika 5"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"Dakika 10"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"Dakika 30"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"Dakika 60"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Dakika %1$d zilizopita"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Ili kuimarisha usalama, kifaa hiki kinakubali tu maombi ya mfumo otomatiki wa skrini kwenye vifaa vilivyounganishwa kwingine kulingana na muda unaochagua. Hatua hii huhakikisha kuwa kifaa chako kinalindwa hata wakati hakina shughuli."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Inatumika kwenye magari, televisheni na vifaa vingine visivyo na uthibitishaji wa kibayometriki"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Mfumo otomatiki wa skrini kwenye kifaa kilichounganishwa kwingine hukusaidia kukamilisha majukumu katika kifaa chako hata kikiwa kimefungwa.\nKwa vifaa visivyo na uthibitishaji wa kibayometriki kama vile baadhi ya televisheni na magari, unaweza kuhitaji kifaa chako kifunguliwe. Kwa usalama wako, unaweza "<annotation id="link">"kubadilisha kikomo cha muda"</annotation>" wakati wowote."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Kitambulisho cha Arifa: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Mitiririko ya maudhui ya sauti"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Gusa ili usikilize Auracast kwenye vifaa vya sauti vya masikioni vya LE Audio"</string>
@@ -6776,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Mtiririko wa maudhui ya sauti umefungwa"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Mtiririko wa maudhui ya sauti umekwisha"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Usaidizi Unaojituma"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6790,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Tumia Usaidizi Unaojituma"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Ni sharti kifaa kitumie Usaidizi Unaojituma"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Usaidizi Unaojituma haupatikani kwenye kifaa hiki"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

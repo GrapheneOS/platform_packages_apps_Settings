@@ -1587,12 +1587,9 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Bekreft"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Avbryt"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Lagre PIN-koden i passordlagringen"</string>
-    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
-    <skip />
+    <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"PIN-koden for SIM-kortet er lagret"</string>
+    <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"Passordlagring kreves"</string>
+    <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"Kan ikke lagre PIN-koden for SIM-kortet"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Innstillinger for SIM-kortbeskyttelse"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Krev PIN-kode for SIM-kort"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Krev PIN-kode for eSIM-kort"</string>
@@ -1628,7 +1625,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Skriv inn PIN-koden for SIM-kortet på nytt"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-kodene samsvarer ikke"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Feil PIN-kode. Du har # forsøk igjen.}other{Feil PIN-kode. Du har # forsøk igjen.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Skriv inn PIN-koden for SIM-kortet"</string>
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Skriv inn PIN-koden"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# forsøk igjen}other{# forsøk igjen}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Skriv inn PIN-koden for SIM-kortet for å fortsette (1 forsøk igjen).}other{Skriv inn PIN-koden for SIM-kortet for å fortsette (# forsøk igjen).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Skriv inn den nye PIN-koden for SIM-kortet"</string>
@@ -4151,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusfelt"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kontroller system- og varselikoner i statusfeltet"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Digital assistent"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Digital assistent i statusfeltet"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Vis eller skjul ikonet og oppdateringer fra den standard digitale assistenten øverst på skjermen"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Alle"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Bare prioritet"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Ingen"</string>
@@ -4752,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apper er tillatt}=1{1 app er tillatt}other{# apper er tillatt}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Intelligent enhetslagring"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Slett"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Bruk datalogging"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Intelligent enhetslagring behandler data i et privat, dedikert område på enheten, slik at du har kontroll over hva som deles.\nMed datalogging kan du gjennomgå dataene du har tillatt at forlater dette området for å drive AI-funksjoner. \n\n "<annotation id="url">"Finn ut mer om intelligent enhetslagring"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Begrenset"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Logger et datasammendrag i opptil 72 timer. Anbefales for å se viktige detaljer."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detaljert"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Logger detaljerte rådata i opptil 12 timer."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Last ned logger"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Proaktiv hjelp"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Last ned logger"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Sammendragslogger"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Se sammendraget"</string>
@@ -4786,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Vil du bytte til detaljert loggføring?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Detaljert loggføring fanger opp omfattende rådata som kan inneholde sensitiv informasjon"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Bytt"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Vil du slå av datalogging?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Dette stopper loggføringen av data, og de gjeldende loggene blir slettet"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Slå av"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Sammendrag av søket"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Sammendrag av data som går fra intelligent enhetslagring til den digitale standardassistenten.\n\nInnstillinger for proaktiv hjelp"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"Forespørselen er sendt"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Svar"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"Forgrunnsapp"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Standard digital assistent"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{<xliff:g id="COUNT_0">{count}</xliff:g> element til}other{<xliff:g id="COUNT_1">{count}</xliff:g> elementer til}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Ukjent"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Aktør"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Oppføringstype"</string>
@@ -4814,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC-gateway-nettverk"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proaktiv hjelp"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Ikke angitt"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"Maksimal loggstørrelse er 100 MB. Eldre oppføringer erstattes automatisk.\n\nSiste oppføring: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nFilstørrelse: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Ingen loggoppføringer er registrert"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Konfigurer en skjermlås for å fortsette"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Bekreft at det er deg"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Trykk for å vekke"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Dobbelttrykk hvor som helst på skjermen for å vekke enheten"</string>
@@ -5037,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Spør hver gang"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Disse innstillingene kan ikke endres under en aktiv samtale."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Hvis du tillater at denne kilden installerer apper, kan det utgjøre en fare for enheten og dataene på den."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"Installer apper"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Vri to ganger for å åpne kameraet"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Åpne kameraappen ved å vri to ganger på håndleddet"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Visningsstørrelse"</string>
@@ -6210,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Avinstaller app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apper installert den siste måneden}other{Apper installert de siste # månedene}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apper installert for mer enn # måned siden}other{Apper installert for mer enn # måneder siden}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Skjermtilgang"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Høyde/bredde-forhold"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Hvis ikke denne appen er laget for å passe til <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, kan du prøve et nytt høyde/bredde-forhold for å se appen."</string>
@@ -6546,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Gå tilbake"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Tilgjengelige apper og tjenester"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Foreldreappene dine"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Åpnes i en annen app"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Velg en bekreftelsesmetode"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Du må bekrefte at du er en forelder"</string>
@@ -6726,17 +6711,12 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Kringkast stemmen din til brukere i nærheten med mikrofonen på enheten"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Hvis du slår på dette, må brukerne oppgi et passord"</string>
-    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
-    <skip />
-    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
-    <skip />
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Kringkastingsnavn"</string>
+    <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Fjern kringkastingsnavnet"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Passord"</string>
-    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
-    <skip />
+    <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Fjern passordet"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"Enhetsmikrofon"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"Mikrofon med ledning"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Stemmekringkasting"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Passordet må inneholde 4–16 tegn og bare bokstaver, tall og symboler"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Start kringkastingen"</string>
@@ -6748,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Du kringkaster stemmen din"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Lyttere kan høre lyd som fanges opp av telefonmikrofonen, men ikke samtalene dine"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> kommer ikke lenger til å administrere <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Tilknyttede enheter"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Kontroller funksjoner som skjermautomatisering"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Skjermautomatisering på flere enheter"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Tillat kontekstsensitiv AI-automatisering"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiv hjelp"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synkroniser kontekstdata for tilpassede tjenester"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Enhetene dine"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Skjermautomatisering på flere enheter"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Gi tilgang hvis telefonen er låst opp"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minutter"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minutter"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minutter"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minutter"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"For %1$d minutt siden"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Av sikkerhetshensyn godtar denne enheten bare forespørsler om skjermautomatisering på flere enheter basert på varigheten du velger. Dette sikrer at enheten forblir beskyttet når den ikke er i aktiv bruk."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Gjelder for kjøretøy, TV-er og andre enheter uten biometrisk autentisering"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Skjermautomatisering på flere enheter hjelper deg med å fullføre oppgaver på enheten, selv når den er låst.\nFor enheter uten biometrisk autentisering, for eksempel noen TV-er og kjøretøyer, kan du kreve at enheten låses opp. Av sikkerhetshensyn kan du "<annotation id="link">"endre tidsgrensen"</annotation>" når som helst."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Kringkastings-ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Lydstrømmer"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Trykk for å lytte til Auracast på LE-lyd-øreplugger"</string>
@@ -6784,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Lydstrømmen er stoppet"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Lydstrømmen er avsluttet"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktiv hjelp"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6798,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Bruk proaktiv hjelp"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Enheten må støtte proaktiv hjelp"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktiv hjelp er ikke tilgjengelig på denne enheten"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />
