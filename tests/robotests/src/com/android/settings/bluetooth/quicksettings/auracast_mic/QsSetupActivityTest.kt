@@ -17,15 +17,18 @@
 package com.android.settings.bluetooth.quicksettings.auracast_mic
 
 import android.Manifest
+import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.Application
 import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
+import android.content.ComponentName
 import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
+import android.view.accessibility.AccessibilityManager
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
@@ -46,6 +49,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.testutils.FakeFeatureFactory
+import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowSecureSettings
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
@@ -54,7 +58,9 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
+import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
+import org.mockito.kotlin.mock
 import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
@@ -65,7 +71,7 @@ import org.robolectric.annotation.Implements
 @SmallTest
 @RunWith(RobolectricTestRunner::class)
 @EnableFlags(Flags.FLAG_ADD_AURACAST_MIC_QS_TILE)
-@Config(shadows = [ShadowThrowingSecureSettings::class])
+@Config(shadows = [ShadowThrowingSecureSettings::class, SettingsShadowResources::class])
 class QsSetupActivityTest {
 
     @get:Rule val mSetFlagsRule = SetFlagsRule()
@@ -77,6 +83,8 @@ class QsSetupActivityTest {
     fun setUp() {
         featureFactory = FakeFeatureFactory.setupForTest()
         AuracastMicService.isServiceRunning = false
+        SettingsShadowResources.reset()
+        setTalkBackServiceEnabled(false)
         shadowOf(ApplicationProvider.getApplicationContext<Application>())
             .grantPermissions(Manifest.permission.WRITE_SECURE_SETTINGS)
         try {
@@ -90,6 +98,8 @@ class QsSetupActivityTest {
     fun tearDown() {
         ShadowThrowingSecureSettings.throwSecurityException = false
         AuracastMicService.isServiceRunning = false
+        SettingsShadowResources.reset()
+        setTalkBackServiceEnabled(false)
         shadowOf(ApplicationProvider.getApplicationContext<Application>())
             .grantPermissions(Manifest.permission.WRITE_SECURE_SETTINGS)
         try {
@@ -97,6 +107,26 @@ class QsSetupActivityTest {
             Settings.Secure.putString(resolver, "bluetooth_le_broadcast_name", null)
             Settings.Secure.putString(resolver, "bluetooth_le_broadcast_code", null)
         } catch (e: SecurityException) {}
+    }
+
+    private fun setTalkBackServiceEnabled(enabled: Boolean) {
+        val talkBackComponent =
+            ComponentName("com.google.android.marvin.talkback", "TalkBackService")
+        SettingsShadowResources.overrideResource(
+            R.array.config_preinstalled_screen_reader_services,
+            arrayOf(talkBackComponent.flattenToString()),
+        )
+        val a11yManager =
+            ApplicationProvider.getApplicationContext<Context>()
+                .getSystemService(AccessibilityManager::class.java)
+        val shadowA11y = shadowOf(a11yManager)
+        if (enabled) {
+            val serviceInfo =
+                mock<AccessibilityServiceInfo> { on { componentName } doReturn talkBackComponent }
+            shadowA11y.setEnabledAccessibilityServiceList(listOf(serviceInfo))
+        } else {
+            shadowA11y.setEnabledAccessibilityServiceList(emptyList())
+        }
     }
 
     @Test
@@ -657,6 +687,148 @@ class QsSetupActivityTest {
             clearPassBtn.performClick()
             composeTestRule.onNodeWithContentDescription(clearPassDesc).assertDoesNotExist()
         }
+    }
+
+    @Test
+    fun testInitialState_whenTalkBackOff_dialogNotDisplayed() {
+        setTalkBackServiceEnabled(false)
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use {
+            composeTestRule.onNodeWithTag("dialogTurnOffTalkBack").assertDoesNotExist()
+            composeTestRule.onNodeWithTag("layoutName").assertExists()
+            composeTestRule.onNodeWithTag("btnStart").assertExists()
+        }
+    }
+
+    @Test
+    fun testInitialState_whenTalkBackOn_showsTalkBackDialogOnLaunch() {
+        setTalkBackServiceEnabled(true)
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use {
+            val context = ApplicationProvider.getApplicationContext<Context>()
+
+            // Verify TalkBack dialog is displayed immediately on launch with all its elements
+            composeTestRule.onNodeWithTag("dialogTurnOffTalkBack").assertIsDisplayed()
+            composeTestRule.onNodeWithTag("dialogIcon", useUnmergedTree = true).assertIsDisplayed()
+            composeTestRule
+                .onNodeWithTag("dialogTitle", useUnmergedTree = true)
+                .assertIsDisplayed()
+                .assertTextEquals(
+                    context.getString(R.string.auracast_mic_dialog_turn_off_talkback_title)
+                )
+            composeTestRule
+                .onNodeWithTag("dialogSubtitle", useUnmergedTree = true)
+                .assertIsDisplayed()
+                .assertTextEquals(
+                    context.getString(R.string.auracast_mic_dialog_turn_off_talkback_subtitle)
+                )
+            composeTestRule
+                .onNodeWithTag("dialogCancelButton")
+                .assertIsDisplayed()
+                .assertTextEquals(context.getString(R.string.cancel))
+            composeTestRule
+                .onNodeWithTag("dialogTurnOffButton")
+                .assertIsDisplayed()
+                .assertTextEquals(
+                    context.getString(R.string.auracast_mic_dialog_turn_off_talkback_button)
+                )
+        }
+    }
+
+    @Test
+    fun testTalkBackDialog_cancelClicked_dismissesDialogAndFinishesActivity() {
+        setTalkBackServiceEnabled(true)
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use { scenario ->
+            composeTestRule.onNodeWithTag("dialogTurnOffTalkBack").assertIsDisplayed()
+
+            // Click Cancel
+            composeTestRule.onNodeWithTag("dialogCancelButton").performClick()
+            composeTestRule.waitForIdle()
+
+            // Verify dialog is dismissed
+            composeTestRule.onNodeWithTag("dialogTurnOffTalkBack").assertDoesNotExist()
+
+            // Verify activity is finished
+            scenario.onActivity { activity -> assertThat(activity.isFinishing).isTrue() }
+        }
+    }
+
+    @Test
+    fun testTalkBackDialog_turnOffClicked_turnsOffTalkBackAndShowsSetupCard() {
+        setTalkBackServiceEnabled(true)
+        shadowOf(ApplicationProvider.getApplicationContext<Application>())
+            .grantPermissions(
+                Manifest.permission.RECORD_AUDIO,
+                Manifest.permission.WRITE_SECURE_SETTINGS,
+            )
+
+        val intent =
+            Intent(
+                ApplicationProvider.getApplicationContext<Context>(),
+                QsSetupActivity::class.java,
+            )
+        ActivityScenario.launch<QsSetupActivity>(intent).use { scenario ->
+            composeTestRule.onNodeWithTag("dialogTurnOffTalkBack").assertIsDisplayed()
+
+            // Click Turn off
+            composeTestRule.onNodeWithTag("dialogTurnOffButton").performClick()
+            composeTestRule.waitForIdle()
+
+            // Verify dialog is dismissed
+            composeTestRule.onNodeWithTag("dialogTurnOffTalkBack").assertDoesNotExist()
+
+            // Verify activity is NOT finished and setup card is shown
+            scenario.onActivity { activity -> assertThat(activity.isFinishing).isFalse() }
+
+            // Verify start button can now directly start broadcast
+            val nameNode = composeTestRule.onNodeWithTag("layoutName")
+            nameNode.performTextClearance()
+            nameNode.performTextInput("TurnOffLaunchTest")
+
+            composeTestRule.onNodeWithTag("btnStart").performScrollTo().performClick()
+            composeTestRule.waitForIdle()
+
+            // Verify service IS started
+            scenario.onActivity { activity ->
+                val shadowActivity = shadowOf(activity)
+                val startedIntent =
+                    shadowActivity.nextStartedService
+                        ?: shadowOf(ApplicationProvider.getApplicationContext<Application>())
+                            .nextStartedService
+                assertThat(startedIntent).isNotNull()
+                assertThat(startedIntent!!.action)
+                    .isEqualTo(AuracastMicService.ACTION_START_BROADCAST)
+                assertThat(startedIntent.getStringExtra(AuracastMicService.EXTRA_BROADCAST_NAME))
+                    .isEqualTo("TurnOffLaunchTest")
+            }
+        }
+    }
+
+    @Test
+    fun testGetEnabledScreenReaderServices() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+
+        setTalkBackServiceEnabled(false)
+        assertThat(getEnabledScreenReaderServices(context)).isEmpty()
+
+        setTalkBackServiceEnabled(true)
+        val services = getEnabledScreenReaderServices(context)
+        assertThat(services).hasSize(1)
+        assertThat(services.first().flattenToString())
+            .isEqualTo("com.google.android.marvin.talkback/TalkBackService")
     }
 
     companion object {
