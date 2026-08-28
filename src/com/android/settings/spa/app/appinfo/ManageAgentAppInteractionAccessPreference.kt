@@ -16,6 +16,7 @@
 package com.android.settings.spa.app.appinfo
 
 import android.app.AppInteractionManager
+import android.app.OnAppInteractionAccessChangedListener
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -32,23 +33,47 @@ import com.android.settingslib.spa.widget.preference.PreferenceModel
 import com.android.settingslib.spaprivileged.model.app.userHandle
 import com.android.settingslib.utils.StringUtil
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.mapLatest
 
 @Composable
 fun ManageAgentAppInteractionAccessPreference(app: ApplicationInfo) {
     val context = LocalContext.current
-    val wrapper = remember(context) { AppInteractionManagerWrapperImpl(context) }
+    val userContext =
+        remember(context, app.userHandle) { context.createContextAsUser(app.userHandle, 0) }
+    val wrapper = remember(userContext) { AppInteractionManagerWrapperImpl(userContext) }
     val allowedCountFlow =
-        remember(app.packageName, context, wrapper) {
-                flow {
-                        if (!AppInteractionAccessUtil.isAppInteractionAccessEnabled(context)) {
-                            emit(null)
-                        } else {
-                            emit(wrapper.getAllowedTargetAppsCount(app.packageName))
+        remember(app.packageName, userContext, wrapper) {
+                if (!AppInteractionAccessUtil.isAppInteractionAccessEnabled(userContext)) {
+                    flowOf(null)
+                } else {
+                    val appInteractionManager =
+                        checkNotNull(
+                            userContext.getSystemService(AppInteractionManager::class.java)
+                        ) {
+                            "AppInteractionManager service must exist when feature flag is enabled."
                         }
-                    }
-                    .flowOn(Dispatchers.Default)
+                    callbackFlow {
+                            val listener = OnAppInteractionAccessChangedListener { uid ->
+                                if (uid == app.uid) {
+                                    trySend(Unit)
+                                }
+                            }
+                            appInteractionManager.addAccessChangedListener(
+                                userContext.mainExecutor,
+                                listener,
+                            )
+                            trySend(Unit)
+                            awaitClose {
+                                appInteractionManager.removeAccessChangedListener(listener)
+                            }
+                        }
+                        .mapLatest { wrapper.getAllowedTargetAppsCount(app.packageName) }
+                        .flowOn(Dispatchers.Default)
+                }
             }
             .collectAsStateWithLifecycle(initialValue = null)
 

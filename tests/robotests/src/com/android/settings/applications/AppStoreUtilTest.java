@@ -22,6 +22,7 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.eq;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
@@ -32,8 +33,12 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.InstallSourceInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -43,6 +48,9 @@ import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
 public class AppStoreUtilTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final String PACKAGE_NAME = "com.android.app";
     private static final String INSTALLING_PACKAGE_NAME = "com.android.installing";
@@ -127,5 +135,36 @@ public class AppStoreUtilTest {
                 mContext, INSTALLING_PACKAGE_NAME, PACKAGE_NAME);
 
         assertThat(intent).isNull();
+    }
+
+    @Test
+    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void isQualifiedRegisteredAppStore_flagEnabled_isRas_returnsTrue() {
+        when(mPackageManager.isQualifiedRegisteredAppStore(PACKAGE_NAME)).thenReturn(true);
+        assertThat(AppStoreUtil.isQualifiedRegisteredAppStore(mContext, PACKAGE_NAME)).isTrue();
+    }
+
+    @Test
+    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void isQualifiedRegisteredAppStore_flagEnabled_notRas_returnsFalse() {
+        when(mPackageManager.isQualifiedRegisteredAppStore(PACKAGE_NAME)).thenReturn(false);
+        assertThat(AppStoreUtil.isQualifiedRegisteredAppStore(mContext, PACKAGE_NAME)).isFalse();
+    }
+
+    @Test
+    @DisableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void isQualifiedRegisteredAppStore_flagDisabled_returnsFalse() {
+        when(mPackageManager.isQualifiedRegisteredAppStore(PACKAGE_NAME)).thenReturn(true);
+        assertThat(AppStoreUtil.isQualifiedRegisteredAppStore(mContext, PACKAGE_NAME)).isFalse();
+    }
+
+    @Test
+    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void isQualifiedRegisteredAppStore_nullContextOrPackage_returnsFalse() {
+        Context mockContextWithoutPm = mock(Context.class);
+        assertThat(AppStoreUtil.isQualifiedRegisteredAppStore(null, PACKAGE_NAME)).isFalse();
+        assertThat(AppStoreUtil.isQualifiedRegisteredAppStore(mContext, null)).isFalse();
+        assertThat(AppStoreUtil.isQualifiedRegisteredAppStore(
+                mockContextWithoutPm, PACKAGE_NAME)).isFalse();
     }
 }

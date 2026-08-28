@@ -85,7 +85,6 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
     private static final String KEY_HOURLY_CHART_INDEX = "hourly_chart_index";
     private static final String KEY_FIRST_LAUNCH_STATE = "first_launch_state";
 
-    public static final String BATTERY_ADVANCE_INFO_SETTINGS = "battery_advance_info_enabled";
     public static final int ENABLE = 1;
     public static final int DISABLE = 0;
 
@@ -515,7 +514,8 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
 
     private int getBatteryAdvanceInfoSettings() {
         return Settings.Global.getInt(
-                mContext.getContentResolver(), BATTERY_ADVANCE_INFO_SETTINGS, ENABLE);
+                mContext.getContentResolver(),
+                Settings.Global.BATTERY_ADVANCE_INFO_SETTINGS_ENABLED, ENABLE);
     }
 
     private String getAccessibilityAnnounceMessage(final boolean isSlotSelected) {

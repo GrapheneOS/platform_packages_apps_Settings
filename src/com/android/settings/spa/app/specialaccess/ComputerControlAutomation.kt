@@ -16,7 +16,6 @@
 
 package com.android.settings.spa.app.specialaccess
 
-import android.app.AppOpsManager
 import android.companion.virtual.VirtualDeviceManager
 import android.companion.virtual.computercontrol.ComputerControlConsentManager
 import android.content.Context
@@ -72,18 +71,13 @@ import com.android.settingslib.spa.framework.theme.SettingsRadius
 import com.android.settingslib.spa.framework.theme.SettingsSpace
 import com.android.settingslib.spa.widget.preference.Preference
 import com.android.settingslib.spa.widget.preference.PreferenceModel
-import com.android.settingslib.spaprivileged.framework.common.appOpsManager
 import com.android.settingslib.spaprivileged.framework.common.asUser
-import com.android.settingslib.spaprivileged.model.app.AppOps
 import com.android.settingslib.spaprivileged.model.app.AppRecord
 import com.android.settingslib.spaprivileged.model.app.AppRepository
 import com.android.settingslib.spaprivileged.model.app.PackageManagers
 import com.android.settingslib.spaprivileged.model.app.PackageManagers.hasRequestPermission
-import com.android.settingslib.spaprivileged.model.app.getOpMode
-import com.android.settingslib.spaprivileged.model.app.opModeFlow
 import com.android.settingslib.spaprivileged.model.app.rememberAppRepository
 import com.android.settingslib.spaprivileged.model.app.userId
-import kotlinx.coroutines.flow.Flow
 
 internal const val PACKAGE_NAME = "rt_packageName"
 internal const val USER_ID = "rt_userId"
@@ -100,9 +94,6 @@ data class ComputerControlAgentRecord(
 /**
  * The controller for managing the consent for automation.
  *
- * This controller is responsible for getting and setting the app op mode for the
- * [AppOpsManager.OP_COMPUTER_CONTROL] permission.
- *
  * This controller interacts with [VirtualDeviceManager] to get, remove, or clear the list of apps
  * that the agent is allowed to control.
  */
@@ -113,19 +104,6 @@ internal class ComputerControlConsentController(
 
     private val vdm = context.getSystemService(VirtualDeviceManager::class.java)
     private val consentManager = vdm?.computerControlConsentManager
-    private val appOpsManager = context.appOpsManager
-    private val appOps =
-        AppOps(
-            op = AppOpsManager.OP_COMPUTER_CONTROL,
-            modeForNotAllowed = AppOpsManager.MODE_IGNORED,
-        )
-    val appOpsModeFlow: Flow<Int> = appOpsManager.opModeFlow(appOps.op, app)
-    val appOpsMode: Int
-        get() = appOpsManager.getOpMode(appOps.op, app)
-
-    fun setAppOpMode(mode: Int) {
-        appOpsManager.setMode(appOps.op, app.uid, app.packageName, mode)
-    }
 
     fun getUserConsents(): Map<String, Int> {
         return consentManager?.getUserConsents(app.uid, app.packageName) ?: emptyMap()

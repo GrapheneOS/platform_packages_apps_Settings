@@ -17,9 +17,11 @@
 package com.android.settings.bluetooth.quicksettings.auracast_mic
 
 import android.Manifest
+import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.content.BroadcastReceiver
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
@@ -32,9 +34,12 @@ import android.provider.Settings
 import android.util.Log
 import android.view.ViewGroup
 import android.view.Window
+import android.view.accessibility.AccessibilityManager
 import android.widget.FrameLayout
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.annotation.VisibleForTesting
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -52,6 +57,7 @@ import androidx.compose.material.icons.filled.Cancel
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.Icon
@@ -62,6 +68,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.runtime.Composable
@@ -76,6 +83,7 @@ import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.dimensionResource
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
@@ -84,9 +92,15 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextAlign
 import androidx.core.graphics.drawable.toDrawable
+import androidx.lifecycle.lifecycleScope
 import com.android.settings.R
 import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.accessibility.AccessibilityUtils
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 open class QsSetupActivity : ComponentActivity() {
     private val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
@@ -192,6 +206,8 @@ open class QsSetupActivity : ComponentActivity() {
                                     isServiceRunningState = false
                                     isMutedState = false
                                 },
+                                onTurnOffTalkBack = { turnOffTalkBack() },
+                                onFinish = { finish() },
                             )
                         }
                     }
@@ -404,6 +420,22 @@ open class QsSetupActivity : ComponentActivity() {
         }
     }
 
+    @VisibleForTesting
+    internal fun turnOffTalkBack(dispatcher: CoroutineDispatcher = Dispatchers.IO) {
+        lifecycleScope.launch {
+            try {
+                val enabledServices = getEnabledScreenReaderServices(this@QsSetupActivity)
+                if (enabledServices.isNotEmpty()) {
+                    setAccessibilityServiceOff(this@QsSetupActivity, enabledServices, dispatcher)
+                }
+            } catch (e: SecurityException) {
+                Log.w(TAG, "Failed to turn off accessibility services due to security exception", e)
+            } catch (e: IllegalStateException) {
+                Log.w(TAG, "Failed to turn off accessibility services due to illegal state", e)
+            }
+        }
+    }
+
     companion object {
         internal const val TAG = "QsSetupActivity"
         private const val SECURE_KEY_BROADCAST_NAME = "bluetooth_le_broadcast_name"
@@ -413,6 +445,30 @@ open class QsSetupActivity : ComponentActivity() {
         internal const val BUTTON_LOCK_TIMEOUT_MS = 5000L
     }
 }
+
+internal fun getEnabledScreenReaderServices(context: Context): Set<ComponentName> {
+    val manager = context.getSystemService(AccessibilityManager::class.java) ?: return emptySet()
+    val screenReaderServices =
+        context.resources.getStringArray(R.array.config_preinstalled_screen_reader_services).toSet()
+    if (screenReaderServices.isEmpty()) return emptySet()
+    return manager
+        .getEnabledAccessibilityServiceList(AccessibilityServiceInfo.FEEDBACK_ALL_MASK)
+        .orEmpty()
+        .mapNotNull { it.componentName }
+        .filter { screenReaderServices.contains(it.flattenToString()) }
+        .toSet()
+}
+
+internal suspend fun setAccessibilityServiceOff(
+    context: Context,
+    services: Set<ComponentName>,
+    dispatcher: CoroutineDispatcher = Dispatchers.IO,
+) =
+    withContext(dispatcher) {
+        for (service in services) {
+            AccessibilityUtils.setAccessibilityServiceState(context, service, false)
+        }
+    }
 
 private val PASSWORD_REGEX = Regex("^[\\p{L}\\p{N}\\p{P}\\p{S}]+$")
 
@@ -427,6 +483,8 @@ fun QsSetupContent(
     onStartClicked: (String, String) -> Boolean,
     onMuteClicked: () -> Unit,
     onTimeoutReset: () -> Unit,
+    onTurnOffTalkBack: () -> Unit = {},
+    onFinish: () -> Unit = {},
 ) {
     val context = LocalContext.current
     val isPrivateInitial = initialCode != ""
@@ -436,6 +494,10 @@ fun QsSetupContent(
     var isPrivate by rememberSaveable { mutableStateOf(isPrivateInitial) }
     var code by rememberSaveable { mutableStateOf(codeInitial) }
     var showPassword by rememberSaveable { mutableStateOf(false) }
+
+    var showTalkBackDialog by rememberSaveable {
+        mutableStateOf(!isServiceRunning && getEnabledScreenReaderServices(context).isNotEmpty())
+    }
 
     // Validation
     val isValidName = name.trim().length in 4..32
@@ -455,6 +517,19 @@ fun QsSetupContent(
             }
         }
 
+    if (showTalkBackDialog) {
+        TalkBackConfirmationDialog(
+            onDismiss = {
+                showTalkBackDialog = false
+                onFinish()
+            },
+            onConfirm = {
+                showTalkBackDialog = false
+                onTurnOffTalkBack()
+            },
+        )
+    }
+
     Column(
         modifier =
             Modifier.fillMaxWidth()
@@ -462,6 +537,41 @@ fun QsSetupContent(
                 .verticalScroll(rememberScrollState()),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
+        Row(
+            modifier =
+                Modifier.padding(
+                        bottom = dimensionResource(id = R.dimen.auracast_mic_setup_margin_normal)
+                    )
+                    .background(
+                        color = MaterialTheme.colorScheme.secondaryContainer,
+                        shape = RoundedCornerShape(percent = 50),
+                    )
+                    .padding(
+                        horizontal =
+                            dimensionResource(id = R.dimen.auracast_mic_setup_padding_small),
+                        vertical = dimensionResource(id = R.dimen.auracast_mic_setup_padding_tiny),
+                    )
+                    .testTag("chipPreview"),
+            horizontalArrangement =
+                Arrangement.spacedBy(
+                    dimensionResource(id = R.dimen.auracast_mic_setup_padding_xsmall)
+                ),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(
+                painter = painterResource(id = R.drawable.gs_google_labs_vd_theme_24),
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSecondaryContainer,
+                modifier =
+                    Modifier.size(dimensionResource(id = R.dimen.auracast_mic_setup_margin_normal)),
+            )
+            Text(
+                text = stringResource(id = R.string.auracast_mic_preview),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSecondaryContainer,
+            )
+        }
+
         Text(
             text = stringResource(id = R.string.auracast_mic_title),
             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
@@ -791,4 +901,50 @@ fun ActionButtonsSection(
             )
         }
     }
+}
+
+@Composable
+fun TalkBackConfirmationDialog(onDismiss: () -> Unit, onConfirm: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        icon = {
+            Icon(
+                painter = painterResource(id = R.drawable.ic_voice_selection),
+                contentDescription = null,
+                modifier =
+                    Modifier.size(dimensionResource(id = R.dimen.auracast_mic_setup_icon_size))
+                        .testTag("dialogIcon"),
+            )
+        },
+        title = {
+            Text(
+                text = stringResource(id = R.string.auracast_mic_dialog_turn_off_talkback_title),
+                style = MaterialTheme.typography.headlineSmall,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.testTag("dialogTitle"),
+            )
+        },
+        text = {
+            Text(
+                text = stringResource(id = R.string.auracast_mic_dialog_turn_off_talkback_subtitle),
+                style = MaterialTheme.typography.bodySmall,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.testTag("dialogSubtitle"),
+            )
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss, modifier = Modifier.testTag("dialogCancelButton")) {
+                Text(text = stringResource(id = R.string.cancel))
+            }
+        },
+        confirmButton = {
+            Button(onClick = onConfirm, modifier = Modifier.testTag("dialogTurnOffButton")) {
+                Text(
+                    text =
+                        stringResource(id = R.string.auracast_mic_dialog_turn_off_talkback_button)
+                )
+            }
+        },
+        modifier = Modifier.testTag("dialogTurnOffTalkBack"),
+    )
 }

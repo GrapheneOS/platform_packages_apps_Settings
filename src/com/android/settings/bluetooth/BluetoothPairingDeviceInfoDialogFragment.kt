@@ -22,6 +22,7 @@ import android.bluetooth.BluetoothDevice
 import android.content.DialogInterface
 import android.media.AudioManager
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_CARKIT
+import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_GLASSES
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_HEADPHONES
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_HEARING_AID
 import android.media.AudioManager.AUDIO_DEVICE_CATEGORY_OTHER
@@ -149,6 +150,8 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
                 AUDIO_DEVICE_CATEGORY_HEARING_AID to
                     R.string.bluetooth_details_audio_device_type_hearing_aid,
                 AUDIO_DEVICE_CATEGORY_WATCH to R.string.bluetooth_details_audio_device_type_watch,
+                AUDIO_DEVICE_CATEGORY_GLASSES to
+                    R.string.bluetooth_details_audio_device_type_glasses,
                 AUDIO_DEVICE_CATEGORY_OTHER to R.string.bluetooth_details_audio_device_type_other,
             )
 

@@ -20,8 +20,12 @@ import android.content.ContextWrapper
 import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
 import android.graphics.drawable.Drawable
+import android.view.LayoutInflater
 import androidx.core.net.toUri
+import androidx.core.view.ViewCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.preference.Preference
+import androidx.preference.PreferenceViewHolder
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
@@ -332,4 +336,30 @@ class SupervisionParentAppPreferenceTest {
             parentPreference.bind(preference, mock())
             assertThat(preference.isVisible).isFalse()
         }
+
+    @Test
+    fun createWidget_bindViewHolder_replacesAccessibilityClickAction() {
+        val parentPreference =
+            SupervisionParentAppPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+        val widget = parentPreference.createWidget(context)
+        val view = LayoutInflater.from(context).inflate(widget.layoutResource, null)
+        val holder = PreferenceViewHolder.createInstanceForTests(view)
+
+        widget.onBindViewHolder(holder)
+
+        val info = AccessibilityNodeInfoCompat.obtain()
+        try {
+            ViewCompat.onInitializeAccessibilityNodeInfo(holder.itemView, info)
+            val clickAction =
+                info.actionList.firstOrNull { it.id == AccessibilityNodeInfoCompat.ACTION_CLICK }
+            assertThat(clickAction?.label)
+                .isEqualTo(context.getString(R.string.supervision_click_action_content_description))
+        } finally {
+            info.recycle()
+        }
+    }
 }

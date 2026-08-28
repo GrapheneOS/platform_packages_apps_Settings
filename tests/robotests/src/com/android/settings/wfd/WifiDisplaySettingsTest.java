@@ -16,6 +16,8 @@
 
 package com.android.settings.wfd;
 
+import static android.companion.virtualdevice.flags.Flags.FLAG_SUPPORT_SINGLE_APP_MIRRORING;
+
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
@@ -32,12 +34,23 @@ import android.content.res.Resources;
 import android.hardware.display.DisplayManager;
 import android.media.MediaRouter;
 import android.net.wifi.p2p.WifiP2pManager;
-
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
 
+import com.android.settings.R;
+import com.android.settingslib.widget.FooterPreference;
+
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
@@ -45,6 +58,9 @@ import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
 public class WifiDisplaySettingsTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Mock
     private Activity mActivity;
@@ -131,5 +147,22 @@ public class WifiDisplaySettingsTest {
         wifiDisplaySettings.addMediaRoutePreferences(mockContext, mMediaRouter, mPreferenceScreen);
 
         verify(mPreferenceScreen, never()).addPreference(any());
+    }
+
+
+    @Test
+    @EnableFlags(FLAG_SUPPORT_SINGLE_APP_MIRRORING)
+    public void onViewCreated_addsPinnedConsentFooter() {
+        WifiDisplaySettings wifiDisplaySettings = new WifiDisplaySettings();
+        org.robolectric.shadows.androidx.fragment.FragmentController.setupFragment(
+                wifiDisplaySettings);
+
+        View consentFooter = wifiDisplaySettings.getView()
+                .findViewById(R.id.wifi_display_pinned_consent);
+        assertThat(consentFooter).isNotNull();
+        TextView consentText = consentFooter.findViewById(R.id.wifi_display_consent_text);
+        assertThat(consentText).isNotNull();
+        assertThat(consentText.getVisibility()).isEqualTo(View.VISIBLE);
+        assertThat(consentText.getText()).isNotNull();
     }
 }

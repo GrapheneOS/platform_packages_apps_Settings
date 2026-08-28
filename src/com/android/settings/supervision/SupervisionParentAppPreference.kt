@@ -20,6 +20,8 @@ import android.content.Intent
 import android.graphics.drawable.Icon
 import android.widget.TextView
 import androidx.core.net.toUri
+import androidx.core.view.ViewCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.preference.Preference
 import androidx.preference.PreferenceViewHolder
 import com.android.settings.R
@@ -191,5 +193,15 @@ private class BannerPreference(context: Context) : CardPreference(context) {
             )
         (holder.findViewById(android.R.id.title) as? TextView)?.setTextColor(textColor)
         (holder.findViewById(android.R.id.summary) as? TextView)?.setTextColor(textColor)
+
+        // Preference is defaulting to "double tap to select". Manually
+        // replace the accessibility action to "double tap to activate"
+        // for a more meaningful content description.
+        ViewCompat.replaceAccessibilityAction(
+            holder.itemView,
+            AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_CLICK,
+            context.getString(R.string.supervision_click_action_content_description),
+            /* command= */ null,
+        )
     }
 }

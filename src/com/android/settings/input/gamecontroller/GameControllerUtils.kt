@@ -37,66 +37,24 @@ object GameControllerUtils {
     const val EXTRA_INPUT_DEVICE_IDENTIFIER = "input_device_identifier"
 
     /** Default map of Preference key to String resource for preference name */
-    val preferenceKeyToNameMap =
-        mapOf(
-            "controller_button_a" to R.string.game_controller_button_a,
-            "controller_button_b" to R.string.game_controller_button_b,
-            "controller_button_x" to R.string.game_controller_button_x,
-            "controller_button_y" to R.string.game_controller_button_y,
-            "controller_button_l1" to R.string.game_controller_button_l1,
-            "controller_button_r1" to R.string.game_controller_button_r1,
-            "controller_button_l2" to R.string.game_controller_button_l2,
-            "controller_button_r2" to R.string.game_controller_button_r2,
-            "controller_button_thumbl" to R.string.game_controller_button_thumbl,
-            "controller_button_thumbr" to R.string.game_controller_button_thumbr,
-            "controller_dpad" to R.string.game_controller_dpad,
-            "controller_stick_left" to R.string.game_controller_stick_left,
-            "controller_stick_right" to R.string.game_controller_stick_right,
-        )
+    val preferenceKeyToNameMap: Map<String, Int> =
+        MappingPreferences.ALL.associate { it.key to it.nameResId }
 
     /** Default map of Preference key to drawable resource for preference name */
-    val preferenceKeyToIconMap =
-        mapOf(
-            "controller_button_a" to R.drawable.ic_controller_button_a,
-            "controller_button_b" to R.drawable.ic_controller_button_b,
-            "controller_button_x" to R.drawable.ic_controller_button_x,
-            "controller_button_y" to R.drawable.ic_controller_button_y,
-            "controller_button_l1" to R.drawable.ic_controller_button_l1,
-            "controller_button_r1" to R.drawable.ic_controller_button_r1,
-            "controller_button_l2" to R.drawable.ic_controller_button_l2,
-            "controller_button_r2" to R.drawable.ic_controller_button_r2,
-            "controller_button_thumbl" to R.drawable.ic_controller_button_thumbl,
-            "controller_button_thumbr" to R.drawable.ic_controller_button_thumbr,
-            "controller_dpad" to R.drawable.ic_controller_dpad,
-            "controller_stick_left" to R.drawable.ic_controller_left_stick,
-            "controller_stick_right" to R.drawable.ic_controller_right_stick,
-        )
+    val preferenceKeyToIconMap: Map<String, Int> =
+        MappingPreferences.ALL.associate { it.key to it.iconResId }
 
     // Map XML preference keys to their corresponding controller button constants
-    val preferenceKeyToButtonMap =
-        mapOf(
-            "controller_button_a" to KeyEvent.KEYCODE_BUTTON_A,
-            "controller_button_b" to KeyEvent.KEYCODE_BUTTON_B,
-            "controller_button_x" to KeyEvent.KEYCODE_BUTTON_X,
-            "controller_button_y" to KeyEvent.KEYCODE_BUTTON_Y,
-            "controller_button_l1" to KeyEvent.KEYCODE_BUTTON_L1,
-            "controller_button_r1" to KeyEvent.KEYCODE_BUTTON_R1,
-            "controller_button_l2" to KeyEvent.KEYCODE_BUTTON_L2,
-            "controller_button_r2" to KeyEvent.KEYCODE_BUTTON_R2,
-            "controller_button_thumbl" to KeyEvent.KEYCODE_BUTTON_THUMBL,
-            "controller_button_thumbr" to KeyEvent.KEYCODE_BUTTON_THUMBR,
-        )
+    val preferenceKeyToButtonMap: Map<String, Int> =
+        MappingPreferences.BUTTONS.associate { it.key to it.button }
 
     // Reverse map of button to XML preference keys..
-    val buttonToPreferenceKeyMap = preferenceKeyToButtonMap.entries.associate { (k, v) -> v to k }
+    val buttonToPreferenceKeyMap: Map<Int, String> =
+        preferenceKeyToButtonMap.entries.associate { (k, v) -> v to k }
 
     // Map XML preference keys to their corresponding controller axes constants
-    val preferenceKeyToAxesMap =
-        mapOf(
-            "controller_dpad" to arrayOf(MotionEvent.AXIS_HAT_X, MotionEvent.AXIS_HAT_Y),
-            "controller_stick_left" to arrayOf(MotionEvent.AXIS_X, MotionEvent.AXIS_Y),
-            "controller_stick_right" to arrayOf(MotionEvent.AXIS_Z, MotionEvent.AXIS_RZ),
-        )
+    val preferenceKeyToAxesMap: Map<String, Array<Int>> =
+        MappingPreferences.AXES.associate { it.key to it.axes }
 
     /**
      * Provides a list of connected game controllers, wrapped in a ControllerDevice class, sorted by

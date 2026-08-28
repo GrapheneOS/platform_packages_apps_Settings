@@ -17,6 +17,7 @@
 package com.android.settings.bluetooth.quicksettings.audiostream
 
 import android.app.PendingIntent
+import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothManager
 import android.content.BroadcastReceiver
@@ -28,7 +29,9 @@ import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
 import android.util.Log
 import com.android.settings.R
+import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.bluetooth.BluetoothUtils
+import com.android.settingslib.core.instrumentation.MetricsFeatureProvider
 
 class AuracastTileService : TileService(), AuracastManager.SyncedStateCallback {
 
@@ -41,8 +44,28 @@ class AuracastTileService : TileService(), AuracastManager.SyncedStateCallback {
     private var btStateReceiver: BroadcastReceiver? = null
     private var isMonitoring = false
 
+    private fun recordActionToMetrics(action: Int) {
+        FeatureFactory.featureFactory.metricsFeatureProvider.action(
+            SettingsEnums.PAGE_UNKNOWN,
+            action,
+            SettingsEnums.PAGE_UNKNOWN,
+            /* key= */ "",
+            /* value= */ 0,
+        )
+    }
+
     override fun onSyncedStateChanged() {
         updateTileState()
+    }
+
+    override fun onTileAdded() {
+        super.onTileAdded()
+        recordActionToMetrics(SettingsEnums.QS_AURACAST_TILE_ADDED)
+    }
+
+    override fun onTileRemoved() {
+        super.onTileRemoved()
+        recordActionToMetrics(SettingsEnums.QS_AURACAST_TILE_REMOVED)
     }
 
     override fun onStartListening() {
@@ -145,10 +168,16 @@ class AuracastTileService : TileService(), AuracastManager.SyncedStateCallback {
             return
         }
 
+        recordActionToMetrics(SettingsEnums.ACTION_QS_AURACAST_TILE_CLICK)
+
         val streamsIntent =
             Intent(BLUETOOTH_AUDIO_STREAMS_SETTINGS_ACTION).apply {
                 setPackage(packageName)
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                putExtra(
+                    MetricsFeatureProvider.EXTRA_SOURCE_METRICS_CATEGORY,
+                    SettingsEnums.ACTION_QS_AURACAST_TILE_CLICK,
+                )
             }
 
         val pendingIntent =

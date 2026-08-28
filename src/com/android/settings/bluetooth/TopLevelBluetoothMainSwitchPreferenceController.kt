@@ -16,7 +16,6 @@
 
 package com.android.settings.bluetooth
 
-import android.app.Activity
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothManager
 import android.content.BroadcastReceiver
@@ -24,19 +23,14 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.content.pm.PackageManager
-import android.text.TextUtils
-import android.util.Log
 import androidx.annotation.VisibleForTesting
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.preference.Preference
 import androidx.preference.PreferenceScreen
 import com.android.settings.R
-import com.android.settings.Utils as SettingsUtils
 import com.android.settings.core.TogglePreferenceController
-import com.android.settings.password.PasswordUtils
 import com.android.settings.slices.SliceBackgroundWorker
-import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settingslib.widget.MainSwitchPreference
 
 // LINT.IfChange
@@ -48,10 +42,6 @@ class TopLevelBluetoothMainSwitchPreferenceController(context: Context, preferen
         context.getSystemService(BluetoothManager::class.java)?.adapter
 
     @VisibleForTesting var preference: MainSwitchPreference? = null
-
-    @VisibleForTesting var alwaysDiscoverable: AlwaysDiscoverable? = null
-
-    @VisibleForTesting var isAlwaysDiscoverable: Boolean = false
 
     @VisibleForTesting
     val bluetoothStateIntentFilter = IntentFilter(BluetoothAdapter.ACTION_STATE_CHANGED)
@@ -72,16 +62,6 @@ class TopLevelBluetoothMainSwitchPreferenceController(context: Context, preferen
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
         preference = screen.findPreference(preferenceKey)
-
-        val activity = mContext as? Activity
-        val callingAppPackageName = activity?.let {
-            PasswordUtils.getCallingAppPackageName(it.activityToken)
-        }
-        val action = activity?.intent?.action ?: ""
-        isAlwaysDiscoverable = isAlwaysDiscoverable(callingAppPackageName, action)
-        if (isAlwaysDiscoverable) {
-            alwaysDiscoverable = AlwaysDiscoverable(mContext)
-        }
     }
 
     override fun updateState(preference: Preference) {
@@ -128,30 +108,11 @@ class TopLevelBluetoothMainSwitchPreferenceController(context: Context, preferen
 
     override fun onStart(owner: LifecycleOwner) {
         mContext.registerReceiver(receiver, bluetoothStateIntentFilter, Context.RECEIVER_EXPORTED)
-        alwaysDiscoverable?.start()
         handleStateChanged(bluetoothAdapter?.state ?: BluetoothAdapter.STATE_OFF)
     }
 
     override fun onStop(owner: LifecycleOwner) {
         mContext.unregisterReceiver(receiver)
-        alwaysDiscoverable?.stop()
-    }
-
-    @VisibleForTesting
-    fun isAlwaysDiscoverable(callingAppPackageName: String?, action: String?): Boolean {
-        Log.i(TAG, "Main Switch Always Discoverable: $callingAppPackageName, $action")
-        if (!DesktopSettingsUtils.isDesktopSettingsReorgEnabled()) {
-            return false
-        }
-        return if (TextUtils.equals(SLICE_ACTION, action)) false
-        else
-            TextUtils.equals(SettingsUtils.SETTINGS_PACKAGE_NAME, callingAppPackageName) ||
-                TextUtils.equals(SettingsUtils.SYSTEMUI_PACKAGE_NAME, callingAppPackageName)
-    }
-
-    companion object {
-        private const val TAG = "TopLevelBtMainSwitchPref"
-        private const val SLICE_ACTION = "com.android.settings.SEARCH_RESULT_TRAMPOLINE"
     }
 }
 // LINT.ThenChange(top_level_bluetooth_screen.xml)

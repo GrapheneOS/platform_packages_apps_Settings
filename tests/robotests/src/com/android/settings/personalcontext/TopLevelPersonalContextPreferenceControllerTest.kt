@@ -55,6 +55,9 @@ class TopLevelPersonalContextPreferenceControllerTest {
             on {
                 getBoolean(com.android.internal.R.bool.config_enablePersonalContextManagerService)
             } doReturn true
+            on {
+                getBoolean(com.android.settings.R.bool.config_personalContextSystemSettings)
+            } doReturn true
         }
         controller = TopLevelPersonalContextPreferenceController(context, "test_key")
     }
@@ -77,6 +80,17 @@ class TopLevelPersonalContextPreferenceControllerTest {
         res.stub {
             on {
                 getBoolean(com.android.internal.R.bool.config_enablePersonalContextManagerService)
+            } doReturn false
+        }
+        assertThat(controller.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_TOP_LEVEL_SETTING)
+    fun getAvailabilityStatus_systemSettingsDisabled_returnsUnsupportedOnDevice() {
+        res.stub {
+            on {
+                getBoolean(com.android.settings.R.bool.config_personalContextSystemSettings)
             } doReturn false
         }
         assertThat(controller.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE)

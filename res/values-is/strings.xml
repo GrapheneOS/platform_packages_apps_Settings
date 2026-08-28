@@ -851,14 +851,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN-númer"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Aðgangsorð"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Viltu fjarlægja skjálás?"</string>
-    <!-- no translation found for unlock_disable_warning_content_screen_lock (8534589430106176774) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face (9029239202673647070) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_fingerprint (8342084937771346033) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (8654116998283779520) -->
-    <skip />
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Ef þú fjarlægir skjálásinn gæti verið auðveldara fyrir aðra að nálgast gögnin þín.\n\nEiginleikar og forrit sem krefjast auðkenningar munu hugsanlega ekki virka sem skyldi. Þetta geta verið þjófnaðarvörn, veskið þitt eða snertilausar greiðslur."</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Ef þú fjarlægir skjálásinn verður slökkt á andlitskenni. Það gæti orðið auðveldara fyrir aðra að fá aðgang að gögnunum þínum.\n\nEiginleikar og forrit sem krefjast auðkenningar, eins og þjófnaðarvörn, veskið þitt eða snertilausar greiðslur munu hugsanlega ekki virka sem skyldi."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Ef þú fjarlægir skjálásinn verður slökkt á fingrafarskenni. Það gæti orðið auðveldara fyrir aðra að fá aðgang að gögnunum þínum.\n\nEiginleikar og forrit sem krefjast auðkenningar, eins og þjófnaðarvörn, veskið þitt eða snertilausar greiðslur munu hugsanlega ekki virka sem skyldi."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Ef þú fjarlægir skjálásinn verður slökkt á andlits- og fingrafarskenni. Það gæti orðið auðveldara fyrir aðra að fá aðgang að gögnunum þínum.\n\nEiginleikar og forrit sem krefjast auðkenningar, eins og þjófnaðarvörn, veskið þitt eða snertilausar greiðslur munu hugsanlega ekki virka sem skyldi."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Fjarlægja vernd fyrir sniðið?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Öryggiseiginleikar til að vernda tækið virka ekki án skjáláss."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Öryggiseiginleikar til að vernda tækið virka ekki án skjáláss.<xliff:g id="EMPTY_LINE">
@@ -1604,8 +1600,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Skoða PIN-númer SIM-korts"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Skoðaðu PIN-númerið sem tækið þitt stillti"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM-kortið þitt er nú varið"</string>
-    <!-- no translation found for sim_platform_managed_pin_value (7464572521257954461) -->
-    <skip />
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM-kortið þitt er varið með PIN-númerinu <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nÞú getur séð PIN-númerið hvenær sem er í verndarstillingum SIM-korta. Við mælum með að þú geymir einnig skriflegt afrit á öruggum stað ef þú skyldir ekki hafa aðgang að tækinu þínu.\n\nÞú getur einnig vistað PIN-númer SIM-kortsins í aðgangsorðastjórnuninni. Athugaðu að þú verður beðin(n) um að vista PIN-númerið sem aðgangsorð fyrir stillingar og þarft að afrita PIN-númerið þegar þú þarft að nota það."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Ekki tókst að sækja PIN-númer"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN-númer <xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM-korts:"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN-númer: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nEkki deila þessu PIN-númeri með neinum."</string>
@@ -4153,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Stöðustika"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Stjórna kerfis- og tilkynningatáknum á stöðustiku"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Stafrænn hjálpari"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Stafrænn hjálpari á stöðustiku"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Sýna eða fela táknið og tilkynningar frá sjálfgefna stafræna hjálparanum þínum efst á skjánum"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Allt"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Aðeins forgangur"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Ekkert"</string>
@@ -4754,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 forrit leyfð}=1{Eitt forrit leyft}one{# forrit leyft}other{# forrit leyfð}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Eyða"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Nota gagnaskráningu"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core vinnur úr gögnum á afmörkuðu, lokuðu svæði í tækinu þínu, sem tryggir þér stjórn á því sem er deilt.\nGagnaskráning gerir þér kleift að skoða gögnin sem þú heimilaðir að yrðu send úr þessu rými til að knýja gervigreindareiginleika \n\n "<annotation id="url">"Nánar um Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Takmarkað"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Skráir gagnasamantekt í allt að þrjá sólarhringa. Mælt með fyrir yfirferð nauðsynlegra upplýsinga."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Ítarlegt"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Skráir ítarleg óunnin gögn í allt að 12 klukkustundir."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Sækja annála"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Forvirk aðstoð"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Sækja annála"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Samantektarannálar"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Sjá yfirlit"</string>
@@ -4788,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Skipta yfir í ítarlega skráningu?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Ítarleg skráning skráir öll hrágögn sem kunna að innihalda viðkvæmar upplýsingar"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Skipta"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Viltu slökkva á gagnaskráningu?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Þetta mun stöðva skráningu gagna og núverandi annálum verður eytt"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Slökkva"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Samantekt fyrirspurnar"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Yfirlit yfir gögn sem fara úr Private Compute Core í sjálfgefna stafræna hjálparann þinn.\n\nStillingar forvirkrar aðstoðar"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"Beiðni send"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Svar"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"Forrit í forgrunni"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Sjálfgefinn stafrænn hjálpari"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{<xliff:g id="COUNT_0">{count}</xliff:g> atriði í viðbót}one{<xliff:g id="COUNT_1">{count}</xliff:g> atriði í viðbót}other{<xliff:g id="COUNT_1">{count}</xliff:g> atriði í viðbót}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Óþekkt"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Gerandi"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Tegund færslu"</string>
@@ -4816,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway Network"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Forvirk aðstoð"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Ekki valið"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"Hámarksstærð annála er 100 MB. Eldri færslum er sjálfkrafa skipt út.\n\nSíðasta færsla: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nSkráarstærð: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Engar annálafærslur skráðar"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Stilltu skjálás til að halda áfram"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Halda áfram"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Ýta til að vekja"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Ýttu tvisvar hvar sem er á skjáinn til að vekja tækið."</string>
@@ -5039,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Spyrja í hvert skipti"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Ekki er hægt að breyta þessum stillingum meðan á símtali stendur."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Ef þú leyfir uppsetningu forrita frá þessum uppruna gætirðu stefnt öryggi tækisins og gagna í hættu."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"Setja upp forrit"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Tvöfaldur snúningur fyrir myndavél"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Opnaðu myndavélarforritið með því að snúa úlnliðnum tvisvar"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Birtingarstærð"</string>
@@ -6212,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Fjarlægja forrit"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Forrit sem voru sett upp á síðasta # mánuði}one{Forrit sem voru sett upp á síðasta # mánuði}other{Forrit sem voru sett upp á síðustu # mánuðum}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Forrit sem voru sett upp fyrir # mánuði}one{Forrit sem voru sett upp fyrir # mánuði}other{Forrit sem voru sett upp fyrir # mánuðum}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Aðgangur að skjá"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Myndhlutfall"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Prófaðu nýtt myndhlutfall fyrir þetta forrit ef það er ekki sniðið að <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6548,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Til baka"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Tiltæk forrit og þjónustur"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Yfirforritin þín"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Opnast í öðru forriti"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Veldu staðfestingaraðferð"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Þú verður að staðfesta að þú sért foreldri"</string>
@@ -6745,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Þú ert að senda út röddina þína"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Hlustendur geta heyrt hljóð sem hljóðnemi símans þíns tekur upp en ekki símtölin þín"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Forritið <xliff:g id="APP_NAME">%1$s</xliff:g> mun ekki lengur stjórna <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Fylgitæki"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Stjórna eiginleikum á borð við sjálfvirkni á skjá"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Sjálfvirkni á skjá á milli tækja"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Leyfa samhengisháða sjálfvirkni með gervigreind"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Forvirk aðstoð"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Samstilla samhengisgögn fyrir sérsniðnar þjónustur"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Tækin þín"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Sjálfvirkni á skjá á milli tækja"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Leyfa aðgang ef síminn var ólæstur"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 mínútur"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 mínútur"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 mínútur"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 mínútur"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Fyrir %1$d mínútum"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Af öryggisástæðum samþykkir þetta tæki aðeins beiðnir um sjálfvirkni á skjá á milli tækja samkvæmt þeirri tímalengd sem þú velur. Þetta tryggir að tækið þitt sé varið þegar það er ekki í notkun."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Gildir um ökutæki, sjónvörp og önnur tæki án auðkenningar með lífkenni"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Sjálfvirkni á skjá á milli tækja hjálpar þér að ljúka verkefnum í tækinu þínu, jafnvel þegar það er læst.\nHægt er að krefjast þess að sum tæki án lífkennisauðkenningar, eins og sum sjónvörp og ökutæki, séu opin. Til að tryggja öryggi þitt geturðu "<annotation id="link">"breytt tímamörkunum"</annotation>" hvenær sem er."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Auðkenni útsendingar: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Hljóðstreymi"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Ýttu til að hlusta á Auracast í LE Audio-heyrnartólum"</string>
@@ -6781,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Hljóðstreymi stöðvað"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Hljóðstreymi lauk"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Forvirk aðstoð"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6795,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Nota forvirka aðstoð"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Tækið verður að styðja forvirka aðstoð"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Forvirk aðstoð er ekki í boði í þessu tæki"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

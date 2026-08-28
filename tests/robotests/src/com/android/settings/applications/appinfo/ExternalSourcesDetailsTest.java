@@ -18,9 +18,6 @@ package com.android.settings.applications.appinfo;
 
 import static android.os.UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES;
 import static android.os.UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY;
-import static android.os.UserManager.RESTRICTION_SOURCE_DEVICE_OWNER;
-import static android.os.UserManager.RESTRICTION_SOURCE_PROFILE_OWNER;
-import static android.os.UserManager.RESTRICTION_SOURCE_SYSTEM;
 import static android.security.advancedprotection.AdvancedProtectionManager.ADVANCED_PROTECTION_SYSTEM_ENTITY;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -31,6 +28,7 @@ import static org.mockito.ArgumentMatchers.nullable;
 import static org.mockito.Mockito.doAnswer;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -44,8 +42,11 @@ import android.content.Context;
 import android.content.ContextWrapper;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
 import android.os.UserHandle;
 import android.os.UserManager;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import com.android.settings.applications.AppStateInstallAppsBridge;
 import com.android.settings.applications.AppStateInstallAppsBridge.InstallAppsState;
@@ -55,6 +56,7 @@ import com.android.settingslib.RestrictedSwitchPreference;
 import com.android.settingslib.applications.ApplicationsState.AppEntry;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -68,12 +70,16 @@ import org.robolectric.util.ReflectionHelpers;
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowUserManager.class})
 public class ExternalSourcesDetailsTest {
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     @Mock
     private Context mContext;
     @Mock
     private UserManager mUserManager;
     @Mock
     private DevicePolicyManager mDevicePolicyManager;
+    @Mock
+    private PackageManager mPackageManager;
     @Mock
     private RestrictedSwitchPreference mSwitchPref;
     @Mock
@@ -95,8 +101,10 @@ public class ExternalSourcesDetailsTest {
 
         doReturn(mDevicePolicyManager).when(mContext).getSystemService(DevicePolicyManager.class);
         doReturn(mUserManager).when(mContext).getSystemService(Context.USER_SERVICE);
+        doReturn(mPackageManager).when(mContext).getPackageManager();
 
-        mFragment = new ExternalSourcesDetails();
+        mFragment = spy(new ExternalSourcesDetails());
+        doReturn(mContext).when(mFragment).getContext();
         ReflectionHelpers.setField(mFragment, "mUserManager", mUserManager);
         ReflectionHelpers.setField(mFragment, "mSwitchPref", mSwitchPref);
 
@@ -137,6 +145,21 @@ public class ExternalSourcesDetailsTest {
 
         assertThat(mFragment.refreshUi()).isTrue();
         assertThat(mSwitchPref.isDisabledByAdmin()).isFalse();
+    }
+
+    @Test
+    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void refreshUi_qualifiedRas_disablesAndUnchecksSwitchPreference() {
+        when(mPackageManager.isQualifiedRegisteredAppStore(mPackageName)).thenReturn(true);
+
+        ReflectionHelpers.setField(mFragment, "mPackageInfo", mPackageInfo);
+        ReflectionHelpers.setField(mFragment, "mPackageName", mPackageName);
+        mPackageInfo.applicationInfo = new ApplicationInfo();
+
+        assertThat(mFragment.refreshUi()).isTrue();
+        verify(mSwitchPref).setEnabled(false);
+        verify(mSwitchPref).setChecked(false);
+        verify(mSwitchPref).setSummary(com.android.settingslib.R.string.disabled);
     }
 
     @Test

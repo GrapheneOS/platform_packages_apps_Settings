@@ -25,6 +25,10 @@ import android.os.RemoteException;
 import android.os.UserHandle;
 import android.util.Log;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
+
 import com.android.internal.util.ArrayUtils;
 import com.android.settingslib.applications.ApplicationsState;
 import com.android.settingslib.applications.ApplicationsState.AppEntry;
@@ -41,14 +45,24 @@ public class AppStateInstallAppsBridge extends AppStateBaseBridge {
 
     private static final String TAG = AppStateInstallAppsBridge.class.getSimpleName();
 
+    @Nullable private final Context mContext;
     private final IPackageManager mIpm;
-    private final AppOpsManager mAppOpsManager;
+    @Nullable private final AppOpsManager mAppOpsManager;
 
-    public AppStateInstallAppsBridge(Context context, ApplicationsState appState,
-            Callback callback) {
+    public AppStateInstallAppsBridge(@Nullable Context context,
+            @Nullable ApplicationsState appState, @Nullable Callback callback) {
+        this(context, appState, callback, AppGlobals.getPackageManager(),
+                context != null ? context.getSystemService(AppOpsManager.class) : null);
+    }
+
+    @VisibleForTesting
+    AppStateInstallAppsBridge(@Nullable Context context, @Nullable ApplicationsState appState,
+            @Nullable Callback callback, IPackageManager ipm,
+            @Nullable AppOpsManager appOpsManager) {
         super(appState, callback);
-        mIpm = AppGlobals.getPackageManager();
-        mAppOpsManager = (AppOpsManager) context.getSystemService(Context.APP_OPS_SERVICE);
+        mContext = context;
+        mIpm = ipm;
+        mAppOpsManager = appOpsManager;
     }
 
     @Override
@@ -87,11 +101,21 @@ public class AppStateInstallAppsBridge extends AppStateBaseBridge {
     }
 
     private int getAppOpMode(int appOpCode, int uid, String packageName) {
-        return mAppOpsManager.checkOpNoThrow(appOpCode, uid, packageName);
+        return mAppOpsManager != null
+                ? mAppOpsManager.checkOpNoThrow(appOpCode, uid, packageName)
+                : AppOpsManager.MODE_DEFAULT;
     }
 
-    public InstallAppsState createInstallAppsStateFor(String packageName, int uid) {
+    /**
+     * Creates and returns the {@link InstallAppsState} for the given package and UID.
+     */
+    public @NonNull InstallAppsState createInstallAppsStateFor(
+            @Nullable String packageName, int uid) {
         final InstallAppsState appState = new InstallAppsState();
+        if (packageName == null
+                || AppStoreUtil.isQualifiedRegisteredAppStore(mContext, packageName)) {
+            return appState;
+        }
         final int userId = UserHandle.getUserId(uid);
         appState.permissionRequested = hasRequestedAppOpPermission(
                 Manifest.permission.REQUEST_INSTALL_PACKAGES, packageName, userId);
@@ -119,6 +143,7 @@ public class AppStateInstallAppsBridge extends AppStateBaseBridge {
             return appOpMode != AppOpsManager.MODE_DEFAULT || permissionRequested;
         }
 
+        @NonNull
         @Override
         public String toString() {
             StringBuilder sb = new StringBuilder();

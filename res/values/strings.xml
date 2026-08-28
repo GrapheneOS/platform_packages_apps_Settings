@@ -9921,9 +9921,9 @@
     <!-- Header for digital assistant section in Status Bar Settings [CHAR LIMIT=30] -->
     <string name="digital_assistant_category">Digital assistant</string>
 
-    <!-- Title for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=60] -->
+    <!-- Title for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=60] [SCREENSHOT=screen/1pgd4tkjd82a8] -->
     <string name="status_bar_agent_icon_title">Digital assistant in status bar</string>
-    <!-- Summary for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
+    <!-- Summary for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=NONE] [SCREENSHOT=screen/1pgd4tkjd82a8] -->
     <string name="status_bar_agent_icon_summary">Show or hide the icon and updates from your default digital assistant at the top of your screen</string>
 
     <string name="status_bar_agent_icon_precondition" translatable="false">Requires that the Agent Task feature be supported by the device.</string>
@@ -15331,6 +15331,8 @@
     <string name="bluetooth_details_audio_device_type_other">Other</string>
     <!-- The audio device type corresponding to watch [CHAR LIMIT=none] -->
     <string name="bluetooth_details_audio_device_type_watch">Watch</string>
+    <!-- The audio device type corresponding to glasses [CHAR LIMIT=none] -->
+    <string name="bluetooth_details_audio_device_type_glasses">Glasses</string>
     <!-- Dialog title for device type info pairing screen [CHAR LIMIT = none] -->
     <string name="bluetooth_pairing_device_type_info_title">Select device type</string>
     <!-- Informational text explaining to the user to select the correct device type [CHAR LIMIT=none] -->
@@ -16187,6 +16189,8 @@
     <string name="supervision_parent_apps_title">Your parent apps</string>
     <!-- Content description for the parent apps preference in the supervision dashboard. [CHAR LIMIT=NONE]-->
     <string name="supervision_parent_apps_link_content_description">Opens in a different app</string>
+    <!-- Content action description for the clickable preferences in the supervision dashboard. [CHAR LIMIT=NONE]-->
+    <string name="supervision_click_action_content_description">activate</string>
 
     <!-- Auth method chooser dialog title text. [CHAR LIMIT=80] -->
     <string name="supervision_approval_method_chooser_title">Choose a verification method</string>
@@ -16651,6 +16655,8 @@
     <string name="sim_protection_screen_lock_missing_summary">A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM.</string>
 
     <!-- Auracast mic tile service -->
+    <!-- Label for the preview badge on the Auracast mic setup screen [CHAR LIMIT=20] -->
+    <string name="auracast_mic_preview">Preview</string>
     <!-- Title for the Quick Settings tile and setup screen for broadcasting voice via Auracast [CHAR LIMIT=30] -->
     <string name="auracast_mic_title">Voice broadcast</string>
     <!-- Subheader for the setup screen for broadcasting voice via Auracast [CHAR LIMIT=NONE] -->
@@ -16692,18 +16698,27 @@
     <string name="auracast_mic_notification_title">You\'re broadcasting your voice</string>
     <!-- Content text for auracast mic notification [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_notification_content">Listeners can hear audio captured by your phone mic but not your calls</string>
+    <!-- Title for the dialog to turn off TalkBack before starting voice broadcast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_dialog_turn_off_talkback_title">Turn off TalkBack temporarily</string>
+    <!-- Subtitle for the dialog to turn off TalkBack before starting voice broadcast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle">TalkBack can\'t be used during voice broadcasts. Turn it off to start broadcasting.</string>
+    <!-- Button to turn off TalkBack and start voice broadcast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_dialog_turn_off_talkback_button">Turn off</string>
 
     <!-- Associated Device start -->
     <!-- Dialog message for confirming that a user wishes to forget an associated device. -->
     <string name="associated_device_unpair_dialog_body">Application <xliff:g id="app_name">%1$s</xliff:g> will no longer manage <xliff:g id="device_name">%2$s</xliff:g></string>
-    <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] -->
-    <string name="associated_device_title">Companion Devices</string>
+    <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] [BACKUP_MESSAGE_ID=705288637627531284] -->
+    <string name="associated_device_title">Companion devices</string>
     <!-- The summary of the associated devices in connection preference page [CHAR LIMIT=100] -->
     <string name="associated_devices_summary">Control features like screen automation</string>
     <!-- Title of UI Automation [CHAR LIMIT=50] -->
     <string name="associated_device_screen_automation_title">Cross-device screen automation</string>
-    <!-- Summary of UI Automation [CHAR LIMIT=60] -->
-    <string name="associated_device_screen_automation_summary">Allow context aware AI automation</string>
+    <!-- TODO(b/553120837): Remove associated_device_screen_automation_summary once cleaned up -->
+    <!-- Summary of UI Automation [CHAR LIMIT=NONE] -->
+    <string name="associated_device_screen_automation_summary">Allow context-aware AI automation</string>
+    <!-- Subtitle for Cross-device screen automation toggle [CHAR LIMIT=NONE] [BACKUP_MESSAGE_ID=4642804789010224165] -->
+    <string name="associated_device_screen_automation_subtitle">Allow AI assistants on your <xliff:g id="remote_device_name" example="My Watch">%1$s</xliff:g> to complete tasks on your locked <xliff:g id="local_device_name" example="My phone">%2$s</xliff:g></string>
     <!-- Title of Personal Context Sync [CHAR LIMIT=30] -->
     <string name="associated_device_proactive_assistance_title">Proactive Assistance</string>
     <!-- Summary of Personal Context Sync [CHAR LIMIT=60] -->
@@ -16714,22 +16729,22 @@
     <string name="cross_device_screen_automation_title">Cross-device screen automation</string>
     <!-- Title for device access since last time unlock preference [CHAR LIMIT=50] -->
     <string name="device_access_since_last_unlock_title">Allow access if phone was unlocked</string>
-    <!-- Option for 5 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
-    <string name="device_access_since_last_unlock_5_minutes">5 minutes</string>
-    <!-- Option for 10 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
-    <string name="device_access_since_last_unlock_10_minutes">10 minutes</string>
-    <!-- Option for 30 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
-    <string name="device_access_since_last_unlock_30_minutes">30 minutes</string>
-    <!-- Option for 60 minutes in device access since last unlock preference [CHAR LIMIT=20] -->
-    <string name="device_access_since_last_unlock_60_minutes">60 minutes</string>
+    <!-- Option for 5 minutes in device access since last unlock preference [CHAR LIMIT=20] [BACKUP_MESSAGE_ID=2056089243791420868] -->
+    <string name="device_access_since_last_unlock_5_minutes">5 minutes ago</string>
+    <!-- Option for 10 minutes in device access since last unlock preference [CHAR LIMIT=20] [BACKUP_MESSAGE_ID=7361588764900156173] -->
+    <string name="device_access_since_last_unlock_10_minutes">10 minutes ago</string>
+    <!-- Option for 30 minutes in device access since last unlock preference [CHAR LIMIT=20] [BACKUP_MESSAGE_ID=7304958659413016130] -->
+    <string name="device_access_since_last_unlock_30_minutes">30 minutes ago</string>
+    <!-- Option for 60 minutes in device access since last unlock preference [CHAR LIMIT=20] [BACKUP_MESSAGE_ID=1387608144785601090] -->
+    <string name="device_access_since_last_unlock_60_minutes">60 minutes ago</string>
     <!-- Summary for device access since last unlock preference [CHAR LIMIT=100] -->
     <string name="device_access_since_last_unlock_summary">%1$d minutes ago</string>
-    <!-- Footer text for the device access since last unlock preference page [CHAR LIMIT=NONE] -->
-    <string name="device_access_since_last_unlock_footer">For security, this device only accepts cross-device screen automation requests based on the duration you choose. This ensures that your device remains protected when not in active use.</string>
+    <!-- Footer text for the device access since last unlock preference page [CHAR LIMIT=NONE] [BACKUP_MESSAGE_ID=4107301758809157478] -->
+    <string name="device_access_since_last_unlock_footer">For your security, this device only accepts cross-device screen automation requests based on the duration you choose. This ensures that your device remains protected when not in active use.</string>
     <!-- Footer text describing devices without biometric authentication [CHAR LIMIT=NONE] -->
     <string name="device_access_since_last_unlock_footer_devices">Applies to vehicles, TVs, and other devices without biometric authentication</string>
     <!-- Footer text describing cross device screen automation settings with a link to change the time limit [CHAR LIMIT=NONE] -->
-    <string name="cross_device_screen_automation_footer">Cross-device screen automation helps you complete tasks on your device even when it\'s locked.\nFor devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can <annotation id="link">change the time limit</annotation> anytime.</string>
+    <string name="cross_device_screen_automation_footer">For devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can <annotation id="link">change the time limit</annotation> anytime.\n\nYou can also control whether AI assistants on your <xliff:g id="local_device_name" example="My phone">^1</xliff:g> can use <annotation id="screen_automation_link">screen automation</annotation>.</string>
     <!-- Associated Device end -->
 
     <!-- Auracast Dialog Activity UX Strings -->

@@ -24,7 +24,13 @@ class TopLevelPersonalContextPreferenceController(context: Context, preferenceKe
     BasePreferenceController(context, preferenceKey) {
 
     override fun getAvailabilityStatus(): Int {
-        return if (Flags.enableTopLevelSetting() && mContext.isPersonalContextAvailable()) {
+        return if (
+            Flags.enableTopLevelSetting() &&
+                mContext.isPersonalContextAvailable() &&
+                mContext.resources.getBoolean(
+                    com.android.settings.R.bool.config_personalContextSystemSettings
+                )
+        ) {
             AVAILABLE
         } else {
             UNSUPPORTED_ON_DEVICE

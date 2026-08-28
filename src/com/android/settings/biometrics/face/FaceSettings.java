@@ -70,7 +70,6 @@ import com.android.settingslib.transition.SettingsTransitionHelper;
 import com.android.settingslib.widget.LayoutPreference;
 
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 /**
@@ -118,7 +117,6 @@ public class FaceSettings extends DashboardFragment {
     private FaceSettingsLockscreenBypassPreferenceController mLockscreenController;
     private List<AbstractPreferenceController> mControllers;
 
-    private List<Preference> mTogglePreferences;
     private Preference mRemoveButton;
     private Preference mEnrollButton;
     private PreferenceCategory mFaceEnrolledCategory;
@@ -134,9 +132,12 @@ public class FaceSettings extends DashboardFragment {
     private final FaceSettingsRemoveButtonPreferenceController.Listener mRemovalListener = () -> {
 
         // Disable the toggles until the user re-enrolls
-        for (Preference preference : mTogglePreferences) {
-            preference.setEnabled(false);
-        }
+        useGroup(FaceSettingsPreferenceController.class).forEach(controller -> {
+            Preference pref = findPreference(controller.getPreferenceKey());
+            if (pref != null) {
+                pref.setEnabled(false);
+            }
+        });
 
         // Hide the "remove" button and show the "set up face authentication" button.
         updateFaceAddAndRemovePreference(false);
@@ -249,28 +250,6 @@ public class FaceSettings extends DashboardFragment {
 
         final PreferenceCategory managePref =
                 findPreference(SECURITY_SETTINGS_FACE_MANAGE_CATEGORY);
-        Preference keyguardPref = findPreference(FaceSettingsKeyguardPreferenceController.KEY);
-        Preference appPref = findPreference(FaceSettingsAppPreferenceController.KEY);
-        Preference attentionPref = findPreference(FaceSettingsAttentionPreferenceController.KEY);
-        Preference confirmPref = findPreference(FaceSettingsConfirmPreferenceController.KEY);
-        Preference bypassPref =
-                findPreference(mLockscreenController.getPreferenceKey());
-        mTogglePreferences = new ArrayList<>(
-                Arrays.asList(keyguardPref, appPref, attentionPref, confirmPref, bypassPref));
-
-        if (Flags.biometricsOnboardingEducation()) {
-            if (use(FaceSettingsKeyguardUnlockPreferenceController.class) != null) {
-                Preference unlockKeyguard = findPreference(
-                        use(FaceSettingsKeyguardUnlockPreferenceController.class)
-                                .getPreferenceKey());
-                mTogglePreferences.add(unlockKeyguard);
-            }
-            if (use(FaceSettingsAppsPreferenceController.class) != null) {
-                Preference appsPref = findPreference(
-                        use(FaceSettingsAppsPreferenceController.class).getPreferenceKey());
-                mTogglePreferences.add(appsPref);
-            }
-        }
 
         if (isDisabledByAdmin()) {
             managePref.setTitle(getString(
@@ -299,14 +278,14 @@ public class FaceSettings extends DashboardFragment {
 
         // There is no better way to do this :/
         for (AbstractPreferenceController controller : mControllers) {
-            if (controller instanceof FaceSettingsPreferenceController) {
-                ((FaceSettingsPreferenceController) controller).setUserId(mUserId);
-            } else if (controller instanceof FaceSettingsEnrollButtonPreferenceController) {
+            if (controller instanceof FaceSettingsEnrollButtonPreferenceController) {
                 ((FaceSettingsEnrollButtonPreferenceController) controller).setUserId(mUserId);
             } else if (controller instanceof FaceSettingsFooterPreferenceController) {
                 ((FaceSettingsFooterPreferenceController) controller).setUserId(mUserId);
             }
         }
+        useGroup(FaceSettingsPreferenceController.class).forEach(
+                controller -> ((FaceSettingsPreferenceController) controller).setUserId(mUserId));
         mRemoveController.setUserId(mUserId);
 
         // Don't show keyguard controller for work and private profile settings.

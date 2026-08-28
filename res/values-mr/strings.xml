@@ -992,10 +992,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"उपलब्ध डिस्प्ले"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"कोणतेही वायरलेस डिस्प्ले नाहीत"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"तुमचा डिस्प्ले जवळपास आणि एकाच वाय-फाय नेटवर्कवर असल्याची खात्री करा"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"उपलब्ध आहे"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"कनेक्ट करत आहे"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"बिल्ट-इन डिस्प्ले"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"युनिव्हर्सल कर्सर"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"तुमचा माउस डिस्प्लेदरम्यान हलवा"</string>
@@ -6193,10 +6191,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"अ‍ॅप अनइंस्टॉल करा"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{मागच्या # महिन्यामध्ये इंस्टॉल केलेली अ‍ॅप्स}other{मागच्या # महिन्यांमध्ये इंस्टॉल केलेली अ‍ॅप्स}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{किमान # महिन्यापूर्वी अ‍ॅप इंस्टॉल केले}other{किमान # ममहिन्यांपूर्वी अ‍ॅप इंस्टॉल केले}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"स्क्रीनचा अ‍ॅक्सेस"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"आस्पेक्ट रेशो"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"हे ॲप तुमच्या <xliff:g id="DEVICE_NAME">%1$s</xliff:g> मध्ये फिट होण्यासाठी डिझाइन केलेले नसल्यास, ते पाहण्यासाठी नवीन आस्पेक्ट रेशो वापरून पहा"</string>
@@ -6530,6 +6529,8 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"उपलब्ध ॲप्स आणि सेवा"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"तुमची पॅरेंट अ‍ॅप्स"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"वेगळ्या अ‍ॅपमध्ये उघडते"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"पडताळणी पद्धत निवडा"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"तुम्ही पालक असल्याची पडताळणी करणे आवश्यक आहे"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ओळख तपासणी आणखी अ‍ॅप्ससह काम करते"</string>
@@ -6725,23 +6726,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"तुम्ही तुमचा आवाज ब्रॉडकास्ट करत आहात"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"ऐकणारे लोक तुमच्या फोन माइकने कॅप्चर केलेला ऑडिओ ऐकू शकतात, पण तुमचे कॉल ऐकू शकत नाहीत"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> हे अ‍ॅप्लिकेशन यापुढे <xliff:g id="DEVICE_NAME">%2$s</xliff:g> व्यवस्थापित करणार नाही"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"सहयोगी डिव्हाइस"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"स्क्रीन ऑटोमेशनसारखी वैशिष्ट्ये नियंत्रित करा"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"क्रॉस-डिव्हाइस स्क्रीन ऑटोमेशन"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"संंदर्भासह जागरूक असलेल्या AI ऑटोमेशनला अनुमती द्या"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"प्रोअ‍ॅक्टिव्ह साहाय्य"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"पर्सनलाइझ केलेल्या सेवांसाठी संदर्भ डेटा सिंक करा"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"तुमचे डिव्हाइस"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"क्रॉस-डिव्हाइस स्क्रीन ऑटोमेशन"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"फोन अनलॉक केलेला असल्यास, अ‍ॅक्सेसला अनुमती द्या"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"५ मिनिटे"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"१० मिनिटे"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"३० मिनिटे"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 मिनिटे"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d मिनिटांपूर्वी"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"सुरक्षेसाठी, हे डिव्हाइस तुम्ही निवडलेल्या कालावधीच्या आधारे फक्त क्रॉस-डिव्हाइस स्क्रीन ऑटोमेशन विनंत्या स्वीकारते. यामुळे तुमचे डिव्हाइस अ‍ॅक्टिव्ह वापरात नसताना संरक्षित राहते."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"वाहने, टीव्ही आणि बायोमेट्रिक ऑथेंटिकेशन नसलेल्या इतर डिव्हाइसना लागू होते"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"क्रॉस-डिव्हाइस स्क्रीन ऑटोमेशन तुम्हाला तुमचे डिव्हाइस लॉक केलेले असतानादेखील त्यावरील टास्क पूर्ण करण्यात मदत करते.\nकाही टीव्ही आणि वाहनांसारख्या बायोमेट्रिक ऑथेंटिकेशन नसलेल्या डिव्हाइससाठी, तुम्ही तुमचे डिव्हाइस अनलॉक करणे आवश्यक करू शकता. तुमच्या सुरक्षेसाठी, तुम्ही "<annotation id="link">"वेळेची मर्यादा बदलणे"</annotation>" हे कधीही करू शकता."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ब्रॉडकास्ट आयडी: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"ऑडिओ स्ट्रीम"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ऑडिओ इयरबडवर Auracast ऐकण्यासाठी टॅप करा"</string>
@@ -6761,7 +6772,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ऑडिओ स्ट्रीम थांबवले आहे"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ऑडिओ स्ट्रीम संपले आहे"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"प्रोअ‍ॅक्टिव्ह साहाय्य"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6775,11 +6786,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"प्रोअ‍ॅक्टिव्ह साहाय्य वापरणे"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"डिव्हाइसने प्रोअ‍ॅक्टिव्ह साहाय्य याला सपोर्ट करणे आवश्यक आहे"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"या डिव्हाइसवर प्रोअ‍ॅक्टिव्ह साहाय्य उपलब्ध नाही"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

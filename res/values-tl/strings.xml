@@ -4148,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Status bar"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kontrolin ang mga icon ng system at notification sa status bar"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Digital na assistant"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Digital na assistant sa status bar"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Ipakita o i-hide ang icon at mga update mula sa iyong default na digital na assistant sa itaas ng screen mo"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Lahat"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Priyoridad lang"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Wala"</string>
@@ -4749,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 app ang pinapayagan}=1{1 app ang pinapayagan}one{# app ang pinapayagan}other{# na app ang pinapayagan}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"I-delete"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Gumamit ng pag-log ng data"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Pinoproseso ng Private Compute Core ang data sa isang pribado at nakalaang space sa iyong device, para ikaw ang may kontrol sa kung ano ang shine-share.\nNagbibigay-daan sa iyo ang pag-log ng data na suriin ang data na pinayagan mong alisin sa space na ito para magpagana ng mga feature ng AI \n\n "<annotation id="url">"Matuto pa tungkol sa Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Limitado"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Nagtatala ng buod ng data nang hanggang 72 oras. Inirerekomenda para sa pagsusuri ng mahahalagang detalye."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detalyado"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Nagtatala ng detalyadong raw data nang hanggang 12 oras."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Pag-download ng mga log"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Proactive na Tulong"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Pag-download ng mga log"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Mga log ng buod"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Tingnan ang buod"</string>
@@ -4783,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Lumipat sa detalyadong pag-log?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Kina-capture ng detalyadong pag-log ang kumpletong raw data na posibleng may kasamang sensitibong impormasyon"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Lumipat"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"I-off ang pag-log ng data?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Ihihinto nito ang pag-log ng data at made-delete ang iyong mga kasalukuyang log"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"I-off"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Buod ng query"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Buod ng data na umaalis sa Private Compute Core papunta sa default digital assistant mo.\n\nMga setting ng Proactive na Tulong"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"Naipadala na ang kahilingan"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Sagot"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"App sa foreground"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Default na digital na assistant"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{<xliff:g id="COUNT_0">{count}</xliff:g> pang item}one{<xliff:g id="COUNT_1">{count}</xliff:g> pang item}other{<xliff:g id="COUNT_1">{count}</xliff:g> pang item}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Hindi alam"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Actor"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Uri ng Entry"</string>
@@ -4811,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway Network"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proactive na Tulong"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"I-unset"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"100 MB ang maximum na laki ng log. Awtomatikong pinapalitan ang mga mas lumang entry.\n\nHuling Entry: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nLaki ng file: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Walang naitalang entry sa log"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Mag-set ng screen lock para magpatuloy"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"I-verify na ikaw ito"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"I-tap upang paganahin"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Mag-double tap kahit saan sa screen upang paganahin ang device"</string>
@@ -5034,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Tanungin palagi"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Hindi mababago ang mga setting na ito habang may aktibong tawag."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Posibleng mailagay sa panganib ang iyong device at data kapag pinayagan ang source na ito na mag-install ng mga app."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"Mag-install ng mga app"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Dobleng pag-twist para sa camera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Buksan ang camera app sa pamamagitan ng pag-twist sa iyong kamay nang dalawang beses"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Laki ng display"</string>
@@ -6207,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"I-uninstall ang app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Mga app na na-install sa nakalipas na # buwan}one{Mga app na na-install sa nakalipas na # buwan}other{Mga app na na-install sa nakalipas na # na buwan}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Mga app na na-install nang higit sa # buwan na ang nakalipas}one{Mga app na na-install nang higit sa # buwan na ang nakalipas}other{Mga app na na-install nang higit sa # na buwan na ang nakalipas}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Access sa screen"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspect ratio"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Sumubok ng bagong aspect ratio para tingnan ang app na ito kung hindi pa ito idinisenyo para magkasya sa iyong <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6543,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Bumalik"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Mga available na app at serbisyo"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Iyong mga app ng magulang"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Magbubukas sa ibang app"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Pumili ng paraan ng pag-verify"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Dapat mong i-verify na isa kang magulang"</string>
@@ -6740,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Bino-broadcast mo ang iyong boses"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Maririnig ng mga tagapakinig ang audio na na-capture ng mikropono ng iyong telepono pero hindi ang mga tawag mo"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Hindi na pamamahalaan ng application na <xliff:g id="APP_NAME">%1$s</xliff:g> ang <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Mga Companion Device"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Mga feature ng kontrol tulad ng screen automation"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device na screen automation"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Payagan ang AI automation na aware sa konteksto"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive na Tulong"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"I-sync ang data ng konteksto para naka-personalize"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Ang iyong mga device"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Cross-device na screen automation"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Payagan ang access kung na-unlock ang telepono"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuto"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuto"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuto"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuto"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d (na) minuto ang nakalipas"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Para sa seguridad, mga request lang sa cross-device na screen automation ang tinatanggap ng device na ito batay sa tagal na pipiliin mo. Tinitiyak nitong mananatiling protektado ang iyong device kapag hindi aktibong ginagamit."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Nalalapat sa mga sasakyan, TV, at iba pang device na walang pag-authenticate gamit ang biometric"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Tinutulungan ka ng cross-device na screen automation na tapusin ang mga gawain sa iyong device kahit naka-lock ito.\nPara sa mga device na walang pag-authenticate gamit ang biometric tulad ng ilang TV at sasakyan, puwede mong i-require na naka-unlock ang iyong device. Para sa iyong seguridad, puwede mong "<annotation id="link">"baguhin ang limitasyon sa oras"</annotation>" anumang oras."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Mga audio stream"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"I-tap para makinig sa Auracast sa mga LE Audio earbud"</string>
@@ -6776,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Huminto ang audio stream"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Natapos na ang audio stream"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive na Tulong"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6790,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Gamitin ang Proactive na Tulong"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Sinusuportahan dapat ng device ang Proactive na Tulong"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Hindi available ang Proactive na Tulong sa device na ito"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

@@ -851,14 +851,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Κωδικός πρόσβασης"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Κατάργηση κλειδώματος οθόνης;"</string>
-    <!-- no translation found for unlock_disable_warning_content_screen_lock (8534589430106176774) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face (9029239202673647070) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_fingerprint (8342084937771346033) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (8654116998283779520) -->
-    <skip />
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Αν καταργήσετε το κλείδωμα οθόνης, τα δεδομένα σας ενδέχεται να είναι πιο εύκολα προσβάσιμα σε άλλους.\n\nΟι λειτουργίες και οι εφαρμογές που απαιτούν έλεγχο ταυτότητας ενδέχεται να μην λειτουργούν σωστά. Σε αυτές μπορεί να περιλαμβάνονται η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή."</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Αν καταργήσετε το κλείδωμα οθόνης, το Ξεκλείδωμα με το πρόσωπο θα απενεργοποιηθεί. Ίσως είναι πιο εύκολο για άλλα άτομα να αποκτήσουν πρόσβαση στα δεδομένα σας.\n\nΟι λειτουργίες και οι εφαρμογές που απαιτούν έλεγχο ταυτότητας, όπως η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή, ενδέχεται να μην λειτουργούν σωστά."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Αν καταργήσετε το κλείδωμα οθόνης, το Ξεκλείδωμα με δακτυλικό αποτύπωμα θα απενεργοποιηθεί. Ίσως είναι πιο εύκολο για άλλα άτομα να αποκτήσουν πρόσβαση στα δεδομένα σας.\n\nΟι λειτουργίες και οι εφαρμογές που απαιτούν έλεγχο ταυτότητας, όπως η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή, ενδέχεται να μην λειτουργούν σωστά."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Αν καταργήσετε το κλείδωμα οθόνης, το Ξεκλείδωμα με το πρόσωπο και το Ξεκλείδωμα με δακτυλικό αποτύπωμα θα απενεργοποιηθούν. Ίσως είναι πιο εύκολο για άλλα άτομα να αποκτήσουν πρόσβαση στα δεδομένα σας.\n\nΟι λειτουργίες και οι εφαρμογές που απαιτούν έλεγχο ταυτότητας, όπως η προστασία από κλοπή, το πορτοφόλι σας ή η ανεπαφική πληρωμή, ενδέχεται να μην λειτουργούν σωστά."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Κατάργηση προστασίας προφίλ;"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Οι λειτουργίες προστασίας της συσκευής δεν θα λειτουργούν χωρίς το κλείδωμα οθόνης σας."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Οι λειτουργίες για την προστασία της συσκευής δεν θα είναι διαθέσιμες χωρίς κλείδωμα οθόνης.<xliff:g id="EMPTY_LINE">
@@ -1604,8 +1600,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Προβολή PIN κάρτας SIM"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Προβολή του PIN που έχει οριστεί από τη συσκευή σας"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Η κάρτα SIM σας προστατεύεται πλέον"</string>
-    <!-- no translation found for sim_platform_managed_pin_value (7464572521257954461) -->
-    <skip />
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"Η SIM προστατεύεται με το PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nΜπορείτε να δείτε το PIN ανά πάσα στιγμή στις ρυθμίσεις προστασίας SIM. Συνιστάται να έχετε επίσης ένα γραπτό αντίγραφο σε ασφαλές μέρος, σε περίπτωση που δεν έχετε πρόσβαση στη συσκευή σας.\n\nΜπορείτε επίσης να αποθηκεύσετε το PIN της SIM στην εφαρμογή διαχείρισης κωδικών πρόσβασης. Λάβετε υπόψη ότι θα σας ζητηθεί να αποθηκεύσετε το PIN ως κωδικό πρόσβασης για τις Ρυθμίσεις και θα πρέπει να αντιγράψετε το PIN όταν το χρειάζεστε."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Η λήψη του PIN απέτυχε"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"Αριθμός PIN της κάρτας SIM <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nΜην κοινοποιήσετε αυτό το PIN σε κανέναν."</string>
@@ -4153,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Γραμμή κατάστασης"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Έλεγχος εικονιδίων συστήματος και ειδοποιήσεων στη γραμμή κατάστασης"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Ψηφιακός βοηθός"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Ψηφιακός βοηθός στη γραμμή κατάστασης"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Εμφάνιση ή απόκρυψη του εικονιδίου και των ενημερώσεων από τον προεπιλεγμένο ψηφιακό βοηθό στο επάνω μέρος της οθόνης"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Όλα"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Μόνο προτεραιότητας"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Καμία"</string>
@@ -4754,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 επιτρεπόμενες εφαρμογές}=1{1 επιτρεπόμενη εφαρμογή}other{# επιτρεπόμενες εφαρμογές}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Διαγραφή"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Χρήση καταγραφής δεδομένων"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Το Private Compute Core επεξεργάζεται δεδομένα σε έναν ιδιωτικό, αποκλειστικό χώρο στη συσκευή σας, διατηρώντας τον έλεγχο των δεδομένων που κοινοποιούνται.\nΗ καταγραφή δεδομένων σάς επιτρέπει να ελέγχετε τα δεδομένα που επιτρέψατε να εξέλθουν από αυτόν τον χώρο για την υποστήριξη λειτουργιών AI \n\n "<annotation id="url">"Μάθετε περισσότερα σχετικά με το Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Περιορισμένη"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Καταγράφει μια σύνοψη δεδομένων για έως και 72 ώρες. Συνιστάται για τον έλεγχο βασικών λεπτομερειών."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Λεπτομερής"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Καταγράφει λεπτομερώς μη επεξεργασμένα δεδομένα για έως και 12 ώρες."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Λήψη αρχείων καταγραφής"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Προνοητική Υποστήριξη"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Λήψη αρχείων καταγραφής"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Αρχεία καταγραφής σύνοψης"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Εμφάνιση σύνοψης"</string>
@@ -4788,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Εναλλαγή σε λεπτομερή καταγραφή;"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Η λεπτομερής καταγραφή συλλέγει πλήρη μη επεξεργασμένα δεδομένα που ενδέχεται να περιλαμβάνουν ευαίσθητες πληροφορίες"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Εναλλαγή"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Απενεργοποίηση καταγραφής δεδομένων;"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Με αυτή την ενέργεια, θα διακοπεί η καταγραφή δεδομένων και θα διαγραφούν τα τρέχοντα αρχεία καταγραφής"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Απενεργοποίηση"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Σύνοψη ερωτήματος"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Σύνοψη των δεδομένων που εξέρχονται από το Private Compute Core στον προεπιλεγμένο ψηφιακό βοηθό σας.\n\nΡυθμίσεις Προνοητικής Υποστήριξης"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"Το αίτημα στάλθηκε"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Απόκριση"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"Εφαρμογή στο προσκήνιο"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Προεπιλεγμένος ψηφιακός βοηθός"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{<xliff:g id="COUNT_0">{count}</xliff:g> επιπλέον στοιχείο}other{<xliff:g id="COUNT_1">{count}</xliff:g> επιπλέον στοιχεία}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Άγνωστο"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Παράγοντας"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Τύπος καταχώρισης"</string>
@@ -4816,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"Δίκτυο πύλης PCC"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Προνοητική Υποστήριξη"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Κατάργηση"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"Το μέγιστο μέγεθος αρχείου καταγραφής είναι 100 MB. Οι παλαιότερες καταχωρίσεις αντικαθίστανται αυτόματα.\n\nΤελευταία καταχώριση: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nΜέγεθος αρχείου: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Δεν έχουν εγγραφεί καταχωρίσεις αρχείου καταγραφής"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Ορίστε ένα κλείδωμα οθόνης για να συνεχίσετε"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Επαλήθευση ταυτότητας"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Πατήστε για αφύπνιση"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Πατήστε δύο φορές οπουδήποτε στην οθόνη για αφύπνιση της συσκευής"</string>
@@ -5039,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Ερώτηση κάθε φορά"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Δεν είναι δυνατή η αλλαγή αυτών των ρυθμίσεων κατά τη διάρκεια ενεργής κλήσης."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Αν επιτρέψετε σε αυτή την πηγή να εγκαθιστά εφαρμογές, ενδέχεται να θέσετε σε κίνδυνο τη συσκευή και τα δεδομένα σας."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"Εγκατάσταση εφαρμογών"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Περιστρέψτε δύο φορές για κάμερα"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Ανοίξτε την εφαρμογή κάμερας περιστρέφοντας δύο φορές τον καρπό σας"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Μέγεθος προβολής"</string>
@@ -6212,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Απεγκατάσταση εφαρμογής"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Εφαρμογές που εγκαταστάθηκαν τον τελευταίο # μήνα}other{Εφαρμογές που εγκαταστάθηκαν τους τελευταίους # μήνες}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Εφαρμογές που εγκαταστάθηκαν περισσότερο από # μήνα πριν}other{Εφαρμογές που εγκαταστάθηκαν περισσότερο από # μήνες πριν}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Πρόσβαση στην οθόνη"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Λόγος διαστάσεων"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Εάν αυτή η εφαρμογή δεν έχει σχεδιαστεί για να ταιριάζει με τη συσκευή <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, δοκιμάστε έναν νέο λόγο διαστάσεων για την προβολή της."</string>
@@ -6548,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Επιστροφή"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Διαθέσιμες εφαρμογές και υπηρεσίες"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Οι εφαρμογές γονέων σας"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Ανοίγει σε διαφορετική εφαρμογή"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Επιλογή τρόπου επαλήθευσης"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Πρέπει να επαληθεύσετε ότι είστε γονέας"</string>
@@ -6745,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Μεταδίδετε τη φωνή σας"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Οι ακροατές ακούν ήχο από το μικρόφωνό σας, αλλά όχι τις κλήσεις σας"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Η εφαρμογή <xliff:g id="APP_NAME">%1$s</xliff:g> δεν θα διαχειρίζεται πλέον τη συσκευή <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Συνοδευτικές συσκευές"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Έλεγχος λειτουργιών όπως ο αυτοματισμός οθόνης"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Αυτοματισμός οθόνης πολλών συσκευών"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Να επιτρέπεται ο αυτοματισμός AI με γνώση των συμφραζομένων"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Προνοητική Υποστήριξη"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Συγχρονισμός δεδομένων περιβάλλοντος για εξατομικευμένες υπηρεσίες"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Οι συσκευές σας"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Αυτοματισμός οθόνης πολλών συσκευών"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Να επιτρέπεται η πρόσβαση αν το τηλέφωνο ήταν ξεκλειδωμένο"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 λεπτά"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 λεπτά"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 λεπτά"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 λεπτά"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Πριν από %d λεπτά"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Για λόγους ασφάλειας, αυτή η συσκευή δέχεται μόνο αιτήματα αυτοματισμού οθόνης πολλών συσκευών με βάση τη διάρκεια που επιλέγετε. Με αυτόν τον τρόπο, διασφαλίζεται ότι η συσκευή σας παραμένει προστατευμένη όταν δεν χρησιμοποιείται ενεργά."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Ισχύει για οχήματα, τηλεοράσεις και άλλες συσκευές χωρίς βιομετρικό έλεγχο ταυτότητας"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Ο αυτοματισμός οθόνης πολλών συσκευών σάς βοηθά να ολοκληρώνετε εργασίες στη συσκευή σας, ακόμα και όταν είναι κλειδωμένη.\nΓια συσκευές χωρίς βιομετρικό έλεγχο ταυτότητας, όπως ορισμένες τηλεοράσεις και οχήματα, μπορείτε να απαιτήσετε το ξεκλείδωμα της συσκευής σας. Για την ασφάλειά σας, μπορείτε να "<annotation id="link">"αλλάξετε το χρονικό όριο"</annotation>" ανά πάσα στιγμή."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Αναγνωριστικό μετάδοσης: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Ροές ήχου"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Πατήστε για ακρόαση Auracast σε ακουστικά ψείρες LE Audio"</string>
@@ -6781,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Η ροή ήχου διακόπηκ"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Η ροή ήχου έληξε"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Προνοητική Υποστήριξη"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6795,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Χρήση Προνοητικής Υποστήριξης"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Η συσκευή πρέπει να υποστηρίζει την Προνοητική Υποστήριξη"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Η Προνοητική Υποστήριξη δεν είναι διαθέσιμη σε αυτή τη συσκευή"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

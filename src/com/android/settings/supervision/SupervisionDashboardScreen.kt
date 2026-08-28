@@ -27,9 +27,12 @@ import android.os.UserHandle
 import android.provider.Settings
 import android.util.Log
 import androidx.annotation.NonNull
+import androidx.core.view.ViewCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.fragment.app.Fragment
 import androidx.preference.Preference
 import androidx.preference.PreferenceGroup
+import androidx.preference.PreferenceViewHolder
 import com.android.settings.R
 import com.android.settings.Utils
 import com.android.settings.core.PreferenceScreenMixin
@@ -317,7 +320,7 @@ open class SupervisionDashboardScreen :
         }
 
         val activityInfo = resolveInfoList.first().activityInfo
-        return Preference(context, /* attrs= */ null).apply {
+        return SupervisionAppPreference(context).apply {
             setIcon(activityInfo.loadIcon(context.packageManager))
             setTitle(activityInfo.loadLabel(context.packageManager))
             setWidgetLayoutResource(R.layout.preference_external_action_icon)
@@ -336,5 +339,20 @@ open class SupervisionDashboardScreen :
         internal const val AVAILABLE_SUPERVISION_APPS_GROUP = "available_supervision_apps_group"
         internal const val AVAILABLE_PARENT_SUPERVISION_APPS_GROUP =
             "available_parent_supervision_apps_group"
+    }
+}
+
+private class SupervisionAppPreference(context: Context) : Preference(context, /* attrs= */ null) {
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        // Preferences are defaulting to "double tap to select". Manually
+        // replace the accessibility action to "double tap to activate"
+        // for a more meaningful content description.
+        ViewCompat.replaceAccessibilityAction(
+            holder.itemView,
+            AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_CLICK,
+            context.getString(R.string.supervision_click_action_content_description),
+            /* command= */ null,
+        )
     }
 }

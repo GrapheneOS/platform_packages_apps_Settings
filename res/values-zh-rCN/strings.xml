@@ -420,7 +420,7 @@
     <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"已添加面孔"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"需要设置"</string>
     <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"添加人脸"</string>
-    <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"面孔"</string>
+    <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"人脸"</string>
     <string name="security_settings_face_profile_preference_title_new" msgid="685550153608106166">"人脸（工作资料）"</string>
     <string name="private_space_face_unlock_title_new" msgid="2079622608951402509">"使用面孔解锁私密空间"</string>
     <string name="security_settings_face_enroll_education_title_unlock_disabled" msgid="8810954233979716906">"使用您的面孔进行身份验证"</string>
@@ -4148,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"状态栏"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"控制状态栏上的系统图标和通知图标"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"数字助理"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"在状态栏中显示数字助理"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"在屏幕顶部显示或隐藏默认数字助理的图标和更新"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"全部"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"仅限优先通知"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"无"</string>
@@ -4749,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{已允许 0 个应用}=1{已允许 1 个应用}other{已允许 # 个应用}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"删除"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"使用数据日志记录功能"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core 会在设备上的专用私密空间内处理数据，确保分享内容始终由您掌控。\n通过数据日志，您可以查看自己允许传出该空间以支持 AI 功能的数据\n\n"<annotation id="url">"详细了解 Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"受限"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"记录数据摘要，最多可记录 72 小时。建议用于查看重要详情。"</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"详细"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"记录详细的原始数据，最多可记录 12 小时。"</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"下载日志"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"主动协助"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"下载日志"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"摘要日志"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"查看摘要"</string>
@@ -4783,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"要切换到详细日志记录吗？"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"详细日志记录会捕获详尽的原始数据，其中可能包含敏感信息"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"切换"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"要关闭数据日志记录功能吗？"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"此操作会停止记录数据，并删除您当前的日志"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"关闭"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"查询摘要"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"发送到默认数字助理的 Private Compute Core 数据摘要。\n\n主动协助设置"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"已发送请求"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"响应"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"前台应用"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"默认数字助理"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{另外 <xliff:g id="COUNT_0">{count}</xliff:g> 项}other{另外 <xliff:g id="COUNT_1">{count}</xliff:g> 项}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"未知"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"执行者"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"条目类型"</string>
@@ -4811,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC 网关网络"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"主动协助"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"未设置"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"日志大小上限为 100 MB。系统会自动替换旧条目。\n\n最近条目时间：<xliff:g id="DATE_TIME">%1$s</xliff:g>\n文件大小：<xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"未记录任何日志条目"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"设置屏锁后才能继续"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"验证您的身份"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"点按唤醒"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"在屏幕上的任意位置点按两次即可唤醒设备"</string>
@@ -5034,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"每次都询问"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"在通话期间，无法更改这些设置。"</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"如果允许安装来自此来源的应用，可能会使您的设备和数据面临风险。"</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"安装应用"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"扭转两次即可打开相机"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"扭转手腕两次即可打开相机应用"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"显示大小"</string>
@@ -6207,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"卸载应用"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{过去 # 个月内安装的应用}other{过去 # 个月内安装的应用}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# 个多月前安装的应用}other{# 个多月前安装的应用}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"屏幕访问权限"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"宽高比"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果此应用的设计不适配您的<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，请试试在其他宽高比下查看此应用"</string>
@@ -6543,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"返回"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"可用的应用和服务"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"家长应用"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"在其他应用中打开"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"选择验证方法"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"您必须验证自己的家长身份"</string>
@@ -6740,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"您正在进行语音广播"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"收听者可以听到您的手机麦克风捕获的音频，但听不到您的通话"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”将不再管理“<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"配套设备"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"控制屏幕自动化操作等功能"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"跨设备屏幕自动化操作"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"允许使用场景感知型 AI 自动化功能"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"主动协助"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"同步场景数据以提供个性化服务"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"您的设备"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"跨设备屏幕自动化操作"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"手机解锁时允许访问"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 分钟"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 分钟"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 分钟"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 分钟"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分钟前"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"为了安全起见，此设备仅在您选择的时长内接受跨设备屏幕自动化操作请求。这可确保您的设备在不使用时仍受到保护。"</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"适用于汽车、电视和其他不支持生物识别验证的设备"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"跨设备屏幕自动化操作可协助您在设备处于锁定状态时处理各种任务。\n对于电视和汽车等不支持生物识别验证的设备，您可以设置为要求设备必须处于解锁状态。为了安全起见，您可以随时"<annotation id="link">"更改时间限制"</annotation>"。"</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"广播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"音频串流"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"点按即可在 LE 音频耳机上收听 Auracast"</string>
@@ -6776,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"音频串流已停止"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音频串流已结束"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"主动协助"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6790,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"使用主动协助"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"设备必须支持主动协助"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"此设备不支持主动协助"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

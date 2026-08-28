@@ -34,6 +34,9 @@ import android.content.Context;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
+import android.provider.Settings;
+
+import androidx.preference.SwitchPreference;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -160,6 +163,38 @@ public class AssociatedDeviceScreenAutomationControllerTest {
         assertThat(updatedAssociation.getTrustTypes()).asList().containsExactly(
                 CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
         );
+    }
+
+    @Test
+    public void getSummary_returnsFormattedSummary() {
+        Settings.Global.putString(
+                mContext.getContentResolver(), Settings.Global.DEVICE_NAME, "My Phone");
+        AssociationInfo associationInfo = new AssociationInfo.Builder(
+                1, 0, "com.android.settings")
+                .setDisplayName("My Watch")
+                .build();
+        mController.init(associationInfo);
+
+        assertThat(mController.getSummary().toString()).isEqualTo(
+                "Allow AI assistants on your My Watch to complete tasks on your locked My Phone");
+    }
+
+    @Test
+    public void updateState_updatesSummary() {
+        Settings.Global.putString(
+                mContext.getContentResolver(), Settings.Global.DEVICE_NAME, "My Phone");
+        AssociationInfo associationInfo = new AssociationInfo.Builder(1, 0,
+                "com.android.settings")
+                .setDisplayName("My Watch")
+                .build();
+        mController.init(associationInfo);
+        SwitchPreference preference = new SwitchPreference(mContext);
+
+        mController.updateState(preference);
+
+        assertThat(preference.getSummary().toString()).isEqualTo(
+                "Allow AI assistants on your My"
+                        + " Watch to complete tasks on your locked My Phone");
     }
 
     private AssociationInfo createAssociationInfo(int id, int[] trustTypes) {

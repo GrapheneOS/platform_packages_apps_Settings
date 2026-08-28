@@ -146,6 +146,11 @@
     <string name="set_primary_sim_mobile_data_precondition" translatable="false">The device must have multiple active SIMs to select a primary mobile data preference.</string>
     <string name="enable_2g_network_protection_preconditions" translatable="false">The device must support 2G network mode and a valid SIM must be present.</string>
     <string name="enable_2g_network_protection_set_preconditions" translatable="false">2G protection settings cannot be changed while airplane mode is on, restricted by work policy, or when preferred network mode is 2G only.</string>
+    <string name="require_cellular_encryption_preconditions" translatable="false">The device must support null cipher and integrity controls, and the feature must be enabled by device configuration.</string>
+    <string name="require_cellular_encryption_set_preconditions" translatable="false">Cellular encryption settings cannot be changed while airplane mode is on.</string>
+    <string name="enable_vo5g_preconditions" translatable="false">The device and carrier must support Voice over 5G (Vo5G / VoNR) and a valid SIM must be present.</string>
+    <string name="enable_vo5g_set_preconditions" translatable="false">Voice over 5G settings cannot be changed while in a call or when airplane mode is on.</string>
+    <string name="enable_app_data_usage_list_preconditions" translatable="false">The device must support mobile data and a valid SIM must be present.</string>
     <string name="sensor_toggle_unsupported" translatable="false">This device does not support hardware toggles for this sensor.</string>
     <string name="safety_source_unavailable" translatable="false">These settings are not supported.</string>
     <string name="content_capture_unavailable" translatable="false">This feature is not available on your device or has been disabled by your administrator.</string>
@@ -177,6 +182,8 @@
     <string name="screen_resolution_unsupported" translatable="false">Screen resolution configuration is not supported on this device.</string>
     <string name="one_handed_mode_preconditions" translatable="false">This device must support One-handed mode.</string>
     <string name="one_handed_mode_unsupported" translatable="false">This device does not support One-handed mode.</string>
+    <string name="one_handed_mode_shortcut_preconditions" translatable="false">One-handed mode must be enabled.</string>
+    <string name="one_handed_mode_swipe_down_preconditions" translatable="false">One-handed mode must be enabled and gesture navigation must be active.</string>
     <string name="one_handed_mode_shortcut_switch_disabled" translatable="false">One-handed mode is not enabled.</string>
     <string name="one_handed_mode_swipe_down_disabled_3_button" translatable="false">One-handed mode swipe behavior not available in 3-button navigation mode.</string>
     <string name="daltonizer_mode_selector_preconditions" translatable="false">Color correction must be on.</string>
@@ -219,6 +226,9 @@
     <string name="app_archived_invalid_state" translatable="false">The app is archived.</string>
     <string name="has_account_precondition" translatable="false">The device must have a valid account.</string>
     <string name="physical_keyboard_precondition" translatable="false">Physical keyboard must be attached.</string>
+    <string name="physical_keyboard_settings_precondition" translatable="false">Physical keyboard must be attached to access physical keyboard settings.</string>
+    <string name="keyboard_repeat_keys_precondition" translatable="false">Physical keyboard must be attached to access keyboard repeat keys.</string>
+    <string name="physical_keyboard_layout_picker_precondition" translatable="false">Physical keyboard must be attached to access keyboard layout picker.</string>
     <string name="keyboard_repeat_keys_unsupported" translatable="false">Keyboard repeat keys are not supported without a physical keyboard.</string>
     <string name="android_os_verification_precondition" translatable="false">Requires OEM support for Android OS verification.</string>
     <string name="android_os_verification_unsupported" translatable="false">This device does not support Android OS verification.</string>

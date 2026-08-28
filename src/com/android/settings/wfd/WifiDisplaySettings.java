@@ -41,11 +41,14 @@ import android.provider.Settings;
 import android.text.TextUtils;
 import android.util.Slog;
 import android.util.TypedValue;
+import android.companion.virtualdevice.flags.Flags;
+import android.view.LayoutInflater;
 import android.view.Menu;
 import android.view.MenuInflater;
 import android.view.MenuItem;
 import android.view.View;
 import android.view.View.OnClickListener;
+import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ImageView;
@@ -157,6 +160,17 @@ public final class WifiDisplaySettings extends SettingsPreferenceFragment implem
     @Override
     public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {
         return WifiDisplayScreen.KEY;
+    }
+
+    @Override
+    public void onViewCreated(View view, Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        if (Flags.supportSingleAppMirroring() && view instanceof ViewGroup) {
+            ViewGroup root = (ViewGroup) view;
+            View consentFooter = LayoutInflater.from(getContext()).inflate(
+                    R.layout.wifi_display_pinned_consent, root, false);
+            root.addView(consentFooter);
+        }
     }
 
     @Override

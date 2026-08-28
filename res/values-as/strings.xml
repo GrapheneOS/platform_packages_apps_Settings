@@ -851,14 +851,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"পিন"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"পাছৱৰ্ড"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"স্ক্ৰীন লক আঁতৰাবনে?"</string>
-    <!-- no translation found for unlock_disable_warning_content_screen_lock (8534589430106176774) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face (9029239202673647070) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_fingerprint (8342084937771346033) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (8654116998283779520) -->
-    <skip />
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"যদি আপুনি আপোনাৰ স্ক্ৰীন লক আঁতৰায়, অন্য লোকৰ বাবে আপোনাৰ ডেটা এক্সেছ কৰাটো সহজ হৈ পৰিব পাৰে।\n\nবিশ্বাসযোগ্যতা প্ৰমাণীকৰণৰ প্ৰয়োজন হোৱা সুবিধাসমূহ আৰু এপ্‌সমূহে সঠিকভাৱে কাম নকৰিবও পাৰে। এইসমূহত চুৰি প্ৰতিৰোধী, আপোনাৰ ৱালেট বা স্পৰ্শহীন পৰিশোধৰ দৰে সুবিধাসমূহ অন্তৰ্ভুক্ত হ’ব পাৰে।"</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"যদি আপুনি আপোনাৰ স্ক্ৰীন লক আঁতৰায়, ফে’চ আনলকৰ সুবিধাটো অফ কৰা হ’ব। অন্য লোকৰ বাবে আপোনাৰ ডেটা এক্সেছ কৰাটো সহজ হৈ পৰিব পাৰে।\n\nচুৰি প্ৰতিৰোধী, আপোনাৰ ৱালেট বা স্পৰ্শহীন পৰিশোধৰ দৰে বিশ্বাসযোগ্যতা প্ৰমাণীকৰণৰ প্ৰয়োজন হোৱা সুবিধাসমূহ আৰু এপ্‌সমূহে সঠিকভাৱে কাম নকৰিবও পাৰে।"</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"যদি আপুনি আপোনাৰ স্ক্ৰীন লক আঁতৰায়, ফিংগাৰপ্ৰিণ্ট আনলকৰ সুবিধাটো অফ কৰা হ’ব। অন্য লোকৰ বাবে আপোনাৰ ডেটা এক্সেছ কৰাটো সহজ হৈ পৰিব পাৰে।\n\nচুৰি প্ৰতিৰোধী, আপোনাৰ ৱালেট বা স্পৰ্শহীন পৰিশোধৰ দৰে বিশ্বাসযোগ্যতা প্ৰমাণীকৰণৰ প্ৰয়োজন হোৱা সুবিধাসমূহ আৰু এপ্‌সমূহে সঠিকভাৱে কাম নকৰিবও পাৰে।"</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"যদি আপুনি আপোনাৰ স্ক্ৰীন লক আঁতৰায়, ফে’চ আৰু ফিংগাৰপ্ৰিণ্ট আনলকৰ সুবিধা অফ কৰা হ’ব। অন্য লোকৰ বাবে আপোনাৰ ডেটা এক্সেছ কৰাটো সহজ হৈ পৰিব পাৰে।\n\nচুৰি প্ৰতিৰোধী, আপোনাৰ ৱালেট বা স্পৰ্শহীন পৰিশোধৰ দৰে বিশ্বাসযোগ্যতা প্ৰমাণীকৰণৰ প্ৰয়োজন হোৱা সুবিধাসমূহ আৰু এপ্‌সমূহে সঠিকভাৱে কাম নকৰিবও পাৰে।"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"প্ৰ\'ফাইল সুৰক্ষা আঁতৰাবনে?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"আপোনাৰ স্ক্ৰীন লক অবিহনে ডিভাইচ সুৰক্ষা সুবিধাসমূহে কাম নকৰিব।"</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"আপোনাৰ স্ক্ৰীন লকৰ অবিহনে ডিভাইচৰ সুৰক্ষা সম্পৰ্কীয় সুবিধাসমূহে কাম নকৰিব।<xliff:g id="EMPTY_LINE">
@@ -1591,12 +1587,9 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"নিশ্চিত কৰক"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"বাতিল কৰক"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Password Managerত পিন ছেভ কৰক"</string>
-    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
-    <skip />
+    <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"ছিমৰ পিন ছেভ কৰা হৈছে"</string>
+    <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"পাছৱৰ্ড পৰিচালকৰ প্ৰয়োজন"</string>
+    <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"ছিমৰ পিন ছেভ কৰিব নোৱাৰি"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"ছিমৰ সুৰক্ষাৰ ছেটিং"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"ছিম পিনৰ প্ৰয়োজন"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ই-ছিমৰ পিনৰ প্ৰয়োজন"</string>
@@ -1607,8 +1600,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"ছিমৰ পিন চাওক"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"আপোনাৰ ডিভাইচে ছেট কৰা পিনটো চাওক"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"আপোনাৰ ছিমখন এতিয়া সুৰক্ষিত"</string>
-    <!-- no translation found for sim_platform_managed_pin_value (7464572521257954461) -->
-    <skip />
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"আপোনাৰ ছিমখন পিন <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>ৰ দ্বাৰা সুৰক্ষিত।\n\nআপুনি যিকোনো সময়তে ছিমৰ সুৰক্ষাৰ ছেটিঙত পিনটো চাব পাৰে। আপুনি আপোনাৰ ডিভাইচটো এক্সেছ কৰিব নোৱৰা পৰিস্থিতিৰ ক্ষেত্ৰত এটা লিখিত প্ৰতিলিপি এক সুৰক্ষিত স্থানত ৰখাটো চুপাৰিছ কৰা হয়।\n\nআপুনি ছিমৰ পিনটো আপোনাৰ পাছৱৰ্ড পৰিচালকতো ছেভ কৰিব পাৰে। মন কৰিব যে আপোনাক Settingsৰ বাবে পাছৱৰ্ড হিচাপে পিনটো ছেভ কৰিবলৈ কোৱা হ’ব আৰু আপোনাক প্ৰয়োজন হ’লে পিনটো প্ৰতিলিপি কৰিব লাগিব।"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"পিন লাভ কৰিব পৰা নগ’ল"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> ছিমৰ পিন"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"পিন: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nকাৰোৰে সৈতে এই পিনটো শ্বেয়াৰ নকৰিব।"</string>
@@ -4156,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"স্থিতি দণ্ড"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"স্থিতি দণ্ডত ছিষ্টেম আৰু জাননীৰ চিহ্ন নিয়ন্ত্ৰণ কৰক"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"ডিজিটেল সহায়ক"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"স্থিতি দণ্ডত ডিজিটেল সহায়ক"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"আপোনাৰ স্ক্ৰীনৰ একেবাৰে ওপৰত আপোনাৰ ডিফ’ল্ট ডিজিটেল সহায়কৰ পৰা চিহ্ন আৰু আপডে’ট দেখুৱাওক অথবা লুকুৱাওক"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"আটাইবোৰ"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"কেৱল গুৰুত্বপূৰ্ণ"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"নাই"</string>
@@ -4757,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{০ টা এপৰ অনুমতি দিয়া হৈছে}=1{১ টা এপৰ অনুমতি দিয়া হৈছে}one{# টা এপৰ অনুমতি দিয়া হৈছে}other{# টা এপৰ অনুমতি দিয়া হৈছে}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"মচক"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"ডেটা লগিং ব্যৱহাৰ কৰক"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Coreএ আপোনাৰ ডিভাইচত এক ব্যক্তিগত, সমৰ্পিত স্পে’চত ডেটা প্ৰক্ৰিয়াকৰণ কৰে, যাৰ ফলত কি শ্বেয়াৰ কৰা হয় সেইটোৰ নিয়ন্ত্ৰণ আপোনাৰ হাতত থাকে।\nডেটা লগ কৰাটোৱে আপোনাক AI সুবিধাসমূহ সঞ্চালন কৰিবলৈ এই স্পে’চৰ পৰা বাহিৰলৈ যাবলৈ অনুমতি দিয়া ডেটা পৰ্যালোচনা কৰিবলৈ দিয়ে \n\n "<annotation id="url">"Private Compute Coreৰ বিষয়ে অধিক জানক"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"সীমিত"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"৭২ ঘণ্টা পৰ্যন্ত ডেটাৰ সাৰাংশ লগ কৰে। আৱশ্যকীয় সবিশেষ পৰ্যালোচনা কৰাৰ বাবে চুপাৰিছ কৰা হয়।"</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"সবিশেষপূৰ্ণ"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"১২ ঘণ্টা পৰ্যন্ত বিস্তৃত অসম্পাদিত ডেটা লগ কৰে।"</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"লগ ডাউনল’ড কৰক"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"সক্ৰিয় সহায়"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"লগ ডাউনল’ড কৰক"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"সাৰাংশৰ লগ"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"সাৰাংশ চাওক"</string>
@@ -4791,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"সবিশেষপূৰ্ণভাৱে লগ কৰালৈ সলনি কৰিবনে?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"সবিশেষপূৰ্ণভাৱে লগ কৰাটোৱে সম্পূৰ্ণৰূপে অপৰিশোধিত ডেটা কেপচাৰ কৰে, য’ত সংবেদনশীল তথ্য থাকিব পাৰে"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"সলনি কৰক"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"ডেটা লগ কৰাটো অফ কৰিবনে?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"এইটোৱে ডেটা লগ কৰাটো বন্ধ কৰিব আৰু আপোনাৰ বৰ্তমানৰ লগসমূহ মচি পেলোৱা হ’ব"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"অফ কৰক"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"কুৱেৰীৰ সাৰাংশ"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"আপোনাৰ ডিফ’ল্ট ডিজিটেল সহায়কৰ বাবে Private Compute Coreৰ পৰা পঠিওৱা ডেটাৰ সাৰাংশ।\n\nসক্ৰিয় সহায়ৰ ছেটিং"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"অনুৰোধ পঠিওৱা হৈছে"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"সঁহাৰি"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"অগ্ৰভূমিৰ এপ্‌"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"ডিফ’ল্ট ডিজিটেল সহায়ক"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{আৰু <xliff:g id="COUNT_0">{count}</xliff:g> টা বস্তু}one{আৰু <xliff:g id="COUNT_1">{count}</xliff:g> টা বস্তু}other{আৰু <xliff:g id="COUNT_1">{count}</xliff:g> টা বস্তু}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"অজ্ঞাত"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"অভিনেতা"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"প্ৰৱিষ্টিৰ প্ৰকাৰ"</string>
@@ -4819,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCCৰ গে’টৱে’ নেটৱৰ্ক"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"সক্ৰিয় সহায়"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"আনছেট কৰক"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"লগৰ সৰ্বোচ্চ আকাৰ হৈছে ১০০ এমবি। পুৰণি প্ৰৱিষ্টিসমূহ স্বয়ংক্ৰিয়ভাৱে সলনি কৰা হয়।\n\nঅন্তিম প্ৰৱিষ্টি: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nফাইলৰ আকাৰ: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"কোনো লগৰ প্ৰৱিষ্টি ৰেকৰ্ড কৰা হোৱা নাই"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"০ B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"অব্যাহত ৰাখিবলৈ এটা স্ক্ৰীন লক ছেট কৰক"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"এয়া আপুনিয়েই বুলি সত্যাপন কৰক"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"জাগ্ৰত কৰিবলৈ টিপক"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ডিভাইচটোক সাৰ পোৱাবলৈ স্ক্ৰীনৰ যিকোনো স্থানত দুবাৰ টিপক"</string>
@@ -5042,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"প্ৰতিবাৰতে সোধক"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"সক্ৰিয় কল চলি থকাৰ সময়ত এই ছেটিংসমূহ সলনি কৰিব নোৱাৰি।"</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"এই উৎসটোক এপ্‌ ইনষ্টল কৰিবলৈ অনুমতি দিলে আপোনাৰ ডিভাইচ আৰু ডেটা বিপদাপন্ন হ’ব পাৰে।"</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"এপ্‌ ইনষ্টল কৰক"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"কেমেৰা খুলিবলৈ দুবাৰ ঘূৰাওক"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"মণিবন্ধ দুবাৰ ঘুৰাই কেমেৰা এপ্ খোলক"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"ডিছপ্লে’ৰ আকাৰ"</string>
@@ -6215,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"এপ্‌ আনইনষ্টল কৰক"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}one{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}other{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}one{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}other{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"স্ক্ৰীনৰ এক্সেছ"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"আকাৰৰ অনুপাত"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"এই এপ্‌টো চাবলৈ এটা আকাৰৰ অনুপাত ব্যৱহাৰ কৰি চাওক যদি এইটো আপোনাৰ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>ৰ সৈতে মিলাকৈ ডিজাইন কৰা হোৱা নাই"</string>
@@ -6551,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"উভতি যাওক"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"উপলব্ধ এপ্‌ আৰু সেৱা"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"আপোনাৰ অভিভাৱকৰ এপ্‌সমূহ"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"অন্য এটা এপত খোলে"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"এটা সত্যাপনৰ পদ্ধতি বাছনি কৰক"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"আপুনি এগৰাকী অভিভাৱক বুলি সত্যাপন কৰিবই লাগিব"</string>
@@ -6731,17 +6711,12 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"আপোনাৰ ডিভাইচৰ মাইক্ৰ’ফ’নৰ জৰিয়তে নিকটৱৰ্তী ব্যৱহাৰকাৰীসকললৈ আপোনাৰ ভইচ সম্প্ৰচাৰ কৰক"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ব্যক্তিগত চেনেল"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"এইটো অন কৰিলে ব্যৱহাৰকাৰীসকলে এটা পাছৱৰ্ড দিব লাগিব"</string>
-    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
-    <skip />
-    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
-    <skip />
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"সম্প্ৰচাৰৰ নাম"</string>
+    <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"সম্প্ৰচাৰৰ নাম মচক"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"পাছৱৰ্ড"</string>
-    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
-    <skip />
+    <string name="auracast_mic_clear_password" msgid="1355933941309578461">"পাছৱৰ্ড মচক"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"ডিভাইচৰ মাইক"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"তাঁৰযুক্ত মাইক"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"ভইচৰ সম্প্ৰচাৰ"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"আপোনাৰ পাছৱৰ্ডটোত ৪–১৬ টা বৰ্ণসংখ্যা থাকিবই লাগিব আৰু সেইটোত কেৱল বৰ্ণ, সংখ্যা আৰু চিহ্ন ব্যৱহাৰ কৰিব পাৰি"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"সম্প্ৰচাৰ আৰম্ভ কৰক"</string>
@@ -6753,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"আপুনি আপোনাৰ ভইচ সম্প্ৰচাৰ কৰি আছে"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"শ্ৰোতাসকলে আপোনাৰ ফ’নৰ মাইকে কেপচাৰ কৰা অডিঅ’ শুনিব পাৰে কিন্তু আপোনাৰ কলসমূহ শুনিব নোৱাৰে"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> এপ্লিকেশ্বনে আৰু <xliff:g id="DEVICE_NAME">%2$s</xliff:g> পৰিচালনা নকৰে"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"সহযোগী ডিভাইচ"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"স্ক্ৰীন অট’মেশ্বনৰ দৰে সুবিধাসমূহ নিয়ন্ত্ৰণ কৰক"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ক্ৰছ-ডিভাইচৰ স্ক্ৰীন অট’মেশ্বন"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"প্ৰসংগ সচেতন AI অট’মেশ্বনৰ অনুমতি দিয়ক"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"সক্ৰিয় সহায়"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ব্যক্তিগতকৃত সেৱাৰ বাবে প্ৰসংগ ডেটা ছিংক কৰক"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"আপোনাৰ ডিভাইচ"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"ক্ৰছ-ডিভাইচ স্ক্ৰীন অট’মেশ্বন"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"যদি ফ’নটো আনলক কৰা হৈছে, এক্সেছৰ অনুমতি দিয়ক"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"৫ মিনিট"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"১০ মিনিট"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"৩০ মিনিট"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"৬০ মিনিট"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d মিনিট পূৰ্বে"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"সুৰক্ষাৰ বাবে, এই ডিভাইচটোৱে কেৱল আপুনি বাছনি কৰা সময় অৱধিৰ ভিত্তিত ক্ৰছ-ডিভাইচ স্ক্ৰীন অট’মেশ্বনৰ অনুৰোধ গ্ৰহণ কৰে। এইটোৱে নিশ্চিত কৰে যে সক্ৰিয় ব্যৱহাৰত নথকাৰ সময়ত আপোনাৰ ডিভাইচটো সুৰক্ষিত হৈ থাকে।"</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"বায়’মেট্ৰিক প্ৰমাণীকৰণ নথকা বাহন, টিভি আৰু অন্য ডিভাইচৰ ক্ষেত্ৰত প্ৰযোজ্য"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"ক্ৰছ-ডিভাইচ স্ক্ৰীন অট’মেশ্বনে আপোনাৰ ডিভাইচটো লক হৈ থাকিলেও আপোনাক সেইটোত কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰে।\nকিছুমান টিভি আৰু বাহনৰ দৰে বায়’মেট্ৰিক প্ৰমাণীকৰণ নথকা ডিভাইচৰ বাবে, আপুনি আপোনাৰ ডিভাইচটো আনলক কৰাৰ প্ৰয়োজন হ’ব পাৰে। আপোনাৰ সুৰক্ষাৰ বাবে, আপুনি যিকোনো সময়তে "<annotation id="link">"সময়ৰ সীমা সলনি কৰিব"</annotation>" পাৰে।"</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"সম্প্ৰচাৰৰ আইডি: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"অডিঅ’ ষ্ট্ৰীম"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE অডিঅ’ ইয়েৰবাডত Auracast শুনিবলৈ টিপক"</string>
@@ -6789,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"অডিঅ’ ষ্ট্ৰীম বন্ধ হৈছে"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"অডিঅ’ ষ্ট্ৰীম শেষ হৈছে"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"সক্ৰিয় সহায়"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6803,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"সক্ৰিয় সহায় সুবিধাটো ব্যৱহাৰ কৰক"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"ডিভাইচটোৱে সক্ৰিয় সহায় সুবিধাটো সমৰ্থন কৰিবই লাগিব"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"এই ডিভাইচটোত সক্ৰিয় সহায়ৰ সুবিধাটো উপলব্ধ নহয়"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

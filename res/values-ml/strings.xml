@@ -4148,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"സ്‌റ്റാറ്റസ് ബാർ"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"സ്റ്റാറ്റസ് ബാറിലെ സിസ്റ്റം, അറിയിപ്പ് ഐക്കണുകൾ നിയന്ത്രിക്കുക"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"ഡിജിറ്റൽ അസിസ്‌റ്റന്റ്"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"സ്റ്റാറ്റസ് ബാറിലെ ഡിജിറ്റൽ അസിസ്‌റ്റന്റ്"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"നിങ്ങളുടെ സ്ക്രീനിന്റെ മുകളിൽ ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റിൽ നിന്നുള്ള ഐക്കണും അപ്ഡേറ്റുകളും കാണിക്കുകയോ മറയ്ക്കുകയോ ചെയ്യുക"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"എല്ലാം"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"മുൻഗണന മാത്രം"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"ഒന്നുമില്ല"</string>
@@ -4749,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 ആപ്പുകൾക്ക് അനുവാദം നൽകി}=1{ഒരു ആപ്പിന് അനുവാദം നൽകി}other{# ആപ്പുകൾക്ക് അനുവാദം നൽകി}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"ഇല്ലാതാക്കുക"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"ഡാറ്റാ ലോഗിംഗ് ഉപയോഗിക്കുക"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"ഉപകരണത്തിലെ സ്വകാര്യമായ പ്രത്യേക ഇടത്തിൽ \'Private Compute Core\' ഡാറ്റ പ്രോസസ് ചെയ്യുന്നു, പങ്കിടുന്നവയുടെ നിയന്ത്രണം നിങ്ങൾക്കാണ്.\nഡാറ്റ ലോഗിംഗ് വഴി, AI ഫീച്ചറുകൾക്കായി പുറത്തുപോകാൻ അനുവദിച്ച ഡാറ്റ അവലോകനം ചെയ്യാം\n\n "<annotation id="url">"Private Compute Core-നെ കുറിച്ച് അറിയൂ"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"പരിമിതം"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"72 മണിക്കൂർ വരെ സംഗ്രഹം ലോഗ് ചെയ്യുന്നു. അവശ്യവിവരങ്ങളുടെ അവലോകനത്തിന് ഉചിതം."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"വിശദമായത്"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"12 മണിക്കൂർ വരെ വിശദമായ റോ ഡാറ്റ ലോഗ് ചെയ്യുന്നു."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"ലോഗുകൾ ഡൗൺലോഡ് ചെയ്യുക"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"സ്മാർട്ട് അസിസ്റ്റൻസ്"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"ലോഗുകൾ ഡൗൺലോഡ് ചെയ്യുക"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"സംഗ്രഹ ലോഗുകൾ"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"സംഗ്രഹം കാണുക"</string>
@@ -4783,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"വിശദമായ ലോഗിംഗിലേക്ക് മാറണോ?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"വിശദമായ ലോഗിംഗ്, സൂക്ഷ്‌മമായി കൈകാര്യം ചെയ്യേണ്ട വിവരങ്ങൾ ഉൾപ്പെട്ടേക്കാവുന്ന സമഗ്രമായ റോ ഡാറ്റ പകർത്തുന്നു"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"മാറുക"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"ഡാറ്റാ ലോഗിംഗ് ഓഫാക്കണോ?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"ഇത് ഡാറ്റ ലോഗ് ചെയ്യുന്നത് അവസാനിപ്പിക്കുകയും നിങ്ങളുടെ നിലവിലുള്ള ലോഗുകൾ ഇല്ലാതാക്കുകയും ചെയ്യും"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"ഓഫാക്കുക"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"ചോദ്യ സംഗ്രഹം"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Private Compute Core-ൽ നിന്ന് ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റിലേക്ക് കൈമാറുന്ന ഡാറ്റയുടെ സംഗ്രഹം.\n\nസ്‌മാർട്ട് അസിസ്റ്റൻസ് ക്രമീകരണം"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"അഭ്യർത്ഥന അയച്ചു"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"പ്രതികരണം"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"ഫോർഗ്രൗണ്ട് ആപ്പ്"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റ്"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{<xliff:g id="COUNT_0">{count}</xliff:g> ഇനം കൂടി}other{<xliff:g id="COUNT_1">{count}</xliff:g> ഇനങ്ങൾ കൂടി}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"അജ്ഞാതം"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"ആക്ടർ"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"എൻട്രി തരം"</string>
@@ -4811,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC ഗേറ്റ്‌വേ നെറ്റ്‌വർക്ക്"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"സ്മാർട്ട് അസിസ്റ്റൻസ്"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"സജ്ജീകരിച്ചത് മാറ്റി"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"പരമാവധി ലോഗ് വലുപ്പം 100 MB ആണ്. പഴയ എൻട്രികൾ സ്വയമേവ റീപ്ലെയ്‌സ് ചെയ്യും.\n\nഅവസാന എൻട്രി: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nഫയൽ വലുപ്പം: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ലോഗ് എൻട്രികളൊന്നും റെക്കോർഡ് ചെയ്തിട്ടില്ല"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"തുടരാൻ ഒരു സ്ക്രീൻ ലോക്ക് സജ്ജീകരിക്കുക"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"ഇത് നിങ്ങളാണെന്ന് പരിശോധിച്ചുറപ്പിക്കുക"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"സജീവമാക്കാൻ ടാപ്പുചെയ്യുക"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ഉപകരണം സജീവമാക്കാൻ സ്‌ക്രീനിലെവിടെയെങ്കിലും ഡബിൾ ടാപ്പ് ചെയ്യുക"</string>
@@ -5034,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"എല്ലായ്‌പ്പോഴും ചോദിക്കുക"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"സജീവമായ കോളിനിടെ ഈ ക്രമീകരണം മാറ്റാനാകില്ല."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"ആപ്പുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ ഈ ഉറവിടത്തെ അനുവദിക്കുന്നത് നിങ്ങളുടെ ഉപകരണത്തെയും ഡാറ്റയെയും അപകടത്തിലാക്കിയേക്കാം."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"ആപ്പുകൾ ഇൻസ്റ്റാൾ ചെയ്യുക"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"ക്യാമറയ്ക്കായി രണ്ടുതവണ തിരിക്കുക"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"നിങ്ങളുടെ കൈത്തണ്ട രണ്ടുപ്രാവശ്യം തിരിച്ചുകൊണ്ട് Camera ആപ്പ് തുറക്കുക"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"ഡിസ്പ്ലേ വലുപ്പം"</string>
@@ -6207,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"ആപ്പ് അൺഇൻസ്‌റ്റാൾ ചെയ്യുക"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{കഴിഞ്ഞ # മാസത്തിനിടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ}other{കഴിഞ്ഞ # മാസത്തിനിടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# മാസത്തിന് മുമ്പ് ഇൻസ്‌റ്റാൾ ചെയ്ത ആപ്പുകൾ}other{# മാസത്തിന് മുമ്പ് ഇൻസ്‌റ്റാൾ ചെയ്ത ആപ്പുകൾ}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"സ്ക്രീൻ ആക്സസ്"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"വീക്ഷണ അനുപാതം"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ഈ ആപ്പ് നിങ്ങളുടെ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> എന്നതിന് അനുയോജ്യമായ രീതിയിലല്ല രൂപകൽപ്പന ചെയ്‌തിരിക്കുന്നതെങ്കിൽ, അത് കാണാൻ ഒരു പുതിയ വീക്ഷണ അനുപാതം പരീക്ഷിച്ച് നോക്കൂ"</string>
@@ -6543,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"മടങ്ങുക"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ലഭ്യമായ ആപ്പുകളും സേവനങ്ങളും"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"നിങ്ങളുടെ പേരന്റ് ആപ്പുകൾ"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"മറ്റൊരു ആപ്പിൽ തുറക്കുന്നു"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ഒരു പരിശോധിച്ചുറപ്പിക്കൽ രീതി തിരഞ്ഞെടുക്കുക"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"നിങ്ങൾ രക്ഷിതാവാണെന്ന് പരിശോധിച്ചുറപ്പിക്കണം"</string>
@@ -6740,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"നിങ്ങളുടെ വോയ്‌സ് ബ്രോഡ്കാസ്റ്റ് ചെയ്യുന്നു"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"ഫോൺ മൈക്കിലൂടെ റെക്കോർഡ് ചെയ്യുന്ന ശബ്ദം ശ്രോതാക്കൾക്ക് കേൾക്കാനാകും, എന്നാൽ നിങ്ങളുടെ ഫോൺ കോളുകൾ അവർക്ക് കേൾക്കാൻ കഴിയില്ല"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ആപ്പ് ഇനി <xliff:g id="DEVICE_NAME">%2$s</xliff:g> മാനേജ് ചെയ്യില്ല"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"കമ്പാനിയൻ ഉപകരണങ്ങൾ"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"സ്ക്രീൻ ഓട്ടോമേഷൻ പോലുള്ള ഫീച്ചറുകൾ നിയന്ത്രിക്കുക"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ക്രോസ്-ഡിവൈസ് സ്ക്രീൻ ഓട്ടോമേഷൻ"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"കോൺടെക്സ്റ്റ് അധിഷ്ഠിത AI ഓട്ടോമേഷൻ അനുവദിക്കുക"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"സ്മാർട്ട് അസിസ്റ്റൻസ്"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"വ്യക്തിഗത സേവനത്തിന് സന്ദർഭ ഡാറ്റ സമന്വയിപ്പിക്കൂ"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"നിങ്ങളുടെ ഉപകരണങ്ങൾ"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"ക്രോസ്-ഡിവൈസ് സ്ക്രീൻ ഓട്ടോമേഷൻ"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"ഫോൺ അൺലോക്ക് ചെയ്താൽ ആക്‌സസ് അനുവദിക്കുക"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 മിനിറ്റ്"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 മിനിറ്റ്"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 മിനിറ്റ്"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 മിനിറ്റ്"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d മിനിറ്റ് മുമ്പ്"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"സുരക്ഷയ്ക്കായി, നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന സമയ ദൈർഘ്യത്തിന്റെ അടിസ്ഥാനത്തിലുള്ള ക്രോസ്-ഡിവൈസ് സ്ക്രീൻ ഓട്ടോമേഷൻ അഭ്യർത്ഥനകൾ മാത്രമേ ഈ ഉപകരണം സ്വീകരിക്കൂ. സജീവമായി ഉപയോഗിക്കാത്തപ്പോൾ നിങ്ങളുടെ ഉപകരണത്തിന്റെ പരിരക്ഷ ഇത് ഉറപ്പാക്കുന്നു."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"വാഹനങ്ങൾ, ടിവികൾ, ബയോമെട്രിക് പരിശോധിച്ചുറപ്പിക്കൽ ഇല്ലാത്ത മറ്റ് ഉപകരണങ്ങൾ എന്നിവയ്ക്ക് ബാധകമാണ്"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"ഉപകരണം ലോക്ക് ചെയ്തിരിക്കുമ്പോൾ പോലും അതിലെ ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ ക്രോസ്-ഡിവൈസ് സ്ക്രീൻ ഓട്ടോമേഷൻ നിങ്ങളെ സഹായിക്കുന്നു.\nചില ടിവികളും വാഹനങ്ങളും പോലെ ബയോമെട്രിക് പരിശോധിച്ചുറപ്പിക്കൽ ഇല്ലാത്ത ഉപകരണങ്ങൾക്ക്, നിങ്ങളുടെ ഉപകരണം അൺലോക്ക് ചെയ്യാനുള്ള ഓപ്ഷൻ പ്രവർത്തനക്ഷമമാക്കാം. നിങ്ങളുടെ സുരക്ഷയ്ക്കായി, നിങ്ങൾക്ക് ഏതുസമയത്തും "<annotation id="link">"സമയ പരിധി മാറ്റാം"</annotation>"."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ബ്രോഡ്കാസ്റ്റ് ഐഡി: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"ഓഡിയോ സ്ട്രീമുകൾ"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ഓഡിയോ ഇയർ ബഡുകളിലൂടെ Auracast കേൾക്കാൻ ടാപ്പ് ചെയ്യുക"</string>
@@ -6776,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ഓഡിയോ സ്ട്രീം നിർത്തി"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ഓഡിയോ സ്ട്രീം അവസാനിച്ചു"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"സ്മാർട്ട് അസിസ്റ്റൻസ്"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6790,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"സ്മാർട്ട് അസിസ്റ്റൻസ് ഉപയോഗിക്കുക"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"ഉപകരണം, സ്മാർട്ട് അസിസ്റ്റൻസിനെ പിന്തുണയ്ക്കണം"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"ഈ ഉപകരണത്തിൽ സ്മാർട്ട് അസിസ്റ്റൻസ് ലഭ്യമല്ല"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

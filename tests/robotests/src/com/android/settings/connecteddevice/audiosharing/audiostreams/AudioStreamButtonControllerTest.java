@@ -30,6 +30,7 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
+import static org.robolectric.Shadows.shadowOf;
 
 import android.app.settings.SettingsEnums;
 import android.bluetooth.BluetoothAdapter;
@@ -37,8 +38,10 @@ import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeBroadcastAssistant;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
+import android.bluetooth.BluetoothProfile;
 import android.bluetooth.BluetoothStatusCodes;
 import android.content.Context;
+import android.os.Looper;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.view.View;
 
@@ -50,8 +53,13 @@ import com.android.settings.R;
 import com.android.settings.connecteddevice.audiosharing.audiostreams.testshadows.ShadowAudioStreamsHelper;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
+import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settings.testutils.shadow.ShadowThreadUtils;
+import com.android.settingslib.bluetooth.BluetoothEventManager;
+import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
+import com.android.settingslib.bluetooth.LocalBluetoothManager;
+import com.android.settingslib.bluetooth.LocalBluetoothProfile;
 import com.android.settingslib.core.lifecycle.Lifecycle;
 import com.android.settingslib.widget.ActionButtonsPreference;
 
@@ -77,6 +85,7 @@ import java.util.concurrent.Executor;
 @RunWith(RobolectricTestRunner.class)
 @Config(
         shadows = {
+            ShadowBluetoothUtils.class,
             ShadowThreadUtils.class,
             ShadowAudioStreamsHelper.class,
             ShadowBluetoothAdapter.class,
@@ -88,12 +97,15 @@ public class AudioStreamButtonControllerTest {
     private static final int BROADCAST_ID = 1;
     private static final int SOURCE_ID = 2;
     private final Context mContext = ApplicationProvider.getApplicationContext();
+    @Mock private LocalBluetoothManager mLocalBtManager;
+    @Mock private BluetoothEventManager mEventManager;
     @Mock private AudioStreamsHelper mAudioStreamsHelper;
     @Mock private PreferenceScreen mScreen;
     @Mock private BluetoothLeBroadcastReceiveState mBroadcastReceiveState;
     @Mock private LocalBluetoothLeBroadcastAssistant mAssistant;
     @Mock private ActionButtonsPreference mPreference;
     @Mock private BluetoothDevice mSourceDevice;
+    @Mock private CachedBluetoothDevice mCachedDevice;
     private Lifecycle mLifecycle;
     private LifecycleOwner mLifecycleOwner;
     private FakeFeatureFactory mFeatureFactory;
@@ -109,13 +121,18 @@ public class AudioStreamButtonControllerTest {
                 BluetoothStatusCodes.FEATURE_SUPPORTED);
         shadowBluetoothAdapter.setIsLeAudioBroadcastAssistantSupported(
                 BluetoothStatusCodes.FEATURE_SUPPORTED);
+        ShadowBluetoothUtils.sLocalBluetoothManager = mLocalBtManager;
+        when(mLocalBtManager.getEventManager()).thenReturn(mEventManager);
         ShadowAudioStreamsHelper.setUseMock(mAudioStreamsHelper);
         when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(mAssistant);
         mFeatureFactory = FakeFeatureFactory.setupForTest();
-        mController = new AudioStreamButtonController(mContext, KEY);
-        mController.init(BROADCAST_ID);
+        LocalBluetoothProfile leAudioProfile = mock(LocalBluetoothProfile.class);
+        when(leAudioProfile.getProfileId()).thenReturn(BluetoothProfile.LE_AUDIO);
+        when(mCachedDevice.getProfiles()).thenReturn(List.of(leAudioProfile));
         mLifecycleOwner = () -> mLifecycle;
         mLifecycle = new Lifecycle(mLifecycleOwner);
+        mController = new AudioStreamButtonController(mContext, KEY);
+        mController.init(BROADCAST_ID);
         when(mScreen.findPreference(KEY)).thenReturn(mPreference);
         when(mPreference.getContext()).thenReturn(mContext);
         when(mPreference.setButton1Text(anyInt())).thenReturn(mPreference);
@@ -128,6 +145,7 @@ public class AudioStreamButtonControllerTest {
     @After
     public void tearDown() {
         ShadowAudioStreamsHelper.reset();
+        ShadowBluetoothUtils.sLocalBluetoothManager = null;
     }
 
     @Test
@@ -136,12 +154,14 @@ public class AudioStreamButtonControllerTest {
         verify(mAssistant)
                 .registerServiceCallBack(
                         any(Executor.class), any(BluetoothLeBroadcastAssistant.Callback.class));
+        verify(mEventManager).registerCallback(mController);
     }
 
     @Test
-    public void onStart_profileNull_doNothing() {
+    public void onStart_nullAssistant_doNothing() {
         when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(null);
         mController = new AudioStreamButtonController(mContext, KEY);
+        mController.init(BROADCAST_ID);
         mController.onStart(mLifecycleOwner);
         verify(mAssistant, never())
                 .registerServiceCallBack(
@@ -153,15 +173,75 @@ public class AudioStreamButtonControllerTest {
         mController.onStop(mLifecycleOwner);
         verify(mAssistant)
                 .unregisterServiceCallBack(any(BluetoothLeBroadcastAssistant.Callback.class));
+        verify(mEventManager).unregisterCallback(mController);
     }
 
     @Test
-    public void onStop_profileNull_doNothing() {
+    public void onStop_nullAssistant_doNothing() {
         when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(null);
         mController = new AudioStreamButtonController(mContext, KEY);
+        mController.init(BROADCAST_ID);
         mController.onStop(mLifecycleOwner);
         verify(mAssistant, never())
                 .unregisterServiceCallBack(any(BluetoothLeBroadcastAssistant.Callback.class));
+    }
+
+    @Test
+    public void onProfileConnectionStateChanged_deviceDisconnected_updatesButtonToConnect() {
+        setupConnectedSource(BROADCAST_ID);
+        mController.displayPreference(mScreen);
+
+        // Verify initially disconnect button
+        verify(mPreference).setButton1Text(R.string.audio_streams_disconnect);
+
+        // Device disconnects -> sources become empty
+        when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(Collections.emptyMap());
+        mController.onProfileConnectionStateChanged(
+                mCachedDevice,
+                BluetoothAdapter.STATE_DISCONNECTED,
+                BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference).setButton1Text(R.string.audio_streams_connect);
+        verify(mPreference).setButton1Icon(com.android.settings.R.drawable.ic_add_24dp);
+    }
+
+    @Test
+    public void onAclConnectionStateChanged_leAudioDevice_updatesButton() {
+        when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(Collections.emptyMap());
+        mController.displayPreference(mScreen);
+
+        mController.onAclConnectionStateChanged(mCachedDevice, BluetoothAdapter.STATE_DISCONNECTED);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference, times(2)).setButton1Text(R.string.audio_streams_connect);
+    }
+
+    @Test
+    public void onAclConnectionStateChanged_nonLeAudioDevice_doesNotUpdateButton() {
+        LocalBluetoothProfile classicProfile = mock(LocalBluetoothProfile.class);
+        when(classicProfile.getProfileId()).thenReturn(BluetoothProfile.A2DP);
+        when(mCachedDevice.getProfiles()).thenReturn(List.of(classicProfile));
+
+        when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(Collections.emptyMap());
+        mController.displayPreference(mScreen);
+
+        mController.onAclConnectionStateChanged(mCachedDevice, BluetoothAdapter.STATE_DISCONNECTED);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // 1 time from displayPreference only
+        verify(mPreference, times(1)).setButton1Text(R.string.audio_streams_connect);
+    }
+
+    @Test
+    public void onActiveDeviceChanged_updatesButton() {
+        when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(Collections.emptyMap());
+        mController.displayPreference(mScreen);
+
+        mController.onActiveDeviceChanged(mCachedDevice, BluetoothProfile.LE_AUDIO);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mPreference, times(2)).setButton1Text(R.string.audio_streams_connect);
     }
 
     @Test

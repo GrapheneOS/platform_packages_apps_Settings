@@ -24,6 +24,7 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.service.personalcontext.PersonalContextManager
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.R
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
@@ -60,6 +61,7 @@ class PersonalContextSettingsApiScreenTest {
             com.android.internal.R.bool.config_enablePersonalContextManagerService,
             true,
         )
+        SettingsShadowResources.overrideResource(R.bool.config_personalContextSystemSettings, true)
     }
 
     @Test
@@ -128,6 +130,20 @@ class PersonalContextSettingsApiScreenTest {
             com.android.internal.R.bool.config_enablePersonalContextManagerService,
             false,
         )
+
+        assertThrows(FailedPreconditionException::class.java) {
+            tester.get<Boolean>(PersonalContextSettingsApiScreen.MAIN_SWITCH_PREFERENCE_KEY)
+        }
+
+        assertThrows(FailedPreconditionException::class.java) {
+            tester.set<Boolean>(PersonalContextSettingsApiScreen.MAIN_SWITCH_PREFERENCE_KEY, true)
+        }
+    }
+
+    @Test
+    @EnableFlags(android.service.personalcontext.Flags.FLAG_ENABLE_TOP_LEVEL_SETTING)
+    fun personalContextSystemSettingsConfigDisabled_throwsException() {
+        SettingsShadowResources.overrideResource(R.bool.config_personalContextSystemSettings, false)
 
         assertThrows(FailedPreconditionException::class.java) {
             tester.get<Boolean>(PersonalContextSettingsApiScreen.MAIN_SWITCH_PREFERENCE_KEY)

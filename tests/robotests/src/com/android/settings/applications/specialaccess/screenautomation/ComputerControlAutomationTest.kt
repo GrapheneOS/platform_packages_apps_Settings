@@ -16,7 +16,6 @@
 
 package com.android.settings.applications.specialaccess.screenautomation
 
-import android.app.AppOpsManager
 import android.app.Application
 import android.companion.virtual.VirtualDeviceManager
 import android.companion.virtual.computercontrol.ComputerControlConsentManager
@@ -45,7 +44,6 @@ class ComputerControlAutomationTest {
 
     @get:Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
 
-    @Mock private lateinit var appOpsManager: AppOpsManager
     @Mock private lateinit var virtualDeviceManager: VirtualDeviceManager
     @Mock private lateinit var consentManager: ComputerControlConsentManager
     @Mock private lateinit var packageManager: PackageManager
@@ -55,7 +53,6 @@ class ComputerControlAutomationTest {
     @Before
     fun setUp() {
         context = spy(ApplicationProvider.getApplicationContext<Application>())
-        whenever(context.getSystemService(AppOpsManager::class.java)).thenReturn(appOpsManager)
         whenever(context.getSystemService(VirtualDeviceManager::class.java))
             .thenReturn(virtualDeviceManager)
         whenever(virtualDeviceManager.computerControlConsentManager).thenReturn(consentManager)
@@ -73,22 +70,6 @@ class ComputerControlAutomationTest {
                     }
             }
         return packageInfo.applicationInfo!!
-    }
-
-    @Test
-    fun consentController_setAppOpMode_callsAppOpsManager() {
-        val app = mockApp("test.app", 123)
-        val controller = ComputerControlConsentController(context, app)
-
-        controller.setAppOpMode(AppOpsManager.MODE_ALLOWED)
-
-        verify(appOpsManager)
-            .setMode(
-                AppOpsManager.OP_COMPUTER_CONTROL,
-                app.uid,
-                app.packageName,
-                AppOpsManager.MODE_ALLOWED,
-            )
     }
 
     @Test

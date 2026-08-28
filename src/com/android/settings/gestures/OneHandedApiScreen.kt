@@ -74,7 +74,7 @@ class OneHandedApiScreen :
             purpose = R.string.one_handed_pref_screen_shortcut_purpose,
             introducedVersion = API_CINNAMON_BUN,
         ) {
-            precondition(R.string.one_handed_mode_preconditions) {
+            precondition(R.string.one_handed_mode_shortcut_preconditions) {
                 if (OneHandedSettingsUtils.isOneHandedModeEnabled(context)) {
                     Allowed
                 } else {
@@ -102,7 +102,7 @@ class OneHandedApiScreen :
             purpose = R.string.one_handed_pref_screen_swipe_down_purpose,
             introducedVersion = API_CINNAMON_BUN,
         ) {
-            precondition(R.string.one_handed_mode_preconditions) {
+            precondition(R.string.one_handed_mode_swipe_down_preconditions) {
                 if (OneHandedSettingsUtils.canEnableController(context)) {
                     Allowed
                 } else {

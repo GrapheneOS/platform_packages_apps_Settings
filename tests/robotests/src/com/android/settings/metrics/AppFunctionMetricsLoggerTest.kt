@@ -196,6 +196,34 @@ class AppFunctionMetricsLoggerTest {
         assertThat(event.errorCode).isEqualTo(errorCode)
     }
 
+    @Test
+    fun logAppFunction_withKeys_passesKeys() {
+        appFunctionMetricsLogger.logAppFunction(
+            DeviceStateAppFunctionType.GET_DEVICE_STATE.toMetricsId(),
+            "com.android.settings.test",
+            100L,
+            context,
+            listOf("key1", "key2"),
+        )
+
+        val event = ShadowSettingsStatsLog.getWrittenEvents().single()
+        assertThat(event.rawPreferenceKey).asList().containsExactly("key1", "key2")
+    }
+
+    @Test
+    fun logAppFunctionError_withKeys_passesKeys() {
+        appFunctionMetricsLogger.logAppFunctionError(
+            "com.android.settings.test",
+            1,
+            context,
+            DeviceStateAppFunctionType.GET_DEVICE_STATE.toMetricsId(),
+            listOf("key1", "key2"),
+        )
+
+        val event = ShadowSettingsStatsLog.getWrittenEvents().single()
+        assertThat(event.rawPreferenceKey).asList().containsExactly("key1", "key2")
+    }
+
     @org.robolectric.annotation.Implements(SettingsStatsLog::class)
     class ShadowSettingsStatsLog {
 

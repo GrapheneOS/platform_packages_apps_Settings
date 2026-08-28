@@ -851,14 +851,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"পিন"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"পাসওয়ার্ড"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"স্ক্রিন লক সরিয়ে দেবেন?"</string>
-    <!-- no translation found for unlock_disable_warning_content_screen_lock (8534589430106176774) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face (9029239202673647070) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_fingerprint (8342084937771346033) -->
-    <skip />
-    <!-- no translation found for unlock_disable_warning_content_face_fingerprint (8654116998283779520) -->
-    <skip />
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"আপনি স্ক্রিন লক সরিয়ে দিলে, আপনার ডেটা অন্য কেউ সহজেই অ্যাক্সেস করতে পারবে।\n\nযাচাইকরণ প্রয়োজন এমন ফিচার ও অ্যাপ সঠিকভাবে কাজ নাও করতে পারে। এর মধ্যে চুরি থেকে সুরক্ষা, আপনার ওয়ালেট বা কন্ট্যাক্টলেস পেমেন্ট অন্তর্ভুক্ত থাকতে পারে।"</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"আপনি স্ক্রিন লক সরিয়ে দিলে, ফেস আনলক বন্ধ হয়ে যাবে। আপনার ডেটা অন্য কেউ সহজেই অ্যাক্সেস করতে পারবে।\n\nচুরি থেকে সুরক্ষা, আপনার ওয়ালেট বা কন্ট্যাক্টলেস পেমেন্টের মতো যেসব ফিচার ও অ্যাপের ক্ষেত্রে যাচাইকরণ প্রয়োজন, সেগুলি সঠিকভাবে কাজ নাও করতে পারে।"</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"আপনি স্ক্রিন লক সরিয়ে দিলে, ফিঙ্গারপ্রিন্ট আনলক বন্ধ হয়ে যাবে। আপনার ডেটা অন্য কেউ সহজেই অ্যাক্সেস করতে পারবে।\n\nচুরি থেকে সুরক্ষা, আপনার ওয়ালেট বা কন্ট্যাক্টলেস পেমেন্টের মতো যেসব ফিচার ও অ্যাপের ক্ষেত্রে যাচাইকরণ প্রয়োজন, সেগুলি সঠিকভাবে কাজ নাও করতে পারে।"</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"আপনি স্ক্রিন লক সরিয়ে দিলে, ফেস ও ফিঙ্গারপ্রিন্ট আনলক বন্ধ হয়ে যাবে। আপনার ডেটা অন্য কেউ সহজেই অ্যাক্সেস করতে পারবে।\n\nচুরি থেকে সুরক্ষা, আপনার ওয়ালেট বা কন্ট্যাক্টলেস পেমেন্টের মতো যেসব ফিচার ও অ্যাপের ক্ষেত্রে যাচাইকরণ প্রয়োজন, সেগুলি সঠিকভাবে কাজ নাও করতে পারে।"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"প্রোফাইলের সুরক্ষা সরাবেন?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"ডিভাইস সুরক্ষা বৈশিষ্ট্যগুলি আপনার স্ক্রিন লক ছাড়া কাজ করবে না৷"</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"আপনার \'ডিভাইসের সুরক্ষা\' ফিচার স্ক্রিন লক ছাড়া কাজ করবে না।<xliff:g id="EMPTY_LINE">
@@ -1591,12 +1587,9 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"কনফার্ম করুন"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"বাতিল করুন"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"পাসওয়ার্ড ম্যানেজারে পিন সেভ করুন"</string>
-    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
-    <skip />
+    <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"সিম কার্ডের পিন সেভ করা হয়েছে"</string>
+    <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"পাসওয়ার্ড ম্যানেজার প্রয়োজন"</string>
+    <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"সিম কার্ডের পিন সেভ করা যাচ্ছে না"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"সিম কার্ডের সুরক্ষা সংক্রান্ত সেটিংস"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"সিমের পিন প্রয়োজন"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ই-সিমের পিন প্রয়োজন"</string>
@@ -1607,8 +1600,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"সিমের পিন দেখুন"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"আপনার ডিভাইসের সেট করা পিন দেখুন"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"আপনার সিম এখন সুরক্ষিত"</string>
-    <!-- no translation found for sim_platform_managed_pin_value (7464572521257954461) -->
-    <skip />
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"আপনার সিম কার্ড <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> পিন দিয়ে সুরক্ষিত করা আছে।\n\nআপনি যেকোনও সময় সিম কার্ড সুরক্ষা সেটিংস থেকে পিন দেখতে পারবেন। আপনার ডিভাইসে অ্যাক্সেস না থাকলে, নিরাপদ জায়গায় একটি লিখিত কপি রাখার পরামর্শ দেওয়া হচ্ছে।\n\nএছাড়াও, আপনার পাসওয়ার্ড ম্যানেজারে সিম কার্ডের পিন সেভ করতে পারবেন। মনে রাখবেন, আপনাকে সেটিংসের জন্য পাসওয়ার্ড হিসেবে পিন সেভ করতে বলা হবে এবং প্রয়োজন হলে পিন কপি করতে হবে।"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"পিন পাওয়া যায়নি"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g>-এর সিম কার্ডের পিন"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"পিন: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nএই পিন কারও সাথে শেয়ার করবেন না।"</string>
@@ -2603,7 +2595,7 @@
     <string name="accessibility_introduction_title" msgid="8834950581512452348">"\'<xliff:g id="SERVICE">%1$s</xliff:g>\' সম্পর্কে"</string>
     <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"ডিসপ্লে সাইজ ও টেক্সট"</string>
     <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"ফন্ট সাইজ, ডিসপ্লে সাইজ, মোটা হরফে লেখা টেক্সট, আউটলাইন টেক্সট"</string>
-    <string name="accessibility_text_reading_options_suggestion_title" msgid="2492155642665312733">"টেক্সট দেখানোর পদ্ধতি পরিবর্তন করুন"</string>
+    <string name="accessibility_text_reading_options_suggestion_title" msgid="2492155642665312733">"টেক্সট কেমন দেখাবে তা পরিবর্তন করুন"</string>
     <string name="accessibility_text_reading_preview_mail_subject" msgid="4597374768612733616">"বিষয়: হট এয়ার বেলুন ডিজাইন"</string>
     <string name="accessibility_text_reading_preview_mail_from" msgid="1797499780365288020">"প্রেরক: সুদীপ"</string>
     <string name="accessibility_text_reading_preview_mail_content" msgid="8078152365771951802">"সুপ্রভাত!\n\nআমি শুধু জানতে চাইছি যে, ডিজাইনগুলি কীভাবে আসছে। আমরা নতুন বেলুন তৈরি শুরু করার আগে সেগুলি কি রেডি হবে?"</string>
@@ -4156,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"স্ট্যাটাস বার"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"স্ট্যাটাস বারের সিস্টেম ও বিজ্ঞপ্তি আইকন কন্ট্রোল করুন"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"ডিজিটাল অ্যাসিস্ট্যান্ট"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"স্ট্যাটাস বারে ডিজিটাল অ্যাসিস্ট্যান্ট"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"আপনার স্ক্রিনের একেবারে উপরে, ডিফল্ট ডিজিটাল অ্যাসিস্ট্যান্ট থেকে আইকন ও আপডেট দেখুন বা লুকান"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"সব"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"শুধুমাত্র অগ্রাধিকার"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"কোনওটিই নয়"</string>
@@ -4757,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{কোনও অ্যাপের অনুমতি নেই}=1{১টি অ্যাপকে অনুমতি দেওয়া হয়েছে}one{#টি অ্যাপকে অনুমতি দেওয়া হয়েছে}other{#টি অ্যাপকে অনুমতি দেওয়া হয়েছে}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"মুছুন"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"ডেটা লগিং ব্যবহার করুন"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core আপনার ডিভাইসের একটি ব্যক্তিগত, ডেডিকেটেড স্পেসে ডেটা প্রসেস করে, যার ফলে কী শেয়ার করা হবে তা আপনি নিয়ন্ত্রণ করতে পারেন।\nডেটা লগিংয়ের মাধ্যমে আপনি সেই ডেটা পর্যালোচনা করতে পারেন, যা আপনি AI ফিচারকে শক্তিশালী করার জন্য এই স্পেস থেকে শেয়ার করার অনুমতি দিয়েছেন \n\n "<annotation id="url">"Private Compute Core সম্পর্কে আরও জানুন"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"সীমিত"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"৭২ ঘণ্টা পর্যন্ত ডেটার সারাংশ লগ করে। প্রয়োজনীয় বিবরণ পর্যালোচনা করার জন্য সাজেস্ট করা হয়।"</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"বিস্তারিত"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"১২ ঘণ্টা পর্যন্ত বিস্তারিত, প্রসেস না করা ডেটা লগ করে।"</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"লগ ডাউনলোড করুন"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"প্রোঅ্যাক্টিভ অ্যাসিস্ট্যান্স"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"লগ ডাউনলোড করুন"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"লগের সারসংক্ষেপ"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"বিবরণ দেখুন"</string>
@@ -4791,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"বিস্তারিত লগিংয়ে পাল্টাবেন?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"বিস্তারিত লগিংয়ে কোনও রকম প্রসেস না করা ডেটা ক্যাপচার করা হয়, যার মধ্যে সংবেদনশীল তথ্যও থাকতে পারে"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"পাল্টান"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"ডেটা লগিং বন্ধ করবেন?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"এর ফলে ডেটা লগিং বন্ধ হয়ে যাবে এবং আপনার বর্তমান লগগুলি মুছে দেওয়া হবে"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"বন্ধ করুন"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"কোয়েরির সারসংক্ষেপ"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"আপনার ডিফল্ট ডিজিটাল অ্যাসিস্ট্যান্টের কাছে Private Compute Core থেকে পাঠানো ডেটার সারাংশ।\n\nপ্রোঅ্যাক্টিভ অ্যাসিস্ট্যান্স সেটিংস"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"অনুরোধ পাঠানো হয়েছে"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"উত্তর"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"ফোরগ্রাউন্ড অ্যাপ"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"ডিফল্ট ডিজিটাল অ্যাসিস্ট্যান্ট"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{আরও <xliff:g id="COUNT_0">{count}</xliff:g>টি আইটেম}one{আরও <xliff:g id="COUNT_1">{count}</xliff:g>টি আইটেম}other{আরও <xliff:g id="COUNT_1">{count}</xliff:g>টি আইটেম}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"অজানা"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"অ্যাক্টর"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"এন্ট্রির ধরন"</string>
@@ -4819,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC গেটওয়ে নেটওয়ার্ক"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"প্রোঅ্যাক্টিভ অ্যাসিস্ট্যান্স"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"সেট করা নেই"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"লগের সর্বাধিক সাইজ ১০০ এমবি। পুরনো এন্ট্রি অটোমেটিক পরিবর্তন করা হয়।\n\nশেষ এন্ট্রি: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nফাইলের সাইজ: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"কোনও লগ এন্ট্রি রেকর্ড করা হয়নি"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"০ বাইট"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"চালিয়ে যেতে স্ক্রিন লক সেট করুন"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"নিজের পরিচয় যাচাই করুন"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"জাগাতে আলতো চাপুন"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ডিভাইসকে জাগাতে স্ক্রিনের যেকোনও জায়গায় ডাবল-ট্যাপ করুন"</string>
@@ -5042,8 +5021,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"প্রত্যেকবার জিজ্ঞাসা করা হোক"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"কল চলাকালীন এইসব সেটিংস পরিবর্তন করা যাবে না।"</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"এই সোর্সকে অ্যাপ ইনস্টল করার অনুমতি দিলে আপনার ডিভাইস ও ডেটা ঝুঁকির মধ্যে পড়তে পারে।"</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"অ্যাপ ইনস্টল করুন"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"ক্যামেরার জন্য দুবার ঝাঁকান"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"আপনার কব্জি দুবার ঝাঁকিয়ে ক্যামেরা অ্যাপ্লিকেশানটি খুলুন"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"ডিসপ্লে সাইজ"</string>
@@ -5247,7 +5225,7 @@
     <string name="keywords_long_background_tasks" msgid="5788956269136054574">"দীর্ঘ কাজ, ডেটা ট্রান্সফার, ব্যাকগ্রাউন্ড টাস্ক"</string>
     <string name="reset_shortcut_manager_throttling" msgid="2183940254903144298">"ShortcutManager রেট-লিমিটিং আবার সেট করুন"</string>
     <string name="reset_shortcut_manager_throttling_complete" msgid="8949943009096885470">"ShortcutManager রেট-লিমিটিং আবার সেট করা হয়েছে"</string>
-    <string name="notification_suggestion_title" msgid="6309263655965785411">"লক স্ক্রিনে নিয়ন্ত্রণের তথ্য"</string>
+    <string name="notification_suggestion_title" msgid="6309263655965785411">"লক স্ক্রিনে কী কী তথ্য দেখা যাবে তা নিয়ন্ত্রণ করুন"</string>
     <string name="notification_suggestion_summary" msgid="7615611244249276113">"বিজ্ঞপ্তির কন্টেন্ট দেখুন বা লুকান"</string>
     <string name="page_tab_title_support" msgid="3235725053332345773">"পরামর্শ ও সহায়তা"</string>
     <string name="developer_smallest_width" msgid="632354817870920911">"সবচেয়ে কম প্রস্থ"</string>
@@ -6215,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"অ্যাপ আনইনস্টল করুন"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{শেষ # মাসের মধ্যে ইনস্টল করা অ্যাপ}one{শেষ # মাসের মধ্যে ইনস্টল করা অ্যাপ}other{শেষ # মাসের মধ্যে ইনস্টল করা অ্যাপ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# মাসেরও বেশি সময় আগে অ্যাপ ইনস্টল করা হয়েছে}one{# মাসেরও বেশি সময় আগে অ্যাপ ইনস্টল করা হয়েছে}other{# মাসেরও বেশি সময় আগে অ্যাপ ইনস্টল করা হয়েছে}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"স্ক্রিন অ্যাক্সেস"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"অ্যাস্পেক্ট রেশিও"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"অ্যাপটি যদি আপনার <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-এর স্ক্রিনে ফিট না হওয়ার মতো করে ডিজাইন করা হয়, তাহলে এটি দেখার জন্য নতুন অ্যাস্পেক্ট রেশিও ব্যবহার করে দেখুন"</string>
@@ -6552,7 +6531,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ফিরে যান"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"উপলভ্য থাকা অ্যাপ ও পরিষেবা"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"আপনার পেরেন্ট অ্যাপ"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"অন্য অ্যাপে খোলে"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"যাচাইকরণ পদ্ধতি বেছে নিন"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"আপনাকে অবশ্যই অভিভাবক হিসেবে নিজের পরিচয় যাচাই করাতে হবে"</string>
@@ -6732,17 +6712,12 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"আপনার ডিভাইসের মাইক্রোফোন ব্যবহার করে আশেপাশের ব্যবহারকারীদের কাছে আপনার ভয়েস ব্রডকাস্ট করুন"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"প্রাইভেট চ্যানেল"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"এটি চালু করলে ব্যবহারকারীদের পাসওয়ার্ড লিখতে হবে"</string>
-    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
-    <skip />
-    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
-    <skip />
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"ব্রডকাস্টের নাম"</string>
+    <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"ব্রডকাস্টের নাম মুছুন"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"পাসওয়ার্ড"</string>
-    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
-    <skip />
+    <string name="auracast_mic_clear_password" msgid="1355933941309578461">"পাসওয়ার্ড মুছুন"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"ডিভাইসের মাইক"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"তারযুক্ত মাইক"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"ভয়েস ব্রডকাস্ট"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"আপনার পাসওয়ার্ডে অবশ্যই ৪-১৬টি অক্ষর থাকতে হবে এবং শুধু বর্ণ, সংখ্যা ও চিহ্ন ব্যবহার করুন"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"ব্রডকাস্ট শুরু করুন"</string>
@@ -6754,23 +6729,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"আপনি নিজের ভয়েস ব্রডকাস্ট করছেন"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"শ্রোতা আপনার ফোনের মাইক্রোফোনের মাধ্যমে ক্যাপচার করা অডিও শুনতে পাবেন, তবে আপনার কল নয়"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> অ্যাপ্লিকেশন আর <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ম্যানেজ করবে না"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"কম্প্যানিয়ন ডিভাইস"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"স্ক্রিন অটোমেশনের মতো ফিচার কন্ট্রোল করুন"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ক্রস-ডিভাইস স্ক্রিন অটোমেশন"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"কনটেক্সট-অ্যাওয়ার AI অটোমেশনের অনুমতি দিন"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"প্রোঅ্যাক্টিভ অ্যাসিস্ট্যান্স"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"পছন্দমতো পরিষেবার জন্য কন্টেক্সট ডেটা সিঙ্ক করুন"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"আপনার ডিভাইস"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"ক্রস-ডিভাইস স্ক্রিন অটোমেশন"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"ফোন আনলক করা থাকলে অ্যাক্সেস করার অনুমতি দিন"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"৫ মিনিট"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"১০ মিনিট"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"৩০ মিনিট"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"৬০ মিনিট"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d মিনিট আগে"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"নিরাপত্তার জন্য, এই ডিভাইস আপনার বেছে নেওয়া সময়সীমার ভিত্তিতে শুধু ক্রস-ডিভাইস স্ক্রিন অটোমেশন সংক্রান্ত অনুরোধ গ্রহণ করে। এর ফলে, আপনি ডিভাইস ব্যবহার না করার সময়ও এটি সুরক্ষিত থাকে।"</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"বায়োমেট্রিক যাচাইকরণ সিস্টেম নেই এমন গাড়ি, টিভি ও অন্যান্য ডিভাইসের ক্ষেত্রে প্রযোজ্য"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"ক্রস-ডিভাইস স্ক্রিন অটোমেশন, আপনার ডিভাইস লক করা থাকলেও টাস্ক সম্পূর্ণ করতে সাহায্য করে।\nকিছু টিভি ও গাড়ির ক্ষেত্রে বায়োমেট্রিক যাচাইকরণ সিস্টেম নেই এমন ডিভাইসে আপনাকে সেটি আনলক করতে হতে পারে। আপনার নিরাপত্তার জন্য, আপনি যেকোনও সময় "<annotation id="link">"সময়সীমা পরিবর্তন করতে"</annotation>" পারবেন।"</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ব্রডকাস্ট আইডি: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"অডিও স্ট্রিম"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE অডিও ইয়ারবাডে Auracast শুনতে ট্যাপ করুন"</string>
@@ -6790,7 +6775,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"অডিও স্ট্রিম বন্ধ হয়ে গেছে"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"অডিও স্ট্রিম শেষ হয়ে গেছে"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"প্রোঅ্যাক্টিভ অ্যাসিস্ট্যান্স"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6804,11 +6789,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"প্রোঅ্যাক্টিভ অ্যাসিস্ট্যান্স ব্যবহার করুন"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"ডিভাইসে প্রোঅ্যাক্টিভ অ্যাসিস্ট্যান্স অবশ্যই কাজ করতে হবে"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"এই ডিভাইসে প্রোঅ্যাক্টিভ অ্যাসিস্ট্যান্স উপলভ্য নেই"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

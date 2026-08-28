@@ -17,6 +17,9 @@
 package com.android.settings.network.telephony
 
 import android.content.Context
+import android.os.PersistableBundle
+import android.telecom.TelecomManager
+import android.telephony.CarrierConfigManager
 import android.telephony.RadioAccessFamily
 import android.telephony.SubscriptionManager
 import android.telephony.TelephonyManager
@@ -26,6 +29,8 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.doThrow
+import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
@@ -36,6 +41,9 @@ class TelephonySettingsRepositoryTest {
     private val context = mock<Context>()
     private val mockTelephonyManager = mock<TelephonyManager>()
     private val mockTelephonyManagerForSub = mock<TelephonyManager>()
+    private val mockCarrierConfigManager = mock<CarrierConfigManager>()
+    private val mockTelecomManager = mock<TelecomManager>()
+    private val mockSubscriptionManager = mock<SubscriptionManager>()
 
     private lateinit var repository: TelephonySettingsRepository
 
@@ -43,6 +51,11 @@ class TelephonySettingsRepositoryTest {
     fun setUp() {
         context.stub {
             on { getSystemService(TelephonyManager::class.java) } doReturn mockTelephonyManager
+            on { getSystemService(CarrierConfigManager::class.java) } doReturn
+                mockCarrierConfigManager
+            on { getSystemService(TelecomManager::class.java) } doReturn mockTelecomManager
+            on { getSystemService(SubscriptionManager::class.java) } doReturn
+                mockSubscriptionManager
         }
         mockTelephonyManager.stub {
             on { createForSubscriptionId(SUB_ID) } doReturn mockTelephonyManagerForSub
@@ -197,6 +210,177 @@ class TelephonySettingsRepositoryTest {
         }
 
         assertThat(repository.is2gOnlyPreferredNetworkMode(SUB_ID)).isFalse()
+    }
+
+    // --- Cellular Encryption Tests ---
+
+    @Test
+    fun isCellularEncryptionRequired_nullCipherDisabled_returnsTrue() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doReturn false
+        }
+
+        assertThat(repository.isCellularEncryptionRequired(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun isCellularEncryptionRequired_nullCipherEnabled_returnsFalse() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doReturn true
+        }
+
+        assertThat(repository.isCellularEncryptionRequired(SUB_ID)).isFalse()
+    }
+
+    @Test
+    fun isCellularEncryptionRequired_exceptionThrown_returnsTrueFallback() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doThrow RuntimeException("Modem error")
+        }
+
+        assertThat(repository.isCellularEncryptionRequired(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun setCellularEncryptionRequired_require_disablesNullCipher() {
+        repository.setCellularEncryptionRequired(SUB_ID, true)
+
+        verify(mockTelephonyManagerForSub).setNullCipherAndIntegrityEnabled(false)
+    }
+
+    @Test
+    fun setCellularEncryptionRequired_notRequired_enablesNullCipher() {
+        repository.setCellularEncryptionRequired(SUB_ID, false)
+
+        verify(mockTelephonyManagerForSub).setNullCipherAndIntegrityEnabled(true)
+    }
+
+    @Test
+    fun isCellularEncryptionSupportedOnDevice_supported_returnsTrue() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doReturn false
+        }
+
+        assertThat(repository.isCellularEncryptionSupportedOnDevice(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun isCellularEncryptionSupportedOnDevice_unsupportedOperation_returnsFalse() {
+        mockTelephonyManagerForSub.stub {
+            on { isNullCipherAndIntegrityPreferenceEnabled } doThrow
+                UnsupportedOperationException("Unsupported")
+        }
+
+        assertThat(repository.isCellularEncryptionSupportedOnDevice(SUB_ID)).isFalse()
+    }
+
+    // --- Voice over 5G Tests ---
+
+    @Test
+    fun isVo5gSupportedOnDevice_hasNrBitmask_returnsTrue() {
+        mockTelephonyManagerForSub.stub {
+            on { supportedRadioAccessFamily } doReturn TelephonyManager.NETWORK_TYPE_BITMASK_NR
+        }
+
+        assertThat(repository.isVo5gSupportedOnDevice(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun isVo5gSupportedOnDevice_noNrBitmask_returnsFalse() {
+        mockTelephonyManagerForSub.stub { on { supportedRadioAccessFamily } doReturn 0L }
+
+        assertThat(repository.isVo5gSupportedOnDevice(SUB_ID)).isFalse()
+    }
+
+    @Test
+    fun isVo5gAvailable_supportedAndConfigEnabled_returnsTrue() {
+        mockTelephonyManagerForSub.stub {
+            on { supportedRadioAccessFamily } doReturn TelephonyManager.NETWORK_TYPE_BITMASK_NR
+        }
+
+        val bundle =
+            PersistableBundle().apply {
+                putIntArray(
+                    CarrierConfigManager.KEY_CARRIER_NR_AVAILABILITIES_INT_ARRAY,
+                    intArrayOf(1),
+                )
+                putBoolean(CarrierConfigManager.KEY_VONR_ENABLED_BOOL, true)
+                putBoolean(CarrierConfigManager.KEY_VONR_SETTING_VISIBILITY_BOOL, true)
+            }
+        mockCarrierConfigManager.stub {
+            on {
+                getConfigForSubId(
+                    eq(SUB_ID),
+                    eq(CarrierConfigManager.KEY_CARRIER_NR_AVAILABILITIES_INT_ARRAY),
+                    eq(CarrierConfigManager.KEY_VONR_ENABLED_BOOL),
+                    eq(CarrierConfigManager.KEY_VONR_SETTING_VISIBILITY_BOOL),
+                )
+            } doReturn bundle
+        }
+
+        assertThat(repository.isVo5gAvailable(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun isVo5gAvailable_unsupportedOnDevice_returnsFalse() {
+        mockTelephonyManagerForSub.stub { on { supportedRadioAccessFamily } doReturn 0L }
+
+        assertThat(repository.isVo5gAvailable(SUB_ID)).isFalse()
+    }
+
+    @Test
+    fun isVo5gAvailable_invalidSubId_returnsFalse() {
+        assertThat(repository.isVo5gAvailable(SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+            .isFalse()
+    }
+
+    @Test
+    fun isVo5gEnabled_returnsTrue() {
+        mockTelephonyManagerForSub.stub { on { isVoNrEnabled } doReturn true }
+
+        assertThat(repository.isVo5gEnabled(SUB_ID)).isTrue()
+    }
+
+    @Test
+    fun isVo5gEnabled_returnsFalse() {
+        mockTelephonyManagerForSub.stub { on { isVoNrEnabled } doReturn false }
+
+        assertThat(repository.isVo5gEnabled(SUB_ID)).isFalse()
+    }
+
+    @Test
+    fun setVo5gEnabled_callsTelephonyManager() {
+        repository.setVo5gEnabled(SUB_ID, true)
+
+        verify(mockTelephonyManagerForSub).setVoNrEnabled(true)
+    }
+
+    @Test
+    fun isInCall_telecomInCallTrue_returnsTrue() {
+        mockTelecomManager.stub { on { isInCall } doReturn true }
+
+        assertThat(repository.isInCall).isTrue()
+    }
+
+    @Test
+    fun isInCall_telecomInCallFalse_returnsFalse() {
+        mockTelecomManager.stub { on { isInCall } doReturn false }
+
+        assertThat(repository.isInCall).isFalse()
+    }
+
+    // --- App Data Usage Tests ---
+
+    @Test
+    fun isDataUsageAvailable_invalidSubId_returnsFalse() {
+        assertThat(repository.isDataUsageAvailable(SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+            .isFalse()
+    }
+
+    @Test
+    fun getAppDataUsage_unavailable_returnsEmptyMap() {
+        assertThat(repository.getAppDataUsage(SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+            .isEmpty()
     }
 
     private companion object {

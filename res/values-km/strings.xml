@@ -6193,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"លុប​កម្មវិធី"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{កម្មវិធីដែលបានដំឡើង # ខែចុងក្រោយ}other{កម្មវិធីដែលបានដំឡើង # ខែចុងក្រោយ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{កម្មវិធីដែលបានដំឡើង​លើសពី # ខែមុន}other{កម្មវិធីដែលបានដំឡើង​លើសពី # ខែមុន}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"សិទ្ធិចូលប្រើអេក្រង់"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"សមាមាត្រ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"សាកល្បងប្រើ​សមាមាត្រថ្មី ដើម្បីមើលកម្មវិធីនេះ ប្រសិនបើ​វាមិនត្រូវបានរចនាឡើងឱ្យ​ប៉ុនគ្នានឹងទំហំ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> របស់អ្នកទេ"</string>
@@ -6530,6 +6531,8 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"កម្មវិធី និងសេវាកម្មដែលមានផ្ដល់ជូន"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"កម្មវិធីមាតាបិតារបស់អ្នក"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"បើកនៅក្នុងកម្មវិធីផ្សេង"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ជ្រើសរើសវិធីផ្ទៀតផ្ទាត់"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"អ្នកត្រូវតែផ្ទៀងផ្ទាត់ថាអ្នកជាមាតាបិតា"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ការពិនិត្យអត្តសញ្ញាណដំណើរការជាមួយកម្មវិធីច្រើនទៀត"</string>
@@ -6725,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"អ្នកកំពុងផ្សាយសំឡេងរបស់អ្នក"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"អ្នកស្ដាប់អាចស្ដាប់ឮសំឡេងដែលចាប់បានដោយមីក្រូហ្វូនទូរសព្ទរបស់អ្នក ប៉ុន្តែមិនឮការហៅទូរសព្ទរបស់អ្នកទេ"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"កម្មវិធី <xliff:g id="APP_NAME">%1$s</xliff:g> នឹងលែងគ្រប់គ្រង <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ទៀតហើយ"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"ឧបករណ៍ដៃគូ"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"គ្រប់គ្រងមុខងារ ដូចជាស្វ័យប្រវត្តិកម្មអេក្រង់"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ស្វ័យប្រវត្តិកម្មអេក្រង់ឆ្លងកាត់ឧបករណ៍"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"អនុញ្ញាតស្វ័យប្រវត្តិកម្ម AI ដែលស្គាល់បរិបទ"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"ជំនួយរហ័ស"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ធ្វើសមកាលកម្មទិន្នន័យបរិបទសម្រាប់សេវាកម្មដែលមានលក្ខណៈផ្ទាល់ខ្លួន"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"ឧបករណ៍​របស់​អ្នក"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"ស្វ័យប្រវត្តិកម្មអេក្រង់ឆ្លងកាត់ឧបករណ៍"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"អនុញ្ញាតឱ្យចូលប្រើ ប្រសិនបើទូរសព្ទត្រូវបានដោះសោ"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 នាទី"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 នាទី"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 នាទី"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 នាទី"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d នាទី​មុន"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"ដើម្បីសុវត្ថិភាព ឧបករណ៍នេះទទួលយកតែសំណើសុំស្វ័យប្រវត្តិកម្មអេក្រង់ឆ្លងកាត់ឧបករណ៍ដោយផ្អែកលើរយៈពេលដែលអ្នកជ្រើសរើសប៉ុណ្ណោះ។ ការធ្វើបែបនេះធានាថា ឧបករណ៍របស់អ្នកនៅតែទទួលបានការការពារ នៅពេលមិនប្រើប្រាស់យ៉ាងសកម្ម។"</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"អនុវត្តចំពោះយានជំនិះ ទូរទស្សន៍ និងឧបករណ៍ផ្សេងទៀតដែលគ្មានការផ្ទៀងផ្ទាត់ជីវមាត្រ"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"ស្វ័យប្រវត្តិកម្មអេក្រង់ឆ្លងកាត់ឧបករណ៍ជួយអ្នកក្នុងការបំពេញកិច្ចការនៅលើឧបករណ៍របស់អ្នក ទោះបីជានៅពេលដែលឧបករណ៍ជាប់សោក៏ដោយ។\nសម្រាប់ឧបករណ៍ដែលគ្មានការផ្ទៀងផ្ទាត់ជីវមាត្រ ដូចជាទូរទស្សន៍ និងយានជំនិះមួយចំនួន អ្នកអាចតម្រូវឱ្យដោះសោឧបករណ៍របស់អ្នក។ ដើម្បីសុវត្ថិភាពរបស់អ្នក អ្នកអាច"<annotation id="link">"ផ្លាស់ប្ដូររយៈពេលកំណត់"</annotation>"នៅពេលណាក៏បាន។"</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"លេខកូដសម្គាល់ការផ្សាយ៖ <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"ការផ្សាយជាសំឡេង"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"ចុចដើម្បីស្ដាប់ Auracast តាមកាស LE Audio"</string>
@@ -6761,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ការផ្សាយជាសំឡេងបានឈប់"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ការផ្សាយជាសំឡេងបានចប់"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"ជំនួយរហ័ស"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6775,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"ប្រើជំនួយរហ័ស"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"ឧបករណ៍ត្រូវតែអាចប្រើជំនួយរហ័សបាន"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"មិនអាចប្រើជំនួយរហ័សនៅលើឧបករណ៍នេះបានទេ"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

@@ -36,6 +36,7 @@ import com.android.settings.Settings;
 import com.android.settings.applications.AppInfoWithHeader;
 import com.android.settings.applications.AppStateInstallAppsBridge;
 import com.android.settings.applications.AppStateInstallAppsBridge.InstallAppsState;
+import com.android.settings.applications.AppStoreUtil;
 import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.RestrictedSwitchPreference;
 import com.android.settingslib.applications.ApplicationsState.AppEntry;
@@ -117,6 +118,12 @@ public class ExternalSourcesDetails extends AppInfoWithHeader
     protected boolean refreshUi() {
         if (mPackageInfo == null || mPackageInfo.applicationInfo == null) {
             return false;
+        }
+        if (AppStoreUtil.isQualifiedRegisteredAppStore(getContext(), mPackageName)) {
+            mSwitchPref.setChecked(false);
+            mSwitchPref.setSummary(com.android.settingslib.R.string.disabled);
+            mSwitchPref.setEnabled(false);
+            return true;
         }
         if (mUserManager.hasBaseUserRestriction(DISALLOW_INSTALL_UNKNOWN_SOURCES,
                 UserHandle.of(UserHandle.myUserId()))) {

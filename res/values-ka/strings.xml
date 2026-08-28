@@ -992,10 +992,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"ხელმისაწვდომი ეკრანები"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"უსადენო ეკრანები არ არის"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"დარწმუნდით, რომ თქვენი ეკრანი ახლოსაა და იმავე Wi-Fi ქსელშია ჩართული"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"ხელმისაწვდომია"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"მიმდინარეობს დაკავშირება"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"ჩაშენებული ეკრანი"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"უნივერსალური კურსორი"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ამოძრავეთ თქვენი მაუსი ეკრანებს შორის"</string>
@@ -6193,10 +6191,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"აპის დეინსტალაცია"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ბოლო # თვეში დაყენებული აპები}other{ბოლო # თვეში დაყენებული აპები}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{აპის ინსტალაციიდან გასულია # თვეზე მეტი}other{აპის ინსტალაციიდან გასულია # თვეზე მეტი}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"ეკრანზე წვდომა"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"თანაფარდობა"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"სცადეთ ახალი თანაფარდობა ამ აპის სანახავად, თუ ის არ არის შემუშავებული თქვენი <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-ის შესაფერისად"</string>
@@ -6530,6 +6529,8 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ხელმისაწვდომი აპები და სერვისები"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"თქვენი მშობლის აპები"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"იხსნება სხვა აპში"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"აირჩიეთ დადასტურების მეთოდი"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"თქვენ უნდა დაადასტუროთ, რომ მშობელი ხართ"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"იდენტობის შემოწმების ფუნქცია მეტ აპთან მუშაობს"</string>
@@ -6725,23 +6726,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"მიმდინარეობს თქვენი ხმის ტრანსლირება"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"მსმენელებს თქვენი ტელეფონის მიკროფონით ჩაწერილი ხმა ესმით, თქვენი ზარები — არა"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"აპი <xliff:g id="APP_NAME">%1$s</xliff:g> აღარ მართავს <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-ს"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"თანმხლები მოწყობილობები"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"მართეთ ისეთი ფუნქციები, როგორიცაა ეკრანის ავტომატიზაცია"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"მოწყობილობათშორისი ეკრანის ავტომატიზაცია"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"კონტექსტის გათვალისწინებით AI ავტომატიზაციის დაშვება"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"პროაქტიური დახმარება"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"კონტექსტის მონაცემების სინქრ. პერს. სერვისებისთვის"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"თქვენი მოწყობილობები"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"მოწყობილობათშორისი ეკრანის ავტომატიზაცია"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"წვდომის დაშვება, თუ ტელეფონი განბლოკილია"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 წუთი"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 წუთი"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 წუთი"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 წუთი"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d წუთის წინ"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"უსაფრთხოებისთვის ეს მოწყობილობა მხოლოდ მოწყობილობათშორისი ეკრანის ავტომატიზაციის მოთხოვნებს იღებს თქვენ მიერ არჩეული ხანგრძლივობის საფუძველზე. ეს უზრუნველყოფს, რომ თქვენი მოწყობილობა დაცული იყოს, როდესაც მას აქტიურად არ იყენებთ."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ვრცელდება ავტომობილებზე, ტელევიზორებსა და სხვა მოწყობილობებზე, რომლებსაც არ აქვთ ბიომეტრიული ავტორიზაცია"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"მოწყობილობათშორისი ეკრანის ავტომატიზაცია გეხმარებათ ამოცანების შესრულებაში თქვენს მოწყობილობაზე მაშინაც კი, როცა ის ჩაკეტილია.\nმოწყობილობებისთვის, რომლებსაც არ აქვთ ბიომეტრიული ავტორიზაცია, როგორიცაა ზოგიერთი ტელევიზორი და ავტომობილი, შეგიძლიათ მოითხოვოთ თქვენი მოწყობილობის განბლოკვა. უსაფრთხოებისთვის, ნებისმიერ დროს შეგიძლიათ "<annotation id="link">"შეცვალოთ დროის ლიმიტი"</annotation>"."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"მაუწყებლობის ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"აუდიო ნაკადები"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"შეეხეთ LE-აუდიო ყურსაცვამებში Auracast-ის მოსასმენად"</string>
@@ -6761,7 +6772,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"აუდიონაკადი შეწყდა"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"აუდიონაკადი დასრულდა"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"პროაქტიური დახმარება"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6775,11 +6786,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"პროაქტიური დახმარების გამოყენება"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"მოწყობილობას უნდა ჰქონდეს პროაქტიური დახმარების მხარდაჭერა"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"პროაქტიური დახმარება ამ მოწყობილობაზე მიუწვდომელია"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />
