@@ -38,6 +38,9 @@ public class PrivateSpaceDeleteActivity extends FragmentActivity implements Inst
     protected void onCreate(Bundle savedInstanceState) {
         setTheme(SetupWizardUtils.getTheme(this, getIntent()));
         ThemeHelper.trySetDynamicColor(this);
+        if (ThemeHelper.shouldApplyGlifExpressiveStyle(getApplicationContext())) {
+            ThemeHelper.trySetSuwTheme(this);
+        }
         super.onCreate(savedInstanceState);
         setContentView(R.layout.privatespace_setup_root);
         NavHostFragment navHostFragment =
