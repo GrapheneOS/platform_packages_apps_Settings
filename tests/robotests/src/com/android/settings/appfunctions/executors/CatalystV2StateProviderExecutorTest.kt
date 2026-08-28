@@ -90,6 +90,7 @@ class CatalystV2StateProviderExecutorTest {
         "item_screen",
         "multi_pref_screen",
         "param_screen",
+        "int_param_screen",
         "intent_screen",
     )
 
@@ -963,6 +964,86 @@ class CatalystV2StateProviderExecutorTest {
         assertThat(state2.deviceStateItems[0].jsonValue).isEqualTo("val_for_user_2")
         assertThat(state1.intentUri).contains("itemization=user_1")
         assertThat(state2.intentUri).contains("itemization=user_2")
+    }
+
+    private object TestIntOptionEnumType : DirectFiniteOptionsType<Int> {
+        override val externalType = EType.Int
+        override fun getKey(): String = "test_int_option_enum"
+        override fun getDescription(context: Context): String = "Test Int Option Enum"
+        override suspend fun getOptions(
+            context: Context,
+            apiContext: ApiContext,
+        ): List<Pair<SafetyAnnotated<Int>, SafetyAnnotated<String>>> =
+            listOf(1.safe() to "Sub 1".safe(), 2.safe() to "Sub 2".safe())
+    }
+
+    @Test
+    fun execute_screenWithIntKeyParameters_expandsPerParameterValue() = runTest {
+        val screenKey = "int_param_screen"
+        val schema = KeyParametersSchema {
+            parameter("subId", R.string.preference_purpose, required = true, type = TestIntOptionEnumType)
+        }
+        val screenFactory = object : PreferenceScreenMetadataParameterizedFactory {
+            override val parametersSchema: KeyParametersSchema = schema
+
+            override fun createWithKeyParameters(
+                context: Context,
+                keyParameters: ValidatedKeyParameters,
+            ): PreferenceScreenMetadata {
+                return object : PreferencesApiScreen(
+                    key = screenKey,
+                    topLevelSettingsCategory = Category.SYSTEM,
+                    purpose = R.string.preference_screen_purpose,
+                ) {
+                    init {
+                        this.parametersSchema = schema
+                        initializeParameters(keyParameters)
+                        preference(
+                            key = "int_param_pref",
+                            purpose = R.string.preference_purpose,
+                            type = AnyString,
+                            introducedVersion = IntroducedVersion.API_BAKLAVA,
+                        ) {
+                            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                            get { execute { "val_for_" + keyParameters.values["subId"] } }
+                        }
+                    }
+                }
+            }
+
+            override fun keyParameters(
+                context: Context,
+                apiContext: ApiContext,
+            ): Flow<ValidatedKeyParameters> = flowOf(
+                schema.prepare("subId" to "1"),
+                schema.prepare("subId" to "2"),
+            )
+
+            override fun create(context: Context, args: Bundle): PreferenceScreenMetadata =
+                createWithKeyParameters(context, schema.prepare(args))
+
+            override fun parameters(context: Context): Flow<Bundle> = emptyFlow()
+
+            override fun create(context: Context): PreferenceScreenMetadata =
+                createWithKeyParameters(context, schema.prepareEmpty())
+        }
+
+        PreferenceScreenRegistry.apiPreferenceScreenFactories =
+            FixedArrayMap(1) { initializer -> initializer.put(screenKey, screenFactory) }
+
+        val result = executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+
+        assertThat(result.states).hasSize(2)
+
+        val state1 = result.states.first { it.description.contains("subId=1") }
+        val state2 = result.states.first { it.description.contains("subId=2") }
+
+        assertThat(state1.deviceStateItems).hasSize(1)
+        assertThat(state2.deviceStateItems).hasSize(1)
+        assertThat(state1.deviceStateItems[0].jsonValue).isEqualTo("val_for_1")
+        assertThat(state2.deviceStateItems[0].jsonValue).isEqualTo("val_for_2")
+        assertThat(state1.intentUri).contains("itemization=1")
+        assertThat(state2.intentUri).contains("itemization=2")
     }
 
     // ============================================================================================

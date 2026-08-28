@@ -970,7 +970,7 @@
       "sensitivity": "NoSensitivity",
       "permissions": [],
       "preconditions": [
-        "Physical keyboard must be attached."
+        "Physical keyboard must be attached to access keyboard layout picker."
       ]
     },
     {
@@ -1208,7 +1208,7 @@
       "sensitivity": "NoSensitivity",
       "permissions": [],
       "preconditions": [
-        "Physical keyboard must be attached."
+        "Physical keyboard must be attached to access physical keyboard settings."
       ]
     },
     {
@@ -1363,7 +1363,7 @@
       "sensitivity": "NoSensitivity",
       "permissions": [],
       "preconditions": [
-        "Physical keyboard must be attached."
+        "Physical keyboard must be attached to access keyboard repeat keys."
       ]
     },
     {
@@ -5147,12 +5147,14 @@
       "get": {
         "permissions": [],
         "preconditions": [
+          "One-handed mode must be enabled.",
           "This device must support One-handed mode."
         ]
       },
       "set": {
         "permissions": [],
         "preconditions": [
+          "One-handed mode must be enabled.",
           "This device must support One-handed mode."
         ]
       },
@@ -5168,12 +5170,14 @@
       "get": {
         "permissions": [],
         "preconditions": [
+          "One-handed mode must be enabled and gesture navigation must be active.",
           "This device must support One-handed mode."
         ]
       },
       "set": {
         "permissions": [],
         "preconditions": [
+          "One-handed mode must be enabled and gesture navigation must be active.",
           "This device must support One-handed mode."
         ]
       },
@@ -5506,7 +5510,7 @@
       "get": {
         "permissions": [],
         "preconditions": [
-          "Physical keyboard must be attached."
+          "Physical keyboard must be attached to access keyboard repeat keys."
         ]
       },
       "set": {
@@ -5514,7 +5518,7 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": [
-          "Physical keyboard must be attached."
+          "Physical keyboard must be attached to access keyboard repeat keys."
         ]
       },
       "introducedVersion": "api_37"
@@ -5529,7 +5533,7 @@
       "get": {
         "permissions": [],
         "preconditions": [
-          "Physical keyboard must be attached."
+          "Physical keyboard must be attached to access keyboard repeat keys."
         ]
       },
       "set": {
@@ -5537,7 +5541,7 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": [
-          "Physical keyboard must be attached."
+          "Physical keyboard must be attached to access keyboard repeat keys."
         ]
       },
       "introducedVersion": "api_37"
@@ -5552,7 +5556,7 @@
       "get": {
         "permissions": [],
         "preconditions": [
-          "Physical keyboard must be attached."
+          "Physical keyboard must be attached to access keyboard repeat keys."
         ]
       },
       "set": {
@@ -5560,7 +5564,7 @@
           "android.permission.WRITE_SECURE_SETTINGS"
         ],
         "preconditions": [
-          "Physical keyboard must be attached."
+          "Physical keyboard must be attached to access keyboard repeat keys."
         ]
       },
       "introducedVersion": "api_37"

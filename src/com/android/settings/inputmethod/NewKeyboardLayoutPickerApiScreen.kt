@@ -114,7 +114,7 @@ class NewKeyboardLayoutPickerApiScreen :
             }
         }
 
-        precondition(R.string.physical_keyboard_precondition) {
+        precondition(R.string.physical_keyboard_layout_picker_precondition) {
             val descriptor = parameters[PARAM_KEYBOARD_DESCRIPTOR]
             val keyboards = PhysicalKeyboardFragment.getHardKeyboards(context)
             if (

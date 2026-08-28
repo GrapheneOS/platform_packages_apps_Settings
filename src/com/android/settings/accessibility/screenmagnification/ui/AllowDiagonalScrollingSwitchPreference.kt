@@ -82,7 +82,8 @@ class AllowDiagonalScrollingSwitchPreference :
         storage(context).removeObserver(this)
     }
 
-    override val availabilityDescription = "The device must support window magnification."
+    override val availabilityDescription =
+        "The device must not be during setup, must support window magnification, and screen magnification must be set to window."
 
     override fun getAvailabilityStability() = Stability.UNSTABLE
 

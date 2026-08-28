@@ -37,7 +37,7 @@ class PhysicalKeyboardApiScreen :
     init {
         flag { Flags.catalystMigration26q3() }
 
-        precondition(R.string.physical_keyboard_precondition) {
+        precondition(R.string.physical_keyboard_settings_precondition) {
             if (PhysicalKeyboardFragment.getHardKeyboards(context).isNotEmpty()) {
                 Allowed
             } else {

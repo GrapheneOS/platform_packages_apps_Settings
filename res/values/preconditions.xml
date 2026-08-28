@@ -179,6 +179,8 @@
     <string name="screen_resolution_unsupported" translatable="false">Screen resolution configuration is not supported on this device.</string>
     <string name="one_handed_mode_preconditions" translatable="false">This device must support One-handed mode.</string>
     <string name="one_handed_mode_unsupported" translatable="false">This device does not support One-handed mode.</string>
+    <string name="one_handed_mode_shortcut_preconditions" translatable="false">One-handed mode must be enabled.</string>
+    <string name="one_handed_mode_swipe_down_preconditions" translatable="false">One-handed mode must be enabled and gesture navigation must be active.</string>
     <string name="one_handed_mode_shortcut_switch_disabled" translatable="false">One-handed mode is not enabled.</string>
     <string name="one_handed_mode_swipe_down_disabled_3_button" translatable="false">One-handed mode swipe behavior not available in 3-button navigation mode.</string>
     <string name="daltonizer_mode_selector_preconditions" translatable="false">Color correction must be on.</string>
@@ -221,6 +223,9 @@
     <string name="app_archived_invalid_state" translatable="false">The app is archived.</string>
     <string name="has_account_precondition" translatable="false">The device must have a valid account.</string>
     <string name="physical_keyboard_precondition" translatable="false">Physical keyboard must be attached.</string>
+    <string name="physical_keyboard_settings_precondition" translatable="false">Physical keyboard must be attached to access physical keyboard settings.</string>
+    <string name="keyboard_repeat_keys_precondition" translatable="false">Physical keyboard must be attached to access keyboard repeat keys.</string>
+    <string name="physical_keyboard_layout_picker_precondition" translatable="false">Physical keyboard must be attached to access keyboard layout picker.</string>
     <string name="keyboard_repeat_keys_unsupported" translatable="false">Keyboard repeat keys are not supported without a physical keyboard.</string>
     <string name="android_os_verification_precondition" translatable="false">Requires OEM support for Android OS verification.</string>
     <string name="android_os_verification_unsupported" translatable="false">This device does not support Android OS verification.</string>

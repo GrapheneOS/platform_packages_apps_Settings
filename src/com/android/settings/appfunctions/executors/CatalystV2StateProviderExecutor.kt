@@ -71,7 +71,7 @@ class CatalystV2StateProviderExecutor(
 ) : DeviceStateExecutor {
 
     private val provider = LocalCatalystV2Provider(
-        context.applicationContext as Application,
+        context,
         readPermissionChecker = ApiPermissionChecker.alwaysAllow(),
         writePermissionChecker = ApiPermissionChecker.alwaysAllow()
     )
@@ -353,10 +353,10 @@ class CatalystV2StateProviderExecutor(
         return screenParameters?.second?.map { parameterValue ->
             buildPerScreenDeviceState(
                 screenDefinition,
-                ParametersMap(
+                ParametersMap.ofStatic(
                     mapOf(
                         screenParameters.first to
-                        Parameter.ofValue(parameterValue.value)
+                        formatBasicValue(parameterValue.value)
                     )
                 ),
                 preferenceKeys = preferenceKeys,
