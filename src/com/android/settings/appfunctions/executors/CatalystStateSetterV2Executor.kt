@@ -17,15 +17,17 @@
 package com.android.settings.appfunctions.executors
 
 import android.app.appsearch.GenericDocument
+import android.app.settings.SettingsEnums
 import android.content.Context
 import android.os.Binder
 import android.util.Log
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateSetterExecutorResult
 import com.android.settings.appfunctions.GenericDeviceStateItemSetterParams
-import com.android.settingslib.graph.BasicType
 import com.android.settings.appfunctions.utils.determineParamName
 import com.android.settings.appfunctions.utils.resolveScreenAndPreferenceKey
+import com.android.settings.metrics.SettingsApiProviderMetricsLoggerImpl
+import com.android.settingslib.graph.BasicType
 import com.android.settingslib.graph.BasicValue
 import com.android.settingslib.graph.CatalystV2Provider
 import com.android.settingslib.graph.GetFilter
@@ -52,6 +54,8 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
             // TODO(b/546022663): Revisit permission checkers
             readPermissionChecker = ApiPermissionChecker.alwaysAllow(),
             writePermissionChecker = ApiPermissionChecker.alwaysAllow(),
+            callerSource = SettingsEnums.SETTINGS_API_CALLER_SOURCE_APP_FUNCTION,
+            metricsLogger = SettingsApiProviderMetricsLoggerImpl(context),
         )
     }
 
@@ -92,64 +96,58 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
         val rawKey = itemParams.key
         val (screenKey, preferenceKey) = resolveScreenAndPreferenceKey(context, rawKey)
         val rawValue = itemParams.value
-        val expectedType = getExpectedBasicType(screenKey, preferenceKey)
-            ?: return SetDeviceStateItemResponse(
-                isSuccessful = false,
-                currentValue = "N/A",
-                failureReason = "Preference key not found: $rawKey",
-            )
-        val basicValue = parseBasicValue(rawValue, expectedType)
-
-        val parametersMap = if (itemParams.itemizationKeys.isNotEmpty()) {
-            val paramName = screenKey?.let { determineParamName(it) }
-            if (paramName == null) {
-                Log.e(TAG, "Cannot determine parameter name for preference: $rawKey")
-                return SetDeviceStateItemResponse(
+        val expectedType =
+            getExpectedBasicType(screenKey, preferenceKey)
+                ?: return SetDeviceStateItemResponse(
                     isSuccessful = false,
                     currentValue = "N/A",
-                    failureReason = "Cannot determine parameter name for preference: $rawKey",
+                    failureReason = "Preference key not found: $rawKey",
                 )
-            }
-            ParametersMap.ofStatic(
-                mapOf(
-                    paramName to itemParams.itemizationKeys.joinToString(",")
-                )
-            )
-        } else {
-            null
-        }
+        val basicValue = parseBasicValue(rawValue, expectedType)
 
-        val singleRequest = SetPreferenceRequest(
-            preferenceKey = preferenceKey,
-            parametersMap = parametersMap,
-            value = basicValue,
-        )
+        val parametersMap =
+            if (itemParams.itemizationKeys.isNotEmpty()) {
+                val paramName = screenKey?.let { determineParamName(it) }
+                if (paramName == null) {
+                    Log.e(TAG, "Cannot determine parameter name for preference: $rawKey")
+                    return SetDeviceStateItemResponse(
+                        isSuccessful = false,
+                        currentValue = "N/A",
+                        failureReason = "Cannot determine parameter name for preference: $rawKey",
+                    )
+                }
+                ParametersMap.ofStatic(
+                    mapOf(paramName to itemParams.itemizationKeys.joinToString(","))
+                )
+            } else {
+                null
+            }
+
+        val singleRequest =
+            SetPreferenceRequest(
+                preferenceKey = preferenceKey,
+                parametersMap = parametersMap,
+                value = basicValue,
+            )
 
         val setPreferencesRequest = SetPreferencesRequest(requests = listOf(singleRequest))
         val setPreferencesResult =
             provider.setPreferences(
                 setPreferencesRequest,
                 Binder.getCallingPid(),
-                Binder.getCallingUid()
+                Binder.getCallingUid(),
             )
         val setResult = setPreferencesResult.results.firstOrNull()
 
-        Log.d(
-            TAG,
-            "Executed single request V2 setPreferences() with result: ${setResult?.status}"
-        )
+        Log.d(TAG, "Executed single request V2 setPreferences() with result: ${setResult?.status}")
 
         return if (setResult?.status == SetResult.STATUS_SUCCESS) {
-            SetDeviceStateItemResponse(
-                isSuccessful = true,
-                currentValue = rawValue,
-            )
+            SetDeviceStateItemResponse(isSuccessful = true, currentValue = rawValue)
         } else {
             SetDeviceStateItemResponse(
                 isSuccessful = false,
                 currentValue = "N/A",
-                failureReason = setResult?.failureReason
-                    ?: "Error with status ${setResult?.status}",
+                failureReason = setResult?.failureReason ?: "Error with status ${setResult?.status}",
             )
         }
     }
@@ -173,17 +171,14 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
                     ignorePageLimit = true,
                 )
             val getResponse =
-                provider.getScreens(
-                    getRequest,
-                    Binder.getCallingPid(),
-                    Binder.getCallingUid(),
-                )
+                provider.getScreens(getRequest, Binder.getCallingPid(), Binder.getCallingUid())
             val prefState =
                 getResponse.preferences.firstOrNull { it.definition.key == preferenceKey }
             val typeSpecKey = prefState?.definition?.type?.typeSpecKey ?: return null
             getResponse.typeSpecs
                 .firstOrNull { it.definition.typeSpecKey == typeSpecKey }
-                ?.definition?.type
+                ?.definition
+                ?.type
         } catch (e: Exception) {
             Log.e(TAG, "Failed to retrieve type spec for $preferenceKey", e)
             null
@@ -204,10 +199,18 @@ class CatalystStateSetterV2Executor(private val context: Context) : DeviceStateE
     private fun fallbackParseBasicValue(valueStr: String): BasicValue {
         Log.w(TAG, "Using fallback BasicValue parsing for value: $valueStr")
 
-        valueStr.toBooleanStrictOrNull()?.let { return BasicValue.ofBoolean(it) }
-        valueStr.toIntOrNull()?.let { return BasicValue.ofInt(it) }
-        valueStr.toLongOrNull()?.let { return BasicValue.ofLong(it) }
-        valueStr.toDoubleOrNull()?.let { return BasicValue.ofDouble(it) }
+        valueStr.toBooleanStrictOrNull()?.let {
+            return BasicValue.ofBoolean(it)
+        }
+        valueStr.toIntOrNull()?.let {
+            return BasicValue.ofInt(it)
+        }
+        valueStr.toLongOrNull()?.let {
+            return BasicValue.ofLong(it)
+        }
+        valueStr.toDoubleOrNull()?.let {
+            return BasicValue.ofDouble(it)
+        }
 
         return BasicValue.ofString(valueStr)
     }
