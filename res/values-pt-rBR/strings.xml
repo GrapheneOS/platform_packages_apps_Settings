@@ -1587,12 +1587,9 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Confirmar"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancelar"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Salvar PIN no gerenciador de senhas"</string>
-    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
-    <skip />
+    <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"PIN do chip salvo"</string>
+    <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"Gerenciador de senhas obrigatório"</string>
+    <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"Não é possível salvar o PIN do chip"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Configurações de proteção do chip"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Exigir PIN do chip"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Exigir PIN do eSIM"</string>
@@ -4151,10 +4148,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Barra de status"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controlar ícones do sistema e de notificações na barra de status"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Assistente digital"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Assistente digital na barra de status"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Mostra ou oculta o ícone e as atualizações do assistente digital padrão na parte de cima da tela"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Todos"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Somente prioridade"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Nenhum"</string>
@@ -4752,19 +4747,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apps permitido}=1{1 app permitido}one{# app permitido}other{# apps permitidos}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Excluir"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Usar registro de dados"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"O Private Compute Core trata dados em um espaço privado e dedicado no dispositivo, mantendo você no controle do que é compartilhado.\nOs registros de dados permitem que você analise as informações que autorizou que saíssem desse espaço para alimentar os recursos de IA \n\n "<annotation id="url">"Saiba mais sobre o Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Limitada"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Registra um resumo dos dados por até 72 horas. Recomendado para analisar detalhes importantes."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detalhada"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Registra dados brutos detalhados por até 12 horas."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Baixar registros"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Assistência Proativa"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Baixar registros"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Registros resumidos"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Ver resumo"</string>
@@ -4786,22 +4776,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Trocar para a geração de registros detalhada?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"A geração de registros detalhada captura dados brutos completos, que podem incluir informações sensíveis"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Trocar"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Desativar o registro de dados?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Isso vai interromper o registro de dados, e os registros atuais serão excluídos"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Desativar"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Resumo das consultas"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Resumo dos dados que saem do Private Compute Core para seu assistente digital padrão.\n\nConfigurações da Assistência Proativa"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"A solicitação foi enviada"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Resposta"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"App em primeiro plano"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Assistente digital padrão"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{Mais <xliff:g id="COUNT_0">{count}</xliff:g> item}one{Mais <xliff:g id="COUNT_1">{count}</xliff:g> item}other{Mais <xliff:g id="COUNT_1">{count}</xliff:g> itens}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Desconhecido"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Agente"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Tipo de entrada"</string>
@@ -4814,12 +4800,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"Rede de gateway do Private Compute Core"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Assistência Proativa"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Não definido"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"O tamanho máximo do registro é de 100 MB. Os registros mais antigos são substituídos automaticamente.\n\nÚltimo registro: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nTamanho do arquivo: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Nenhuma entrada de registro gravada"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Para continuar, defina um bloqueio de tela"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Confirme que é você"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tocar para ativar"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Toque duas vezes em qualquer parte da tela para ativar o dispositivo"</string>
@@ -5036,9 +5020,8 @@
     <string name="external_source_always_allow" msgid="8295755876016144844">"Sempre permitir"</string>
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Perguntar sempre"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Não é possível mudar essas configurações durante uma chamada ativa."</string>
-    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Se você permitir que esta fonte instale apps, pode colocar o dispositivo e os dados em risco."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Permitir que esta fonte instale apps pode colocar o dispositivo e os dados em risco."</string>
+    <string name="install_apps" msgid="8377745566047304320">"Instalar apps"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Girar duas vezes para abrir a câmera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Abrir o app Câmera girando o pulso duas vezes"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Tamanho de exibição"</string>
@@ -6210,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Desinstalar app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps instalados no último # mês}one{Apps instalados no último # mês}other{Apps instalados nos últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps instalados há mais de # mês}one{Apps instalados há mais de # mês}other{Apps instalados há mais de # meses}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Acesso à tela"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Proporção"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Teste uma nova proporção para esse app caso ele não tenha sido criado para caber no seu dispositivo <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6546,7 +6530,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Voltar"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Apps e serviços disponíveis"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Seus apps de supervisão da família"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Abre em outro app"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Escolha um método de verificação"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Você precisa confirmar que é um familiar responsável"</string>
@@ -6726,16 +6711,12 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Transmitir sua voz para usuários próximos com o microfone do dispositivo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privado"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Se ativarem o recurso, os usuários precisarão digitar uma senha"</string>
-    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
-    <skip />
-    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
-    <skip />
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Nome da transmissão"</string>
+    <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Limpar nome da transmissão"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Senha"</string>
-    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
-    <skip />
+    <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Limpar senha"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"Microfone"</string>
-    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
-    <skip />
+    <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"Microfone com fio"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Transmissão de voz"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"A senha precisa ter de 4 a 16 caracteres e conter apenas letras, números e símbolos"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Iniciar transmissão"</string>
@@ -6747,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Você está transmitindo sua voz"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Ouvintes podem escutar o áudio do microfone do celular, mas não as ligações."</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"O aplicativo <xliff:g id="APP_NAME">%1$s</xliff:g> não vai mais gerenciar o <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Dispositivos complementares"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Controle recursos, como automação de tela"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automação de tela entre dispositivos"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Permitir automação com IA contextualizada"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Assistência Proativa"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincronizar dados de contexto em serviços personalizados"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Seus dispositivos"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automação de tela entre dispositivos"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Permitir acesso com celular desbloqueado"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minutos"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minutos"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minutos"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minutos"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minutos atrás"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Por motivos de segurança, este dispositivo só aceita solicitações de automação de tela entre dispositivos com base na duração escolhida. Isso garante que o dispositivo permanecerá protegido quando não estiver em uso."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Válido para veículos, TVs e outros dispositivos sem autenticação biométrica"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"A automação de tela entre dispositivos ajuda a concluir tarefas no equipamento, mesmo quando ele está bloqueado.\nPara dispositivos sem autenticação biométrica, como algumas TVs e veículos, é possível exigir que eles sejam desbloqueados. Para sua segurança, você pode "<annotation id="link">"mudar o limite de tempo"</annotation>" quando quiser."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID da transmissão: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Streams de áudio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Toque para ouvir o Auracast em fones de ouvido LE Audio"</string>
@@ -6783,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Stream de áudio interrompido"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Stream de áudio encerrado"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Assistência Proativa"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6797,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Usar a Assistência Proativa"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"O dispositivo precisa ser compatível com a Assistência Proativa"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"A Assistência Proativa não está disponível neste dispositivo"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

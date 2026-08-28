@@ -992,10 +992,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"사용 가능한 디스플레이"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"무선 디스플레이 없음"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"디스플레이가 근처에 있고 동일한 Wi-Fi 네트워크에 연결되어 있는지 확인하세요."</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"사용 가능"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"연결 중"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"내장 디스플레이"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"범용 커서"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"디스플레이 간에 마우스 이동"</string>
@@ -4148,10 +4146,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"상태 표시줄"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"상태 표시줄에서 시스템 및 알림 아이콘 제어"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"디지털 어시스턴트"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"상태 표시줄의 디지털 어시스턴트"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"화면 상단에 기본 디지털 어시스턴트의 아이콘 및 업데이트 표시 또는 숨기기"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"모두"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"우선순위 알림만"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"없음"</string>
@@ -4749,19 +4745,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{앱 0개 허용됨}=1{앱 1개 허용됨}other{앱 #개 허용됨}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"프라이빗 컴퓨트 코어"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"삭제"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"데이터 로깅 사용"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"프라이빗 컴퓨트 코어는 기기의 비공개 전용 공간에서 데이터를 처리하므로 사용자가 공유되는 항목을 제어할 수 있습니다.\n데이터 로깅을 사용하면 AI 기능을 지원하기 위해 이 공간에서 나가도록 허용한 데이터를 검토할 수 있습니다. \n\n "<annotation id="url">"프라이빗 컴퓨트 코어 자세히 알아보기"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"제한됨"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"최대 72시간 동안 데이터 요약을 로깅합니다. 필수 세부정보를 검토하는 데 권장됩니다."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"상세"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"최대 12시간 동안 자세한 원시 데이터를 로깅합니다."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"로그 다운로드"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"능동적 지원"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"로그 다운로드"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"요약 로그"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"요약 보기"</string>
@@ -4783,22 +4774,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"상세 로깅으로 전환하시겠습니까?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"상세 로깅은 민감한 정보가 포함될 수 있는 포괄적인 원시 데이터를 캡처합니다."</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"전환"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"데이터 로깅을 사용 중지하시겠어요?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"데이터 로깅이 중지되고 현재 로그가 삭제됩니다."</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"사용 중지"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"쿼리 요약"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"프라이빗 컴퓨트 코어에서 기본 디지털 어시스턴트로 전송되는 데이터의 요약입니다.\n\n능동적 지원 설정"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"요청 전송됨"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"응답"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"포그라운드 앱"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"기본 디지털 어시스턴트"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{항목 <xliff:g id="COUNT_0">{count}</xliff:g>개 더보기}other{항목 <xliff:g id="COUNT_1">{count}</xliff:g>개 더보기}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"알 수 없음"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"행위자"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"항목 유형"</string>
@@ -4811,12 +4798,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC 게이트웨이 네트워크"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"능동적 지원"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"설정되지 않음"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"최대 로그 크기는 100MB입니다. 이전 항목은 자동으로 대체됩니다.\n\n마지막 항목: <xliff:g id="DATE_TIME">%1$s</xliff:g>\n파일 크기: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"기록된 로그 항목 없음"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"계속하려면 화면 잠금을 설정하세요."</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"본인 인증"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"탭하여 대기 모드 해제"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"화면 아무 곳이나 두 번 탭하여 기기 대기 모드 해제"</string>
@@ -5034,8 +5019,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"항상 확인"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"통화 중에는 이 설정을 변경할 수 없습니다."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"이 출처의 앱을 설치하도록 허용하면 기기와 데이터가 위험에 노출될 수 있습니다."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"앱 설치"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"손목을 두 번 돌려 카메라 열기"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"손목을 두 번 돌리면 카메라 앱이 열립니다."</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"디스플레이 크기"</string>
@@ -6207,10 +6191,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"앱 제거"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{지난 #개월 내에 설치된 앱}other{지난 #개월 내에 설치된 앱}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{앱이 설치된 지 #개월 이상 지남}other{앱이 설치된 지 #개월 이상 지남}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"화면 액세스"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"가로세로 비율"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>에 맞지 않게 만들어졌다면 새로운 가로세로 비율로 이 앱을 표시해 보세요."</string>
@@ -6543,7 +6528,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"뒤로"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"사용 가능한 앱 및 서비스"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"상위 앱"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"다른 앱에서 열림"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"인증 방법 선택"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"부모님임을 인증해야 합니다."</string>
@@ -6740,23 +6726,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"음성 방송 중입니다"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"청취자는 휴대전화 마이크로 수집된 오디오는 들을 수 있지만 통화는 들을 수 없습니다."</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> 애플리케이션에서 더 이상 <xliff:g id="DEVICE_NAME">%2$s</xliff:g> 기기를 관리하지 않습니다"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"컴패니언 기기"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"화면 자동화와 같은 기능 제어"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"기기 간 공유 화면 자동화"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"컨텍스트 인식 AI 자동화 허용"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"능동적 지원"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"개인 맞춤형 서비스를 위한 컨텍스트 데이터 동기화"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"내 기기"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"기기 간 공유 화면 자동화"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"휴대전화가 잠금 해제된 경우 액세스 허용"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5분"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10분"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30분"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60분"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d분 전"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"보안을 위해 이 기기는 선택한 시간 동안만 기기 간 공유 화면 자동화 요청을 수락합니다. 이를 통해 기기를 사용하지 않을 때도 기기가 보호됩니다."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"생체 인식 인증을 지원하지 않는 차량, TV, 기타 기기에 적용됩니다."</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"기기 간 공유 화면 자동화를 사용하면 기기가 잠겨 있을 때도 기기에서 작업을 완료할 수 있습니다.\n일부 TV 및 차량과 같이 생체 인식 인증을 지원하지 않는 기기의 경우 기기 잠금 해제를 요구할 수 있습니다. 보안을 위해 언제든지 "<annotation id="link">"시간 제한을 변경"</annotation>"할 수 있습니다."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"브로드캐스트 ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"오디오 스트림"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE 오디오 이어폰으로 Auracast를 들으려면 탭하세요."</string>
@@ -6776,7 +6772,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"오디오 스트림 중지됨"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"오디오 스트림 종료됨"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"능동적 지원"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6790,11 +6786,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"능동적 지원 사용"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"기기가 능동적 지원을 지원해야 합니다."</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"이 기기에서는 능동적 지원을 사용할 수 없습니다."</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

@@ -992,10 +992,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Paparan yang tersedia"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Tiada paparan wayarles"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Pastikan paparan anda berada berdekatan dan menggunakan rangkaian Wi-Fi yang sama"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Tersedia"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Menyambung"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Paparan terbina dalam"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Kursor universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Gerakkan tetikus antara paparan"</string>
@@ -1587,12 +1585,9 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Sahkan"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Batal"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Simpan PIN pada pengurus kata laluan"</string>
-    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
-    <skip />
+    <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"PIN SIM disimpan"</string>
+    <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"Password Manager diperlukan"</string>
+    <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"Tidak dapat menyimpan PIN SIM"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Tetapan perlindungan SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Memerlukan PIN SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Memerlukan PIN eSIM"</string>
@@ -6196,10 +6191,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Nyahpasang apl"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apl dipasang dalam tempoh # bulan yang lalu}other{Apl dipasang dalam tempoh # bulan yang lalu}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apl dipasang lebih dari # bulan yang lalu}other{Apl dipasang lebih dari # bulan yang lalu}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Akses skrin"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Nisbah bidang"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Cuba nisbah bidang baharu untuk melihat apl ini jika apl ini tidak direka bentuk untuk dimuatkan pada skrin <xliff:g id="DEVICE_NAME">%1$s</xliff:g> anda"</string>
@@ -6533,6 +6529,8 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Apl &amp; perkhidmatan yang tersedia"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Apl ibu bapa anda"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Dibuka pada apl lain"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Pilih kaedah pengesahan"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Anda perlu mengesahkan bahawa anda seorang ibu atau bapa"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Semakan Identiti berfungsi dengan lebih banyak apl"</string>
@@ -6711,17 +6709,12 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Siarkan suara anda kepada pengguna berdekatan dengan mikrofon peranti anda"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Saluran peribadi"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Tindakan menghidupkan ciri ini akan memerlukan pengguna memasukkan kata laluan"</string>
-    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
-    <skip />
-    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
-    <skip />
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Nama siaran"</string>
+    <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Kosongkan nama siaran"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Kata Laluan"</string>
-    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
-    <skip />
+    <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Kosongkan kata laluan"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"Mikrofon peranti"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"Mikrofon berwayar"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Siaran suara"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Kata laluan anda mestilah mengandungi 4–16 aksara dan hanya menggunakan huruf, nombor serta simbol"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Mulakan siaran"</string>
@@ -6733,23 +6726,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Anda sedang menyiarkan suara anda"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Pendengar boleh mendengar audio yang dirakam oleh mikrofon telefon anda tetapi tidak boleh mendengar panggilan anda"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikasi <xliff:g id="APP_NAME">%1$s</xliff:g> tidak akan mengurus <xliff:g id="DEVICE_NAME">%2$s</xliff:g> lagi"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Peranti Rakan"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Kawal ciri seperti automasi skrin"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automasi skrin silang peranti"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Benarkan automasi AI yang sedar konteks"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Bantuan Proaktif"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Segerak data konteks untuk perkhidmatan peribadi"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Peranti anda"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automasi skrin silang peranti"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Benarkan akses jika telefon dibuka kunci"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minit"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minit"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minit"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minit"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minit yang lalu"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Untuk keselamatan, peranti ini hanya menerima permintaan automasi skrin silang peranti berdasarkan tempoh yang anda pilih. Hal ini memastikan peranti anda kekal dilindungi apabila tidak digunakan secara aktif."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Digunakan pada kenderaan, TV dan peranti lain tanpa pengesahan biometrik"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Automasi skrin merentas peranti membantu anda melengkapkan tugasan pada peranti anda walaupun semasa peranti dikunci.\nUntuk peranti tanpa pengesahan biometrik seperti sesetengah TV dan kenderaan, anda boleh menghendaki peranti anda dibuka kunci. Untuk keselamatan anda, anda boleh "<annotation id="link">"menukar had masa"</annotation>" pada bila-bila masa."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID Siaran: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Strim audio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Ketik untuk mendengar Auracast pada fon telinga LE Audio"</string>
@@ -6769,7 +6772,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Strim audio dihentikan"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Strim audio ditamatkan"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Bantuan Proaktif"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6783,11 +6786,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Gunakan Bantuan Proaktif"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Peranti mestilah menyokong Bantuan Proaktif"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Bantuan Proaktif tidak tersedia pada peranti ini"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

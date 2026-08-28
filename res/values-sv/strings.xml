@@ -1587,12 +1587,9 @@
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Bekräfta"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Avbryt"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Spara pinkod i lösenordshantering"</string>
-    <!-- no translation found for sim_pin_saved_successfully (6218386358071984009) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_no_password_manager (1887637947952715458) -->
-    <skip />
-    <!-- no translation found for sim_pin_saving_generic_error (4608004268991658534) -->
-    <skip />
+    <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"Pinkoden för SIM-kortet har sparats"</string>
+    <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"Lösenordshanterare krävs"</string>
+    <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"Kan inte spara SIM-kortets pinkod"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Inställningar för SIM-kortsskydd"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Kräv pinkod för SIM-kort"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Kräv pinkod för eSIM"</string>
@@ -6196,10 +6193,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Avinstallera appen"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Appar som installerades den senaste månaden (# månad)}other{Appar som installerades de senaste # månaderna}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Appar som installerades för över # månad sedan}other{Appar som installerades för över # månader sedan}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Åtkomst till skärmen"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Bildformat"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Testa ett nytt bildformat att visa appen i om den inte har utformats för att passa din <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6533,6 +6531,8 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Tillgängliga appar och tjänster"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Dina föräldraappar"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Öppnas i en annan app"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Välj en verifieringsmetod"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Du måste verifiera att du är förälder"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identitetskoll fungerar med fler appar"</string>
@@ -6711,17 +6711,12 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Sänd ut din röst till användare i närheten med enhetens mikrofon"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Om du aktiverar detta måste användarna ange ett lösenord"</string>
-    <!-- no translation found for auracast_mic_broadcast_name_label (7327793106518185312) -->
-    <skip />
-    <!-- no translation found for auracast_mic_clear_broadcast_name (3309416734191897953) -->
-    <skip />
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Sändningsnamn"</string>
+    <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Rensa utsändningsnamn"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Lösenord"</string>
-    <!-- no translation found for auracast_mic_clear_password (1355933941309578461) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (2867110201524937789) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (2166548715496773331) -->
-    <skip />
+    <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Rensa lösenord"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"Enhetens mikrofon"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"Mikrofon med kabel"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"Röstutsändning"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"Lösenordet måste innehålla 4–16 tecken och endast använda bokstäver, siffror och symboler"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"Starta utsändning"</string>
@@ -6733,23 +6728,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Du sänder ut din röst"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Lyssnare kan höra ljud som spelas in av telefonens mikrofon, men inte dina samtal"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> hanterar inte längre <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Tillhörande enheter"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Styr funktioner som skärmautomatisering"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Skärmautomatisering för flera enheter"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Tillåt innehållsmedveten AI-automatisering"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiv hjälp"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synkronisera kontextdata för anpassade tjänster"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Dina enheter"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Skärmautomatisering för flera enheter"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Tillåt åtkomst om telefonen låstes upp"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuter"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuter"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuter"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuter"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"För %1$d minuter sedan"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Av säkerhetsskäl accepterar den här enheten bara begäranden om skärmautomatisering för flera enheter utifrån den varaktighet du väljer. Detta säkerställer att enheten förblir skyddad när den inte används aktivt."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Gäller fordon, tv:ar och andra enheter utan biometrisk autentisering"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Med skärmautomatisering för flera enheter kan du slutföra uppgifter på enheten även när den är låst.\nFör enheter utan biometrisk autentisering, som vissa tv:ar och fordon, kan du kräva att enheten ska vara upplåst. Av säkerhetsskäl kan du när som helst "<annotation id="link">"ändra tidsgränsen"</annotation>"."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Sändnings-id: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Ljudstreamar"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tryck för att lyssna på Auracast med LE Audio-hörsnäckor"</string>
@@ -6769,7 +6774,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Ljudstreamen har stoppats"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Ljudstreamen har avslutats"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktiv hjälp"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6783,11 +6788,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Använd proaktiv hjälp"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Enheten måste ha stöd för proaktiv hjälp"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktiv hjälp är inte tillgänglig på den här enheten"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

@@ -992,10 +992,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Beschikbare schermen"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Geen draadloze schermen"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Check of je scherm in de buurt is en hetzelfde wifi-netwerk gebruikt"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Beschikbaar"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Verbinden"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"In­ge­bouwd scherm"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universele cursor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Beweeg je muis tussen schermen"</string>
@@ -2737,9 +2735,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 seconden"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 minuut"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minuten"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Tijd voor actie"</string>
-    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Over Tijd voor actie"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Meer informatie over Tijd voor actie"</string>
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Tijd om actie uit te voeren"</string>
+    <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Over Tijd om actie uit te voeren"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Meer informatie over Tijd om actie uit te voeren"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"De ingestelde duur wordt niet door alle apps ondersteund"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Hoelang wil je tijdelijke berichten tonen waarin je wordt gevraagd iets te doen?"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Vertraging voor ingedrukt houden"</string>
@@ -4148,10 +4146,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusbalk"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Systeem- en meldingsiconen in de statusbalk beheren"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Digitale assistent"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Digitale assistent in statusbalk"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Toon of verberg het icoon en updates van je standaard digitale assistent bovenaan je scherm"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Alle"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Alleen prioriteit"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Geen"</string>
@@ -4749,19 +4745,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apps toegestaan}=1{1 app toegestaan}other{# apps toegestaan}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Verwijderen"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Gegevensregistratie gebruiken"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core verwerkt gegevens in een speciale privéruimte op je apparaat, zodat je de controle houdt over wat er wordt gedeeld.\nMet gegevensregistratie kun je de gegevens checken die van jou deze ruimte mogen verlaten om AI-functies te ondersteunen. \n\n "<annotation id="url">"Meer informatie over Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Beperkt"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Registreert een gegevensoverzicht maximaal 72 uur. Aanbevolen om essentiële details te checken."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Gedetailleerd"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"Registreert gedetailleerde onbewerkte gegevens maximaal 12 uur."</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"Logboeken downloaden"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"Proactieve ondersteuning"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"Logboeken downloaden"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"Overzichtslogboeken"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"Overzicht bekijken"</string>
@@ -4783,22 +4774,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Wisselen naar gedetailleerde logboekregistratie?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Gedetailleerde logboekregistratie legt uitgebreide onbewerkte gegevens vast die gevoelige informatie kunnen bevatten"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Wisselen"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Gegevensregistratie uitzetten?"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Hiermee wordt de gegevensregistratie gestopt en worden je huidige logboeken verwijderd"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"Uitzetten"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"Query-overzicht"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Overzicht van gegevens die Private Compute Core verlaten naar je standaard digitale assistent.\n\nInstellingen voor proactieve ondersteuning"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"Verzoek gestuurd"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"Reactie"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"App op de voorgrond"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"Standaard digitale assistent"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{Nog <xliff:g id="COUNT_0">{count}</xliff:g> item}other{Nog <xliff:g id="COUNT_1">{count}</xliff:g> items}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"Onbekend"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"Uitvoerder"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"Type item"</string>
@@ -4811,12 +4798,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC Gateway Network"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"Proactieve ondersteuning"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"Niet ingesteld"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"De maximale logboekgrootte is 100 MB. Oudere items worden automatisch vervangen.\n\nLaatste item: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nBestandsgrootte: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Geen logboekitems geregistreerd"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Stel een schermvergrendeling in om door te gaan"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Laat verifiëren dat jij het bent"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tikken om te activeren"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Dubbeltikken op het scherm om het apparaat te activeren"</string>
@@ -5034,8 +5019,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Altijd vragen"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Deze instellingen kunnen niet worden gewijzigd tijdens een actief gesprek."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Als je deze bron toestaat apps te installeren, kunnen je apparaat en gegevens risico lopen."</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"Apps installeren"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Twee keer draaien voor camera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Open de camera-app door je pols twee keer te draaien"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Weergavegrootte"</string>
@@ -6207,10 +6191,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"App verwijderen"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps in de afgelopen # maand geïnstalleerd}other{Apps in de afgelopen # maanden geïnstalleerd}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps meer dan # maand geleden geïnstalleerd}other{Apps meer dan # maanden geleden geïnstalleerd}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"Schermtoegang"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Beeldverhouding"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Geef deze app in een nieuwe beeldverhouding weer als die niet is ontworpen voor je <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6543,7 +6528,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Terug"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Beschikbare apps en services"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Je apps voor ouders"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Wordt geopend in een andere app"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Een verificatiemethode kiezen"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Je moet laten verifiëren dat je een ouder bent"</string>
@@ -6740,23 +6726,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Je zendt je stem uit"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Luisteraars kunnen audio horen die is vastgelegd door de microfoon van je telefoon, maar niet je gesprekken"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"App <xliff:g id="APP_NAME">%1$s</xliff:g> beheert <xliff:g id="DEVICE_NAME">%2$s</xliff:g> niet meer"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"Bijbehorende apparaten"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"Beheer functies zoals Schermautomatisering"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device schermautomatisering"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Contextbewuste AI-automatisering toestaan"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactieve ondersteuning"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Context synchroniseren voor persoonlijke services"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Je apparaten"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Cross-device schermautomatisering"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Toegang na ontgrendeling"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 minuten"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 minuten"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 minuten"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 minuten"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minuten geleden"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"Voor je beveiliging accepteert dit apparaat alleen verzoeken voor cross-device schermautomatisering op basis van de duur die je kiest. Zo blijft je apparaat beschermd als je het niet actief gebruikt."</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Dit geldt voor voertuigen, tv\'s en andere apparaten zonder biometrische authenticatie"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"Met cross-device schermautomatisering kun je taken op je apparaat uitvoeren, zelfs als het is vergrendeld.\nVoor apparaten zonder biometrische authenticatie, zoals sommige tv\'s en voertuigen, kun je vereisen dat je apparaat ontgrendeld moet zijn. Voor je beveiliging kun je de "<annotation id="link">"tijdslimiet wijzigen"</annotation>" wanneer je maar wilt."</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Uitzending-ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Audiostreams"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tik om naar Auracast te luisteren op LE Audio-oordopjes"</string>
@@ -6776,7 +6772,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Audiostream gestopt"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audiostream beëindigd"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactieve ondersteuning"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6790,11 +6786,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Proactieve ondersteuning gebruiken"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Het apparaat moet Proactieve ondersteuning ondersteunen"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proactieve ondersteuning is niet beschikbaar op dit apparaat"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />

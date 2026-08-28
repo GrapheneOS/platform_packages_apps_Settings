@@ -158,7 +158,7 @@
     <string name="bluetooth_map_request" msgid="8664081227240707479">"メッセージへのアクセスのリクエスト"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"他のデバイスには「<xliff:g id="DEVICE_NAME">^1</xliff:g>」として表示されます"</string>
     <string name="bluetooth_off_footer" msgid="76578735660216295">"他のデバイスに接続するには Bluetooth を ON にしてください。"</string>
-    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"保存済みのデバイスをすべて表示するには、Bluetooth をオンにしてください"</string>
+    <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"保存済みのデバイスをすべて表示するには、Bluetooth を ON にしてください"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"デバイス"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"新しいデバイスとペア設定"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth A2DP ハードウェア オフロードを無効化"</string>
@@ -992,10 +992,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"利用可能なディスプレイ"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"ワイヤレス ディスプレイがありません"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"ディスプレイが近くにあり、同じ Wi-Fi ネットワークに接続されていることをご確認ください"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"利用可能"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"接続中"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"内蔵ディスプレイ"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"ユニバーサル カーソル"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ディスプレイ間でマウスを移動する"</string>
@@ -4148,10 +4146,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"ステータスバー"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"ステータスバーのシステム アイコンと通知アイコンを管理します"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"デジタル アシスタント"</string>
-    <!-- no translation found for status_bar_agent_icon_title (3016174710167098611) -->
-    <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4560844055289839351) -->
-    <skip />
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"ステータスバーにデジタル アシスタントを表示"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"画面上部にデフォルトのデジタル アシスタントのアイコンと最新情報を表示または非表示にします"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"すべて"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"優先度の高い通知のみ"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"なし"</string>
@@ -4749,19 +4745,14 @@
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{許可されているアプリはありません}=1{1 個のアプリが許可されています}other{# 個のアプリが許可されています}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"削除"</string>
-    <!-- no translation found for pcc_audit_log_enable_title (1537724495193220561) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_dashboard_summary (6049604957899813691) -->
-    <skip />
+    <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"データのログを使用する"</string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core はデバイス上の専用のプライベート スペースでデータを処理し、共有するデータをユーザーが管理できるようにします。\nデータのログを使用すると、AI 機能の強化のためにこのスペースから送信することを許可したデータを確認できます。\n\n "<annotation id="url">"Private Compute Core の詳細"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"制限付き"</string>
-    <!-- no translation found for pcc_audit_log_scope_limited_summary (200474461204386389) -->
-    <skip />
+    <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"72 時間を上限としてデータの概要を記録します。重要な詳細情報を確認する場合におすすめです。"</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"詳細"</string>
-    <!-- no translation found for pcc_audit_log_scope_detailed_summary (1017626722820113585) -->
-    <skip />
+    <string name="pcc_audit_log_scope_detailed_summary" msgid="1017626722820113585">"12 時間を上限として詳細な元データを記録します。"</string>
     <string name="pcc_audit_log_download_category_title" msgid="3242119030429630845">"ログのダウンロード"</string>
-    <!-- no translation found for pcc_audit_log_viewer_title (5089587704384558953) -->
-    <skip />
+    <string name="pcc_audit_log_viewer_title" msgid="5089587704384558953">"先回りアシスト"</string>
     <string name="pcc_audit_log_download_banner_title" msgid="5585035564753273017">"ログのダウンロード"</string>
     <string name="pcc_audit_log_summary_title" msgid="8297569718532796535">"要約ログ"</string>
     <string name="pcc_audit_log_summary_summary" msgid="2893372046483227788">"要約を見る"</string>
@@ -4783,22 +4774,18 @@
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"詳細なログに切り替えますか？"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"詳細なログを指定すると、元データがすべて収集されます（機密情報も含まれる可能性があります）"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"切り替える"</string>
-    <!-- no translation found for pcc_audit_log_disable_confirm_title (148060772828267840) -->
-    <skip />
-    <!-- no translation found for pcc_audit_log_disable_confirm_message (9087172985957018270) -->
-    <skip />
+    <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"データのログを OFF にしますか？"</string>
+    <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"データのログ記録が停止され、現在のログが削除されます"</string>
     <string name="pcc_audit_log_disable_confirm_positive" msgid="7691847408833446343">"OFF にする"</string>
     <string name="pcc_query_summary" msgid="810903811935593688">"クエリの要約"</string>
     <string name="pcc_audit_log_summary_introduction" msgid="1793202327318648396">"Private Compute Core からデフォルトのデジタル アシスタントに送信されるデータの概要です。\n\n先回りアシストの設定"</string>
-    <!-- no translation found for pcc_audit_log_details_request_sent_header (4122897391401886023) -->
-    <skip />
+    <string name="pcc_audit_log_details_request_sent_header" msgid="4122897391401886023">"リクエストを送信しました"</string>
     <string name="pcc_audit_log_details_response_header" msgid="5371626668401086392">"回答"</string>
     <string name="pcc_audit_log_details_foreground_app_header" msgid="2459532004531541435">"フォアグラウンド アプリ"</string>
     <string name="pcc_audit_log_details_digital_assistant_header" msgid="3364529959460524887">"デフォルトのデジタル アシスタント"</string>
     <!-- no translation found for pcc_audit_log_viewer_entry_title (8273821937757679993) -->
     <skip />
-    <!-- no translation found for pcc_audit_log_show_more_entries (5035639404639623325) -->
-    <skip />
+    <string name="pcc_audit_log_show_more_entries" msgid="5035639404639623325">"{count,plural, =1{<xliff:g id="COUNT_0">{count}</xliff:g> 件のアイテムをさらに表示}other{<xliff:g id="COUNT_1">{count}</xliff:g> 件のアイテムをさらに表示}}"</string>
     <string name="pcc_audit_log_label_unknown" msgid="8614577841298804403">"不明"</string>
     <string name="pcc_audit_log_label_actor" msgid="5604455839615053690">"俳優"</string>
     <string name="pcc_audit_log_label_entry_type" msgid="2400632569520034784">"エントリの種類"</string>
@@ -4811,12 +4798,10 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC ゲートウェイ ネットワーク"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"先回りアシスト"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"設定解除"</string>
-    <!-- no translation found for pcc_audit_log_metadata_info (5077051783439927448) -->
-    <skip />
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"ログの最大サイズは 100 MB です。古いエントリは自動的に置き換えられます。\n\n最後のエントリ: <xliff:g id="DATE_TIME">%1$s</xliff:g>\nファイルサイズ: <xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"ログエントリは記録されていません"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
-    <!-- no translation found for pcc_passcode_required_msg (3370304911113815106) -->
-    <skip />
+    <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"続行するには画面ロックを設定してください"</string>
     <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"本人確認"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"タップして復帰"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"画面をダブルタップするとデバイスが復帰します"</string>
@@ -5034,8 +5019,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"毎回確認"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"通話中はこれらの設定を変更できません。"</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"この提供元によるアプリのインストールを許可すると、デバイスやデータが危険にさらされる恐れがあります。"</string>
-    <!-- no translation found for install_apps (8377745566047304320) -->
-    <skip />
+    <string name="install_apps" msgid="8377745566047304320">"アプリをインストールする"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"2回ひねる動作でカメラアプリを開く"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"手首を2回ひねる動作でカメラアプリを開きます"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"表示サイズ"</string>
@@ -6207,10 +6191,11 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"アプリをアンインストール"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{過去 # か月間にインストールされたアプリ}other{過去 # か月間にインストールされたアプリ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# か月以上前にインストールされたアプリ}other{# か月以上前にインストールされたアプリ}}"</string>
-    <string name="ai_assist_category" msgid="6115635022788919643">"画面へのアクセス"</string>
-    <!-- no translation found for personal_context_title (3481923523630503151) -->
+    <!-- no translation found for ai_assist_category (3045843855759015186) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (5998811649906238996) -->
+    <!-- no translation found for personal_context_title (3572588451312430079) -->
+    <skip />
+    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
     <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"アスペクト比"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"このアプリがお使いの <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 用に設計されていない場合は、新しいアスペクト比で表示してみてください"</string>
@@ -6544,7 +6529,8 @@
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"戻る"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"利用可能なアプリとサービス"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"保護者向けアプリ"</string>
-    <!-- no translation found for supervision_parent_apps_link_content_description (2478373659095730020) -->
+    <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"別のアプリで開く"</string>
+    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
     <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"確認方法の選択"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"保護者であることを確認する必要があります"</string>
@@ -6741,23 +6727,33 @@
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"音声をブロードキャストしています"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"リスナーはスマートフォンのマイクが拾った音声を聞けますが、通話内容は聞けません"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> アプリは <xliff:g id="DEVICE_NAME">%2$s</xliff:g> を管理できなくなります"</string>
-    <string name="associated_device_title" msgid="705288637627531284">"コンパニオン デバイス"</string>
+    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <skip />
     <string name="associated_devices_summary" msgid="4286726434566736766">"スクリーン オートメーションなどの機能を管理します"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"クロスデバイスのスクリーン オートメーション"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"状況に応じた AI による自動化を許可します"</string>
+    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
+    <skip />
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"先回りアシスト"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"パーソナライズ用コンテキスト データを同期します"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"デバイス"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"クロスデバイスのスクリーン オートメーション"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"スマートフォンのロック解除時にアクセスを許可する"</string>
-    <string name="device_access_since_last_unlock_5_minutes" msgid="2056089243791420868">"5 分"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="7361588764900156173">"10 分"</string>
-    <string name="device_access_since_last_unlock_30_minutes" msgid="7304958659413016130">"30 分"</string>
-    <string name="device_access_since_last_unlock_60_minutes" msgid="1387608144785601090">"60 分"</string>
+    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
+    <skip />
+    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
+    <skip />
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分前"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="4107301758809157478">"セキュリティ保護のため、このデバイスがクロスデバイスのスクリーン オートメーション リクエストを受け付けるのは、設定した時間内のみとなります。これにより、使用していない間もデバイスを安全に保つことができます。"</string>
+    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
+    <skip />
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"生体認証のない車両、テレビ、その他のデバイスに適用されます"</string>
-    <string name="cross_device_screen_automation_footer" msgid="4312622993190534919">"クロスデバイスのスクリーン オートメーションを使用すると、デバイスがロックされている状態でもタスクを完了できます。\n一部のテレビや車両など、生体認証機能がないデバイスでは、デバイスのロック解除を必須に設定できます。セキュリティ保護のため、"<annotation id="link">"制限時間の変更"</annotation>"はいつでも可能です。"</string>
+    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
+    <skip />
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ブロードキャスト ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"音声ストリーム"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"タップして LE Audio イヤホンで Auracast を聴くことができます"</string>
@@ -6777,7 +6773,7 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"音声ストリームが停止しました"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音声ストリームが終了しました"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"先回りアシスト"</string>
-    <!-- no translation found for personal_context_dashboard_summary (5921218754182524785) -->
+    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
     <skip />
     <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
     <skip />
@@ -6791,11 +6787,17 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"先回りアシストを使用する"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"デバイスが先回りアシストに対応している必要があります"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"このデバイスでは先回りアシストはご利用いただけません"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (6516327982374172558) -->
+    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
     <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2774536874664184180) -->
+    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
     <skip />
-    <!-- no translation found for personal_context_apps_category_title (1674095605649598599) -->
+    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
+    <skip />
+    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
+    <skip />
+    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
     <skip />
     <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
     <skip />
