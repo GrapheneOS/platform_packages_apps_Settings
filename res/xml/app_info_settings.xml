@@ -179,7 +179,7 @@
 
         <Preference
             android:key="install_other_apps"
-            android:title="@string/install_other_apps"
+            android:title="@string/install_apps"
             android:summary="@string/summary_placeholder"
             settings:controller="com.android.settings.applications.appinfo.ExternalSourceDetailPreferenceController" />
 

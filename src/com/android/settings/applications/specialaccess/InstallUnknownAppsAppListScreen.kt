@@ -42,7 +42,7 @@ open class InstallUnknownAppsAppListScreen : SpecialAccessAppListScreen() {
         get() = R.string.special_access_install_unknown_apps_app_list_purpose
 
     override val title: Int
-        get() = com.android.settingslib.R.string.install_other_apps
+        get() = R.string.install_apps
 
     override val keywords: Int
         get() = R.string.keywords_install_other_apps

@@ -74,9 +74,8 @@
     <color name="homepage_display_background">@color/homepage_orange_bg</color>
     <color name="homepage_wallpaper_foreground">@color/homepage_orange_fg</color>
     <color name="homepage_wallpaper_background">@color/homepage_orange_bg</color>
-    <!-- TODO(b/535397248): Update color based on final specs. -->
-    <color name="homepage_personal_context_foreground">@color/homepage_yellow_fg</color>
-    <color name="homepage_personal_context_background">@color/homepage_yellow_bg</color>
+    <color name="homepage_personal_context_foreground">@color/homepage_cyan_fg</color>
+    <color name="homepage_personal_context_background">@color/homepage_cyan_bg</color>
     <color name="homepage_storage_foreground">@color/homepage_yellow_fg</color>
     <color name="homepage_storage_background">@color/homepage_yellow_bg</color>
     <color name="homepage_battery_foreground">@color/homepage_green_fg</color>
