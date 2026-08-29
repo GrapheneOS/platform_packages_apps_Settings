@@ -67,7 +67,7 @@ open class InstallUnknownAppsAppDetailScreen : SpecialAccessAppDetailScreen {
         get() = "$KEY-$packageName"
 
     override val screenTitle
-        get() = com.android.settingslib.R.string.install_other_apps
+        get() = R.string.install_apps
 
     override val op
         get() = AppOpsManager.OP_REQUEST_INSTALL_PACKAGES

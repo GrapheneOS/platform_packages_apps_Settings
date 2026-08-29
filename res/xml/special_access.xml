@@ -157,7 +157,7 @@
 
     <Preference
         android:key="manage_external_sources"
-        android:title="@string/install_other_apps"
+        android:title="@string/install_apps"
         android:order="-700"
         android:fragment="com.android.settings.applications.manageapplications.ManageApplications"
         settings:keywords="@string/keywords_install_other_apps">
