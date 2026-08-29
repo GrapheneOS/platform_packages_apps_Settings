@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (C) 2026 The Android Open Source Project
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?android:attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M13.6901 9.59C12.2301 10.65 10.6801 11.64 9.12013 12.55C8.42013 12.91 7.72013 13.32 7.00013 13.71V7C7.00013 5.9 7.90013 5 9.00013 5H12.0001V3H9.00013C6.79013 3 5.00013 4.79 5.00013 7V8.19C3.74013 9.44 2.65013 10.81 1.79013 12.4C1.01013 13.7 0.33013 16.28 2.32013 16.86C3.25013 17.11 4.14013 16.82 4.92013 16.53C8.47013 15 11.3501 12.76 14.3201 10.4C14.8301 10 14.2001 9.2 13.6901 9.59ZM5.00013 14.63C4.35013 14.86 3.69013 15.01 3.01013 15.01C3.32013 13.82 4.08013 12.67 5.00013 11.65V14.63Z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M17.0001 17C17.0001 18.1 16.1001 19 15.0001 19H9.00006C8.15006 19 7.42006 18.46 7.14006 17.71C5.72006 18.42 5.43006 18.48 5.31006 18.52C5.91006 19.97 7.34006 21 9.01006 21H15.0101C17.2201 21 19.0101 19.21 19.0101 17V12H17.0101V17H17.0001Z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M17.5516 1.90849C17.735 1.53687 18.265 1.53687 18.4484 1.90849L19.3531 3.74174C19.426 3.88931 19.5667 3.99159 19.7296 4.01526L21.7527 4.30923C22.1628 4.36882 22.3266 4.87281 22.0298 5.16208L20.5659 6.58906C20.448 6.70393 20.3943 6.86943 20.4221 7.03162L20.7677 9.04655C20.8377 9.45501 20.409 9.76649 20.0422 9.57364L18.2327 8.62232C18.087 8.54574 17.913 8.54574 17.7673 8.62232L15.9578 9.57364C15.591 9.76649 15.1623 9.45501 15.2323 9.04655L15.5779 7.03162C15.6057 6.86943 15.552 6.70393 15.4341 6.58906L13.9702 5.16208C13.6734 4.87281 13.8372 4.36882 14.2473 4.30923L16.2704 4.01526C16.4333 3.99159 16.574 3.88931 16.6469 3.74174L17.5516 1.90849Z" />
+</vector>
