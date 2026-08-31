@@ -82,11 +82,12 @@ class CatalystStateMetadataV2ProviderExecutor(private val context: Context) : De
                 includeFilters = emptySet(),
                 excludeFilters =
                     setOf(GetFilter(key = null, tag = PreferencesApiScreen.APP_FUNCTION_NONE)),
-                includeDynamicData = true,
+                includeDynamicData = false,
                 includePreferences = true,
                 includeTypeSpecs = true,
                 includePreconditions = true,
                 ignorePageLimit = true,
+                includePreconditionsInstanceDataForMetadata = true,
             )
         val response = provider.getScreens(request, Binder.getCallingPid(), Binder.getCallingUid())
         Log.d(TAG, "getScreens returned ${response.screens.size} screens")
