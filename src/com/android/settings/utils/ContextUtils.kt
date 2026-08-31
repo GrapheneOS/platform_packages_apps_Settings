@@ -16,6 +16,7 @@
 
 package com.android.settings.utils
 
+import android.app.ActivityManager
 import android.content.Context
 import java.util.Locale
 
@@ -24,4 +25,17 @@ fun Context.getLocale(): Locale {
     val configuration = resources.configuration ?: return Locale.getDefault()
     val locales = configuration.locales
     return if (locales.isEmpty) configuration.locale else locales.get(0)
+}
+
+/** Returns the top running task info, or null if unavailable. */
+fun Context?.getTopRunningTask(): ActivityManager.RunningTaskInfo? =
+    this?.getSystemService(ActivityManager::class.java)?.getRunningTasks(1)?.firstOrNull()
+
+/** Returns whether there is only one activity in the top running task. */
+fun Context?.isOnlyOneActivityInTask(): Boolean = getTopRunningTask()?.numActivities == 1
+
+/** Returns whether the current package is the base activity of the top running task. */
+fun Context?.isPackageRunOnTop(): Boolean {
+    val currentPackage = this?.packageName ?: return false
+    return getTopRunningTask()?.baseActivity?.packageName == currentPackage
 }

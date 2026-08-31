@@ -20,7 +20,6 @@ import static com.android.settings.search.actionbar.SearchMenuController.NEED_SE
 import static com.android.settingslib.search.SearchIndexable.MOBILE;
 
 import android.app.Activity;
-import android.app.ActivityManager;
 import android.app.Application;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
@@ -58,6 +57,7 @@ import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.overlay.SupportFeatureProvider;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.support.SupportPreferenceController;
+import com.android.settings.utils.ContextUtilsKt;
 import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settings.widget.HomepagePreference;
 import com.android.settings.widget.HomepagePreferenceLayoutHelper.HomepagePreferenceLayout;
@@ -277,9 +277,7 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
     }
 
     private boolean isOnlyOneActivityInTask() {
-        final ActivityManager.RunningTaskInfo taskInfo = getSystemService(ActivityManager.class)
-                .getRunningTasks(1).get(0);
-        return taskInfo.numActivities == 1;
+        return ContextUtilsKt.isOnlyOneActivityInTask(getContext());
     }
 
     @Override
