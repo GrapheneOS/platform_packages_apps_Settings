@@ -7672,7 +7672,7 @@
     <!-- Title of Cellular security information page [CHAR LIMIT=50]-->
     <string name="cellular_security_information_title"><xliff:g id="carrier provider name">%s</xliff:g> security information</string>
     <!-- Title of Cellular security information description [CHAR LIMIT=NONE]-->
-    <string name="cellular_security_information_summary">This is overview of encryption ciphers for the current connection over this SIM. If a connection using certain network generation was never established, ciphers may be missing.</string>
+    <string name="cellular_security_information_summary">Encryption and integrity verification details for your current SIM connection. Only connections made since your last restart are shown.</string>
     <!-- Title of security information 2G network [CHAR LIMIT=50]-->
     <string name="cellular_2g_encryption_title">2G encryption</string>
     <!-- Title of security information 3G network [CHAR LIMIT=50]-->
@@ -7804,15 +7804,15 @@
     <string name="network_security_alert_attractive_cell_detected_resolved">Suspicious cell tower activity detected and resolved</string>
 
     <!-- Network security alert type Jamming detected [CHAR LIMIT=NONE]-->
-    <string name="network_security_alert_jamming_detected">Network Interference detected</string>
+    <string name="network_security_alert_jamming_detected">Network interference detected</string>
     <!-- Network security alert type Jamming no longer detected [CHAR LIMIT=NONE]-->
-    <string name="network_security_alert_jamming_not_detected">Network Interference no longer detected</string>
+    <string name="network_security_alert_jamming_not_detected">Network interference no longer detected</string>
     <!-- Network security alert type Jamming detected and blocked [CHAR LIMIT=NONE]-->
-    <string name="network_security_alert_jamming_detected_blocked">Network Interference detected and blocked</string>
+    <string name="network_security_alert_jamming_detected_blocked">Network interference detected and blocked</string>
     <!-- Network security alert type Jamming detected and avoided [CHAR LIMIT=NONE]-->
-    <string name="network_security_alert_jamming_detected_avoided">Network Interference detected and avoided</string>
+    <string name="network_security_alert_jamming_detected_avoided">Network interference detected and avoided</string>
     <!-- Network security alert type Jamming detected and resolved [CHAR LIMIT=NONE]-->
-    <string name="network_security_alert_jamming_detected_resolved">Network Interference detected and resolved</string>
+    <string name="network_security_alert_jamming_detected_resolved">Network interference detected and resolved</string>
 
     <!-- Network security alert type location tracking detected [CHAR LIMIT=NONE]-->
     <string name="network_security_alert_location_tracking_detected">Location tracking detected</string>
