@@ -25,7 +25,6 @@ import android.content.res.TypedArray;
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.os.SystemProperties;
-import android.text.TextUtils;
 import android.util.Log;
 import android.util.TypedValue;
 import android.view.LayoutInflater;
@@ -45,6 +44,7 @@ import com.android.settings.Utils;
 import com.android.settings.activityembedding.ActivityEmbeddingUtils;
 import com.android.settings.core.CategoryMixin.CategoryHandler;
 import com.android.settings.flags.Flags;
+import com.android.settings.utils.ContextUtilsKt;
 import com.android.settingslib.collapsingtoolbar.CollapsingToolbarDelegate;
 import com.android.settingslib.collapsingtoolbar.FloatingToolbarHandler;
 import com.android.settingslib.collapsingtoolbar.widget.ScrollableToolbarItemLayout;
@@ -326,11 +326,7 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
     }
 
     private boolean isSettingsRunOnTop() {
-        final ActivityManager activityManager =
-                getApplicationContext().getSystemService(ActivityManager.class);
-        final String taskPkgName = activityManager.getRunningTasks(1 /* maxNum */)
-                .get(0 /* index */).baseActivity.getPackageName();
-        return TextUtils.equals(getPackageName(), taskPkgName);
+        return ContextUtilsKt.isPackageRunOnTop(this);
     }
 
     /**
