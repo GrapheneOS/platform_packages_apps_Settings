@@ -264,6 +264,7 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
                         includePreferences = true,
                         includePreconditions = true,
                         ignorePageLimit = true,
+                        overwritePerScreenTimeout = OVERWRITE_PER_SCREEN_TIMEOUT_MS,
                     )
 
                 provider.getScreens(
@@ -368,5 +369,6 @@ class CatalystStateGetterV2Executor(private val context: Context) : DeviceStateE
         private const val SCREEN_KEY = "screenKey"
         private const val PREFERENCE_KEY = "key"
         private const val ITEMIZATION_KEYS = "itemizationKeys"
+        private const val OVERWRITE_PER_SCREEN_TIMEOUT_MS = 3000
     }
 }

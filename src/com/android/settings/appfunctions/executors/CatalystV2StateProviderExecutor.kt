@@ -128,6 +128,7 @@ class CatalystV2StateProviderExecutor(val config: CatalystConfig, context: Conte
                     includePreconditions = true,
                     includeTypeSpecs = true,
                     ignorePageLimit = true,
+                    overwritePerScreenTimeout = OVERWRITE_PER_SCREEN_TIMEOUT_MS,
                 )
 
             val result =
@@ -424,5 +425,9 @@ class CatalystV2StateProviderExecutor(val config: CatalystConfig, context: Conte
             states =
                 catalystV2result.screens.flatMap { processScreenKey(it, catalystV2result) }.toList()
         )
+    }
+
+    companion object {
+        private const val OVERWRITE_PER_SCREEN_TIMEOUT_MS = 2000
     }
 }
