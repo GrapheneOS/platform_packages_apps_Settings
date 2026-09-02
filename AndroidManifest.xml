@@ -391,6 +391,7 @@
             android:icon="@drawable/ic_homepage_connected_device">
             <intent-filter android:priority="1">
                 <action android:name="android.settings.BLUETOOTH_SETTINGS" />
+                <action android:name="android.settings.CONNECTED_DEVICES" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -833,7 +834,6 @@
         <activity
             android:name="Settings$BluetoothSettingsDesktopActivity"
             android:label="@string/bluetooth_settings_title"
-            android:permission="android.permission.BLUETOOTH_CONNECT"
             android:taskAffinity="com.android.settings.root"
             android:enabled="false"
             android:exported="true">
