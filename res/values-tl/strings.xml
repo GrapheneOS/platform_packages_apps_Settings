@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"I-set up ang pag-unlock gamit ang mukha"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Para sa iyong seguridad, magtakda ng Mukha para i-unlock ang device na ito"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"I-set up"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"I-set up ang Pag-unlock Gamit ang Fingerprint"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"Para sa karagdagang ginhawa, i-set up ang Pag-unlock Gamit ang Fingerprint bilang backup kapag may suot kang mask o nasa madilim na lugar ka"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"I-set up ang Pag-unlock Gamit ang Mukha"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"Para sa karagdagang kaginhawahan, i-set up ang Pag-unlock Gamit ang Mukha para i-unlock ang device na ito"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Magdagdag pa ng mga fingerprint"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"Para gawing mas maginhawa ang pag-unlock, magdagdag ng maraming fingerprint"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Magdagdag pa"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Magdagdag ng fingerprint para ma-unlock"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Pumili ng screen lock"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Pumili ng lock ng screen"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Mga available na display"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Walang wireless display"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Tingnan kung nasa malapit ang iyong display at nakakonekta ito sa parehong Wi-Fi network"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Available"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Kumokonekta"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Built-in na display"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universal cursor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Ilipat ang iyong mouse sa pagitan ng mga display"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Paano gumamit ng mga primary key"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Paano gumamit ng numeric keypad"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Palaging magagamit ang numeric na keypad kapag naka-on ang Number Lock (Num Lock)"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Mag-scroll pataas para ibaba ang page"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Gumagalaw pataas ang content kapag nag-scroll ka pababa"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Pag-scroll"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Kontroladong pag-scroll"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Bilis ng pag-scroll"</string>
@@ -6173,6 +6164,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Kotse"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Iba pa"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Panoorin"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Pumili ng uri ng device"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Nakakatulong ang pagpili ng uri ng device na iruta ang audio kapag maraming device ang nakakonekta"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitasyon sa rate ng pag-download ng network"</string>
@@ -6193,12 +6186,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"I-uninstall ang app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Mga app na na-install sa nakalipas na # buwan}one{Mga app na na-install sa nakalipas na # buwan}other{Mga app na na-install sa nakalipas na # na buwan}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Mga app na na-install nang higit sa # buwan na ang nakalipas}one{Mga app na na-install nang higit sa # buwan na ang nakalipas}other{Mga app na na-install nang higit sa # na buwan na ang nakalipas}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Proactive na Tulong"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Gamitin ang content ng app para sa mga suhestyon"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Hayaan ang app na ito na mag-share ng content ng screen at mga notification gamit ang Proactive na Tulong para sa mga suhestyon"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspect ratio"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Sumubok ng bagong aspect ratio para tingnan ang app na ito kung hindi pa ito idinisenyo para magkasya sa iyong <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Sumubok ng bagong aspect ratio para tingnan ang app na ito kung hindi pa ito idinisenyo para magkasya sa iyong <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Posibleng hindi naka-optimize ang ilang app para sa ilang partikular na aspect ratio."</string>
@@ -6479,10 +6469,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Wala nang oras"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Naka-block na ang app na ito sa device na ito. Hindi ito makikita o magagamit."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Walang limitasyon sa oras"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Unlimited na oras"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Available pa rin pagkatapos maabot ang pang-araw-araw na limitasyon"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Itakda ang limitasyon sa oras"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Oras"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minuto"</string>
@@ -6531,8 +6519,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Mga available na app at serbisyo"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Iyong mga app ng magulang"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Magbubukas sa ibang app"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"i-activate"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Pumili ng paraan ng pag-verify"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Dapat mong i-verify na isa kang magulang"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Gumagana ang Pag-check sa Identity sa mas maraming app"</string>
@@ -6707,6 +6694,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Mga Kamakailan, Home, Bumalik."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Hindi available ang awtomatikong pag-unlock"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Kinakailangan ang screen lock para magamit ang proteksyon ng SIM na may awtomatikong pag-unlock. Puwede mo pa ring gamitin ang manual na pag-unlock para protektahan ang iyong SIM."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"Pag-broadcast ng boses"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"I-broadcast ang iyong boses sa mga kalapit na user gamit ang mikropono ng device mo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Pribadong channel"</string>
@@ -6727,34 +6716,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Naka-off ang Bluetooth"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Bino-broadcast mo ang iyong boses"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Maririnig ng mga tagapakinig ang audio na na-capture ng mikropono ng iyong telepono pero hindi ang mga tawag mo"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Hindi na pamamahalaan ng application na <xliff:g id="APP_NAME">%1$s</xliff:g> ang <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Hindi na pamamahalaan ng application na <xliff:g id="APP_NAME">%1$s</xliff:g> ang <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"Mga companion device"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Mga feature ng kontrol tulad ng screen automation"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device na screen automation"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Payagan ang AI automation na may kaalaman sa konteksto"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Payagan ang mga AI assistant sa iyong <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> na kumumpleto ng mga gawain sa naka-lock mong <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive na Tulong"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"I-sync ang data ng konteksto para naka-personalize"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Ang iyong mga device"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Cross-device na screen automation"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Payagan ang access kung na-unlock ang telepono"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 minuto nakalipas"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 minuto nakalipas"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 minuto nakalipas"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 minuto nakalipas"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d (na) minuto ang nakalipas"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Para sa iyong seguridad, mga request lang sa cross-device na screen automation ang tinatanggap ng device na ito batay sa tagal na pipiliin mo. Tinitiyak nitong mananatiling protektado ang iyong device kapag hindi aktibong ginagamit."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Nalalapat sa mga sasakyan, TV, at iba pang device na walang pag-authenticate gamit ang biometric"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"Para sa mga device na walang pag-authenticate gamit ang biometric tulad ng ilang TV at sasakyan, puwede mong i-require na naka-unlock ang iyong device. Para sa iyong seguridad, puwede mong "<annotation id="link">"baguhin ang limitasyon sa oras"</annotation>" anumang oras.\n\nPuwede mo ring kontrolin kung magagamit ng mga AI assistant sa iyong <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> ang "<annotation id="screen_automation_link">"screen automation"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Mga audio stream"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"I-tap para makinig sa Auracast sa mga LE Audio earbud"</string>
@@ -6774,34 +6760,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Huminto ang audio stream"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Natapos na ang audio stream"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive na Tulong"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Mga naka-personalize na suhestyon sa tamang oras"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Puwede mong gamitin ang Proactive na Tulong para makakuha ng mga naka-personalize na suhestyon sa tamang oras. Maa-access ng Proactive na Tulong ang impormasyong tulad ng:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Ano ang nasa screen mo"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Mga Notification"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Lokasyon"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Matuto pa tungkol sa mga feature na gumagamit ng Proactive na Tulong"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Gamitin ang Proactive na Tulong"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Sinusuportahan dapat ng device ang Proactive na Tulong"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Hindi available ang Proactive na Tulong sa device na ito"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Gamitin ang content ng app para sa mga suhestyon"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Piliin kung aling mga app ang puwedeng mag-share ng content at mga notification sa screen gamit ang Proactive na Tulong para sa mga suhestyon"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Mga Assistant app"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Default na digital na assistant"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Palitan ang iyong default na digital na assistant"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Impormasyong ginagamit para sa mga suhestyon"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Kapag naka-off ang Proactive na Tulong, hindi nito magagamit ang iyong data para sa mga suhestyon"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Mga detalye ng store"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Mga tuntunin, patakaran, at suporta ng store"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Nakarehistro sa Android ang app store na ito at puwede itong mag-install at mamahala ng mga app sa iyong device. Pinapamahalaan ng developer ang anumang review, pag-download, at update sa app."</string>

@@ -2261,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"How to use primary keys"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"How to use a numeric keypad"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"The numeric keypad will always be used when Number Lock (Num Lock) is on"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Scroll up to move the page down"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Content moves up when you scroll down"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Scrolling"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Controlled scrolling"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Scrolling speed"</string>
@@ -6164,6 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Car"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Other"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Watch"</string>
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Glasses"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Select device type"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Selecting a device type helps route audio when multiple devices are connected"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Network download rate limit"</string>
@@ -6517,8 +6518,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Available apps &amp; services"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Your parent apps"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Opens in a different app"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"activate"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Choose a verification method"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"You must verify you’re a parent"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identity Check works with more apps"</string>
@@ -6693,6 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Home, Back."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatic unlock unavailable"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM."</string>
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Preview"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Voice broadcast"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Broadcast your voice to nearby users with your device microphone"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Private channel"</string>
@@ -6713,6 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth off"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"You\'re broadcasting your voice"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Listeners can hear audio captured by your phone mic but not your calls"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Turn off TalkBack temporarily"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBack can\'t be used during voice broadcasts. Turn it off to start broadcasting."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Turn off"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Application <xliff:g id="APP_NAME">%1$s</xliff:g> will no longer manage <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Companion devices"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Control features like screen automation"</string>
@@ -6724,19 +6728,14 @@
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Your devices"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Cross-device screen automation"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Allow access if phone was unlocked"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 minutes ago"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 minutes ago"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 minutes ago"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 minutes ago"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minutes ago"</string>
     <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"For your security, this device only accepts cross-device screen automation requests based on the duration you choose. This ensures that your device remains protected when not in active use."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Applies to vehicles, TVs, and other devices without biometric authentication"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"For devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can "<annotation id="link">"change the time limit"</annotation>" anytime.\n\nYou can also control whether AI assistants on your <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> can use "<annotation id="screen_automation_link">"screen automation"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Audio streams"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tap to listen to Auracast on LE Audio earbuds"</string>

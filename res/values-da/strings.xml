@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Konfigurer Ansigtsoplåsning"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Af sikkerhedshensyn skal du konfigurere Ansigtsoplåsning for at låse denne enhed op"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Konfigurer"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Konfigurer Fingeroplåsning"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"Konfigurer Fingeroplåsning som et alternativ for at gøre oplåsning nemmere, hvis du er iført en maske eller befinder dig et mørkt sted"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Konfigurer Ansigtsoplåsning"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"Konfigurer Ansigtsoplåsning for at gøre det nemmere at låse denne enhed op"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Tilføj flere fingeraftryk"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"Tilføj flere fingeraftryk for at gøre det nemmere at låse op"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Tilføj flere"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Tilføj fingeraftryk for at låse op"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Vælg skærmlås"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Vælg en skærmlås"</string>
@@ -811,7 +804,7 @@
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Konfigurer en alternativ metode til skærmlåsning for at opnå ekstra sikkerhed"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Vælg din alternative metode til skærmlåsning"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Angiv en separat arbejdslås"</string>
-    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Hvis du glemmer denne lås, kan du få din it-administrator til at nulstille den"</string>
+    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Hvis du glemmer denne lås, kan du få din IT-administrator til at nulstille den"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Indstillinger for skærmlås"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Valgmuligheder for skærmlås"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Valgmuligheder for skærmlås"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Tilgængelige skærme"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Ingen trådløse skærme"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Tjek, om din skærm er i nærheden og har forbindelse til det samme Wi-Fi-netværk"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Tilgængelige"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Opretter forbindelse"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Indbygget skærm"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universel markør"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Flyt din mus mellem skærme"</string>
@@ -2069,7 +2060,7 @@
     <string name="install_applications_title" msgid="7890233747559108106">"Tillad alle appkilder"</string>
     <string name="recent_app_category_title" msgid="189758417804427533">"Senest åbnede apps"</string>
     <string name="see_all_apps_title" msgid="1650653853942381797">"{count,plural, =1{Se alle apps}one{Se alle apps (#)}other{Se alle # apps}}"</string>
-    <string name="forgot_password_title" msgid="3967873480875239885">"Kontakt din it-administrator"</string>
+    <string name="forgot_password_title" msgid="3967873480875239885">"Kontakt din IT-administrator"</string>
     <string name="forgot_password_text" msgid="2583194470767613163">"Vedkommende kan hjælpe dig med at nulstille din pinkode, dit mønster eller din adgangskode"</string>
     <string name="advanced_settings" msgid="2368905204839169094">"Avancerede indstillinger"</string>
     <string name="advanced_settings_summary" msgid="1823765348195530035">"Aktivér flere indstillinger"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Sådan bruger du primære taster"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Sådan bruger du numerisk tastatur"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Nummertastaturet anvendes altid, når Nummerlås er aktiveret"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Rul opad for at gå ned på siden"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Indholdet rykkes opad, når du ruller nedad"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Rulning"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Kontrolleret rulning"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Hastighed ved rulning"</string>
@@ -4367,10 +4358,10 @@
     <string name="interact_across_profiles_switch_enabled" msgid="7294719120282287495">"Tilknyttet"</string>
     <string name="interact_across_profiles_switch_disabled" msgid="4312196170211463988">"Tilknyt disse apps"</string>
     <string name="interact_across_profiles_summary_1" msgid="6093976896137600231">"Tilknyttede apps deler tilladelser og har adgang til hinandens data."</string>
-    <string name="interact_across_profiles_summary_2" msgid="505748305453633885">"Du bør kun tilknytte apps, hvis du har tillid til, at de ikke deler personoplysninger med din it-administrator."</string>
+    <string name="interact_across_profiles_summary_2" msgid="505748305453633885">"Du bør kun tilknytte apps, hvis du har tillid til, at de ikke deler personoplysninger med din IT-administrator."</string>
     <string name="interact_across_profiles_summary_3" msgid="444428694843299854">"Du kan til enhver tid fjerne forbindelsen mellem dine apps i privatlivsindstillingerne for din enhed."</string>
     <string name="interact_across_profiles_consent_dialog_title" msgid="8530621211216508681">"Vil du dele dine personoplysninger med arbejdsappen <xliff:g id="NAME">%1$s</xliff:g>?"</string>
-    <string name="interact_across_profiles_consent_dialog_summary" msgid="3949870271562055048">"Du bør kun tilknytte apps, hvis du har tillid til, at de ikke deler personoplysninger med din it-administrator."</string>
+    <string name="interact_across_profiles_consent_dialog_summary" msgid="3949870271562055048">"Du bør kun tilknytte apps, hvis du har tillid til, at de ikke deler personoplysninger med din IT-administrator."</string>
     <string name="interact_across_profiles_consent_dialog_app_data_title" msgid="8436318876213958940">"Appdata"</string>
     <string name="interact_across_profiles_consent_dialog_app_data_summary" msgid="6057019384328088311">"Denne app har adgang til data i din personlige <xliff:g id="NAME">%1$s</xliff:g>-app."</string>
     <string name="interact_across_profiles_consent_dialog_permissions_title" msgid="2316852600280487055">"Tilladelser"</string>
@@ -4844,9 +4835,9 @@
     <string name="battery_summary_24hr" msgid="7656033283282656551">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> er anvendt i løbet af de seneste 24 timer"</string>
     <string name="no_battery_summary" msgid="5769159953384122003">"Intet batteriforbrug siden seneste fulde opladning"</string>
     <string name="share_remote_bugreport_dialog_title" msgid="1575283098565582433">"Vil du dele fejlrapporten?"</string>
-    <string name="share_remote_bugreport_dialog_message_finished" msgid="4869053468609007680">"Din it-administrator har anmodet om en fejlrapport for bedre at kunne finde og rette fejlen på enheden. Apps og data deles muligvis."</string>
-    <string name="share_remote_bugreport_dialog_message" msgid="8714439220818865391">"Din it-administrator har anmodet om en fejlrapport for bedre at kunne finde og rette fejlen på enheden. Apps og data deles muligvis, og din enhed kan midlertidigt blive langsommere."</string>
-    <string name="sharing_remote_bugreport_dialog_message" msgid="3523877008096439251">"Denne fejlrapport deles med din it-administrator. Kontakt vedkommende for at få flere oplysninger."</string>
+    <string name="share_remote_bugreport_dialog_message_finished" msgid="4869053468609007680">"Din IT-administrator har anmodet om en fejlrapport for bedre at kunne finde og rette fejlen på enheden. Apps og data deles muligvis."</string>
+    <string name="share_remote_bugreport_dialog_message" msgid="8714439220818865391">"Din IT-administrator har anmodet om en fejlrapport for bedre at kunne finde og rette fejlen på enheden. Apps og data deles muligvis, og din enhed kan midlertidigt blive langsommere."</string>
+    <string name="sharing_remote_bugreport_dialog_message" msgid="3523877008096439251">"Denne fejlrapport deles med din IT-administrator. Kontakt vedkommende for at få flere oplysninger."</string>
     <string name="share_remote_bugreport_action" msgid="7173093464692893276">"Del"</string>
     <string name="decline_remote_bugreport_action" msgid="1276509879613158895">"Afvis"</string>
     <string name="usb_use_charging_only" msgid="1743303747327057947">"Ingen dataoverførsel"</string>
@@ -4866,7 +4857,7 @@
     <string name="usb_pci_tunnel_control" msgid="3567906081072788607">"PCI-tunnelføring"</string>
     <string name="usb_pci_tunnel_control_summary" msgid="3993635413468540397">"Tillad, at USB- og Thunderbolt-enheder får direkte adgang til systemhukommelsen for at opnå maksimal hardwarehastighed.\n\nBemærk! Dette udgør en sikkerhedsrisiko, så tilslut kun enheder, du har tillid til."</string>
     <string name="usb_pci_tunnel_control_disallowed_nonadmin_summary" msgid="5117546225327785011">"Du skal være administrator for at ændre denne indstilling"</string>
-    <string name="usb_pci_tunnel_control_disallowed_by_enterprise_summary" msgid="5735179482503540735">"Deaktiveret af din it-administrator"</string>
+    <string name="usb_pci_tunnel_control_disallowed_by_enterprise_summary" msgid="5735179482503540735">"Deaktiveret af din IT-administrator"</string>
     <string name="usb_pci_tunnel_control_disallowed_by_apm_summary" msgid="2082174070822927730">"Deaktiveret af tilstanden Avanceret beskyttelse"</string>
     <string name="usb_pref" msgid="8521832005703261700">"USB"</string>
     <string name="usb_preference" msgid="5084550082591493765">"USB-præferencer"</string>
@@ -5051,7 +5042,7 @@
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Hvis du vil ændre denne indstilling, skal den person, der har konfigureret indstillingerne for din enhed eller konto, ændre den for dig."</string>
     <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Blokeret af børnesikring"</string>
     <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Denne indstilling er i øjeblikket blokeret af børnesikring på denne enhed. Hvis du vil ændre denne indstilling, skal den person, der administrerer børnesikring, ændre den for dig."</string>
-    <string name="default_admin_support_msg" msgid="8816296554831532033">"Få flere oplysninger ved at kontakte din it-administrator."</string>
+    <string name="default_admin_support_msg" msgid="8816296554831532033">"Få flere oplysninger ved at kontakte din IT-administrator"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Flere oplysninger"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Din administrator kan overvåge og administrere apps og data, der er knyttet til din arbejdsprofil, herunder indstillinger, tilladelser, virksomhedsadgang, netværksaktivitet og enhedens lokationsoplysninger."</string>
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"Din administrator kan overvåge og administrere apps og data, der er knyttet til denne bruger, herunder indstillinger, tilladelser, virksomhedsadgang, netværksaktivitet og enhedens lokationsoplysninger."</string>
@@ -5253,7 +5244,7 @@
     <string name="sensors_off_quick_settings_title" msgid="8472151847125917167">"Sensorer er slået fra"</string>
     <string name="managed_profile_settings_title" msgid="3400923723423564217">"Indstillinger for arbejdsprofil"</string>
     <string name="managed_profile_contact_search_title" msgid="6562061740814513737">"Søg efter kontakter ved hjælp af indekset for arbejdsprofil i personlige apps"</string>
-    <string name="managed_profile_contact_search_summary" msgid="4974727886709219105">"Dine søgninger og indgående opkald kan muligvis ses af din it-administrator"</string>
+    <string name="managed_profile_contact_search_summary" msgid="4974727886709219105">"Dine søgninger og indgående opkald kan muligvis ses af din IT-administrator"</string>
     <string name="cross_profile_calendar_title" msgid="7570277841490216947">"Kalender for flere profiler"</string>
     <string name="cross_profile_calendar_summary" msgid="8856185206722860069">"Se arbejdsbegivenheder i din personlige kalender"</string>
     <string name="managed_profile_settings_footer" msgid="996500759305118103">"Når arbejdsapps er deaktiveret, sættes de på pause og kan ikke tilgås eller sende dig notifikationer"</string>
@@ -5909,7 +5900,7 @@
     <string name="dual_cdma_sim_warning_notification_summary" msgid="2826474790710586487">"Funktionaliteten kan blive begrænset, hvis du bruger <xliff:g id="OPERATOR_NAMES">%1$s</xliff:g>. Tryk for at få flere oplysninger."</string>
     <string name="dual_cdma_sim_warning_notification_channel_title" msgid="1049161096896074364">"Kombination af SIM-kort"</string>
     <string name="work_policy_privacy_settings" msgid="2702644843505242596">"Oplysninger om din arbejdspolitik"</string>
-    <string name="work_policy_privacy_settings_summary" msgid="690118670737638405">"Indstillinger, som administreres af din it-administrator"</string>
+    <string name="work_policy_privacy_settings_summary" msgid="690118670737638405">"Indstillinger, som administreres af din IT-administrator"</string>
     <string name="track_frame_time_keywords" msgid="7885340257945922239">"Grafikprocessor"</string>
     <string name="enable_16k_pages" msgid="1758111531461408337">"Genstart med sidestørrelsen 16 KB"</string>
     <string name="enable_16k_pages_summary" msgid="1937836453571509085">"Start enheden med en kerne, der understøtter en sidestørrelse på 16 KB"</string>
@@ -6173,6 +6164,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Bil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Andet"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ur"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Vælg enhedstype"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Valg af en enhedstype hjælper med at dirigere lyden, når der er tilsluttet flere enheder"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Grænse for downloadhastighed på netværket"</string>
@@ -6193,12 +6186,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Afinstaller app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps installeret i den seneste måned}one{Apps installeret i de seneste}other{Apps installeret i de seneste # måneder}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps, som er installeret for mere end # måned siden}one{Apps, som er installeret for mere end # måned siden}other{Apps, som er installeret for mere end # måneder siden}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Proaktiv hjælp"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Brug appindhold til forslag"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Tillad, at denne app deler skærmindhold og notifikationer med Proaktiv hjælp for at give forslag"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Billedformat"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Prøv et nyt billedformat for at se denne app, hvis den ikke er designet til at vises korrekt på din <xliff:g id="DEVICE_NAME">%1$s</xliff:g>."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Prøv et nyt billedformat for at se denne app, hvis den ikke er designet til at vises korrekt på din <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Visse apps er muligvis ikke optimeret til bestemte billedformater."</string>
@@ -6479,10 +6469,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Tiden er gået"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Denne app er nu blokeret på denne enhed. Du kan ikke se eller bruge den."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Ingen tidsgrænse"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Ubegrænset tid"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Stadig tilgængelig, efter den daglige grænse er nået"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Indstil tidsbegrænsning"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Timer"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minutter"</string>
@@ -6531,8 +6519,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Tilgængelige apps og tjenester"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Dine overordnede apps"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Åbnes i en anden app"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"aktivér"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Vælg en verificeringsmetode"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Du skal verificere, at du er forælder"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identitetstjek fungerer med flere apps"</string>
@@ -6707,6 +6694,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Seneste, Hjem, Tilbage."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisk oplåsning er ikke tilgængelig"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Du skal have en skærmlås for at bruge SIM-beskyttelse med automatisk oplåsning. Du kan stadig bruge manuel oplåsning til at beskytte dit SIM."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"Taleudsendelse"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Udsend din stemme til brugere i nærheden med din enheds mikrofon"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
@@ -6727,34 +6716,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth er slået fra"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Du bruger taleudsendelse"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"De, der lytter, kan høre den lyd, som din telefons mikrofon optager, men ikke dine opkald"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> administrerer ikke længere <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> administrerer ikke længere <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"Tilknyttede enheder"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Styr funktioner som f.eks. skærmautomatisering"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Skærmautomatisering på tværs af enheder"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Tillad kontekstbevidst AI-automatisering"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Tillad, at AI-assistenter på <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> udfører opgaver på <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>, som er låst"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktiv hjælp"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synkroniser kontekstdata for personligt tilpassede tjenester"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Dine enheder"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Skærmautomatisering på tværs af enheder"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Tillad adgang, hvis telefonen er blevet låst op"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"For 5 min. siden"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 minutter siden"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"For 30 min. siden"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"For 60 min. siden"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"For %1$d minutter siden"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Af sikkerhedshensyn accepterer denne enhed kun anmodninger om skærmautomatisering på tværs af enheder baseret på den varighed, du vælger. Dette sikrer, at din enhed forbliver beskyttet, når den ikke bruges aktivt."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Gælder for køretøjer, fjernsyn og andre enheder uden biometrisk godkendelse"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"For enheder uden biometrisk godkendelse, f.eks. visse fjernsyn og køretøjer, kan du kræve, at din enhed skal være låst op. Af hensyn til din sikkerhed kan du til enhver tid "<annotation id="link">"ændre tidsgrænsen"</annotation>".\n\nDu kan også styre, om AI-assistenter på <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> kan bruge "<annotation id="screen_automation_link">"skærmautomatisering"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Udsendelses-id: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Lydstreams"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tryk for at lytte til Auracast på LE Audio-øretelefoner"</string>
@@ -6774,34 +6760,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Lydstream er stoppet"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Lydstream er afsluttet"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktiv hjælp"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Personligt tilpassede forslag på det rette tidspunkt"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Du kan bruge Proaktiv hjælp til at få personligt tilpassede forslag på det helt rette tidspunkt. Proaktiv hjælp kan tilgå oplysninger som f.eks.:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Hvad der vises på din skærm"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Notifikationer"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Lokation"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Få flere oplysninger om funktioner, der bruger Proaktiv hjælp"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Brug Proaktiv hjælp"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Enheden skal understøtte Proaktiv hjælp"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktiv hjælp er ikke tilgængelig på denne enhed"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Brug appindhold til forslag"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Vælg, hvilke apps der kan dele skærmindhold og notifikationer med Proaktiv hjælp for at give forslag"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Assistanceapps"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Digital standardassistent"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Skift din digitale standardassistent"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Oplysninger, der bruges til forslag"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Når Proaktiv hjælp er deaktiveret, kan funktionen ikke bruge dine data til at give dig forslag"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Butiksdetaljer"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Vilkår, politikker og support for butikken"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Denne appbutik er registreret hos Android og kan installere og administrere apps på din enhed. Alle appanmeldelser, -downloads og -opdateringer administreres af udvikleren."</string>

@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Podesite otključavanje licem"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Radi bezbednosti podesite lice za otključavanje ovog uređaja"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Podesi"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Podesite otključavanje otiskom prsta"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"Radi dodatne pogodnosti, podesite Otključavanje otiskom prsta kao rezervni način za situacije kada nosite masku ili se nalazite na mračnom mestu"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Podesite otključavanje licem"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"Radi dodatne praktičnosti, podesite otključavanje licem da biste otključavali ovaj uređaj"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Dodajte još otisaka prstiju"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"Da bi otključavanje bilo praktičnije, dodajte još otisaka prstiju"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Dodaj još"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Dodajte otisak prsta za otključavanje"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Otključavanje ekrana"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Odaberite otključavanje ekrana"</string>
@@ -2268,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Kako se koriste primarni tasteri"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Kako se koristi numerička tastatura"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Numerička tastatura se uvek koristi kada je uključen Num Lock"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Skrolujte nagore da biste pomerili stranicu nadole"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Sadržaj se pomera nagore kada skrolujete nadole"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Skrolovanje"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Kontrolisano skrolovanje"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Brzina skrolovanja"</string>
@@ -6172,6 +6165,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automobil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Drugo"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Sat"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Izaberite tip uređaja"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Ako izaberete tip uređaja, to pomaže u usmeravanju zvuka kada je povezano više uređaja"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ograničenje brzine preuzimanja na mreži"</string>
@@ -6192,12 +6187,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Deinstaliraj aplikaciju"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplikacije instalirane u poslednjih mesec dana}one{Aplikacije instalirane u poslednjih # meseci}few{Aplikacije instalirane u poslednja # meseca}other{Aplikacije instalirane u poslednjih # meseci}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplikacije koje su instalirane pre više od # meseca}one{Aplikacije koje su instalirane pre više od # meseca}few{Aplikacije koje su instalirane pre više od # meseca}other{Aplikacije koje su instalirane pre više od # meseci}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Proaktivna pomoć"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Koristi sadržaj aplikacije za predloge"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Dozvolite ovoj aplikaciji da deli sadržaj ekrana i obaveštenja sa proaktivnom pomoći radi predloga"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Razmera"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Isprobajte novu razmeru da biste pregledali sadržaj ove aplikacije ako nije dizajnirana da staje na: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Isprobajte novu razmeru da biste pregledali sadržaj ove aplikacije ako nije dizajnirana da staje na: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Neke aplikacije možda neće biti optimizovane za određene razmere."</string>
@@ -6478,10 +6470,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Vreme je isteklo"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ova aplikacija je sada blokirana na ovom uređaju. Ne može da se vidi ili koristi."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Bez vremenskog ograničenja"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Neograničeno vreme"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"I dalje dostupno posle dostizanja dnevnog ograničenja"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Podešavanje vremenskog ograničenja"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Sati"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minuti"</string>
@@ -6530,8 +6520,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Dostupne aplikacije i usluge"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Roditeljske aplikacije"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Otvara se u drugoj aplikaciji"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"aktivirajte"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Izaberite metod verifikacije"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Morate da potvrdite da ste roditelj"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Provera identiteta radi sa više aplikacija"</string>
@@ -6706,6 +6695,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nedavno, Početak, Nazad."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatsko otključavanje nije dostupno"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Zaključavanje ekrana je obavezno za korišćenje zaštite SIM-a sa automatskim otključavanjem. I dalje možete da koristite ručno otključavanje da biste zaštitili SIM."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"Emitovanje glasa"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Emitujte glas korisnicima u blizini pomoću mikrofona uređaja"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privatan kanal"</string>
@@ -6726,34 +6717,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth je isključen"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Emitujete svoj glas"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Slušaoci mogu da čuju zvuk koji je snimio mikrofon telefona, ali ne i pozive"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikacija <xliff:g id="APP_NAME">%1$s</xliff:g> više neće upravljati uređajem <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikacija <xliff:g id="APP_NAME">%1$s</xliff:g> više neće upravljati uređajem <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"Prateći uređaji"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Kontrolišite funkcije kao što je automatizacija ekrana"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automatizacija ekrana na više uređaja"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Dozvolite AI automatizaciju u skladu sa kontekstom"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Dozvolite AI pomoćnicima na uređaju <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> da obavljaju zadatke na zaključanom uređaju <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proaktivna pomoć"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sinhronizujte kontekst za personalizovane usluge"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Vaši uređaji"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automatizacija ekrana na više uređaja"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Dozvoli pristup ako je telefon bio otključan"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"Pre 5 minuta"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"Pre 10 minuta"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"Pre 30 minuta"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"Pre 60 minuta"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Pre %1$d minuta"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Radi bezbednosti, ovaj uređaj prihvata zahteve za automatizaciju ekrana na više uređaja samo tokom trajanja koje odaberete. To obezbeđuje da uređaj ostane zaštićen kada se ne koristi aktivno."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Važi za vozila, televizore i druge uređaje bez biometrijske potvrde identiteta"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"Za uređaje bez biometrijske potvrde identiteta, poput nekih televizora i vozila, možete da zahtevate da uređaj bude otključan. Radi bezbednosti, u svakom trenutku možete da "<annotation id="link">"promenite vremensko ograničenje"</annotation>".\n\nMožete i da kontrolišete da li AI pomoćnici na uređaju <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> mogu da koriste "<annotation id="screen_automation_link">"automatizaciju ekrana"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID emitovanja: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Audio strimovi"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Dodirnite da biste slušali Auracast na LE Audio slušalicama"</string>
@@ -6773,34 +6761,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Audio strim je zaustavljen"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audio strim je završen"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktivna pomoć"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Personalizovani predlozi u pravom trenutku"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Možete da koristite proaktivnu pomoć da biste dobijali personalizovane predloge u pravom trenutku. Proaktivna pomoć može da pristupa informacijama kao što su:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Šta je na ekranu"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Obaveštenja"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Lokacija"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Saznajte više o funkcijama koje koriste proaktivnu pomoć"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Koristi proaktivnu pomoć"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Uređaj mora da podržava proaktivnu pomoć"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktivna pomoć nije dostupna na ovom uređaju"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Koristi sadržaj aplikacije za predloge"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Odaberite koje aplikacije mogu da dele sadržaj ekrana i obaveštenja sa proaktivnom pomoći za predloge"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplikacije za pomoć"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Podrazumevani digitalni pomoćnik"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Promenite podrazumevani digitalni pomoćnik"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Informacije koje se koriste za predloge"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Kada je proaktivna pomoć isključena, ne može da koristi vaše podatke za predloge"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Detalji o prodavnici"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Uslovi, smernice i podrška za prodavnicu"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Ova prodavnica aplikacija je registrovana u Android-u i može da instalira aplikacije na uređaju i upravlja njima. Programer upravlja svim recenzijama aplikacija, preuzimanjima i ažuriranjima."</string>

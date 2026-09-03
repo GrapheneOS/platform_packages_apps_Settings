@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Konfiguro shkyçjen me fytyrë"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Për sigurinë tënde, cakto një fytyrë për të shkyçur këtë pajisje"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Konfiguro"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Konfiguro \"Shkyçjen me gjurmën e gishtit\""</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"Për më shumë lehtësi, konfiguro \"Shkyçjen me gjurmën e gishtit\" si rezervë për rastet kur mban një maskë ose kur ndodhesh në një ambient të errët"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Konfiguro \"Shkyçjen me fytyrë\""</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"Për më shumë lehtësi, konfiguro \"Shkyçjen me fytyrë\" për të shkyçur këtë pajisje"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Shto më shumë gjurmë gishtash"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"Për ta bërë më praktike shkyçjen, shto më shumë gjurmë gishtash"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Shto më shumë"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Shto gjurmën e gishtit për ta shkyçur"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Zgjidh kyçjen e ekranit"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Zgjidh një kyçje ekrani"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Ekranet e disponueshme"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Nuk ka ekrane wireless"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Kontrollo që ekrani yt është në afërsi dhe në të njëjtin rrjet Wi-Fi"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Në dispozicion"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Në lidhje"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Ekrani i integruar"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Kursori universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Lëvize miun midis ekraneve"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Si të përdorësh tastet kryesore"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Si të përdorsh një bllok të tasteve numerike"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Blloku i tasteve numerike do të përdoret gjithmonë kur kyçja e numrave (Num Lock) të jetë aktive"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Lëviz lart për ta zhvendosur faqen poshtë"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Përmbajtja zhvendoset lart kur ti lëviz poshtë"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Lëvizja"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Lëvizje e kontrolluar"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Shpejtësia e lëvizjes"</string>
@@ -6173,6 +6164,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Makinë"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Tjetër"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ora"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Zgjidh llojin e pajisjes"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Zgjedhja e një lloji pajisjeje ndihmon për të drejtuar audion kur janë të lidhura disa pajisje"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Kufiri i shpejtësisë së shkarkimit në rrjet"</string>
@@ -6193,12 +6186,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Çinstalo aplikacionin"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplikacionet e instaluara në # muajin e fundit}other{Aplikacionet e instaluara në # muajt e fundit}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplikacionet e instaluara më shumë se # muaj më parë}other{Aplikacionet e instaluara më shumë se # muaj më parë}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Ndihma proaktive"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Përdor përmbajtjet e aplikacionit për sugjerime"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Lejo që ky aplikacion të ndajë përmbajtjet e ekranit dhe njoftimet me \"Ndihmën proaktive\" për sugjerime"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Raporti i pamjes"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Provo një raport të ri pamjeje për ta parë këtë aplikacion nëse nuk është projektuar për t\'u përshtatur me pajisjen tënde <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Provo një raport të ri pamjeje për ta parë këtë aplikacion nëse nuk është projektuar për t\'u përshtatur me pajisjen tënde <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Disa aplikacione mund të mos jenë të optimizuara për raporte të caktuara të pamjes."</string>
@@ -6479,10 +6469,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Koha mbaroi"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ky aplikacion është bllokuar tani në këtë pajisje. Ai nuk mund të shikohet apo përdoret."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Pa kufi kohor"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Kohë e pakufizuar"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Ofrohet përsëri pasi arrihet kufiri ditor"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Cakto kufirin kohor"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Orë"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minuta"</string>
@@ -6531,8 +6519,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Aplikacionet dhe shërbimet e disponueshme"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Aplikacionet e tua të mbikëqyrjes prindërore"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Hapet në një aplikacion tjetër"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"aktivizo"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Zgjidh një mënyrë verifikimi"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Duhet të verifikosh që je prind"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"\"Kontrolli i identitetit\" funksionon me më shumë aplikacione"</string>
@@ -6707,6 +6694,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Të fundit, ekrani bazë, prapa."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Shkyçja automatike nuk ofrohet"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Kërkohet një kyçje ekrani për të përdorur mbrojtjen e kartës SIM me shkyçjen automatike. Mund të përdorësh përsëri shkyçjen manuale për të mbrojtur kartën tënde SIM."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"Transmetim me zë"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Transmeto zërin tënd për përdoruesit në afërsi me mikrofonin e pajisjes sate"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Kanal privat"</string>
@@ -6727,34 +6716,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth-i joaktiv"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Po transmeton zërin tënd"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Dëgjuesit mund të dëgjojnë audion e regjistruar nga mikrofoni i telefonit tënd, por jo telefonatat e tua"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikacioni <xliff:g id="APP_NAME">%1$s</xliff:g> nuk do të menaxhojë më <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikacioni <xliff:g id="APP_NAME">%1$s</xliff:g> nuk do të menaxhojë më <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"Pajisjet shoqëruese"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Kontrollo veçoritë si automatizimi i ekranit"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automatizimi i ekranit në pajisjet e ndërlidhura"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Lejo automatizimin me IA në varësi të kontekstit"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Lejo asistentët me IA në <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> të përfundojnë detyrat në pajisjen tënde të kyçur (<xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>)"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Ndihma proaktive"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sinkronizo të dhënat e kontekstit për shërbime të personalizuara"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Pajisjet e tua"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automat. i ekranit në pajis. e ndërlidh."</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Lejo qasjen nëse telefoni është shkyçur"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 minuta më parë"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 minuta më parë"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 minuta më parë"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 minuta më parë"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minuta më parë"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Për sigurinë tënde, kjo pajisje pranon vetëm kërkesa për automatizimin e ekranit në pajisjet e ndërlidhura bazuar në kohëzgjatjen që zgjedh ti. Kjo siguron që pajisja jote të mbetet e mbrojtur kur nuk është në përdorim aktiv."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Zbatohet për automjetet, televizorët dhe pajisjet e tjera pa vërtetim biometrik"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"Për pajisjet pa vërtetim biometrik, si p.sh. disa televizorë dhe automjete, mund të kërkosh që pajisja jote të jetë e shkyçur. Për sigurinë tënde, mund ta "<annotation id="link">"ndryshosh kufirin kohor"</annotation>" në çdo kohë.\n\nMund të kontrollosh gjithashtu nëse asistentët me IA në <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> mund të përdorin "<annotation id="screen_automation_link">"automatizimin e ekranit"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID-ja e transmetimit: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Transmetimet audio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Trokit për të dëgjuar Auracast në kufjet e vogla me LE Audio"</string>
@@ -6774,34 +6760,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Transmetimi audio ndaloi"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Transmetimi audio përfundoi"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Ndihma proaktive"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Sugjerime të personalizuara në kohën e duhur"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Mund të përdorësh \"Ndihmën proaktive\" për të marrë sugjerime të personalizuara në kohën e duhur. \"Ndihma proaktive\" mund të ketë qasje në informacione si:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Çfarë ka në ekranin tënd"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Njoftimet"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Vendndodhja"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Mëso më shumë rreth veçorive që përdorin \"Ndihmën proaktive\""</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Përdor \"Ndihmën proaktive\""</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Pajisja duhet të mbështesë \"Ndihmën proaktive\""</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"\"Ndihma proaktive\" nuk ofrohet në këtë pajisje"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Përdor përmbajtjet e apl. për sugjerime"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Zgjidh se cilat aplikacione mund të ndajnë përmbajtjet e ekranit dhe njoftimet me \"Ndihmën proaktive\" për sugjerime"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplikacionet e \"Asistentit\""</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Asistenti dixhital i parazgjedhur"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Ndrysho asistentin tënd dixhital të parazgjedhur"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Informacionet e përdorura për sugjerimet"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Kur \"Ndihma proaktive\" është joaktive, ajo nuk mund t\'i përdorë të dhënat e tua për sugjerime"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Detajet e dyqanit"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Kushtet, politikat dhe mbështetja e dyqanit"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Ky dyqan aplikacionesh është regjistruar me Android dhe mund të instalojë dhe të menaxhojë aplikacionet në pajisjen tënde. Çdo koment, shkarkim dhe përditësim i aplikacionit menaxhohet nga zhvilluesi."</string>

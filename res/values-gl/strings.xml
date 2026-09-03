@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Configura o desbloqueo coa cara"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Se queres gozar de seguranza, define unha cara para desbloquear este dispositivo"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Configurar"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Configurar o desbloqueo dactilar"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"Para maior comodidade, configura o desbloqueo dactilar como método alternativo para cando leves posta unha máscara ou esteas nunha zona escura"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Configurar o desbloqueo facial"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"Se queres gozar de maior comodidade, configura o desbloqueo facial para acceder a este dispositivo"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Engadir máis impresións dixitais"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"Para que sexa máis doado desbloquear o dispositivo, engade máis impresións dixitais"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Engadir máis"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Engade a impresión dixital para desbloquear"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Bloqueo de pantalla"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Escolle un bloqueo de pantalla"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Pantallas dispoñibles"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Non hai pantallas sen fíos"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Comproba que a pantalla estea preto e conectada á mesma rede wifi"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Dispoñible"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Conectando"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Pantalla integrada"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Cursor universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Move o rato entre pantallas"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Como se usan as teclas principais?"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Como se usa un teclado numérico?"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Usarase sempre o teclado numérico cando o bloqueo numérico (Bloq Num) estea activado"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Desprázate cara arriba para mover a páxina cara abaixo"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"O contido moverase cara arriba cando te despraces cara abaixo"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Desprazamento"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Desprazamento controlado"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Velocidade do desprazamento"</string>
@@ -6175,6 +6166,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Coche"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Outro"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Reloxo"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Seleccionar o tipo de dispositivo"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Seleccionar un tipo de dispositivo axuda a dirixir o audio cando hai varios dispositivos conectados"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Límite de velocidade de descarga da rede"</string>
@@ -6195,12 +6188,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Desinstalar aplicación"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplicacións instaladas no último mes}other{Aplicacións instaladas nos últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplicacións instaladas hai máis de # mes}other{Aplicacións instaladas hai máis de # meses}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Asistencia proactiva"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Usar o contido das aplicacións para as suxestións"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Permite que esta aplicación comparta o contido da pantalla e as notificacións coa Asistencia proactiva para recibir suxestións"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Proporción"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Proba unha nova proporción para ver esta aplicación no caso de que non se deseñase para adaptarse ao teu dispositivo (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>)"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Proba unha nova proporción para ver esta aplicación no caso de que non se deseñase para adaptarse ao teu dispositivo (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>). É posible que algunhas aplicacións non estean optimizadas para determinadas proporcións."</string>
@@ -6481,10 +6471,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Acabouse o tempo"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"A aplicación agora está bloqueada neste dispositivo. Non pode consultarse nin usarse."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Sen límite de tempo definido"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Sen límite de tempo"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Aínda dispoñible despois de acadar o límite diario"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Definir límite de tempo"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Horas"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minutos"</string>
@@ -6533,8 +6521,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Aplicacións e servizos dispoñibles"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"As túas aplicacións de supervisión parental"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Ábrese nunha aplicación diferente"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"activar"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Elixir un método de verificación"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Debes verificar que es o pai ou a nai"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Comprobación de identidade está dispoñible en máis aplicacións"</string>
@@ -6709,6 +6696,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recentes, Inicio, Atrás."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"O desbloqueo automático non está dispoñible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"É necesario definir un bloqueo de pantalla para protexer a SIM co desbloqueo automático. Aínda podes usar o método manual para protexela."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"Emisión de voz"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Transmite a túa voz aos usuarios próximos co micrófono do dispositivo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canle privada"</string>
@@ -6729,34 +6718,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desactivado"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Estás emitindo a túa voz"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Os oíntes poden escoitar o audio capturado polo micrófono do teu teléfono, pero non as túas chamadas"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"A aplicación <xliff:g id="APP_NAME">%1$s</xliff:g> deixará de xestionar o seguinte dispositivo: <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"A aplicación <xliff:g id="APP_NAME">%1$s</xliff:g> deixará de xestionar o seguinte dispositivo: <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"Dispositivos complementarios"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Controla funcións como a automatización da pantalla"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automatización da pantalla multidispositivo"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Permitir a automatización con IA sensible ao contexto"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Permite que os asistentes de IA do teu dispositivo <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> completen tarefas no teu aparello bloqueado (<xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>)"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Asistencia proactiva"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincroniza os datos contextuais para obter servizos personalizados"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Os teus dispositivos"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Automatización da pantalla multidispositivo"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Permitir o acceso se o teléfono estaba desbloqueado"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"Hai 5 minutos"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"Hai 10 minutos"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"Hai 30 minutos"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"Hai 60 minutos"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Hai %d minutos"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Para garantir a túa seguranza, este dispositivo só acepta solicitudes de automatización da pantalla multidispositivo en función da duración que escollas. Deste xeito, o aparello estará protexido cando non se estea usando de forma activa."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Aplicable a vehículos, televisores e outros dispositivos sen autenticación biométrica"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"No caso dos dispositivos que non teñan autenticación biométrica, como algunhas televisións e vehículos, podes solicitar que se desbloqueen. Para garantir a túa seguranza, podes "<annotation id="link">"cambiar o límite de tempo"</annotation>" cando queiras.\n\nTamén podes controlar se os asistentes de IA do teu dispositivo <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> poden usar a "<annotation id="screen_automation_link">"automatización da pantalla"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Código de emisión: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Emisións de audio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Toca para escoitar Auracast con auriculares de audio de baixo consumo"</string>
@@ -6776,34 +6762,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Detívose a emisión de audio"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Finalizou a emisión de audio"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Asistencia proactiva"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Suxestións personalizadas no momento oportuno"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Podes usar a Asistencia proactiva para recibir suxestións personalizadas no momento oportuno. Esta opción pode acceder a información como a seguinte:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Que aparece na túa pantalla"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Notificacións"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Localización"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Máis información sobre as funcións que usan a Asistencia proactiva"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Usar a Asistencia proactiva"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"O dispositivo debe admitir a función Asistencia proactiva"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"A Asistencia proactiva non está dispoñible neste dispositivo"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Usar o contido das aplicacións para as suxestións"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Escolle que aplicacións poden compartir o contido da pantalla e as notificacións coa Asistencia proactiva para ofrecerche suxestións"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplicacións de asistencia"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Asistente dixital predeterminado"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Cambiar o asistente dixital predeterminado"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Información que se usa para as suxestións"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Cando a Asistencia proactiva está desactivada, non pode usar os teus datos para ofrecerche suxestións"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Detalles da tenda"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Condicións, políticas e asistencia da tenda"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Esta tenda de aplicacións está rexistrada en Android e pode instalar e xestionar aplicacións no teu dispositivo. Quen programe unha aplicación é quen xestiona as recensións, descargas e actualizacións."</string>

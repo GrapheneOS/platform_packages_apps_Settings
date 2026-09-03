@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"ตั้งค่าการปลดล็อกด้วยใบหน้า"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"เพื่อความปลอดภัยของคุณ โปรดตั้งค่าใบหน้าเพื่อปลดล็อกอุปกรณ์นี้"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"ตั้งค่า"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"ตั้งค่าการปลดล็อกด้วยลายนิ้วมือ"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"เพื่อความสะดวกยิ่งขึ้น ให้ตั้งค่าการปลดล็อกด้วยลายนิ้วมือไว้เป็นวิธีสำรองเผื่อคุณสวมหน้ากากหรืออยู่ในที่มืด"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"ตั้งค่าการปลดล็อกด้วยใบหน้า"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"เพื่อความสะดวกยิ่งขึ้น ให้ตั้งค่าการปลดล็อกด้วยใบหน้าเพื่อปลดล็อกอุปกรณ์นี้"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"เพิ่มลายนิ้วมือ"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"เพิ่มลายนิ้วมือเพื่อให้การปลดล็อกสะดวกยิ่งขึ้น"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"เพิ่มอีก"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"เพิ่มลายนิ้วมือเพื่อปลดล็อก"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"เลือกการล็อกหน้าจอ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"เลือกการล็อกหน้าจอ"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"จอแสดงผลที่พร้อมใช้งาน"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"ไม่มีจอแสดงผลแบบไร้สาย"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"ตรวจสอบว่าจอแสดงผลอยู่ใกล้ๆ และใช้เครือข่าย Wi-Fi เดียวกัน"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"พร้อมใช้งาน"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"กำลังเชื่อมต่อ"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"จอแสดงผลในตัว"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"เคอร์เซอร์ส่วนกลาง"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"เลื่อนเมาส์ระหว่างจอแสดงผล"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"วิธีใช้แป้นหลัก"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"วิธีใช้แป้นตัวเลข"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"ใช้แป้นตัวเลขเสมอเมื่อเปิด Number Lock (Num Lock)"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"เลื่อนขึ้นเพื่อเลื่อนหน้าลง"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"เนื้อหาจะเลื่อนขึ้นเมื่อคุณเลื่อนลง"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"การเลื่อน"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"การเลื่อนที่มีการควบคุม"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"ความเร็วในการเลื่อน"</string>
@@ -6173,6 +6164,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"รถยนต์"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"อื่นๆ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"นาฬิกา"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"เลือกประเภทอุปกรณ์"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"การเลือกประเภทอุปกรณ์จะช่วยกำหนดเส้นทางเสียงเมื่อเชื่อมต่ออุปกรณ์หลายเครื่อง"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ขีดจำกัดอัตราการดาวน์โหลดของเครือข่าย"</string>
@@ -6193,12 +6186,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"ถอนการติดตั้งแอป"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{แอปที่ติดตั้งใน # เดือนที่ผ่านมา}other{แอปที่ติดตั้งใน # เดือนที่ผ่านมา}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{แอปที่ติดตั้งนานกว่า # เดือนที่ผ่านมา}other{แอปที่ติดตั้งนานกว่า # เดือนที่ผ่านมา}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"การให้ความช่วยเหลือเชิงรุก"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"ใช้เนื้อหาแอปเพื่อให้คำแนะนำ"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"อนุญาตให้แอปนี้แชร์เนื้อหาบนหน้าจอและการแจ้งเตือนกับการให้ความช่วยเหลือเชิงรุกเพื่อรับคำแนะนำ"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"สัดส่วนการแสดงผล"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ลองใช้สัดส่วนการแสดงผลใหม่เพื่อดูแอปนี้หากแอปไม่ได้ออกแบบมาให้เหมาะกับ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ของคุณ"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"ลองใช้สัดส่วนการแสดงผลใหม่เพื่อดูแอปนี้หากแอปไม่ได้ออกแบบมาให้เหมาะกับ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ของคุณ บางแอปอาจยังไม่ได้รับการปรับให้เหมาะกับทุกสัดส่วนการแสดงผล"</string>
@@ -6479,10 +6469,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"หมดเวลา"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ตอนนี้แอปถูกบล็อกในอุปกรณ์นี้แล้ว ไม่สามารถดูหรือใช้งานได้"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"ไม่มีการจำกัดเวลา"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"ไม่จำกัดเวลา"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"ยังคงใช้งานได้เมื่อถึงขีดจำกัดการใช้งานต่อวันแล้ว"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"ตั้งการจำกัดเวลา"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"ชั่วโมง"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"นาที"</string>
@@ -6531,8 +6519,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"แอปและบริการที่พร้อมใช้งาน"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"แอปสำหรับผู้ปกครอง"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"เปิดในแอปอื่น"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"เปิดใช้งาน"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"เลือกวิธีการยืนยัน"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"คุณต้องยืนยันว่าคุณเป็นผู้ปกครอง"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"การตรวจสอบตัวตนทำงานร่วมกับแอปอื่นๆ อีก"</string>
@@ -6707,6 +6694,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ล่าสุด หน้าแรก ย้อนกลับ"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"การปลดล็อกอัตโนมัติไม่พร้อมใช้งาน"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ต้องมีการล็อกหน้าจอเพื่อใช้การปกป้องซิมที่มีระบบปลดล็อกอัตโนมัติ คุณยังคงใช้การปลดล็อกด้วยตนเองเพื่อปกป้องซิมได้"</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"เสียงประกาศ"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"ประกาศเสียงของคุณไปยังผู้ใช้ที่อยู่ใกล้เคียงด้วยไมโครโฟนของอุปกรณ์"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ช่องส่วนตัว"</string>
@@ -6727,34 +6716,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"บลูทูธปิดอยู่"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"คุณกำลังใช้เสียงประกาศ"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"ผู้ฟังจะได้ยินเสียงที่ไมโครโฟนโทรศัพท์ของคุณจับได้ แต่จะไม่ได้ยินเสียงการโทรของคุณ"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"แอปพลิเคชัน <xliff:g id="APP_NAME">%1$s</xliff:g> จะไม่จัดการ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> อีกต่อไป"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"แอปพลิเคชัน <xliff:g id="APP_NAME">%1$s</xliff:g> จะไม่จัดการ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> อีกต่อไป"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"อุปกรณ์ที่ใช้ร่วมกัน"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"ควบคุมฟีเจอร์ต่างๆ เช่น การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติ"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติข้ามอุปกรณ์"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"อนุญาตการทำงานอัตโนมัติของ AI ที่คำนึงถึงบริบท"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"อนุญาตให้ผู้ช่วย AI ใน <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> ทำงานให้เสร็จใน <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> ที่ล็อกอยู่"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"การให้ความช่วยเหลือเชิงรุก"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ซิงค์ข้อมูลบริบทเพื่อรับบริการที่ปรับเปลี่ยนในแบบของคุณ"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"อุปกรณ์ของคุณ"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"การโต้ตอบบนหน้าจอโดยอัตโนมัติข้ามอุปกรณ์"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"อนุญาตให้เข้าถึงหากโทรศัพท์ปลดล็อกอยู่"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 นาทีที่ผ่านมา"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 นาทีที่แล้ว"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 นาทีที่ผ่านมา"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 นาทีที่ผ่านมา"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d นาทีที่ผ่านมา"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"เพื่อความปลอดภัย อุปกรณ์นี้จะยอมรับเฉพาะคำขอการโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติข้ามอุปกรณ์ตามระยะเวลาที่คุณเลือก เพื่อให้มั่นใจว่าอุปกรณ์ของคุณจะได้รับการปกป้องเมื่อไม่ได้ใช้งาน"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"มีผลกับยานพาหนะ ทีวี และอุปกรณ์อื่นๆ ที่ไม่มีการตรวจสอบสิทธิ์ด้วยข้อมูลไบโอเมตริก"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"สำหรับอุปกรณ์ที่ไม่มีการตรวจสอบสิทธิ์ด้วยข้อมูลไบโอเมตริก เช่น ทีวีและยานพาหนะบางรุ่น คุณสามารถกำหนดให้ต้องปลดล็อกอุปกรณ์ก่อนได้ เพื่อความปลอดภัย คุณสามารถ"<annotation id="link">"เปลี่ยนการจำกัดเวลา"</annotation>"ได้ทุกเมื่อ\n\nนอกจากนี้ คุณยังควบคุมได้ด้วยว่าผู้ช่วย AI ใน <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> จะใช้"<annotation id="screen_automation_link">"การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติ"</annotation>"ได้หรือไม่"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"รหัสการแพร่ภาพ: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"สตรีมเสียง"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"แตะเพื่อฟัง Auracast บนหูฟังเอียร์บัด LE Audio"</string>
@@ -6774,34 +6760,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"หยุดสตรีมเสียงแล้ว"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"สตรีมเสียงสิ้นสุดแล้ว"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"การให้ความช่วยเหลือเชิงรุก"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"คำแนะนำที่ปรับเปลี่ยนในแบบของคุณในเวลาที่เหมาะสม"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"คุณสามารถใช้การให้ความช่วยเหลือเชิงรุกเพื่อรับคำแนะนำที่ปรับเปลี่ยนในแบบของคุณได้ในเวลาที่เหมาะสม การให้ความช่วยเหลือเชิงรุกสามารถเข้าถึงข้อมูลต่างๆ เช่น"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"สิ่งที่อยู่บนหน้าจอ"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"การแจ้งเตือน"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"ตำแหน่ง"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"ดูข้อมูลเพิ่มเติมเกี่ยวกับฟีเจอร์ที่ใช้การให้ความช่วยเหลือเชิงรุก"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"ใช้การให้ความช่วยเหลือเชิงรุก"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"อุปกรณ์ต้องรองรับการให้ความช่วยเหลือเชิงรุก"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"การให้ความช่วยเหลือเชิงรุกไม่พร้อมใช้งานในอุปกรณ์นี้"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"ใช้เนื้อหาแอปเพื่อให้คำแนะนำ"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"เลือกแอปที่สามารถแชร์เนื้อหาบนหน้าจอและการแจ้งเตือนกับการให้ความช่วยเหลือเชิงรุกเพื่อให้คำแนะนำ"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"แอป Assistant"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"ผู้ช่วยดิจิทัลเริ่มต้น"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"เปลี่ยนผู้ช่วยดิจิทัลเริ่มต้น"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"ข้อมูลที่ใช้สำหรับคำแนะนำ"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"เมื่อการให้ความช่วยเหลือเชิงรุกปิดอยู่ ระบบจะใช้ข้อมูลของคุณเพื่อแสดงคำแนะนำไม่ได้"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"รายละเอียดของ Store"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"ข้อกำหนด นโยบาย และการสนับสนุนของ Store"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"App Store นี้ลงทะเบียนกับ Android แล้ว และสามารถติดตั้งและจัดการแอปในอุปกรณ์ของคุณ รีวิว การดาวน์โหลด และการอัปเดตแอปทั้งหมดจะจัดการโดยนักพัฒนาแอป"</string>

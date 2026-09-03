@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Царайгаар түгжээ тайлахыг тохируулна уу"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Аюулгүй байдлынхаа үүднээс энэ төхөөрөмжийн түгжээг тайлах царай тохируулна уу"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Тохируулах"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Хурууны хээгээр түгжээ тайлахыг тохируулах"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"Илүү дөхөм хэрэглээний үүднээс амны хаалт зүүж эсвэл харанхуй хэсэгт байх үедээ зориулж Хурууны хээгээр түгжээ тайлахыг нөөцөөр тохируулна уу"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Царайгаар түгжээ тайлахыг тохируулах"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"Илүү дөхөм хэрэглээний үүднээс энэ төхөөрөмжийн түгжээг тайлах Царайгаар түгжээ тайлахыг тохируулна уу"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Илүү олон хурууны хээ нэмэх"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"Түгжээг тайлахыг илүү дөхөм болгохын тулд илүү олон хурууны хээ нэмээрэй"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Бусдыг нэмэх"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Түгжээг тайлахын тулд хурууны хээ нэмэх"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Дэлгэцийн түгжээ сонгох"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Дэлгэцийн түгжээ сонгох"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Боломжтой дэлгэцүүд"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Утасгүй дэлгэц байхгүй"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Таны дэлгэц ойролцоо бөгөөд ижил Wi-Fi сүлжээнд байгаа эсэхийг шалгана уу"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Боломжтой"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Холбогдож байна"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Бүрэлдэхүүн дэлгэц"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Юниверсал курсор"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Дэлгэцүүдийн хооронд хулганаа зөөнө үү"</string>
@@ -2231,8 +2222,7 @@
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Оролтын талбарыг сонгоход навигацын самбарт гарын сэлгэгчийн товчийг харуулахыг зөвшөөрнө"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Гарын аппууд"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>-н хэл, аппын тохиргоо"</string>
-    <!-- no translation found for keywords_keyboard_apps (6327299584806558596) -->
-    <skip />
+    <string name="keywords_keyboard_apps" msgid="6327299584806558596">"оруулах арга, гарын апп, гарын хэл, гарын бүдүүвч"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Боломжтой гарын аппууд"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Сонголт"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Хүртээмж"</string>
@@ -2271,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Үндсэн товчийг хэрхэн ашиглах вэ?"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Тоон товчлуурыг хэрхэн ашиглах вэ?"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Number Lock (Num Lock) асаалттай үед тоон товчийг үргэлж ашиглана"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Хуудсыг доош зөөхийн тулд дээш гүйлгэнэ үү"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Таныг доош гүйлгэхэд контентыг дээш зөөнө"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Гүйлгэх"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Хяналттай гүйлгэх"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Гүйлгэх хурд"</string>
@@ -6056,8 +6046,7 @@
     <string name="bluetooth_phonebook_access_dialog_title" msgid="7624607995928968721">"Харилцагчид болон дуудлагын жагсаалтад хандахыг зөвшөөрөх үү?"</string>
     <string name="bluetooth_phonebook_access_dialog_content" msgid="959658135522249170">"Bluetooth төхөөрөмж болох <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> таны харилцагчид болон дуудлагын жагсаалтад хандахыг хүсэж байна. Үүнд ирж буй болон залгасан дуудлагын талаарх өгөгдөл багтана.\n\nТа өмнө нь <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>-д холбогдож байгаагүй."</string>
     <string name="category_name_brightness" msgid="8520372392029305084">"Гэрэлтүүлэг"</string>
-    <!-- no translation found for category_name_brightness_desktop (9134734782325287257) -->
-    <skip />
+    <string name="category_name_brightness_desktop" msgid="9134734782325287257">"Дотоод дэлгэцийн гэрэлтүүлэг"</string>
     <string name="category_name_lock_display" msgid="8310402558217129670">"Дэлгэцийг түгжих"</string>
     <string name="category_name_appearance" msgid="8287486771764166805">"Харагдах байдал"</string>
     <string name="category_name_color" msgid="937514550918977151">"Өнгө"</string>
@@ -6175,6 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Машин"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Бусад"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Цаг"</string>
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Нүдний шил"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Төхөөрөмжийн төрөл сонгох"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Олон төхөөрөмж холбогдсон үед аудиог чиглүүлэхэд төхөөрөмжийн төрлийг сонгох нь тусалдаг"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Сүлжээг татаж авах үнэлгээний хязгаар"</string>
@@ -6195,12 +6185,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Аппыг устгах"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Сүүлийн # сард суулгасан аппууд}other{Сүүлийн # сард суулгасан аппууд}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# сар гаруйн өмнө суулгасан аппууд}other{# сар гаруйн өмнө суулгасан аппууд}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Proactive Assistance"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Зөвлөмжид аппын контентыг ашиглах"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Энэ аппад зөвлөмж өгөх зорилгоор дэлгэцийн контент, мэдэгдлийг Proactive Assistance-тай хуваалцахыг зөвшөөрнө үү"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Харьцаа"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Хэрэв энэ аппыг таны <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-д таарахаар бүтээгээгүй бол үүнийг харахын тулд шинэ харьцаа туршиж үзнэ үү"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Хэрэв энэ аппыг таны <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-д таарахаар бүтээгээгүй бол үүнийг харахын тулд шинэ харьцаа туршиж үзнэ үү. Зарим аппыг тодорхой харьцаануудад оновчлохгүй байж магадгүй."</string>
@@ -6481,10 +6468,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Цаг дууслаа"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Одоо энэ аппыг уг төхөөрөмж дээр блоклосон. Үүнийг харах, ашиглах боломжгүй."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Цагийн хязгааргүй"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Цагийн хязгааргүй"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Өдөр тутмын хязгаарт хүрсний дараа боломжтой хэвээр байна"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Цагийн хязгаар тохируулах"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Цаг"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Минут"</string>
@@ -6533,8 +6518,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Боломжтой апп, үйлчилгээ"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Таны эх аппууд"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Өөр аппад нээгдэнэ"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"идэвхжүүлэх"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Баталгаажуулах аргыг сонгох"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Та эцэг эх гэдгээ баталгаажуулах ёстой"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Өөрөө мөн эсэхийг шалгах онцлог илүү олон апптай ажилладаг"</string>
@@ -6709,6 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Саяхны, Нүүр хуудас, Буцах."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматаар түгжээ тайлах боломжгүй"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM-н хамгаалалтыг автоматаар түгжээ тайлах функцтэй хамт ашиглахад дэлгэцийн түгжээ шаардлагатай. Та SIM-ээ хамгаалахын тулд гар аргаар түгжээ тайлахыг ашиглах боломжтой хэвээр байна."</string>
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Урьдчилан үзэх"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Дуу хоолой нэвтрүүлэх"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Төхөөрөмжийнхөө микрофоноор ойролцоох хэрэглэгчдэд дуу хоолойгоо нэвтрүүлээрэй"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Хувийн суваг"</string>
@@ -6729,34 +6714,28 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth унтраалттай"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Та дуу хоолойгоо нэвтрүүлж байна"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Сонсогчид таны утасны микрофоноор авсан аудиог сонсох боломжтой хэдий ч таны дуудлагыг сонсох боломжгүй"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"TalkBack-г түр зуур унтраах"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Дуу хоолойн өргөн нэвтрүүлгийн үеэр TalkBack-г ашиглах боломжгүй. Нэвтрүүлж эхлэхийн тулд үүнийг унтраана уу."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Унтраах"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> аппликейшн цаашид <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-г удирдахгүй"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
-    <skip />
+    <string name="associated_device_title" msgid="846877069350712209">"Дэмжигч төхөөрөмжүүд"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Дэлгэцийн автоматжуулалт зэрэг онцлогийг хянах"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Төхөөрөмж хоорондын дэлгэцийн автоматжуулалт"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Хам сэдвийг мэддэг ХОУ-ы автоматжуулалт зөвшөөрөх"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Өөрийн <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> дээрх ХОУ-ы туслахад таны түгжээтэй <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> дээр ажил гүйцэтгэхийг зөвшөөрнө үү"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive Assistance"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Хувийн болгосон үйлчилгээнд хам сэдвийн өгөгдөл синк хийх"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Таны төхөөрөмжүүд"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Төхөөрөмж хоорондын дэлгэцийн автоматжуулалт"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Утасны түгжээг тайлсан бол хандахыг зөвшөөрөх"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 минутын өмнө"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 минутын өмнө"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 минутын өмнө"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 минутын өмнө"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d минутын өмнө"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Таны аюулгүй байдлын үүднээс энэ төхөөрөмж зөвхөн таны сонгосон үргэлжлэх хугацаанд тулгуурласан төхөөрөмж хоорондын дэлгэцийн автоматжуулалтын хүсэлтийг зөвшөөрдөг. Энэ нь таны төхөөрөмжийг идэвхтэй ашиглаагүй үед аюулгүй байдлыг нь хангахад тусална."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Биометрийн баталгаажуулалтгүй тээврийн хэрэгсэл, ТВ болон бусад төхөөрөмжид хэрэгжинэ"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"Зарим ТВ, тээврийн хэрэгсэл зэрэг биометрийн баталгаажуулалтгүй төхөөрөмжийн хувьд та төхөөрөмжийнхөө түгжээг тайлсан байхыг шаардах боломжтой. Аюулгүй байдлын үүднээс та хүссэн үедээ "<annotation id="link">"хугацааны хязгаарыг өөрчлөх"</annotation>" боломжтой.\n\nТа мөн өөрийн <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> дээрх "<annotation id="screen_automation_link">"дэлгэцийн автоматжуулалтыг"</annotation>" ашиглаж болох эсэхийг хянах боломжтой."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Нэвтрүүлэлтийн ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Аудио дамжуулалт"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Аудио чихэвч дээр Auracast-г сонсохын тулд товшино уу"</string>
@@ -6776,34 +6755,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Аудио дамжуулалтыг зогсоосон"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Аудио дамжуулалт дууссан"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive Assistance"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Хувийн болгосон зөвлөмжийг хэрэгтэй үедээ аваарай"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Та Proactive Assistance-г ашиглан хувийн болгосон зөвлөмжийг зөв цагт авах боломжтой. Proactive Assistance дараах мэдээлэлд хандах боломжтой. Үүнд:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Таны дэлгэц дээр юу байна вэ?"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Мэдэгдэл"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Байршил"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Proactive Assistance-г ашигладаг онцлогуудын талаар нэмэлт мэдээлэл авах"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Proactive Assistance-г ашиглах"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Төхөөрөмж Proactive Assistance-г дэмжих ёстой"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proactive Assistance энэ төхөөрөмж дээр боломжгүй байна"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Зөвлөмжид аппын контентыг ашиглах"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Зөвлөмж авах бол Proactive Assistance-тай дэлгэцийн контент, мэдэгдлийг хуваалцаж болох аппуудыг сонгоно уу"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Туслах аппууд"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Өгөгдмөл дижитал туслах"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Өгөгдмөл дижитал туслахаа өөрчлөөрэй"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Зөвлөмжид ашигладаг мэдээлэл"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Proactive Assistance унтраалттай үед энэ нь зөвлөмжид таны өгөгдлийг ашиглах боломжгүй"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Дэлгүүрийн дэлгэрэнгүй"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Дэлгүүрийн нөхцөл, бодлого, тусламж"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Энэ аппын дэлгүүр нь Android-д бүртгэлтэй бөгөөд таны төхөөрөмж дээр апп суулгах, удирдах боломжтой. Аливаа аппын шүүмж, таталт, шинэчлэлтийг хөгжүүлэгч удирддаг."</string>

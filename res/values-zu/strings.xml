@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Setha ukuvula ngobuso"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Ukuze uvikeleke, setha Ubuso ukuze uvule le divayisi"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Setha"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Setha Ukuvula Ngesigxivizo Somunwe"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"Ukuze kube lula kakhudlwana, setha Ukuvula Ngesigxivizo Somunwe njengesipe;e uma ugqoke imaski noma usendaweni emnyama"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Setha Ukuvula ngobuso"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"Ukuze kube lula ngokwengeziwe, setha Ukuvula Ngobuso ukuze uvule le divayisi"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Faka izigxivizo zeminwe ezengeziwe"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"Ukuze wenze ukuvula kube lula kakhulu, faka izigxivizo zeminwe ezengeziwe"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Faka okwengeziwe"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Engeza izigxivizo zomunwe ukuze uvule"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Khetha isivali sesikrini"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Khetha ukukhiya isikrini"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Izibonisi ezitholakalayo"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Azikho izibonisi ezingenantambo"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Hlola ukuthi isibonisi sakho siseduze futhi sikunethiwekhi efanayo ye-Wi-Fi"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Iyatholakala"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Iyaxhuma"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Isibonisi esakhelwe phakathi"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"I-cursor kawonkewonke"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Hambisa i-mouse yakho phakathi kwezibonisi"</string>
@@ -2271,7 +2262,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Indlela yokusebenzisa okhiye abayinhloko"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Indlela yokusebenzisa ikhiphedi yezinombolo"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Ikhiphedi yezinombolo izohlala isetshenziswa uma Ukukhiya Inombolo (iNum Lock) kuvuliwe"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Skrola uye phezulu bese uyisa ikhasi ezansi"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Okuqukethwe kuya phezulu uma uskrolela phansi"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Iyapheqa"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Ukuskrola okulawulwayo"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Ijubane lokuskrola"</string>
@@ -6174,6 +6165,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Imoto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Okunye"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Buka"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Khetha uhlobo lwedivayisi"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Ukukhetha uhlobo lwedivayisi kusiza ukuhambisa umsindo uma amadivayisi amaningi axhunyiwe"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Umkhawulo wesilinganiso sokudawuniloda kwenethiwekhi"</string>
@@ -6194,12 +6187,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Khipha i-app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Ama-app afakwe enyangeni e-# edlule}one{Ama-app afakwe ezinyangeni ezingu-# ezedlule}other{Ama-app afakwe ezinyangeni ezingu-# ezedlule}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Ama-app afakwe ngaphezu kwenyanga e-# edlule}one{Ama-app afakwe ngaphezu kwezinyanga ezingu-# ezidlule}other{Ama-app afakwe ngaphezu kwezinyanga ezingu-# ezidlule}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Usizo Oluyisendlalelo"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Sebenzisa ikhontenti ye-app uthole iziphakamiso"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Vumela le app yabelane ngekhontenti yesikrini nezaziso Ngosizo Oluyisendlalelo ukuze uthole iziphakamiso"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Ukubukeka kwesilinganiselo"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Zama ukubukeka kwesilinganiselo okusha ukuze ubuke le app ukuthi ayenzelwe yini ukungena ku-<xliff:g id="DEVICE_NAME">%1$s</xliff:g> yakho"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Zama ukubukeka kwesilinganiselo okusha ukuze ubuke le app ukuthi ayenzelwe yini ukungena ku-<xliff:g id="DEVICE_NAME">%1$s</xliff:g> yakho. Amanye ama-app kungenzeka angalungiselelwa ukubukeka kwesilinganiselo okuthile."</string>
@@ -6480,10 +6470,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Isikhathi siphelile"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Le app isivinjiwe kule divayisi. Ngeke ukwazi ukuyibona noma ukuyisebenzisa."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Awukho umkhawulo wesikhathi"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Isikhathi esingenamkhawulo"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Isatholakala ngemva kokufinyelelwa komkhawulo wansuku zonke"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Setha umkhawulo wesikhathi"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Amahora"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Imizuzu"</string>
@@ -6532,8 +6520,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Ama-app namasevisi atholakalayo"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Ama-app akho omzali"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Ivuleka ku-app ehlukile"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"sebenzisa"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Khetha indlela yokuqinisekisa"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Kufanele uqinisekise ukuthi ungumzali"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Ukuhlola Ubunikazi kusebenza nama-app amaningi"</string>
@@ -6708,6 +6695,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Okwakamuva, Ikhaya, Emuva."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Ukuvula ngokuzenzekelayo akutholakali"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Ukukhiya isikrini kuyadingeka ukuze usebenzise ukuvikelwa kwe-SIM ngokuvula okuzenzekelayo. Usengasebenzisa ukuvula mathupha ukuze uvikele i-SIM yakho."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"Ukusakaza ngephimbo"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Sakaza izwi lakho kubasebenzisi abaseduze ngemakrofoni yedivayisi yakho"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Isiteshi esiyimfihlo"</string>
@@ -6728,34 +6717,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"IBluetooth ivaliwe"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Usakaza iphimbo lakho"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Abalaleli bangezwa umsindo othathwe yimakrofoni yefoni yakho kodwa hhayi amakholi wakho"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"I-application ye-<xliff:g id="APP_NAME">%1$s</xliff:g> ngeke isaphatha i-<xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"I-application ye-<xliff:g id="APP_NAME">%1$s</xliff:g> ngeke isaphatha i-<xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"Amadivayisi ahambisanayo"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Izakhi zokulawula ezifana nokuziqalisa kwesikrini"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Ukuziqalisa kwesikrini samadivayisi amaningi"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Vumela ukuzenzekela nge-AI okwazi umongo"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Vumela abasizi be-AI ku-<xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> yakho ukuthi baqedele imisebenzi ku-<xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> yakho ekhiyiwe"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Usizo Oluyisendlalelo"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Vumelanisa idatha yomongo yamasevisi aqondaniswe nomuntu siqu"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Amadivayisi wakho"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Ukuziqalisa kwesikrini kwamadivayisi"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Vumela ukufinyelela uma ifoni ivuliwe"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"Imizuzu emi-5 edlule"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"Imizuzu eyi-10 edlule"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"Imizuzu eyi-30 edlule"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"Imizuzu engu-60 edlule"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Emizuzwini engu-%1$d edlule"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Ukuze uvikeleke, le divayisi yamukela kuphela izicelo zokuziqalisa kwesikrini samadivayisi amaningi ngokusekelwe esikhathini osikhethayo. Lokhu kuqinisekisa ukuthi idivayisi yakho ihlala ivikelekile uma ingasetshenziswa."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Kusebenza ezimotweni, kuma-TV, nakwamanye amadivayisi angenakho ukuqinisekiswa kwe-biometric"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"Emadivayisini angenakho ukuqinisekisa kwe-biometric njengamanye ama-TV nezimoto, ungadinga ukuthi idivayisi yakho ivulwe. Ukuze uvikeleke, "<annotation id="link">"ungashintsha umkhawulo wesikhathi"</annotation>" noma nini.\n\nUngaphinda ulawule ukuthi abasizi be-AI ku-<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> yakho bangasebenzisa "<annotation id="screen_automation_link">"ukuzenzekela kwesikrini"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"I-ID yokusakaza: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Ukusakaza komsindo"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Thepha ukuze ulalele i-Auracast kuma-earbud omsindo we-LE"</string>
@@ -6775,34 +6761,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Ukusakaza komsindo kumisiwe"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Ukusakaza komsindo kuphelile"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Usizo Oluyisendlalelo"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Iziphakamiso eziqondaniswe nomuntu siqu ngesikhathi esifanele"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Ungasebenzisa Usizo Oluyisendlalelo ukuze uthole iziphakamiso eziqondaniswe nomuntu siqu ngesikhathi esifanele. Usizo Oluyisendlalelo lungafinyelela ulwazi olufana nalolu:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Yini esesikrinini sakho"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Izaziso"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Indawo"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Funda kabanzi mayelana nezakhi ezisebenzisa Usizo Oluyisendlalelo"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Sebenzisa Usizo Oluyisendlalelo"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Idivayisi kufanele isekele Usizo Oluyisendlalelo"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Usizo Oluyisendlalelo alutholakali kule divayisi"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Sebenzisa ikhontenti ye-app uthole iziphakamiso"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Khetha ukuthi yimaphi ama-app angabelana ngekhontenti yesikrini nezaziso Ngosizo Oluyisendlalelo ukuze uthole iziphakamiso"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Ama-app okusiza"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Umsizi oyidijithali ozenzakalelayo"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Shintsha umsizi wakho oyidijithali ozenzakalelayo"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Ulwazi olusetshenziselwa iziphakamiso"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Uma Usizo Oluyisendlalelo luvaliwe, alukwazi ukusebenzisa idatha yakho ukuze lunikeze iziphakamiso"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Imininingwane yesitolo"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Imigomo yesitolo, izinqubomgomo nosekelo"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Le app store ibhaliswe nge-Android futhi ingafaka futhi ilawule ama-app kudivayisi yakho Noma yiziphi izibuyekezo ze-app, ukudawuniloda nezibuyekezo ezilawulwa unjiniyela."</string>

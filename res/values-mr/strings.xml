@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"चेहऱ्यासह अनलॉक करणे सेट करा"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"तुमच्या सुरक्षेसाठी, हे डिव्हाइस अनलॉक करण्याकरिता चेहरा सेट करा"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"सेट करा"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"फिंगरप्रिंट अनलॉक सेट करा"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"अधिक सोयीसाठी, तुम्ही मास्क घातलेला असताना किंवा अंधार असलेल्या भागात असताना बॅकअप म्हणून फिंगरप्रिंट अनलॉक सेट करा"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"फेस अनलॉक सेट करा"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"अतिरिक्त सोयीसाठी, हे डिव्हाइस अनलॉक करण्याकरिता फेस अनलॉक सेट करा"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"आणखी फिंगरप्रिंट जोडा"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"अनलॉक करणे अधिक सोयीस्कर करण्यासाठी आणखी फिंगरप्रिंट जोडा"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"आणखी जोडा"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"अनलॉक करण्यासाठी फिंगरप्रिंट जोडा"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"स्क्रीन लॉक निवडा"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"स्क्रीन लॉक निवडा"</string>
@@ -2268,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"प्राथमिक की कशा वापराव्यात"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"अंकीय कीपॅड कसा वापरावा"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"नंबर लॉक (Num Lock) सुरू असताना नेहमीच अंकीय कीपॅड वापरला जाईल"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"पेज खाली हलवण्यासाठी वरती स्क्रोल करा"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"तुम्ही खाली स्क्रोल करता, तेव्हा आशय वरती हलतो"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"स्क्रोल करणे"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"नियंत्रित स्क्रोलिंग"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"स्क्रोलिंग स्पीड"</string>
@@ -6171,6 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"कार"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"इतर"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"वॉच"</string>
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"ग्लासेस"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"डिव्हाइसचा प्रकार निवडा"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"एकाहून अधिक डिव्हाइस कनेक्ट केलेली असताना डिव्हाइसचा प्रकार निवडल्याने ऑडिओ राउट करण्यात मदत होते"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"नेटवर्कच्या डाउनलोड रेटची मर्यादा"</string>
@@ -6191,12 +6185,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"अ‍ॅप अनइंस्टॉल करा"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{मागच्या # महिन्यामध्ये इंस्टॉल केलेली अ‍ॅप्स}other{मागच्या # महिन्यांमध्ये इंस्टॉल केलेली अ‍ॅप्स}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{किमान # महिन्यापूर्वी अ‍ॅप इंस्टॉल केले}other{किमान # ममहिन्यांपूर्वी अ‍ॅप इंस्टॉल केले}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"प्रोअ‍ॅक्टिव्ह साहाय्य"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"सूचनांसाठी अ‍ॅप आशय वापरा"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"या ॲपला सूचनांसाठी प्रोॲक्टिव्ह साहाय्य यासह स्क्रीन आशय आणि नोटिफिकेशन शेअर करू द्या"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"आस्पेक्ट रेशो"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"हे ॲप तुमच्या <xliff:g id="DEVICE_NAME">%1$s</xliff:g> मध्ये फिट होण्यासाठी डिझाइन केलेले नसल्यास, ते पाहण्यासाठी नवीन आस्पेक्ट रेशो वापरून पहा"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"हे ॲप तुमच्या <xliff:g id="DEVICE_NAME">%1$s</xliff:g> मध्ये फिट होण्यासाठी डिझाइन केलेले नसल्यास, ते पाहण्यासाठी नवीन आस्पेक्ट रेशो वापरून पहा. काही अ‍ॅप्स विशिष्ट आस्पेक्ट रेशोसाठी ऑप्टिमाइझ केली जाऊ शकत नाहीत."</string>
@@ -6477,10 +6468,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"वेळ संपली"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"हे अ‍ॅप आता या डिव्हाइसवर ब्लॉक केले आहे. ते पाहता किंवा वापरता येणार नाही."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"वेळेची मर्यादा नाही"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"अमर्यादित वेळ"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"दैनिक मर्यादा गाठल्यानंतरही उपलब्ध आहे"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"वेळेची मर्यादा सेट करा"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"तास"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"मिनिटे"</string>
@@ -6529,8 +6518,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"उपलब्ध ॲप्स आणि सेवा"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"तुमची पॅरेंट अ‍ॅप्स"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"वेगळ्या अ‍ॅपमध्ये उघडते"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"ॲक्टिव्हेट करा"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"पडताळणी पद्धत निवडा"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"तुम्ही पालक असल्याची पडताळणी करणे आवश्यक आहे"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ओळख तपासणी आणखी अ‍ॅप्ससह काम करते"</string>
@@ -6705,6 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"अलीकडील, होम, मागे जा."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ऑटोमॅटिक अनलॉक उपलब्ध नाही"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ऑटोमॅटिक अनलॉकसह सिम संरक्षण वापरण्यासाठी स्क्रीन लॉक आवश्यक आहे. तुम्ही तरीही तुमचे सिम संरक्षित करण्यासाठी मॅन्युअल अनलॉक वापरू शकता."</string>
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"पूर्वावलोकन करा"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"व्हॉइस ब्रॉडकास्ट"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"तुमच्या डिव्हाइसचा मायक्रोफोन वापरून जवळपासच्या वापरकर्त्यांना तुमचा आवाज ब्रॉडकास्ट करा"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"खाजगी चॅनल"</string>
@@ -6725,34 +6714,28 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ब्लूटूथ बंद आहे"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"तुम्ही तुमचा आवाज ब्रॉडकास्ट करत आहात"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"ऐकणारे लोक तुमच्या फोन माइकने कॅप्चर केलेला ऑडिओ ऐकू शकतात, पण तुमचे कॉल ऐकू शकत नाहीत"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"TalkBack तात्पुरते बंद करा"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"व्हॉइस ब्रॉडकास्टदरम्यान TalkBack वापरले जाऊ शकत नाही. ब्रॉडकास्ट करणे सुरू करण्यासाठी ते बंद करा."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"बंद करा"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> हे अ‍ॅप्लिकेशन यापुढे <xliff:g id="DEVICE_NAME">%2$s</xliff:g> व्यवस्थापित करणार नाही"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
-    <skip />
+    <string name="associated_device_title" msgid="846877069350712209">"सहयोगी डिव्हाइस"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"स्क्रीन ऑटोमेशनसारखी वैशिष्ट्ये नियंत्रित करा"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"क्रॉस-डिव्हाइस स्क्रीन ऑटोमेशन"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"संंदर्भासह जागरूक असलेल्या AI ऑटोमेशनला अनुमती द्या"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"तुमच्या लॉक केलेल्या <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> वर टास्क पूर्ण करण्यासाठी तुमच्या <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> वर AI असिस्टंट यांना अनुमती द्या"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"प्रोअ‍ॅक्टिव्ह साहाय्य"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"पर्सनलाइझ केलेल्या सेवांसाठी संदर्भ डेटा सिंक करा"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"तुमचे डिव्हाइस"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"क्रॉस-डिव्हाइस स्क्रीन ऑटोमेशन"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"फोन अनलॉक केलेला असल्यास, अ‍ॅक्सेसला अनुमती द्या"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"५ मिनिटांपूर्वी"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 मिनिटांपूर्वी"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"३० मिनिटांपूर्वी"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"६० मिनिटांपूर्वी"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d मिनिटांपूर्वी"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"तुमच्या सुरक्षेसाठी, हे डिव्हाइस तुम्ही निवडलेल्या कालावधीच्या आधारे फक्त क्रॉस-डिव्हाइस स्क्रीन ऑटोमेशन विनंत्या स्वीकारते. यामुळे तुमचे डिव्हाइस अ‍ॅक्टिव्ह वापरात नसताना संरक्षित राहते."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"वाहने, टीव्ही आणि बायोमेट्रिक ऑथेंटिकेशन नसलेल्या इतर डिव्हाइसना लागू होते"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"काही टीव्ही आणि वाहनांसारख्या बायोमेट्रिक ऑथेंटिकेशन नसलेल्या डिव्हाइससाठी, तुम्ही तुमचे डिव्हाइस अनलॉक करणे आवश्यक करू शकता. तुमच्या सुरक्षेसाठी, तुम्ही "<annotation id="link">"वेळेची मर्यादा बदलणे"</annotation>" हे कधीही करू शकता.\n\nतुमच्या <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> वरील AI असिस्टंट "<annotation id="screen_automation_link">"स्क्रीन ऑटोमेशन"</annotation>" वापरू शकतात की नाही हेदेखील तुम्ही नियंत्रित करू शकता."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ब्रॉडकास्ट आयडी: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"ऑडिओ स्ट्रीम"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ऑडिओ इयरबडवर Auracast ऐकण्यासाठी टॅप करा"</string>
@@ -6772,34 +6755,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ऑडिओ स्ट्रीम थांबवले आहे"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ऑडिओ स्ट्रीम संपले आहे"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"प्रोअ‍ॅक्टिव्ह साहाय्य"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"योग्य वेळी पर्सनलाइझ केलेल्या सूचना"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"योग्य वेळी पर्सनलाइझ केलेल्या सूचना मिळवण्यासाठी तुम्ही प्रोअ‍ॅक्टिव्ह साहाय्य वापरू शकता. प्रोअ‍ॅक्टिव्ह साहाय्य पुढील माहिती अ‍ॅक्सेस करू शकते:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"तुमच्या स्क्रीनवर काय आहे"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"नोटिफिकेशन"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"स्थान"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"प्रोॲक्टिव्ह साहाय्य वापरणाऱ्या वैशिष्ट्यांबद्दल अधिक जाणून घ्या"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"प्रोअ‍ॅक्टिव्ह साहाय्य वापरणे"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"डिव्हाइसने प्रोअ‍ॅक्टिव्ह साहाय्य याला सपोर्ट करणे आवश्यक आहे"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"या डिव्हाइसवर प्रोअ‍ॅक्टिव्ह साहाय्य उपलब्ध नाही"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"सूचनांसाठी अ‍ॅप आशय वापरा"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"सूचनांसाठी प्रोअ‍ॅक्टिव्ह साहाय्य यासह कोणती अ‍ॅप्स स्क्रीनवरील आशय आणि नोटिफिकेशन शेअर करू शकतात हे निवडा"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"साहाय्यक अ‍ॅप"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"डीफॉल्ट डिजिटल असिस्टंट"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"तुमचा डीफॉल्ट डिजिटल असिस्टंट बदला"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"सूचना देण्यासाठी वापरलेली माहिती"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"प्रोअ‍ॅक्टिव्ह साहाय्य बंद असते, तेव्हा ते सूचनांसाठी तुमचा डेटा वापरू शकत नाही"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"स्टोअरचे तपशील"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"स्टोअरच्या अटी, धोरणे आणि सपोर्ट"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"हे ॲप स्टोअर Android वर नोंदणीकृत आहे आणि तुमच्या डिव्हाइसवर ॲप्स इंस्टॉल व व्यवस्थापित करू शकते. ॲपची कोणतीही परीक्षणे, डाउनलोड आणि अपडेट डेव्हलपरद्वारे व्यवस्थापित केली जातात."</string>

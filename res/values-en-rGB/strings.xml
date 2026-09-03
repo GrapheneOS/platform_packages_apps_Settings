@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Set up unlocking with face"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"For your security, set a face to unlock this device"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Set up"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Set up Fingerprint Unlock"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"For extra convenience, set up Fingerprint Unlock as a backup for when you’re wearing a mask or in a dark area"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Set up Face Unlock"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"For extra convenience, set up Face Unlock to unlock this device"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Add more fingerprints"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"To make unlocking more convenient, add more fingerprints"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Add more"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Add fingerprint to unlock"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Choose screen lock"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Choose a screen lock"</string>
@@ -2268,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"How to use primary keys"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"How to use a numeric keypad"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"The numeric keypad will always be used when number lock (num lock) is on"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Scroll up to move the page down"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Content moves up when you scroll down"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Scrolling"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Controlled scrolling"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Scrolling speed"</string>
@@ -6171,6 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Car"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Other"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Watch"</string>
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Glasses"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Select device type"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Selecting a device type helps route audio when multiple devices are connected"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Network download rate limit"</string>
@@ -6191,12 +6185,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Uninstall app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps installed in the last # month}other{Apps installed in the last # months}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps installed more than # month ago}other{Apps installed more than # months ago}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Proactive Assistance"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Use app content for suggestions"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Let this app share screen content and notifications with Proactive Assistance for suggestions"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspect ratio"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Try a new aspect ratio to view this app if it hasn\'t been designed to fit your <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Try a new aspect ratio to view this app if it hasn\'t been designed to fit your <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Some apps may not be optimised for certain aspect ratios."</string>
@@ -6477,10 +6468,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Time’s up"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"This app is now blocked on this device. It can’t be seen or used."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"No time limit"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Unlimited time"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Still available after daily limit reached"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Set time limit"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Hours"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Minutes"</string>
@@ -6529,8 +6518,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Available apps and services"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Your parent apps"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Opens in a different app"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"activate"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Choose a verification method"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"You must verify that you\'re a parent"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identity Check works with more apps"</string>
@@ -6705,6 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Home, Back."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatic unlock unavailable"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM."</string>
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Preview"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Voice broadcast"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Broadcast your voice to nearby users with your device microphone"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Private channel"</string>
@@ -6725,34 +6714,28 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth off"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"You\'re broadcasting your voice"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Listeners can hear audio captured by your phone mic but not your calls"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Turn off TalkBack temporarily"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBack can\'t be used during voice broadcasts. Turn it off to start broadcasting."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Turn off"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Application <xliff:g id="APP_NAME">%1$s</xliff:g> will no longer manage <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
-    <skip />
+    <string name="associated_device_title" msgid="846877069350712209">"Companion devices"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Control features like screen automation"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Cross-device screen automation"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Allow context-aware AI automation"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Allow AI assistants on your <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> to complete tasks on your locked <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Proactive Assistance"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sync context data for personalised services"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Your devices"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Cross-device screen automation"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Allow access if phone was unlocked"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 minutes ago"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 minutes ago"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 minutes ago"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 minutes ago"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minutes ago"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"For your security, this device only accepts cross-device screen automation requests based on the duration that you choose. This ensures that your device remains protected when not in active use."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Applies to vehicles, TVs and other devices without biometric authentication"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"For devices without biometric authentication like some TVs and vehicles, you can require your device to be unlocked. For your security, you can "<annotation id="link">"change the time limit"</annotation>" at any time.\n\nYou can also control whether AI assistants on your <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> can use "<annotation id="screen_automation_link">"screen automation"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Audio streams"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tap to listen to Auracast on LE Audio earbuds"</string>
@@ -6772,34 +6755,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Audio stream stopped"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audio stream ended"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive Assistance"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Personalised suggestions at the right time"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"You can use Proactive Assistance to get personalised suggestions at the right time. Proactive Assistance can access info like:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"What\'s on your screen"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Notifications"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Location"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Learn more about features that use Proactive Assistance"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Use Proactive Assistance"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"The device must support Proactive Assistance"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proactive Assistance is not available on this device"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Use app content for suggestions"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Choose which apps can share screen content and notifications with Proactive Assistance for suggestions"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Assistant apps"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Default digital assistant"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Change your default digital assistant"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Info used for suggestions"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"When Proactive Assistance is off, it can\'t use your data for suggestions"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Store details"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Store terms, policies and support"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"This app store is registered with Android and can install and manage apps on your device. Any app reviews, downloads and updates are managed by the developer."</string>
