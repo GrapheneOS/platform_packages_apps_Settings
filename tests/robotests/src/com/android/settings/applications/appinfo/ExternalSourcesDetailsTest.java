@@ -41,10 +41,12 @@ import android.content.ComponentName;
 import android.content.Context;
 import android.content.ContextWrapper;
 import android.content.pm.ApplicationInfo;
+import android.content.pm.Flags;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.os.UserHandle;
 import android.os.UserManager;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
@@ -52,6 +54,7 @@ import com.android.settings.applications.AppStateInstallAppsBridge;
 import com.android.settings.applications.AppStateInstallAppsBridge.InstallAppsState;
 import com.android.settings.testutils.shadow.ShadowUserManager;
 import com.android.settingslib.RestrictedPreferenceHelper;
+import com.android.settingslib.RestrictedSelectorWithWidgetPreference;
 import com.android.settingslib.RestrictedSwitchPreference;
 import com.android.settingslib.applications.ApplicationsState.AppEntry;
 
@@ -83,6 +86,10 @@ public class ExternalSourcesDetailsTest {
     @Mock
     private RestrictedSwitchPreference mSwitchPref;
     @Mock
+    private RestrictedSelectorWithWidgetPreference mAlwaysAllowPref;
+    @Mock
+    private RestrictedSelectorWithWidgetPreference mAskEveryTimePref;
+    @Mock
     private RestrictedPreferenceHelper mHelper;
     @Mock
     private PackageInfo mPackageInfo;
@@ -107,6 +114,8 @@ public class ExternalSourcesDetailsTest {
         doReturn(mContext).when(mFragment).getContext();
         ReflectionHelpers.setField(mFragment, "mUserManager", mUserManager);
         ReflectionHelpers.setField(mFragment, "mSwitchPref", mSwitchPref);
+        ReflectionHelpers.setField(mFragment, "mAlwaysAllowPref", mAlwaysAllowPref);
+        ReflectionHelpers.setField(mFragment, "mAskEveryTimePref", mAskEveryTimePref);
 
         ApplicationInfo applicationInfo = new ApplicationInfo();
         applicationInfo.uid = mAppUid;
@@ -133,6 +142,7 @@ public class ExternalSourcesDetailsTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
     public void refreshUi_hasApplicationInfo_shouldReturnTrue() {
         ReflectionHelpers.setField(mFragment, "mPackageInfo", mPackageInfo);
         mPackageInfo.applicationInfo = new ApplicationInfo();
@@ -148,6 +158,24 @@ public class ExternalSourcesDetailsTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
+    public void refreshUi_hasApplicationInfo_shouldReturnTrue_flagEnabled() {
+        ReflectionHelpers.setField(mFragment, "mPackageInfo", mPackageInfo);
+        mPackageInfo.applicationInfo = new ApplicationInfo();
+        final AppStateInstallAppsBridge appBridge = mock(AppStateInstallAppsBridge.class);
+        ReflectionHelpers.setField(mFragment, "mAppBridge", appBridge);
+        when(appBridge.createInstallAppsStateFor(nullable(String.class), anyInt()))
+                .thenReturn(mock(InstallAppsState.class));
+
+        mFragment.refreshUi();
+
+        assertThat(mFragment.refreshUi()).isTrue();
+        assertThat(mAlwaysAllowPref.isDisabledByAdmin()).isFalse();
+        assertThat(mAskEveryTimePref.isDisabledByAdmin()).isFalse();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
     @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
     public void refreshUi_qualifiedRas_disablesAndUnchecksSwitchPreference() {
         when(mPackageManager.isQualifiedRegisteredAppStore(mPackageName)).thenReturn(true);
@@ -163,6 +191,25 @@ public class ExternalSourcesDetailsTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
+    @EnableFlags(android.permission.flags.Flags.FLAG_REGISTERED_APP_STORE)
+    public void refreshUi_qualifiedRas_disablesAndUnchecksSwitchPreference_flagEnabled() {
+        when(mPackageManager.isQualifiedRegisteredAppStore(mPackageName)).thenReturn(true);
+
+        ReflectionHelpers.setField(mFragment, "mPackageInfo", mPackageInfo);
+        ReflectionHelpers.setField(mFragment, "mPackageName", mPackageName);
+        mPackageInfo.applicationInfo = new ApplicationInfo();
+
+        assertThat(mFragment.refreshUi()).isTrue();
+        verify(mAlwaysAllowPref).setEnabled(false);
+        verify(mAlwaysAllowPref).setChecked(false);
+        verify(mAlwaysAllowPref).setSummary(com.android.settingslib.R.string.disabled);
+        verify(mAskEveryTimePref).setEnabled(false);
+        verify(mAskEveryTimePref).setChecked(true);
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
     public void refreshUi_hasApplicationInfo_checksEcmRestriction() {
         ReflectionHelpers.setField(mFragment, "mPackageInfo", mPackageInfo);
         mPackageInfo.applicationInfo = new ApplicationInfo();
@@ -184,12 +231,36 @@ public class ExternalSourcesDetailsTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
+    public void refreshUi_hasApplicationInfo_checksEcmRestriction_flagEnabled() {
+        ReflectionHelpers.setField(mFragment, "mPackageInfo", mPackageInfo);
+        mPackageInfo.applicationInfo = new ApplicationInfo();
+        mPackageInfo.applicationInfo.uid = mAppUid;
+        final AppStateInstallAppsBridge appBridge = mock(AppStateInstallAppsBridge.class);
+        ReflectionHelpers.setField(mFragment, "mAppBridge", appBridge);
+        InstallAppsState mockInstallAppsState = mock(InstallAppsState.class);
+        when(mockInstallAppsState.isPotentialAppSource()).thenReturn(true);
+        boolean canInstall = true;
+        when(mockInstallAppsState.canInstallApps()).thenReturn(canInstall);
+        when(appBridge.createInstallAppsStateFor(nullable(String.class), anyInt()))
+                .thenReturn(mockInstallAppsState);
+        ReflectionHelpers.setField(mFragment, "mPackageName", mPackageName);
+
+        mFragment.refreshUi();
+
+        verify(mAlwaysAllowPref).checkEcmRestrictionAndSetDisabled(
+                AppOpsManager.OPSTR_REQUEST_INSTALL_PACKAGES, mPackageName, canInstall);
+        verify(mAskEveryTimePref).checkEcmRestrictionAndSetDisabled(
+                AppOpsManager.OPSTR_REQUEST_INSTALL_PACKAGES, mPackageName, canInstall);
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
     public void refreshUi_userRestrictionsUnknownSources_disablesSwitchPreference() {
         // Mocks set up
         final ExternalSourcesDetails fragment = new ExternalSourcesDetails();
         final ContextWrapper context = RuntimeEnvironment.application;
-        final UserManager userManager = (UserManager) context.getSystemService(
-                Context.USER_SERVICE);
+        final UserManager userManager = context.getSystemService(UserManager.class);
         final ShadowUserManager shadowUserManager = Shadow.extract(userManager);
 
         ReflectionHelpers.setField(fragment, "mSwitchPref", mSwitchPref);
@@ -223,12 +294,61 @@ public class ExternalSourcesDetailsTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
+    public void refreshUi_userRestrictionsUnknownSources_disablesPreferences_flagEnabled() {
+        // Mocks set up
+        final ExternalSourcesDetails fragment = new ExternalSourcesDetails();
+        final ContextWrapper context = RuntimeEnvironment.application;
+        final UserManager userManager = context.getSystemService(UserManager.class);
+        final ShadowUserManager shadowUserManager = Shadow.extract(userManager);
+
+        ReflectionHelpers.setField(fragment, "mSwitchPref", mSwitchPref);
+        ReflectionHelpers.setField(fragment, "mAlwaysAllowPref", mAlwaysAllowPref);
+        ReflectionHelpers.setField(fragment, "mAskEveryTimePref", mAskEveryTimePref);
+        ReflectionHelpers.setField(fragment, "mPackageInfo", mPackageInfo);
+        mPackageInfo.applicationInfo = new ApplicationInfo();
+        ReflectionHelpers.setField(fragment, "mUserManager", userManager);
+        ReflectionHelpers.setField(mSwitchPref, "mHelper", mHelper);
+        ReflectionHelpers.setField(mAlwaysAllowPref, "mHelper", mHelper);
+        ReflectionHelpers.setField(mAskEveryTimePref, "mHelper", mHelper);
+
+        final AppStateInstallAppsBridge appBridge = mock(AppStateInstallAppsBridge.class);
+        ReflectionHelpers.setField(fragment, "mAppBridge", appBridge);
+        when(appBridge.createInstallAppsStateFor(nullable(String.class), anyInt()))
+                .thenReturn(mock(InstallAppsState.class));
+
+        // Test restriction set up
+        shadowUserManager.setUserRestriction(UserHandle.of(UserHandle.myUserId()),
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES, true);
+        doAnswer((answer) -> {
+            when(mAlwaysAllowPref.isDisabledByAdmin()).thenReturn(true);
+            return null;
+        }).when(mAlwaysAllowPref).checkRestrictionAndSetDisabled(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES);
+        doAnswer((answer) -> {
+            when(mAskEveryTimePref.isDisabledByAdmin()).thenReturn(true);
+            return null;
+        }).when(mAskEveryTimePref).checkRestrictionAndSetDisabled(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES);
+
+        // Code execution
+        assertThat(fragment.refreshUi()).isTrue();
+
+        // Assertions
+        assertThat(userManager.hasUserRestriction(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES,
+                UserHandle.of(UserHandle.myUserId()))).isTrue();
+        assertThat(mAlwaysAllowPref.isDisabledByAdmin()).isTrue();
+        assertThat(mAskEveryTimePref.isDisabledByAdmin()).isTrue();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
     public void refreshUi_userRestrictionsUnknownSourcesGlobally_disablesSwitchPreference() {
         // Mocks set up
         final ExternalSourcesDetails fragment = new ExternalSourcesDetails();
         final ContextWrapper context = RuntimeEnvironment.application;
-        final UserManager userManager = (UserManager) context.getSystemService(
-                Context.USER_SERVICE);
+        final UserManager userManager = context.getSystemService(UserManager.class);
         final ShadowUserManager shadowUserManager = Shadow.extract(userManager);
 
         ReflectionHelpers.setField(fragment, "mSwitchPref", mSwitchPref);
@@ -262,12 +382,61 @@ public class ExternalSourcesDetailsTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
+    public void refreshUi_userRestrictionsUnknownSourcesGlobally_disablesPreferences_flagEnabled() {
+        // Mocks set up
+        final ExternalSourcesDetails fragment = new ExternalSourcesDetails();
+        final ContextWrapper context = RuntimeEnvironment.application;
+        final UserManager userManager = context.getSystemService(UserManager.class);
+        final ShadowUserManager shadowUserManager = Shadow.extract(userManager);
+
+        ReflectionHelpers.setField(fragment, "mSwitchPref", mSwitchPref);
+        ReflectionHelpers.setField(fragment, "mAlwaysAllowPref", mAlwaysAllowPref);
+        ReflectionHelpers.setField(fragment, "mAskEveryTimePref", mAskEveryTimePref);
+        ReflectionHelpers.setField(fragment, "mPackageInfo", mPackageInfo);
+        mPackageInfo.applicationInfo = new ApplicationInfo();
+        ReflectionHelpers.setField(fragment, "mUserManager", userManager);
+        ReflectionHelpers.setField(mSwitchPref, "mHelper", mHelper);
+        ReflectionHelpers.setField(mAlwaysAllowPref, "mHelper", mHelper);
+        ReflectionHelpers.setField(mAskEveryTimePref, "mHelper", mHelper);
+
+        final AppStateInstallAppsBridge appBridge = mock(AppStateInstallAppsBridge.class);
+        ReflectionHelpers.setField(fragment, "mAppBridge", appBridge);
+        when(appBridge.createInstallAppsStateFor(nullable(String.class), anyInt()))
+                .thenReturn(mock(InstallAppsState.class));
+
+        // Test restriction set up
+        shadowUserManager.setUserRestriction(UserHandle.of(UserHandle.myUserId()),
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY, true);
+        doAnswer((answer) -> {
+            when(mAlwaysAllowPref.isDisabledByAdmin()).thenReturn(true);
+            return null;
+        }).when(mAlwaysAllowPref).checkRestrictionAndSetDisabled(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY);
+        doAnswer((answer) -> {
+            when(mAskEveryTimePref.isDisabledByAdmin()).thenReturn(true);
+            return null;
+        }).when(mAskEveryTimePref).checkRestrictionAndSetDisabled(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY);
+
+        // Code execution
+        assertThat(fragment.refreshUi()).isTrue();
+
+        // Assertions
+        assertThat(userManager.hasUserRestriction(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY,
+                UserHandle.of(UserHandle.myUserId()))).isTrue();
+        assertThat(mAlwaysAllowPref.isDisabledByAdmin()).isTrue();
+        assertThat(mAskEveryTimePref.isDisabledByAdmin()).isTrue();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
     public void refreshUi_bothUnknownSourcesUserRestrictions_disableSwitchPreference() {
         // Mocks set up
         final ExternalSourcesDetails fragment = new ExternalSourcesDetails();
         final ContextWrapper context = RuntimeEnvironment.application;
-        final UserManager userManager = (UserManager) context.getSystemService(
-                Context.USER_SERVICE);
+        final UserManager userManager = context.getSystemService(UserManager.class);
         final ShadowUserManager shadowUserManager = Shadow.extract(userManager);
 
         ReflectionHelpers.setField(fragment, "mSwitchPref", mSwitchPref);
@@ -303,6 +472,60 @@ public class ExternalSourcesDetailsTest {
                 UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES,
                 UserHandle.of(UserHandle.myUserId()))).isTrue();
         assertThat(mSwitchPref.isDisabledByAdmin()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_USE_THREE_BUTTON_SIDELOADING_APP_SCREEN)
+    public void refreshUi_bothUnknownSourcesUserRestrictions_disablePreferences_flagEnabled() {
+        // Mocks set up
+        final ExternalSourcesDetails fragment = new ExternalSourcesDetails();
+        final ContextWrapper context = RuntimeEnvironment.application;
+        final UserManager userManager = context.getSystemService(UserManager.class);
+        final ShadowUserManager shadowUserManager = Shadow.extract(userManager);
+
+        ReflectionHelpers.setField(fragment, "mSwitchPref", mSwitchPref);
+        ReflectionHelpers.setField(fragment, "mAlwaysAllowPref", mAlwaysAllowPref);
+        ReflectionHelpers.setField(fragment, "mAskEveryTimePref", mAskEveryTimePref);
+        ReflectionHelpers.setField(fragment, "mPackageInfo", mPackageInfo);
+        mPackageInfo.applicationInfo = new ApplicationInfo();
+        ReflectionHelpers.setField(fragment, "mUserManager", userManager);
+        ReflectionHelpers.setField(mSwitchPref, "mHelper", mHelper);
+        ReflectionHelpers.setField(mAlwaysAllowPref, "mHelper", mHelper);
+        ReflectionHelpers.setField(mAskEveryTimePref, "mHelper", mHelper);
+
+        final AppStateInstallAppsBridge appBridge = mock(AppStateInstallAppsBridge.class);
+        ReflectionHelpers.setField(fragment, "mAppBridge", appBridge);
+        when(appBridge.createInstallAppsStateFor(nullable(String.class), anyInt()))
+                .thenReturn(mock(InstallAppsState.class));
+
+        // Test restriction set up
+        shadowUserManager.setUserRestriction(UserHandle.of(UserHandle.myUserId()),
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY, true);
+        shadowUserManager.setUserRestriction(UserHandle.of(UserHandle.myUserId()),
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES, true);
+        doAnswer((answer) -> {
+            when(mAlwaysAllowPref.isDisabledByAdmin()).thenReturn(true);
+            return null;
+        }).when(mAlwaysAllowPref).checkRestrictionAndSetDisabled(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY);
+        doAnswer((answer) -> {
+            when(mAskEveryTimePref.isDisabledByAdmin()).thenReturn(true);
+            return null;
+        }).when(mAskEveryTimePref).checkRestrictionAndSetDisabled(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY);
+
+        // Code execution
+        assertThat(fragment.refreshUi()).isTrue();
+
+        // Assertions
+        assertThat(userManager.hasUserRestriction(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES_GLOBALLY,
+                UserHandle.of(UserHandle.myUserId()))).isTrue();
+        assertThat(userManager.hasUserRestriction(
+                UserManager.DISALLOW_INSTALL_UNKNOWN_SOURCES,
+                UserHandle.of(UserHandle.myUserId()))).isTrue();
+        assertThat(mAlwaysAllowPref.isDisabledByAdmin()).isTrue();
+        assertThat(mAskEveryTimePref.isDisabledByAdmin()).isTrue();
     }
 
     @Test
