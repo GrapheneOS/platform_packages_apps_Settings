@@ -69,7 +69,6 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
     private int mInitiator;
     private String mDeviceName;
     private LocalBluetoothProfile mPbapClientProfile;
-    private LocalBluetoothProfile mHearingAidProfile;
     private boolean mPbapAllowed;
     private boolean mIsCoordinatedSetMember;
     private boolean mIsLeAudio;
@@ -101,7 +100,6 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
                 intent.getIntExtra(BluetoothDevice.EXTRA_PAIRING_INITIATOR, BluetoothDevice.ERROR);
         mDeviceName = mBluetoothManager.getCachedDeviceManager().getName(mDevice);
         mPbapClientProfile = mBluetoothManager.getProfileManager().getPbapClientProfile();
-        mHearingAidProfile = mBluetoothManager.getProfileManager().getHearingAidProfile();
         mPasskeyFormatted = formatKey(mPasskey);
         mIsLateBonding = mBluetoothManager.getCachedDeviceManager().isLateBonding(mDevice);
         mIsRepairing = BluetoothDevice.PAIRING_CONTEXT_REPAIRING == intent.getIntExtra(
@@ -148,13 +146,8 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
         }
 
         if (Flags.showUserSelectionDeviceTypePairingDialog()) {
-            // Show the dialog only if the CoD/Le Appearance is not present and Hearing Aid profile
-            // is not enabled
-            boolean isHearingAidEnabled =
-                    mHearingAidProfile != null && mHearingAidProfile.isEnabled(mDevice);
             if (isUnknownCod(mDevice.getBluetoothClass())
-                    && mDevice.getLeAppearance() == BluetoothDevice.LE_APPEARANCE_UNKNOWN
-                    && !isHearingAidEnabled) {
+                    && isUnknownLeAppearance(mDevice)) {
                 showDeviceTypeInfoDialog(mDevice);
             }
         }
@@ -512,6 +505,11 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
                         == BluetoothClass.Device.Major.UNCATEGORIZED
                 || bluetoothClass.getMajorDeviceClass()
                         == BluetoothClass.Device.Major.MISC;
+    }
+
+    private boolean isUnknownLeAppearance(BluetoothDevice device) {
+        return !com.android.bluetooth.flags.Flags.reportLeAppearanceToApps()
+                || device.getLeAppearance() == BluetoothDevice.LE_APPEARANCE_UNKNOWN;
     }
 
     private void showDeviceTypeInfoDialog(BluetoothDevice device) {
