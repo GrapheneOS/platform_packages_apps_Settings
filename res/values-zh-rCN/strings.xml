@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"设置刷脸解锁"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"为保障安全，请为此设备设置刷脸解锁"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"设置"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"设置指纹解锁"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"建议将指纹解锁设置为备用解锁方式，方便在戴口罩或光线较暗时解锁"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"设置人脸解锁"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"建议设置人脸解锁，方便解锁此设备"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"添加更多指纹"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"添加更多指纹，解锁更方便"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"添加更多"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"添加用于解锁的指纹"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"选择屏锁"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"选择屏幕解锁方式"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"可用的显示屏"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"未找到无线显示屏"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"请检查显示屏是否在附近且已连接到同一 Wi-Fi 网络"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"可用"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"正在连接"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"内置显示屏"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"通用光标"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"在不同显示屏之间移动鼠标指针"</string>
@@ -1565,8 +1556,8 @@
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM 卡锁定"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM 卡保护"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"您可以为 SIM 卡设置 PIN 码保护，这样 SIM 卡一旦从这部设备中取出，就必须输入 PIN 码才能解锁"</string>
-    <string name="convert_to_esim_summary" msgid="179303374667673353">"无法从此设备中移除 eSIM 卡"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"如果您使用 PIN 码保护 SIM 卡，在重启设备、将设备恢复出厂设置或从设备中取出 SIM 卡后，SIM 卡会锁定。默认情况下，当您解锁设备时，SIM 卡也会随之自动解锁。\n\n您也可以选择输入 PIN 码，手动解锁 SIM 卡。eSIM 卡同样支持手动保护。\n\n即使 SIM 卡已锁定，您仍可以紧急呼叫。"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM 卡无法从本设备中移除"</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"开启 SIM 卡 PIN 码保护后，如果重启设备、将设备恢复出厂设置或从设备中取出 SIM 卡，SIM 卡将被锁定。默认情况下，当您解锁设备时，SIM 卡也会随之自动解锁。\n\n您也可以选择输入 PIN 码，手动解锁 SIM 卡。eSIM 卡同样支持手动保护。\n\n即使 SIM 卡已锁定，您仍可以拨打紧急电话。"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"锁定 SIM 卡"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"更改 SIM 卡 PIN 码"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"为 SIM 卡设置新的 PIN 码"</string>
@@ -1592,7 +1583,7 @@
     <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"无法保存 SIM 卡 PIN 码"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM 卡保护设置"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"需输入 SIM 卡 PIN 码"</string>
-    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"需要输入 eSIM 卡 PIN 码"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"需输入 eSIM 卡 PIN 码"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"由 Android 管理"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"不受 Android 管理"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"注册成功"</string>
@@ -1600,14 +1591,14 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"查看 SIM 卡 PIN 码"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"查看由设备设置的 PIN 码"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"您的 SIM 卡现已受到保护"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"您的 SIM 卡已受 PIN 码 <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> 保护。\n\n您可以随时在 SIM 卡保护设置中查看该 PIN 码。建议您将其记录下来并妥善保管，以防无法使用设备。\n\n您也可将 SIM 卡 PIN 码保存到密码管理工具中。请注意，系统会要求您将 PIN 码作为“设置”的密码保存；在需要使用时，您需要自行复制该 PIN 码。"</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"您的 SIM 卡已开启 PIN 码保护，当前 PIN 码为 <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>。\n\n您可以随时在 SIM 卡保护设置中查看该 PIN 码。建议您将其记录下来并妥善保管，以防无法使用设备。\n\n您也可将 SIM 卡 PIN 码保存到密码管理工具中。请注意，系统会要求您将 PIN 码作为“设置”类密码保存；在需要使用时，您需要自行复制该 PIN 码。"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"未能获取 PIN 码"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM 卡 PIN 码"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN 码：<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\n请勿与任何人分享此 PIN 码。"</string>
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"无需输入 PIN 码即可使用 SIM 卡"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"解锁设备即可解锁 SIM 卡"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"输入 PIN 码即可解锁 SIM 卡"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"输入 PIN 码即可开启 SIM 卡保护功能"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"输入 PIN 码以开启 SIM 卡保护功能"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"如何查找 SIM 卡 PIN 码"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"输入当前 SIM 卡的 PIN 码即可继续"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"输入 PIN 码即可关闭 SIM 卡保护功能"</string>
@@ -1989,7 +1980,7 @@
     <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"设置 PIN 码作为人脸/指纹解锁的备用解锁方式"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"忘记了密码？"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"忘记了图案？"</string>
-    <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"忘记了 PIN 码？"</string>
+    <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"忘了数字密码？"</string>
     <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"输入 PIN 码才能继续"</string>
     <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"输入密码才能继续"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"解锁图案可用于验证您的身份"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"如何使用主要按键"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"如何使用数字键盘"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"开启数字锁定键 (Num Lock) 后，将一律使用数字键盘"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"向上滚动可使页面向下移动"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"当您向下滚动时内容向上移动"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"滚动"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"受控滚动"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"滚动速度"</string>
@@ -2538,7 +2529,7 @@
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"在空中日志中捕获 GATT 数据库"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"主要适用于盲人和视力不佳者的屏幕阅读器"</string>
-    <string name="select_to_speak_summary" msgid="1995285446766920925">"点按屏幕上的内容即可让系统大声朗读出来"</string>
+    <string name="select_to_speak_summary" msgid="1995285446766920925">"点按屏幕上的内容即可听取系统朗读"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"字幕偏好设置"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"关于字幕偏好设置"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"详细了解字幕偏好设置"</string>
@@ -6173,6 +6164,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"汽车"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"其他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"手表"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"选择设备类型"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"选择设备类型有助于在连接多个设备的情况下路由音频"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"网络下载速率限制"</string>
@@ -6193,12 +6186,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"卸载应用"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{过去 # 个月内安装的应用}other{过去 # 个月内安装的应用}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# 个多月前安装的应用}other{# 个多月前安装的应用}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"主动协助"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"根据应用内容提供建议"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"允许此应用与“主动协助”分享屏幕内容和通知，以便系统提供建议"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"宽高比"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果此应用的设计不适配您的<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，请试试在其他宽高比下查看此应用"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"如果此应用的设计不适配您的<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，请试试在其他宽高比下查看此应用。某些应用可能没有针对特定宽高比进行优化。"</string>
@@ -6479,10 +6469,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"时间到"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"此应用现已在此设备上被屏蔽，因此无法查看或使用。"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"没有时间限制"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"不限时长"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"达到每日限额后仍可使用"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"设置时间限制"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"小时"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"分钟"</string>
@@ -6531,8 +6519,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"可用的应用和服务"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"家长应用"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"在其他应用中打开"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"激活"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"选择验证方法"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"您必须验证自己的家长身份"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"身份检查功能可用于更多应用"</string>
@@ -6707,6 +6694,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近、主屏幕、返回。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自动解锁功能不可用"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必须设置屏锁，才能使用支持自动解锁的 SIM 卡保护功能。您仍可通过手动解锁来保护您的 SIM 卡。"</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"语音广播"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"使用设备麦克风向附近的用户广播您的语音"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私密频道"</string>
@@ -6727,34 +6716,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"蓝牙已关闭"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"您正在进行语音广播"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"收听者可以听到您的手机麦克风捕获的音频，但听不到您的通话"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”将不再管理“<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”将不再管理“<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"配套设备"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"控制屏幕自动化操作等功能"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"跨设备屏幕自动化操作"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"允许使用场景感知型 AI 自动化操作"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"允许<xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g>上的 AI 助理在锁定的<xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>上完成任务"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"主动协助"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"同步场景数据以提供个性化服务"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"您的设备"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"跨设备屏幕自动化操作"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"手机解锁时允许访问"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 分钟前"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 分钟前"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 分钟前"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 分钟前"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分钟前"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"为保障您的安全，此设备仅在您选择的时长内接受跨设备屏幕自动化操作请求。这可确保您的设备在不使用时仍受到保护。"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"适用于汽车、电视和其他不支持生物识别验证的设备"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"对于电视和车辆等不支持生物识别验证的设备，您可以要求设备必须处于解锁状态。为了安全起见，您可以随时"<annotation id="link">"更改时间限制"</annotation>"。\n\n您还可以控制<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g>上的 AI 助理是否可以使用"<annotation id="screen_automation_link">"屏幕自动化操作"</annotation>"。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"广播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"音频串流"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"点按即可在 LE 音频耳机上收听 Auracast"</string>
@@ -6774,36 +6760,24 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"音频串流已停止"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音频串流已结束"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"主动协助"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"适时提供个性化建议"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"借助“主动协助”，您可以适时获得个性化建议。“主动协助”可以访问以下信息："</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"屏幕上显示的内容"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"通知"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"位置"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"详细了解使用“主动协助”的功能"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"使用主动协助"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"设备必须支持主动协助"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"此设备不支持主动协助"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"根据应用内容提供建议"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"选择哪些应用可以与“主动协助”分享屏幕内容和通知，以便系统提供建议"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"助理应用"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"默认数字助理"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"更改默认数字助理"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"提出建议的参考信息"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"“主动协助”处于关闭状态时，无法使用您的数据来提供建议"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"商店详情"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"商店条款、政策和支持"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"此应用商店已在 Android 系统中注册，可以在您的设备上安装和管理应用。任何应用评价、下载和更新都由开发者管理。"</string>
-    <string name="ras_store_learn_more_text" msgid="2597294879344351421">"详细了解注册应用商店"</string>
+    <string name="ras_store_learn_more_text" msgid="2597294879344351421">"详细了解已注册的应用商店"</string>
 </resources>

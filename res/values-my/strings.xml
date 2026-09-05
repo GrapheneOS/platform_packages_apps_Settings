@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"မျက်နှာဖြင့်လော့ခ်ဖွင့်ခြင်း စနစ်ထည့်သွင်းပါ"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"သင့်လုံခြုံရေးအတွက် ဤစက်ကို လော့ခ်ဖွင့်ရန် ‘မျက်နှာ’ သတ်မှတ်ပါ"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"စနစ်ထည့်သွင်းရန်"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ စနစ်ထည့်သွင်းရန်"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"နှာခေါင်းစည်း တပ်ထားချိန်တွင် (သို့) အမှောင်ထဲတွင် အရန်နည်းလမ်းအဖြစ် သုံးရာ၌ ပိုအဆင်ပြေစေရန် ‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ ကို စနစ်ထည့်သွင်းပါ"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"‘မျက်နှာပြလော့ခ်ဖွင့်ခြင်း’ စနစ်ထည့်သွင်းရန်"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"ဤစက်ကို လော့ခ်ဖွင့်ရာတွင် ပိုအဆင်ပြေစေရန် ‘မျက်နှာပြလော့ခ်ဖွင့်ခြင်း’ ကို စနစ်ထည့်သွင်းပါ"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"လက်ဗွေများ ထပ်ထည့်ရန်"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"လော့ခ်ဖွင့်ရာတွင် ပိုအဆင်ပြေစေရန် လက်ဗွေများ ထပ်ထည့်ပါ"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"ထပ်ထည့်ရန်"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"လော့ခ်ဖွင့်ရန် လက်ဗွေကို ထည့်ပါ"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"စခရင်လော့ခ် ရွေးပါ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"စခရင်လော့ခ် ရွေးပါ"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"ရနိုင်သော ဖန်သားပြင်များ"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"ကြိုးမဲ့ပြသခြင်း မရှိပါ"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"သင့်ဖန်သားပြင်သည် အနီးတွင်ရှိပြီး Wi-Fi ကွန်ရက်တစ်ခုတည်းသို့ ချိတ်ဆက်ထားမထား စစ်ဆေးပါ"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"ရနိုင်သည်"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"ချိတ်ဆက်နေသည်"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"အသင့်ပါ ပြကွက်"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"အထွေထွေသုံး ကာဆာ"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ပြကွက်များကြား သင့်မောက်စ်ကို ရွှေ့နိုင်သည်"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"ပင်မခလုတ်များ အသုံးပြုနည်း"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"ဂဏန်းခလုတ်ခုံ အသုံးပြုနည်း"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"ဂဏန်းလော့ခ် (Num Lock) ဖွင့်ထားသောအခါ ဂဏန်းခလုတ်ခုံကို အမြဲ သုံးပါမည်"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"စာမျက်နှာအောက်သို့ ရွှေ့ရန်အတွက် အပေါ်သို့လှိမ့်ပါ"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"အောက်သို့လှိမ့်လျှင် အကြောင်းအရာ ပေါ်လာမည်"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"လှိမ့်ခြင်း"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"ထိန်းချုပ် လှိမ့်ခြင်း"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"လှိမ့်ခြင်း မြန်နှုန်း"</string>
@@ -6173,6 +6164,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ကား"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"အခြား"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"လက်ပတ်နာရီ"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"စက်အမျိုးအစား ရွေးပါ"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"စက်အမျိုးအစား ရွေးချယ်ခြင်းက စက်အများအပြား ချိတ်ဆက်ထားချိန်တွင် အသံလမ်းကြောင်း ပေးပို့မှုကို ကူညီပေးသည်"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ကွန်ရက်ဒေါင်းလုဒ်လုပ်နှုန်း ကန့်သတ်ချက်"</string>
@@ -6193,12 +6186,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"အက်ပ်ကို ဖယ်ရှားရန်"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ပြီးခဲ့သော # လအတွင်း ထည့်သွင်းထားသည့် အက်ပ်များ}other{ပြီးခဲ့သော # လအတွင်း ထည့်သွင်းထားသည့် အက်ပ်များ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ပြီးခဲ့သော # လကျော်က ထည့်သွင်းထားသည့် အက်ပ်များ}other{ပြီးခဲ့သော # လကျော်က ထည့်သွင်းထားသည့် အက်ပ်များ}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"အကြံပြုချက်များအတွက် အက်ပ်အကြောင်းအရာ သုံးရန်"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"အကြံပြုချက်များ ရနိုင်ရန် ဤအက်ပ်အား စခရင်အကြောင်းအရာနှင့် အကြောင်းကြားချက်များကို ‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ နှင့် မျှဝေခွင့်ပြုပါ"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"အချိုးအစား"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ဤအက်ပ်ကို သင့် <xliff:g id="DEVICE_NAME">%1$s</xliff:g> နှင့် အံကိုက်ဖြစ်အောင် ရေးဆွဲမထားပါက အချိုးအစားသစ်ဖြင့် စမ်းကြည့်နိုင်သည်"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"ဤအက်ပ်ကို သင့် <xliff:g id="DEVICE_NAME">%1$s</xliff:g> နှင့် အံကိုက်ဖြစ်အောင် ရေးဆွဲမထားပါက အချိုးအစားသစ်ဖြင့် စမ်းကြည့်နိုင်သည်။ အချို့အက်ပ်များသည် အချို့သောအချိုးအစားတွင် ကောင်းစွာအလုပ်မလုပ်ပါ။"</string>
@@ -6480,10 +6470,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"အချိန်ပြည့်ပြီ"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ဤစက်တွင် ဤအက်ပ်ကို ယခုပိတ်ထားသည်။ ၎င်းကို ကြည့်၍မရပါ (သို့) သုံး၍မရပါ။"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"အချိန်ကန့်သတ်ချက် မရှိပါ"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"အချိန်ကန့်သတ်မထားပါ"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"နေ့စဉ်ကန့်သတ်ချက် ပြည့်ပြီးနောက် သုံးနိုင်သေးသည်"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"အချိန်ကန့်သတ်ချက် သတ်မှတ်ရန်"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"နာရီ"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"မိနစ်"</string>
@@ -6532,8 +6520,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ရနိုင်သော အက်ပ်နှင့် ဝန်ဆောင်မှုများ"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"သင့်မိဘအက်ပ်များ"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"အခြားအက်ပ်တွင် ဖွင့်သည်"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"စသုံးရန်"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"အတည်ပြုနည်း ရွေးပါ"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"သင်သည် မိဘတစ်ဦးဖြစ်ကြောင်း အတည်ပြုရမည်"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identity Check သည် နောက်ထပ်အက်ပ်များနှင့် အလုပ်လုပ်သည်"</string>
@@ -6708,6 +6695,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"လတ်တလော၊ ပင်မ၊ နောက်သို့။"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"အော်တိုလော့ခ်ဖွင့်ခြင်း မရနိုင်ပါ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"အော်တိုလော့ခ်ဖွင့်ခြင်းဖြင့် ဆင်းမ်ကတ်ကာကွယ်ရေးသုံးရန် စခရင်လော့ခ် လိုအပ်သည်။ ဆင်းမ်ကတ်ကို ကာကွယ်ရန် ကိုယ်တိုင်လော့ခ်ဖွင့်ခြင်းကို သုံးနိုင်ပါသေးသည်။"</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"အသံချဲ့လွှင့်ခြင်း"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"သင့်စက်၏ မိုက်ခရိုဖုန်းဖြင့် အနီးရှိ အသုံးပြုသူများထံ အသံလွှင့်နိုင်သည်"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"သီးသန့်ချန်နယ်"</string>
@@ -6728,34 +6717,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ဘလူးတုသ် ပိတ်ထားသည်"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"သင့်အသံကို ချဲ့လွှင့်နေသည်"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"နားထောင်သူများသည် သင့်ဖုန်းမိုက်ကအသံကို ကြားနိုင်သော်လည်း သင့်ခေါ်ဆိုမှုများကို မကြားနိုင်ပါ"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> အပလီကေးရှင်းသည် <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ကို စီမံတော့မည်မဟုတ်ပါ"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> အပလီကေးရှင်းသည် <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ကို စီမံတော့မည်မဟုတ်ပါ"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"တွဲချိတ်သုံးနိုင်သော စက်ပစ္စည်းများ"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"စခရင် အလိုအလျောက်စနစ်ကဲ့သို့ လုပ်ဆောင်ချက်များကို ထိန်းချုပ်နိုင်သည်"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"စက်များကြားသုံးနိုင်သော စခရင် အလိုအလျောက်စနစ်"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"ဆက်စပ်မှု သိရှိသော AI အလိုအလျောက်စနစ်ကို ခွင့်ပြုရန်"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"သင်၏ လော့ခ်ချထားသော <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> တွင် လုပ်ဆောင်စရာများ အပြီးသတ်ရန်အတွက် သင်၏ <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> ရှိ AI လက်ထောက်များကို ခွင့်ပြုပါ"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ပုဂ္ဂိုလ်ရေးသီးသန့် ဝန်ဆောင်မှုများအတွက် ဆက်စပ်ဒေတာ စင့်ခ်လုပ်ပါ"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"သင့်စက်များ"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"စက်များကြားသုံးသော စခရင် အလိုအလျောက်စနစ်"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"ဖုန်းကို လော့ခ်ဖွင့်ထားပါက သုံးခွင့်ပြုရန်"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"ပြီးခဲ့သော ၅ မိနစ်"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"ပြီးခဲ့သော ၁၀ မိနစ်"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"ပြီးခဲ့သော မိနစ် ၃၀"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"ပြီးခဲ့သော မိနစ် ၆၀"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"ပြီးခဲ့သော %1$d မိနစ်က"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"သင့်လုံခြုံရေးအတွက် ဤစက်သည် သင်ရွေးချယ်ထားသော ကြာချိန်ပေါ် အခြေခံ၍ စက်များကြားသုံးနိုင်သော စခရင် အလိုအလျောက်စနစ် တောင်းဆိုချက်များကိုသာ လက်ခံသည်။ ၎င်းသည် သင့်စက်ကို အသုံးပြုမနေချိန်တွင်လည်း ဆက်လက်ကာကွယ်ထားကြောင်း သေချာစေသည်။"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ဇီဝမက်ထရစ်ဖြင့် အထောက်အထားစိစစ်ခြင်း မရှိသော ယာဉ်၊ TV နှင့် အခြားစက်များတွင် သုံးသည်"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"အချို့သော TV နှင့် ယာဉ်များကဲ့သို့ ‘ဇီဝမက်ထရစ်ဖြင့် အထောက်အထားစိစစ်ခြင်း’ မပါသော စက်များအတွက် သင့်စက်ကို လော့ခ်ဖွင့်ထားရန် လိုအပ်နိုင်သည်။ သင့်လုံခြုံရေးအတွက် အချိန်မရွေး "<annotation id="link">"အချိန်ကန့်သတ်ချက်ကို ပြောင်းလဲ"</annotation>" နိုင်သည်။\n\nသင်၏ <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> ရှိ AI လက်ထောက်များက "<annotation id="screen_automation_link">"စခရင် အလိုအလျောက်စနစ်"</annotation>" သုံးနိုင်ခြင်း ရှိမရှိကိုလည်း ထိန်းချုပ်နိုင်သည်။"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ထုတ်လွှင့်မှု ID- <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"အသံထုတ်လွှင့်မှုများ"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio နားကြပ်ဖြင့် Auracast နားထောင်ရန် တို့ပါ"</string>
@@ -6775,34 +6761,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"အသံထုတ်လွှင့်မှု ရပ်သွားသည်"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"အသံထုတ်လွှင့်မှု ပြီးသွားပြီ"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"သင့်တော်သောအချိန်တွင် ပုဂ္ဂိုလ်ရေးသီးသန့် အကြံပြုချက်များ"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"သင့်တော်သောအချိန်၌ ပုဂ္ဂိုလ်ရေးသီးသန့် အကြံပြုချက်များ ရယူရန် ‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ ကို သုံးနိုင်သည်။ ‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ က အောက်ပါတို့ကဲ့သို့သော အချက်အလက်များကို ရယူနိုင်သည်-"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"သင့်စခရင်ပေါ်ရှိ အရာများ"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"အကြောင်းကြားချက်များ"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"တည်နေရာ"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်သုံးသော လုပ်ဆောင်ချက်များအကြောင်း ပိုလေ့လာရန်"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ် သုံးခြင်း"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"စက်ပစ္စည်းသည် ‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ ကို ပံ့ပိုးရမည်"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ ကို ဤစက်ပစ္စည်းတွင် မရနိုင်ပါ"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"အကြံပြုချက်များအတွက် အက်ပ်အကြောင်းအရာ သုံးရန်"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"အကြံပြုချက်များအတွက် စခရင်ပေါ်ရှိအကြောင်းအရာနှင့် အကြောင်းကြားချက်များကို ‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ နှင့် မျှဝေနိုင်မည့် အက်ပ်များ ရွေးပါ"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"အကူအညီ အက်ပ်များ"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"မူရင်း ဒစ်ဂျစ်တယ်အထောက်အကူ"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"သင့်မူရင်း ဒစ်ဂျစ်တယ်အထောက်အကူကို ပြောင်းရန်"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"အကြံပြုချက်များအတွက် သုံးသည့် အချက်အလက်"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ ပိတ်ထားပါက အကြံပြုချက်များအတွက် သင့်ဒေတာကို သုံး၍မရပါ"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"စတိုးအသေးစိတ်"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"စတိုးစည်းမျဉ်းများ၊ မူဝါဒများနှင့် အကူအညီ"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"ဤအက်ပ်စတိုးကို Android တွင် မှတ်ပုံတင်ထားပြီး ၎င်းသည် သင့်စက်တွင် အက်ပ်များ ထည့်သွင်းနိုင်၊ စီမံနိုင်သည်။ အက်ပ်သုံးသပ်ချက်၊ ဒေါင်းလုဒ်နှင့် အပ်ဒိတ်အားလုံးကို ဆော့ဖ်ဝဲရေးသူက စီမံသည်။"</string>

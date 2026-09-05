@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"הגדרה של פתיחה בזיהוי הפנים"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"מטעמי אבטחה, צריך להגדיר זיהוי פנים כדי לפתוח את הנעילה של המכשיר הזה"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"הגדרה"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"הגדרת הפתיחה בטביעת אצבע"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"כדי שיהיה נוח יותר, אפשר להגדיר פתיחה בטביעת אצבע כגיבוי, למקרה שעוטים מסיכה או נמצאים במקום חשוך"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"הגדרה של פתיחה בזיהוי פנים"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"כדי שיהיה לך נוח יותר, אפשר להגדיר פתיחה בזיהוי פנים כדי לפתוח את הנעילה של המכשיר"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"להוסיף עוד טביעות אצבע?"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"כדי שיהיה לך יותר קל לפתוח את הנעילה, כדאי להוסיף עוד טביעות אצבע"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"הוספה"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"הוספת טביעת אצבע לביטול הנעילה"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"בחירת שיטה לפתיחת הנעילה"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"בחירת שיטה לפתיחת הנעילה"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"המסכים הזמינים"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"‏אין תצוגות Wi-Fi"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"‏צריך לוודא שהמסך קרוב ומחובר לאותה רשת Wi-Fi"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"זמין"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"מתבצעת התחברות"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"מסך מובנה"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"סמן אוניברסלי"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"הזזת העכבר בין מסכים"</string>
@@ -1592,7 +1583,7 @@
     <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"‏לא נשמר הקוד הסודי של כרטיס ה-SIM"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"‏הגדרות ההגנה על כרטיס ה-SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"‏דרישת קוד סודי לכרטיס ה-SIM"</string>
-    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"‏נדרש קוד סודי ל-eSIM"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"‏דרישת קוד סודי ל-eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"‏מנוהל על ידי Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"‏לא מנוהל על ידי Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"תהליך הרישום בוצע"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"איך להשתמש במקשים הראשיים"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"איך להשתמש במקלדת נומרית"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"‏מצב Num Lock מפעיל את המקלדת הנומרית"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"גלילה למעלה תזיז את הדף למטה"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"התוכן זז למעלה כשגוללים למטה"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"גלילה"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"גלילה מבוקרת"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"מהירות הגלילה"</string>
@@ -6174,6 +6165,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"רכב"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"אחר"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"שעון"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"מה סוג המכשיר?"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"בחירת סוג מכשיר עוזרת לנתב את האודיו כשכמה מכשירים מחוברים"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"הגבלה לקצב ההורדה ברשת"</string>
@@ -6194,12 +6187,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"הסרת האפליקציה"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{אפליקציות שהותקנו במהלך החודש האחרון}one{אפליקציות שהותקנו במהלך # החודשים האחרונים}two{האפליקציות הותקנו במהלך החודשיים האחרונים}other{אפליקציות שהותקנו במהלך # החודשים האחרונים}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{האפליקציות הותקנו לפני יותר מחודש אחד (#)}one{האפליקציות הותקנו לפני יותר מ-# חודשים}two{האפליקציות הותקנו לפני יותר מחודשיים (#)}other{האפליקציות הותקנו לפני יותר מ-# חודשים}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"הצעות שימושיות"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"שימוש בתוכן מהאפליקציה כדי לקבל הצעות"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"מתן הרשאה לאפליקציה הזו לשתף את תוכן המסך וההתראות עם התכונה \"הצעות שימושיות\" כדי לתת לך הצעות"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"יחס גובה-רוחב"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש. יש אפליקציות שלא עובדות טוב ביחסי גובה-רוחב מסוימים."</string>
@@ -6480,10 +6470,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"עבר הזמן"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"האפליקציה הזו חסומה במכשיר. אי אפשר לראות אותה או להשתמש בה."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"ללא מגבלת זמן"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"אין מגבלות זמן"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"האפליקציה זמינה גם אחרי שמגיעים למגבלה היומית"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"הגדרה של מגבלת זמן"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"שעות"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"דקות"</string>
@@ -6532,8 +6520,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"אפליקציות ושירותים זמינים"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"אפליקציות פיקוח הורים"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"הפריט ייפתח באפליקציה אחרת"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"הפעלה"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"צריך לבחור שיטת אימות"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"עליך לאמת את הסטטוס שלך כהורה"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"התכונה \"בדיקת הזהות\" פועלת עם יותר אפליקציות"</string>
@@ -6708,6 +6695,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"אפליקציות אחרונות, מסך הבית, חזרה"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"אי אפשר להשתמש בפתיחת נעילה אוטומטית"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏כדי להשתמש בהגנה על כרטיס ה-SIM עם פתיחת נעילה אוטומטית, צריך להגדיר נעילת מסך. עדיין אפשר להשתמש בפתיחת נעילה ידנית כדי להגן על כרטיס ה-SIM."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"מגבר קול"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"שידור הקול שלך למשתמשים בקרבת מקום באמצעות המיקרופון של המכשיר"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ערוץ פרטי"</string>
@@ -6728,34 +6717,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"‏‫Bluetooth כבוי"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"מגבר הקול שלך פועל"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"המאזינים יכולים לשמוע את האודיו שנקלט במיקרופון של הטלפון, אבל לא את השיחות שלך"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"האפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לא תנהל יותר את <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"האפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לא תנהל יותר את <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"מכשירים נלווים"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"שליטה בתכונות כמו משימות אוטומטיות במסך"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"משימות אוטומטיות במסך במכשירים מקושרים אחרים"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"‏מתן הרשאה לאוטומציה בעזרת AI בהתאם להקשר"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"‏מתן הרשאה לעוזרים אישיים מבוססי-AI ב-<xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> לבצע משימות ב-<xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> כשהוא נעול"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"הצעות שימושיות"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"סנכרון נתוני ההקשר לשירותים בהתאמה אישית"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"המכשירים שלך"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"משימות אוטומטיות במסך במכשירים מקושרים אחרים"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"מתן גישה אם הטלפון היה פתוח"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"לפני 5 דקות"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"לפני 10 דקות"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"לפני 30 דקות"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"לפני 60 דקות"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"‏לפני %1$d דקות"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"מטעמי אבטחה, המכשיר הזה מקבל בקשות למשימות אוטומטיות במסך ממכשירים מקושרים אחרים רק למשך הזמן שבחרת. כך המכשיר שלך מוגן גם כשהוא לא בשימוש פעיל."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"ההגדרה חלה על כלי רכב, טלוויזיות ומכשירים אחרים בלי אימות ביומטרי"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"‏במכשירים בלי אימות ביומטרי, כמו טלוויזיות וכלי רכב מסוימים, אפשר להגדיר דרישה לפתוח את נעילת המכשיר כדי להשתמש בתכונה. מטעמי אבטחה, אפשר "<annotation id="link">"לשנות את מגבלת הזמן"</annotation>" בכל שלב.\n\nאפשר גם לקבוע אם עוזרים אישיים מבוססי-AI ב-<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> יכולים להשתמש ב"<annotation id="screen_automation_link">"משימות אוטומטיות במסך"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"מזהה השידור: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"שידורי אודיו"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"‏צריך ללחוץ כדי להאזין ל-Auracast באוזניות כפתור LE Audio"</string>
@@ -6775,34 +6761,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"שידור האודיו הופסק"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"שידור האודיו הסתיים"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"הצעות שימושיות"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"הצעות מותאמות אישית בזמן הנכון"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"אפשר להשתמש בתכונה \"הצעות שימושיות\" כדי לקבל הצעות מותאמות אישית בזמן הנכון. התכונה יכולה לגשת למידע כמו:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"התוכן שמופיע במסך"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"התראות"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"מיקום"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"מידע נוסף על תכונות שמשתמשות ב\"הצעות שימושיות\""</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"הפעלת ההצעות השימושיות"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"המכשיר חייב לתמוך בתכונה \"הצעות שימושיות\""</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"התכונה \"הצעות שימושיות\" לא זמינה במכשיר הזה"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"שימוש בתוכן מהאפליקציה כדי לקבל הצעות"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"אפשר לבחור אילו אפליקציות יוכלו לשתף את תוכן המסך וההתראות עם התכונה \"הצעות שימושיות\" כדי לתת הצעות"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"אפליקציות עזרה"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"העוזר האישי שמוגדר כברירת מחדל"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"שינוי העוזר האישי שמוגדר כברירת מחדל"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"המידע שמשמש להצעות"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"כשהתכונה \"הצעות שימושיות\" מושבתת, היא לא יכולה להשתמש בנתונים שלך כדי לתת לך הצעות"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"פרטי החנות"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"תנאים, מדיניות ותמיכה לגבי החנות"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"‏חנות האפליקציות הזו רשומה ב-Android ויכולה להתקין ולנהל אפליקציות במכשיר שלך המפתח מנהל את כל הביקורות, ההורדות והעדכונים של האפליקציה."</string>

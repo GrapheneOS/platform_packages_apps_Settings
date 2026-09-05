@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"顔認証によるロック解除のセットアップ"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"セキュリティ保護のため、このデバイスのロック解除用に顔認証を設定してください"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"セットアップ"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"指紋認証を設定する"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"マスクを着用しているときや暗い場所にいるときの代替手段として、指紋認証を設定しておくと便利です"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"顔認証を設定する"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"このデバイスのロック解除方法として、顔認証を設定しておくと便利です"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"他の指紋を追加する"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"指紋を追加すると、ロック解除がさらに便利になります"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"さらに追加"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"ロック解除に使う指紋を追加"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"画面ロックを選択"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"画面ロックを選択"</string>
@@ -2268,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"メインキーの使い方"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"テンキーの使い方"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"ナムロック（NumLock）キーが ON の場合、テンキーでは常に数字が入力されます"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"上にスクロールすると、ページ下部に移動します"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"下にスクロールするとコンテンツが上に移動します"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"スクロール"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"制御付きスクロール"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"スクロール速度"</string>
@@ -6171,6 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"車"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"その他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"スマートウォッチ"</string>
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"グラス"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"デバイスタイプを選択"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"デバイスの種類を選択すると、複数のデバイスが接続されている場合に音声を適切に転送できます"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ネットワーク ダウンロード速度制限"</string>
@@ -6191,12 +6185,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"アプリをアンインストール"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{過去 # か月間にインストールされたアプリ}other{過去 # か月間にインストールされたアプリ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# か月以上前にインストールされたアプリ}other{# か月以上前にインストールされたアプリ}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"先回りアシスト"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"アプリのコンテンツを提案の表示に使用する"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"提案を表示するために、このアプリに画面のコンテンツや通知を先回りアシストと共有することを許可します"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"アスペクト比"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"このアプリがお使いの <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 用に設計されていない場合は、新しいアスペクト比で表示してみてください"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"このアプリがお使いの <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 用に設計されていない場合は、新しいアスペクト比で表示してみてください。アプリによっては特定のアスペクト比で最適化できない場合があります。"</string>
@@ -6478,10 +6469,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"時間切れです"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"このアプリは、このデバイスではブロックされました。表示も使用もできません。"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"時間制限なし"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"時間無制限"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"1 日の利用時間の上限に達した後も使用できます"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"制限時間の設定"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"時間"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"分"</string>
@@ -6530,8 +6519,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"利用可能なアプリとサービス"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"保護者向けアプリ"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"別のアプリで開く"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"有効にする"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"確認方法の選択"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"保護者であることを確認する必要があります"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ID チェックがさらに多くのアプリで利用できるようになりました"</string>
@@ -6706,6 +6694,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"[最近]、[ホーム]、[戻る]。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自動ロック解除を利用できません"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"自動ロック解除で SIM 保護を使用するには、画面ロックが必要です。手動ロック解除を使用して SIM を保護することが可能です。"</string>
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"プレビュー"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"音声ブロードキャスト"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"デバイスのマイクを使って、近くにいるユーザーに音声をブロードキャストします"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"非公開チャンネル"</string>
@@ -6726,34 +6715,28 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth は OFF です"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"音声をブロードキャストしています"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"リスナーはスマートフォンのマイクが拾った音声を聞けますが、通話内容は聞けません"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"TalkBack を一時的に OFF にする"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Voice Broadcast の実施中は TalkBack を使用できません。ブロードキャストを開始するには、TalkBack を OFF にしてください。"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"OFF にする"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> アプリは <xliff:g id="DEVICE_NAME">%2$s</xliff:g> を管理できなくなります"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
-    <skip />
+    <string name="associated_device_title" msgid="846877069350712209">"コンパニオン デバイス"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"スクリーン オートメーションなどの機能を管理します"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"クロスデバイスのスクリーン オートメーション"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"状況に応じた AI による自動化を許可します"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"<xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> の AI アシスタントが、ロック状態の <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> でタスクを実行できるようにします"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"先回りアシスト"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"パーソナライズ用コンテキスト データを同期します"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"デバイス"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"クロスデバイスのスクリーン オートメーション"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"スマートフォンのロック解除時にアクセスを許可する"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 分前"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 分前"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 分前"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 分前"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分前"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"セキュリティ保護のため、このデバイスは、ユーザーが選択した期間に基づき、クロスデバイスのスクリーン オートメーション リクエスト以外は受け入れません。これによりデバイスは、使用されていないときも、保護された状態に保たれます。"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"生体認証のない車両、テレビ、その他のデバイスに適用されます"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"一部のテレビや車両など、生体認証に対応していないデバイスでは、デバイスのロック解除を必須に設定できます。セキュリティ保護のため、"<annotation id="link">"制限時間はいつでも変更できます"</annotation>"。\n\nまた、<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> の AI アシスタントによる"<annotation id="screen_automation_link">"スクリーン オートメーション"</annotation>"の使用可否についても設定できます。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ブロードキャスト ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"音声ストリーム"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"タップして LE Audio イヤホンで Auracast を聴くことができます"</string>
@@ -6773,34 +6756,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"音声ストリームが停止しました"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音声ストリームが終了しました"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"先回りアシスト"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"あなたに合わせた提案を適切なタイミングで受け取る"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"先回りアシストを使用すると、パーソナライズされた提案を適切なタイミングで受け取ることができます。先回りアシストは、次のような情報にアクセスできます。"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"画面に表示される情報"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"通知"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"場所"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"先回りアシストを使用する機能について"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"先回りアシストを使用する"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"デバイスが先回りアシストに対応している必要があります"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"このデバイスでは先回りアシストはご利用いただけません"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"アプリのコンテンツを提案の表示に使用する"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"提案を表示するために、画面のコンテンツや通知を先回りアシストと共有できるアプリを選択します"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"アシスタント アプリ"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"デフォルトのデジタル アシスタント"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"デフォルトのデジタル アシスタントを変更する"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"提案に使用される情報"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"先回りアシストが OFF の場合、提案の表示にユーザーのデータを使用できません"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"ストアの詳細"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"ストアの利用規約、ポリシー、サポート"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"このアプリストアは Android に登録されており、デバイスにアプリをインストールして管理できます。アプリのレビュー、ダウンロード、更新はデベロッパーが管理します。"</string>

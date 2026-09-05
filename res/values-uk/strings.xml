@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Налаштуйте розблокування за допомогою обличчя"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"З міркувань безпеки налаштуйте розблокування цього пристрою за допомогою обличчя"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Налаштувати"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Налаштуйте розблокування відбитком пальця"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"Для зручності налаштуйте розблокування відбитком пальця як резервний спосіб на випадок, коли ви носите маску або перебуваєте в темному місці"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Налаштуйте фейс-контроль"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"Для зручності налаштуйте розблокування цього пристрою за допомогою фейс-контролю"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Додайте більше відбитків пальців"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"Щоб розблоковувати телефон було зручніше, додайте більше відбитків пальців"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Додати інші"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Додати відбиток пальця для розблокування"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Блокування екрана"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Виберіть спосіб розблокування екрана"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"Доступні екрани"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"Немає бездротових екранів"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Переконайтеся, що екран перебуває поблизу й підключений до тієї самої мережі Wi-Fi"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"Доступно"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"Підключення"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Вбудований дисплей"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Універсальний курсор"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Переміщуйте курсор миші між екранами"</string>
@@ -1565,7 +1556,7 @@
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Блокування SIM-карти"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Захист SIM-карти"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"Ви можете налаштувати запит PIN-коду для розблокування SIM-карти, вилученої з пристрою"</string>
-    <string name="convert_to_esim_summary" msgid="179303374667673353">"Не вдалося вилучити eSIM-карту із цього пристрою"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM-карту не можна вилучити із цього пристрою"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Якщо захистити SIM-карту PIN-кодом, вона блокуватиметься, коли ви перезапускатимете пристрій, скидатимете його налаштування або вийматимете SIM-карту. За умовчанням пристрій автоматично розблоковує SIM-карту, коли ви розблоковуєте пристрій.\n\nВи також можете розблоковувати SIM-карту вручну, вводячи PIN-код. Захист вручну доступний також для eSIM-карт.\n\nНавіть якщо SIM-карту заблоковано, екстрені виклики залишатимуться доступними."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Заблокувати SIM-карту"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Змінити PIN-код SIM-карти"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Як використовувати основні клавіші"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Як використовувати цифр. клавіатуру"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Цифрова клавіатура завжди використовуватиметься, коли ввімкнено Num Lock"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Прокручувати вгору, щоб переміщатися сторінкою вниз"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Прокручуючи сторінку вниз, ви переміщуєте контент угору"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Прокручування"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Контрольоване прокручування"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Швидкість прокручування"</string>
@@ -5897,7 +5888,7 @@
     <string name="error_capturing_system_heap_dump_message" msgid="2352983250048200052">"Не вдалося записати дані динамічної пам’яті системи"</string>
     <string name="automatic_system_heap_dump_title" msgid="4093306504711109479">"Автоматично записувати дані динамічної пам’яті системи"</string>
     <string name="automatic_system_heap_dump_summary" msgid="4060846186592886986">"Автоматично записувати дані динамічної пам’яті системи Android, коли вона використовує забагато пам’яті"</string>
-    <string name="wifi_disconnect_button_text" msgid="5698154296678571998">"Від’єднатися"</string>
+    <string name="wifi_disconnect_button_text" msgid="5698154296678571998">"Від’єднати"</string>
     <string name="wfc_disclaimer_emergency_limitation_title_text" msgid="8276287227589397162">"Екстрені виклики"</string>
     <string name="wfc_disclaimer_emergency_limitation_desc_text" msgid="5503902001191552196">"Ваш оператор не підтримує екстрені виклики через Wi-Fi.\nПід час таких викликів пристрій автоматично перемикається на мобільну мережу.\nЕкстрені виклики можна здійснювати лише в зонах покриття мобільної мережі."</string>
     <string name="wifi_calling_summary" msgid="8566648389959032967">"Телефонувати через Wi-Fi для якісніших викликів"</string>
@@ -6175,6 +6166,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автомобіль"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Інше"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Годинник"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Виберіть тип пристрою"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Вибір типу пристрою допомагає спрямовувати аудіо, коли підключено кілька пристроїв"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ліміт швидкості завантаження в мережі"</string>
@@ -6195,12 +6188,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Видалити додаток"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Додатки, установлені протягом останнього # місяця}one{Додатки, установлені протягом останнього # місяця}few{Додатки, установлені протягом останніх # місяців}many{Додатки, установлені протягом останніх # місяців}other{Додатки, установлені протягом останнього # місяця}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Додатки, установлені понад # місяць тому}one{Додатки, установлені понад # місяць тому}few{Додатки, установлені понад # місяці тому}many{Додатки, установлені понад # місяців тому}other{Додатки, установлені понад # місяця тому}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Проактивна допомога"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Використовувати контент додатка для пропозицій"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Дозвольте цьому додатку ділитися вмістом екрана й сповіщеннями з функцією проактивної допомоги, щоб отримувати пропозиції"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Формат"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Спробуйте вибрати новий формат для перегляду цього додатка, якщо він не відповідає параметрам вашого пристрою (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>)"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Спробуйте вибрати новий формат для перегляду цього додатка, якщо він не відповідає параметрам вашого пристрою (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>). Деякі додатки неможливо оптимізувати під певні формати."</string>
@@ -6481,10 +6471,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Ліміт вичерпано"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Цей додаток тепер заблоковано на цьому пристрої. Його не можна побачити й використовувати."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Немає обмежень за часом"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Без часових обмежень"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Доступно навіть після досягнення денного ліміту"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Установити ліміт часу"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Години"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Хвилини"</string>
@@ -6533,8 +6521,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Доступні додатки й сервіси"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Додатки для батьків"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Відкриється в іншому додатку"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"активувати"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Виберіть спосіб підтвердження"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Підтвердьте, що ви один із батьків"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Перевірка особи працює з більшою кількістю додатків"</string>
@@ -6709,6 +6696,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"\"Нещодавні\", \"Головний екран\", \"Назад\"."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматичне розблокування недоступне"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Щоб використовувати автоматичне розблокування SIM-карти, налаштуйте блокування екрана. Ви можете й надалі захищати SIM-карту за допомогою розблокування вручну."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"Голосова трансляція"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Транслюйте свій голос користувачам поблизу за допомогою мікрофона пристрою"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Приватний канал"</string>
@@ -6729,34 +6718,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth вимкнено"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Ви транслюєте свій голос"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Слухачі можуть чути звук, записаний мікрофоном телефона, але не ваші дзвінки"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Додаток <xliff:g id="APP_NAME">%1$s</xliff:g> більше не керуватиме пристроєм \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\""</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Додаток <xliff:g id="APP_NAME">%1$s</xliff:g> більше не керуватиме пристроєм \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\""</string>
+    <string name="associated_device_title" msgid="846877069350712209">"Додаткові пристрої"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Керування такими функціями, як автоматичні дії"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Автоматичні дії для кількох пристроїв"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Дозвольте автоматизацію з використанням ШІ й урахуванням контексту"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Дозвольте помічникам на основі ШІ на пристрої \"<xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g>\" виконувати завдання на заблокованому пристрої \"<xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>\""</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Проактивна допомога"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Синхронізуйте контекстні дані для персоналізованих сервісів"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Ваші пристрої"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Автоматичні дії для кількох пристроїв"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Дозволити доступ, якщо телефон було розблоковано"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 хвилин тому"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 хвилин тому"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 хвилин тому"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 хвилин тому"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%d хв тому"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"З міркувань безпеки цей пристрій приймає запити на автоматичні дії для кількох пристроїв лише протягом вибраного періоду. Таким чином, ваш пристрій залишатиметься захищеним, коли ним не користуються в активному режимі."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Це стосується транспортних засобів, телевізорів і інших пристроїв без біометричної автентифікації"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"Для пристроїв без біометричної автентифікації (наприклад, деяких телевізорів і транспортних засобів) можна ввімкнути вимогу розблокування. З міркувань безпеки ви можете будь-коли "<annotation id="link">"змінити обмеження часу роботи"</annotation>".\n\nЯкщо хочете, також укажіть, чи можуть помічники на основі ШІ на вашому пристрої \"<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g>\" використовувати "<annotation id="screen_automation_link">"автоматичні дії"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Ідентифікатор трансляції: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Аудіопотоки"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Натисніть, щоб слухати Auracast у навушниках LE Audio"</string>
@@ -6776,34 +6762,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Аудіопотік зупинено"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Аудіопотік закінчився"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Проактивна допомога"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Персоналізовані пропозиції в потрібний момент"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Завдяки функції проактивної допомоги можна отримувати персоналізовані пропозиції в потрібний момент. Проактивна допомога може отримувати доступ до переліченої нижче інформації."</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Вміст екрана"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Сповіщення"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Місцезнаходження"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Докладніше про функції, які використовують проактивну допомогу"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Використовувати проактивну допомогу"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Пристрій має підтримувати функцію проактивної допомоги"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Проактивна допомога недоступна на цьому пристрої"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Використовувати контент додатка для пропозицій"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Виберіть додатки, які можуть ділитися вмістом екрана й сповіщеннями з функцією проактивної допомоги для пропозицій"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Помічники"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Цифровий помічник за умовчанням"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Змініть цифрового помічника за умовчанням"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Інформація, яка використовується для пропозицій"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Якщо проактивну допомогу вимкнено, вона не може використовувати ваші дані для пропозицій"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Інформація про магазин"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Умови використання, правила й підтримка магазину"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Цей магазин додатків зареєстровано в Android, і він може встановлювати додатки на вашому пристрої і керувати ними. Усіма відгуками, завантаженнями й оновленнями додатків керує розробник."</string>

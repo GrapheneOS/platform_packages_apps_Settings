@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"ચહેરા વડે અનલૉક કરવાનું સેટઅપ કરો"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"તમારી સુરક્ષા માટે, આ ડિવાઇસને અનલૉક કરવા માટે ચહેરો સેટ કરો"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"સેટઅપ કરો"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"ફિંગરપ્રિન્ટ અનલૉકનું સેટઅપ કરો"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"વધારાની સગવડ માટે, જ્યારે તમે માસ્ક પહેર્યું હોય અથવા અંધારાવાળા વિસ્તારમાં હો, ત્યારે બૅકઅપ તરીકે ફિંગરપ્રિન્ટ અનલૉક સુવિધાનું સેટઅપ કરો"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"ફેસ અનલૉક સુવિધાનું સેટઅપ કરો"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"વધારાની સુવિધા માટે, આ ડિવાઇસને અનલૉક કરવા માટે ફેસ અનલૉક સુવિધાનું સેટઅપ કરો"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"વધુ ફિંગરપ્રિન્ટ ઉમેરો"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"અનલૉક કરવાનું વધુ સરળ બનાવવા માટે, વધુ ફિંગરપ્રિન્ટ ઉમેરો"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"વધુ ઉમેરો"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"અનલૉક કરવા માટે ફિંગરપ્રિન્ટ ઉમેરો"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"સ્ક્રીન લૉક પસંદ કરો"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"સ્ક્રીન લૉક પસંદ કરો"</string>
@@ -992,10 +985,8 @@
     <string name="available_displays_category_title" msgid="6218006960990404737">"ઉપલબ્ધ ડિસ્પ્લે"</string>
     <string name="wireless_display_no_devices_found" msgid="5884410208261569081">"કોઈ વાયરલેસ ડિસ્પ્લે નથી"</string>
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"ચેક કરો કે તમારી ડિસ્પ્લે નજીકમાં છે અને તે જ વાઇ-ફાઇ નેટવર્ક સાથે કનેક્ટ છે"</string>
-    <!-- no translation found for wireless_display_available (3917755695406365516) -->
-    <skip />
-    <!-- no translation found for wireless_display_connecting (4531933093633877521) -->
-    <skip />
+    <string name="wireless_display_available" msgid="3917755695406365516">"ઉપલબ્ધ છે"</string>
+    <string name="wireless_display_connecting" msgid="4531933093633877521">"કનેક્ટ કરી રહ્યાં છીએ"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"બિલ્ટ-ઇન ડિસ્પ્લે"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"યુનિવર્સલ કર્સર"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"એક ડિસ્પ્લેથી બીજા ડિસ્પ્લે પર તમારું માઉસ ખસેડો"</string>
@@ -2270,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"પ્રાઇમરી કીનો ઉપયોગ કરવાની રીત"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"આંકડાકીય કીપેડનો ઉપયોગ કરવાની રીત"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"જ્યારે નંબર લૉક (Num Lock) ચાલુ હોય, ત્યારે હંમેશાં આંકડાકીય કીપેડનો ઉપયોગ કરવામાં આવશે"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"પેજને નીચે લઈ જવા માટે ઉપર સ્ક્રોલ કરો"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"જ્યારે તમે નીચે સ્ક્રોલ કરો, ત્યારે કન્ટેન્ટ ઉપર ખસે છે"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"સ્ક્રોલિંગ"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"નિયંત્રિત સ્ક્રોલિંગ"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"સ્ક્રોલિંગની ઝડપ"</string>
@@ -6173,6 +6164,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"કાર"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"અન્ય"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"વૉચ"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ડિવાઇસનો પ્રકાર પસંદ કરો"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"જ્યારે એકથી વધુ ડિવાઇસ કનેક્ટેડ હોય, ત્યારે ડિવાઇસનો પ્રકાર પસંદ કરવાથી ઑડિયોને યોગ્ય રીતે મોકલવામાં મદદ મળે છે"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"નેટવર્કની ડાઉનલોડ કરવાના દરની મર્યાદા"</string>
@@ -6193,12 +6186,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"ઍપ અનઇન્સ્ટૉલ કરો"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{છેલ્લા # મહિનામાં ઇન્સ્ટૉલ કરેલી ઍપ}one{છેલ્લા # મહિનામાં ઇન્સ્ટૉલ કરેલી ઍપ}other{છેલ્લા # મહિનામાં ઇન્સ્ટૉલ કરેલી ઍપ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# મહિના કરતાં વધુ સમય પહેલાં ઇન્સ્ટૉલ કરેલી ઍપ}one{# મહિના કરતાં વધુ સમય પહેલાં ઇન્સ્ટૉલ કરેલી ઍપ}other{# મહિના કરતાં વધુ સમય પહેલાં ઇન્સ્ટૉલ કરેલી ઍપ}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"પ્રોઍક્ટિવ આસિસ્ટન્સ"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"સૂચનો માટે ઍપના કન્ટેન્ટનો ઉપયોગ કરો"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"સૂચનો માટે આ ઍપને પ્રોઍક્ટિવ આસિસ્ટન્સ સાથે સ્ક્રીનનું કન્ટેન્ટ અને નોટિફિકેશન શેર કરવા દો"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"સાપેક્ષ ગુણોત્તર"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"જો આ ઍપ તમારા <xliff:g id="DEVICE_NAME">%1$s</xliff:g>ને અનુરૂપ ડિઝાઇન કરેલી ન હોય, તો તેને જોવા માટે કોઈ નવો સાપેક્ષ ગુણોત્તર અજમાવો"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"જો આ ઍપ તમારા <xliff:g id="DEVICE_NAME">%1$s</xliff:g>ને અનુરૂપ ડિઝાઇન કરેલી ન હોય, તો તેને જોવા માટે કોઈ નવો સાપેક્ષ ગુણોત્તર અજમાવો. ચોક્કસ સાપેક્ષ ગુણોત્તર માટે કેટલીક ઍપ ઑપ્ટિમાઇઝ કરવામાં આવે નહીં એમ બની શકે છે."</string>
@@ -6480,10 +6470,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"સમય સમાપ્ત"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"આ ડિવાઇસ પર આ ઍપ હવે બ્લૉક કરેલી છે. તેને જોઈ શકાતી કે તેનો ઉપયોગ કરી શકાતો નથી."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"કોઈ સમય મર્યાદા નથી"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"અમર્યાદિત સમય"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"દૈનિક મર્યાદાએ પહોંચી જાઓ પછી પણ ઉપલબ્ધ રહેશે"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"સમય મર્યાદા સેટ કરો"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"કલાક"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"મિનિટ"</string>
@@ -6532,8 +6520,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ઉપલબ્ધ ઍપ અને સેવાઓ"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"તમારી પેરન્ટ ઍપ"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"કોઈ અલગ ઍપમાં ખૂલે છે"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"સક્રિય કરો"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ચકાસણી પદ્ધતિ પસંદ કરો"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"તમે માતાપિતા છો તેની ચકાસણી કરવી જરૂરી છે"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ઓળખની તપાસ હવે વધુ ઍપ સાથે કાર્ય કરે છે"</string>
@@ -6708,6 +6695,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"તાજેતરના, હોમ, પાછળ."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ઑટોમૅટિક રીતે અનલૉક કરવાની સુવિધા ઉપલબ્ધ નથી"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ઑટોમૅટિક અનલૉકની સુવિધા સાથે સિમ કાર્ડના સંરક્ષણનો ઉપયોગ કરવા માટે સ્ક્રીન લૉક જરૂરી છે. તમે હજી પણ તમારા સિમ કાર્ડને સુરક્ષિત રાખવા માટે મેન્યુઅલ અનલૉકનો ઉપયોગ કરી શકો છો."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"વૉઇસ બ્રોડકાસ્ટ"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"તમારા ડિવાઇસના માઇક્રોફોન વડે નજીકના વપરાશકર્તાઓને તમારો વૉઇસ બ્રોડકાસ્ટ કરો"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ખાનગી ચૅનલ"</string>
@@ -6728,34 +6717,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"બ્લૂટૂથ બંધ છે"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"તમે તમારો વૉઇસ બ્રોડકાસ્ટ કરી રહ્યાં છો"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"સાંભળનારાઓ તમારા ફોનના માઇક દ્વારા કૅપ્ચર કરેલો ઑડિયો સાંભળી શકે છે, પરંતુ તમારા કૉલ નહીં"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ઍપ્લિકેશન હવેથી <xliff:g id="DEVICE_NAME">%2$s</xliff:g>ને મેનેજ કરશે નહીં"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ઍપ્લિકેશન હવેથી <xliff:g id="DEVICE_NAME">%2$s</xliff:g>ને મેનેજ કરશે નહીં"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"કમ્પેનિયન ડિવાઇસ"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"સ્ક્રીન ઑટોમેશન જેવી સુવિધાઓને નિયંત્રિત કરો"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"ક્રૉસ-ડિવાઇસ સ્ક્રીન ઑટોમેશન"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"સંદર્ભની જાણકારી ધરાવતા AI ઑટોમેશનની મંજૂરી આપો"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"તમારા લૉક કરેલા <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> પર ટાસ્ક પૂર્ણ કરવા માટે, તમારા <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> પર AI આસિસ્ટન્ટને મંજૂરી આપો"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"પ્રોઍક્ટિવ આસિસ્ટન્સ"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"મનગમતી બનાવેલી સેવાઓ માટે સંદર્ભ ડેટા સિંક કરો"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"તમારા ડિવાઇસ"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"ક્રૉસ-ડિવાઇસ સ્ક્રીન ઑટોમેશન"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"જો ફોન અનલૉક કરેલો હોય, તો ઍક્સેસની મંજૂરી આપો"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 મિનિટ પહેલાં"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 મિનિટ પહેલાં"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 મિનિટ પહેલાં"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 મિનિટ પહેલાં"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d મિનિટ પહેલાં"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"તમારી સુરક્ષા માટે, આ ડિવાઇસ માત્ર તમે પસંદ કરેલી અવધિના આધારે ક્રૉસ-ડિવાઇસ સ્ક્રીન ઑટોમેશનની વિનંતીઓ સ્વીકારે છે. આ ખાતરી કરે છે કે જ્યારે તમારું ડિવાઇસ સક્રિય ઉપયોગમાં ન હોય ત્યારે તે સુરક્ષિત રહે."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"બાયોમેટ્રિક ઑથન્ટિકેશન વિનાના વાહનો, ટીવી અને અન્ય ડિવાઇસ પર લાગુ થાય છે"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"બાયોમેટ્રિક ઑથન્ટિકેશન વિનાના ડિવાઇસ, જેમ કે કેટલાક ટીવી અને વાહનો માટે, તમારે તમારું ડિવાઇસ અનલૉક કરવું જરૂરી હોઈ શકે છે. તમારી સુરક્ષા માટે, તમે કોઈપણ સમયે "<annotation id="link">"સમય મર્યાદા બદલી"</annotation>" શકો છો.\n\nતમે એ પણ નિયંત્રિત કરી શકો છો કે તમારા <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> પરના AI આસિસ્ટન્ટ "<annotation id="screen_automation_link">"સ્ક્રીન ઑટોમેશન"</annotation>"નો ઉપયોગ કરી શકે છે કે નહીં."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"બ્રોડકાસ્ટ ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"ઑડિયો સ્ટ્રીમ"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ઑડિયો ઇયરબડ પર Auracast સાંભળવા માટે ટૅપ કરો"</string>
@@ -6775,34 +6761,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ઑડિયો સ્ટ્રીમ રોકવામાં આવ્યું"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ઑડિયો સ્ટ્રીમ સમાપ્ત થયું"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"પ્રોઍક્ટિવ આસિસ્ટન્સ"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"યોગ્ય સમયે મનગમતા બનાવેલા સૂચનો"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"યોગ્ય સમયે મનગમતા બનાવેલા સૂચનો મેળવવા માટે તમે પ્રોઍક્ટિવ આસિસ્ટન્સનો ઉપયોગ કરી શકો છો. પ્રોઍક્ટિવ આસિસ્ટન્સ આના જેવી માહિતી ઍક્સેસ કરી શકે છે:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"તમારી સ્ક્રીન પર શું છે"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"નોટિફિકેશન"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"લોકેશન"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"પ્રોઍક્ટિવ આસિસ્ટન્સનો ઉપયોગ કરતી સુવિધાઓ વિશે વધુ જાણો"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"પ્રોઍક્ટિવ આસિસ્ટન્સનો ઉપયોગ કરો"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"ડિવાઇસ પ્રોઍક્ટિવ આસિસ્ટન્સને સપોર્ટ કરતું હોવું આવશ્યક છે"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"પ્રોઍક્ટિવ આસિસ્ટન્સ આ ડિવાઇસ પર ઉપલબ્ધ નથી"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"સૂચનો માટે ઍપના કન્ટેન્ટનો ઉપયોગ કરો"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"સૂચનો માટે કઈ ઍપ સ્ક્રીન કન્ટેન્ટ અને નોટિફિકેશનને પ્રોઍક્ટિવ આસિસ્ટન્સ સાથે શેર કરી શકે છે તે પસંદ કરો"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Assistant ઍપ"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"ડિફૉલ્ટ ડિજિટલ આસિસ્ટન્ટ"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"તમારું ડિફૉલ્ટ ડિજિટલ આસિસ્ટન્ટ બદલો"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"સૂચનો માટે ઉપયોગમાં લેવાયેલી માહિતી"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"જ્યારે પ્રોઍક્ટિવ આસિસ્ટન્સ બંધ હોય, ત્યારે તે સૂચનો માટે તમારા ડેટાનો ઉપયોગ કરી શકતું નથી"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"સ્ટોરની વિગતો"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"સ્ટોરની શરતો, પૉલિસીઓ અને સપોર્ટ"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"આ ઍપ સ્ટોર Android સાથે રજિસ્ટર થયેલો છે અને તે તમારા ડિવાઇસ પર ઍપ ઇન્સ્ટૉલ કરી શકે છે અને મેનેજ કરી શકે છે. ઍપના કોઈપણ રિવ્યૂ, ડાઉનલોડ અને અપડેટ ડેવલપર દ્વારા મેનેજ કરવામાં આવે છે."</string>

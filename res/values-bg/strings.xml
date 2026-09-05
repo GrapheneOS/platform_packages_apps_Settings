@@ -788,20 +788,13 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Настройване на отключването с лице"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"От съображения за сигурност настройте лице за отключване на това устройство"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Настройване"</string>
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_title (6411028877194674455) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_fingerprint_text (2762453955688826361) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_title (8934778424520448658) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_face_text (4234408220167494050) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_title (2976940133172543669) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_text (1600006172662069577) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_coax_add_more_fingerprints_action_title (6841002596459411394) -->
-    <skip />
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"Настройване на отключването с отпечатък"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"За допълнително удобство настройте функцията „Отключване с отпечатък“ като резервен вариант за ситуации, в които носите маска или се намирате на тъмно място"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"Настройване на отключването с лице"</string>
+    <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"За допълнително удобство настройте функцията „Отключване с лице“, за да отключвате това устройство"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"Добавяне на още отпечатъци"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"За да направите отключването по-удобно, добавете още отпечатъци"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"Добавяне на още"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Добавете отпечатък, с който да отключвате"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Заключване на екрана"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Избиране на закл. на екрана"</string>
@@ -2268,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Как да използвате основните клавиши"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Как да използвате цифр. клавиатура"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Цифровата клавиатура ще се използва винаги, когато клавишът Num Lock е включен"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"Превъртете нагоре, за да преместите страницата надолу"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Съдържанието се премества нагоре при превъртане надолу"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Превъртане"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Контролирано превъртане"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Скорост на превъртане"</string>
@@ -6171,6 +6164,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автомобил"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Друго"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Часовник"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
+    <skip />
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Избор на тип устройство"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Избирането на тип устройство помага за насочването на аудиото, когато са свързани няколко устройства"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ограничение за мрежата за скоростта при изтегляне"</string>
@@ -6191,12 +6186,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Деинсталиране на приложението"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Приложения, инсталирани през последния # месец}other{Приложения, инсталирани през последните # месеца}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Приложения, инсталирани преди повече от # месец}other{Приложения, инсталирани преди повече от # месеца}}"</string>
-    <!-- no translation found for ai_assist_category (3045843855759015186) -->
-    <skip />
-    <!-- no translation found for personal_context_title (3572588451312430079) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1767089121898477343) -->
-    <skip />
+    <string name="ai_assist_category" msgid="3045843855759015186">"Проактивна помощ"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Използване на съдържанието на приложението с цел предложения"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Разрешаване на това приложение да споделя с „Проактивна помощ“ съдържанието на екрана и известията с цел предложения"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Съотношение"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Изпробвайте ново съотношение за показване на това приложение, ако то не е оптимизирано за устройството ви <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Изпробвайте ново съотношение за показване на това приложение, ако то не е оптимизирано за устройството ви <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Някои приложения може да не са оптимизирани за определени съотношения."</string>
@@ -6477,10 +6469,8 @@
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Времето изтече"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Това приложение вече е блокирано на устройството. Не е видимо, нито може да се използва."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Без времево ограничение"</string>
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_title (8729042731771666763) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_unlimited_time_summary (2666602665512146042) -->
-    <skip />
+    <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Неограничено време"</string>
+    <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Налице и след достигане на дневния лимит"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Задаване на времево ограничение"</string>
     <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Часове"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Минути"</string>
@@ -6529,8 +6519,7 @@
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Налични приложения и услуги"</string>
     <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Приложенията ви за родителски контрол"</string>
     <string name="supervision_parent_apps_link_content_description" msgid="2478373659095730020">"Отваря се в друго приложение"</string>
-    <!-- no translation found for supervision_click_action_content_description (7061654646824824492) -->
-    <skip />
+    <string name="supervision_click_action_content_description" msgid="7061654646824824492">"активиране"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Изберете начин на потвърждаване"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Трябва да потвърдите, че сте родител"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Функцията за проверка на самоличността работи с повече приложения"</string>
@@ -6705,6 +6694,8 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"„Скорошни“, „Начало“, „Назад“."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Функцията за автоматично отключване не е налице"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"За използване на защитата на SIM картата с автоматично отключване се изисква опция за заключване на екрана. Пак можете да използвате ръчно отключване, за да защитите SIM картата си."</string>
+    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
+    <skip />
     <string name="auracast_mic_title" msgid="2015331236629572453">"Гласово излъчване"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Излъчвайте гласа си до потребителите в близост посредством микрофона на устройството си"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Частен канал"</string>
@@ -6725,34 +6716,31 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth е изкл."</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Излъчвате гласа си"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Слушателите чуват аудиото от микрофона на телефона, но не и обажданията ви"</string>
-    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Приложението <xliff:g id="APP_NAME">%1$s</xliff:g> вече няма да управлява <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <!-- no translation found for associated_device_title (846877069350712209) -->
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
     <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
+    <skip />
+    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
+    <skip />
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Приложението <xliff:g id="APP_NAME">%1$s</xliff:g> вече няма да управлява <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="846877069350712209">"Придружаващи устройства"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Контролиране на функции, като например автоматизиране на екрана"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Автоматизиране на екрана за различни устройства"</string>
-    <!-- no translation found for associated_device_screen_automation_summary (4262343074306587688) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_subtitle (5102973360236426289) -->
-    <skip />
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Разрешаване на автоматизация чрез AI въз основа на контекста"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Разрешете на асистентите с AI на устройството си <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> да изпълняват задачи на заключеното ви устройство <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Проактивна помощ"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Синхр. на контекстните данни за персонализ. услуги"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Вашите устройства"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Автоматизиране на екрана за различни устройства"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Разрешав. на достъпа, ако телефонът е бил отключен"</string>
-    <!-- no translation found for device_access_since_last_unlock_5_minutes (8344301224050807848) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_10_minutes (3906123457954094875) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_30_minutes (3126388375722066665) -->
-    <skip />
-    <!-- no translation found for device_access_since_last_unlock_60_minutes (4105008683750496626) -->
-    <skip />
+    <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"Преди 5 минути"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"Преди 10 минути"</string>
+    <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"Преди 30 минути"</string>
+    <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"Преди 60 минути"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"Преди %1$d минути"</string>
-    <!-- no translation found for device_access_since_last_unlock_footer (7488984522431817690) -->
-    <skip />
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"От съображения за сигурност това устройство приема само заявки за автоматизиране на екрана за различни устройства въз основа на избраната от вас продължителност. Така се гарантира, че устройството ви ще остане защитено, когато не го използвате активно."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Прилага се за автомобили, телевизори и други устройства без удостоверяване чрез биометрични данни"</string>
-    <!-- no translation found for cross_device_screen_automation_footer (7210849372105589670) -->
-    <skip />
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"За устройства без удостоверяване чрез биометрични данни, като например някои телевизори и автомобили, можете да зададете изискване за отключване на устройството. От съображения за сигурност имате възможност "<annotation id="link">"да промените времевия лимит"</annotation>" по всяко време.\n\nСъщо така можете да контролирате дали асистентите с AI на устройството ви <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> могат да използват "<annotation id="screen_automation_link">"функцията за автоматизиране на екрана"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Идентификатор на излъчването: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Аудиопотоци"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Докоснете, за да слушате Auracast на слушалки с LE Audio"</string>
@@ -6772,34 +6760,22 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Аудиопотокът спря"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Аудиопотокът приключи"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Проактивна помощ"</string>
-    <!-- no translation found for personal_context_dashboard_summary (8688449343344761879) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (9191666604626251274) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_screen_content (7598453372161761748) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_notifications (927803858600066410) -->
-    <skip />
-    <!-- no translation found for personal_context_intro_location (3129592373001452293) -->
-    <skip />
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Персонализирани предложения в подходящия момент"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Можете да използвате функцията „Проактивна помощ“, за да получавате персонализирани предложения в подходящия момент. Тя има достъп до информация като:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Какво има на екрана ви"</string>
+    <string name="personal_context_intro_notifications" msgid="927803858600066410">"Известия"</string>
+    <string name="personal_context_intro_location" msgid="3129592373001452293">"Местоположение"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Научете повече за функциите, които използват „Проактивна помощ“"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Използване на „Проактивна помощ“"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Устройството трябва да поддържа „Проактивна помощ“"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"„Проактивна помощ“ не е налице на това устройство"</string>
-    <!-- no translation found for personal_context_app_inclusion_title (3322663249668785785) -->
-    <skip />
-    <!-- no translation found for personal_context_app_inclusion_summary (2751333015847548864) -->
-    <skip />
-    <!-- no translation found for personal_context_assistant_apps_category_title (4094106549653602173) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_title (910114882543691078) -->
-    <skip />
-    <!-- no translation found for personal_context_default_assistant_summary (5601414948287255906) -->
-    <skip />
-    <!-- no translation found for personal_context_apps_category_title (1636842622935365016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_footer_off (1308505122026732586) -->
-    <skip />
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Използване на съдържанието на приложението с цел предложения"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Изберете кои приложения да могат да споделят с „Проактивна помощ“ съдържанието на екрана и известията, за да получавате предложения"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Приложения за асистент"</string>
+    <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Основен дигитален асистент"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Промяна на основния ви дигитален асистент"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Информация, използвана за предложенията"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Когато функцията „Проактивна помощ“ е изключена, тя не може да използва данните ви за предложения"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Подробности за магазина"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Общи условия, правила и поддръжка за магазина"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Този магазин за приложения е регистриран в Android и може да инсталира и управлява приложения на устройството ви. Всички отзиви, изтегляния и актуализации на приложението се управляват от програмиста."</string>
