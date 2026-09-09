@@ -19,7 +19,7 @@ import static android.bluetooth.BluetoothDevice.PAIRING_VARIANT_CONSENT;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -40,7 +40,6 @@ import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settings.testutils.shadow.ShadowDeviceConfig;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
-import com.android.settingslib.bluetooth.HearingAidProfile;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfile;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
@@ -86,8 +85,6 @@ public class BluetoothPairingControllerTest {
     private LocalBluetoothProfile mLocalBluetoothProfile;
     @Mock
     private LocalBluetoothProfile mPbapLocalBluetoothProfile;
-    @Mock
-    private HearingAidProfile mHearingAidLocalBluetoothProfile;
 
     private Context mContext;
     private BluetoothPairingController mBluetoothPairingController;
@@ -118,8 +115,6 @@ public class BluetoothPairingControllerTest {
         mLocalBluetoothManager = Utils.getLocalBtManager(mContext);
         when(mLocalBluetoothManager.getCachedDeviceManager()).thenReturn(mCachedDeviceManager);
         when(mLocalBluetoothManager.getProfileManager()).thenReturn(mLocalBluetoothProfileManager);
-        when(mLocalBluetoothProfileManager.getHearingAidProfile())
-                .thenReturn(mHearingAidLocalBluetoothProfile);
         when(mCachedDeviceManager.findDevice(mBluetoothDevice)).thenReturn(mCachedDevice);
         List<LocalBluetoothProfile> localBluetoothProfiles = new ArrayList<>();
         mockIsLeAudio(false);
@@ -303,7 +298,10 @@ public class BluetoothPairingControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    @EnableFlags({
+        Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG,
+        com.android.bluetooth.flags.Flags.FLAG_REPORT_LE_APPEARANCE_TO_APPS
+    })
     public void onDialogPositiveClick_flagEnabled_nullBtClass_showsDeviceTypeDialog() {
         when(mBluetoothDevice.getBluetoothClass()).thenReturn(null);
         when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
@@ -322,7 +320,10 @@ public class BluetoothPairingControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    @EnableFlags({
+        Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG,
+        com.android.bluetooth.flags.Flags.FLAG_REPORT_LE_APPEARANCE_TO_APPS
+    })
     public void onDialogPositiveClick_flagEnabled_uncategorizedBtClass_showsDeviceTypeDialog() {
         when(mBluetoothDevice.getBluetoothClass())
                 .thenReturn(createBtClass(BluetoothClass.Device.Major.UNCATEGORIZED));
@@ -342,7 +343,10 @@ public class BluetoothPairingControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    @EnableFlags({
+        Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG,
+        com.android.bluetooth.flags.Flags.FLAG_REPORT_LE_APPEARANCE_TO_APPS
+    })
     public void onDialogPositiveClick_flagEnabled_miscBtClass_showsDeviceTypeDialog() {
         when(mBluetoothDevice.getBluetoothClass())
                 .thenReturn(createBtClass(BluetoothClass.Device.Major.MISC));
@@ -362,7 +366,10 @@ public class BluetoothPairingControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    @EnableFlags({
+        Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG,
+        com.android.bluetooth.flags.Flags.FLAG_REPORT_LE_APPEARANCE_TO_APPS
+    })
     public void onDialogPositiveClick_flagEnabled_knownBtClass_doesNotShowDeviceTypeDialog() {
         when(mBluetoothDevice.getBluetoothClass()).thenReturn(mBluetoothClass);
         when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
@@ -372,10 +379,14 @@ public class BluetoothPairingControllerTest {
         Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
                 .getNextStartedActivity();
         assertThat(nextIntent).isNull();
+        verify(mBluetoothDevice, never()).getLeAppearance();
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
+    @EnableFlags({
+        Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG,
+        com.android.bluetooth.flags.Flags.FLAG_REPORT_LE_APPEARANCE_TO_APPS
+    })
     public void onDialogPositiveClick_flagEnabled_knownLeAppearance_doesNotShowDeviceTypeDialog() {
         when(mBluetoothDevice.getBluetoothClass()).thenReturn(null);
         when(mBluetoothDevice.getLeAppearance()).thenReturn(1);
@@ -402,15 +413,18 @@ public class BluetoothPairingControllerTest {
 
     @Test
     @EnableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG)
-    public void onDialogPositiveClick_hearingAidProfileEnabled_doesNotShowDeviceTypeDialog() {
-        when(mBluetoothDevice.getBluetoothClass()).thenReturn(null);
-        when(mBluetoothDevice.getLeAppearance()).thenReturn(BluetoothDevice.LE_APPEARANCE_UNKNOWN);
-        when(mHearingAidLocalBluetoothProfile.isEnabled(mBluetoothDevice)).thenReturn(true);
+    @DisableFlags(com.android.bluetooth.flags.Flags.FLAG_REPORT_LE_APPEARANCE_TO_APPS)
+    public void onDialogPositiveClick_reportLeAppearanceFlagDisabled_showsDeviceTypeDialog() {
+        when(mBluetoothDevice.getBluetoothClass())
+                .thenReturn(createBtClass(BluetoothClass.Device.Major.MISC));
 
         mBluetoothPairingController.onDialogPositiveClick(null);
 
         Intent nextIntent = Shadows.shadowOf(RuntimeEnvironment.application)
                 .getNextStartedActivity();
-        assertThat(nextIntent).isNull();
+        assertThat(nextIntent).isNotNull();
+        assertThat(nextIntent.getComponent().getClassName())
+                .isEqualTo(BluetoothPairingDeviceInfoDialog.class.getName());
+        verify(mBluetoothDevice, never()).getLeAppearance();
     }
 }
