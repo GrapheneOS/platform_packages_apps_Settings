@@ -46,6 +46,7 @@ import com.android.settingslib.graph.proto.PreconditionStability
 import com.android.settingslib.ipc.ApiPermissionChecker
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemMetadata
 import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationDetail
 import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationType
@@ -77,18 +78,30 @@ class CatalystStateMetadataV2ProviderExecutor(private val context: Context) : De
     ): DeviceStateExecutorResult {
         Log.d(TAG, "execute called for $appFunctionType")
 
-        val request =
-            GetScreensRequest(
-                includeFilters = emptySet(),
-                excludeFilters =
-                    setOf(GetFilter(key = null, tag = PreferencesApiScreen.APP_FUNCTION_NONE)),
-                includeDynamicData = true,
-                includePreferences = true,
-                includeTypeSpecs = true,
-                includePreconditions = true,
-                ignorePageLimit = true,
-            )
-        val response = provider.getScreens(request, Binder.getCallingPid(), Binder.getCallingUid())
+        AppListRepositoryImpl.useCaching = true
+        val response = try {
+            val request =
+                GetScreensRequest(
+                    includeFilters = emptySet(),
+                    excludeFilters =
+                        setOf(
+                            GetFilter(
+                                key = null,
+                                tag = PreferencesApiScreen.APP_FUNCTION_NONE,
+                            )
+                        ),
+                    includeDynamicData = false,
+                    includePreferences = true,
+                    includeTypeSpecs = true,
+                    includePreconditions = true,
+                    ignorePageLimit = true,
+                    includePreconditionsInstanceDataForMetadata = true,
+                )
+            provider.getScreens(request, Binder.getCallingPid(), Binder.getCallingUid())
+        } finally {
+            AppListRepositoryImpl.useCaching = false
+        }
+
         Log.d(TAG, "getScreens returned ${response.screens.size} screens")
         val allScreens = response.screens
         val allPreferences = response.preferences.associateBy { it.definition.key }

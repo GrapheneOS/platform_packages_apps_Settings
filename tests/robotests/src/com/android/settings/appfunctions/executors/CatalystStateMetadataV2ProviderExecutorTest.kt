@@ -828,16 +828,14 @@ class CatalystStateMetadataV2ProviderExecutorTest {
                             introducedVersion = IntroducedVersion.API_BAKLAVA,
                         ) {
                             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-                            get { execute { "val" } }
-                            set {
-                                precondition("disallowed_reason_check") {
-                                    Custom(
-                                        "Precondition failed in English",
-                                        Stability.STABLE_UNTIL_APK_UPDATE,
-                                    )
-                                }
-                                execute { _ -> }
+                            precondition("disallowed_reason_check") {
+                                Custom(
+                                    "Precondition failed in English",
+                                    Stability.STABLE_UNTIL_APK_UPDATE,
+                                )
                             }
+                            get { execute { "val" } }
+                            set { execute { _ -> } }
                         }
                     }
                 }
