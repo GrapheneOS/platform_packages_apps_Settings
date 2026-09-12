@@ -847,7 +847,7 @@
     <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Si vous désactivez le verrouillage de l\'écran, des tiers pourront plus facilement accéder à vos données.\n\nIl se peut que les fonctionnalités et applis qui requièrent une authentification, comme la protection contre le vol, votre portefeuille ou le paiement sans contact ne fonctionnent pas correctement."</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Si vous désactivez le verrouillage de l\'écran, le déverrouillage par reconnaissance faciale sera également désactivé. Des tiers pourront plus facilement accéder à vos données.\n\nIl se peut que les fonctionnalités et applis qui requièrent une authentification, comme la protection contre le vol, votre portefeuille ou le paiement sans contact ne fonctionnent pas correctement."</string>
     <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Si vous désactivez le verrouillage de l\'écran, le déverrouillage par empreinte digitale sera également désactivé. Des tiers pourront plus facilement accéder à vos données.\n\nIl se peut que les fonctionnalités et applis qui requièrent une authentification, comme la protection contre le vol, votre portefeuille ou le paiement sans contact ne fonctionnent pas correctement."</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Si vous désactivez le verrouillage de l\'écran, le déverrouillage par reconnaissance faciale et par empreinte digitale seront également désactivés. Des tiers pourront plus facilement accéder à vos données.\n\nIl se peut que les fonctionnalités et applis qui requièrent une authentification, comme la protection contre le vol, votre portefeuille ou le paiement sans contact ne fonctionnent pas correctement."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Si vous désactivez le verrouillage de l\'écran, le déverrouillage par reconnaissance faciale et le déverrouillage par empreinte digitale seront également désactivés. Des tiers pourront plus facilement accéder à vos données.\n\nIl se peut que les fonctionnalités et applis qui requièrent une authentification, comme la protection contre le vol, votre portefeuille ou le paiement sans contact ne fonctionnent pas correctement."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Supprimer la protection du profil ?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Les fonctionnalités de protection de l\'appareil ne fonctionnent pas sans le verrouillage de l\'écran."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Les fonctionnalités de protection de l\'appareil ne fonctionnent pas sans le verrouillage de l\'écran.<xliff:g id="EMPTY_LINE">
@@ -1601,7 +1601,7 @@
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Saisissez le code PIN pour activer la protection de la SIM"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Où trouver le code PIN de votre SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Saisissez le code PIN actuel de votre carte SIM pour continuer"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Saisissez code PIN pour désactiver protection SIM"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Saisissez le code PIN pour désactiver la protection SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Prendre valeur par défaut"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Choisir le mode de protection de la carte SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Déverrouillage manuel"</string>
@@ -2528,7 +2528,7 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Forcer la découverte des services"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Capturer la base de données GATT dans les journaux Over The Air"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"Le lecteur d\'écran est destiné principalement aux personnes atteintes de cécité ou de troubles de la vue"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"Lecteur d\'écran destiné principalement aux personnes aveugles ou présentant une déficience visuelle"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Appuyez sur des éléments à l\'écran pour qu\'ils soient lus à voix haute"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Préférences pour les sous-titres"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"À propos des préférences pour les sous-titres"</string>
@@ -4166,10 +4166,10 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Résumés de notifications"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Obtenir un résumé rapide des messages plus longs"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Toutes les applis concernées utilisent actuellement les résumés de notifications"</string>
-    <string name="notification_intelligence_title" msgid="5107908098658839413">"Intelligence des notifications"</string>
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Notifications intelligentes"</string>
     <string name="notification_intelligence_summary" msgid="2166340448797352206">"Résumés, organisateur et autres fonctionnalités d\'IA"</string>
     <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Résumés, organisateur et autres fonctionnalités d\'IA"</string>
-    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Utiliser l\'intelligence des notifications"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Utiliser les notifications intelligentes"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"Organisateur de notifications"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Regrouper et mettre en avant des notifications"</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Regrouper les notifications à faible priorité et mettre en avant les notifications urgentes"</string>
@@ -4923,7 +4923,7 @@
     <string name="ignore_optimizations_off" msgid="9186557038453586295">"Optimiser"</string>
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Risque de décharger la batterie plus rapidement. L\'utilisation de la batterie en arrière-plan ne sera plus bloquée pour l\'application."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Recommandé pour améliorer l\'autonomie de la batterie"</string>
-    <string name="app_list_preference_none" msgid="1635406344616653756">"Aucun"</string>
+    <string name="app_list_preference_none" msgid="1635406344616653756">"Aucune"</string>
     <string name="service_list_preference_none" msgid="1337176615428513517">"Aucun"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Désactiver les données d\'utilisation pour cette application n\'empêchera pas votre administrateur de suivre la consommation de données des applications de votre profil professionnel"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Superposition sur d\'autres applis"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Voiture"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Autre"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Montre"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Lunettes"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Sélectionner le type d\'appareil"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Choisir un type d\'appareil facilite le routage audio lorsque plusieurs appareils sont connectés"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitation du débit de téléchargement du réseau"</string>
@@ -6419,7 +6418,7 @@
     <string name="device_supervision_switch_no_pin_summary" msgid="4869563544571033220">"Configurer un code"</string>
     <string name="supervision_set_up_pin_preference_title" msgid="4191271096152722137">"Définir un code de contrôle parental"</string>
     <string name="keywords_supervision_settings" msgid="43064288661561602">"supervision, contrôle parental, parents, code de supervision, code"</string>
-    <string name="supervision_pin_management_preference_title" msgid="7721501202320841845">"Gérer votre code PIN"</string>
+    <string name="supervision_pin_management_preference_title" msgid="7721501202320841845">"Gérer votre code"</string>
     <string name="supervision_manage_pin_preference_title" msgid="4699676657525668391">"Gérer le code du contrôle parental"</string>
     <string name="supervision_pin_management_screen_title" msgid="9118601026702645173">"Code de contrôle parental"</string>
     <string name="supervision_pin_management_preference_keywords" msgid="5034450635706621750">"Code parental, code de contrôle parental"</string>
@@ -6491,8 +6490,8 @@
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"En savoir plus"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Lorsque ces paramètres sont désactivés, d\'autres paramètres de compte peuvent encore s\'appliquer."</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"Saisir le code du contrôle parental"</string>
-    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Confirmer que vous êtes un parent"</string>
-    <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"Saisir votre code de contrôle parental"</string>
+    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Confirmez que vous êtes un parent"</string>
+    <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"Saisissez votre code de contrôle parental"</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"Définir un code de contrôle parental"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"Définir un nouveau code de contrôle parental"</string>
     <string name="supervision_confirm_your_pin_header" msgid="1560013211840245690">"Confirmer le code du contrôle parental"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Récents, Accueil, Retour."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Déverrouillage automatique indisponible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Le verrouillage de l\'écran est requis pour utiliser la protection de la SIM avec le déverrouillage automatique. Vous pouvez toujours utiliser le déverrouillage manuel pour protéger votre SIM."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Prévisualiser"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Diffusion vocale"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Diffuser votre voix auprès des utilisateurs à proximité avec le micro de votre appareil"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privé"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth désactivé"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Vous diffusez votre voix"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Les auditeurs peuvent entendre l\'audio capté par votre micro, sauf vos appels"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Désactiver TalkBack temporairement"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Impossible d\'utiliser TalkBack pendant les diffusions vocales. Désactivez-le pour commencer à diffuser."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Désactiver"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"L\'application <xliff:g id="APP_NAME">%1$s</xliff:g> ne gérera plus <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Appareils associés"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Contrôler des fonctionnalités comme l\'automatisation de l\'écran"</string>

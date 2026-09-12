@@ -844,10 +844,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Сырсөз"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Экранды кулпулабайсызбы?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Эгер экран кулпусун алып салсаңыз, башкалар нерселериңизди оңой көрүп коюшу мүмкүн.\n\nУурудан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура иштебей калышы мүмкүн."</string>
-    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Экрандын кулпусун алып салсаңыз, Жүзүнөн таанып ачуу функциясы өчүрүлөт. Нерселериңизди башкалар оңой көрүп коюшу мүмкүн.\n\nУурудан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура иштебей калышы мүмкүн."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Экран кулпусун алып салсаңыз, Манжа изи менен ачуу өчүрүлөт. Нерселериңизди башкалар оңой көрүп коюшу мүмкүн.\n\nУурудан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура иштебей калышы мүмкүн."</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Экран кулпусун алып салсаңыз, Жүз жана манжа изи менен ачуу функциясы өчүрүлөт. Нерселериңизди башкалар оңой көрүп коюшу мүмкүн.\n\nУурудан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура иштебей калышы мүмкүн."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Экран кулпусун алып салсаңыз, түзмөгүңүздөгү нерселер башкаларга көрүнүп калышы мүмкүн.\n\nУурулардан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура эмес иштеп калышы мүмкүн."</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Экрандын кулпусун алып салсаңыз, Жүзүнөн таанып ачуу функциясы иштебей калып, түзмөгүңүздөгү нерселер башкаларга көрүнүп калышы мүмкүн.\n\nУурулардан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура эмес иштеп калышы мүмкүн."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Экран кулпусун алып салсаңыз, Манжа изи менен ачуу функциясы иштебей калып, түзмөгүңүздөгү нерселер башкаларга көрүнүп калышы мүмкүн.\n\nУурулардан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура эмес иштеп калышы мүмкүн."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Экрандын кулпусун алып салсаңыз, Жүзүнөн таанып ачуу жана манжа изи менен ачуу функциялары иштебей калып, түзмөгүңүздөгү нерселер башкаларга көрүнүп калышы мүмкүн.\n\nУурулардан коргоо, капчык же тийгизип төлөө сыяктуу аутентификацияны талап кылган функциялар жана колдонмолор туура эмес иштеп калышы мүмкүн."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Профилди коргоону өчүрөсүзбү?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Экраныңыздын кулпусусуз түзмөктү коргоо функциялары иштебейт."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Түзмөктү коргоо элементтери экранды кулпулоо функциясы жок иштебейт.<xliff:g id="EMPTY_LINE">
@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM картанын PIN кодун көрүү"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Түзмөгүңүз койгон PIN кодду көрүңүз"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM картаңыз эми корголгон"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM картаңыз <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> PIN коду менен корголгон.\n\nPIN кодду каалаган убакта SIM картаны коргоо параметрлеринен көрө аласыз. Түзмөгүңүздү колдоно албай калган учурлар үчүн жазылган көчүрмөнү коопсуз жерде сактоо сунушталат.\n\nОшондой эле, SIM картанын PIN кодун сырсөздөрдү башкаргычта сактасаңыз болот. Эскертүү: PIN кодду Параметрлер үчүн сырсөз катары сактоо суралат жана керек болгондо PIN кодду көчүрүшүңүз керек болот."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM картаңыз <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> PIN коду менен корголгон.\n\nPIN кодду каалаган убакта SIM картаны коргоо параметрлеринен көрө аласыз. Аны жазып алып, түзмөгүңүздү колдоно албай калган учурларда коопсуз жерде сактаңыз.\n\nКааласаңыз, PIN кодду сырсөздөрдү башкаргычта сактасаңыз болот. Эскертүү: PIN кодду \"Параметрлер\" колдонмосу үчүн сырсөз катары сактоо сунушталат жана керек болгондо PIN кодду көчүрүп алышыңыз керек болот."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN код алынган жок"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM картасынын PIN коду"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN код: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nБул PIN кодду эч ким менен бөлүшпөңүз."</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Унаа"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Башка"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Саат"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Көз айнектер"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Түзмөктүн түрүн тандаңыз"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Түзмөктүн түрүн тандоо бир нече түзмөк туташып турганда аудиону багыттоого жардам берет"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Тармактан жүктөп алуу ылдамдыгынын чеги"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Акыркылар, Башкы экран, Артка."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматтык түрдө ачуу жеткиликсиз"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Автоматтык түрдө кулпуну ачуу менен SIM картаны коргоо үчүн экран кулпусу талап кылынат. SIM картаңызды коргоо үчүн кол менен ачууну колдоно берсеңиз болот."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Алдын ала көрүү"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Үндү трансляциялоо"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Түзмөгүңүздүн микрофону менен жакын жердеги колдонуучуларга үнүңүздү угузуңуз"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Купуя канал"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth өчүк"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Үнүңүздү трансляциялап жатасыз"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Угуучулар телефонуңуздун микрофону аркылуу жаздырылган аудиону уга алышат, бирок чалууларыңызды эмес"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"TalkBack\'ти убактылуу өчүрүү"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Үндү трансляциялоодо TalkBack\'ти колдонууга болбойт. Аны өчүрүп, кабарлоону баштаңыз."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Өчүрүү"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> колдонмосу мындан ары <xliff:g id="DEVICE_NAME">%2$s</xliff:g> түзмөгүн тескебей калат"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Кошумча түзмөктөр"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Экранды автоматташтыруу сыяктуу функцияларды көзөмөлдөңүз"</string>

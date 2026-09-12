@@ -1598,10 +1598,10 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM-г ашиглахад ПИН шаардлагагүй"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"SIM-н түгжээг тайлахын тулд төхөөрөмжийн түгжээг тайлна уу"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM-н түгжээг тайлахын тулд ПИН оруулна уу"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM-н хамгаалалтын асаах бол ПИН оруулна уу"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM-н хамгаалалтыг асаах бол ПИН оруулна уу"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"SIM-н ПИН-ээ хаанаас олох вэ?"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Үргэлжлүүлэхийн тулд одоогийн SIM-н ПИН-ээ оруулна уу"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"SIM-н хамгаалалтыг унтраах бол ПИН оруул"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"SIM-н хамгаалалтыг унтраах бол ПИН оруулна уу"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Оператор компанийн өгөгдмөлийг ашиглах"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM-н хамгаалалтын горимыг сонгох"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Гар аргаар түгжээг тайлах"</string>

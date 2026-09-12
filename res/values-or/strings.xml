@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM PIN ଭ୍ୟୁ କରନ୍ତୁ"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"ଆପଣଙ୍କ ଡିଭାଇସ ଦ୍ୱାରା ସେଟ କରାଯାଇଥିବା PINକୁ ଭ୍ୟୁ କରନ୍ତୁ"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"ଆପଣଙ୍କ SIM ବର୍ତ୍ତମାନ ସୁରକ୍ଷିତ ଅଛି"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"ଆପଣଙ୍କ SIM <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> PIN ସହ ସୁରକ୍ଷିତ ଅଟେ।\n\nଆପଣ SIM ସୁରକ୍ଷା ସେଟିଂସରେ ଯେ କୌଣସି ସମୟରେ PIN ଭ୍ୟୁ କରିପାରିବେ। ଯଦି ଆପଣଙ୍କ ଡିଭାଇସକୁ ଆପଣଙ୍କର ଆକ୍ସେସ ନାହିଁ, ତେବେ ଆପଣ ଏକ ସୁରକ୍ଷିତ ସ୍ଥାନରେ ଏକ ଲିଖିତ କପି ମଧ୍ୟ ରଖିବାକୁ ସୁପାରିଶ କରାଯାଏ।\n\nଆପଣ ଆପଣଙ୍କ ପାସୱାର୍ଡ ମେନେଜରରେ SIM PIN ମଧ୍ୟ ସେଭ କରିପାରିବେ। ଧ୍ୟାନ ଦିଅନ୍ତୁ ଯେ ଆପଣଙ୍କୁ ସେଟିଂସ ପାଇଁ ଏକ ପାସୱାର୍ଡ ଭାବରେ PIN ସେଭ କରିବାକୁ କୁହାଯିବ ଏବଂ ଆପଣଙ୍କୁ ଏହା ଆବଶ୍ୟକ ହେଲେ PIN କପି କରିବାକୁ ହେବ।"</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"ଆପଣଙ୍କ SIM <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> PIN ସହ ସୁରକ୍ଷିତ ଅଟେ।\n\nଆପଣ SIM ସୁରକ୍ଷା ସେଟିଂସରେ ଯେ କୌଣସି ସମୟରେ PIN ଭ୍ୟୁ କରିପାରିବେ। ଯଦି ଆପଣଙ୍କ ଡିଭାଇସକୁ ଆପଣଙ୍କର ଆକ୍ସେସ ନାହିଁ, ତେବେ ଆପଣ ଏକ ସୁରକ୍ଷିତ ସ୍ଥାନରେ ଏକ ଲିଖିତ କପି ମଧ୍ୟ ରଖିବାକୁ ସୁପାରିଶ କରାଯାଏ।\n\nଆପଣ ଆପଣଙ୍କ Password Managerରେ SIM PIN ମଧ୍ୟ ସେଭ କରିପାରିବେ। ଧ୍ୟାନ ଦିଅନ୍ତୁ ଯେ ଆପଣଙ୍କୁ ସେଟିଂସ ପାଇଁ ଏକ ପାସୱାର୍ଡ ଭାବରେ PIN ସେଭ କରିବାକୁ କୁହାଯିବ ଏବଂ ଆପଣଙ୍କୁ ଏହା ଆବଶ୍ୟକ ହେଲେ PIN କପି କରିବାକୁ ହେବ।"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN ପାଇବାରେ ବିଫଳ ହୋଇଛି"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM PIN"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nଏହି PINକୁ କାହା ସହ ସେୟାର କରନ୍ତୁ ନାହିଁ।"</string>
@@ -1998,7 +1998,7 @@
     <string name="lockpassword_confirm_your_pattern_header_frp" msgid="5641858015891896427">"ପାଟର୍ନ ଯାଞ୍ଚ କରନ୍ତୁ"</string>
     <string name="lockpassword_confirm_your_pin_header_frp" msgid="8285647793164729982">"ପିନ୍‌ ଯାଞ୍ଚ କରନ୍ତୁ"</string>
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"ପାସ୍‌ୱର୍ଡ ଯାଞ୍ଚ କରନ୍ତୁ:"</string>
-    <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"ଆପଣ ଥିବା ଯାଞ୍ଚ କର"</string>
+    <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"ଏହା ଆପଣ ଅଟନ୍ତି ବୋଲି ଯାଞ୍ଚ କରନ୍ତୁ"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"Google ଆକାଉଣ୍ଟ, ସେଟିଂସ ଓ ଆହୁରି ଅନେକ କିଛି ଟ୍ରାନ୍ସଫର କରିବା ପାଇଁ ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସର ପାଟର୍ନ ଲେଖନ୍ତୁ। ଆପଣଙ୍କ ପାଟର୍ନକୁ ଏନକ୍ରିପ୍ଟ କରାଯାଇଛି।"</string>
     <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Google ଆକାଉଣ୍ଟ, ସେଟିଂସ ଓ ଆହୁରି ଅନେକ କିଛି ଟ୍ରାନ୍ସଫର କରିବା ପାଇଁ ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସର PIN ଲେଖନ୍ତୁ। ଆପଣଙ୍କ PINକୁ ଏନକ୍ରିପ୍ଟ କରାଯାଇଛି।"</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Google ଆକାଉଣ୍ଟ, ସେଟିଂସ ଓ ଆହୁରି ଅନେକ କିଛି ଟ୍ରାନ୍ସଫର କରିବା ପାଇଁ ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସର ପାସୱାର୍ଡ ଲେଖନ୍ତୁ। ଆପଣଙ୍କ ପାସୱାର୍ଡକୁ ଏନକ୍ରିପ୍ଟ କରାଯାଇଛି।"</string>
@@ -4923,7 +4923,7 @@
     <string name="ignore_optimizations_off" msgid="9186557038453586295">"ଅପ୍ଟିମାଇଜ୍ କରନ୍ତୁ"</string>
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"ଆପଣଙ୍କ ବ୍ୟାଟେରୀ ଖୁବ୍ ଶୀଘ୍ର ସରିଯାଇପାରେ। ବ୍ୟାକଗ୍ରାଉଣ୍ଡ ବ୍ୟାଟେରୀକୁ ବ୍ୟବହାର କରିବା ପାଇଁ ଆଉ ଆପ୍‍କୁ ବାଧା ଦେଇହେବ ନାହିଁ।"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"ବ୍ୟାଟେରୀ କାମ କରିବା ସମୟ ବଢାଇବାକୁ ସୁପାରିଶ କରାଯାଇଛି"</string>
-    <string name="app_list_preference_none" msgid="1635406344616653756">"କିଛି ନୁହେଁ"</string>
+    <string name="app_list_preference_none" msgid="1635406344616653756">"କିଛି ନାହିଁ"</string>
     <string name="service_list_preference_none" msgid="1337176615428513517">"କିଛି ନାହିଁ"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"ଏହି ଆପ ପାଇଁ ଆପ ବ୍ୟବହାର ଡାଟାକୁ ବନ୍ଦ କରିବା ଫଳରେ ଏହା ଆପଣଙ୍କ ଆଡମିନଙ୍କୁ ଆପଣଙ୍କ ୱାର୍କ ପ୍ରୋଫାଇଲରେ ଥିବା ଆପ୍ସ ପାଇଁ ଡାଟା ବ୍ୟବହାର ଟ୍ରାକ କରିବାରୁ ପ୍ରତିରୋଧ କରେ ନାହିଁ"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"ଅନ୍ୟ ଆପ୍ସ ଉପରେ ଡିସପ୍ଲେ କରେ"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"କାର"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ଅନ୍ୟ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ୱାଚ"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"ଗ୍ଲାସ"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ଡିଭାଇସର ପ୍ରକାରକୁ ଚୟନ କରନ୍ତୁ"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"ଏକ ଡିଭାଇସ ପ୍ରକାର ଚୟନ କରିବା ଫଳରେ ଏକାଧିକ ଡିଭାଇସ କନେକ୍ଟ ହୋଇଥିବା ସମୟରେ ଅଡିଓକୁ ରାଉଟ କରିବାରେ ଏହା ସାହାଯ୍ୟ କରେ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମା"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ବର୍ତ୍ତମାନର ବ୍ୟବହୃତ ଆପ୍ସ, ହୋମ, ପଛକୁ ଫେରନ୍ତୁ।"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ସ୍ୱତଃ ଅନଲକ ଉପଲବ୍ଧ ନାହିଁ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ସ୍ୱତଃ ଅନଲକ ସହ SIM ସୁରକ୍ଷାକୁ ବ୍ୟବହାର କରିବା ପାଇଁ ଏକ ସ୍କ୍ରିନ ଲକ ଆବଶ୍ୟକ। ଆପଣଙ୍କ SIMକୁ ସୁରକ୍ଷିତ ରଖିବା ପାଇଁ ଆପଣ ଏବେ ବି ମାନୁଆଲ ଅନଲକକୁ ବ୍ୟବହାର କରିପାରିବେ।"</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"ପ୍ରିଭ୍ୟୁ"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"ଭଏସ ବ୍ରଡକାଷ୍ଟ"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"ଆପଣଙ୍କ ଡିଭାଇସର ମାଇକ୍ରୋଫୋନ ମାଧ୍ୟମରେ ଆଖପାଖର ୟୁଜରଙ୍କୁ ଆପଣଙ୍କ ଭଏସ ବ୍ରଡକାଷ୍ଟ କରନ୍ତୁ"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ପ୍ରାଇଭେଟ ଚେନେଲ"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ବ୍ଲୁଟୁଥ ବନ୍ଦ ଅଛି"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"ଆପଣ ଆପଣଙ୍କ ଭଏସ ବ୍ରଡକାଷ୍ଟ କରୁଛନ୍ତି"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"ଶ୍ରୋତାମାନେ ଆପଣଙ୍କ ଫୋନ ମାଇକ ଦ୍ୱାରା କେପଚର କରାଯାଇଥିବା ଅଡିଓ ଶୁଣିପାରିବେ କିନ୍ତୁ ଆପଣଙ୍କ କଲଗୁଡ଼ିକୁ ଶୁଣିପାରିବେ ନାହିଁ"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"ଅସ୍ଥାୟୀ ଭାବରେ TalkBack ବନ୍ଦ କରନ୍ତୁ"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"ଭଏସ ବ୍ରଡକାଷ୍ଟ ସମୟରେ TalkBackକୁ ବ୍ୟବହାର କରାଯାଇପାରିବ ନାହିଁ। ବ୍ରଡକାଷ୍ଟ ଆରମ୍ଭ କରିବାକୁ ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ।"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"ବନ୍ଦ କରନ୍ତୁ"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ଆପ୍ଲିକେସନ ଆଉ <xliff:g id="DEVICE_NAME">%2$s</xliff:g>କୁ ପରିଚାଳନା କରିବ ନାହିଁ"</string>
     <string name="associated_device_title" msgid="846877069350712209">"କମ୍ପେନିଅନ ଡିଭାଇସ"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"ସ୍କ୍ରିନ ଅଟୋମେସନ ପରି ଫିଚରଗୁଡ଼ିକୁ ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ"</string>

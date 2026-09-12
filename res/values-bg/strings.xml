@@ -636,7 +636,7 @@
     <string name="lock_screen_pattern_skip_biometrics_title" msgid="2434258106825380187">"Без настройване за фигура, лице и отпечатък?"</string>
     <string name="resume_animation" msgid="5259729861893297887">"Възобновяване на анимацията"</string>
     <string name="pause_animation" msgid="2209064682137909056">"Поставяне на анимацията на пауза"</string>
-    <string name="security_settings_fingerprint_enroll_setup_screen_lock" msgid="3538784524778508018">"Заключване на екрана: Настройване"</string>
+    <string name="security_settings_fingerprint_enroll_setup_screen_lock" msgid="3538784524778508018">"Настройване на заключв. на екрана"</string>
     <string name="security_settings_fingerprint_enroll_done" msgid="9198775984215057337">"Готово"</string>
     <string name="security_settings_fingerprint_enroll_touch_dialog_title" msgid="5742429501012827526">"Ами сега! Това не е сензорът"</string>
     <string name="security_settings_fingerprint_enroll_touch_dialog_message" msgid="7172969336386036998">"С показалеца си докоснете сензора на гърба на телефона."</string>
@@ -1598,7 +1598,7 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"За използването на SIM картата не се изисква ПИН код"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Отключете устройството, за да отключите SIM картата"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Въведете ПИН кода, за да отключите SIM картата"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Въведете ПИН кода, за да включите защитата на SIM картата"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Въведете ПИН кода и включете защитата на SIM картата"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Къде да намерите ПИН кода за SIM картата си"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Въведете текущия ПИН код за SIM картата си, за да продължите"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Въведете ПИН за изкл. на защитата на SIM"</string>
@@ -1616,12 +1616,12 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Въведете отново ПИН кода за SIM картата си"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"ПИН кодовете не са идентични"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Грешен ПИН код. Остават # опит.}other{Грешен ПИН код. Остават # опита.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Въведете ПИН кода за SIM картата си"</string>
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Въведете ПИН за SIM картата"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Остава # опит}other{Остават # опита}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Въведете ПИН кода за SIM картата си, за да продължите (остава # опит).}other{Въведете ПИН кода за SIM картата си, за да продължите (остават # опита).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Въведете нов ПИН код за SIM картата"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Въведете отново новия ПИН код за SIM картата си"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Въведете текущия ПИН код за SIM картата си"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Въведете текущия ѝ ПИН код"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Първи слот за SIM карта"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Втори слот за SIM карта"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Зададен е отново предишният ПИН код на SIM картата"</string>
@@ -4734,7 +4734,7 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Прегледайте приложенията, променили начина, по който могат да споделят данни за местоположението ви"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенти"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Агенти, които имат достъп до информация или могат да предприемат действия в приложенията"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Автоматизация"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Автоматизиране"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 разрешени приложения}=1{1 разрешено приложение}other{# разрешени приложения}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Изтриване"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автомобил"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Друго"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Часовник"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Очила"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Избор на тип устройство"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Избирането на тип устройство помага за насочването на аудиото, когато са свързани няколко устройства"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ограничение за мрежата за скоростта при изтегляне"</string>
@@ -6477,8 +6476,8 @@
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# час. Плъзнете нагоре или надолу, за да коригирате стойността за часовете}other{# часа. Плъзнете нагоре или надолу, за да коригирате стойността за часовете}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# минута. Плъзнете нагоре или надолу, за да коригирате стойността за минутите}other{# минути. Плъзнете нагоре или надолу, за да коригирате стойността за минутите}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Подробности за приложението"</string>
-    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Промените в тези настройки за приложенията се прилагат само за това устройство"</string>
-    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Системните приложения са винаги налице и не могат да имат времеви лимити, нито да бъдат блокирани"</string>
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Промените в тези настройки за приложението се прилагат само за това устройство"</string>
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Системните приложения са винаги налице и не могат да имат времеви ограничения, нито да бъдат блокирани"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтри за уеб съдържанието"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"филтри за уебсайтове, блокиране на сайтове, филтри на браузъра, блокиране на сайтове с нецензурно съдържание, филтриране на сайтове, блокиране на резултатите от търсенето, филтриране на резултатите от търсенето с нецензурно съдържание, ограничения за съдържанието"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Уебсайтове"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"„Скорошни“, „Начало“, „Назад“."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Функцията за автоматично отключване не е налице"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"За използване на защитата на SIM картата с автоматично отключване се изисква опция за заключване на екрана. Пак можете да използвате ръчно отключване, за да защитите SIM картата си."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Визуализация"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Гласово излъчване"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Излъчвайте гласа си до потребителите в близост посредством микрофона на устройството си"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Частен канал"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth е изкл."</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Излъчвате гласа си"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Слушателите чуват аудиото от микрофона на телефона, но не и обажданията ви"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Временно изключване на TalkBack"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBack не може да се използва по време на гласови излъчвания. Изключете функцията, за да започнете да излъчвате."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Изключване"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Приложението <xliff:g id="APP_NAME">%1$s</xliff:g> вече няма да управлява <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Придружаващи устройства"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Контролиране на функции, като например автоматизиране на екрана"</string>

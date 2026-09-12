@@ -2076,7 +2076,7 @@
     <string name="uri_permissions_text" msgid="8406345863117405105">"{count,plural, =1{1 item}one{# item}other{# na item}}"</string>
     <string name="clear_uri_btn_text" msgid="4828117421162495134">"I-clear ang access"</string>
     <string name="controls_label" msgid="8671492254263626383">"Mga Kontrol"</string>
-    <string name="force_stop" msgid="2681771622136916280">"Sapilitang itigil"</string>
+    <string name="force_stop" msgid="2681771622136916280">"Sapilitang ihinto"</string>
     <string name="archive" msgid="9074663845068632127">"I-archive"</string>
     <string name="restore" msgid="7622486640713967157">"I-restore"</string>
     <string name="restoring_step_one" msgid="3465050101254272874">"Nire-restore"</string>
@@ -4965,7 +4965,7 @@
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Higit pang opsyon"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alisin ang lahat ng app"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Palaging pinapayagan"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Hindi pinapahintulutan"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Hindi pinapayagan"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Itakda ang <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> bilang assistant mo para magamit ang screen automation"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Ilalapat ang mga setting na ito kapag <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ang default na digital na assistant mo"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Mga setting ng Assistant"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Kotse"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Iba pa"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Panoorin"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Glasses"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Pumili ng uri ng device"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Nakakatulong ang pagpili ng uri ng device na iruta ang audio kapag maraming device ang nakakonekta"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitasyon sa rate ng pag-download ng network"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Mga Kamakailan, Home, Bumalik."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Hindi available ang awtomatikong pag-unlock"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Kinakailangan ang screen lock para magamit ang proteksyon ng SIM na may awtomatikong pag-unlock. Puwede mo pa ring gamitin ang manual na pag-unlock para protektahan ang iyong SIM."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Preview"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Pag-broadcast ng boses"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"I-broadcast ang iyong boses sa mga kalapit na user gamit ang mikropono ng device mo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Pribadong channel"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Naka-off ang Bluetooth"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Bino-broadcast mo ang iyong boses"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Maririnig ng mga tagapakinig ang audio na na-capture ng mikropono ng iyong telepono pero hindi ang mga tawag mo"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Pansamantalang i-off ang TalkBack"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Hindi magagamit ang TalkBack habang may mga pag-broadcast ng boses. I-off ito para magsimulang mag-broadcast."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"I-off"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Hindi na pamamahalaan ng application na <xliff:g id="APP_NAME">%1$s</xliff:g> ang <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Mga companion device"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Mga feature ng kontrol tulad ng screen automation"</string>

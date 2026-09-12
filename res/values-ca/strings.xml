@@ -4741,7 +4741,7 @@
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Suprimeix"</string>
     <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Utilitza el registre de dades"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core processa les dades en un espai privat i dedicat, la qual cosa permet controlar què es comparteix.\nAmb el registre de dades pots revisar les dades que has permès que surtin d\'aquest espai per activar les funcions d\'IA \n\n "<annotation id="url">"Més informació sobre Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core processa les dades en un espai privat i dedicat del teu dispositiu, la qual cosa permet controlar què es comparteix.\nAmb el registre de dades pots revisar les dades que has permès que surtin d\'aquest espai per activar les funcions d\'IA \n\n "<annotation id="url">"Més informació sobre Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Limitat"</string>
     <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"Registra un resum de dades durant un màxim de 72 hores. Recomanat per revisar els detalls essencials."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Detallat"</string>
@@ -6166,8 +6166,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Cotxe"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Altres"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Rellotge"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Ulleres"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Selecciona el tipus de dispositiu"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Seleccionar un tipus de dispositiu ajuda a dirigir l\'àudio quan hi ha diversos dispositius connectats"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Límit de velocitat de baixada de la xarxa"</string>
@@ -6451,7 +6450,7 @@
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtra les aplicacions per classificacions del contingut"</string>
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"No hi ha cap botiga d\'aplicacions activada"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Els filtres de contingut de la botiga d\'aplicacions no estan disponibles perquè no hi ha cap botiga d\'aplicacions activada en aquest dispositiu. Per definir filtres de contingut, torna a activar les botigues d\'aplicacions a Configuració &gt; Aplicacions."</string>
-    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Límits d\'aplicacions"</string>
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Límits de les aplicacions"</string>
     <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"Límits d\'aplicacions activats"</string>
     <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"Cap"</string>
     <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Bloqueja aplicacions i defineix límits"</string>
@@ -6696,8 +6695,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Inici i Enrere."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"El desbloqueig automàtic no està disponible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Cal un bloqueig de pantalla per utilitzar la protecció de la SIM amb desbloqueig automàtic. Tot i així, pots utilitzar el desbloqueig manual per protegir la SIM."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Previsualitza"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Difusió de missatges de veu"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Emet la teva veu als usuaris propers amb el micròfon del dispositiu"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privat"</string>
@@ -6718,12 +6716,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desactivat"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Estàs difonent la teva veu"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Els oients poden sentir l\'àudio capturat pel micròfon del telèfon, però no les teves trucades"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Desactiva TalkBack temporalment"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBack no es pot utilitzar durant les difusions de missatges de veu. Desactiva aquesta funció per començar a difondre."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Desactiva"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"L\'aplicació <xliff:g id="APP_NAME">%1$s</xliff:g> deixarà de gestionar <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Dispositius complementaris"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Controla funcions com ara l\'automatització de la pantalla"</string>

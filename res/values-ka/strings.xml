@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{გასაგრძელებლად შეიყვანეთ SIM-ბარათის PIN-კოდი (დარჩენილია # მცდელობა).}other{გასაგრძელებლად შეიყვანეთ SIM-ბარათის PIN-კოდი (დარჩენილია # მცდელობა).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"შეიყვანეთ SIM-ის ახალი PIN-კოდი"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"ხელახლა შეიყვანეთ SIM-ის ახალი PIN-კოდი"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"შეიყვანეთ თქვენი მიმდინარე SIM-ის PIN-კოდი"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"შეიყვანეთ SIM-ის მიმდინარე PIN-კოდი"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"პირველი SIM ბარათის სათავსო"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"მეორე SIM ბარათის სათავსო"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM-ის PIN-კოდი გადაყენდა წინა PIN-კოდზე"</string>
@@ -4923,7 +4923,7 @@
     <string name="ignore_optimizations_off" msgid="9186557038453586295">"ოპტიმიზაცია"</string>
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"თქვენი ბატარეა შეიძლება უფრო სწრაფად დაცალოს. აპი აღარ იქნება შეზღუდული ფონურ რეჟიმში ბატარეის მოხმარებისგან."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"რეკომენდებულია ბატარეის მუშაობის დროის გასახანგრძლივებლად"</string>
-    <string name="app_list_preference_none" msgid="1635406344616653756">"არაფერი"</string>
+    <string name="app_list_preference_none" msgid="1635406344616653756">"არცერთი"</string>
     <string name="service_list_preference_none" msgid="1337176615428513517">"არცერთი"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"ამ აპისთვის აპის გამოყენების მონაცემების გამორთვა ხელს არ უშლის თქვენს ადმინისტრატორს, აღრიცხოს მონაცემთა მოხმარება თქვენს სამსახურის პროფილში არსებული აპებისთვის"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"სხვა აპების ზემოდან გამოჩენა"</string>

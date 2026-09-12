@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"सिम का पिन देखें"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"आपके डिवाइस की ओर से सेट किया गया पिन देखें"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"आपका सिम अब सुरक्षित है"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"आपका सिम, पिन <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> की मदद से सुरक्षित है.\n\nसिम को सुरक्षित रखने की सेटिंग में जाकर, पिन को किसी भी समय देखा जा सकता है. हमारा सुझाव है कि सिम के पिन को कहीं सुरक्षित जगह पर लिखकर रख लें, ताकि डिवाइस का इस्तेमाल न कर पाने की स्थिति में भी आपके पास पिन हो.\n\nसिम के पिन को पासवर्ड मैनेजर में भी सेव किया जा सकता है. ध्यान दें कि आपसे \'सेटिंग\' के लिए, पिन को पासवर्ड मैनेजर में सेव करने के लिए कहा जाएगा. इस पिन की ज़रूरत पड़ने पर, आपको इसे कॉपी करना होगा."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"आपका सिम, अब पिन <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> से सुरक्षित है.\n\nसिम की सुरक्षा से जुड़ी सेटिंग में जाकर, पिन को किसी भी समय देखा जा सकता है. हमारी सलाह है कि आप इस पिन को लिखकर किसी सुरक्षित जगह पर रख लें, ताकि डिवाइस का ऐक्सेस न होने की स्थिति में भी पिन आपके पास मौजूद रहे.\n\nसिम के पिन को पासवर्ड मैनेजर में भी सेव किया जा सकता है. ध्यान दें कि आपसे इस पिन को \'सेटिंग\' के पासवर्ड के तौर पर सेव करने के लिए कहा जाएगा और ज़रूरत पड़ने पर आपको यह पिन कॉपी करना होगा."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"पिन नहीं मिल सका"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> सिम का पिन"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"पिन: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nइस पिन को किसी के साथ शेयर न करें."</string>
@@ -1601,13 +1601,13 @@
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"सिम की सुरक्षा सुविधा चालू करने के लिए पिन डालें"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"सिम का पिन कहां मिलेगा"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"जारी रखने के लिए अपने मौजूदा सिम का पिन डालें"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"पिन डालकर सिम की सुरक्षा सुविधा बंद करें"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"सिम की सुरक्षा सुविधा बंद करने के लिए पिन डालें"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"डिफ़ॉल्ट कैरियर यूज़ करें"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"सिम को सुरक्षित रखने का मोड चुनें"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"मैन्युअल तरीके से अनलॉक करने की सुविधा"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"इस मोड में, आपकी ओर से सिम के लिए एक पिन सेट किया जाता है और सिम कार्ड को अनलॉक करने के लिए इसका इस्तेमाल किया जाता है"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"अपने-आप अनलॉक होने की सुविधा"</string>
-    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"क्या आपको अपने-आप अनलॉक होने की सुविधा चालू करनी है?"</string>
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"अपने-आप अनलॉक होने की सुविधा चालू करनी है?"</string>
     <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"जारी रखने के लिए अपने सिम का पिन डालें."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"आपका डिवाइस अपने-आप सिम के लिए एक पिन सेट करता है और जब डिवाइस को अनलॉक किया जाता है, तो वह सिम कार्ड को भी अनलॉक कर देता है"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"सिम के लिए नया पिन सेट करें"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"कार"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"अन्य"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"स्मार्टवॉच"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"स्मार्ट ग्लास"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"डिवाइस का टाइप चुनें"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"अगर एक से ज़्यादा डिवाइस कनेक्ट हों, तो डिवाइस का टाइप चुनने से ऑडियो को सही डिवाइस पर भेजने में मदद मिलती है"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"नेटवर्क के लिए तय की गई डाउनलोड करने की दर की सीमा"</string>
@@ -6421,7 +6420,7 @@
     <string name="keywords_supervision_settings" msgid="43064288661561602">"निगरानी, माता-पिता के कंट्रोल, माता-पिता, माता-पिता की निगरानी से जुड़ा पिन, पिन"</string>
     <string name="supervision_pin_management_preference_title" msgid="7721501202320841845">"अपना पिन मैनेज करें"</string>
     <string name="supervision_manage_pin_preference_title" msgid="4699676657525668391">"माता-पिता के कंट्रोल के लिए सेट किया गया पिन मैनेज करें"</string>
-    <string name="supervision_pin_management_screen_title" msgid="9118601026702645173">"माता-पिता के कंट्रोल वाला पिन"</string>
+    <string name="supervision_pin_management_screen_title" msgid="9118601026702645173">"माता-पिता के कंट्रोल का पिन"</string>
     <string name="supervision_pin_management_preference_keywords" msgid="5034450635706621750">"माता-पिता का सेट किया गया पिन, माता-पिता के कंट्रोल वाला पिन"</string>
     <string name="supervision_pin_management_preference_summary_add" msgid="1949336705488617143">"पिन वापस पाने के लिए जानकारी जोड़ें"</string>
     <string name="supervision_pin_management_preference_summary_verify_recovery" msgid="7278612024999247649">"पिन वापस पाने के लिए जोड़ी गई जानकारी की पुष्टि करें"</string>
@@ -6491,7 +6490,7 @@
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"ज़्यादा जानें"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"ये सेटिंग बंद होने के बावजूद, खाते की अन्य सेटिंग लागू हो सकती हैं."</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"\'माता-पिता के कंट्रोल\' सुविधा के लिए सेट किया गया पिन डालें"</string>
-    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"इस बात की पुष्टि करें कि आप माता-पिता/अभिभावक हैं"</string>
+    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"पुष्टि करें कि आप माता-पिता या अभिभावक हैं"</string>
     <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"माता-पिता के कंट्रोल के लिए सेट किया गया पिन डालें"</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"माता-पिता के कंट्रोल का पिन सेट करें"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"माता-पिता के कंट्रोल के लिए नया पिन सेट करें"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"हाल ही में इस्तेमाल किए गए ऐप्लिकेशन, होम, वापस जाएं."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"अपने-आप अनलॉक होने की सुविधा उपलब्ध नहीं है"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"अपने-आप अनलॉक होने की सुविधा के साथ, सिम को सुरक्षित रखने की सुविधा का इस्तेमाल करने के लिए, स्क्रीन लॉक सेट करना ज़रूरी है. हालांकि, सिम को सुरक्षित रखने के लिए, अब भी मैन्युअल तरीके से अनलॉक किया जा सकता है."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"झलक"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"फ़ोन से ब्रॉडकास्ट की सुविधा"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"अपने डिवाइस के माइक्रोफ़ोन की मदद से, आस-पास मौजूद लोगों तक अपनी आवाज़ ब्रॉडकास्ट करें"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"निजी चैनल"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ब्लूटूथ बंद है"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"आपकी आवाज़ ब्रॉडकास्ट की जा रही है"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"लोग आपके फ़ोन के माइक से कैप्चर किया गया ऑडियो सुन सकते हैं, आपके कॉल नहीं"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"TalkBack की सुविधा को कुछ समय के लिए बंद करें"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"फ़ोन से ब्रॉडकास्ट की सुविधा का इस्तेमाल करते समय, TalkBack की सुविधा का इस्तेमाल नहीं किया जा सकता. ब्रॉडकास्ट शुरू करने के लिए, इसे बंद करें."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"बंद करें"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ऐप्लिकेशन, अब <xliff:g id="DEVICE_NAME">%2$s</xliff:g> को मैनेज नहीं कर पाएगा"</string>
     <string name="associated_device_title" msgid="846877069350712209">"कंपैनियन डिवाइस"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"स्क्रीन ऑटोमेशन जैसी सुविधाओं को कंट्रोल करें"</string>
@@ -6740,7 +6735,7 @@
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d मिनट पहले"</string>
     <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"आपकी सुरक्षा के लिए, यह डिवाइस सिर्फ़ आपकी चुनी गई अवधि तक क्रॉस-डिवाइस स्क्रीन ऑटोमेशन के अनुरोधों को स्वीकार करता है. इससे यह पक्का होता है कि डिवाइस इस्तेमाल न किए जाने पर भी सुरक्षित रहे."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"यह सुविधा उन वाहनों, टीवी, और अन्य डिवाइसों के लिए है जिनमें बायोमेट्रिक ऑथेंटिकेशन नहीं है"</string>
-    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"आपके पास यह सेट करने का विकल्प होगा कि आपका डिवाइस अनलॉक रहने पर ही उन डिवाइसों का ऐक्सेस मिले जिनमें बायोमेट्रिक ऑथेंटिकेशन की सुविधा उपलब्ध नहीं है. जैसे, कुछ टीवी और वाहन के बिल्ट-इन डिवाइस. सुरक्षा के लिए, कभी भी "<annotation id="link">"समयसीमा में बदलाव किया जा सकता है"</annotation>".\n\nयह भी कंट्रोल किया जा सकता है कि आपके <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> पर मौजूद एआई असिस्टेंट, "<annotation id="screen_automation_link">"स्क्रीन ऑटोमेशन"</annotation>" की सुविधा इस्तेमाल कर सकते हैं या नहीं."</string>
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"आपके पास यह सेट करने का विकल्प होगा कि आपका डिवाइस अनलॉक रहने पर ही उन डिवाइसों का ऐक्सेस मिले जिनमें बायोमेट्रिक ऑथेंटिकेशन की सुविधा उपलब्ध नहीं है. जैसे, कुछ टीवी और वाहन के बिल्ट-इन डिवाइस. सुरक्षा के लिए, कभी भी "<annotation id="link">"समयसीमा में बदलाव"</annotation>" किया जा सकता है.\n\nयह भी कंट्रोल किया जा सकता है कि आपके <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> पर मौजूद एआई असिस्टेंट, "<annotation id="screen_automation_link">"स्क्रीन ऑटोमेशन"</annotation>" की सुविधा इस्तेमाल कर सकते हैं या नहीं."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ब्रॉडकास्ट आईडी: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"ऑडियो स्ट्रीम"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio वाले ईयरबड पर Auracast सुनने के लिए टैप करें"</string>

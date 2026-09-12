@@ -668,7 +668,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"פרטיות"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"פרופיל העבודה"</string>
     <string name="private_space_title" msgid="1752064212078238723">"המרחב הפרטי"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"אפשר ליצור מרחב פרטי כדי להסתיר אפליקציות גם כשמשתפים מכשיר"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"מקום להסתיר בו אפליקציות ממשתמשים אחרים במכשיר משותף"</string>
     <string name="private_space_description" msgid="4059594203775816136">"כדאי לשמור אפליקציות פרטיות במרחב נפרד שאפשר להסתיר או לנעול"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"האדמין צריך להפעיל את האפשרות ליצור את המרחב הפרטי, ואי אפשר לחרוג ממגבלת יצירת הפרופילים"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"האדמין השבית את האפשרות ליצור את המרחב הפרטי"</string>
@@ -6165,8 +6165,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"רכב"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"אחר"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"שעון"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"משקפיים"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"מה סוג המכשיר?"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"בחירת סוג מכשיר עוזרת לנתב את האודיו כשכמה מכשירים מחוברים"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"הגבלה לקצב ההורדה ברשת"</string>
@@ -6636,7 +6635,7 @@
     <string name="peripheral_customization_description" msgid="4750094560110006252">"ההרשאה הזאת מאפשרת לאפליקציה לשנות את ההגדרות של המכשירים לקליטת נתונים, בלי ליידע אותך במפורש. היא תוכל למשל להגדיר שמקש או כפתור יבצעו פעולה מסוכנת."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"מקלדת, עכבר, ציוד היקפי, התאמה אישית"</string>
     <string name="app_lock_page_title" msgid="5740278745481856170">"נעילת אפליקציות"</string>
-    <string name="app_lock_page_summary" msgid="783594747523700805">"אפשר לנעול במהירות אפליקציות כדי למנוע גישה לא מורשית"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"מניעת גישה לא מורשית לאפליקציות"</string>
     <string name="app_lock_search_terms" msgid="3290640182320591839">"נעילת אפליקציה, נעילת אפליקציות, אבטחת אפליקציות"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"מטעמי אבטחה, רק לך יש אפשרות לגשת לאפליקציה נעולה באמצעות הקוד הסודי שהגדרת"</string>
     <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"מטעמי אבטחה, רק לך יש אפשרות לגשת לאפליקציה נעולה באמצעות קו פתיחת הנעילה שהגדרת"</string>
@@ -6695,8 +6694,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"אפליקציות אחרונות, מסך הבית, חזרה"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"אי אפשר להשתמש בפתיחת נעילה אוטומטית"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏כדי להשתמש בהגנה על כרטיס ה-SIM עם פתיחת נעילה אוטומטית, צריך להגדיר נעילת מסך. עדיין אפשר להשתמש בפתיחת נעילה ידנית כדי להגן על כרטיס ה-SIM."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"תצוגה מקדימה"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"מגבר קול"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"שידור הקול שלך למשתמשים בקרבת מקום באמצעות המיקרופון של המכשיר"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ערוץ פרטי"</string>
@@ -6717,12 +6715,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"‏‫Bluetooth כבוי"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"מגבר הקול שלך פועל"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"המאזינים יכולים לשמוע את האודיו שנקלט במיקרופון של הטלפון, אבל לא את השיחות שלך"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"‏צריך להשבית את TalkBack באופן זמני"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"‏אי אפשר להשתמש בתכונה TalkBack בזמן השימוש במגבר קול. כדי להתחיל לשדר, עליך להשבית אותה."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"השבתה"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"האפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לא תנהל יותר את <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"מכשירים נלווים"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"שליטה בתכונות כמו משימות אוטומטיות במסך"</string>

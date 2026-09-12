@@ -2529,7 +2529,7 @@
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Zaznamenávajte databázu GATT v denníkoch bezdrôtových prenosov"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Čítačka obrazovky určená hlavne pre nevidiacich a slabozrakých"</string>
-    <string name="select_to_speak_summary" msgid="1995285446766920925">"Položky na obrazovke si môžete vypočuť nahlas klepnutím"</string>
+    <string name="select_to_speak_summary" msgid="1995285446766920925">"Klepnutím na položky na obrazovke si ich môžete vypočuť nahlas"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Nastavenia titulkov"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Predvoľby titulkov"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"Ďalšie informácie o nastaveniach titulkov"</string>
@@ -4924,10 +4924,10 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Batéria sa môže vybíjať rýchlejšie. Aplikácie už nebudú mať obmedzené používanie batérie na pozadí."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Odporúčajú sa na predĺženie výdrže batérie"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Žiadna"</string>
-    <string name="service_list_preference_none" msgid="1337176615428513517">"Žiadne"</string>
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Žiadna"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Deaktivovaním údajov o používaní aplikácie pre túto aplikáciu nezabránite správcovi v sledovaní údajov o spotrebe dát pre aplikácie vo vašom pracovnom profile"</string>
-    <string name="draw_overlay" msgid="7902083260500573027">"Zobrazenie cez iné aplikácie"</string>
-    <string name="system_alert_window_settings" msgid="6458633954424862521">"Zobrazenie cez iné aplikácie"</string>
+    <string name="draw_overlay" msgid="7902083260500573027">"Zobrazovanie cez iné aplikácie"</string>
+    <string name="system_alert_window_settings" msgid="6458633954424862521">"Zobrazovanie cez iné aplikácie"</string>
     <string name="permit_draw_overlay" msgid="4468994037192804075">"Povoliť zobrazenie cez iné aplikácie"</string>
     <string name="allow_overlay_description" msgid="1607235723669496298">"Umožní tejto aplikácii zobrazovať sa nad inými aplikáciami, ktoré používate. Táto aplikácia bude vidieť, kde klepnete, a môcť zmeniť obsah na obrazovke."</string>
     <string name="media_routing_control_title" msgid="6402800638960066807">"Zmena výstupu médií"</string>
@@ -4993,7 +4993,7 @@
     <string name="media_management_apps_description" msgid="8000565658455268524">"Ak toto nastavenie povolíte, táto aplikácia môže upravovať alebo odstraňovať súbory médií vytvorené v iných aplikáciách bez opýtania. Aplikácia musí mať povolenie na prístup k súborom a médiám."</string>
     <string name="keywords_media_management_apps" msgid="7499959607583088690">"Médiá, súbor, správa, správca, spravovať, upravovať, redaktor, aplikácia, program"</string>
     <string name="keywords_vr_listener" msgid="902737490270081131">"vr virtuálna realita prijímač stereo pomocné zariadenie"</string>
-    <string name="overlay_settings" msgid="2030836934139139469">"Zobrazenie cez iné aplikácie"</string>
+    <string name="overlay_settings" msgid="2030836934139139469">"Zobrazovanie cez iné aplikácie"</string>
     <string name="filter_overlay_apps" msgid="2483998217116789206">"Aplikácie s povolením"</string>
     <string name="app_permission_summary_allowed" msgid="1155115629167757278">"Povolené"</string>
     <string name="app_permission_summary_not_allowed" msgid="2673793662439097900">"Nepovolené"</string>
@@ -6166,8 +6166,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Iné"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Hodinky"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Okuliare"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Vyberte typ zariadenia"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Výber typu zariadenia pomáha smerovať zvuk, keď je pripojených viacero zariadení"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limit rýchlosti sťahovania v sieti"</string>
@@ -6696,8 +6695,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nedávne, Plocha, Späť."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatické odomykanie nie je k dispozícii"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Ak chcete používať ochranu SIM karty s automatickým odomykaním, musíte mať zámku obrazovky. SIM kartu môžete naďalej chrániť manuálnym odomykaním."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Ukážka"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Hlasové vysielanie"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Vysielajte svoj hlas používateľom v okolí pomocou mikrofónu zariadenia"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Súkromný kanál"</string>
@@ -6718,12 +6716,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Rozhranie Bluetooth je vypnuté"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Vysielate svoj hlas"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Poslucháči počujú zvuk zachytený mikrofónom telefónu, ale nie vaše hovory"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Dočasne vypnite TalkBack"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBack sa nedá používať počas hlasových vysielaní. Ak chcete začať vysielať, vypnite ho."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Vypnúť"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikácia <xliff:g id="APP_NAME">%1$s</xliff:g> už nebude spravovať zariadenie <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Sprievodné zariadenia"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Ovládajte funkcie, ako je automatizácia obrazovky"</string>

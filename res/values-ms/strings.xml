@@ -1601,7 +1601,7 @@
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Masukkan PIN untuk menghidupkan perlindungan SIM"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Tempat untuk menemukan PIN SIM anda"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Masukkan PIN SIM semasa untuk meneruskan proses"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Masukkan PIN untuk mematikan kunci SIM"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Masukkan PIN untuk mematikan perlindungan SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gunakan tetapan lalai pembawa"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Pilih mod perlindungan SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Buka kunci secara manual"</string>

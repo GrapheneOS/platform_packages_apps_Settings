@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Muu"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Kello"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Lasit"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Valitse laitetyyppi"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Laitetyypin valitseminen auttaa audion reitittämisessä, kun useita laitteita on yhdistetty"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Verkon latausnopeuden rajoitus"</string>
@@ -6478,7 +6477,7 @@
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuutti. Muuta minuuttiarvoa pyyhkäisemällä ylös tai alas.}other{# minuuttia. Muuta minuuttiarvoa pyyhkäisemällä ylös tai alas.}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Sovelluksen tiedot"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Sovellusasetuksiin tehdyt muutokset koskevat vain tätä laitetta"</string>
-    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Järjestelmäsovellukset ovat aina käytettävissä, eikä niille voi asettaa aikarajoja tai niitä ei voi estää"</string>
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Järjestelmäsovellukset ovat aina käytettävissä, eikä niille voi asettaa aikarajoja eikä niitä voi estää"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Verkkosisällön suodattimet"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Verkkosivustojen suodattimet, Sivustojen estäminen, Selaimen suodattimet, Vain aikuisille tarkoitettujen sivustojen estäminen, Sivustojen suodattaminen, Hakutulosten estäminen, Vain aikuisille tarkoitettujen tulosten suodattaminen, Sisältörajoitukset"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Verkkosivustot"</string>
@@ -6660,7 +6659,7 @@
     <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"Selvä"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Mikään sovellus ei tue sovelluslukitusta"</string>
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Näytön lukitus tarvitaan"</string>
-    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Ennen sovelluslukon käyttöönottoa lisää laitteelle PIN-koodi, kuvio tai salasana"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Ennen sovelluslukituksen käyttöönottoa lisää laitteelle PIN-koodi, kuvio tai salasana"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Lisää näytön lukitus"</string>
     <string name="app_lock_promote_biometrics_banner_title_fp_face" msgid="2884628856600370921">"Lisää sormenjälki- tai kasvojentunnistusavaus"</string>
     <string name="app_lock_promote_biometrics_banner_title_fp" msgid="3543856317581244783">"Lisää sormenjälkiavaus"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Viimeaikaiset, etusivu, takaisin."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automaattinen lukituksen avaus ei ole saatavilla"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM-suojauksen käyttö automaattisella lukituksen avauksella edellyttää näytön lukitusta. Voit yhä suojata SIM-kortin manuaalisella lukituksen avauksella."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Esikatsele"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Äänilähetys"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Lähetä äänesi lähellä oleville käyttäjille laitteen mikrofonin avulla"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Yksityinen kanava"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth pois päältä"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Lähetät ääntäsi"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Puhelimen mikrofonin tallentama audio kuuluu, mutta puhelut eivät"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Laita TalkBack tilapäisesti pois päältä"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBackia ei voi käyttää äänilähetysten aikana. Laita se pois päältä, niin voit aloittaa lähetyksen."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Laita pois päältä"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Sovellus <xliff:g id="APP_NAME">%1$s</xliff:g> ei enää hallinnoi tiliä <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Kumppanilaitteet"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Ohjaa ominaisuuksia, kuten näytön automaatiota"</string>

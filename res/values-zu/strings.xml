@@ -6165,8 +6165,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Imoto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Okunye"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Buka"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Izibuko"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Khetha uhlobo lwedivayisi"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Ukukhetha uhlobo lwedivayisi kusiza ukuhambisa umsindo uma amadivayisi amaningi axhunyiwe"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Umkhawulo wesilinganiso sokudawuniloda kwenethiwekhi"</string>
@@ -6695,8 +6694,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Okwakamuva, Ikhaya, Emuva."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Ukuvula ngokuzenzekelayo akutholakali"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Ukukhiya isikrini kuyadingeka ukuze usebenzise ukuvikelwa kwe-SIM ngokuvula okuzenzekelayo. Usengasebenzisa ukuvula mathupha ukuze uvikele i-SIM yakho."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Buka kuqala"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Ukusakaza ngephimbo"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Sakaza izwi lakho kubasebenzisi abaseduze ngemakrofoni yedivayisi yakho"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Isiteshi esiyimfihlo"</string>
@@ -6717,12 +6715,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"IBluetooth ivaliwe"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Usakaza iphimbo lakho"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Abalaleli bangezwa umsindo othathwe yimakrofoni yefoni yakho kodwa hhayi amakholi wakho"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Vala iTalkBack okwesikhashana"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Okuthi TalkBack akukwazi ukusetshenziswa phakathi nokusakaza ngephimbo. Yivale ukuze uqale ukusakaza."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Vala"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"I-application ye-<xliff:g id="APP_NAME">%1$s</xliff:g> ngeke isaphatha i-<xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Amadivayisi ahambisanayo"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Izakhi zokulawula ezifana nokuziqalisa kwesikrini"</string>

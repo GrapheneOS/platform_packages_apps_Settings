@@ -2076,7 +2076,7 @@
     <string name="uri_permissions_text" msgid="8406345863117405105">"{count,plural, =1{1 element}other{# elementer}}"</string>
     <string name="clear_uri_btn_text" msgid="4828117421162495134">"Fjern tilgang"</string>
     <string name="controls_label" msgid="8671492254263626383">"Kontroller"</string>
-    <string name="force_stop" msgid="2681771622136916280">"Tving avslutning"</string>
+    <string name="force_stop" msgid="2681771622136916280">"Tving til å avslutte"</string>
     <string name="archive" msgid="9074663845068632127">"Arkivér"</string>
     <string name="restore" msgid="7622486640713967157">"Gjenopprett"</string>
     <string name="restoring_step_one" msgid="3465050101254272874">"Gjenoppretter"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Bil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Annet"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Klokke"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Briller"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Velg enhetstype"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Når du velger en enhetstype, blir det enklere å rute lyd når flere enheter er tilkoblet"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Grense for nedlastingshastighet for nettverket"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nylige, Hjem, Tilbake."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisk opplåsing er utilgjengelig"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Du må ha en skjermlås for å bruke SIM-beskyttelse med automatisk opplåsing. Du kan fortsatt bruke manuell opplåsing for å beskytte SIM-kortet."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Forhåndsvisning"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Stemmekringkasting"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Kringkast stemmen din til brukere i nærheten med mikrofonen på enheten"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth er av"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Du kringkaster stemmen din"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Lyttere kan høre lyd som fanges opp av telefonmikrofonen, men ikke samtalene dine"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Slå av TalkBack midlertidig"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBack kan ikke brukes under stemmekringkastinger. Slå det av for å starte kringkastingen."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Slå av"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> kommer ikke lenger til å administrere <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Tilknyttede enheter"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Kontroller funksjoner som skjermautomatisering"</string>

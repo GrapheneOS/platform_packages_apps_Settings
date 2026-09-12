@@ -789,12 +789,12 @@
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"သင့်လုံခြုံရေးအတွက် ဤစက်ကို လော့ခ်ဖွင့်ရန် ‘မျက်နှာ’ သတ်မှတ်ပါ"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"စနစ်ထည့်သွင်းရန်"</string>
     <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ စနစ်ထည့်သွင်းရန်"</string>
-    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"နှာခေါင်းစည်း တပ်ထားချိန်တွင် (သို့) အမှောင်ထဲတွင် အရန်နည်းလမ်းအဖြစ် သုံးရာ၌ ပိုအဆင်ပြေစေရန် ‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ ကို စနစ်ထည့်သွင်းပါ"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"ပိုမိုအဆင်ပြေရန်အတွက် နှာခေါင်းစည်းတပ်ထားချိန် (သို့) မှောင်သောနေရာသို့ ရောက်နေချိန်တွင် အရန်နည်းလမ်းအဖြစ် သုံးရန် ‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ စနစ်ထည့်သွင်းပါ။"</string>
     <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"‘မျက်နှာပြလော့ခ်ဖွင့်ခြင်း’ စနစ်ထည့်သွင်းရန်"</string>
     <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"ဤစက်ကို လော့ခ်ဖွင့်ရာတွင် ပိုအဆင်ပြေစေရန် ‘မျက်နှာပြလော့ခ်ဖွင့်ခြင်း’ ကို စနစ်ထည့်သွင်းပါ"</string>
-    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"လက်ဗွေများ ထပ်ထည့်ရန်"</string>
-    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"လော့ခ်ဖွင့်ရာတွင် ပိုအဆင်ပြေစေရန် လက်ဗွေများ ထပ်ထည့်ပါ"</string>
-    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"ထပ်ထည့်ရန်"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"နောက်ထပ် လက်ဗွေများ ထည့်ရန်"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"လော့ခ်ဖွင့်ရာတွင် ပိုအဆင်ပြေစေရန် နောက်ထပ် လက်ဗွေများ ထည့်ပါ"</string>
+    <string name="biometric_safety_issue_coax_add_more_fingerprints_action_title" msgid="6841002596459411394">"နောက်ထပ် ထည့်ရန်"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"လော့ခ်ဖွင့်ရန် လက်ဗွေကို ထည့်ပါ"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"စခရင်လော့ခ် ရွေးပါ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"စခရင်လော့ခ် ရွေးပါ"</string>
@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"ဆင်းမ်ကတ်ပင်နံပါတ် ကြည့်ရန်"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"သင့်စက်က သတ်မှတ်ထားသော ပင်နံပါတ်ကို ကြည့်နိုင်သည်"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"သင့်ဆင်းမ်ကတ်ကို ယခုကာကွယ်ထားသည်"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"သင့်ဆင်းမ်ကတ်ကို ပင်နံပါတ် <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> ဖြင့် ကာကွယ်ထားသည်။\n\nဆင်းမ်ကတ်ကာကွယ်ရေး ဆက်တင်များတွင် ပင်နံပါတ်ကို အချိန်မရွေး ကြည့်နိုင်သည်။ သင့်စက်ကို သုံးခွင့်မရှိပါက လုံခြုံသောနေရာတွင် ရေးထားသောမိတ္တူကို သိမ်းထားရန်လည်း အကြံပြုပါသည်။\n\nဆင်းမ်ကတ်ပင်နံပါတ်ကို သင်၏စကားဝှက်မန်နေဂျာတွင်လည်း သိမ်းနိုင်သည်။ ပင်နံပါတ်ကို ဆက်တင်များအတွက် စကားဝှက်အဖြစ်သိမ်းရန် တိုက်တွန်းမည်ဖြစ်ပြီး လိုအပ်သောအခါ ပင်နံပါတ်ကို မိတ္တူကူးရမည်ဖြစ်ကြောင်း သတိပြုပါ။"</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"သင့်ဆင်းမ်ကတ်ကို ဤပင်နံပါတ် <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> ဖြင့် ကာကွယ်ထားသည်။\n\nဆင်းမ်ကတ်ကာကွယ်ရေး ဆက်တင်များတွင် ဤပင်နံပါတ်ကို အချိန်မရွေး ကြည့်နိုင်ပါသည်။ သင့်စက်ကို အသုံးပြု၍ မရသည့် အခြေအနေမျိုးအတွက် ပင်နံပါတ်ကို ဘေးကင်းသည့်နေရာတစ်ခုတွင် ကူးရေးထားရှိရန်လည်း အကြံပြုလိုပါသည်။\n\nဆင်းမ်ကတ်ပင်နံပါတ်ကို သင်၏ Password Manager တွင်လည်း သိမ်းနိုင်သည်။ ပင်နံပါတ်ကို ဆက်တင်များ၏ စကားဝှက်အဖြစ် သိမ်းဆည်းရန် တောင်းဆိုမှု ရရှိမည်ဖြစ်ပြီး လိုအပ်သည့်အခါ ပင်နံပါတ်ကို ကူးယူသုံးစွဲရမည်ဖြစ်သည်ကို သတိပြုပါ။"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"ပင်နံပါတ် ရယူ၍ မရလိုက်ပါ"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> ဆင်းမ်ကတ်ပင်နံပါတ်"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"ပင်နံပါတ်- <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nဤပင်နံပါတ်ကို မည်သူနှင့်မျှ မမျှဝေပါနှင့်။"</string>
@@ -4765,7 +4765,7 @@
     <string name="pcc_audit_log_cleared_msg" msgid="480536229407682511">"မှတ်တမ်းများ ဖျက်လိုက်သည်"</string>
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"မည်သည့်မှတ်တမ်းမျှ မရနိုင်ပါ"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"အသေးစိတ်မှတ်တမ်းတင်ခြင်းသို့ ပြောင်းမလား"</string>
-    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"အသေးစိတ် မှတ်တမ်းတင်ခြင်းသည် သတိထားရမည့် အချက်အလက်များ ပါဝင်နိုင်သော အသေးစိတ်ကျသော မွမ်းမံမထားသည့် ဒေတာကို ရယူသည်"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"အသေးစိတ် မှတ်တမ်းတင်ခြင်းသည် သတိထားရမည့် အချက်အလက်များ ပါဝင်နိုင်သည့် အကြမ်းထည် ဒေတာအားလုံးကို စုဆောင်းမှတ်တမ်းတင်သည်"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"ပြောင်းရန်"</string>
     <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"ဒေတာမှတ်တမ်းတင်ခြင်းကို ပိတ်မလား"</string>
     <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"ဒေတာမှတ်တမ်းတင်ခြင်းကို ရပ်မည်ဖြစ်ပြီး သင်၏ လက်ရှိမှတ်တမ်းများကို ဖျက်လိုက်ပါမည်"</string>
@@ -5216,7 +5216,7 @@
     <string name="keywords_long_background_tasks" msgid="5788956269136054574">"အချိန်ကြာသော အလုပ်၊ ဒေတာလွှဲပြောင်းမှု၊ နောက်ခံလုပ်ဆောင်စရာများ"</string>
     <string name="reset_shortcut_manager_throttling" msgid="2183940254903144298">"ShortcutManager နှုန်းကန့်သတ်ခြင်းကို ပြန်လည်သတ်မှတ်ပါ"</string>
     <string name="reset_shortcut_manager_throttling_complete" msgid="8949943009096885470">"ShortcutManager နှုန်းကန့်သတ်ခြင်းကို ပြန်လည်သတ်မှတ်ပြီးပါပြီ"</string>
-    <string name="notification_suggestion_title" msgid="6309263655965785411">"လော့ခ်မျက်နှာပြင်ရှိ အချက်အလက်များ ထိန်းချုပ်ရန်"</string>
+    <string name="notification_suggestion_title" msgid="6309263655965785411">"လော့ခ်စခရင်ရှိ အချက်အလက်များ ထိန်းချုပ်ရန်"</string>
     <string name="notification_suggestion_summary" msgid="7615611244249276113">"အကြောင်းကြားချက်ပါ အကြောင်းအရာများကို ပြပါ သို့မဟုတ် ဝှက်ပါ"</string>
     <string name="page_tab_title_support" msgid="3235725053332345773">"အကြံပြုချက်နှင့် အကူအညီ"</string>
     <string name="developer_smallest_width" msgid="632354817870920911">"အကျဉ်းဆုံး"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ကား"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"အခြား"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"လက်ပတ်နာရီ"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"မျက်မှန်"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"စက်အမျိုးအစား ရွေးပါ"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"စက်အမျိုးအစား ရွေးချယ်ခြင်းက စက်အများအပြား ချိတ်ဆက်ထားချိန်တွင် အသံလမ်းကြောင်း ပေးပို့မှုကို ကူညီပေးသည်"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ကွန်ရက်ဒေါင်းလုဒ်လုပ်နှုန်း ကန့်သတ်ချက်"</string>
@@ -6283,15 +6282,15 @@
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> တွင်သာ ဖွင့်နိုင်သည်"</string>
     <string name="audio_sharing_test_sound_title" msgid="6438868185641027763">"စမ်းသပ်အသံ ဖွင့်ခြင်း"</string>
     <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"၎င်းကို လူတိုင်း ကြားရမည်"</string>
-    <string name="audio_sharing_stream_settings_title" msgid="1374391898689242036">"အသံ ထုတ်လွှင့်ခြင်း ဆက်တင်များ"</string>
+    <string name="audio_sharing_stream_settings_title" msgid="1374391898689242036">"အသံထုတ်လွှင့်မှု ဆက်တင်များ"</string>
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"အမည်"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"စကားဝှက်"</string>
     <string name="audio_sharing_stream_compatibility_title" msgid="5690947186724469918">"တွဲဖက်အသုံးပြုနိုင်မှု ပိုကောင်းအောင်လုပ်ခြင်း"</string>
     <string name="audio_sharing_stream_compatibility_disabled_description" msgid="689007549232438065">"ဆက်တင်များကို ပြောင်းရန် အော်ဒီယို မျှဝေခြင်းကို ပိတ်ပါ"</string>
     <string name="audio_sharing_nearby_audio_title" msgid="4795438407040677177">"အနီးတစ်ဝိုက်ရှိ အသံကို နားထောင်ခြင်း"</string>
     <string name="audio_sharing_footer_description" msgid="4786942197840271680">"အော်ဒီယို မျှဝေခြင်းသည် Auracast™ ကို ပံ့ပိုးသည်"</string>
-    <string name="audio_sharing_stream_name_dialog_title" msgid="6706027295417556499">"အသံ ထုတ်လွှင့်ခြင်း အမည်"</string>
-    <string name="audio_sharing_stream_password_dialog_title" msgid="4148196538860845705">"အသံ ထုတ်လွှင့်ခြင်း စကားဝှက်"</string>
+    <string name="audio_sharing_stream_name_dialog_title" msgid="6706027295417556499">"အသံထုတ်လွှင့်မှု အမည်"</string>
+    <string name="audio_sharing_stream_password_dialog_title" msgid="4148196538860845705">"အသံထုတ်လွှင့်မှု စကားဝှက်"</string>
     <string name="audio_sharing_media_device_group_title" msgid="4850674234590549565">"အခြားမီဒီယာ စက်ပစ္စည်း"</string>
     <string name="audio_sharing_summary_on" msgid="611197542982323788">"ဖွင့်"</string>
     <string name="audio_sharing_summary_off" msgid="8833198995257547378">"ပိတ်"</string>
@@ -6307,7 +6306,7 @@
     <string name="audio_sharing_dialog_qr_code_content" msgid="2246980817848351361">"အခြားသူများအား ဤကုဒ်စကင်ဖတ်ရန်နှင့် သင်၏အော်ဒီယိုကို နားထောင်ရန် ခွင့်ပြုပါ\n\nထုတ်လွှင့်မှုအမည်- <xliff:g id="STREAM_NAME">%1$s</xliff:g>\nစကားဝှက်- <xliff:g id="PASSWORD">%2$s</xliff:g>"</string>
     <string name="audio_sharing_dialog_qr_code_content_no_password" msgid="7824076083031650113">"အခြားသူများအား ဤကုဒ်ကို စကင်ဖတ်ရန်နှင့် သင့်အသံကို နားထောင်ရန် ခွင့်ပြုပါ\n\nထုတ်လွှင့်မှုအမည်- <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_dialog_pair_new_device_content" msgid="6720472590211440206">"(သို့) တွဲသုံးနိုင်သော နားကြပ်နောက်တစ်စုံနှင့် တွဲချိတ်ပါ"</string>
-    <string name="audio_sharing_dialog_pair_device_content" msgid="3136997898244863470">"တွဲသုံးနိုင်သော နားကြပ်နောက်တစ်စုံကို တွဲချိတ်ပါ (သို့) သင့်အသံ ထုတ်လွှင့်ခြင်း QR ကုဒ်ကို အခြားပုဂ္ဂိုလ်နှင့် မျှဝေပါ"</string>
+    <string name="audio_sharing_dialog_pair_device_content" msgid="3136997898244863470">"တွဲသုံးနိုင်သော နားကြပ်နောက်တစ်စုံကို တွဲချိတ်ပါ (သို့) သင့်အသံထုတ်လွှင့်မှု QR ကုဒ်ကို အခြားပုဂ္ဂိုလ်နှင့် မျှဝေပါ"</string>
     <string name="audio_sharing_sharing_label" msgid="1038021053061111508">"အသံမျှဝေနေသည်"</string>
     <string name="audio_sharing_pair_button_label" msgid="7987236990273083588">"စက်အသစ်တွဲချိတ်ရန်"</string>
     <string name="audio_sharing_qrcode_button_label" msgid="3207039106555097659">"QR ကုဒ်ပြရန်"</string>
@@ -6325,7 +6324,7 @@
     <string name="audio_sharing_connect_button_label" msgid="4241911519063029982">"ချိတ်ဆက်ရန်"</string>
     <string name="audio_sharing_sharing_stopped_label" msgid="8128194452354240996">"အသံမျှဝေခြင်းကို ရပ်ထားသည်"</string>
     <string name="audio_sharing_switch_active_button_label" msgid="3065600513067122124">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> သို့ ပြောင်းရန်"</string>
-    <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"အသံ ထုတ်လွှင့်ခြင်း စတင်နေသည်…"</string>
+    <string name="audio_sharing_progress_dialog_start_stream_content" msgid="1152386358063502897">"အသံထုတ်လွှင့်မှု စတင်နေသည်…"</string>
     <string name="audio_sharing_progress_dialog_add_source_content" msgid="2913609550496440710">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ဖြင့် မျှဝေနေသည်…"</string>
     <string name="progress_dialog_connect_device_content" msgid="1387370883978461533">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> သို့ ချိတ်ဆက်နေသည်…"</string>
     <string name="audio_sharing_retry_dialog_title" msgid="3954529199333866445">"အသံ မျှဝေ၍မရလိုက်ပါ"</string>
@@ -6340,7 +6339,7 @@
     <string name="audio_streams_category_title" msgid="4878022761829895463">"LE အသံထုတ်လွှင့်မှုနှင့် ချိတ်ဆက်ခြင်း"</string>
     <string name="audio_streams_pref_title" msgid="6320485086288646209">"အနီးအနားရှိ အသံထုတ်လွှင့်ခြင်းများ"</string>
     <string name="audio_streams_title" msgid="6617990880383079165">"အသံထုတ်လွှင့်ခြင်းများ"</string>
-    <string name="audio_streams_qr_code_summary" msgid="2838923349871884871">"QR ကုဒ်သုံး၍ အသံထုတ်လွှင့်ခြင်းနှင့် ချိတ်ဆက်ပါ"</string>
+    <string name="audio_streams_qr_code_summary" msgid="2838923349871884871">"QR ကုဒ် သုံးပြီး အသံထုတ်လွှင့်မှုနှင့် ချိတ်ဆက်ပါ"</string>
     <string name="audio_streams_empty" msgid="8803517701437394982">"အနီးအနား၌ အသံထုတ်လွှင့်ခြင်း မတွေ့ပါ။"</string>
     <string name="audio_streams_disconnect" msgid="1755594831469579161">"ချိတ်ဆက်မှုဖြုတ်ရန်"</string>
     <string name="audio_streams_connect" msgid="1955964373102927954">"ချိတ်ဆက်ရန်"</string>
@@ -6349,22 +6348,22 @@
     <string name="audio_streams_add_source_bad_code_state_summary" msgid="6527086906921868757">"စကားဝှက်ကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ"</string>
     <string name="audio_streams_add_source_failed_state_summary" msgid="3937546443978562322">"ချိတ်ဆက်၍ မရပါ။ ထပ်စမ်းကြည့်ပါ။"</string>
     <string name="audio_streams_connecting_summary" msgid="7237827765572331702">"ချိတ်ဆက်နေသည်…"</string>
-    <string name="audio_streams_dialog_failed_to_join" msgid="4942840673393552978">"အသံထုတ်လွှင့်ခြင်းတွင် ပါဝင်၍မရလိုက်ပါ"</string>
-    <string name="audio_streams_dialog_failed_to_join_detail" msgid="1498719800517594252">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> က အသံထုတ်လွှင့်ခြင်းကို ချိတ်ဆက်၍မရလိုက်ပါ"</string>
-    <string name="audio_streams_dialog_stream_is_not_available" msgid="4032878851270690546">"အသံ ထုတ်လွှင့်ခြင်း မရနိုင်ပါ"</string>
-    <string name="audio_streams_is_not_playing" msgid="8480293894696007941">"လောလောဆယ် ဤအသံ ထုတ်လွှင့်ခြင်းသည် မည်သည့်အရာမျှ ဖွင့်မနေပါ"</string>
+    <string name="audio_streams_dialog_failed_to_join" msgid="4942840673393552978">"အသံထုတ်လွှင့်မှုတွင် ပါဝင်၍မရလိုက်ပါ"</string>
+    <string name="audio_streams_dialog_failed_to_join_detail" msgid="1498719800517594252">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> သည် အသံထုတ်လွှင့်မှုနှင့် ချိတ်ဆက်၍မရလိုက်ပါ"</string>
+    <string name="audio_streams_dialog_stream_is_not_available" msgid="4032878851270690546">"အသံထုတ်လွှင့်မှု မရနိုင်ပါ"</string>
+    <string name="audio_streams_is_not_playing" msgid="8480293894696007941">"ဤအသံထုတ်လွှင့်မှုတွင် လောလောဆယ် မည်သည့်အရာမျှ ဖွင့်မထားပါ"</string>
     <string name="audio_streams_dialog_close" msgid="8177201719298408431">"ပိတ်ရန်"</string>
     <string name="audio_streams_dialog_listen" msgid="7290340191504987685">"နားထောင်ရန်"</string>
     <string name="audio_streams_dialog_retry" msgid="4456843891970998556">"ထပ်စမ်းကြည့်ရန်"</string>
-    <string name="audio_streams_dialog_listen_to_audio_stream" msgid="8585253007762261528">"ထုတ်လွှင့်သည့်အသံကို နားထောင်ခြင်း"</string>
-    <string name="audio_streams_dialog_control_volume" msgid="7615062686016713544">"ထုတ်လွှင့်သည့် အသံကို <xliff:g id="DEVICE_NAME">%1$s</xliff:g> တွင် ဖွင့်ပါမည်။ အသံအတိုးအကျယ် ထိန်းချုပ်ရန် ဤစက်ကို သုံးပါ။"</string>
-    <string name="audio_streams_dialog_cannot_listen" msgid="4432257183698209966">"အသံ ထုတ်လွှင့်ခြင်းကို နားထောင်၍မရပါ"</string>
+    <string name="audio_streams_dialog_listen_to_audio_stream" msgid="8585253007762261528">"အသံထုတ်လွှင့်မှုကို နားဆင်ပါ"</string>
+    <string name="audio_streams_dialog_control_volume" msgid="7615062686016713544">"အသံထုတ်လွှင့်မှုကို <xliff:g id="DEVICE_NAME">%1$s</xliff:g> တွင် ဖွင့်ပါမည်။ အသံအတိုးအကျယ်ကို ဤစက်ပစ္စည်းဖြင့် ထိန်းချုပ်ပါ။"</string>
+    <string name="audio_streams_dialog_cannot_listen" msgid="4432257183698209966">"အသံထုတ်လွှင့်မှုကို နားဆင်၍မရပါ"</string>
     <string name="audio_streams_dialog_default_device" msgid="6159800303379303266">"ချိတ်ဆက်ထားသည့် တွဲသုံးနိုင်သော နားကြပ်များ"</string>
     <string name="audio_streams_activity_title" msgid="6766869545769831935">"အသံထုတ်လွှင့်မှုများ"</string>
     <string name="audio_streams_no_password_summary" msgid="8976357323034830144">"စကားဝှက် မရှိပါ"</string>
     <string name="audio_streams_dialog_learn_more" msgid="6711241053442211345">"ပိုလေ့လာရန်"</string>
-    <string name="audio_streams_dialog_cannot_play" msgid="1358828316927479091">"ဤအသံ ထုတ်လွှင့်ခြင်းကို <xliff:g id="DEVICE_NAME">%1$s</xliff:g> တွင် ဖွင့်၍မရပါ။"</string>
-    <string name="audio_streams_dialog_cannot_play_with_link" msgid="3433981166714801237">"ဤအသံ ထုတ်လွှင့်ခြင်းကို <xliff:g id="DEVICE_NAME">%1$s</xliff:g> တွင် ဖွင့်၍မရပါ။ "<annotation id="link">"ပိုလေ့လာရန်"</annotation></string>
+    <string name="audio_streams_dialog_cannot_play" msgid="1358828316927479091">"ဤအသံထုတ်လွှင့်မှုကို <xliff:g id="DEVICE_NAME">%1$s</xliff:g> တွင် ဖွင့်၍မရပါ။"</string>
+    <string name="audio_streams_dialog_cannot_play_with_link" msgid="3433981166714801237">"ဤအသံထုတ်လွှင့်မှုကို <xliff:g id="DEVICE_NAME">%1$s</xliff:g> တွင် ဖွင့်၍မရပါ။ "<annotation id="link">"ပိုလေ့လာရန်"</annotation></string>
     <string name="audio_streams_listening_now" msgid="4205614429222949176">"ယခုနားထောင်ရန်"</string>
     <string name="audio_streams_present_now" msgid="7519818719382756366">"ထုတ်လွှင့်မှု ခဏရပ်သွားသည်"</string>
     <string name="audio_streams_media_service_notification_leave_broadcast_text" msgid="4938656134300913647">"နားထောင်ခြင်း ရပ်ရန်"</string>
@@ -6375,13 +6374,13 @@
     <string name="audio_streams_dialog_turn_off_audio_sharing_title" msgid="1017164439467110153">"မျှဝေနေစဉ် အသံထုတ်လွှင့်မှုများ နားထောင်၍မရပါ"</string>
     <string name="audio_streams_dialog_turn_off_audio_sharing_subtitle" msgid="5856842223436525336">"ဤထုတ်လွှင့်မှုကို နားထောင်ရန် အော်ဒီယို မျှဝေခြင်းကို ပိတ်ပါ။"</string>
     <string name="audio_streams_dialog_no_le_device_button" msgid="4484355549428642588">"စက်နှင့် ချိတ်ဆက်ရန်"</string>
-    <string name="audio_streams_detail_page_title" msgid="7884132061275273766">"အသံ ထုတ်လွှင့်ခြင်း အသေးစိတ်"</string>
-    <string name="audio_streams_qr_code_page_title" msgid="9169570362469544641">"အသံလွှင့် QR ကုဒ်"</string>
+    <string name="audio_streams_detail_page_title" msgid="7884132061275273766">"အသံထုတ်လွှင့်မှု အသေးစိတ်"</string>
+    <string name="audio_streams_qr_code_page_title" msgid="9169570362469544641">"အသံထုတ်လွှင့်မှု QR ကုဒ်"</string>
     <string name="audio_streams_qr_code_page_password" msgid="7268475614131297060">"စကားဝှက်- <xliff:g id="PASSWORD">%1$s</xliff:g>"</string>
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> ကို နားထောင်ရန် အခြားသူများသည် သူတို့၏ Android စက်တွင် တွဲသုံးနိုင်သော နားကြပ်ကို ချိတ်ဆက်နိုင်သည်။ ထို့နောက် ဤ QR ကုဒ်ကို စကင်ဖတ်နိုင်သည်။"</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Auracast ထုတ်လွှင့်မှု နားဆင်ပါ"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"အသံထုတ်လွှင့်ခြင်းများ ရှာတွေ့ရန် အော်ဒီယို မျှဝေခြင်း ပိတ်ပါ"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"တိုက်ရိုက်လွှင့်အသံ ရှာခြင်း"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"အသံထုတ်လွှင့်မှု ရှာခြင်း"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"အသံမျှဝေသည့် စက် (သို့) အနီးတစ်ဝိုက်ရှိ Auracast ထုတ်လွှင့်မှုတွင် နားထောင်ပါ"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"သင့်အသံစက်ပစ္စည်း"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"တွဲသုံးနိုင်သော နားကြပ်ကို ချိတ်ဆက်ရန်"</string>
@@ -6389,10 +6388,10 @@
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"QR ကုဒ် စကင်ဖတ်ရန်"</string>
     <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"ထုတ်လွှင့်မှု၏ QR ကုဒ်ကို စကင်ဖတ်၍ စတင်နားထောင်ရန်"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"ထုတ်လွှင့်မှုကို နားထောင်ရန်"</string>
-    <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ဖြင့် နားဆင်ရန် အသံလွှင့် QR ကုဒ်ကို စကင်ဖတ်ပါ"</string>
+    <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ဖြင့် နားဆင်ရန် အသံထုတ်လွှင့်မှု QR ကုဒ်ကို စကင်ဖတ်ပါ"</string>
     <string name="audio_streams_main_page_password_dialog_cannot_edit" msgid="9020898619297520153">"မျှဝေစဉ် စကားဝှက်ကို ပြင်၍မရပါ။ စကားဝှက် ပြောင်းရန် အော်ဒီယို မျှဝေခြင်းကို ဦးစွာပိတ်ပါ။"</string>
     <string name="audio_streams_main_page_password_dialog_format_alert" msgid="4129498127640454717">"သင်၏စကားဝှက်တွင် စာလုံး ၄-၁၆ လုံး ပါဝင်ရမည်ဖြစ်ပြီး အက္ခရာ၊ နံပါတ်နှင့် သင်္ကေတများကိုသာ သုံးပါ"</string>
-    <string name="audio_streams_main_page_name_dialog_format_alert" msgid="6797839340871206774">"သင်၏ အသံထုတ်လွှင့်မှုအမည်တွင် စာလုံး ၄-၃၂ လုံး ပါဝင်ပြီး အက္ခရာ၊ နံပါတ်နှင့် သင်္ကေတများ သုံးရမည်"</string>
+    <string name="audio_streams_main_page_name_dialog_format_alert" msgid="6797839340871206774">"သင်၏ အသံထုတ်လွှင့်မှုအမည်သည် စာလုံး ၄-၃၂ လုံးအထိ ရှိရမည်ဖြစ်ပြီး အက္ခရာ၊ ဂဏန်းနှင့် သင်္ကေတများကိုသာ အသုံးပြုရပါမည်"</string>
     <string name="audio_streams_qr_code_scanner_label" msgid="8799703301071378034">"QR ကုဒ် စကင်ဖတ်စနစ်"</string>
     <string name="audio_streams_qr_code_help_with_link" msgid="5542328067190486479"><annotation id="link">"အကူအညီလိုသလား။"</annotation></string>
     <string name="homepage_search" msgid="6759334912284663559">"ဆက်တင်များတွင် ရှာရန်"</string>
@@ -6428,7 +6427,7 @@
     <string name="supervision_pin_management_preference_summary_verify_recovery" msgid="7278612024999247649">"ပြန်လည်ရယူရေး အချက်အလက်များကို အတည်ပြုပါ"</string>
     <string name="supervision_change_pin_preference_title" msgid="2288584039438231801">"ပင်နံပါတ်ပြောင်းရန်"</string>
     <string name="supervision_add_forgot_pin_preference_title" msgid="8939945404255748516">"ပင်နံပါတ်မေ့သွားသည်"</string>
-    <string name="supervision_auth_prompt_forgot_pin_button_label" msgid="1019337828884793557">"ပင်နံပါတ် မေ့နေသလား။"</string>
+    <string name="supervision_auth_prompt_forgot_pin_button_label" msgid="1019337828884793557">"ပင်နံပါတ် မေ့နေသလား"</string>
     <string name="supervision_update_recovery_email_preference_title" msgid="8096029750575323477">"ပြန်လည်ရယူရေး အချက်အလက်များကို အပ်ဒိတ်လုပ်ရန်"</string>
     <string name="supervision_recovery_email_added" msgid="4327869201011721812">"ပြန်လည်ရယူရေးအီးမေးလ် ထည့်လိုက်သည်"</string>
     <string name="supervision_recovery_email_verified" msgid="4048919905732953058">"ပြန်လည်ရယူရေးအီးမေးလ်ကို အတည်ပြုလိုက်သည်"</string>
@@ -6695,8 +6694,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"လတ်တလော၊ ပင်မ၊ နောက်သို့။"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"အော်တိုလော့ခ်ဖွင့်ခြင်း မရနိုင်ပါ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"အော်တိုလော့ခ်ဖွင့်ခြင်းဖြင့် ဆင်းမ်ကတ်ကာကွယ်ရေးသုံးရန် စခရင်လော့ခ် လိုအပ်သည်။ ဆင်းမ်ကတ်ကို ကာကွယ်ရန် ကိုယ်တိုင်လော့ခ်ဖွင့်ခြင်းကို သုံးနိုင်ပါသေးသည်။"</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"အစမ်းကြည့်ရှုခြင်း"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"အသံချဲ့လွှင့်ခြင်း"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"သင့်စက်၏ မိုက်ခရိုဖုန်းဖြင့် အနီးရှိ အသုံးပြုသူများထံ အသံလွှင့်နိုင်သည်"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"သီးသန့်ချန်နယ်"</string>
@@ -6717,12 +6715,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ဘလူးတုသ် ပိတ်ထားသည်"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"သင့်အသံကို ချဲ့လွှင့်နေသည်"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"နားထောင်သူများသည် သင့်ဖုန်းမိုက်ကအသံကို ကြားနိုင်သော်လည်း သင့်ခေါ်ဆိုမှုများကို မကြားနိုင်ပါ"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Talkback ကို ယာယီပိတ်ခြင်း"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"အသံချဲ့လွှင့်မှုများအတွင်း TalkBack ကို သုံး၍မရပါ။ ချဲ့လွှင့်မှု စတင်ရန် ၎င်းကို ပိတ်ပါ။"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"ပိတ်ရန်"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> အပလီကေးရှင်းသည် <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ကို စီမံတော့မည်မဟုတ်ပါ"</string>
     <string name="associated_device_title" msgid="846877069350712209">"တွဲချိတ်သုံးနိုင်သော စက်ပစ္စည်းများ"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"စခရင် အလိုအလျောက်စနစ်ကဲ့သို့ လုပ်ဆောင်ချက်များကို ထိန်းချုပ်နိုင်သည်"</string>
@@ -6748,7 +6743,7 @@
     <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"အနီးတစ်ဝိုက်တွင် အသံထုတ်လွှင့်မှု မရှိပါ"</string>
     <string name="auracast_password" msgid="3575326031431054652">"စကားဝှက်"</string>
     <string name="auracast_incorrect_password" msgid="4864043351490456232">"စကားဝှက် မမှန်ကန်ပါ"</string>
-    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"အသံထုတ်လွှင့်မှုကို နားထောင်ရန် ဤစက်တွင် LE Audio ပံ့ပိုးသည့် နားကြပ်ကို ဦးစွာ ချိတ်ဆက်ပါ။"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"အသံထုတ်လွှင့်မှုကို နားဆင်ရန်အတွက် LE Audio ပံ့ပိုးပေးသည့် နားကြပ်ကို ဤစက်ပစ္စည်းနှင့် ဦးစွာ ချိတ်ဆက်ပါ။"</string>
     <string name="auracast_metadata_announcement" msgid="2810113283858853394">"ကြေညာချက်"</string>
     <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"မီဒီယာ ထုတ်လွှင့်မှု"</string>
     <string name="auracast_bluetooth_off" msgid="8967694346365341441">"ဘလူးတုသ် ပိတ်ထားသည်"</string>
@@ -6757,9 +6752,9 @@
     <string name="auracast_audio_sharing_not_supported" msgid="3633416769374932288">"ဤစက်သည် အော်ဒီယို မျှဝေခြင်းကို မပံ့ပိုးပါ"</string>
     <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"ဆက်တင်များကို ဖွင့်၍မရလိုက်ပါ"</string>
     <string name="auracast_error" msgid="4710924875107357346">"အမှား"</string>
-    <string name="auracast_toast_stream_added" msgid="125443245267176297">"အသံထုတ်လွှင့်မှု ထည့်လိုက်ပြီ"</string>
-    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"အသံထုတ်လွှင့်မှု ရပ်သွားသည်"</string>
-    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"အသံထုတ်လွှင့်မှု ပြီးသွားပြီ"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"အသံထုတ်လွှင့်မှု ထည့်သွင်းပြီးပါပြီ"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"အသံထုတ်လွှင့်မှု ရပ်သွားပါပြီ"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"အသံထုတ်လွှင့်မှု ပြီးဆုံးသွားပါပြီ"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"သင့်တော်သောအချိန်တွင် ပုဂ္ဂိုလ်ရေးသီးသန့် အကြံပြုချက်များ"</string>
     <string name="personal_context_settings_summary" msgid="9191666604626251274">"သင့်တော်သောအချိန်၌ ပုဂ္ဂိုလ်ရေးသီးသန့် အကြံပြုချက်များ ရယူရန် ‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ ကို သုံးနိုင်သည်။ ‘ကြိုတင်ပြင်ဆင် ကူညီမှုစနစ်’ က အောက်ပါတို့ကဲ့သို့သော အချက်အလက်များကို ရယူနိုင်သည်-"</string>

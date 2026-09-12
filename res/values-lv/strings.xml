@@ -5574,7 +5574,7 @@
     <string name="media_output_title_without_playing" msgid="3339321669132875821">"Audio tiks atskaņots šeit:"</string>
     <string name="media_output_default_summary" msgid="4200343059396412376">"Šī ierīce"</string>
     <string name="media_output_audio_sharing" msgid="8169294522817470115">"Notiek audio kopīgošana…"</string>
-    <string name="media_out_summary_ongoing_call_state" msgid="475188726850090363">"Ierīce nav pieejama zvanu laikā"</string>
+    <string name="media_out_summary_ongoing_call_state" msgid="475188726850090363">"Nav pieejams zvanu laikā"</string>
     <string name="take_call_on_title" msgid="1159417893879946757">"Atbildēt uz zvanu, izmantojot:"</string>
     <string name="cannot_change_apn_toast" msgid="296540724089240405">"APN nevar mainīt."</string>
     <string name="gesture_prevent_ringing_screen_title" msgid="8293094715267769349">"Zvana signāla novēršana"</string>
@@ -6165,8 +6165,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automašīna"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Cita veida ierīce"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Pulkstenis"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Brilles"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Ierīces veida atlase"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Atlasot ierīces veidu, varat novirzīt audio, kad ir izveidots savienojums ar vairākām ierīcēm."</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Tīkla lejupielādes ātruma ierobežojums"</string>
@@ -6695,8 +6694,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nesenie, Sākums, Atpakaļ."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automātiska atbloķēšana nav pieejama"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Lai izmantotu SIM aizsardzību ar automātisku atbloķēšanu, ir nepieciešama ekrāna bloķēšana. Joprojām varat izmantot manuālu atbloķēšanu savas SIM kartes aizsargāšanai."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Priekšskatīt"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Balss apraide"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Izmantojot ierīces mikrofonu, apraidiet savu balsi tuvumā esošiem lietotājiem"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privāts kanāls"</string>
@@ -6717,12 +6715,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth izslēgts"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Jūs apraidāt savu balsi"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Klausītāji var dzirdēt audio, kas uztverts ar tālruņa mikrofonu, bet ne jūsu zvanus"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"TalkBack īslaicīga izslēgšana"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Funkciju TalkBack nevar izmantot balss apraides laikā. Izslēdziet to, lai sāktu apraidi."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Izslēgt"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Lietotnē <xliff:g id="APP_NAME">%1$s</xliff:g> vairs netiks pārvaldīta ierīce “<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”."</string>
     <string name="associated_device_title" msgid="846877069350712209">"Palīgierīces"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Pārvaldiet tādas funkcijas kā ekrāna automatizācija"</string>

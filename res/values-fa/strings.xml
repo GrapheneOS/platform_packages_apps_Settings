@@ -1601,7 +1601,7 @@
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"برای روشن کردن «محافظت از سیم‌کارت»، پین را وارد کنید"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"محل درج پین سیم‌کارت"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"برای ادامه دادن، پین سیم‌کارت فعلی خود را وارد کنید"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"پین برای خاموش کردن «محافظت از سیم‌کارت»"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"برای خاموش کردن «محافظت از سیم‌کارت»/ پین را وارد کنید"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"استفاده از پیش‌فرض شرکت مخابراتی"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"انتخاب حالت محافظت از سیم‌کارت"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"باز کردن دستی قفل"</string>
@@ -4925,7 +4925,7 @@
     <string name="ignore_optimizations_off" msgid="9186557038453586295">"بهینه‌سازی"</string>
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"ممکن است باتری شما را سریع‌تر خالی کند. استفاده از باتری پس‌زمینه توسط برنامه دیگر محدود نخواهد شد."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"برای ماندگاری بیشتر باتری توصیه می‌شود"</string>
-    <string name="app_list_preference_none" msgid="1635406344616653756">"خالی"</string>
+    <string name="app_list_preference_none" msgid="1635406344616653756">"هیچ‌کدام"</string>
     <string name="service_list_preference_none" msgid="1337176615428513517">"هیچ‌کدام"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"خاموش کردن داده‌های مصرف برنامه برای این برنامه، مانع از ردیابی سرپرست از میزان مصرف داده برنامه‌ها در نمایه کاری‌تان نمی‌شود"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"نمایش روی سایر برنامه‌ها"</string>
@@ -6492,7 +6492,7 @@
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"بیشتر بدانید"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"حتی با خاموش بودن این تنظیمات، ممکن است سایر تنظیمات حساب همچنان اعمال شود."</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"پین کنترل‌های والدین را وارد کنید"</string>
-    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"تأیید کنید که ولی هستید"</string>
+    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"درستی‌سنجی کنید که ولی هستید"</string>
     <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"پین «کنترل‌های والدین» را وارد کنید"</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"پین کنترل‌های والدین تنظیم کنید"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"تنظیم کردن پین کنترل‌های والدین جدید"</string>

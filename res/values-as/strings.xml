@@ -4924,7 +4924,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"আপোনাৰ বেটাৰী খৰকৈ শেষ কৰিব পাৰে। এপ্‌টোক নেপথ্যত বেটাৰী ব্যৱহাৰ কৰাত আৰু বাধা দিয়া নহ’ব।"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"বেটাৰীৰ অৱস্থা উন্নত কৰাৰ বাবে পৰামৰ্শ দিয়া হৈছে"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"এটাও নাই"</string>
-    <string name="service_list_preference_none" msgid="1337176615428513517">"নাই"</string>
+    <string name="service_list_preference_none" msgid="1337176615428513517">"এটাও নাই"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"এই এপৰ বাবে এপে ব্যৱহাৰ কৰা ডেটা অফ কৰিলেও আপোনাৰ প্ৰশাসকক আপোনাৰ কৰ্মস্থানৰ প্ৰ’ফাইলত থকা এপ্‌সমূহৰ ডেটা ব্যৱহাৰ ট্ৰেক কৰাত বাধা নিদিয়ে"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"অন্য এপ্‌সমূহত দেখুৱাওক"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"অন্য এপ্‌সমূহত দেখুৱাওক"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"গাড়ী"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"অন্য"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ঘড়ী"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"গ্লাছ"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ডিভাইচৰ ধৰণ বাছনি কৰক"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"একাধিক ডিভাইচ সংযুক্ত হৈ থাকোঁতে ডিভাইচৰ প্ৰকাৰ বাছনি কৰাটোৱে অডিঅ’ ৰুট কৰাত সহায় কৰে"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"নেটৱৰ্কৰ ডাউনল’ডৰ হাৰৰ সীমা"</string>
@@ -6491,7 +6490,7 @@
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"অধিক জানক"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"এই ছেটিংসমূহ অফ কৰা থাকিলে একাউণ্টৰ অন্য ছেটিং তথাপি প্ৰযোজ্য হ’ব পাৰে।"</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"অভিভাৱকীয় নিয়ন্ত্ৰণৰ পিন দিয়ক"</string>
-    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"আপুনি এগৰাকী অভিভাৱক বুলি সত্যাপন কৰা"</string>
+    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"আপুনি এগৰাকী অভিভাৱক বুলি সত্যাপন কৰক"</string>
     <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"আপোনাৰ অভিভাৱকীয় নিয়ন্ত্ৰণৰ পিনটো দিয়া"</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"অভিভাৱকীয় নিয়ন্ত্ৰণৰ পিন এটা ছেট কৰক"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"এটা নতুন অভিভাৱকীয় নিয়ন্ত্ৰণৰ পিন ছেট কৰক"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"শেহতীয়া, গৃহপৃষ্ঠা, উভতি যাওক।"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"স্বয়ংক্ৰিয় আনলকৰ সুবিধাটো উপলব্ধ নহয়"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"স্বয়ংক্ৰিয় আনলকৰ সৈতে ছিমৰ সুৰক্ষা ব্যৱহাৰ কৰিবলৈ এটা স্ক্ৰীন লকৰ আৱশ্যক। আপোনাৰ ছিমখন সুৰক্ষিত কৰিবলৈ আপুনি তথাপি মেনুৱেল আনলক ব্যৱহাৰ কৰিব পাৰে।"</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"পূৰ্বদৰ্শন কৰক"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"ভইচৰ সম্প্ৰচাৰ"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"আপোনাৰ ডিভাইচৰ মাইক্ৰ’ফ’নৰ জৰিয়তে নিকটৱৰ্তী ব্যৱহাৰকাৰীসকললৈ আপোনাৰ ভইচ সম্প্ৰচাৰ কৰক"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ব্যক্তিগত চেনেল"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ব্লুটুথ অফ হৈ আছে"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"আপুনি আপোনাৰ ভইচ সম্প্ৰচাৰ কৰি আছে"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"শ্ৰোতাসকলে আপোনাৰ ফ’নৰ মাইকে কেপচাৰ কৰা অডিঅ’ শুনিব পাৰে কিন্তু আপোনাৰ কলসমূহ শুনিব নোৱাৰে"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"সাময়িকভাৱে TalkBack অফ কৰক"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"ভইচৰ সম্প্ৰচাৰৰ সময়ত TalkBack ব্যৱহাৰ কৰিব নোৱাৰি। সম্প্ৰচাৰ আৰম্ভ কৰিবলৈ এইটো অফ কৰক।"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"অফ কৰক"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> এপ্লিকেশ্বনে আৰু <xliff:g id="DEVICE_NAME">%2$s</xliff:g> পৰিচালনা নকৰে"</string>
     <string name="associated_device_title" msgid="846877069350712209">"সহযোগী ডিভাইচ"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"স্ক্ৰীন অট’মেশ্বনৰ দৰে সুবিধাসমূহ নিয়ন্ত্ৰণ কৰক"</string>

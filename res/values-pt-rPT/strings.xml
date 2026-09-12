@@ -1601,7 +1601,7 @@
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Introduza o PIN para ativar a proteção do SIM"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Onde encontrar o PIN do SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Introduza o PIN do SIM para continuar"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Introduza PIN e desative proteção do SIM"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Introduza PIN para desativar a proteção do SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar predef. da operadora"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Escolha o modo de proteção do SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Desbloqueio manual"</string>
@@ -2064,7 +2064,7 @@
     <string name="forgot_password_text" msgid="2583194470767613163">"Pode ajudar a repor o seu PIN, padrão ou palavra-passe."</string>
     <string name="advanced_settings" msgid="2368905204839169094">"Definições avançadas"</string>
     <string name="advanced_settings_summary" msgid="1823765348195530035">"Ativar mais opções de definições"</string>
-    <string name="application_info_label" msgid="1015706497694165866">"Info da app"</string>
+    <string name="application_info_label" msgid="1015706497694165866">"Informações da app"</string>
     <string name="storage_label" msgid="2522307545547515733">"Armazenamento"</string>
     <string name="auto_launch_label" msgid="4069860409309364872">"Abrir por predefinição"</string>
     <string name="auto_launch_label_generic" msgid="5033137408273064599">"Predefinições"</string>
@@ -3057,7 +3057,7 @@
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
     <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"A utilização da bateria e o tempo ao ecrã não são medidos enquanto o telemóvel está a carregar"</string>
-    <string name="battery_details_title" msgid="3289680399291090588">"Utilização da bateria pelas apps"</string>
+    <string name="battery_details_title" msgid="3289680399291090588">"Utilização da bateria pela app"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Usar detalhes"</string>
     <string name="controls_subtitle" msgid="3759606830916441564">"Ajustar utilização de energia"</string>
     <string name="packages_subtitle" msgid="8687690644931499428">"Pacotes incluídos"</string>
@@ -4802,7 +4802,7 @@
     <string name="domain_urls_summary_none" msgid="1132578967643384733">"Não abrir links compatíveis"</string>
     <string name="domain_urls_summary_one" msgid="3312008753802762892">"Abrir <xliff:g id="DOMAIN">%s</xliff:g>"</string>
     <string name="domain_urls_summary_some" msgid="1197692164421314523">"Abrir <xliff:g id="DOMAIN">%s</xliff:g> e outros URLs"</string>
-    <string name="app_link_open_always" msgid="9167065494930657503">"Permitir que a app abra links suportados"</string>
+    <string name="app_link_open_always" msgid="9167065494930657503">"Permita que a app abra links compatíveis"</string>
     <string name="app_link_open_ask" msgid="2422450109908936371">"Perguntar sempre"</string>
     <string name="app_link_open_never" msgid="5299808605386052350">"Não permitir que a app abra links"</string>
     <string name="app_link_open_always_summary" msgid="4524005594295855117">"{count,plural, =1{A app refere que consegue processar # link}other{A app refere que consegue processar # links}}"</string>
@@ -6633,7 +6633,7 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Permitir que a app aceda aos seus dispositivos de entrada"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Permita que esta app altere o comportamento dos seus dispositivos de entrada. Se a autorização for concedida, a app pode modificar as teclas ou os botões para realizar ações perigosas sem o seu conhecimento explícito."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"teclado, rato, periférico, personalização"</string>
-    <string name="app_lock_page_title" msgid="5740278745481856170">"Bloqueio de apps"</string>
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Bloqueio da app"</string>
     <string name="app_lock_page_summary" msgid="783594747523700805">"Bloqueie rapidamente apps para impedir o acesso não autorizado"</string>
     <string name="app_lock_search_terms" msgid="3290640182320591839">"Bloqueio de apps, bloquear apps, apps seguras"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Para sua segurança, só pode aceder a uma app bloqueada com o seu PIN"</string>
@@ -6649,7 +6649,7 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Para sua segurança, só pode aceder a uma app bloqueada com o Desbloqueio por impressão digital, o Desbloqueio facial ou o seu padrão"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Para sua segurança, só pode aceder a uma app bloqueada com o Desbloqueio por impressão digital, o Desbloqueio facial ou a sua palavra-passe"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Para sua segurança, só pode aceder a uma app bloqueada com os seus dados biométricos ou o bloqueio de ecrã"</string>
-    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Acerca do bloqueio de apps&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;O conteúdo das notificações vai ser ocultado&lt;/li&gt;\n&lt;li&gt;Os widgets e os atalhos vão ser removidos&lt;/li&gt;\n&lt;li&gt;Os agentes e os serviços de IA que permitiu que acedessem às apps bloqueadas vão continuar a poder aceder aos respetivos dados&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_main_footer" msgid="4945668979868159789">"&lt;b&gt;Acerca do bloqueio da app&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;O conteúdo das notificações vai ser ocultado&lt;/li&gt;\n&lt;li&gt;Os widgets e os atalhos vão ser removidos&lt;/li&gt;\n&lt;li&gt;Os agentes e os serviços de IA que permitiu que acedessem às apps bloqueadas vão continuar a poder aceder aos respetivos dados&lt;/li&gt;&lt;/ul&gt;"</string>
     <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Saiba mais sobre o bloqueio de apps"</string>
     <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Se estiver a partilhar um dispositivo, também pode querer ocultar as suas apps confidenciais com um bloqueio separado"</string>
     <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Como ocultar apps confidenciais"</string>
@@ -6673,20 +6673,20 @@
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Bloqueadas"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Não bloqueadas"</string>
     <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"Bloqueie rapidamente as suas apps para impedir o acesso não autorizado"</string>
-    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"O bloqueio de apps protege as suas apps com o seu PIN"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"O bloqueio da app protege as suas apps com o seu PIN"</string>
     <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"O bloqueio de apps protege as suas apps com o seu padrão"</string>
     <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"O bloqueio de apps protege as suas apps com a sua palavra-passe"</string>
     <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"O bloqueio de apps protege as suas apps com o Desbloqueio por impressão digital ou o seu PIN"</string>
     <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"O bloqueio de apps protege as suas apps com o Desbloqueio por impressão digital ou o seu padrão"</string>
     <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"O bloqueio de apps protege as suas apps com o Desbloqueio por impressão digital ou a sua palavra-passe"</string>
-    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"O bloqueio de apps protege as suas apps com o Desbloqueio facial ou o seu PIN"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"O bloqueio da app protege as suas apps com o Desbloqueio facial ou o seu PIN"</string>
     <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"O bloqueio de apps protege as suas apps com o Desbloqueio facial ou o seu padrão"</string>
     <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"O bloqueio de apps protege as suas apps com o Desbloqueio facial ou a sua palavra-passe"</string>
     <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"O bloqueio de apps protege as suas apps com o Desbloqueio por impressão digital, o Desbloqueio facial ou o seu PIN"</string>
     <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"O bloqueio de apps protege as suas apps com o Desbloqueio por impressão digital, o Desbloqueio facial ou o seu padrão"</string>
     <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"O bloqueio de apps protege as suas apps com o Desbloqueio por impressão digital, o Desbloqueio facial ou a sua palavra-passe"</string>
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"O bloqueio de apps protege as suas apps com os seus dados biométricos ou o bloqueio de ecrã"</string>
-    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Definições de bloqueio de apps"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Definições de bloqueio da app"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Segurança do SIM"</string>
     <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Proteja o seu SIM exigindo um PIN para o desbloquear quando este for removido deste dispositivo"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Anterior, Ecrã principal e Recentes."</string>

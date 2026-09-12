@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"‏SIM PIN دیکھیں"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"‏اپنے آلے کے ذریعے سیٹ کردہ PIN دیکھیں"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"‏آپ کی SIM اب محفوظ ہے"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"‏آپ کی SIM <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> ‏PIN کے ساتھ محفوظ ہے۔\n\nآپ SIM تحفظ کی ترتیبات میں کسی بھی وقت PIN دیکھ سکتے ہیں۔ یہ تجویز کی جاتی ہے کہ آپ ایک تحریری کاپی بھی کسی محفوظ جگہ پر رکھیں، اگر آپ کو اپنے آلے تک رسائی حاصل نہ ہو۔\n\nآپ SIM PIN کو اپنے پاس ورڈ مینیجر میں بھی محفوظ کر سکتے ہیں۔ نوٹ کریں کہ آپ سے PIN کو ترتیبات کے پاس ورڈ کے طور پر محفوظ کرنے کے لیے کہا جائے گا اور جب آپ کو اس کی ضرورت ہوگی تو آپ کو PIN کاپی کرنا ہوگا۔"</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"‏آپ کی SIM‎‏ <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> ‏PIN کے ساتھ محفوظ ہے۔\n\nآپ SIM تحفظ کی ترتیبات میں کسی بھی وقت PIN دیکھ سکتے ہیں۔ یہ تجویز کی جاتی ہے کہ آپ ایک تحریری کاپی بھی کسی محفوظ جگہ پر رکھیں، اگر آپ کو اپنے آلے تک رسائی حاصل نہ ہو۔\n\nآپ SIM PIN کو اپنے پاس ورڈ مینیجر میں بھی محفوظ کر سکتے ہیں۔ نوٹ کریں کہ آپ سے PIN کو ترتیبات کے پاس ورڈ کے طور پر محفوظ کرنے کے لیے کہا جائے گا اور جب آپ کو اس کی ضرورت ہوگی تو آپ کو PIN کاپی کرنا ہوگا۔"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"‏‫PIN حاصل کرنے میں ناکام"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"‏‫<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM کا PIN"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"‏‫PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nاس PIN کا اشتراک کسی کے ساتھ نہ کریں۔"</string>
@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{‏جاری رکھنے کے لیے اپنے SIM کا PIN درج کریں (# کوشش باقی ہے)۔}other{‏جاری رکھنے کے لیے اپنے SIM کا PIN درج کریں (# کوششیں باقی ہیں)۔}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"‏اپنا نیا‫ SIM PIN درج کریں"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"‏اپنا نیا‫ SIM PIN دوبارہ درج کریں"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏اپنا موجودہ SIM PIN درج کریں"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏اپنا موجودہ‫ SIM PIN درج کریں"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏پہلا SIM کارڈ سلاٹ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏دوسرے SIM کارڈ کا سلاٹ"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"‏‫SIM PIN پچھلے PIN پر ری سیٹ ہو گیا"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"کار"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"دیگر"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"گھڑی"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"گلاسز"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"آلہ کی قسم منتخب کریں"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"آلہ کی قسم کا انتخاب متعدد آلات کے منسلک ہونے پر آڈیو کو روٹ کرنے میں مدد کرتا ہے"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"نیٹ ورک ڈاؤن لوڈ کرنے کی شرح کی حد"</string>
@@ -6318,7 +6317,7 @@
     <string name="audio_sharing_disconnect_dialog_title" msgid="2192751727237748602">"غیر منسلک کرنے کے لئے آلہ منتخب کریں"</string>
     <string name="audio_sharing_dialog_disconnect_content" msgid="3840488888970653308">"ایک وقت میں صرف 2 آلات آڈیو کا اشتراک کر سکتے ہیں"</string>
     <string name="audio_sharing_disconnect_device_button_label" msgid="4272897217708930576">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> غیر منسلک کریں"</string>
-    <string name="audio_sharing_stop_dialog_title" msgid="4872853738164232075">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> منسلک کریں؟"</string>
+    <string name="audio_sharing_stop_dialog_title" msgid="4872853738164232075">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g> منسلک کریں؟"</string>
     <string name="audio_sharing_stop_dialog_content" msgid="6371546856710692910">"آپ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> کے ساتھ آڈیو کا اشتراک کرنا بند کر دیں گے"</string>
     <string name="audio_sharing_stop_dialog_with_two_content" msgid="2119020725467967219">"آپ <xliff:g id="DEVICE_NAME1">%1$s</xliff:g> اور <xliff:g id="DEVICE_NAME2">%2$s</xliff:g> کے ساتھ آڈیو کا اشتراک کرنا بند کر دیں گے"</string>
     <string name="audio_sharing_stop_dialog_with_more_content" msgid="5262441138981618703">"آپ منسلک ہیڈ فونز کے ساتھ آڈیو کا اشتراک بند کر دیں گے"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"حالیہ، ہوم، پیچھے جائیں۔"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"خودکار غیر مقفل کرنا دستیاب نہیں ہے"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏خودکار غیر مقفل کے ساتھ SIM پروٹیکشن استعمال کرنے کے لیے اسکرین لاک درکار ہے۔ آپ اب بھی اپنی SIM کی حفاظت کے لیے دستی غیر مقفل کا استعمال کر سکتے ہیں۔"</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"پیش منظر دیکھیں"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"وائس براڈ کاسٹ"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"اپنے آلے کے مائیکروفون کے ساتھ قریبی صارفین کو اپنی آواز براڈکاسٹ کریں"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"نجی چینل"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"بلوٹوتھ آف ہے"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"آپ اپنی آواز براڈکاسٹ کر رہے ہیں"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"سننے والے آپ کے فون مائیک سے کیپچر کردہ آڈیو سن سکتے ہیں لیکن آپ کی کالز نہیں"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"‏‫TalkBack کو عارضی طور پر بند کر دیں"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"‏‫TalkBack کو وائس براڈکاسٹس کے دوران استعمال نہیں کیا جا سکتا۔ براڈکاسٹ شروع کرنے کے لیے اسے آف کریں۔"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"آف کریں"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"ایپلیکیشن <xliff:g id="APP_NAME">%1$s</xliff:g> اب <xliff:g id="DEVICE_NAME">%2$s</xliff:g> کا نظم نہیں کرے گی"</string>
     <string name="associated_device_title" msgid="846877069350712209">"ساتھی آلات"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"اسکرین آٹومیشن جیسی کنٹرول کی خصوصیات"</string>

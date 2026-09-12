@@ -1581,7 +1581,7 @@
     <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"PIN do chip salvo"</string>
     <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"Gerenciador de senhas obrigatório"</string>
     <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"Não é possível salvar o PIN do chip"</string>
-    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Configurações de proteção do chip"</string>
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Config. de proteção do chip"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Exigir PIN do chip"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Exigir PIN do eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Gerenciado pelo Android"</string>
@@ -1589,9 +1589,9 @@
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registro concluído"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Falha no registro"</string>
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Ver o PIN do chip"</string>
-    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Ver o PIN definido pelo dispositivo"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Veja o PIN definido pelo dispositivo"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Seu chip está protegido"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"Seu chip está protegido com o PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nVocê pode ver o PIN a qualquer momento nas configurações de proteção do chip. Recomendamos que escreva o PIN e o guarde em um lugar seguro para usá-lo quando não tiver acesso ao dispositivo.\n\nTambém é possível salvar o PIN do chip no seu gerenciador de senhas. Você vai precisar salvar o PIN como uma senha para Configurações e copiá-lo quando precisar dele."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"Seu chip está protegido com o PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nVocê pode ver o PIN a qualquer momento nas configurações de proteção do chip. Anote e guarde o PIN em um lugar seguro para usá-lo quando não tiver acesso ao dispositivo.\n\nTambém é possível salvar o PIN do chip no gerenciador de senhas. Será preciso salvar o PIN como uma senha para Configurações e copiá-lo quando precisar dele."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Falha ao receber o PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN do chip da <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nNão compartilhe este PIN com ninguém."</string>
@@ -2528,7 +2528,7 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Forçar a descoberta de serviços"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Captura o banco de dados GATT em registros over the air"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"Leitor de tela, usado principalmente por pessoas com deficiência visual total ou parcial"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"Leitor de tela, usado principalmente por pessoas cegas ou com baixa visão"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Tocar nos itens da tela para ouvir a leitura em voz alta"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Preferências de legenda"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Sobre as preferências de legenda"</string>
@@ -3656,7 +3656,7 @@
     <string name="enable_guest_calling" msgid="4620657197834392094">"Permitir que visitantes façam ligações"</string>
     <string name="enable_guest_calling_summary" msgid="4748224917641204782">"O histórico de ligações será compartilhado com o usuário visitante"</string>
     <string name="user_enable_calling_sms" msgid="8546430559552381324">"Ativar chamadas telefônicas e SMS"</string>
-    <string name="user_grant_admin" msgid="5942118263054572074">"Tornar esse usuário um administrador"</string>
+    <string name="user_grant_admin" msgid="5942118263054572074">"Tornar esse usuário um admin"</string>
     <string name="user_remove_user" msgid="8468203789739693845">"Excluir usuário"</string>
     <string name="user_enable_calling_and_sms_confirm_title" msgid="4041510268838725520">"Ativar chamadas telefônicas e SMS?"</string>
     <string name="user_enable_calling_and_sms_confirm_message" msgid="367792286597449922">"O histórico de ligações e SMS será compartilhado com este usuário."</string>
@@ -3983,7 +3983,7 @@
     <string name="sound_audio_category_title" msgid="3445871661303518618">"Áudio"</string>
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Sons e vibrações do sistema"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Som do perfil de trabalho"</string>
-    <string name="live_caption_title" msgid="8617086825712756983">"Legenda instantânea"</string>
+    <string name="live_caption_title" msgid="8617086825712756983">"Legenda Instantânea"</string>
     <string name="live_caption_status_template" msgid="7104506089253668971">"%1$s, %2$s"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Ver legendas em ligações, vídeos e outras mídias"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"Ativado / Ver legendas em ligações, vídeos e outras mídias"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Carro"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Outro"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Relógio"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Óculos"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Selecione o tipo de dispositivo"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Selecione um tipo de dispositivo para ajudar a direcionar o áudio quando vários dispositivos estiverem conectados"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitação da velocidade de download da rede"</string>
@@ -6455,7 +6454,7 @@
     <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Bloquear apps e definir limites"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nome"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instalados recentemente"</string>
-    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Tempo gasto hoje"</string>
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Tempo usado hoje"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloqueados (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Com limites (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Todos os apps"</string>
@@ -6477,7 +6476,7 @@
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# hora: deslize para cima ou para baixo para ajustar o valor das horas}one{# hora: deslize para cima ou para baixo para ajustar o valor das horas}other{# horas: deslize para cima ou para baixo para ajustar o valor das horas}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minuto: deslize para cima ou para baixo para ajustar o valor dos minutos}one{# minuto: deslize para cima ou para baixo para ajustar o valor dos minutos}other{# minutos: deslize para cima ou para baixo para ajustar o valor dos minutos}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detalhes do app"</string>
-    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"As alterações feitas nestas configurações do app são válidas somente para este dispositivo"</string>
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"As mudanças feitas nas configurações deste app são válidas apenas neste dispositivo"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Os apps do sistema estão sempre disponíveis e não podem ter limites de tempo nem ser bloqueados"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de conteúdo da Web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtros de sites, Bloquear sites, Filtros do navegador, Bloquear sites explícitos, Filtrar sites, Bloquear resultados de pesquisa, Filtrar resultados de pesquisa com linguagem explícita, restrições de conteúdo"</string>
@@ -6491,7 +6490,7 @@
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Saiba mais"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Quando essas configurações são desativadas, outras configurações da conta ainda podem ser aplicadas."</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"Digite o PIN dos controles da família"</string>
-    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Confirme que você é um dos pais da criança"</string>
+    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Confirme que você é um familiar responsável."</string>
     <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"Digite o PIN dos controles da família"</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"Definir um PIN dos controles da família"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"Defina um novo PIN para os controles da família"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recentes, Início, Voltar."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"O desbloqueio automático não está disponível"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"É necessário ter um bloqueio de tela para usar a proteção do chip com desbloqueio automático. Você ainda pode usar o desbloqueio manual para proteger o chip."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Prévia"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Transmissão de voz"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Transmitir sua voz para usuários próximos com o microfone do dispositivo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privado"</string>
@@ -6716,18 +6714,15 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desativado"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Você está transmitindo sua voz"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Ouvintes podem escutar o áudio do microfone do celular, mas não as ligações."</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Desativar o TalkBack temporariamente"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Não é possível usar o TalkBack durante transmissões de voz. Desative o recurso para iniciar a transmissão."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Desativar"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"O aplicativo <xliff:g id="APP_NAME">%1$s</xliff:g> não vai mais gerenciar o <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Dispositivos complementares"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Controle recursos, como automação de tela"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"Automação de tela entre dispositivos"</string>
     <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"Permitir automação com IA contextual"</string>
-    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Permitir que os assistentes de IA no <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> concluam tarefas no <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> bloqueado"</string>
+    <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"Permitir que os assistentes de IA no dispositivo <xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> concluam tarefas no aparelho <xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> bloqueado"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"Assistência Proativa"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincronizar dados de contexto em serviços personalizados"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Seus dispositivos"</string>
@@ -6738,9 +6733,9 @@
     <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 minutos atrás"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 minutos atrás"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d minutos atrás"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Por motivos de segurança, este dispositivo só aceita solicitações de automação de tela entre dispositivos com base na duração escolhida. Isso garante que o dispositivo permaneça protegido quando não estiver em uso."</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"Por motivos de segurança, este aparelho só aceita solicitações de automação de tela entre dispositivos com base na duração escolhida. Isso garante que o dispositivo permaneça protegido quando não estiver em uso."</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"Válido para veículos, TVs e outros dispositivos sem autenticação biométrica"</string>
-    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"Para dispositivos sem autenticação biométrica, como algumas TVs e veículos, é possível exigir que seu dispositivo seja desbloqueado. Para sua segurança, você pode "<annotation id="link">"mudar o limite de tempo"</annotation>" quando quiser.\n\nTambém pode controlar se os assistentes de IA no seu <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> podem usar a "<annotation id="screen_automation_link">"automação de tela"</annotation>"."</string>
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"Para dispositivos sem autenticação biométrica, como algumas TVs e veículos, é possível exigir que seu dispositivo seja desbloqueado. Para sua segurança, você pode "<annotation id="link">"mudar o limite de tempo"</annotation>" quando quiser.\n\nTambém pode controlar se os assistentes de IA no dispositivo <xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g> podem usar a "<annotation id="screen_automation_link">"automação de tela"</annotation>"."</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID da transmissão: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"Streams de áudio"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Toque para ouvir o Auracast em fones de ouvido LE Audio"</string>
@@ -6771,7 +6766,7 @@
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"A Assistência Proativa não está disponível neste dispositivo"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Usar o conteúdo do app para sugestões"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Escolha quais apps podem compartilhar conteúdo da tela e notificações com a Assistência Proativa para receber sugestões"</string>
-    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Apps do Assistente"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Apps de assistente"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Assistente digital padrão"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Mudar o assistente digital padrão"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Informações usadas para sugestões"</string>

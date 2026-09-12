@@ -1559,7 +1559,7 @@
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Non se pode quitar a eSIM deste dispositivo"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Se protexes a túa tarxeta SIM cun PIN, esta bloquearase ao reiniciar o dispositivo, restablecer a configuración de fábrica del ou quitarlle a tarxeta. De forma predeterminada, o aparello desbloqueará automaticamente a SIM cando accedas a el.\n\nTamén podes quitar o bloqueo da tarxeta manualmente introducindo un PIN. Así mesmo, está dispoñible a protección manual para as eSIM.\n\nPodes facer chamadas de emerxencia aínda que a SIM estea bloqueada."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Cambiar o PIN da SIM"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"Cambia o PIN da SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Establece un novo PIN para a tarxeta SIM"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN da SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Bloquear SIM"</string>
@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Ver PIN da SIM"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Consulta o PIN que definiu o teu dispositivo"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"A túa SIM agora está protexida"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"A túa SIM está protexida con PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPodes velo cando queiras na configuración de protección da tarxeta. Recomendámosche que tamén gardes unha copia escrita nun lugar seguro por se non tes acceso ao teu dispositivo.\n\nTamén podes gardar o PIN da SIM no teu xestor de contrasinais. Ten en conta que se che pedirá que gardes o PIN como contrasinal de Configuración e que terás que copialo cando o necesites."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"A túa SIM está protexida co PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPodes velo cando queiras na configuración de protección da tarxeta. Recomendámosche que tamén gardes unha copia escrita nun lugar seguro por se non tes acceso ao teu dispositivo.\n\nTamén podes gardar o PIN da SIM no teu xestor de contrasinais. Ten en conta que se che pedirá que gardes o PIN como contrasinal de Configuración e que terás que copialo cando o necesites."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Produciuse un erro ao obter o PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN da SIM de <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nNon o compartas con ninguén."</string>
@@ -1601,7 +1601,7 @@
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Indica o PIN para activar a protección da SIM"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Onde podes atopar o PIN da SIM?"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Pon o PIN actual da SIM para continuar"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Indicar o PIN e desactivar a protección da SIM"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Indica o PIN e desactivar a protección da SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar opción predeterminada do operador"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Escoller modo de protección da SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Desbloqueo manual"</string>
@@ -4925,7 +4925,7 @@
     <string name="ignore_optimizations_off" msgid="9186557038453586295">"Optimizar"</string>
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"A batería pódese esgotar máis rápido. Deixarase de restrinxir o uso da batería en segundo plano por parte da aplicación."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Recomendado para aumentar a duración da batería"</string>
-    <string name="app_list_preference_none" msgid="1635406344616653756">"Ningún"</string>
+    <string name="app_list_preference_none" msgid="1635406344616653756">"Ningunha"</string>
     <string name="service_list_preference_none" msgid="1337176615428513517">"Ningún"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"A desactivación do acceso aos datos de uso desta aplicación non impedirá que quen che administra a conta faga o seguimento do uso de datos das aplicacións no teu perfil de traballo"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Superpor a outras aplicacións"</string>
@@ -6166,8 +6166,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Coche"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Outro"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Reloxo"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Lentes"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Seleccionar o tipo de dispositivo"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Seleccionar un tipo de dispositivo axuda a dirixir o audio cando hai varios dispositivos conectados"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Límite de velocidade de descarga da rede"</string>
@@ -6696,8 +6695,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recentes, Inicio, Atrás."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"O desbloqueo automático non está dispoñible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"É necesario definir un bloqueo de pantalla para protexer a SIM co desbloqueo automático. Aínda podes usar o método manual para protexela."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Previsualizar"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Emisión de voz"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Transmite a túa voz aos usuarios próximos co micrófono do dispositivo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canle privada"</string>
@@ -6718,12 +6716,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desactivado"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Estás emitindo a túa voz"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Os oíntes poden escoitar o audio capturado polo micrófono do teu teléfono, pero non as túas chamadas"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Desactivar TalkBack temporalmente"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBack non se pode usar durante as emisións de voz. Desactiva a función para comezar a emisión."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Desactivar"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"A aplicación <xliff:g id="APP_NAME">%1$s</xliff:g> deixará de xestionar o seguinte dispositivo: <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Dispositivos complementarios"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Controla funcións como a automatización da pantalla"</string>
