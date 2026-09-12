@@ -839,8 +839,8 @@
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"Түзмөктү коргоо элементтери экранды кулпулоо функциясы жок иштебейт.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Ошондой эле, ал түзмөгүңүздөгү манжа изинин үлгүсүн өчүрөт. Колдонмолордо аутентификациялоо үчүн манжа изиңизди колдоно албай каласыз."</string>
-    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"Түзмөктү өзүңүзгө карап ыңгайлаштырып алыңыз. Бул атайын мүмкүнчүлүктөрдүн параметрлерин кийинчерээк өзгөртсөңүз болот."</string>
-    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"Түзмөктү өзүңүзгө карап ыңгайлаштырып алыңыз. Бул атайын мүмкүнчүлүктөрдүн параметрлерин кийинчерээк өзгөртсөңүз болот."</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"Түзмөктү өзүңүзгө ылайыктап алыңыз. Бул атайын мүмкүнчүлүктөрдүн параметрлерин кийинчерээк өзгөртсөңүз болот."</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"Түзмөктү өзүңүзгө ылайыктап алыңыз. Бул атайын мүмкүнчүлүктөрдүн параметрлерин кийинчерээк өзгөртсөңүз болот."</string>
     <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"Оозеки киргизүү жана чыгарылган маалымат"</string>
     <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"Оозеки киргизүү жана чыгарылган маалымат"</string>
     <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"Оозеки киргизүүнүн жана чыгарылган маалыматтын параметрлери"</string>

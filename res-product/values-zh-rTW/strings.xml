@@ -791,8 +791,8 @@
     <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"連線到相容裝置"</string>
     <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"降低音質，有助於與部分裝置 (例如助聽器) 連線"</string>
     <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"降低音質，有助於與部分裝置 (例如助聽器) 連線"</string>
-    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"電池的剩餘使用時間為概略值，而且會隨使用情形變化"</string>
-    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"電池的剩餘使用時間為概略值，而且會隨使用情形變化"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"剩餘電量為概略值，且會隨使用情形變化"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"剩餘電量為概略值，且會隨使用情形變化"</string>
     <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"如果電池電量可能會在你下次的例行充電時間前耗盡，系統就會開啟省電模式"</string>
     <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"如果電池電量可能會在你下次的例行充電時間前耗盡，系統就會開啟省電模式"</string>
     <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"充電量達 <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> 時關閉省電模式"</string>

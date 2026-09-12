@@ -839,8 +839,8 @@
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"Les fonctionnalités de protection de l\'appareil ne fonctionnent pas sans le verrouillage de l\'écran.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>L\'empreinte digitale stockée sur votre appareil sera également supprimée. Vous ne pourrez pas vous authentifier dans les applis à l\'aide de votre empreinte digitale."</string>
-    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"Vous pouvez personnaliser cet appareil en fonction de vos besoins et modifier ces fonctionnalités d\'accessibilité par la suite dans Paramètres."</string>
-    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"Vous pouvez personnaliser cet appareil en fonction de vos besoins et modifier ces fonctionnalités d\'accessibilité par la suite dans Paramètres."</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"Vous pouvez personnaliser cet appareil en fonction de vos besoins et modifier ces fonctionnalités d\'accessibilité par la suite dans les paramètres."</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"Vous pouvez personnaliser cet appareil en fonction de vos besoins et modifier ces fonctionnalités d\'accessibilité par la suite dans les paramètres."</string>
     <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"Saisie et sortie vocales"</string>
     <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"Saisie et sortie vocales"</string>
     <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"Paramètres de saisie et de sortie vocales"</string>
