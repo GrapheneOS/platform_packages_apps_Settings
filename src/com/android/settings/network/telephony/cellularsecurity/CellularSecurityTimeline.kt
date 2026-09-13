@@ -20,9 +20,26 @@ import android.content.Context
 import android.os.Parcelable
 import android.telephony.CellularIdentifierDisclosure
 import android.telephony.NetworkSecurityEvent
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_ATTRACTIVE_CELL
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_DOS_NETWORK
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_2G
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_3G
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_4G
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_IMPRISONMENT
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_JAMMING
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_LOCATION_TRACKING
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_UNAUTH_EMERGENCY_MSG
+import android.telephony.NetworkSecurityEvent.ALERT_CATEGORY_UNAUTH_SMS
+import android.telephony.NetworkSecurityEvent.ALERT_STATUS_DETECTED
+import android.telephony.NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_BARRED
+import android.telephony.NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_DEPRIORITIZED
+import android.telephony.NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED
+import android.telephony.NetworkSecurityEvent.ALERT_STATUS_NOT_DETECTED
 import android.telephony.NetworkSecurityEvent.AlertCategory
 import android.telephony.NetworkSecurityEvent.AlertStatus
 import android.telephony.SecurityAlgorithmUpdate
+import androidx.annotation.StringRes
 import com.android.settings.R
 
 /**
@@ -127,56 +144,8 @@ class CellularSecurityTimeline(val subscriptionId: Int, private val securityInfo
         @AlertStatus alertStatus: Int,
         context: Context,
     ): String {
-        val alertCategoryResId =
-            when (alertCategory) {
-                NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE ->
-                    R.string.network_security_alert_downgrade
-                NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_2G ->
-                    R.string.network_security_alert_downgrade_2g
-                NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_3G ->
-                    R.string.network_security_alert_downgrade_3g
-                NetworkSecurityEvent.ALERT_CATEGORY_DOWNGRADE_4G ->
-                    R.string.network_security_alert_downgrade_4g
-                NetworkSecurityEvent.ALERT_CATEGORY_IMPRISONMENT ->
-                    R.string.network_security_alert_imprisonment
-                NetworkSecurityEvent.ALERT_CATEGORY_DOS_NETWORK ->
-                    R.string.network_security_alert_dos_attack
-                NetworkSecurityEvent.ALERT_CATEGORY_ATTRACTIVE_CELL ->
-                    R.string.network_security_alert_attractive_cell
-                NetworkSecurityEvent.ALERT_CATEGORY_JAMMING ->
-                    R.string.network_security_alert_jamming
-                NetworkSecurityEvent.ALERT_CATEGORY_LOCATION_TRACKING ->
-                    R.string.network_security_alert_location_tracking
-                NetworkSecurityEvent.ALERT_CATEGORY_UNAUTH_SMS ->
-                    R.string.network_security_alert_unauthenticated_sms
-                NetworkSecurityEvent.ALERT_CATEGORY_UNAUTH_EMERGENCY_MSG ->
-                    R.string.network_security_alert_unauthenticated_emergency_msg
-                else -> 0
-            }
-
-        val alertStatusResId =
-            when (alertStatus) {
-                NetworkSecurityEvent.ALERT_STATUS_NOT_DETECTED ->
-                    R.string.network_security_alert_not_detected
-                NetworkSecurityEvent.ALERT_STATUS_DETECTED ->
-                    R.string.network_security_alert_detected
-                NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_BARRED ->
-                    R.string.network_security_alert_detected_blocked
-                NetworkSecurityEvent.ALERT_STATUS_MITIGATED_CELL_DEPRIORITIZED ->
-                    R.string.network_security_alert_mitigated_cell_deprioritized
-                NetworkSecurityEvent.ALERT_STATUS_MITIGATED_UNSPECIFIED ->
-                    R.string.network_security_alert_mitigated_unspecified
-                else -> 0
-            }
-
-        val categoryText = getResString(alertCategoryResId, context)
-        val statusText = getResString(alertStatusResId, context)
-
-        return context.resources.getString(
-            R.string.network_security_alert_format,
-            categoryText,
-            statusText,
-        )
+        val resId = ALERT_STRING_MAP[alertCategory to alertStatus] ?: 0
+        return getResString(resId, context)
     }
 
     private fun getCellularIdentifierMsg(
@@ -234,5 +203,113 @@ class CellularSecurityTimeline(val subscriptionId: Int, private val securityInfo
             return ""
         }
         return context.resources.getString(stringResId)
+    }
+
+    companion object {
+        private val ALERT_STRING_MAP: Map<Pair<Int, Int>, Int> = buildMap {
+            fun register(
+                category: Int,
+                @StringRes detected: Int,
+                @StringRes notDetected: Int,
+                @StringRes barred: Int,
+                @StringRes deprioritized: Int,
+                @StringRes resolved: Int,
+            ) {
+                put(category to ALERT_STATUS_DETECTED, detected)
+                put(category to ALERT_STATUS_NOT_DETECTED, notDetected)
+                put(category to ALERT_STATUS_MITIGATED_CELL_BARRED, barred)
+                put(category to ALERT_STATUS_MITIGATED_CELL_DEPRIORITIZED, deprioritized)
+                put(category to ALERT_STATUS_MITIGATED_UNSPECIFIED, resolved)
+            }
+
+            register(
+                ALERT_CATEGORY_DOWNGRADE,
+                R.string.network_security_alert_downgrade_detected,
+                R.string.network_security_alert_downgrade_not_detected,
+                R.string.network_security_alert_downgrade_detected_blocked,
+                R.string.network_security_alert_downgrade_detected_avoided,
+                R.string.network_security_alert_downgrade_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_DOWNGRADE_2G,
+                R.string.network_security_alert_downgrade_2g_detected,
+                R.string.network_security_alert_downgrade_2g_not_detected,
+                R.string.network_security_alert_downgrade_2g_detected_blocked,
+                R.string.network_security_alert_downgrade_2g_detected_avoided,
+                R.string.network_security_alert_downgrade_2g_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_DOWNGRADE_3G,
+                R.string.network_security_alert_downgrade_3g_detected,
+                R.string.network_security_alert_downgrade_3g_not_detected,
+                R.string.network_security_alert_downgrade_3g_detected_blocked,
+                R.string.network_security_alert_downgrade_3g_detected_avoided,
+                R.string.network_security_alert_downgrade_3g_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_DOWNGRADE_4G,
+                R.string.network_security_alert_downgrade_4g_detected,
+                R.string.network_security_alert_downgrade_4g_not_detected,
+                R.string.network_security_alert_downgrade_4g_detected_blocked,
+                R.string.network_security_alert_downgrade_4g_detected_avoided,
+                R.string.network_security_alert_downgrade_4g_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_IMPRISONMENT,
+                R.string.network_security_alert_imprisonment_detected,
+                R.string.network_security_alert_imprisonment_not_detected,
+                R.string.network_security_alert_imprisonment_detected_blocked,
+                R.string.network_security_alert_imprisonment_detected_avoided,
+                R.string.network_security_alert_imprisonment_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_DOS_NETWORK,
+                R.string.network_security_alert_dos_attack_detected,
+                R.string.network_security_alert_dos_attack_not_detected,
+                R.string.network_security_alert_dos_attack_detected_blocked,
+                R.string.network_security_alert_dos_attack_detected_avoided,
+                R.string.network_security_alert_dos_attack_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_ATTRACTIVE_CELL,
+                R.string.network_security_alert_attractive_cell_detected,
+                R.string.network_security_alert_attractive_cell_not_detected,
+                R.string.network_security_alert_attractive_cell_detected_blocked,
+                R.string.network_security_alert_attractive_cell_detected_avoided,
+                R.string.network_security_alert_attractive_cell_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_JAMMING,
+                R.string.network_security_alert_jamming_detected,
+                R.string.network_security_alert_jamming_not_detected,
+                R.string.network_security_alert_jamming_detected_blocked,
+                R.string.network_security_alert_jamming_detected_avoided,
+                R.string.network_security_alert_jamming_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_LOCATION_TRACKING,
+                R.string.network_security_alert_location_tracking_detected,
+                R.string.network_security_alert_location_tracking_not_detected,
+                R.string.network_security_alert_location_tracking_detected_blocked,
+                R.string.network_security_alert_location_tracking_detected_avoided,
+                R.string.network_security_alert_location_tracking_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_UNAUTH_SMS,
+                R.string.network_security_alert_unauthenticated_sms_detected,
+                R.string.network_security_alert_unauthenticated_sms_not_detected,
+                R.string.network_security_alert_unauthenticated_sms_detected_blocked,
+                R.string.network_security_alert_unauthenticated_sms_detected_avoided,
+                R.string.network_security_alert_unauthenticated_sms_detected_resolved,
+            )
+            register(
+                ALERT_CATEGORY_UNAUTH_EMERGENCY_MSG,
+                R.string.network_security_alert_unauthenticated_emergency_msg_detected,
+                R.string.network_security_alert_unauthenticated_emergency_msg_not_detected,
+                R.string.network_security_alert_unauthenticated_emergency_msg_detected_blocked,
+                R.string.network_security_alert_unauthenticated_emergency_msg_detected_avoided,
+                R.string.network_security_alert_unauthenticated_emergency_msg_detected_resolved,
+            )
+        }
     }
 }

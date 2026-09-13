@@ -18,23 +18,26 @@ package com.android.settings.notification.modes;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.ArgumentMatchers.anyInt;
-import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
-import static org.mockito.Mockito.when;
 
 import android.content.ContentResolver;
 import android.content.Context;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
+import android.view.LayoutInflater;
+import android.view.View;
 import android.widget.Button;
 
+import androidx.core.view.ViewCompat;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat;
 import androidx.fragment.app.Fragment;
+import androidx.preference.PreferenceViewHolder;
 
+import com.android.settings.R;
 import com.android.settingslib.notification.modes.TestModeBuilder;
 import com.android.settingslib.notification.modes.ZenMode;
 import com.android.settingslib.notification.modes.ZenModesBackend;
-import com.android.settingslib.widget.LayoutPreference;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -118,11 +121,18 @@ public final class ZenModeButtonPreferenceControllerTest {
         assertThat(mController.isAvailable()).isTrue();
     }
 
+    private ZenModeButtonPreference createBoundPreference() {
+        ZenModeButtonPreference pref = new ZenModeButtonPreference(mContext);
+        View view = LayoutInflater.from(mContext).inflate(pref.getLayoutResource(), null);
+        PreferenceViewHolder holder = PreferenceViewHolder.createInstanceForTests(view);
+        pref.onBindViewHolder(holder);
+        return pref;
+    }
+
     @Test
     public void updateState_ruleActive() {
-        Button button = new Button(mContext);
-        LayoutPreference pref = mock(LayoutPreference.class);
-        when(pref.findViewById(anyInt())).thenReturn(button);
+        ZenModeButtonPreference pref = createBoundPreference();
+        Button button = pref.getButton();
         ZenMode zenMode = new TestModeBuilder()
                 .setActive(true)
                 .build();
@@ -131,13 +141,16 @@ public final class ZenModeButtonPreferenceControllerTest {
 
         assertThat(button.getText().toString()).contains("off");
         assertThat(button.hasOnClickListeners()).isTrue();
+        assertThat(ViewCompat.getStateDescription(button).toString()).isEqualTo(
+                mContext.getString(com.android.internal.R.string.capital_on));
+        assertThat(getClickActionLabel(button))
+                .isEqualTo(mContext.getString(R.string.zen_mode_action_deactivate));
     }
 
     @Test
     public void updateState_ruleNotActive() {
-        Button button = new Button(mContext);
-        LayoutPreference pref = mock(LayoutPreference.class);
-        when(pref.findViewById(anyInt())).thenReturn(button);
+        ZenModeButtonPreference pref = createBoundPreference();
+        Button button = pref.getButton();
         ZenMode zenMode = new TestModeBuilder()
                 .setManualInvocationAllowed(true)
                 .setActive(false)
@@ -147,13 +160,66 @@ public final class ZenModeButtonPreferenceControllerTest {
 
         assertThat(button.getText().toString()).contains("on");
         assertThat(button.hasOnClickListeners()).isTrue();
+        assertThat(ViewCompat.getStateDescription(button).toString()).isEqualTo(
+                mContext.getString(com.android.internal.R.string.capital_off));
+        assertThat(getClickActionLabel(button))
+                .isEqualTo(mContext.getString(R.string.zen_mode_action_activate));
+    }
+
+    @Test
+    public void updateState_zenModeButtonPreference_persistsAfterBinding() {
+        ZenModeButtonPreference pref = new ZenModeButtonPreference(mContext);
+        ZenMode zenMode = new TestModeBuilder().setActive(true).build();
+
+        mController.updateZenMode(pref, zenMode);
+
+        View view = LayoutInflater.from(mContext).inflate(pref.getLayoutResource(), null);
+        PreferenceViewHolder holder = PreferenceViewHolder.createInstanceForTests(view);
+        pref.onBindViewHolder(holder);
+
+        Button button = pref.getButton();
+        assertThat(ViewCompat.getStateDescription(button).toString()).isEqualTo(
+                mContext.getString(com.android.internal.R.string.capital_on));
+        assertThat(getClickActionLabel(button))
+                .isEqualTo(mContext.getString(R.string.zen_mode_action_deactivate));
+    }
+
+    @Test
+    public void updateState_zenModeButtonPreference_persistsAfterBinding_notActive() {
+        ZenModeButtonPreference pref = new ZenModeButtonPreference(mContext);
+        ZenMode zenMode = new TestModeBuilder()
+                .setManualInvocationAllowed(true)
+                .setActive(false)
+                .build();
+
+        mController.updateZenMode(pref, zenMode);
+
+        View view = LayoutInflater.from(mContext).inflate(pref.getLayoutResource(), null);
+        PreferenceViewHolder holder = PreferenceViewHolder.createInstanceForTests(view);
+        pref.onBindViewHolder(holder);
+
+        Button button = pref.getButton();
+        assertThat(ViewCompat.getStateDescription(button).toString()).isEqualTo(
+                mContext.getString(com.android.internal.R.string.capital_off));
+        assertThat(getClickActionLabel(button))
+                .isEqualTo(mContext.getString(R.string.zen_mode_action_activate));
+    }
+
+    private String getClickActionLabel(View view) {
+        AccessibilityNodeInfoCompat info = AccessibilityNodeInfoCompat.obtain();
+        ViewCompat.onInitializeAccessibilityNodeInfo(view, info);
+        return info.getActionList().stream()
+                .filter(a -> a.getId() == AccessibilityNodeInfoCompat.ACTION_CLICK)
+                .findFirst()
+                .map(AccessibilityActionCompat::getLabel)
+                .map(CharSequence::toString)
+                .orElse(null);
     }
 
     @Test
     public void updateStateThenClick_ruleActive() {
-        Button button = new Button(mContext);
-        LayoutPreference pref = mock(LayoutPreference.class);
-        when(pref.findViewById(anyInt())).thenReturn(button);
+        ZenModeButtonPreference pref = createBoundPreference();
+        Button button = pref.getButton();
         ZenMode zenMode = new TestModeBuilder()
                 .setActive(true)
                 .build();
@@ -166,9 +232,8 @@ public final class ZenModeButtonPreferenceControllerTest {
 
     @Test
     public void updateStateThenClick_ruleNotActive() {
-        Button button = new Button(mContext);
-        LayoutPreference pref = mock(LayoutPreference.class);
-        when(pref.findViewById(anyInt())).thenReturn(button);
+        ZenModeButtonPreference pref = createBoundPreference();
+        Button button = pref.getButton();
         ZenMode zenMode = new TestModeBuilder()
                 .setManualInvocationAllowed(true)
                 .setActive(false)
@@ -184,9 +249,8 @@ public final class ZenModeButtonPreferenceControllerTest {
     public void updateStateThenClick_withDuration() {
         Settings.Secure.putInt(mContentResolver, Settings.Secure.ZEN_DURATION,
                 45 /* minutes */);
-        Button button = new Button(mContext);
-        LayoutPreference pref = mock(LayoutPreference.class);
-        when(pref.findViewById(anyInt())).thenReturn(button);
+        ZenModeButtonPreference pref = createBoundPreference();
+        Button button = pref.getButton();
         ZenMode zenMode = TestModeBuilder.MANUAL_DND;
 
         mController.updateZenMode(pref, zenMode);
@@ -198,9 +262,8 @@ public final class ZenModeButtonPreferenceControllerTest {
     public void updateStateThenClick_durationForever() {
         Settings.Secure.putInt(mContentResolver, Settings.Secure.ZEN_DURATION,
                 Settings.Secure.ZEN_DURATION_FOREVER);
-        Button button = new Button(mContext);
-        LayoutPreference pref = mock(LayoutPreference.class);
-        when(pref.findViewById(anyInt())).thenReturn(button);
+        ZenModeButtonPreference pref = createBoundPreference();
+        Button button = pref.getButton();
         ZenMode zenMode = TestModeBuilder.MANUAL_DND;
 
         mController.updateZenMode(pref, zenMode);

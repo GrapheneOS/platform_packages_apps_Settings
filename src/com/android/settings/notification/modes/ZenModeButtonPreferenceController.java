@@ -18,23 +18,17 @@ package com.android.settings.notification.modes;
 
 import static com.google.common.base.Preconditions.checkNotNull;
 
-import android.annotation.NonNull;
 import android.content.Context;
 import android.provider.Settings;
-import android.view.View;
-import android.widget.Button;
+import android.util.Log;
 
-import androidx.annotation.StringRes;
+import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 import androidx.preference.Preference;
 
-import com.android.settings.R;
 import com.android.settings.notification.EnableDndDialogFragment;
 import com.android.settingslib.notification.modes.ZenMode;
 import com.android.settingslib.notification.modes.ZenModesBackend;
-import com.android.settingslib.widget.ButtonPreference;
-import com.android.settingslib.widget.LayoutPreference;
-import com.android.settingslib.widget.SettingsThemeHelper;
 
 import java.time.Duration;
 
@@ -61,47 +55,35 @@ class ZenModeButtonPreferenceController extends AbstractZenModePreferenceControl
 
     @Override
     public void updateState(Preference preference, @NonNull ZenMode zenMode) {
-        updateButtonState(
-                preference,
-                zenMode.isActive()
-                        ? R.string.zen_mode_action_deactivate
-                        : R.string.zen_mode_action_activate,
-                _unused -> {
-                    checkNotNull(mBackend, "Backend not available!");
-                    if (zenMode.isActive()) {
-                        mBackend.deactivateMode(zenMode);
-                    } else {
-                        if (zenMode.isManualDnd()) {
-                            // if manual DND, potentially ask for or use desired duration
-                            int zenDuration = mDurationHelper.getZenDuration();
-                            switch (zenDuration) {
-                                case Settings.Secure.ZEN_DURATION_PROMPT:
-                                    new EnableDndDialogFragment().show(
-                                            mParent.getParentFragmentManager(), TAG);
-                                    break;
-                                case Settings.Secure.ZEN_DURATION_FOREVER:
-                                    mBackend.activateMode(zenMode, null);
-                                    break;
-                                default:
-                                    mBackend.activateMode(zenMode, Duration.ofMinutes(zenDuration));
-                            }
-                        } else {
-                            mBackend.activateMode(zenMode, null);
-                        }
-                    }
-                });
-    }
-
-    private void updateButtonState(Preference preference, @StringRes int text,
-            View.OnClickListener clickListener) {
-        if (SettingsThemeHelper.isExpressiveTheme(mContext)) {
-            ButtonPreference buttonPreference = (ButtonPreference) preference;
-            buttonPreference.setTitle(text);
-            buttonPreference.setOnClickListener(clickListener);
-        } else {
-            Button button = ((LayoutPreference) preference).findViewById(R.id.activate_mode);
-            button.setText(text);
-            button.setOnClickListener(clickListener);
+        if (!(preference instanceof ZenModeButtonPreference buttonPreference)) {
+            Log.w(TAG, "Unexpected preference type: " + preference);
+            return;
         }
+
+        buttonPreference.setModeActive(zenMode.isActive());
+        buttonPreference.setOnClickListener(_unused -> {
+            checkNotNull(mBackend, "Backend not available!");
+            if (zenMode.isActive()) {
+                mBackend.deactivateMode(zenMode);
+            } else {
+                if (zenMode.isManualDnd()) {
+                    // if manual DND, potentially ask for or use desired duration
+                    int zenDuration = mDurationHelper.getZenDuration();
+                    switch (zenDuration) {
+                        case Settings.Secure.ZEN_DURATION_PROMPT:
+                            new EnableDndDialogFragment().show(
+                                    mParent.getParentFragmentManager(), TAG);
+                            break;
+                        case Settings.Secure.ZEN_DURATION_FOREVER:
+                            mBackend.activateMode(zenMode, null);
+                            break;
+                        default:
+                            mBackend.activateMode(zenMode, Duration.ofMinutes(zenDuration));
+                    }
+                } else {
+                    mBackend.activateMode(zenMode, null);
+                }
+            }
+        });
     }
 }

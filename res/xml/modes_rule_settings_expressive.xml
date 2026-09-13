@@ -29,7 +29,7 @@
     <com.android.settings.notification.modes.ZenModeBlurbPreference
         android:key="mode_blurb" />
 
-    <com.android.settingslib.widget.ButtonPreference
+    <com.android.settings.notification.modes.ZenModeButtonPreference
         android:key="activate"
         android:gravity="center_horizontal"
         settings:buttonPreferenceSize="normal"
