@@ -11614,12 +11614,6 @@
     <!-- Summary for the entrypoint that navigates to the App Data Sharing Updates page. [CHAR LIMIT=130]-->
     <string name="app_data_sharing_updates_summary">Review apps that changed the way they may share your location data</string>
 
-    <!-- Title for the entrypoint that navigates to the App Interaction Access Settings page. [CHAR LIMIT=70]-->
-    <string name="app_interaction_access_settings_title">Agents</string>
-
-    <!-- Summary for the entrypoint that navigates to the App Interaction Access Settings page. [CHAR LIMIT=130]-->
-    <string name="app_interaction_access_settings_summary">Agents that can access info or take actions in apps</string>
-
     <!-- Title for the entrypoint that navigates to the Manage App Interaction Access for specific Agent Settings page. [CHAR LIMIT=70]-->
     <string name="manage_agent_app_interaction_access_settings_title">Automation</string>
     <!-- Summary for the Automation entry in Agent App Info, indicating the number of allowed apps. [CHAR LIMIT=70] -->
