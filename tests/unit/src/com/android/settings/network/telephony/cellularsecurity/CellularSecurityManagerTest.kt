@@ -219,6 +219,114 @@ class CellularSecurityManagerTest {
     }
 
     @Test
+    fun securityTelephonyCallback_onSecurityAlgorithmsChanged_unprotectedEmergencyTimeline() {
+        val listener: SecurityAlgorithmsListener = getCallback() as SecurityAlgorithmsListener
+        val securityAlgorithm = getSecurityAlgorithm(isUnprotectedEmergency = true)
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        val updates = mSecurityManager.getSecurityAlgorithmUpdates(SUB_ID_1)
+        // SparseArray stores key by connectionEvent, so size stays 1 and replaces previous value
+        assertThat(updates).hasSize(1)
+        assertThat(updates[0]).isEqualTo(securityAlgorithm)
+
+        val timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+    }
+
+    @Test
+    fun securityTelephonyCallback_onSecurityAlgorithmsChanged_shouldIgnoreTimelineUpdate() {
+        val listener: SecurityAlgorithmsListener = getCallback() as SecurityAlgorithmsListener
+        var securityAlgorithm =
+            getSecurityAlgorithm(SecurityAlgorithmUpdate.CONNECTION_EVENT_VOLTE_SIP)
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        var timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+
+        securityAlgorithm = getSecurityAlgorithm(SecurityAlgorithmUpdate.CONNECTION_EVENT_VOLTE_RTP)
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+
+        securityAlgorithm = getSecurityAlgorithm(SecurityAlgorithmUpdate.CONNECTION_EVENT_VONR_SIP)
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+
+        securityAlgorithm = getSecurityAlgorithm(SecurityAlgorithmUpdate.CONNECTION_EVENT_VONR_RTP)
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+
+        securityAlgorithm =
+            getSecurityAlgorithm(SecurityAlgorithmUpdate.CONNECTION_EVENT_AS_SIGNALLING_LTE_DRB)
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+
+        securityAlgorithm =
+            getSecurityAlgorithm(SecurityAlgorithmUpdate.CONNECTION_EVENT_AS_SIGNALLING_5G_DRB)
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+
+        val updates = mSecurityManager.getSecurityAlgorithmUpdates(SUB_ID_1)
+        assertThat(updates).hasSize(6)
+    }
+
+    @Test
+    fun securityTelephonyCallback_onSecurityAlgorithmsChanged_subscriptionStateNotNotify() {
+        val listener: SecurityAlgorithmsListener = getCallback() as SecurityAlgorithmsListener
+        val securityAlgorithm =
+            getSecurityAlgorithm(
+                SecurityAlgorithmUpdate.CONNECTION_EVENT_AS_SIGNALLING_LTE,
+                SecurityAlgorithmUpdate.SECURITY_ALGORITHM_EEA1,
+                SecurityAlgorithmUpdate.SECURITY_ALGORITHM_EEA1,
+            )
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        val updates = mSecurityManager.getSecurityAlgorithmUpdates(SUB_ID_1)
+        // SparseArray stores key by connectionEvent, so size stays 1 and replaces previous value
+        assertThat(updates).hasSize(1)
+        assertThat(updates[0]).isEqualTo(securityAlgorithm)
+
+        val timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+    }
+
+    @Test
+    fun securityTelephonyCallback_onSecurityAlgorithmsChanged_subscriptionStateNotify() {
+        val listener: SecurityAlgorithmsListener = getCallback() as SecurityAlgorithmsListener
+        val currentTimeMillis = System.currentTimeMillis()
+        val securityAlgorithm = getSecurityAlgorithm(timeMillis = currentTimeMillis)
+
+        listener.onSecurityAlgorithmsChanged(securityAlgorithm)
+
+        val updates = mSecurityManager.getSecurityAlgorithmUpdates(SUB_ID_1)
+        // SparseArray stores key by connectionEvent, so size stays 1 and replaces previous value
+        assertThat(updates).hasSize(1)
+        assertThat(updates[0]).isEqualTo(securityAlgorithm)
+
+        val timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(1)
+        assertThat(timelines[0].subscriptionId).isEqualTo(SUB_ID_1)
+        assertThat(timelines[0].timestampMillis).isEqualTo(currentTimeMillis)
+    }
+
+    @Test
     fun securityTelephonyCallback_onSecurityAlgorithmsChanged_updatesStateAndTimeline() {
         val listener: SecurityAlgorithmsListener = getCallback() as SecurityAlgorithmsListener
 
@@ -229,6 +337,28 @@ class CellularSecurityManagerTest {
         // SparseArray stores key by connectionEvent, so size stays 1 and replaces previous value
         assertThat(updates).hasSize(1)
         assertThat(updates[0]).isEqualTo(mSecurityUpdate1)
+    }
+
+    @Test
+    fun securityTelephonyCallback_onCellularIdentifierDisclosedChanged_identifierUnknown() {
+        val listener = getCallback() as CellularIdentifierDisclosedListener
+
+        listener.onCellularIdentifierDisclosedChanged(
+            getIdentifier(CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_UNKNOWN)
+        )
+
+        val timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
+    }
+
+    @Test
+    fun securityTelephonyCallback_onCellularIdentifierDisclosedChanged_emergencyIdentifier() {
+        val listener = getCallback() as CellularIdentifierDisclosedListener
+
+        listener.onCellularIdentifierDisclosedChanged(getIdentifier(isEmergency = true))
+
+        val timelines = mSecurityManager.getCellularSecurityTimelines(SUB_ID_1)
+        assertThat(timelines).hasSize(0)
     }
 
     @Test
@@ -274,20 +404,31 @@ class CellularSecurityManagerTest {
 
     private fun getSecurityAlgorithm(
         connectionEvent: Int = 1,
-        encryption: Int = 1,
-        integrity: Int = 1,
+        encryption: Int = 41,
+        integrity: Int = 113,
+        isUnprotectedEmergency: Boolean = false,
+        timeMillis: Long = System.currentTimeMillis(),
     ): SecurityAlgorithmUpdate {
         return SecurityAlgorithmUpdate(
             connectionEvent,
             encryption,
             integrity,
-            false,
-            System.currentTimeMillis(),
+            isUnprotectedEmergency,
+            timeMillis,
         )
     }
 
-    private fun getIdentifier(): CellularIdentifierDisclosure {
-        return CellularIdentifierDisclosure(1, 1, "001001", false, System.currentTimeMillis())
+    private fun getIdentifier(
+        cellularIdentifier: Int = 1,
+        isEmergency: Boolean = false,
+    ): CellularIdentifierDisclosure {
+        return CellularIdentifierDisclosure(
+            1,
+            cellularIdentifier,
+            "001001",
+            isEmergency,
+            System.currentTimeMillis(),
+        )
     }
 
     private fun getNetworkSecurity(

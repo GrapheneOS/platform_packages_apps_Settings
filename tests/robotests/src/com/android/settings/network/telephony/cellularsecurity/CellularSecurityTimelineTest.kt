@@ -67,18 +67,6 @@ class CellularSecurityTimelineTest {
             identifierImsiTimeline.getCellularInfo(context),
         )
 
-        // Validating CellularIdentifierDisclosure object with unknown identifier.
-        val identifierUnknownTimeline =
-            CellularSecurityTimeline(
-                SUB_ID,
-                getIdentifier(CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_UNKNOWN),
-            )
-
-        assertEquals(
-            identifierUnknownTimeline.getCellularInfo(context),
-            context.resources.getString(R.string.cellular_identifier_unknown_recorded),
-        )
-
         // Validating CellularIdentifierDisclosure object with IMEI identifier.
         val identifierImeiTimeline =
             CellularSecurityTimeline(
@@ -121,21 +109,6 @@ class CellularSecurityTimelineTest {
         assertEquals(
             context.resources.getString(R.string.cellular_identifier_suspicious_imsi_recording),
             identifierImsiTimeline.getCellularInfo(context),
-        )
-
-        // Validating CellularIdentifierDisclosure object with unknown identifier.
-        val identifierUnknownTimeline =
-            CellularSecurityTimeline(
-                SUB_ID,
-                getIdentifier(
-                    CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_UNKNOWN,
-                    CellularIdentifierDisclosure.NAS_PROTOCOL_MESSAGE_THREAT_IDENTIFIER_TRUE,
-                ),
-            )
-
-        assertEquals(
-            identifierUnknownTimeline.getCellularInfo(context),
-            context.resources.getString(R.string.cellular_identifier_suspicious_unknown_recording),
         )
 
         // Validating CellularIdentifierDisclosure object with IMEI identifier.

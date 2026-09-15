@@ -405,7 +405,7 @@
   </string-array>
   <string-array name="wifi_hidden_entries">
     <item msgid="342232116597649254">"မရှိ"</item>
-    <item msgid="2163015208097377388">"Yes"</item>
+    <item msgid="2163015208097377388">"ရှိ"</item>
   </string-array>
   <string-array name="autofill_logging_level_entries">
     <item msgid="2263571982739726576">"ပိတ်"</item>

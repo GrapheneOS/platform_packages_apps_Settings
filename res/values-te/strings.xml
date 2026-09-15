@@ -4924,7 +4924,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"మీ బ్యాటరీ మరింత త్వరగా వినియోగించబడవచ్చు. ఇకపై ఈ యాప్ నేపథ్య బ్యాటరీ వినియోగం పరిమితం చేయబడదు."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"మెరుగైన బ్యాటరీ సామర్థ్యం కోసం సిఫార్సు చేయబడింది"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"ఏదీ లేదు"</string>
-    <string name="service_list_preference_none" msgid="1337176615428513517">"ఏదీ వద్దు"</string>
+    <string name="service_list_preference_none" msgid="1337176615428513517">"ఏదీ లేదు"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"ఈ యాప్‌నకు యాప్ వినియోగ డేటాను ఆఫ్ చేయడం వలన మీ వర్క్ ప్రొఫైల్‌లో యాప్స్‌కు సంబంధించిన డేటా వినియోగాన్ని ట్రాక్ చేయకుండా మీ అడ్మిన్‌ను నివారించడం జరగదు"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"ఇతర యాప్‌ల పైన డిస్‌ప్లే"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"ఇతర యాప్‌ల పైన డిస్‌ప్లే"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"కారు"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ఇతరం"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"వాచ్"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"గ్లాసెస్"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"డివైజ్ రకాన్ని ఎంచుకోండి"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"పలు డివైజ్‌లు కనెక్ట్ అయినప్పుడు ఆడియోను రూట్ చేయడంలో డివైజ్ రకాన్ని ఎంచుకోవడం సహాయపడుతుంది"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"నెట్‌వర్క్ డౌన్‌లోడ్ రేట్ పరిమితి"</string>
@@ -6695,8 +6694,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ఇటీవలివి, హోమ్, వెనుకకు."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ఆటోమేటిక్ అన్‌లాక్ అందుబాటులో లేదు"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ఆటోమేటిక్ అన్‌లాక్‌తో కూడిన SIM ప్రొటెక్షన్‌ను ఉపయోగించడానికి స్క్రీన్ లాక్ తప్పనిసరి. మీరు మీ SIMను సురక్షితంగా ఉంచుకోవడానికి ఇప్పటికీ మాన్యువల్ అన్‌లాక్‌ను ఉపయోగించవచ్చు."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"ప్రివ్యూ"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"వాయిస్‌తో ప్రసారం"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"మీ డివైజ్ మైక్రోఫోన్‌తో సమీపంలోని యూజర్‌లకు మీ వాయిస్‌ను ప్రసారం చేయండి"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ప్రైవేట్ ఛానెల్"</string>
@@ -6717,12 +6715,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"బ్లూటూత్ ఆఫ్‌లో ఉంది"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"మీ వాయిస్‌ను మీరు ప్రసారం చేస్తున్నారు"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"లిజనర్‌లు మీ ఫోన్ మైక్ ద్వారా క్యాప్చర్ చేసిన ఆడియోను వినగలరు, కానీ మీ కాల్స్‌ను వినలేరు"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"TalkBackను తాత్కాలికంగా ఆఫ్ చేయండి"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"వాయిస్‌తో ప్రసారాల సమయంలో TalkBackను ఉపయోగించడం సాధ్యం కాదు. ప్రసారాన్ని ప్రారంభించడానికి దాన్ని ఆఫ్ చేయండి."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"ఆఫ్ చేయండి"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> అప్లికేషన్ ఇకపై <xliff:g id="DEVICE_NAME">%2$s</xliff:g>‌ను మేనేజ్ చేయదు"</string>
     <string name="associated_device_title" msgid="846877069350712209">"సెకండరీ డివైజ్‌లు"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"స్క్రీన్ ఆటోమేషన్ వంటి ఫీచర్‌లను కంట్రోల్ చేయండి"</string>

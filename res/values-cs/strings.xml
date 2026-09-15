@@ -1598,7 +1598,7 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"K použití SIM karty není vyžadován PIN"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Odemkněte zařízení, aby bylo možné odemknout SIM kartu"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"K odemknutí SIM karty zadejte PIN"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Pokud chcete zapnout zámek SIM karty, zadejte PIN"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Pokud chcete zapnout ochranu SIM karty, zadejte PIN"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Kde najít kód PIN SIM karty"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Abyste mohli pokračovat, zadejte stávající PIN SIM karty"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Pokud chcete vypnout ochranu SIM karty, zadejte PIN"</string>
@@ -2395,7 +2395,7 @@
     <string name="modifier_keys_picker_title" msgid="244545904150587851">"Vyberte modifikační klávesu"</string>
     <string name="modifier_keys_picker_summary" msgid="739397232249560785">"Vyberte novou klávesu pro <xliff:g id="MODIFIER_KEY_DEFAULT_NAME">%1$s</xliff:g>:"</string>
     <string name="keyboard_a11y_settings" msgid="2564659018555385728">"Přístupnost na fyzické klávesnici"</string>
-    <string name="keyboard_a11y_settings_summary" msgid="1698531156574098722">"Jedním prstem, Opakovaná stisknutí, Myš klávesnicí"</string>
+    <string name="keyboard_a11y_settings_summary" msgid="1698531156574098722">"Jedním prstem, ignorování opakovaných stisknutí, ovládání myši klávesnicí"</string>
     <string name="keyboard_repeat_keys_title" msgid="6346877755243280735">"Opakovat klávesy"</string>
     <string name="keyboard_repeat_keys_timeout_title" msgid="3411871149974652293">"Prodleva před opakováním"</string>
     <string name="keyboard_repeat_keys_increase_delay_desc" msgid="9131810864682287872">"Zvýšit prodlevu"</string>
@@ -4762,7 +4762,7 @@
     <string name="pcc_audit_log_metadata_failed_msg" msgid="7429779582131414950">"Metadata protokolu se nepodařilo načíst"</string>
     <string name="pcc_audit_log_status_failed_msg" msgid="1224398338870702501">"Stav protokolování se nepodařilo aktualizovat"</string>
     <string name="pcc_audit_log_clear_failed_msg" msgid="949446636273093943">"Protokoly se nepodařilo vymazat"</string>
-    <string name="pcc_audit_log_cleared_msg" msgid="480536229407682511">"Záznamy byly smazány"</string>
+    <string name="pcc_audit_log_cleared_msg" msgid="480536229407682511">"Protokoly byly smazány"</string>
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Nejsou k dispozici žádné protokoly"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Přepnout na podrobné protokolování?"</string>
     <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Podrobné protokolování zaznamenává vyčerpávající nezpracovaná data, která můžou zahrnovat citlivé údaje"</string>
@@ -4924,7 +4924,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Baterie se může vybíjet rychleji. Aplikace již nebude mít zakázáno využívat baterii na pozadí."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Doporučeno k zajištění delší výdrže baterie"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Žádná"</string>
-    <string name="service_list_preference_none" msgid="1337176615428513517">"Žádné"</string>
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Žádná"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"I když této aplikaci vypnete přístup k informacím o využití, administrátor bude moci i nadále sledovat využití aplikací ve vašem pracovním profilu"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Zobrazení přes jiné aplikace"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Zobrazení přes jiné aplikace"</string>

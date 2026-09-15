@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ਕਾਰ"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ਹੋਰ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ਘੜੀ"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"ਸਮਾਰਟ ਗਲਾਸ"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ਡੀਵਾਈਸ ਦੀ ਕਿਸਮ ਚੁਣੋ"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"ਡੀਵਾਈਸ ਦੀ ਕਿਸਮ ਚੁਣਨ ਨਾਲ ਇੱਕ ਤੋਂ ਵੱਧ ਡੀਵਾਈਸਾਂ ਦੇ ਕਨੈਕਟ ਹੋਣ \'ਤੇ ਆਡੀਓ ਨੂੰ ਰੂਟ ਕਰਨ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ਨੈੱਟਵਰਕ ਡਾਊਨਲੋਡ ਦਰ ਸੀਮਾ"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ਹਾਲੀਆ, ਹੋਮ, ਪਿੱਛੇ।"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ਸਵੈਚਲਿਤ ਅਣਲਾਕ ਕਰਨ ਦੀ ਸੁਵਿਧਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ਸਵੈਚਲਿਤ ਅਣਲਾਕ ਨਾਲ ਸਿਮ ਸੁਰੱਖਿਆ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ ਸਕ੍ਰੀਨ ਲਾਕ ਲੋੜੀਂਦਾ ਹੈ। ਤੁਸੀਂ ਹਾਲੇ ਵੀ ਆਪਣੇ ਸਿਮ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨ ਲਈ ਹੱਥੀਂ ਅਣਲਾਕ ਕਰਨ ਦੀ ਸੁਵਿਧਾ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੇ ਹੋ।"</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"ਪੂਰਵ-ਝਲਕ ਦੇਖੋ"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"ਅਵਾਜ਼ੀ ਪ੍ਰਸਾਰਨ"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"ਆਪਣੇ ਡੀਵਾਈਸ ਦੇ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਨਾਲ ਆਪਣੀ ਅਵਾਜ਼ ਨੂੰ ਨਜ਼ਦੀਕੀ ਵਰਤੋਂਕਾਰਾਂ ਤੱਕ ਪ੍ਰਸਾਰਿਤ ਕਰੋ"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ਪ੍ਰਾਈਵੇਟ ਚੈਨਲ"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ਬਲੂਟੁੱਥ ਬੰਦ ਹੈ"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"ਤੁਸੀਂ ਆਪਣੀ ਅਵਾਜ਼ ਪ੍ਰਸਾਰਿਤ ਕਰ ਰਹੇ ਹੋ"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"ਸਰੋਤੇ ਤੁਹਾਡੇ ਫ਼ੋਨ ਮਾਈਕ ਵੱਲੋਂ ਕੈਪਚਰ ਕੀਤੀ ਆਡੀਓ ਨੂੰ ਸੁਣ ਸਕਦੇ ਹਨ, ਪਰ ਤੁਹਾਡੀਆਂ ਕਾਲਾਂ ਨੂੰ ਨਹੀਂ"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Talkback ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਬੰਦ ਕਰੋ"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"ਅਵਾਜ਼ੀ ਪ੍ਰਸਾਰਨਾਂ ਦੌਰਾਨ TalkBack ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ। ਪ੍ਰਸਾਰਨ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਇਸਨੂੰ ਬੰਦ ਕਰੋ।"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"ਬੰਦ ਕਰੋ"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"ਐਪਲੀਕੇਸ਼ਨ <xliff:g id="APP_NAME">%1$s</xliff:g> ਹੁਣ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ਦਾ ਪ੍ਰਬੰਧਨ ਨਹੀਂ ਕਰੇਗੀ"</string>
     <string name="associated_device_title" msgid="846877069350712209">"ਸੰਬੰਧਿਤ ਡੀਵਾਈਸ"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਵਰਗੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਕੰਟਰੋਲ ਕਰੋ"</string>

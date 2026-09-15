@@ -1559,7 +1559,7 @@
     <string name="convert_to_esim_summary" msgid="179303374667673353">"No se puede quitar la eSIM de este dispositivo"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Si proteges tu tarjeta SIM con un PIN, esta se bloqueará cuando la quites, reinicies el dispositivo o restablezcas la configuración de fábrica. Según la configuración predeterminada, cuando desbloquees el dispositivo, este desbloqueará automáticamente la tarjeta SIM.\n\nTambién puedes elegir desbloquearla de forma manual con un PIN. La protección manual también está disponible para las eSIM.\n\nPuedes realizar llamadas de emergencia incluso si la SIM está bloqueada."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Cambiar el PIN de la SIM"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"Cambia el PIN de la SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Establece un nuevo PIN para tu tarjeta SIM"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN de tarjeta SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Bloquear SIM"</string>
@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Consultar el PIN de la SIM"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Consulta el PIN que estableció tu dispositivo"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Tu SIM ahora está protegida"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"Tu SIM está protegida con el PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPuedes consultarlo en cualquier momento en la configuración de protección de la SIM. Se recomienda que también guardes una copia escrita en un lugar seguro, en caso de que no tengas acceso a tu dispositivo.\n\nTambién puedes guardar el PIN de la SIM en tu Administrador de contraseñas. Ten en cuenta que se te pedirá que guardes el PIN como contraseña para la Configuración y que deberás copiarlo cuando lo necesites."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"Tu SIM está protegida con el PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPuedes consultarlo en cualquier momento en la configuración de protección de la SIM. Se recomienda que también guardes una copia escrita en un lugar seguro, en caso de que no tengas acceso a tu dispositivo.\n\nTambién puedes guardar el PIN de la SIM en tu administrador de contraseñas. Ten en cuenta que se te pedirá que guardes el PIN como contraseña para la Configuración y que deberás copiarlo cuando lo necesites."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"No se pudo obtener el PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN de la SIM de <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nNo compartas este PIN con nadie."</string>
@@ -2743,7 +2743,7 @@
     <string name="accessibility_display_inversion_preference_intro_text" msgid="1159663288481145318">"La inversión de colores oscurece las pantallas claras. También aclara las pantallas oscuras."</string>
     <string name="accessibility_display_inversion_preference_subtitle" msgid="8748527808247125417">"&lt;b&gt;Ten en cuenta lo siguiente:&lt;/b&gt;&lt;br/&gt; &lt;ol&gt; &lt;li&gt; Se modificarán los colores del contenido multimedia y las imágenes.&lt;/li&gt; &lt;li&gt; La inversión de colores funciona en todas las apps.&lt;/li&gt; &lt;li&gt; Para mostrar un fondo oscuro, se puede usar el tema oscuro.&lt;/li&gt; &lt;/ol&gt;"</string>
     <string name="accessibility_action_label_panel_slice" msgid="1313725957071602932">"ingresar a la configuración"</string>
-    <string name="accessibility_autoclick_preference_title" msgid="6755104969672994014">"Clic automático (tiempo de permanencia)"</string>
+    <string name="accessibility_autoclick_preference_title" msgid="6755104969672994014">"Clic automático (tiempo de inactividad)"</string>
     <string name="accessibility_autoclick_about_title" msgid="152923024405552594">"Clic aut. (tiempo de permanencia)"</string>
     <string name="accessibility_autoclick_footer_learn_more_content_description" msgid="7056189627042350691">"Más información sobre el clic automático (tiempo de permanencia)"</string>
     <string name="accessibility_autoclick_intro_text" msgid="8959680635470639347">"Puedes configurar un mouse conectado para que haga clic automáticamente cuando el cursor deje de moverse durante un tiempo determinado"</string>
@@ -2759,8 +2759,8 @@
     <string name="accessibility_autoclick_shorter_desc" msgid="7631013255724544348">"Más corto"</string>
     <string name="accessibility_autoclick_longer_desc" msgid="2566025502981487443">"Más largo"</string>
     <string name="accessibility_autoclick_seekbar_desc" msgid="8363959277814621118">"Tiempo de clic automático"</string>
-    <string name="accessibility_autoclick_main_switch_title" msgid="1968409462935503999">"Usar clic automático (tiempo de permanencia)"</string>
-    <string name="accessibility_autoclick_shortcut_title" msgid="5337438503429302081">"Atajo al clic automático"</string>
+    <string name="accessibility_autoclick_main_switch_title" msgid="1968409462935503999">"Usar clic automático (tiempo de inactividad)"</string>
+    <string name="accessibility_autoclick_shortcut_title" msgid="5337438503429302081">"Acceso directo al clic automático"</string>
     <string name="autoclick_delay_before_click_title" msgid="4625722241966706931">"Tiempo de espera antes del clic"</string>
     <string name="autoclick_delay_before_click_summary" msgid="3685183305849901339">"Establece el tiempo que tarda en hacer clic después de que el cursor deja de moverse"</string>
     <string name="autoclick_cursor_area_size_title" msgid="8988239939645854279">"Área de clic"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automóvil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Otro"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Reloj"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Lentes"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Selecciona un tipo de dispositivo"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Selecciona un tipo de dispositivo para enrutar el audio cuando haya varios dispositivos conectados"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Límite de tasa de descarga de la red"</string>
@@ -6491,7 +6490,7 @@
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Más información"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Aunque estos parámetros de configuración estén desactivados, es posible que se apliquen otros parámetros de la cuenta."</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"Ingresa el PIN de controles parentales"</string>
-    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Verifica que eres madre o padre"</string>
+    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Verifica que eres la madre o el padre"</string>
     <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"Ingresa tu PIN de controles parentales"</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"Establece un PIN para el control parental"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"Establece un nuevo PIN de control parental"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recientes, Pantalla principal, Atrás."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"El desbloqueo automático no está disponible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Se requiere un bloqueo de pantalla para usar la protección de la SIM con desbloqueo automático. Aún puedes usar el desbloqueo manual para proteger tu SIM."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Vista previa"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Transmisión de voz"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Transmite tu voz a los usuarios cercanos con el micrófono de tu dispositivo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privado"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desactivado"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Estás transmitiendo tu voz"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Las personas pueden escuchar el audio capturado por el micrófono de tu teléfono, pero no tus llamadas"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Desactivar TalkBack temporalmente"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"No se puede usar TalkBack durante las transmisiones de voz. Desactívalo para comenzar a transmitir."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Desactivar"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"La aplicación <xliff:g id="APP_NAME">%1$s</xliff:g> ya no administrará <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Dispositivos complementarios"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Controla funciones como la automatización de pantalla"</string>

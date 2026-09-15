@@ -1591,14 +1591,14 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Angalia PIN ya SIM"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Angalia PIN iliyowekwa na kifaa chako"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM yako sasa inalindwa"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM yako inalindwa kwa kutumia PIN ya <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nUnaweza kuangalia PIN hiyo wakati wowote katika mipangilio ya ulinzi wa SIM. Inapendekezwa pia uhifadhi nakala iliyoandikwa katika mahali salama, iwapo hutaweza kufikia kifaa chako.\n\nUnaweza pia kuhifadhi PIN ya SIM kwenye kidhibiti chako cha manenosiri. Kumbuka kuwa utaombwa uhifadhi PIN kama nenosiri katika Mipangilio na utahitaji kunakili PIN hiyo ukitaka kuitumia."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM yako inalindwa kwa kutumia PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nUnaweza kuona PIN hiyo wakati wowote katika mipangilio ya ulinzi wa SIM. Inapendekezwa pia uhifadhi nakala uliyoandika mahali salama, endapo hutaweza kufikia kifaa chako.\n\nUnaweza pia kuhifadhi PIN ya SIM kwenye kidhibiti chako cha manenosiri. Kumbuka kuwa utaombwa uhifadhi PIN kama nenosiri la Mipangilio na utahitaji kunakili PIN hiyo ukitaka kuitumia."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Imeshindwa kupata PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN ya SIM ya <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nUsimruhusu mtu yeyote afikie PIN hii."</string>
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Huhitaji PIN ili utumie SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Fungua kifaa ili ufungue SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Weka PIN ili ufungue SIM"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Weka PIN ili uwashe huduma ya ulinzi wa SIM"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Weka PIN ili uwashe ulinzi wa SIM"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Sehemu ilipo PIN ya SIM yako"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Weka PIN ya SIM unayotumia sasa ili uendelee"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Weka PIN ili uzime ulinzi wa SIM"</string>
@@ -6359,7 +6359,7 @@
     <string name="audio_streams_dialog_control_volume" msgid="7615062686016713544">"Mtiririko wa maudhui ya sauti utacheza kwenye <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Tumia kifaa hiki kudhibiti sauti."</string>
     <string name="audio_streams_dialog_cannot_listen" msgid="4432257183698209966">"Imeshindwa kusikiliza mtiririko wa maudhui ya sauti"</string>
     <string name="audio_streams_dialog_default_device" msgid="6159800303379303266">"imeunganisha vipokea sauti vya kichwani vinavyooana"</string>
-    <string name="audio_streams_activity_title" msgid="6766869545769831935">"Mitiririko ya maudhui ya sauti"</string>
+    <string name="audio_streams_activity_title" msgid="6766869545769831935">"Mitiririko ya sauti"</string>
     <string name="audio_streams_no_password_summary" msgid="8976357323034830144">"Hakuna nenosiri"</string>
     <string name="audio_streams_dialog_learn_more" msgid="6711241053442211345">"Pata maelezo zaidi"</string>
     <string name="audio_streams_dialog_cannot_play" msgid="1358828316927479091">"Imeshindwa kucheza mtiririko huu wa maudhui ya sauti kwenye <xliff:g id="DEVICE_NAME">%1$s</xliff:g>."</string>

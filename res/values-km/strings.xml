@@ -6380,13 +6380,13 @@
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"ដើម្បីស្ដាប់ <xliff:g id="STREAM_NAME">%1$s</xliff:g> អ្នកផ្សេងទៀតអាចភ្ជាប់កាសដែលត្រូវគ្នាទៅនឹងឧបករណ៍ Android របស់ពួកគេ។ បន្ទាប់មកពួកគេអាចស្កេនកូដ QR នេះបាន។"</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"ស្ដាប់ការផ្សាយ Auracast"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"បិទការស្ដាប់សំឡេងរួមគ្នា ដើម្បីស្វែងរកការផ្សាយជាសំឡេង"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"ស្វែងរកការចាក់សំឡេងលើអ៊ីនធឺណិត"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"ស្វែងរកការផ្សាយជាសំឡេងលើអ៊ីនធឺណិត"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"ស្ដាប់​ឧបករណ៍​ដែល​កំពុងបើកការ​ស្ដាប់​សំឡេងរួមគ្នា ឬ​ស្ដាប់​ការ​ផ្សាយ Auracast ដែល​នៅ​ជិត​នោះ"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"ឧបករណ៍សំឡេងរបស់អ្នក"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"ភ្ជាប់កាសដែលត្រូវគ្នា"</string>
-    <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"ការចាក់សំឡេងលើអ៊ីនធឺណិតដែលនៅជិត"</string>
+    <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"ការផ្សាយសំឡេងលើអ៊ីនធឺណិតដែលនៅជិត"</string>
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"ស្កេនកូដ QR"</string>
-    <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"ចាប់ផ្ដើមស្ដាប់ដោយការស្កេនកូដ QR របស់ការចាក់"</string>
+    <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"ចាប់ផ្ដើមស្ដាប់ដោយការស្កេនកូដ QR របស់ការផ្សាយ"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"ស្ដាប់ការចាក់"</string>
     <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"ស្កេនកូដ QR ការចាក់សំឡេងលើអ៊ីនធឺណិត ដើម្បីស្ដាប់ជាមួយ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_streams_main_page_password_dialog_cannot_edit" msgid="9020898619297520153">"មិន​អាច​កែ​ពាក្យ​សម្ងាត់​ពេល​កំពុងស្ដាប់រួមគ្នាបានទេ។ ដើម្បីផ្លាស់ប្ដូរពាក្យសម្ងាត់ សូមបិទការស្ដាប់សំឡេងរួមគ្នាជាមុនសិន។"</string>

@@ -156,13 +156,6 @@ class CellularSecurityTimeline(val subscriptionId: Int, private val securityInfo
 
         val stringResId =
             when (identifier.cellularIdentifier) {
-                CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_UNKNOWN ->
-                    if (isSuspicious) {
-                        R.string.cellular_identifier_suspicious_unknown_recording
-                    } else {
-                        R.string.cellular_identifier_unknown_recorded
-                    }
-
                 CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_IMSI ->
                     if (isSuspicious) {
                         R.string.cellular_identifier_suspicious_imsi_recording

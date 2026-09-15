@@ -1561,13 +1561,13 @@
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIMi lukustamine"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIMi PIN-koodi muutmine"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Määrake oma SIM-kaardile uus PIN-kood"</string>
-    <string name="sim_enter_pin" msgid="8235202785516053253">"SIM-kaardi PIN-kood"</string>
+    <string name="sim_enter_pin" msgid="8235202785516053253">"SIM-i PIN-kood"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Lukustage SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Avage SIM"</string>
     <string name="sim_enter_old" msgid="6882545610939674813">"SIM-kaardi vana PIN-kood"</string>
     <string name="sim_enter_new" msgid="9010947802784561582">"SIM-kaardi uus PIN-kood"</string>
     <string name="sim_reenter_new" msgid="6131418271490374263">"Sisestage uus PIN-kood uuesti."</string>
-    <string name="sim_change_pin" msgid="1104103818545005448">"SIM-kaardi PIN-kood"</string>
+    <string name="sim_change_pin" msgid="1104103818545005448">"SIM-i PIN-kood"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Sisestage 4–8-numbriline PIN-kood"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN-koodid ei kattu"</string>
     <string name="sim_change_succeeded" msgid="2959530013369404100">"SIM-kaardi PIN-koodi muudeti."</string>
@@ -1601,7 +1601,7 @@
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM-luku sisselülitamiseks sisestage PIN-kood"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Kust leida oma SIM-i PIN-koodi?"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Jätkamiseks sisestage oma SIM-i praegune PIN-kood."</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Lisa PIN-kood SIM-luku väljalülitamiseks"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"SIM-luku väljalülitamiseks sisestage PIN-kood"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Kasuta operaatori vaikeseadet"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Valige SIM-kaardi kaitse režiim"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Käsitsi avamine"</string>
@@ -1616,12 +1616,12 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Sisestage SIM-i PIN-kood uuesti"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-koodid ei ühti."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Vale PIN-kood. Jäänud on # katse.}other{Vale PIN-kood. Jäänud on # katset.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Sisestage oma SIM-i PIN-kood."</string>
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Sisestage oma SIM-i PIN-kood"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Jäänud on # katse}other{Jäänud on # katset}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Jätkamiseks sisestage oma SIM-i PIN-kood (jäänud on # katse).}other{Jätkamiseks sisestage oma SIM-i PIN-kood (jäänud on # katset).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Uus SIMi PIN-kood"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Uus SIMi PIN-kood uuesti"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Sisestage oma praegune SIM-i PIN-kood."</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Sisestage kehtiv SIM-i PIN-kood"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Esimene SIM-kaardi pesa"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Teine SIM-kaardi pesa"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM-i PIN-kood lähtestati eelmisele PIN-koodile."</string>
@@ -6187,7 +6187,7 @@
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Rakendused, mis installiti rohkem kui # kuu tagasi}other{Rakendused, mis installiti rohkem kui # kuud tagasi}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"Ennetav abi"</string>
     <string name="personal_context_title" msgid="3572588451312430079">"Kasuta soovituste jaoks rakenduse sisu"</string>
-    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Lubage sellel rakendusel jagada ennetava abiga ekraanil kuvatavat sisu ja märguandeid, et saada soovitusi."</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"Lubage sellel rakendusel jagada ennetava abiga ekraanil kuvatavat sisu ja märguandeid, et saada soovitusi"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Kuvasuhe"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Kui rakendus ei ole teie seadme <xliff:g id="DEVICE_NAME">%1$s</xliff:g> jaoks optimeeritud, valige rakenduse vaatamiseks uus kuvasuhe"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Kui rakendus ei ole teie seadme <xliff:g id="DEVICE_NAME">%1$s</xliff:g> jaoks optimeeritud, valige rakenduse vaatamiseks uus kuvasuhe. Teatud kuvasuhete korral ei pruugita mõningaid rakendusi optimeerida."</string>
@@ -6476,8 +6476,8 @@
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# tund, pühkige üles või alla, et tundide väärtust muuta}other{# tundi, pühkige üles või alla, et tundide väärtust muuta}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# minut, pühkige üles või alla, et minutite väärtust muuta}other{# minutit, pühkige üles või alla, et minutite väärtust muuta}}"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Rakenduse üksikasjad"</string>
-    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Nende rakenduse seadete muudatused rakenduvad ainult selles seadmes"</string>
-    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Süsteemirakendused on alati saadaval ja neile ei saa määrata ajapiiranguid ega neid blokeerida"</string>
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Rakenduse nende seadete muudatused rakenduvad ainult selles seadmes."</string>
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Süsteemirakendused on alati saadaval ja neile ei saa määrata ajapiiranguid ega neid blokeerida."</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Veebisisu filtrid"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"veebisaidi filtrid, blokeeri saidid, brauseri filtrid, blokeeri vulgaarsed saidid, saitide filtreerimine, blokeeri otsingutulemused, vulgaarsete otsingutulemuste filtreerimine, sisupiirangud"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Veebisaidid"</string>
@@ -6491,7 +6491,7 @@
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Kui need seaded on välja lülitatud, võivad muud konto seaded siiski kehtida."</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"Sisestage vanemliku järelevalve PIN-kood"</string>
     <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Vanema kinnitamine"</string>
-    <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"Vanemliku järelevalve PIN-koodi sisestamine"</string>
+    <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"Sisestage vanemliku järelevalve PIN-kood."</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"Vanemliku järelevalve PIN-koodi seadistamine"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"Uue vanemliku järelevalve PIN-koodi määramine"</string>
     <string name="supervision_confirm_your_pin_header" msgid="1560013211840245690">"Vanemliku järelevalve PIN-koodi kinnitamine"</string>
@@ -6757,7 +6757,7 @@
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Ennetav abi"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Isikupärastatud soovitused õigel ajal"</string>
     <string name="personal_context_settings_summary" msgid="9191666604626251274">"Ennetava abi abil saate õigel ajal isikupärastatud soovitusi. Ennetav abi pääseb juurde järgmisele teabele."</string>
-    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Mis on teie ekraanil?"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Teie ekraanil kuvatav sisu"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Märguanded"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Asukoht"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Lisateave ennetavat abi kasutavate funktsioonide kohta"</string>
@@ -6765,7 +6765,7 @@
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Seade peab ennetava abi funktsiooni toetama."</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Ennetav abi pole selles seadmes saadaval."</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Kasuta soovituste jaoks rakenduse sisu"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Valige, millised rakendused saavad ennetava abiga soovituste saamiseks ekraanisisu ja märguandeid jagada."</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Valige, millised rakendused saavad soovituste saamiseks ennetava abiga ekraanisisu ja märguandeid jagada."</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Assistendi rakendused"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Digitaalse assistendi vaikerakendus"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Muutke oma digitaalset vaikeassistenti."</string>

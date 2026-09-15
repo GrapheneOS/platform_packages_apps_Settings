@@ -48,6 +48,7 @@ class CellularSecurityManager private constructor(context: Context) {
     private val mSubscriptionManager = context.getSystemService(SubscriptionManager::class.java)
     private val mTelephonyManager = context.getSystemService(TelephonyManager::class.java)
     private val mListenerList = mutableListOf<SecurityTelephonyCallback>()
+    private val mSubscriptionState = mutableMapOf<Int, SubscriptionState>()
     private val mLock = Any()
 
     init {
@@ -112,6 +113,7 @@ class CellularSecurityManager private constructor(context: Context) {
     fun clear() {
         securityAlgorithmSparseArray.clear()
         securityTimelineSparseArray.clear()
+        mSubscriptionState.clear()
     }
 
     @VisibleForTesting
@@ -142,6 +144,15 @@ class CellularSecurityManager private constructor(context: Context) {
             securityAlgorithmSparseArray.getOrPut(subId) { SparseArray() }
         algorithmUpdateSparseArray.put(update.connectionEvent, update)
 
+        if (shouldIgnoreUpdate(update)) {
+            return
+        }
+
+        val subState = mSubscriptionState.getOrPut(subId) { SubscriptionState() }
+        if (subState.update(update) == SubscriptionState.NULL_CIPHER_STATE_ENCRYPTED) {
+            return
+        }
+
         val timelineList =
             securityTimelineSparseArray.getOrPut(subId) {
                 EvictingQueue.create(MAX_TIMELINE_EVENTS)
@@ -149,11 +160,43 @@ class CellularSecurityManager private constructor(context: Context) {
         timelineList.add(CellularSecurityTimeline(subId, update))
     }
 
+    /** Returns whether the update should be dropped and the monitoring state left unchanged. */
+    private fun shouldIgnoreUpdate(update: SecurityAlgorithmUpdate): Boolean {
+        // Ignore emergencies.
+        if (update.isUnprotectedEmergency) {
+            return true
+        }
+        when (update.connectionEvent) {
+            // Ignore non-link layer protocols. Monitoring is only looking for data exposed
+            // over-the-air so only the link layer protocols are tracked. Higher-level protocols can
+            // protect data further into the network but that is out of scope.
+            SecurityAlgorithmUpdate.CONNECTION_EVENT_VOLTE_SIP,
+            SecurityAlgorithmUpdate.CONNECTION_EVENT_VOLTE_RTP,
+            SecurityAlgorithmUpdate.CONNECTION_EVENT_VONR_SIP,
+            SecurityAlgorithmUpdate.CONNECTION_EVENT_VONR_RTP,
+            // Ignore DRB updates until we have more data about their flakiness b/459136228
+            SecurityAlgorithmUpdate.CONNECTION_EVENT_AS_SIGNALLING_LTE_DRB,
+            SecurityAlgorithmUpdate.CONNECTION_EVENT_AS_SIGNALLING_5G_DRB -> return true
+            else -> return false
+        }
+    }
+
     /** Adds a cellular identifier disclosure update. */
     private fun updateCellularIdentifierDisclosed(
         subId: Int,
         disclosure: CellularIdentifierDisclosure,
     ) {
+        // Will not show the cellularIdentifier if identifier is unknown.
+        if (
+            disclosure.cellularIdentifier ==
+                CellularIdentifierDisclosure.CELLULAR_IDENTIFIER_UNKNOWN
+        ) {
+            return
+        }
+        // Will not show if this cellularIdentifier happened in service of an emergency.
+        if (disclosure.isEmergency) {
+            return
+        }
         val timelineList =
             securityTimelineSparseArray.getOrPut(subId) {
                 EvictingQueue.create(MAX_TIMELINE_EVENTS)

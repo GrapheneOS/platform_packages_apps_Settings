@@ -668,7 +668,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"プライバシー"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"仕事用プロファイル"</string>
     <string name="private_space_title" msgid="1752064212078238723">"プライベート スペース"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"別個のスペースを使用すると、デバイスを共有している場合でもアプリを非表示にできます"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"別個のスペースを作成すると、デバイスを共有している場合でもアプリを非表示にできます"</string>
     <string name="private_space_description" msgid="4059594203775816136">"非表示またはロックできる個別のスペースにプライベート アプリを保持できます"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"プライベート スペースの作成には、管理者の許可とプロファイル作成枠の空きが必要です"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"管理者がプライベート スペースの作成を無効にしています"</string>
@@ -1590,7 +1590,7 @@
     <string name="sim_enrollment_failed" msgid="342422651961251317">"登録できませんでした"</string>
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM PIN を表示"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"デバイスで設定された PIN を表示します"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM が保護されました"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM は保護されています"</string>
     <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM は PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> で保護されています。\n\nPIN は SIM 保護の設定でいつでも確認できます。デバイスにアクセスできない場合に備えて、SIM PIN を安全な場所にメモしておくことをおすすめします。\n\nSIM PIN はパスワード マネージャーに保存することもできます。なお、PIN は「設定」のパスワードとして保存するよう求められます。必要になった場合は、保存した PIN をコピーしてお使いください。"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN を取得できませんでした"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM PIN"</string>
@@ -2528,7 +2528,7 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"サービス ディスカバリを強制的に実行する"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"GATT データベースを無線（OTA）ログに記録します"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"主に視覚障害者を対象としたスクリーンリーダー ツールです"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"主に視覚障がい者を対象としたスクリーンリーダー ツールです"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"画面上の項目をタップすると、読み上げます"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"字幕の設定"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"字幕の設定について"</string>
@@ -4268,7 +4268,7 @@
     <string name="conversation_onboarding_summary" msgid="2484845363368486941">"会話の優先度を高く設定したり、設定を変更したりすると、ここに表示されます。\n\n会話の設定を変更するには: \n画面の上から下にスワイプし、プルダウン シェードを開いて、会話を長押しします。"</string>
     <string name="notification_importance_min_title" msgid="7676541266705442501">"最小化"</string>
     <string name="notification_importance_high_title" msgid="394129291760607808">"ポップアップ"</string>
-    <string name="notification_silence_title" msgid="4085829874452944989">"マナー"</string>
+    <string name="notification_silence_title" msgid="4085829874452944989">"サイレント"</string>
     <string name="notification_alert_title" msgid="1632401211722199217">"デフォルト"</string>
     <string name="allow_interruption" msgid="5237201780159482716">"割り込みを許可"</string>
     <string name="allow_interruption_summary" msgid="9044131663518112543">"音やバイブレーションによる通知、または画面のポップアップ通知をアプリに許可します"</string>

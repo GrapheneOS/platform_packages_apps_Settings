@@ -1598,10 +1598,10 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Δεν απαιτείται PIN για χρήση της SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Ξεκλειδώστε τη συσκευή για να ξεκλειδώσετε τη SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Εισαγάγετε PIN για ξεκλείδωμα της SIM"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Εισαγάγετε PIN για ενεργοποίηση κλειδώματος SIM"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Εισαγάγετε PIN για ενεργοποίηση προστασίας SIM"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Πού μπορείτε να βρείτε το PIN της SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Εισαγάγετε το τρέχον PIN της SIM για να συνεχίσετε"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"PIN για απενεργοποίηση κλειδώματος SIM"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"PIN για απενεργοποίηση προστασίας SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Χρήση προεπιλογής εταιρείας κινητής τηλεφωνίας"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Επιλογή λειτουργίας προστασίας SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Μη αυτόματο ξεκλείδωμα"</string>
@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Εισαγάγετε το PIN της SIM για να συνεχίσετε (απομένει # προσπάθεια).}other{Εισαγάγετε το PIN της SIM για να συνεχίσετε (απομένουν # προσπάθειες).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Εισαγάγετε το νέο PIN της SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Εισαγάγετε ξανά το νέο PIN της SIM"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Εισαγάγετε το τρέχον PIN της SIM"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Εισαγάγετε το τρέχον PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Υποδοχή πρώτης κάρτας SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Υποδοχή δεύτερης κάρτας SIM"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Έγινε επαναφορά του PIN της SIM στο προηγούμενο PIN"</string>
@@ -4923,7 +4923,7 @@
     <string name="ignore_optimizations_off" msgid="9186557038453586295">"Βελτιστοποίηση"</string>
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Η μπαταρία σας μπορεί να εξαντλείται πιο γρήγορα. Θα επιτρέπεται πλέον η χρήση μπαταρίας στο παρασκήνιο από την εφαρμογή."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Συνιστάται για μεγαλύτερη διάρκεια μπαταρίας"</string>
-    <string name="app_list_preference_none" msgid="1635406344616653756">"Κανένα"</string>
+    <string name="app_list_preference_none" msgid="1635406344616653756">"Καμία"</string>
     <string name="service_list_preference_none" msgid="1337176615428513517">"Καμία"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Η απενεργοποίηση των δεδομένων χρήσης εφαρμογής γι\' αυτή την εφαρμογή δεν αποτρέπει τον διαχειριστή σας από την παρακολούθηση της χρήσης δεδομένων για εφαρμογές στο προφίλ εργασίας σας"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Εμφάνιση πάνω σε άλλες εφαρμογές"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Αυτοκίνητο"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Άλλο"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ρολόι"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Γυαλιά"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Επιλογή τύπου συσκευής"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Η επιλογή ενός τύπου συσκευής βοηθάει στη δρομολόγηση του ήχου όταν είναι συνδεδεμένες πολλές συσκευές"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Όριο ρυθμού λήψης δικτύου"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Πρόσφατα, Αρχική, Πίσω."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Το αυτόματο ξεκλείδωμα δεν είναι διαθέσιμο"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Για τη χρήση της προστασίας SIM με αυτόματο ξεκλείδωμα, απαιτείται κλείδωμα οθόνης. Μπορείτε ακόμα να χρησιμοποιήσετε το μη αυτόματο ξεκλείδωμα για να προστατεύσετε τη SIM."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Προεπισκόπηση"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Μετάδοση φωνής"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Μεταδώστε τη φωνή σας σε χρήστες που βρίσκονται σε κοντινή απόσταση με το μικρόφωνο της συσκευής σας"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Ιδιωτικό κανάλι"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"To Bluetooth είναι ανενεργό"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Μεταδίδετε τη φωνή σας"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Οι ακροατές ακούν ήχο από το μικρόφωνό σας, αλλά όχι τις κλήσεις σας"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Προσωρινή απενεργοποίηση του TalkBack"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Δεν είναι δυνατή η χρήση του TalkBack κατά τη διάρκεια μεταδόσεων φωνής. Απενεργοποιήστε το για να ξεκινήσετε τη μετάδοση."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Απενεργοποίηση"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Η εφαρμογή <xliff:g id="APP_NAME">%1$s</xliff:g> δεν θα διαχειρίζεται πλέον τη συσκευή <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Συνοδευτικές συσκευές"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Έλεγχος λειτουργιών όπως ο αυτοματισμός οθόνης"</string>

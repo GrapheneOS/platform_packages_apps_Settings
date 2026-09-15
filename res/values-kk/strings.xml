@@ -1577,7 +1577,7 @@
     <string name="sim_enter_continue" msgid="3152994480567589915">"Жалғастыру"</string>
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Растау"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Бас тарту"</string>
-    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"PIN кодын Password Manager-ге сақтау"</string>
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"PIN кодын құпия сөз менеджеріне сақтау"</string>
     <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"SIM картасының PIN коды сақталды."</string>
     <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"Password Manager қажет."</string>
     <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"SIM картасының PIN коды сақталмады."</string>
@@ -1616,12 +1616,12 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM картаңыздың PIN кодын қайта енгізіңіз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN кодтары сәйкес келмейді."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN коды қате. # мүмкіндік қалды.}other{PIN коды қате. # мүмкіндік қалды.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"SIM картасының PIN кодын енгізіңіз"</string>
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"SIM PIN кодын енгізіңіз"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# мүмкіндік қалды.}other{# мүмкіндік қалды.}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Жалғастыру үшін SIM картасының PIN кодын енгізіңіз (# мүмкіндік қалды).}other{Жалғастыру үшін SIM картасының PIN кодын енгізіңіз (# мүмкіндік қалды).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Жаңа SIM PIN кодын енгізіңіз"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Жаңа SIM PIN кодын қайта енгізіңіз"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"SIM картаңыздың қолданыстағы PIN кодын енгізіңіз"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Қазіргі SIM PIN кодын енгізіңіз"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Бірінші SIM картасының ұясы"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Екінші SIM картасының ұясы"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM картасының PIN кодына бұрынғы PIN коды қайта орнатылды."</string>
@@ -4739,7 +4739,7 @@
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Жою"</string>
     <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Деректерді тіркеуді пайдалану"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"PCC деректерді жеке өңдейді.\nЖурнал ЖИ дерегін тексеруге мүмкіндік береді.\n\n"<annotation id="url">"PCC туралы толық ақпарат"</annotation></string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core деректерді құрылғыдағы арнайы бөлек жерде өңдейді. Бөлісетін деректі өзіңіз басқарасыз.\nДеректерді журналға тіркеу ЖИ функцияларын істету үшін бұл кеңістіктен шыққан деректі тексеру мүмкіндігін береді.\n\n "<annotation id="url">"Private Compute Core туралы толық ақпарат"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"Шектеулі"</string>
     <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"72 сағатқа дейін деректерді тіркейді. Маңызды мәліметтерді қарап шығуға ыңғайлы."</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"Егжей-тегжейлі"</string>
@@ -6471,7 +6471,7 @@
     <string name="supervision_app_limit_editor_unlimited_time_title" msgid="8729042731771666763">"Уақыты шектелмеген"</string>
     <string name="supervision_app_limit_editor_unlimited_time_summary" msgid="2666602665512146042">"Күнделікті шекке жеткеннен кейін де қолжетімді болады."</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="4132859406623895772">"Уақыт шектеуін орнату"</string>
-    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"сағ."</string>
+    <string name="supervision_time_picker_hours_label" msgid="3106378011262552001">"Сағат"</string>
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"Минут"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{Сағат мәнін түзету үшін # сағатқа жоғары немесе төмен сырғыту}other{Сағат мәнін түзету үшін # сағатқа жоғары немесе төмен сырғыту}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{Минут мәнін түзету үшін # минут жоғары немесе төмен сырғыту}other{Минут мәнін түзету үшін # минут жоғары немесе төмен сырғыту}}"</string>

@@ -1555,7 +1555,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM 卡保护"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM 卡锁定"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM 卡保护"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"您可以为 SIM 卡设置 PIN 码保护，这样 SIM 卡一旦从这部设备中取出，就必须输入 PIN 码才能解锁"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"您可以为 SIM 卡开启 PIN 码保护，这样 SIM 卡一旦从本机取出，须输入 PIN 码才能解锁"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM 卡无法从本设备中移除"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"开启 SIM 卡 PIN 码保护后，如果重启设备、将设备恢复出厂设置或从设备中取出 SIM 卡，SIM 卡将被锁定。默认情况下，当您解锁设备时，SIM 卡也会随之自动解锁。\n\n您也可以选择输入 PIN 码，手动解锁 SIM 卡。eSIM 卡同样支持手动保护。\n\n即使 SIM 卡已锁定，您仍可以拨打紧急电话。"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"锁定 SIM 卡"</string>
@@ -1590,18 +1590,18 @@
     <string name="sim_enrollment_failed" msgid="342422651961251317">"注册失败"</string>
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"查看 SIM 卡 PIN 码"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"查看由设备设置的 PIN 码"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"您的 SIM 卡现已受到保护"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"您的 SIM 卡已开启 PIN 码保护，当前 PIN 码为 <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>。\n\n您可以随时在 SIM 卡保护设置中查看该 PIN 码。建议您将其记录下来并妥善保管，以防无法使用设备。\n\n您也可将 SIM 卡 PIN 码保存到密码管理工具中。请注意，系统会要求您将 PIN 码作为“设置”类密码保存；在需要使用时，您需要自行复制该 PIN 码。"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM 卡保护已开启"</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"您已开启 SIM 卡保护，当前 PIN 码为 <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>。\n\n您可以随时在 SIM 卡保护设置中查看该 PIN 码。建议您将其记录下来并妥善保管，以防无法使用设备。\n\n您也可将 SIM 卡 PIN 码保存到密码管理工具中。请注意，系统会要求您将 PIN 码作为“设置”类密码保存；在需要使用时，您需要自行复制该 PIN 码。"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"未能获取 PIN 码"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM 卡 PIN 码"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN 码：<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\n请勿与任何人分享此 PIN 码。"</string>
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"无需输入 PIN 码即可使用 SIM 卡"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"解锁设备即可解锁 SIM 卡"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"输入 PIN 码即可解锁 SIM 卡"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"输入 PIN 码以开启 SIM 卡保护功能"</string>
-    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"如何查找 SIM 卡 PIN 码"</a></string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"输入 PIN 码以开启 SIM 卡保护"</string>
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"在哪里可以找到 SIM 卡 PIN 码"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"输入当前 SIM 卡的 PIN 码即可继续"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"输入 PIN 码即可关闭 SIM 卡保护功能"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"输入 PIN 码以关闭 SIM 卡保护"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"使用运营商默认 PIN 码"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"选择 SIM 卡保护模式"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"手动解锁"</string>
@@ -1618,7 +1618,7 @@
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 码有误，还剩 # 次尝试机会。}other{PIN 码有误，还剩 # 次尝试机会。}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"输入 SIM 卡 PIN 码"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{还剩 # 次尝试机会}other{还剩 # 次尝试机会}}"</string>
-    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{输入 SIM 卡的 PIN 码即可继续（还剩 # 次尝试机会）。}other{输入 SIM 卡的 PIN 码即可继续（还剩 # 次尝试机会）。}}"</string>
+    <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{输入 SIM 卡 PIN 码以继续（还剩 # 次尝试机会）。}other{输入 SIM 卡 PIN 码以继续（还剩 # 次尝试机会）。}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"输入新的 SIM 卡 PIN 码"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"再次输入新 SIM 卡 PIN 码"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"输入当前 SIM 卡 PIN 码"</string>
@@ -4833,7 +4833,7 @@
     <string name="high_power_prompt_body" msgid="8570446878622133298">"允许“<xliff:g id="APP_NAME">%1$s</xliff:g>”始终在后台运行可能会缩短电池续航时间。\n\n您日后可以在“设置”-&gt;“应用”中更改此设置。"</string>
     <string name="battery_summary" msgid="2491764359695671207">"自上次充满电后已使用 <xliff:g id="PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="battery_summary_24hr" msgid="7656033283282656551">"过去 24 小时内使用了 <xliff:g id="PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="no_battery_summary" msgid="5769159953384122003">"自上次充满电后未消耗任何电量"</string>
+    <string name="no_battery_summary" msgid="5769159953384122003">"自上次充满电后未耗电"</string>
     <string name="share_remote_bugreport_dialog_title" msgid="1575283098565582433">"要分享错误报告吗？"</string>
     <string name="share_remote_bugreport_dialog_message_finished" msgid="4869053468609007680">"您的 IT 管理员希望获取错误报告，以便排查此设备的问题。报告可能会透露您设备上的应用和数据。"</string>
     <string name="share_remote_bugreport_dialog_message" msgid="8714439220818865391">"您的 IT 管理员希望获取错误报告，以便排查此设备的问题。报告可能会透露您设备上的应用和数据，设备运行速度也可能会因此而暂时减慢。"</string>
@@ -4913,7 +4913,7 @@
     <string name="pss_profiling_disabled" msgid="1967278421143514850">"已停用内存分析功能"</string>
     <string name="running_frequency" msgid="7260225121706316639">"频率"</string>
     <string name="memory_maximum_usage" msgid="2047013391595835607">"最高使用量"</string>
-    <string name="no_data_usage" msgid="4665617440434654132">"未使用任何数据流量"</string>
+    <string name="no_data_usage" msgid="4665617440434654132">"未使用流量"</string>
     <string name="zen_access_disabled_package_warning" msgid="6565908224294537889">"必须保持启用状态，因为通知访问权限已开启"</string>
     <string name="zen_modes_access_warning_dialog_title" msgid="8372164559156809659">"要为“<xliff:g id="APP">%1$s</xliff:g>”授予模式访问权限吗？"</string>
     <string name="zen_modes_access_warning_dialog_summary" msgid="2432178679607798200">"此应用将可以开启/关闭“勿扰”模式，管理和启用“模式”，以及更改相关设置。"</string>
@@ -5216,7 +5216,7 @@
     <string name="keywords_long_background_tasks" msgid="5788956269136054574">"长期作业, 数据传输, 后台任务, long jobs, data transfer, background tasks"</string>
     <string name="reset_shortcut_manager_throttling" msgid="2183940254903144298">"重置 ShortcutManager 调用频率限制"</string>
     <string name="reset_shortcut_manager_throttling_complete" msgid="8949943009096885470">"已重置 ShortcutManager 调用频率限制"</string>
-    <string name="notification_suggestion_title" msgid="6309263655965785411">"控制锁屏界面上显示的信息"</string>
+    <string name="notification_suggestion_title" msgid="6309263655965785411">"设置锁屏信息"</string>
     <string name="notification_suggestion_summary" msgid="7615611244249276113">"显示或隐藏通知内容"</string>
     <string name="page_tab_title_support" msgid="3235725053332345773">"提示和支持"</string>
     <string name="developer_smallest_width" msgid="632354817870920911">"最小宽度"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"汽车"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"其他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"手表"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"眼镜"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"选择设备类型"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"选择设备类型有助于在连接多个设备的情况下路由音频"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"网络下载速率限制"</string>
@@ -6427,7 +6426,7 @@
     <string name="supervision_pin_management_preference_summary_verify_recovery" msgid="7278612024999247649">"验证辅助联系信息"</string>
     <string name="supervision_change_pin_preference_title" msgid="2288584039438231801">"更改 PIN 码"</string>
     <string name="supervision_add_forgot_pin_preference_title" msgid="8939945404255748516">"忘记了 PIN 码"</string>
-    <string name="supervision_auth_prompt_forgot_pin_button_label" msgid="1019337828884793557">"忘记了锁屏数字密码？"</string>
+    <string name="supervision_auth_prompt_forgot_pin_button_label" msgid="1019337828884793557">"忘记了 PIN 码？"</string>
     <string name="supervision_update_recovery_email_preference_title" msgid="8096029750575323477">"更新辅助联系信息"</string>
     <string name="supervision_recovery_email_added" msgid="4327869201011721812">"已添加辅助邮箱"</string>
     <string name="supervision_recovery_email_verified" msgid="4048919905732953058">"已验证辅助邮箱"</string>
@@ -6464,7 +6463,7 @@
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# 分钟}other{# 分钟}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# 小时}other{# 小时}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
-    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允许应用"</string>
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允许使用应用"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"已屏蔽"</string>
     <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"时间到"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"此应用现已在此设备上被屏蔽，因此无法查看或使用。"</string>
@@ -6476,8 +6475,8 @@
     <string name="supervision_time_picker_minutes_label" msgid="2789828040994894729">"分钟"</string>
     <string name="supervision_time_picker_hours_content_description" msgid="1000278892601902559">"{count,plural, =1{# 小时，向上或向下滑动可调整小时值}other{# 小时，向上或向下滑动可调整小时值}}"</string>
     <string name="supervision_time_picker_minutes_content_description" msgid="2404060487138633030">"{count,plural, =1{# 分钟，向上或向下滑动可调整分钟值}other{# 分钟，向上或向下滑动可调整分钟值}}"</string>
-    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"应用详细信息"</string>
-    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"对这些应用设置的更改仅会应用于此设备"</string>
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"应用详情"</string>
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"对这些应用设置的更改仅会应用于本设备"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"系统应用始终可用，无法设置使用时限或将其屏蔽"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"网络内容过滤器"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"网站过滤器, 屏蔽网站, 浏览器过滤器, 屏蔽含露骨内容的网站, 过滤网站, 屏蔽搜索结果, 过滤含露骨内容的搜索结果, 内容限制, Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
@@ -6492,7 +6491,7 @@
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"关闭这些设置后，其他账号设置可能仍起作用。"</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"输入家长控制 PIN 码"</string>
     <string name="supervision_pin_verification_title" msgid="3541655137030495659">"验证您是家长"</string>
-    <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"输入家长控制 PIN 码"</string>
+    <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"请输入家长控制 PIN 码"</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"设置家长控制 PIN 码"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"设置新的家长控制 PIN 码"</string>
     <string name="supervision_confirm_your_pin_header" msgid="1560013211840245690">"确认家长控制 PIN 码"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近、主屏幕、返回。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自动解锁功能不可用"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必须设置屏锁，才能使用支持自动解锁的 SIM 卡保护功能。您仍可通过手动解锁来保护您的 SIM 卡。"</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"预览"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"语音广播"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"使用设备麦克风向附近的用户广播您的语音"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私密频道"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"蓝牙已关闭"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"您正在进行语音广播"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"收听者可以听到您的手机麦克风捕获的音频，但听不到您的通话"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"暂时关闭 TalkBack"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"语音广播与 TalkBack 无法同时使用。请关闭 TalkBack，以开始广播。"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"关闭"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”将不再管理“<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”"</string>
     <string name="associated_device_title" msgid="846877069350712209">"配套设备"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"控制屏幕自动化操作等功能"</string>
@@ -6740,7 +6735,7 @@
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分钟前"</string>
     <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"为保障您的安全，此设备仅在您选择的时长内接受跨设备屏幕自动化操作请求。这可确保您的设备在不使用时仍受到保护。"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"适用于汽车、电视和其他不支持生物识别验证的设备"</string>
-    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"对于电视和车辆等不支持生物识别验证的设备，您可以要求设备必须处于解锁状态。为了安全起见，您可以随时"<annotation id="link">"更改时间限制"</annotation>"。\n\n您还可以控制<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g>上的 AI 助理是否可以使用"<annotation id="screen_automation_link">"屏幕自动化操作"</annotation>"。"</string>
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"对于电视和车辆等不支持生物识别验证的设备，您可以要求必须先解锁设备。为了安全起见，您可以随时"<annotation id="link">"更改时间限制"</annotation>"。\n\n您还可以控制<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g>上的 AI 助理是否可以使用"<annotation id="screen_automation_link">"屏幕自动化操作"</annotation>"。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"广播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"音频串流"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"点按即可在 LE 音频耳机上收听 Auracast"</string>

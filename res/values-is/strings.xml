@@ -4765,7 +4765,7 @@
     <string name="pcc_audit_log_cleared_msg" msgid="480536229407682511">"Annálum eytt"</string>
     <string name="pcc_audit_log_viewer_no_logs" msgid="2379562343516150901">"Engir annálar tiltækir"</string>
     <string name="pcc_audit_log_detailed_confirm_title" msgid="2442488610156407666">"Skipta yfir í ítarlega skráningu?"</string>
-    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Ítarleg skráning skráir öll hrágögn sem kunna að innihalda viðkvæmar upplýsingar"</string>
+    <string name="pcc_audit_log_detailed_confirm_message" msgid="1387683624459440445">"Ítarleg skráning skráir öll frumgögn sem kunna að innihalda viðkvæmar upplýsingar"</string>
     <string name="pcc_audit_log_detailed_confirm_positive" msgid="2552940786545346421">"Skipta"</string>
     <string name="pcc_audit_log_disable_confirm_title" msgid="148060772828267840">"Viltu slökkva á gagnaskráningu?"</string>
     <string name="pcc_audit_log_disable_confirm_message" msgid="9087172985957018270">"Þetta mun stöðva skráningu gagna og núverandi annálum verður eytt"</string>
@@ -4924,7 +4924,7 @@
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"Getur gengið hraðar á hleðslu rafhlöðunnar. Rafhlöðunotkun forrits í bakgrunni verður ekki lengur takmörkuð."</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"Ráðlagt til að rafhlaðan endist lengur"</string>
     <string name="app_list_preference_none" msgid="1635406344616653756">"Ekkert"</string>
-    <string name="service_list_preference_none" msgid="1337176615428513517">"Ekkert"</string>
+    <string name="service_list_preference_none" msgid="1337176615428513517">"Engin"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"Stjórnandinn þinn getur áfram fylgst með notkunargögnum forrita á vinnuprófílnum þínum þrátt fyrir að þú slökkvir á notkunargögnum þessa forrits."</string>
     <string name="draw_overlay" msgid="7902083260500573027">"Opna ofan á öðrum forritum"</string>
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Opna ofan á öðrum forritum"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Bíll"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Annað"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Úr"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Gleraugu"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Velja tegund tækis"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Að velja gerð tækis hjálpar til við að beina hljóði þegar mörg tæki eru tengd"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Niðurhalsmörk netkerfis"</string>
@@ -6694,8 +6693,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nýlegt, heim, til baka."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Sjálfvirk opnun er ekki í boði"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Skjálás er áskilinn til að nota SIM-vörn með sjálfvirkri opnun. Þú getur samt sem áður notað handvirka aflæsingu til að vernda SIM-kortið þitt."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Forskoða"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Raddútsending"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Notaðu hljóðnema tækisins til að senda röddina þína til nálægra notenda"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Lokuð rás"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Slökkt á Bluetooth"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Þú ert að senda út röddina þína"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Hlustendur geta heyrt hljóð sem hljóðnemi símans þíns tekur upp en ekki símtölin þín"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Slökkva tímabundið á TalkBack"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Ekki er hægt að nota TalkBack í raddútsendingum. Slökktu á henni til að hefja útsendingu."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Slökkva"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Forritið <xliff:g id="APP_NAME">%1$s</xliff:g> mun ekki lengur stjórna <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="associated_device_title" msgid="846877069350712209">"Fylgitæki"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Stjórna eiginleikum á borð við sjálfvirkni á skjá"</string>

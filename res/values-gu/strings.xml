@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"સિમ કાર્ડનો પિન જુઓ"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"તમારા ડિવાઇસ દ્વારા સેટ કરેલો પિન જુઓ"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"તમારું સિમ કાર્ડ હવે સુરક્ષિત છે"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"તમારું સિમ કાર્ડ પિન <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> વડે સુરક્ષિત છે.\n\nતમે સિમ કાર્ડની સુરક્ષાના સેટિંગમાં જઈને કોઈપણ સમયે પિન જોઈ શકો છો. જો તમારી પાસે તમારા ડિવાઇસનો ઍક્સેસ ન હોય, તો તમને સલાહ આપવામાં આવે છે કે તમે કોઈ સુરક્ષિત જગ્યાએ લેખિત કૉપિ પણ રાખો.\n\nતમે તમારા પાસવર્ડ મેનેજરમાં સિમ કાર્ડનો પિન પણ સાચવી શકો છો. નોંધ કરો કે તમને સેટિંગ માટે પાસવર્ડ તરીકે પિન સાચવવા માટે કહેવામાં આવશે અને જ્યારે તમને તેની જરૂર હોય ત્યારે તમારે પિન કૉપિ કરવાની જરૂર પડશે."</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"તમારું સિમ કાર્ડ પિન <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> વડે સુરક્ષિત છે.\n\nતમે સિમ કાર્ડની સુરક્ષાના સેટિંગમાં જઈને કોઈપણ સમયે પિન જોઈ શકો છો. જો તમારી પાસે તમારા ડિવાઇસનો ઍક્સેસ ન હોય, તો તમને સુઝાવ આપવામાં આવે છે કે તમે કોઈ સુરક્ષિત જગ્યાએ લેખિત કૉપિ પણ રાખો.\n\nતમે તમારા પાસવર્ડ મેનેજરમાં પણ સિમ કાર્ડનો પિન સાચવી શકો છો. નોંધ કરો કે તમને સેટિંગ માટે પાસવર્ડ તરીકે પિન સાચવવા માટે કહેવામાં આવશે અને જ્યારે તમને તેની જરૂર હોય ત્યારે તમારે પિન કૉપિ કરવાની જરૂર પડશે."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"પિન મેળવવામાં નિષ્ફળ રહ્યાં"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> સિમ કાર્ડનો પિન"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"પિન: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nઆ પિન કોઈની સાથે શેર કરશો નહીં."</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"કાર"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"અન્ય"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"વૉચ"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"સ્માર્ટ ગ્લાસ"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ડિવાઇસનો પ્રકાર પસંદ કરો"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"જ્યારે એકથી વધુ ડિવાઇસ કનેક્ટેડ હોય, ત્યારે ડિવાઇસનો પ્રકાર પસંદ કરવાથી ઑડિયોને યોગ્ય રીતે મોકલવામાં મદદ મળે છે"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"નેટવર્કની ડાઉનલોડ કરવાના દરની મર્યાદા"</string>
@@ -6695,8 +6694,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"તાજેતરના, હોમ, પાછળ."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ઑટોમૅટિક રીતે અનલૉક કરવાની સુવિધા ઉપલબ્ધ નથી"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ઑટોમૅટિક અનલૉકની સુવિધા સાથે સિમ કાર્ડના સંરક્ષણનો ઉપયોગ કરવા માટે સ્ક્રીન લૉક જરૂરી છે. તમે હજી પણ તમારા સિમ કાર્ડને સુરક્ષિત રાખવા માટે મેન્યુઅલ અનલૉકનો ઉપયોગ કરી શકો છો."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"પ્રીવ્યૂ કરો"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"વૉઇસ બ્રોડકાસ્ટ"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"તમારા ડિવાઇસના માઇક્રોફોન વડે નજીકના વપરાશકર્તાઓને તમારો વૉઇસ બ્રોડકાસ્ટ કરો"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ખાનગી ચૅનલ"</string>
@@ -6717,12 +6715,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"બ્લૂટૂથ બંધ છે"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"તમે તમારો વૉઇસ બ્રોડકાસ્ટ કરી રહ્યાં છો"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"સાંભળનારાઓ તમારા ફોનના માઇક દ્વારા કૅપ્ચર કરેલો ઑડિયો સાંભળી શકે છે, પરંતુ તમારા કૉલ નહીં"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"TalkBackને હંગામી રીતે બંધ કરો"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"વૉઇસ બ્રોડકાસ્ટ દરમિયાન TalkBackનો ઉપયોગ કરી શકાતો નથી. બ્રોડકાસ્ટ કરવાનું શરૂ કરવા માટે તેને બંધ કરો."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"બંધ કરો"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ઍપ્લિકેશન હવેથી <xliff:g id="DEVICE_NAME">%2$s</xliff:g>ને મેનેજ કરશે નહીં"</string>
     <string name="associated_device_title" msgid="846877069350712209">"કમ્પેનિયન ડિવાઇસ"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"સ્ક્રીન ઑટોમેશન જેવી સુવિધાઓને નિયંત્રિત કરો"</string>

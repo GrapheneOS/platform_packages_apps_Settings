@@ -6729,7 +6729,7 @@
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"क्रॉस-डिव्हाइस स्क्रीन ऑटोमेशन"</string>
     <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"फोन अनलॉक केलेला असल्यास, अ‍ॅक्सेसला अनुमती द्या"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"५ मिनिटांपूर्वी"</string>
-    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 मिनिटांपूर्वी"</string>
+    <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"१० मिनिटांपूर्वी"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"३० मिनिटांपूर्वी"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"६० मिनिटांपूर्वी"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d मिनिटांपूर्वी"</string>

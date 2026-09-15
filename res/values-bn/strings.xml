@@ -4923,7 +4923,7 @@
     <string name="ignore_optimizations_off" msgid="9186557038453586295">"Optimize"</string>
     <string name="ignore_optimizations_on_desc" msgid="1280043916460939932">"এতে চার্জ আরও দ্রুত শেষ হয়ে যেতে পারে। ব্যাকগ্রাউন্ডে ব্যাটারি ব্যবহার করা থেকে অ্যাপটিকে আর সীমাবদ্ধ করা হবে না।"</string>
     <string name="ignore_optimizations_off_desc" msgid="3324571675983286177">"ব্যাটারির আয়ু বাড়ানোর জন্য প্রস্তাবিত"</string>
-    <string name="app_list_preference_none" msgid="1635406344616653756">"কোনও কিছুই নয়"</string>
+    <string name="app_list_preference_none" msgid="1635406344616653756">"কোনওটিই নয়"</string>
     <string name="service_list_preference_none" msgid="1337176615428513517">"কোনওটিই নয়"</string>
     <string name="work_profile_usage_access_warning" msgid="7579246573371327219">"এই অ্যাপের ক্ষেত্রে অ্যাপ ব্যবহার সম্পর্কিত ডেটা বন্ধ করে দেওয়া হলেও, আপনার অফিস প্রোফাইলে আপনার অ্যাডমিন ডেটার ব্যবহার সংক্রান্ত তথ্য ট্র্যাক করতে পারবেন"</string>
     <string name="draw_overlay" msgid="7902083260500573027">"অন্য অ্যাপের উপরে দেখানো"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"গাড়ি"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"অন্যান্য"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"দেখুন"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"গ্লাস"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ডিভাইসের ধরন বেছে নিন"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"একাধিক ডিভাইস কানেক্ট করা থাকলে, ডিভাইসের ধরন বেছে নিলে অডিও কোন ডিভাইসে যাবে তা নির্ধারণ করতে সুবিধা হয়"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"নেটওয়ার্কের জন্য নির্দিষ্ট করা ডাউনলোড করার হার"</string>
@@ -6695,8 +6694,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"সাম্প্রতিক, হোম, ফিরে যান।"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"অটোমেটিক আনলক করার সুবিধা উপলভ্য নেই"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"অটোমেটিক আনলক সহ সিম কার্ডের সুরক্ষা ব্যবহার করতে স্ক্রিন লক সেট করতে হবে। আপনি এখনও নিজের সিম সুরক্ষিত রাখতে ম্যানুয়ালি আনলক করার সুবিধা ব্যবহার করতে পারবেন।"</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"প্রিভিউ দেখুন"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"ভয়েস ব্রডকাস্ট"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"আপনার ডিভাইসের মাইক্রোফোন ব্যবহার করে আশেপাশের ব্যবহারকারীদের কাছে আপনার ভয়েস ব্রডকাস্ট করুন"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"প্রাইভেট চ্যানেল"</string>
@@ -6717,12 +6715,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth বন্ধ আছে"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"আপনি নিজের ভয়েস ব্রডকাস্ট করছেন"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"শ্রোতা আপনার ফোনের মাইক্রোফোনের মাধ্যমে ক্যাপচার করা অডিও শুনতে পাবেন, তবে আপনার কল নয়"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"সাময়িক সময়ের জন্য টকব্যাক বন্ধ করুন"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"ভয়েস ব্রডকাস্ট চলাকালীন টকব্যাক ব্যবহার করা যাবে না। ব্রডকাস্ট শুরু করতে এটি বন্ধ করুন।"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"বন্ধ করুন"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> অ্যাপ্লিকেশন আর <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ম্যানেজ করবে না"</string>
     <string name="associated_device_title" msgid="846877069350712209">"কম্প্যানিয়ন ডিভাইস"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"স্ক্রিন অটোমেশনের মতো ফিচার কন্ট্রোল করুন"</string>

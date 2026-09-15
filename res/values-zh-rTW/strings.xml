@@ -1555,9 +1555,9 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM 卡防護"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM 卡鎖定"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM 卡防護"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"為保護 SIM 卡安全，你可以設定在 SIM 卡從這部裝置取出後，必須輸入 PIN 碼才能解鎖"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"為保護 SIM 卡安全，你可以設定從這部裝置取出後，必須輸入 PIN 碼才能解鎖"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"無法從這部裝置移除 eSIM"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"如果使用 PIN 碼保護 SIM 卡，在重新啟動裝置、恢復原廠設定，或是移除 SIM 卡時，卡片就會鎖定。根據預設，裝置會在解鎖時自動解鎖 SIM 卡。\n\n你也可以選擇手動解鎖 SIM 卡，也就是輸入 PIN 碼。eSIM 亦支援手動保護功能。\n\n即使 SIM 卡已鎖定，仍可撥打緊急電話。"</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"如果使用 PIN 碼保護 SIM 卡，在重新啟動裝置、恢復原廠設定，或是移除 SIM 卡時，卡片就會鎖定。根據預設，解鎖裝置時會自動解鎖 SIM 卡。\n\n你也可以選擇輸入 PIN 碼手動解鎖 SIM 卡。eSIM 亦支援手動保護功能。\n\n即使 SIM 卡已鎖定，仍可撥打緊急電話。"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"鎖定 SIM 卡"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"變更 SIM 卡 PIN 碼"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"為 SIM 卡設定新 PIN 碼"</string>
@@ -1591,7 +1591,7 @@
     <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"查看 SIM 卡 PIN 碼"</string>
     <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"查看裝置設定的 PIN 碼"</string>
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM 卡已受保護"</string>
-    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM 卡目前受 PIN 碼「<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>」保護。\n\n你隨時可以前往 SIM 卡防護設定查看 PIN 碼。建議你將 SIM 卡 PIN 碼寫下來，並妥善保管在安全的地方，以防無法使用裝置。\n\n你也可以將 SIM 卡 PIN 碼儲存到密碼管理工具。請注意，系統會要求你將 PIN 碼儲存為「設定」的密碼，並在需要時複製 PIN 碼。"</string>
+    <string name="sim_platform_managed_pin_value" msgid="7464572521257954461">"SIM 卡目前受 PIN 碼「<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>」保護。\n\n你隨時可以前往 SIM 卡防護設定查看 PIN 碼，並建議寫下來，妥善保管在安全的地方，以防無法使用裝置。\n\n你也可以將 SIM 卡 PIN 碼儲存到密碼管理工具。請注意，系統會要求你將 PIN 碼儲存為「設定」的密碼，並在需要時複製 PIN 碼。"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"無法取得 PIN 碼"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"「<xliff:g id="CARRIER_NAME">%1$s</xliff:g>」的 SIM 卡 PIN 碼"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN 碼：<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\n請勿提供給任何人。"</string>
@@ -1599,7 +1599,7 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"解鎖裝置即可解鎖 SIM 卡"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"輸入 PIN 碼即可解鎖 SIM 卡"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"輸入 PIN 碼即可啟用 SIM 卡防護功能"</string>
-    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"如何查看 SIM 卡 PIN 碼"</a></string>
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"SIM 卡 PIN 碼在哪裡？"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"輸入目前的 SIM 卡 PIN 碼即可繼續操作"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"輸入 PIN 碼即可關閉 SIM 卡防護功能"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"使用電信業者預設值"</string>
@@ -2038,7 +2038,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"顯示設定檔解鎖圖案"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"輕觸時震動"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"按下電源鍵立即鎖定"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"不包含因「<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>」而維持解鎖的狀況"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"除非因「<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>」而維持解鎖狀態"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"設定解鎖圖案"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"變更解鎖圖案"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"如何畫出解鎖圖案"</string>
@@ -2529,7 +2529,7 @@
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"從無線更新記錄擷取 GATT 資料庫"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"這是一種螢幕閱讀器，主要適用於失明和低視能人士"</string>
-    <string name="select_to_speak_summary" msgid="1995285446766920925">"輕觸畫面上的項目即可聽取項目內容"</string>
+    <string name="select_to_speak_summary" msgid="1995285446766920925">"輕觸畫面上的項目，聽取朗讀內容"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"字幕偏好設定"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"關於字幕偏好設定"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"進一步瞭解字幕偏好設定"</string>
@@ -3555,7 +3555,7 @@
     <string name="vpn_create" msgid="7546073242936894638">"新增 VPN 設定檔"</string>
     <string name="vpn_menu_edit" msgid="5100387853773792379">"編輯設定檔"</string>
     <string name="vpn_menu_delete" msgid="4455966182219039928">"刪除設定檔"</string>
-    <string name="vpn_menu_lockdown" msgid="5284041663859541007">"永久連線 VPN"</string>
+    <string name="vpn_menu_lockdown" msgid="5284041663859541007">"一律連線 VPN"</string>
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"尚未新增任何 VPN"</string>
     <string name="vpn_always_on_summary" msgid="2171252372476858166">"隨時與 VPN 保持連線"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"不受這個應用程式支援"</string>
@@ -4734,12 +4734,12 @@
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"查看曾變更位置資料共用方式的應用程式"</string>
     <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"代理"</string>
     <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"可存取應用程式內資訊或執行操作的代理"</string>
-    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"自動化"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"自動化動作"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{未允許任何應用程式}=1{已允許 1 個應用程式}other{已允許 # 個應用程式}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"刪除"</string>
     <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"使用資料記錄功能"</string>
-    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core 會在裝置專屬私人空間處理資料，讓你掌控分享內容。\n資料記錄功能可讓你查看允許用於支援 AI 功能的傳出資料。\n\n"<annotation id="url">"進一步瞭解 Private Compute Core"</annotation></string>
+    <string name="pcc_audit_log_dashboard_summary" msgid="6049604957899813691">"Private Compute Core 會在裝置專屬私人空間處理資料，讓你掌控分享權限。\n你可用資料記錄功能查看支援 AI 功能時可以傳出的資料。\n\n"<annotation id="url">"進一步瞭解 Private Compute Core"</annotation></string>
     <string name="pcc_audit_log_scope_limited_title" msgid="5776000304929833810">"有限"</string>
     <string name="pcc_audit_log_scope_limited_summary" msgid="200474461204386389">"可記錄最多 72 小時的資料摘要。如要查看重要詳細資料，建議使用這個選項。"</string>
     <string name="pcc_audit_log_scope_detailed_title" msgid="7204813932712199455">"詳細"</string>
@@ -4791,7 +4791,7 @@
     <string name="pcc_audit_log_entry_type_pcc_gateway_network" msgid="8939342351421330346">"PCC 閘道網路"</string>
     <string name="pcc_audit_log_entry_type_proactive_assistance" msgid="1824442173709562611">"主動協助"</string>
     <string name="pcc_audit_log_feature_unset" msgid="8739551771352112285">"未設定"</string>
-    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"記錄大小上限為 100 MB，達到上限後會自動取代舊記錄。\n\n上次記錄時間：<xliff:g id="DATE_TIME">%1$s</xliff:g>\n檔案大小：<xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
+    <string name="pcc_audit_log_metadata_info" msgid="5077051783439927448">"記錄大小上限為 100 MB，達到上限後會自動覆寫舊記錄。\n\n上次記錄時間：<xliff:g id="DATE_TIME">%1$s</xliff:g>\n檔案大小：<xliff:g id="FILE_SIZE">%2$s</xliff:g>"</string>
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"尚無記錄項目"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"設定螢幕鎖定才能繼續操作"</string>
@@ -4833,7 +4833,7 @@
     <string name="high_power_prompt_body" msgid="8570446878622133298">"如果允許「<xliff:g id="APP_NAME">%1$s</xliff:g>」隨時在背景執行，可能會降低電池續航力。\n\n你之後仍可前往「設定」&gt;「應用程式」變更這項設定。"</string>
     <string name="battery_summary" msgid="2491764359695671207">"自上次充電完成後使用了 <xliff:g id="PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="battery_summary_24hr" msgid="7656033283282656551">"過去 24 小時的耗電量：<xliff:g id="PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="no_battery_summary" msgid="5769159953384122003">"自上次充電完成後並未使用"</string>
+    <string name="no_battery_summary" msgid="5769159953384122003">"自上次充電完成後即未使用"</string>
     <string name="share_remote_bugreport_dialog_title" msgid="1575283098565582433">"要分享錯誤報告嗎？"</string>
     <string name="share_remote_bugreport_dialog_message_finished" msgid="4869053468609007680">"你的 IT 管理員要求你提供錯誤報告，以便排解這個裝置發生的問題。報告可能會揭露裝置中的應用程式和相關資料。"</string>
     <string name="share_remote_bugreport_dialog_message" msgid="8714439220818865391">"你的 IT 管理員要求你提供錯誤報告，以便排解這個裝置發生的問題。報告可能會揭露裝置中的應用程式和相關資料，裝置運行速度也可能會因此暫時減慢。"</string>
@@ -6083,7 +6083,7 @@
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"缺少電話號碼。"</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"確定"</string>
     <string name="enable_2g_title" msgid="5657132300321750181">"2G 網路安全防護"</string>
-    <string name="enable_2g_summary" msgid="6194875539424151678">"避免使用 2G 網路 (安全性較低)，可能會導致在某些地點無法連線。你隨時都能透過 2G 撥打緊急電話，但在國外漫遊時可能無法接通。"</string>
+    <string name="enable_2g_summary" msgid="6194875539424151678">"2G 網路安全性較低，請避免使用，不過這麼做可能會導致在某些地點無法連線。2G 仍可隨時用於撥打緊急電話，但在國外漫遊時可能無法接通。"</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"必須啟用 2G 才能使用「<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g>」的服務"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"僅允許加密網路"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"這麼做雖然更加安全，但行動網路連線在某些地區可能會受到限制。緊急電話撥號服務則隨時可用，不會受到影響"</string>
@@ -6164,8 +6164,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"車輛"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"其他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"智慧手錶"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"眼鏡"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"選取裝置類型"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"連到多部裝置時，選取裝置類型有助於正確傳送音訊"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"網路下載頻率限制"</string>
@@ -6188,7 +6187,7 @@
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{超過 # 個月前安裝的應用程式}other{超過 # 個月前安裝的應用程式}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"主動協助"</string>
     <string name="personal_context_title" msgid="3572588451312430079">"根據應用程式內容提供建議"</string>
-    <string name="personal_context_switch_summary" msgid="1767089121898477343">"允許這個應用程式將畫面內容和通知提供給「主動協助」功能，以取得建議"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"允許這個應用程式將畫面內容和通知分享給「主動協助」功能，用於提供建議"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"顯示比例"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果這個應用程式不適合用 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 的預設比例顯示，請嘗試新比例"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"如果這個應用程式不適合用 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 的預設比例顯示，請嘗試其他比例。部分應用程式可能未針對某些顯示比例完成最佳化調整。"</string>
@@ -6689,13 +6688,12 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"設定「應用程式鎖定」後，可透過生物辨識驗證或螢幕鎖定憑證保護應用程式"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"「應用程式鎖定」設定"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM 卡安全防護"</string>
-    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"設定在 SIM 卡從這部裝置移除後，必須輸入 PIN 碼才能解鎖，以保護 SIM 卡安全"</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"要求輸入 PIN 碼才能解鎖 SIM 卡，在卡片移出此裝置時提供保護"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"返回、主畫面、近期。"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"近期、主畫面、返回。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"無法自動解鎖"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必須設定螢幕鎖定，才能使用 SIM 卡防護功能並自動解鎖。你仍可透過手動解鎖方式保護 SIM 卡。"</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"預覽"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"語音廣播"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"透過裝置麥克風，向附近的使用者廣播你的聲音"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私人頻道"</string>
@@ -6716,12 +6714,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"藍牙已關閉"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"語音廣播進行中"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"收聽者聽得到從你手機麥克風擷取的音訊，但聽不到通話內容"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"暫時關閉 TalkBack"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"TalkBack 無法在語音廣播期間使用。請先關閉 TalkBack，再開始廣播。"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"關閉"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」應用程式將不再管理「<xliff:g id="DEVICE_NAME">%2$s</xliff:g>」"</string>
     <string name="associated_device_title" msgid="846877069350712209">"配對裝置"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"螢幕自動化等控制功能"</string>
@@ -6738,9 +6733,9 @@
     <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 分鐘前"</string>
     <string name="device_access_since_last_unlock_60_minutes" msgid="4105008683750496626">"60 分鐘前"</string>
     <string name="device_access_since_last_unlock_summary" msgid="5682530238014241460">"%1$d 分鐘前"</string>
-    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"為確保安全，這部裝置只會在你指定的時間內，接受跨裝置螢幕自動化要求。這樣一來，裝置在未主動使用時也能受到保護。"</string>
+    <string name="device_access_since_last_unlock_footer" msgid="7488984522431817690">"為確保安全，這部裝置只會在你指定的時間內，接受跨裝置螢幕自動化要求。這樣一來，裝置在閒置時也能受到保護。"</string>
     <string name="device_access_since_last_unlock_footer_devices" msgid="7292300077718679660">"適用於車輛、電視和其他不支援生物辨識驗證的裝置"</string>
-    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"如果裝置沒有生物辨識驗證功能 (例如某些 TV 裝置和車輛)，你可以設定為裝置解鎖時才允許存取。為確保安全，你隨時可以"<annotation id="link">"變更時間限制"</annotation>"。\n\n你也能控管「<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g>」上的 AI 助理能否使用"<annotation id="screen_automation_link">"螢幕自動化功能"</annotation>"。"</string>
+    <string name="cross_device_screen_automation_footer" msgid="7210849372105589670">"如果裝置沒有生物辨識驗證功能 (例如某些 TV 裝置和車輛)，你可以要求必須解鎖裝置。為確保安全，你隨時可以"<annotation id="link">"變更時間限制"</annotation>"。\n\n你也能控管「<xliff:g id="LOCAL_DEVICE_NAME">^1</xliff:g>」的 AI 助理能否使用"<annotation id="screen_automation_link">"螢幕自動化功能"</annotation>"。"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"廣播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
     <string name="auracast_audio_stream" msgid="401558109289226139">"音訊串流"</string>
     <string name="auracast_tap_to_listen" msgid="7697372694182498913">"輕觸即可透過 LE Audio 耳機聆聽 Auracast"</string>
@@ -6760,8 +6755,8 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"音訊串流已停止"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音訊串流已結束"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"主動協助"</string>
-    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"適時取得個人化建議"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"你可以透過「主動協助」功能適時取得個人化建議。「主動協助」可以存取如下資訊："</string>
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"適時收到個人化建議"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"你可以透過「主動協助」功能適時收到個人化建議。「主動協助」可以存取如下資訊："</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"畫面內容"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"通知"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"位置"</string>

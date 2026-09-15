@@ -1516,7 +1516,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"У вертикальному положенні"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Під час заряджання у верт. положенні"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Увімкнено / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
-    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Увімкнено / {dream_name} і {count,plural, ще 1one{ще #}few{ще #}many{ще #}other{ще #}}}=1{"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Увімкнено / {dream_name} і {count,plural, =1{ще 1}one{ще #}few{ще #}many{ще #}other{ще #}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Вимкнено"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Коли показувати"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Режим слабкого освітлення"</string>
@@ -2220,7 +2220,7 @@
     <string name="spellchecker_language" msgid="8905487366580285282">"Мова"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Показувати кнопку перемикача клавіатури"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Показувати кнопку перемикача клавіатури на панелі навігації, коли вибрано поле введення"</string>
-    <string name="keyboard_apps_category" msgid="1715169176659877658">"Додатки клавіатури"</string>
+    <string name="keyboard_apps_category" msgid="1715169176659877658">"Додатки для клавіатури"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Налаштування мови й додатків: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="6327299584806558596">"методи введення, додатки клавіатури, мови клавіатури, розкладки клавіатури"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Доступні додатки клавіатури"</string>
@@ -2597,7 +2597,7 @@
     <string name="accessibility_text_reading_conversation_message_1" msgid="7883952203831957831">"Маєте плани на вихідні?"</string>
     <string name="accessibility_text_reading_conversation_message_2" msgid="8112160435318635856">"Їдемо на пляж. Хочете з нами?"</string>
     <string name="accessibility_screen_option" msgid="8465307075278878145">"Параметри"</string>
-    <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"Наближуйте екран"</string>
+    <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"Збільшуйте частину екрана"</string>
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"Тричі торкніться, щоб збільшити"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"Торкніться кнопки, щоб збільшити вміст"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"Щоб краще роздивитися вміст екрана, його можна наблизити."</string>
@@ -2690,7 +2690,7 @@
     <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"Корекцію кольору оновлено"</string>
     <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Перевірте налаштування корекції кольору"</string>
     <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Переглянути"</string>
-    <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Текст із контуром"</string>
+    <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Текст із фоном"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Додати чорний або білий фон навколо тексту, щоб збільшити контрастність"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Автоматично оновлювати збільшення"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_summary" msgid="9034532513972547720">"Оновлювати збільшення екрана в інших програмах"</string>
@@ -2743,7 +2743,7 @@
     <string name="accessibility_display_inversion_preference_intro_text" msgid="1159663288481145318">"Інверсія кольорів перетворює світлі кольори на темні й навпаки."</string>
     <string name="accessibility_display_inversion_preference_subtitle" msgid="8748527808247125417">"&lt;b&gt;Зверніть увагу&lt;/b&gt;&lt;br/&gt; &lt;ol&gt; &lt;li&gt; Інверсія також змінить кольори зображень і мультимедійного контенту&lt;/li&gt; &lt;li&gt; Інверсія кольорів вплине на всі додатки&lt;/li&gt; &lt;li&gt; Якщо потрібно зробити фон інтерфейсу не таким яскравим, натомість увімкніть темну тему&lt;/li&gt; &lt;/ol&gt;"</string>
     <string name="accessibility_action_label_panel_slice" msgid="1313725957071602932">"відкрити налаштування"</string>
-    <string name="accessibility_autoclick_preference_title" msgid="6755104969672994014">"Автоматичне натискання (час взаємодії)"</string>
+    <string name="accessibility_autoclick_preference_title" msgid="6755104969672994014">"Автоматичне натискання (виявлення затримки)"</string>
     <string name="accessibility_autoclick_about_title" msgid="152923024405552594">"Про авт. натискання (час взаємодії)"</string>
     <string name="accessibility_autoclick_footer_learn_more_content_description" msgid="7056189627042350691">"Докладніше про автоматичне натискання (час взаємодії)"</string>
     <string name="accessibility_autoclick_intro_text" msgid="8959680635470639347">"Можна налаштувати автоматичне натискання підключеної миші, коли курсор не рухається впродовж певного часу"</string>
@@ -3647,7 +3647,7 @@
     <string name="other_user_category_title" msgid="7089976887307643217">"Інші користувачі"</string>
     <string name="remove_guest_on_exit" msgid="8202972371459611066">"Видаляти дії в режимі гостя"</string>
     <string name="remove_guest_on_exit_summary" msgid="3969962695703280353">"Видаляти всі додатки й дані гостя під час виходу з режиму гостя"</string>
-    <string name="add_guests_from_signin" msgid="7216948985431552154">"Дозволити гостю використовувати пристрій"</string>
+    <string name="add_guests_from_signin" msgid="7216948985431552154">"Дозволити гостям використовувати пристрій"</string>
     <string name="add_guests_from_signin_summary" msgid="5247734217614267234">"Усі додатки й дані гостя буде видалено під час виходу з режиму гостя"</string>
     <string name="add_guests_from_signin_keywords" msgid="9148491870475695341">"додати, гість"</string>
     <string name="remove_guest_on_exit_dialog_title" msgid="2310442892536079416">"Видалити дії в режимі гостя?"</string>
@@ -6166,8 +6166,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автомобіль"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Інше"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Годинник"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_glasses (316135771673671523) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Окуляри"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Виберіть тип пристрою"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Вибір типу пристрою допомагає спрямовувати аудіо, коли підключено кілька пристроїв"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ліміт швидкості завантаження в мережі"</string>
@@ -6383,11 +6382,11 @@
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"Щоб слухати <xliff:g id="STREAM_NAME">%1$s</xliff:g>, інші люди можуть підключити сумісні навушники до свого пристрою Android. А тоді відсканувати цей QR-код."</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Слухайте трансляції Auracast"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"Щоб знаходити аудіопотоки, вимкніть надсилання аудіо"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Знайдіть потокове аудіо"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Знайдіть аудіопотік"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Слухайте пристрій, що надсилає аудіо, або трансляції Auracast поблизу"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Ваш аудіопристрій"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Під’єднайте сумісні навушники"</string>
-    <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"Потокові аудіо поблизу"</string>
+    <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"Аудіопотоки поблизу"</string>
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"Відскануйте QR-код"</string>
     <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"Почніть слухати, відсканувавши QR-код потокового аудіо"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"Слухати потокове аудіо"</string>
@@ -6493,7 +6492,7 @@
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Докладніше"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Якщо ці налаштування вимкнено, інші налаштування облікового запису можуть і далі застосовуватися."</string>
     <string name="supervision_full_screen_pin_verification_title" msgid="7685279446792771815">"Введіть PIN-код батьківського контролю"</string>
-    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Підтвердьте батьківство"</string>
+    <string name="supervision_pin_verification_title" msgid="3541655137030495659">"Підтвердьте батьківський доступ"</string>
     <string name="supervision_pin_verification_subtitle" msgid="8757525057231945220">"Введіть PIN-код батьківського контролю"</string>
     <string name="supervision_choose_your_pin_header" msgid="3872062168986738629">"Установіть PIN-код батьківського контролю"</string>
     <string name="supervision_choose_your_new_pin_header" msgid="7770532284777963661">"Установіть новий PIN-код батьківського контролю"</string>
@@ -6696,8 +6695,7 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"\"Нещодавні\", \"Головний екран\", \"Назад\"."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматичне розблокування недоступне"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Щоб використовувати автоматичне розблокування SIM-карти, налаштуйте блокування екрана. Ви можете й надалі захищати SIM-карту за допомогою розблокування вручну."</string>
-    <!-- no translation found for auracast_mic_preview (6423571139142895268) -->
-    <skip />
+    <string name="auracast_mic_preview" msgid="6423571139142895268">"Переглянути"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Голосова трансляція"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Транслюйте свій голос користувачам поблизу за допомогою мікрофона пристрою"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Приватний канал"</string>
@@ -6718,12 +6716,9 @@
     <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth вимкнено"</string>
     <string name="auracast_mic_notification_title" msgid="7370404619732622791">"Ви транслюєте свій голос"</string>
     <string name="auracast_mic_notification_content" msgid="8117137750526287056">"Слухачі можуть чути звук, записаний мікрофоном телефона, але не ваші дзвінки"</string>
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_title (5061753646436699580) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_subtitle (5461201019391292911) -->
-    <skip />
-    <!-- no translation found for auracast_mic_dialog_turn_off_talkback_button (4335926046446083273) -->
-    <skip />
+    <string name="auracast_mic_dialog_turn_off_talkback_title" msgid="5061753646436699580">"Тимчасово вимкніть TalkBack"</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_subtitle" msgid="5461201019391292911">"Функцію TalkBack не можна використовувати під час голосових трансляцій. Вимкніть її, щоб почати трансляцію."</string>
+    <string name="auracast_mic_dialog_turn_off_talkback_button" msgid="4335926046446083273">"Вимкнути"</string>
     <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Додаток <xliff:g id="APP_NAME">%1$s</xliff:g> більше не керуватиме пристроєм \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\""</string>
     <string name="associated_device_title" msgid="846877069350712209">"Додаткові пристрої"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"Керування такими функціями, як автоматичні дії"</string>

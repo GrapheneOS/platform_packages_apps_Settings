@@ -779,22 +779,22 @@
     <string name="title_satellite_supported_app_list_page" product="desktop" msgid="1661815651447662782">"Підтримувані додатки на вашому пристрої"</string>
     <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="default" msgid="5064735512845814513">"Налаштування вимкнено, оскільки на пристрої активовано беззвучний режим"</string>
     <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" product="desktop" msgid="5064735512845814513">"Налаштування вимкнено, оскільки на пристрої активовано беззвучний режим"</string>
-    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"Щоб перевірити час, сповіщення та іншу інформацію, двічі торкніться екрана."</string>
-    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"Щоб перевірити час, сповіщення та іншу інформацію, двічі торкніться екрана."</string>
-    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"Щоб перевірити час, сповіщення та іншу інформацію, торкніться екрана."</string>
-    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"Щоб перевірити час, сповіщення та іншу інформацію, торкніться екрана."</string>
+    <string name="ambient_display_summary" product="default" msgid="6524641184129957585">"Щоб перевірити час, сповіщення й іншу інформацію, двічі торкніться екрана."</string>
+    <string name="ambient_display_summary" product="desktop" msgid="6524641184129957585">"Щоб перевірити час, сповіщення й іншу інформацію, двічі торкніться екрана."</string>
+    <string name="ambient_display_tap_screen_summary" product="default" msgid="7134522705365562989">"Щоб перевірити час, сповіщення й іншу інформацію, торкніться екрана."</string>
+    <string name="ambient_display_tap_screen_summary" product="desktop" msgid="7134522705365562989">"Щоб перевірити час, сповіщення й іншу інформацію, торкніться екрана."</string>
     <string name="app_pinning_intro" product="default" msgid="749561998670952286">"Ви бачитимете закріплений додаток на екрані, поки не відкріпите його. Цю функцію можна використовувати, наприклад, щоб дозволити другові зіграти в певну гру."</string>
     <string name="app_pinning_intro" product="desktop" msgid="749561998670952286">"Ви бачитимете закріплений додаток на екрані, поки не відкріпите його. Цю функцію можна використовувати, наприклад, щоб дозволити другові зіграти в певну гру."</string>
-    <string name="assist_footer" product="default" msgid="2093344587091660083">"Помічники знаходять корисну інформацію на основі вмісту, який ви переглядаєте на екрані. Деякі додатки підтримують панель запуску й голосовий ввід, щоб надавати вам усебічну допомогу."</string>
-    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"Помічники знаходять корисну інформацію на основі вмісту, який ви переглядаєте на екрані. Деякі додатки підтримують панель запуску й голосовий ввід, щоб надавати вам усебічну допомогу."</string>
+    <string name="assist_footer" product="default" msgid="2093344587091660083">"Помічники знаходять корисну інформацію на основі вмісту вашого екрана. Деякі додатки підтримують панель запуску й голосовий ввід, щоб надавати вам усебічну допомогу."</string>
+    <string name="assist_footer" product="desktop" msgid="2093344587091660083">"Помічники знаходять корисну інформацію на основі вмісту вашого екрана. Деякі додатки підтримують панель запуску й голосовий ввід, щоб надавати вам усебічну допомогу."</string>
     <string name="audio_sharing_confirm_dialog_title" product="default" msgid="509115326949889865">"Підключіть сумісний пристрій"</string>
     <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"Підключіть сумісний пристрій"</string>
-    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"Допомагає деяким пристроям, наприклад, слуховим апаратам, підключатися, знижуючи якість звуку"</string>
-    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"Допомагає деяким пристроям, наприклад, слуховим апаратам, підключатися, знижуючи якість звуку"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"Допомагає деяким пристроям, наприклад слуховим апаратам, підключатися, знижуючи якість звуку"</string>
+    <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"Допомагає деяким пристроям, наприклад слуховим апаратам, підключатися, знижуючи якість звуку"</string>
     <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"Час роботи акумулятора приблизний і може змінитися залежно від використання пристрою"</string>
     <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"Час роботи акумулятора приблизний і може змінитися залежно від використання пристрою"</string>
-    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"Режим економії заряду акумулятора вмикається, якщо заряд може закінчитися швидше, ніж настане звичний час заряджання акумулятора."</string>
-    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"Режим економії заряду акумулятора вмикається, якщо заряд може закінчитися швидше, ніж настане звичний час заряджання акумулятора."</string>
+    <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"Режим енергозбереження вмикається, якщо заряд може закінчитися швидше, ніж настане звичний час заряджання акумулятора"</string>
+    <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"Режим енергозбереження вмикається, якщо заряд може закінчитися швидше, ніж настане звичний час заряджання акумулятора"</string>
     <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"Режим енергозбереження вимкнеться, коли рівень заряду перевищить <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"Режим енергозбереження вимкнеться, коли рівень заряду перевищить <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"Способи розблокування"</string>
@@ -825,8 +825,8 @@
     <string name="roaming_check_price_warning" product="desktop" msgid="7331090192173926017">"Докладніше про ціни можна дізнатися в оператора мережі."</string>
     <string name="screen_zoom_keywords" product="default" msgid="2507099814235541828">"щільність дисплея, масштаб екрана, масштабувати, масштабування"</string>
     <string name="screen_zoom_keywords" product="desktop" msgid="2507099814235541828">"щільність дисплея, масштаб екрана, масштабувати, масштабування"</string>
-    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"Коли ввімкнено Заощадження трафіку, неможливо ввімкнути режим модема або використовувати портативні точки доступу"</string>
-    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"Коли ввімкнено Заощадження трафіку, неможливо ввімкнути режим модема або використовувати портативні точки доступу"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="default" msgid="6373530342982336705">"Режим модема й портативні точки доступу недоступні, коли ввімкнено заощадження трафіку"</string>
+    <string name="tether_settings_disabled_on_data_saver" product="desktop" msgid="6373530342982336705">"Режим модема й портативні точки доступу недоступні, коли ввімкнено заощадження трафіку"</string>
     <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint" product="default" msgid="2286354705393379746">"Функції захисту пристрою не працюватимуть без блокування екрана.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Модель відбитка пальця, що зберігається на пристрої, буде видалено. Модель обличчя також буде остаточно видалено без можливості відновлення. Ви не зможете використовувати фейс-контроль або відбиток пальця для автентифікації в додатках."</string>
@@ -849,8 +849,8 @@
     <string name="voice_input_settings" product="desktop" msgid="668362277490236821">"Налаштування голосового вводу"</string>
     <string name="voice_input_settings_title" product="default" msgid="1856793158306338936">"Голосовий ввід"</string>
     <string name="voice_input_settings_title" product="desktop" msgid="1856793158306338936">"Голосовий ввід"</string>
-    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"Цей сервіс голосового вводу зможе постійно відстежувати голос і контролювати додатки, у яких увімкнено голосовий ввід, від вашого імені. Він походить із додатка <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Увімкнути цей сервіс?"</string>
-    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"Цей сервіс голосового вводу зможе постійно відстежувати голос і контролювати додатки, у яких увімкнено голосовий ввід, від вашого імені. Він походить із додатка <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Увімкнути цей сервіс?"</string>
+    <string name="voice_interaction_security_warning" product="default" msgid="2843847065370789672">"Цей сервіс голосового вводу зможе постійно розпізнавати ваш голос і від вашого імені керувати додатками з підтримкою голосових команд. Його надає додаток <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Увімкнути цей сервіс?"</string>
+    <string name="voice_interaction_security_warning" product="desktop" msgid="2843847065370789672">"Цей сервіс голосового вводу зможе постійно розпізнавати ваш голос і від вашого імені керувати додатками з підтримкою голосових команд. Його надає додаток <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Увімкнути цей сервіс?"</string>
     <string name="voice_service_preference_section_title" product="default" msgid="7298539505624772707">"Сервіси голосового вводу"</string>
     <string name="voice_service_preference_section_title" product="desktop" msgid="7298539505624772707">"Сервіси голосового вводу"</string>
 </resources>
