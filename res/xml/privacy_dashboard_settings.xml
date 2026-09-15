@@ -56,13 +56,6 @@
         android:summary="@string/runtime_permissions_summary_control_app_access"
         settings:controller="com.android.settings.privacy.ManagePermissionsPreferenceController"/>
 
-    <!-- App Interaction access -->
-    <Preference
-        android:key="privacy_app_interaction_access"
-        android:title="@string/app_interaction_access_settings_title"
-        android:summary="@string/app_interaction_access_settings_summary"
-        settings:controller="com.android.settings.privacy.AppInteractionAccessPreferenceController"/>
-
     <!-- App Data Sharing Update -->
     <Preference
         android:key="privacy_app_data_sharing_updates"
