@@ -16,12 +16,12 @@
 
 package com.android.settings.notification
 
-import android.app.Flags
 import android.app.StatusBarManager
 import android.content.Context
 import android.provider.Settings
 import com.android.settings.core.TogglePreferenceController
 
+/** Controller for the agent icon toggle in status bar settings. */
 class StatusBarAgentIconPreferenceController(context: Context, key: String) :
     TogglePreferenceController(context, key) {
 
@@ -53,13 +53,7 @@ class StatusBarAgentIconPreferenceController(context: Context, key: String) :
     }
 
     override fun getAvailabilityStatus(): Int {
-        if (!Flags.statusBarAgentIcon()) {
-            return UNSUPPORTED_ON_DEVICE
-        }
-        if (statusBarManager == null || !statusBarManager.isAgentTaskFeatureSupported) {
-            return UNSUPPORTED_ON_DEVICE
-        }
-        return AVAILABLE
+        return StatusBarAgentIconHelper.getAgentIconSettingAvailability(statusBarManager)
     }
 
     override fun getSliceHighlightMenuRes(): Int {

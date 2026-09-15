@@ -57,7 +57,7 @@ class StatusBarSettingsSystemApiScreen :
 
             precondition(R.string.status_bar_agent_icon_precondition) {
                 val statusBarManager = context.getSystemService(StatusBarManager::class.java)
-                if (statusBarManager != null && statusBarManager.isAgentTaskFeatureSupported()) {
+                if (StatusBarAgentIconHelper.isAgentIconSettingAvailable(statusBarManager)) {
                     Allowed
                 } else {
                     DisabledByDeviceConfiguration(R.string.status_bar_agent_icon_unsupported)

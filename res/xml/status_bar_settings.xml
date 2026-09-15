@@ -68,8 +68,10 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="status_bar_digital_assistant_category"
         android:title="@string/digital_assistant_category"
         android:featureFlag="android.app.status_bar_agent_icon"
+        settings:controller="com.android.settings.notification.StatusBarDigitalAssistantCategoryPreferenceController"
     >
 
         <SwitchPreferenceCompat
