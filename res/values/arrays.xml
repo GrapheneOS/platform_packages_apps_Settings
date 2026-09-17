@@ -1804,6 +1804,7 @@
          Note: Preinstalled (system) input method editors (IMEs) are automatically included at
          runtime, so they do not need to be explicitly allowlisted here. -->
     <string-array name="supervising_profile_allowlisted_packages" translatable="false">
+        <item>android</item>
         <item>com.android.providers.settings</item>
         <item>com.android.systemui</item>
         <item>com.android.settings</item>
