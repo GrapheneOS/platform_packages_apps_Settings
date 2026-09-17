@@ -791,8 +791,8 @@
     <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"Ühilduva seadme ühendamine"</string>
     <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"Aitab mõnel seadmel (nt kuuldeaparaadid) ühendust luua, alandades helikvaliteeti"</string>
     <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"Aitab mõnel seadmel (nt kuuldeaparaadid) ühendust luua, alandades helikvaliteeti"</string>
-    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"Aku järelejäänud tööaeg on ligikaudne ja võib sõltuvalt kasutusest muutuda"</string>
-    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"Aku järelejäänud tööaeg on ligikaudne ja võib sõltuvalt kasutusest muutuda"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"Aku järelejäänud tööaeg on ligikaudne ja võib sõltuvalt kasutusest muutuda."</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"Aku järelejäänud tööaeg on ligikaudne ja võib sõltuvalt kasutusest muutuda."</string>
     <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"Akusäästja lülitub sisse, kui teie aku saab enne tavapärast laadimisaega tõenäoliselt tühjaks"</string>
     <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"Akusäästja lülitub sisse, kui teie aku saab enne tavapärast laadimisaega tõenäoliselt tühjaks"</string>
     <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"Akusäästja lülitub välja, kui aku laetuse tase ületab <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
