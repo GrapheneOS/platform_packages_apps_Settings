@@ -752,7 +752,7 @@
     <string name="private_space_retry_summary" msgid="1920444015972648774">"비공개 스페이스에서 사용할 계정에 로그인"</string>
     <string name="private_space_skip_login_label" msgid="7078019409056628192">"나중에"</string>
     <string name="private_space_continue_login_label" msgid="7779965766333065391">"계속"</string>
-    <string name="private_space_lock_setup_title" msgid="6541564212199510787">"비공개 스페이스용 잠금 방식을 선택하세요"</string>
+    <string name="private_space_lock_setup_title" msgid="6541564212199510787">"비공개 스페이스용 잠금 방식 선택"</string>
     <string name="private_space_lock_setup_description" msgid="423405593476300918">"지문을 사용하여 비공개 스페이스를 잠금 해제할 수 있습니다. 이 옵션을 사용하려면 보안을 위해 백업 잠금이 필요합니다."</string>
     <string name="private_space_choose_your_pin_header" msgid="4560802934975898265">"비공개 스페이스용 PIN 설정"</string>
     <string name="private_space_choose_your_password_header" msgid="7660259341095044434">"비공개 스페이스용 비밀번호 설정"</string>
@@ -843,7 +843,7 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"패턴"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"비밀번호"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"화면 잠금을 삭제하시겠습니까?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"화면 잠금을 삭제하시겠어요?"</string>
     <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"화면 잠금을 삭제하면 다른 사람이 내 데이터에 더 쉽게 액세스할 수 있게 됩니다.\n\n인증이 필요한 기능과 앱이 제대로 작동하지 않을 수 있습니다. 여기에는 도난 방지, 월렛, 비접촉 결제가 포함될 수 있습니다."</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"화면 잠금을 삭제하면 얼굴 인식 잠금 해제가 사용 중지됩니다. 다른 사람이 내 데이터에 더 쉽게 액세스할 수 있게 됩니다.\n\n도난 방지, 월렛, 비접촉 결제와 같이 인증이 필요한 기능과 앱이 제대로 작동하지 않을 수 있습니다."</string>
     <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"화면 잠금을 삭제하면 지문 잠금 해제가 사용 중지됩니다. 다른 사람이 내 데이터에 더 쉽게 액세스할 수 있게 됩니다.\n\n도난 방지, 월렛, 비접촉 결제와 같이 인증이 필요한 기능과 앱이 제대로 작동하지 않을 수 있습니다."</string>
@@ -1595,9 +1595,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN을 가져올 수 없음"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM PIN"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\n이 PIN을 누구에게도 공유하지 마세요."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM 사용 시 PIN이 필요하지 않습니다"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"SIM 사용 시 PIN이 필요하지 않습니다."</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"SIM을 잠금 해제하려면 기기를 잠금 해제하세요"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM을 잠금 해제하려면 PIN을 입력하세요"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM을 잠금 해제하려면 PIN을 입력하세요."</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM 보호를 사용 설정하려면 PIN 입력"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"SIM PIN을 찾을 수 있는 위치"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"계속하려면 현재 SIM PIN을 입력하세요."</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"네트워크 보안 이벤트 알아보기"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> 보안 정보"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"이 SIM을 통한 현재 연결의 암호화에 대한 개요입니다. 특정 네트워크 세대를 사용하는 연결이 설정된 적이 없다면 암호화가 누락될 수 있습니다"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"현재 SIM 연결의 암호화 및 무결성 확인 세부정보입니다. 마지막으로 다시 시작한 이후에 이루어진 연결만 표시됩니다."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G 암호화"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G 암호화"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G 암호화"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"네트워크 보안 타임라인"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"모바일 네트워크 연결에서 감지된 보안 이벤트"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"모든 SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"의심스러운 알 수 없는 기록"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"의심스러운 IMSI 기록"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"의심스러운 IMEI 기록"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"의심스러운 SUCI 기록"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"알 수 없는 기록"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI 기록됨"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI 기록됨"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI 기록됨"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"암호화되지 않은 네트워크에 연결됨"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"네트워크 다운그레이드"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"네트워크 2G 다운그레이드"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"네트워크 3G 다운그레이드"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"네트워크 4G 다운그레이드"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"휴대폰 기지국 잠금"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"셀룰러 서비스 차단"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"의심스러운 휴대폰 기지국 활동"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"네트워크 간섭"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"위치 추적"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"확인되지 않은 SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"확인되지 않은 긴급 재난 문자"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"더 이상 감지되지 않습니다."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"감지되었습니다."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"감지되어 차단되었습니다."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"감지되어 위험이 방지되었습니다."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"감지되어 위험이 방지되었습니다."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"네트워크 다운그레이드 감지됨"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"네트워크 다운그레이드가 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"네트워크 다운그레이드가 감지되어 차단함"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"네트워크 다운그레이드가 감지되어 회피함"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"네트워크 다운그레이드가 감지되어 해결함"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"네트워크 2G 다운그레이드 감지됨"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"네트워크 2G 다운그레이드가 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"네트워크 2G 다운그레이드가 감지되어 차단함"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"네트워크 2G 다운그레이드가 감지되어 회피함"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"네트워크 2G 다운그레이드가 감지되어 해결함"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"네트워크 3G 다운그레이드 감지됨"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"네트워크 3G 다운그레이드가 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"네트워크 3G 다운그레이드가 감지되어 차단함"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"네트워크 3G 다운그레이드가 감지되어 회피함"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"네트워크 3G 다운그레이드가 감지되어 해결함"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"네트워크 4G 다운그레이드 감지됨"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"네트워크 4G 다운그레이드가 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"네트워크 4G 다운그레이드가 감지되어 차단함"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"네트워크 4G 다운그레이드가 감지되어 회피함"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"네트워크 4G 다운그레이드가 감지되어 해결함"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"휴대폰 기지국 잠금 감지됨"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"휴대폰 기지국 잠금이 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"휴대폰 기지국 잠금이 감지되어 차단함"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"휴대폰 기지국 잠금이 감지되어 회피함"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"휴대폰 기지국 잠금이 감지되어 해결함"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"셀룰러 서비스 차단 감지됨"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"셀룰러 서비스 차단이 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"셀룰러 서비스 차단이 감지되어 차단함"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"셀룰러 서비스 차단이 감지되어 회피함"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"셀룰러 서비스 차단이 감지되어 해결함"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"의심스러운 휴대폰 기지국 활동이 감지됨"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"의심스러운 휴대폰 기지국 활동이 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"의심스러운 휴대폰 기지국 활동이 감지되어 차단함"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"의심스러운 휴대폰 기지국 활동이 감지되어 회피함"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"의심스러운 휴대폰 기지국 활동이 감지되어 해결함"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"네트워크 간섭 감지됨"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"네트워크 간섭이 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"네트워크 간섭이 감지되어 차단됨"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"네트워크 간섭이 감지되어 방지됨"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"네트워크 간섭이 감지되어 해결됨"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"위치 추적 감지됨"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"위치 추적이 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"위치 추적이 감지되어 차단함"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"위치 추적이 감지되어 회피함"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"위치 추적이 감지되어 해결함"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"확인되지 않은 SMS 감지됨"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"확인되지 않은 SMS가 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"확인되지 않은 SMS가 감지되어 차단함"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"확인되지 않은 SMS가 감지되어 회피함"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"확인되지 않은 SMS가 감지되어 해결함"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"확인되지 않은 긴급 재난 문자 감지됨"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"확인되지 않은 긴급 재난 문자가 더 이상 감지되지 않음"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"확인되지 않은 긴급 재난 문자가 감지되어 차단함"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"확인되지 않은 긴급 재난 문자가 감지되어 회피함"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"확인되지 않은 긴급 재난 문자가 감지되어 해결함"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"최근 보안 이벤트 없음"</string>
     <string name="today" msgid="4745902324209127449">"오늘"</string>
     <string name="yesterday" msgid="1333394122332676491">"어제"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"권한 관리자"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"위치 데이터 공유 방법 업데이트"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"위치 데이터 공유 방법을 변경했을 수 있는 앱을 검토합니다."</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"에이전트"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"앱에서 정보에 액세스하거나 작업을 실행할 수 있는 에이전트"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"자동화"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{앱 0개 허용됨}=1{앱 1개 허용됨}other{앱 #개 허용됨}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"프라이빗 컴퓨트 코어"</string>
@@ -6698,7 +6732,7 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"기기 마이크로 근처 사용자에게 음성을 브로드캐스트합니다"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"비공개 채널"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"이 기능을 사용 설정하면 사용자가 비밀번호를 입력해야 합니다."</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"브로드캐스트 이름"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"방송 이름"</string>
     <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"브로드캐스트 이름 지우기"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"비밀번호"</string>
     <string name="auracast_mic_clear_password" msgid="1355933941309578461">"비밀번호 지우기"</string>

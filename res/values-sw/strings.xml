@@ -1600,7 +1600,7 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Weka PIN ili ufungue SIM"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Weka PIN ili uwashe ulinzi wa SIM"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Sehemu ilipo PIN ya SIM yako"</a></string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"Weka PIN ya SIM unayotumia sasa ili uendelee"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Weka PIN ya SIM ya sasa ili uendelee"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Weka PIN ili uzime ulinzi wa SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Tumia mipangilio chaguomsingi ya mtoa huduma"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Chagua hali ya ulinzi wa SIM"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Pata maelezo kuhusu matukio ya usalama wa mtandao"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Maelezo ya usalama ya <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Huu ni muhtasari wa algoriti za usimbaji fiche za muunganisho wa sasa kupitia SIM hii. Ikiwa muunganisho unaotumia aina fulani ya mtandao haukuwahi kuanzishwa, huenda algoriti za usimbaji."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Maelezo ya usimbaji fiche na uthibitishaji wa uadilifu wa muunganisho wa sasa wa SIM yako. Huonyesha tu miunganisho iliyofanyika tangu ulipozima kisha ukawasha simu yako mara ya mwisho."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Usimbaji fiche wa 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Usimbaji fiche wa 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Usimbaji fiche wa 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Rekodi ya matukio ya usalama wa mtandao"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Matukio ya usalama yametambuliwa kwenye miunganisho yako ya mtandao wa simu."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"SIM zote"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Rekodi isiyojulikana inayotiliwa shaka"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Rekodi ya IMSI inayotiliwa shaka"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Rekodi ya IMEI inayotiliwa shaka"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Rekodi ya SUCI inayotiliwa shaka"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Imerekodi kitambulishi kisichojulikana"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Imerekodi IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Imerekodi IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Imerekodi SUCI"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Imeunganishwa kwenye mtandao ambao haujasimbwa kwa njia fiche"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Kushusha kiwango cha mtandao"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Kushusha kiwango cha mtandao kuwa 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Kushusha kiwango cha mtandao kuwa 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Kushusha kiwango cha mtandao kuwa 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Kufunga mnara wa simu"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Kuzuia huduma ya mtandao wa simu"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Shughuli inayotiliwa shaka ya mnara wa simu"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Ukatizaji wa Mtandao"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Kufuatilia mahali"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS ambayo haijathibitishwa"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Tahadhari ya dharura ambayo haijathibitishwa"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"haitambuliwi tena."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"imetambuliwa."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"imetambuliwa na kuzuiwa."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"imetambuliwa na kuepukwa."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"imetambuliwa na kuepukwa."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Shughuli inayoshusha kiwango cha mtandao imetambuliwa"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Shughuli inayoshusha kiwango cha mtandao haitambuliwi tena"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Shughuli inayoshusha kiwango cha mtandao imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Shughuli inayoshusha kiwango cha mtandao imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Shughuli inayoshusha kiwango cha mtandao imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Shughuli inayoshusha kiwango cha mtandao wa 2G imetambuliwa"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Shughuli inayoshusha kiwango cha mtandao wa 2G haitambuliwi tena"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Shughuli inayoshusha kiwango cha mtandao wa 2G imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Shughuli inayoshusha kiwango cha mtandao wa 2G imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Shughuli inayoshusha kiwango cha mtandao wa 2G imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Shughuli inayoshusha kiwango cha mtandao wa 3G imetambuliwa"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Shughuli inayoshusha kiwango cha mtandao wa 3G haitambuliwi tena"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Shughuli inayoshusha kiwango cha mtandao wa 3G imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Shughuli inayoshusha kiwango cha mtandao wa 3G imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Shughuli inayoshusha kiwango cha mtandao wa 3G imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Shughuli inayoshusha kiwango cha mtandao wa 4G imetambuliwa"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Shughuli inayoshusha kiwango cha mtandao wa 4G haitambuliwi tena"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Shughuli inayoshusha kiwango cha mtandao wa 4G imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Shughuli inayoshusha kiwango cha mtandao wa 4G imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Shughuli inayoshusha kiwango cha mtandao wa 4G imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Shughuli ya kufungwa kwa mnara wa simu imetambuliwa"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Shughuli ya kufungwa kwa mnara wa simu haitambuliwi tena"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Shughuli ya kufungwa kwa mnara wa simu imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Shughuli ya kufungwa kwa mnara wa simu imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Shughuli ya kufungwa kwa mnara wa simu imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Shughuli inayozuia huduma ya mtandao wa simu imetambuliwa"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Shughuli inayozuia huduma ya mtandao wa simu haitambuliwi tena"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Shughuli inayozuia huduma ya mtandao wa simu imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Shughuli inayozuia huduma ya mtandao wa simu imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Shughuli inayozuia huduma ya mtandao wa simu imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Shughuli inayotiliwa shaka ya mnara wa simu imetambuliwa"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Shughuli inayotiliwa shaka ya mnara wa simu haitambuliwi tena"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Shughuli inayotiliwa shaka ya mnara wa simu imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Shughuli inayotiliwa shaka ya mnara wa simu imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Shughuli inayotiliwa shaka ya mnara wa simu imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Tumetambua ukatizaji wa mtandao"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Hatujatambua ukatizaji wa mtandao tena"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Tumetambua na kuzuia ukatizaji wa mtandao"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Tumebaini na kuepuka ukatizaji wa mtandao"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Tumetambua na kushughulikia ukatizaji wa mtandao-"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Shughuli ya kufuatilia mahali imetambuliwa"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Shughuli ya kufuatilia mahali haitambuliwi tena"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Shughuli ya kufuatilia mahali imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Shughuli ya kufuatilia mahali imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Shughuli ya kufuatilia mahali imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"SMS ambayo haijathibitishwa imetambuliwa"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"SMS ambayo haijathibitishwa haitambuliwi tena"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"SMS ambayo haijathibitishwa imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"SMS ambayo haijathibitishwa imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"SMS ambayo haijathibitishwa imetambuliwa na kutatuliwa"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Tahadhari ya dharura ambayo haijathibitishwa imetambuliwa"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Tahadhari ya dharura ambayo haijathibitishwa haitambuliwi tena"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Tahadhari ya dharura ambayo haijathibitishwa imetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Tahadhari ya dharura ambayo haijathibitishwa imetambuliwa na kuepukwa"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Tahadhari ya dharura ambayo haijathibitishwa imetambuliwa na kutatuliwa"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Hakuna matukio ya hivi majuzi ya usalama"</string>
     <string name="today" msgid="4745902324209127449">"Leo"</string>
     <string name="yesterday" msgid="1333394122332676491">"Jana"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Kidhibiti cha ruhusa"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Masasisho ya kuruhusu ufikiaji data ya mahali"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Kagua programu zilizobadilisha jinsi zinavyoweza kuruhusu ufikiaji wa data ya mahali ulipo"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Mifumo tekelezi"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Mifumo tekelezi inayoweza kufikia maelezo na kutekeleza vitendo kwenye programu"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Uwekaji otomatiki"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Hakuna programu zilizoruhusiwa}=1{Programu 1 imeruhusiwa}other{Programu # zimeruhusiwa}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

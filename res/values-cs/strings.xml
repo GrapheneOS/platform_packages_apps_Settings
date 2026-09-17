@@ -2220,7 +2220,7 @@
     <string name="spellchecker_language" msgid="8905487366580285282">"Jazyk"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Zobrazovat tlačítko přepínání klávesnice"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Povolit zobrazení tlačítka k přepínání klávesnice na navigačním panelu, když je vybráno vstupní pole"</string>
-    <string name="keyboard_apps_category" msgid="1715169176659877658">"Klávesnice"</string>
+    <string name="keyboard_apps_category" msgid="1715169176659877658">"Softwarové klávesnice"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Nastavení jazyka a aplikací pro <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="6327299584806558596">"metody zadávání, klávesnice, jazyky klávesnice, rozložení klávesnice"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Dostupné klávesnice"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Informace o událostech zabezpečení sítě"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>: informace o zabezpečení"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Toto je přehled šifrování pro aktuální připojení přes tuto SIM kartu. Pokud připojení pomocí určité generace sítě nebylo nikdy navázáno, můžou šifry chybět."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Podrobnosti o šifrování a ověření integrity pro vaše aktuální připojení SIM. Zobrazují se pouze připojení vytvořená od posledního restartu."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Šifrování 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Šifrování 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Šifrování 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Časová osa zabezpečení sítě"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Události zabezpečení zjištěné u vašich připojení k mobilní síti."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Všechny SIM karty"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Podezřelý neznámý záznam"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Podezřelý záznam IMSI"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Podezřelý záznam IMEI"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Podezřelý záznam SUCI"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Neznámý záznam"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Zaznamenané IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Zaznamenané IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Zaznamenané SUCI"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Připojení k nezašifrované síti"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Downgrade sítě"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Downgrade sítě na 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Downgrade sítě na 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Downgrade sítě na 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Zámek vysílače mobilní sítě"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blokování mobilních služeb"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Podezřelá aktivita vysílače mobilní sítě"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Rušení sítě"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Sledování polohy"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Neověřená SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Neověřená výstražná zpráva"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"už není zjištěno."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"zjištěno."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"zjištěno a zablokováno."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"zjištěno a zabráněno."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"zjištěno a zabráněno."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Byl zjištěn downgrade sítě"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Downgrade sítě už není detekován"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Byl zjištěn downgrade sítě a byl zablokován"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Byl zjištěn downgrade sítě a bylo mu zabráněno"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Byl zjištěn downgrade sítě a byl vyřešen"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Byl zjištěn downgrade sítě na 2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Downgrade sítě na 2G už není detekován"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Byl zjištěn downgrade sítě na 2G a byl zablokován"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Byl zjištěn downgrade sítě na 2G a bylo mu zabráněno"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Byl zjištěn downgrade sítě na 2G a byl vyřešen"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Byl zjištěn downgrade sítě na 3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Downgrade sítě na 3G už není detekován"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Byl zjištěn downgrade sítě na 3G a byl zablokován"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Byl zjištěn downgrade sítě na 3G a bylo mu zabráněno"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Byl zjištěn downgrade sítě na 3G a byl vyřešen"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Byl zjištěn downgrade sítě na 4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Downgrade sítě na 4G už není detekován"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Byl zjištěn downgrade sítě na 4G a byl zablokován"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Byl zjištěn downgrade sítě na 4G a bylo mu zabráněno"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Byl zjištěn downgrade sítě na 4G a byl vyřešen"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Byl zjištěn zámek vysílače mobilní sítě"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Zámek vysílače mobilní sítě už není detekován"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Byl zjištěn zámek vysílače mobilní sítě a byl zablokován"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Byl zjištěn zámek vysílače mobilní sítě a bylo mu zabráněno"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Byl zjištěn zámek vysílače mobilní sítě a byl vyřešen"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Bylo zjištěno blokování mobilních služeb"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blokování mobilních služeb už není detekováno"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Bylo zjištěno blokování mobilních služeb a bylo zablokováno"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Bylo zjištěno blokování mobilních služeb a bylo mu zabráněno"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Bylo zjištěno blokování mobilních služeb a bylo vyřešeno"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Byla zjištěna podezřelá aktivita vysílače mobilní sítě"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Podezřelá aktivita vysílače mobilní sítě už není detekována"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Byla zjištěna podezřelá aktivita vysílače mobilní sítě a byla zablokována"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Byla zjištěna podezřelá aktivita vysílače mobilní sítě a bylo jí zabráněno"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Byla zjištěna podezřelá aktivita vysílače mobilní sítě a byla vyřešena"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Bylo zjištěno rušení sítě"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Rušení sítě už není detekováno"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Bylo zjištěno rušení sítě a bylo zablokováno"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Bylo zjištěno rušení sítě a bylo mu zabráněno"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Bylo zjištěno rušení sítě a bylo vyřešeno"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Bylo zjištěno sledování polohy"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Sledování polohy už není detekováno"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Bylo zjištěno sledování polohy a bylo zablokováno"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Bylo zjištěno sledování polohy a bylo mu zabráněno"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Bylo zjištěno sledování polohy a bylo vyřešeno"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Byla zjištěna neověřená SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Neověřená SMS už není detekována"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Byla zjištěna neověřená SMS a byla zablokována"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Byla zjištěna neověřená SMS a bylo jí zabráněno"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Byla zjištěna neověřená SMS a byla vyřešena"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Byla zjištěna neověřená výstražná zpráva"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Neověřená výstražná zpráva už není detekována"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Byla zjištěna neověřená výstražná zpráva a byla zablokována"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Byla zjištěna neověřená výstražná zpráva a bylo jí zabráněno"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Byla zjištěna neověřená výstražná zpráva a byla vyřešena"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Žádné nedávné události týkající se zabezpečení"</string>
     <string name="today" msgid="4745902324209127449">"Dnes"</string>
     <string name="yesterday" msgid="1333394122332676491">"Včera"</string>
@@ -4730,10 +4766,8 @@
     <string name="filter_notif_blocked_apps" msgid="1065653868850012325">"Vypnuto"</string>
     <string name="advanced_apps" msgid="7643010673326578815">"Rozšířená nastavení"</string>
     <string name="app_permissions" msgid="8666537659217653626">"Správce oprávnění"</string>
-    <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Aktualizace sdílení dat pro zjišťování polohy"</string>
+    <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Aktualizace sdílení údajů o poloze"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Zkontrolujte aplikace, které změnily způsob, jakým mohou sdílet vaše údaje o poloze"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenti"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenti, kteří mají v aplikacích přístup k informacím a můžou provádět akce"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatizace"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Je povoleno 0 aplikací}=1{Je povolena 1 aplikace}few{Jsou povoleny # aplikace}many{Je povoleno # aplikace}other{Je povoleno # aplikací}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -6260,7 +6294,7 @@
     <string name="grammatical_gender_title" msgid="8584242850477270828">"Gramatický rod"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"Vyberte mluvnický rod"</string>
     <string name="content_protection_preference_title" msgid="5069260032659193074">"Vyhledávání podvodných aplikací"</string>
-    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Kontrolovat aktivitu v aplikaci, zda nedochází k phishingu"</string>
+    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Kontrolovat aktivitu aplikací a zjišťovat, zda nedochází k phishingu"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"Používat detekci podvodných aplikací"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"Používat detekci podvodných pracovních aplikací"</string>
     <string name="content_protection_preference_subpage_summary" msgid="3595621220981703364"></string>
@@ -6367,7 +6401,7 @@
     <string name="audio_streams_dialog_cannot_play" msgid="1358828316927479091">"Na zařízení <xliff:g id="DEVICE_NAME">%1$s</xliff:g> tento zvukový stream přehrát nelze."</string>
     <string name="audio_streams_dialog_cannot_play_with_link" msgid="3433981166714801237">"Na zařízení <xliff:g id="DEVICE_NAME">%1$s</xliff:g> tento zvukový stream přehrát nelze. "<annotation id="link">"Další informace"</annotation></string>
     <string name="audio_streams_listening_now" msgid="4205614429222949176">"Probíhá poslech"</string>
-    <string name="audio_streams_present_now" msgid="7519818719382756366">"Přenos pozastaven"</string>
+    <string name="audio_streams_present_now" msgid="7519818719382756366">"Stream pozastaven"</string>
     <string name="audio_streams_media_service_notification_leave_broadcast_text" msgid="4938656134300913647">"Ukončit poslech"</string>
     <string name="audio_streams_dialog_no_le_device_title" msgid="3931163990976742282">"Připojte kompatibilní sluchátka"</string>
     <string name="audio_streams_dialog_turn_off_talkback_title" msgid="6824585115302786690">"Dočasně vypnout TalkBack"</string>

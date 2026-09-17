@@ -668,7 +668,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Ochrana súkromia"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Pracovný profil"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Súkromný priestor"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"Vytvorte samostatný priestor na skrývanie aplikácií, aj keď zariadenie zdieľate"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"Vytvorte samostatný priestor, kde budú aplikácie skryté, aj keď zariadenie s niekým zdieľate"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Uchovávajte súkromné aplikácie v samostatnom priestore, ktorý môžete skryť alebo uzamknúť."</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Vytvorenie súkromného priestoru musí povoliť správca a nesmie byť vyčerpaný limit vytvárania profilov"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Vytváranie súkromného priestoru je deaktivované správcom"</string>
@@ -745,7 +745,7 @@
     <string name="private_space_set_lock_label" msgid="1790408277477408475">"Vybrať novú zámku"</string>
     <string name="private_space_wait_screen_title" msgid="1535431437075585381">"Moment…"</string>
     <string name="private_space_success_title" msgid="4351904015352046118">"Hotovo!"</string>
-    <string name="private_space_access_text" msgid="4433988836344567888">"Súkromný priestor nájdete tak, že prejdete na zoznam aplikácií a potom sa posuniete nadol"</string>
+    <string name="private_space_access_text" msgid="4433988836344567888">"Súkromný priestor nájdete tak, že prejdete na zoznam aplikácií a potom posuniete zobrazenie nadol"</string>
     <string name="private_space_done_label" msgid="1020482651595246071">"Hotovo"</string>
     <string name="private_space_scrolldown_to_access" msgid="4820954877349434545">"Súkromný priestor nájdete posunutím nadol"</string>
     <string name="private_space_retry_signin_title" msgid="8090276618867918844">"Prihláste sa"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Ďalšie informácie o udalostiach zabezpečenia sietí"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informácie o zabezpečení od operátora <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Toto je prehľad šifrovacích šifier pre aktuálne pripojenie cez túto SIM kartu. Ak sa pripojenie pomocou určitej generácie siete nikdy nevytvorilo, šifry môžu chýbať."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Podrobnosti o šifrovaní a overení integrity pre pripojenie aktuálnej SIM karty. Zobrazujú sa iba pripojenia vytvorené od posledného reštartu."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Šifrovanie 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Šifrovanie 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Šifrovanie 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Časová os zabezpečenia sietí"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"V pripojeniach k mobilnej sieti boli rozpoznané bezpečnostné udalosti."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Všetky SIM karty"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Podozrivé neznáme zaznamenávanie"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Podozrivé zaznamenávanie čísla IMSI"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Podozrivé zaznamenávanie čísla IMEI"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Podozrivé zaznamenávanie čísla SUCI"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Neznáme zaznamenávanie"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Bol zaznamenané číslo IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Bol zaznamenané číslo IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Bol zaznamenané číslo SUCI"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Pripojené k nešifrovanej sieti"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Prechod na staršiu verziu siete"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Prechod siete na staršiu verziu 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Prechod siete na staršiu verziu 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Prechod siete na staršiu verziu 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Zámka základňovej stanice"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blokovanie mobilnej služby"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Podozrivá aktivita základňovej stanice"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Rušenie siete"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Sledovanie polohy"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Neoverená správa SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Neoverená tiesňová výstraha"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"– už nerozpoznávané."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"– rozpoznané."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"– rozpoznané a zablokované."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"– rozpoznané a zabránené."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"– rozpoznané a zabránené."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Bol rozpoznaný prechod na staršiu verziu siete"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Prechod na staršiu verziu siete už nie je rozpoznávaný"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Bol rozpoznaný a zablokovaný prechod na staršiu verziu siete"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Bol rozpoznaný prechod na staršiu verziu siete a bolo mu zabránené"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Bol rozpoznaný a vyriešený prechod na staršiu verziu siete"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Bol rozpoznaný prechod na staršiu verziu siete 2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Prechod na staršiu verziu siete 2G už nie je rozpoznávaný"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Bol rozpoznaný a zablokovaný prechod na staršiu verziu siete 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Bol rozpoznaný prechod na staršiu verziu siete 2G a bolo mu zabránené"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Bol rozpoznaný a vyriešený prechod na staršiu verziu siete 2G"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Bol rozpoznaný prechod na staršiu verziu siete 3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Prechod na staršiu verziu siete 3G už nie je rozpoznávaný"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Bol rozpoznaný a zablokovaný prechod na staršiu verziu siete 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Bol rozpoznaný prechod na staršiu verziu siete 3G a bolo mu zabránené"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Bol rozpoznaný a vyriešený prechod na staršiu verziu siete 3G"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Bol rozpoznaný prechod na staršiu verziu siete 4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Prechod na staršiu verziu siete 4G už nie je rozpoznávaný"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Bol rozpoznaný a zablokovaný prechod na staršiu verziu siete 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Bol rozpoznaný prechod na staršiu verziu siete 4G a bolo mu zabránené"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Bol rozpoznaný a vyriešený prechod na staršiu verziu siete 4G"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Bola rozpoznaná zámka základňovej stanice"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Zámka základňovej stanice už nie je rozpoznávaná"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Bola rozpoznaná a zablokovaná zámka základňovej stanice"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Bola rozpoznaná zámka základňovej stanice a bolo zabránené jej použitiu"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Bola rozpoznaná a vyriešená zámka základňovej stanice"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Bolo rozpoznané blokovanie mobilnej služby"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blokovanie mobilnej služby už nie je rozpoznávané"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Bolo rozpoznané a zablokované blokovanie mobilnej služby"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Bolo rozpoznané blokovanie mobilnej služby a bolo mu zabránené"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Bolo rozpoznané a vyriešené blokovanie mobilnej služby"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Bola rozpoznaná podozrivá aktivita základňovej stanice"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Podozrivá aktivita základňovej stanice už nie je rozpoznávaná"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Bola rozpoznaná a zablokovaná podozrivá aktivita základňovej stanice"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Bola rozpoznaná podozrivá aktivita základňovej stanice a bolo jej zabránené"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Bola rozpoznaná a vyriešená podozrivá aktivita základňovej stanice"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Bolo zistené rušenie siete"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Rušenie siete už nie je rozpoznávané"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Bolo rozpoznané a zablokované rušenie siete"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Bolo rozpoznané rušenie siete a bolo mu zabránené"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Bolo rozpoznané a vyriešené rušenie siete"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Bolo rozpoznané sledovanie polohy"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Sledovanie polohy už nie je rozpoznávané"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Bolo rozpoznané a zablokované sledovanie polohy"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Bolo rozpoznané sledovanie polohy a bolo mu zabránené"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Bolo rozpoznané a vyriešené sledovanie polohy"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Bola rozpoznaná neoverená správa SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Neoverená správa SMS už nie je rozpoznávaná"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Bola rozpoznaná a zablokovaná neoverená správa SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Bola rozpoznaná neoverená správa SMS a bolo zabránené jej zobrazeniu"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Bola rozpoznaná a vyriešená neoverená správa SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Bola rozpoznaná neoverená tiesňová výstraha"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Neoverená tiesňová výstraha už nie je rozpoznávaná"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Bola rozpoznaná a zablokovaná neoverená tiesňová výstraha"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Bola rozpoznaná neoverená tiesňová výstraha a bolo zabránené jej zobrazeniu"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Bola rozpoznaná a vyriešená neoverená tiesňová výstraha"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Žiadne nedávne bezpečnostné udalosti"</string>
     <string name="today" msgid="4745902324209127449">"Dnes"</string>
     <string name="yesterday" msgid="1333394122332676491">"Včera"</string>
@@ -4732,10 +4768,8 @@
     <string name="app_permissions" msgid="8666537659217653626">"Správa povolení"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Aktualizácie zdieľania údajov o polohe"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Skontrolujte aplikácie, ktoré zmenili spôsob zdieľania vašich údajov o polohe"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenty"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenty, ktoré majú prístup k informáciám alebo môžu vykonávať akcie v aplikáciách"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatizácia"</string>
-    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Bolo povolených 0 aplikácií}=1{Bola povolená 1 aplikácia}few{Boli povolené # aplikácie}many{# apps allowed}other{Bolo povolených # aplikácií}}"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Je povolených 0 aplikácií}=1{Je povolená 1 aplikácia}few{Sú povolené # aplikácie}many{# apps allowed}other{Je povolených # aplikácií}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
     <string name="pcc_audit_log_dashboard_clear_menu" msgid="1080532917975537834">"Odstrániť"</string>
     <string name="pcc_audit_log_enable_title" msgid="1537724495193220561">"Používať zaznamenávanie údajov"</string>
@@ -4976,7 +5010,7 @@
     <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Povoľte aplikácii <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> čítať obsah obrazovky aplikácie <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> a interagovať s ním, aby vám tak pomáhala dokončovať úlohy."</string>
     <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Aplikácia <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> bude môcť s touto aplikáciou interagovať aj vtedy, keď vyberiete &lt;strong&gt;Vždy sa opýtať&lt;/strong&gt; alebo &lt;strong&gt;Nepovoliť&lt;/strong&gt;, ak je pripojená k aplikácii <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> inými spôsobmi."</string>
     <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 vždy povolená aplikácia}few{# vždy povolené aplikácie}many{# apps always allowed}other{# vždy povolených aplikácií}}"</string>
-    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Bola povolená 1 aplikácia}few{Boli povolené # aplikácie}many{# apps allowed}other{Bolo povolených # aplikácií}}"</string>
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Je povolená 1 aplikácia}few{Sú povolené # aplikácie}many{# apps allowed}other{Je povolených # aplikácií}}"</string>
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitálny asistent}few{# digitálni asistenti}many{# digital assistants}other{# digitálnych asistentov}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Nemáte žiadne vždy povolené aplikácie"</string>
     <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Žiadni digitálni asistenti"</string>

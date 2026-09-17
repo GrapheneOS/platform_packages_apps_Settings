@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"看到该图标时，您可以使用指纹验证身份，例如在登录应用或批准购买交易时"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"注意事项"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"运作方式"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"指纹解锁功能会为您创建一个独一无二的指纹模型，用于验证您的身份。在设置过程中，该功能会从不同角度采集您的指纹图像，以此构建指纹模型。"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"指纹解锁功能会为您创建专属指纹模型，以便验证身份。在设置过程中，系统需采集指纹不同部位的图像，才能创建指纹模型。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"指纹解锁功能会为您的孩子创建一个独一无二的指纹模型，用于验证其身份。在设置过程中，孩子需要录入指纹不同部位的图像，才能创建指纹模型。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"为获得最佳效果，请使用获得 Made For Google 认证的屏幕保护膜。如果使用其他屏幕保护膜，系统可能无法识别您的指纹。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"为获得最佳效果，请使用获得 Made For Google 认证的屏幕保护膜。如果使用其他屏幕保护膜，系统可能无法识别您孩子的指纹。"</string>
@@ -668,7 +668,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"隐私"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"工作资料"</string>
     <string name="private_space_title" msgid="1752064212078238723">"私密空间"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"即使与他人共用设备，也可以创建独立空间来隐藏应用"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"创建独立空间，即使与他人共用设备时也能隐藏应用"</string>
     <string name="private_space_description" msgid="4059594203775816136">"将私密应用放在可以隐藏或锁定的独立空间中"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"若要创建私密空间，必须先获得管理员允许，且个人资料创建数量尚未达到上限"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"管理员已停用私密空间创建功能"</string>
@@ -800,11 +800,11 @@
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"选择屏幕解锁方式"</string>
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"选择新的屏幕解锁方式"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"为工作应用选择解锁方式"</string>
-    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"为工作应用选择新的解锁方式"</string>
+    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"选择新的工作资料解锁方式"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"为提升安全性，请设置备用屏幕解锁方式"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"请选择备用屏幕解锁方式"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"为工作资料设置单独的屏幕锁定方式"</string>
-    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"如果忘记了此解锁方式，请让 IT 管理员重置"</string>
+    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"如果您忘记了解锁密码，请联系 IT 管理员重置"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"锁屏设置"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"屏锁方式"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"屏锁方式"</string>
@@ -843,10 +843,10 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"解锁图案"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"数字密码"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"密码"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"移除屏幕锁定方式？"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"如果您移除屏锁，可能会让他人更容易访问您的数据。\n\n需要进行身份验证的功能和应用可能无法正常运行。这些功能和应用可能包括盗窃防护、钱包或感应式付款。"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"移除屏锁？"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"移除屏锁后，其他人可能会更容易访问您的数据。\n\n需要进行身份验证的功能和应用可能无法正常使用，其中可能包括盗窃防护、钱包或感应式付款。"</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"如果您移除屏锁，人脸解锁功能也会随之关闭。这可能会让他人更容易访问您的数据。\n\n需要进行身份验证的功能和应用（例如盗窃防护、钱包或感应式付款）可能无法正常运行。"</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"如果您移除屏锁，指纹解锁功能也会随之关闭。这可能会让他人更容易访问您的数据。\n\n需要进行身份验证的功能和应用（例如盗窃防护、钱包或感应式付款）可能无法正常运行。"</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"移除屏锁后，指纹解锁功能将随之停用，其他人可能会更容易访问您的数据。\n\n盗窃防护、钱包或感应式付款等需要进行身份验证的功能和应用，可能无法正常使用。"</string>
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"如果您移除屏锁，人脸解锁和指纹解锁功能也会随之关闭。这可能会让他人更容易访问您的数据。\n\n需要进行身份验证的功能和应用（例如盗窃防护、钱包或感应式付款）可能无法正常运行。"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"要移除个人资料保护功能吗？"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"移除您的屏幕锁定方式后，设备保护功能将无法使用。"</string>
@@ -882,7 +882,7 @@
     <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{必须包含至少 # 个字符}other{必须至少为 # 个字符}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{如果仅使用数字，则必须至少包含 1 个数字}other{如果仅使用数字，则必须至少包含 # 个数字}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{PIN 码必须包含至少 # 位数}other{PIN 码必须至少为 # 位数}}"</string>
-    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{数字密码至少要有 # 位数，但建议使用 {minAutoConfirmLen} 位数的数字密码以提升安全性}other{数字密码至少要有 # 位数，但建议使用 {minAutoConfirmLen} 位数的数字密码以提升安全性}}"</string>
+    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{数字密码至少需 # 位数字，为进一步保障安全，建议设置 {minAutoConfirmLen} 位的数字密码}other{数字密码至少需 # 位数字，为进一步保障安全，建议设置 {minAutoConfirmLen} 位的数字密码}}"</string>
     <string name="lockpassword_password_too_long" msgid="1940345313260498308">"{count,plural, =1{必须少于 # 个字符}other{必须少于 # 个字符}}"</string>
     <string name="lockpassword_pin_too_long" msgid="1678212054564388576">"{count,plural, =1{必须少于 # 位数}other{必须少于 # 位数}}"</string>
     <string name="lockpassword_pin_recently_used" msgid="6650277060998923465">"设备管理员不允许使用最近用过的 PIN 码"</string>
@@ -1612,7 +1612,7 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"您的设备会设置 SIM 卡 PIN 码，并在您解锁设备时自动解锁 SIM 卡"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"设置新的 SIM 卡 PIN 码"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡 PIN 码必须为 4 到 8 位数字"</string>
-    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM 卡的 PIN 码必须为 4 到 8 位数"</string>
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM 卡 PIN 码必须为 4 到 8 位数字"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"请再次输入 SIM 卡 PIN 码"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN 码不一致"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 码有误，还剩 # 次尝试机会。}other{PIN 码有误，还剩 # 次尝试机会。}}"</string>
@@ -1620,7 +1620,7 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{还剩 # 次尝试机会}other{还剩 # 次尝试机会}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{输入 SIM 卡 PIN 码以继续（还剩 # 次尝试机会）。}other{输入 SIM 卡 PIN 码以继续（还剩 # 次尝试机会）。}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"输入新的 SIM 卡 PIN 码"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"再次输入新 SIM 卡 PIN 码"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"再次输入新的 SIM 卡 PIN 码"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"输入当前 SIM 卡 PIN 码"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一个 SIM 卡插槽"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二个 SIM 卡插槽"</string>
@@ -1962,11 +1962,11 @@
     <string name="lockpassword_reenter_your_password_header" msgid="7257189484651655897">"重新输入密码"</string>
     <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"请再次输入工作资料密码"</string>
     <string name="lockpassword_confirm_your_work_password_header" msgid="4647071231702288305">"请输入工作资料密码"</string>
-    <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"输入设备解锁图案"</string>
+    <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"绘制设备解锁图案"</string>
     <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"请绘制工作资料解锁图案"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"输入设备的锁屏数字密码"</string>
     <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"重新输入数字密码"</string>
-    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"请再次输入工作资料 PIN 码"</string>
+    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"请再次输入工作资料数字密码"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"请输入工作资料 PIN 码"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"密码不一致"</string>
     <string name="lockpassword_confirm_pins_dont_match" msgid="1103699575489401030">"PIN 码不一致"</string>
@@ -1977,11 +1977,11 @@
     <string name="lockpassword_pattern_set_toast" msgid="3090582314362416762">"图案已设置"</string>
     <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"设置密码作为人脸/指纹解锁的备用解锁方式"</string>
     <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"设置解锁图案作为人脸/指纹解锁之外的备用解锁方式"</string>
-    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"设置 PIN 码作为人脸/指纹解锁的备用解锁方式"</string>
+    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"设置数字密码作为人脸/指纹解锁的备用解锁方式"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"忘记了密码？"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"忘记了图案？"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"忘了数字密码？"</string>
-    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"输入 PIN 码才能继续"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"输入数字密码才能继续"</string>
     <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"输入密码才能继续"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"解锁图案可用于验证您的身份"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"锁屏数字密码可用于验证您的身份"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"了解网络安全性事件"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>安全信息"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"这是通过此 SIM 卡建立的当前连接所用加密算法的概览。如果从未建立过使用特定网络级别的连接，则可能缺少加密算法。"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"当前 SIM 卡连接的加密和完整性验证详情。仅显示自上次重启以来建立的连接。"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G 加密"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G 加密"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G 加密"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"网络安全时间轴"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"在您的移动网络连接上检测到安全性事件。"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"所有 SIM 卡"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"可疑的未知记录"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"可疑的 IMSI 记录"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"可疑的 IMEI 记录"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"可疑的 SUCI 记录"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"已记录未知标识符"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"已记录 IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"已记录 IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"已记录 SUCI"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"已连接到未加密网络"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"网络降级"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"网络降级为 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"网络降级为 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"网络降级为 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"手机基站锁定"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"移动网络服务屏蔽"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"可疑的手机基站活动"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"网络干扰"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"位置跟踪"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"未经验证的短信"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"未经验证的紧急警报"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"未再检测到。"</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"已检测到。"</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"已检测到并屏蔽。"</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"已检测到并避免。"</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"已检测到并避免。"</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"检测到网络降级攻击"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"未再检测到网络降级攻击"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"检测到网络降级攻击并已拦截"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"检测到网络降级攻击并已避免"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"检测到网络降级攻击并已解决"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"检测到 2G 网络降级攻击"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"未再检测到 2G 网络降级攻击"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"检测到 2G 网络降级攻击并已拦截"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"检测到 2G 网络降级攻击并已避免"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"检测到 2G 网络降级攻击并已解决"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"检测到 3G 网络降级攻击"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"未再检测到 3G 网络降级攻击"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"检测到 3G 网络降级攻击并已拦截"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"检测到 3G 网络降级攻击并已避免"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"检测到 3G 网络降级攻击并已解决"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"检测到 4G 网络降级攻击"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"未再检测到 4G 网络降级攻击"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"检测到 4G 网络降级攻击并已拦截"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"检测到 4G 网络降级攻击并已避免"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"检测到 4G 网络降级攻击并已解决"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"检测到手机基站锁定攻击"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"未再检测到手机基站锁定攻击"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"检测到手机基站锁定攻击并已拦截"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"检测到手机基站锁定攻击并已避免"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"检测到手机基站锁定攻击并已解决"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"检测到移动网络服务阻断攻击"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"未再检测到移动网络服务阻断攻击"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"检测到移动网络服务阻断攻击并已拦截"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"检测到移动网络服务阻断攻击并已避免"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"检测到移动网络服务阻断攻击并已解决"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"检测到可疑的手机基站活动"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"未再检测到可疑的手机基站活动"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"检测到可疑的手机基站活动并已拦截"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"检测到可疑的手机基站活动并已避免"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"检测到可疑的手机基站活动并已解决"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"检测到网络干扰"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"未再检测到网络干扰"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"检测到网络干扰并已拦截"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"检测到网络干扰并已避免"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"检测到网络干扰并已解决"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"检测到位置跟踪攻击"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"未再检测到位置跟踪攻击"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"检测到位置跟踪攻击并已拦截"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"检测到位置跟踪攻击并已避免"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"检测到位置跟踪攻击并已解决"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"检测到未经验证的短信"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"未再检测到未经验证的短信"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"检测到未经验证的短信并已拦截"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"检测到未经验证的短信并已避免"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"检测到未经验证的短信并已解决"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"检测到未经验证的紧急警报"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"未再检测到未经验证的紧急警报"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"检测到未经验证的紧急警报并已拦截"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"检测到未经验证的紧急警报并已避免"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"检测到未经验证的紧急警报并已解决"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"近期未发生任何安全性事件"</string>
     <string name="today" msgid="4745902324209127449">"今天"</string>
     <string name="yesterday" msgid="1333394122332676491">"昨天"</string>
@@ -3544,7 +3580,7 @@
     <string name="vpn_forget_long" msgid="729132269203870205">"取消保存 VPN"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"要替换现有 VPN 吗？"</string>
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"要设置始终开启的 VPN 吗？"</string>
-    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"开启这项设置后，在 VPN 成功连接之前，您将无法连接到互联网"</string>
+    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"开启此设置后，在 VPN 成功连接前，您将无法连接到互联网"</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"系统将替换现有 VPN，而且在 VPN 成功连接之前，您将无法连接到互联网"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"您已连接到某个始终开启的 VPN。如果您要连接到其他 VPN，则系统将替换现有 VPN，并关闭始终开启模式。"</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"您已连接到 VPN。如果您要连接到其他 VPN，则系统将替换现有 VPN。"</string>
@@ -3557,11 +3593,11 @@
     <string name="vpn_menu_delete" msgid="4455966182219039928">"删除配置文件"</string>
     <string name="vpn_menu_lockdown" msgid="5284041663859541007">"始终开启的 VPN"</string>
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"尚未添加任何 VPN"</string>
-    <string name="vpn_always_on_summary" msgid="2171252372476858166">"随时和 VPN 保持连接"</string>
+    <string name="vpn_always_on_summary" msgid="2171252372476858166">"始终连接 VPN"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"此应用不支持"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"始终开启"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"不安全"</string>
-    <string name="vpn_require_connection" msgid="1027347404470060998">"屏蔽未使用 VPN 的所有连接"</string>
+    <string name="vpn_require_connection" msgid="1027347404470060998">"阻止非 VPN 连接"</string>
     <string name="vpn_require_connection_title" msgid="4186758487822779039">"需要连接 VPN？"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"不安全。请更新为 IKEv2 VPN"</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"未能启动不支持的 VPN。"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"权限管理器"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"位置数据共享方面的更新"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"查看改变了位置数据共享方式的应用"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"智能体"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"可在应用中访问信息或执行操作的智能体"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"自动化操作"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{已允许 0 个应用}=1{已允许 1 个应用}other{已允许 # 个应用}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -5029,7 +5063,7 @@
     <string name="users_summary" msgid="8473589474976307510">"当前登录身份：<xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
     <string name="android_version_summary" msgid="7818952662015042768">"已更新至 Android <xliff:g id="VERSION">%1$s</xliff:g>"</string>
     <string name="android_version_pending_update_summary" msgid="5404532347171027730">"有新版本可用"</string>
-    <string name="disabled_by_policy_title" msgid="6852347040813204503">"已被工作政策禁用"</string>
+    <string name="disabled_by_policy_title" msgid="6852347040813204503">"已被工作政策禁止"</string>
     <string name="disabled_by_policy_title_adjust_volume" msgid="1669689058213728099">"无法调节音量"</string>
     <string name="disabled_by_policy_title_outgoing_calls" msgid="400089720689494562">"无法拨打电话"</string>
     <string name="disabled_by_policy_title_sms" msgid="8951840850778406831">"无法发送短信"</string>
@@ -5042,7 +5076,7 @@
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"只有为您的设备或账号设置控制功能的人才能更改此设置。"</string>
     <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"已被家长控制功能屏蔽"</string>
     <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"此设置目前已被此设备上的家长控制功能屏蔽。只有管理家长控制功能的用户才能为您更改此设置。"</string>
-    <string name="default_admin_support_msg" msgid="8816296554831532033">"如需了解详情，请与您的 IT 管理员联系"</string>
+    <string name="default_admin_support_msg" msgid="8816296554831532033">"如需了解详情，请联系 IT 管理员"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"更多详情"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"您的管理员可以监控和管理与您的工作资料相关的应用和数据（其中包括设置、权限、企业权限、网络活动和设备的位置信息）。"</string>
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"您的管理员可以监控和管理与此用户相关的应用和数据（其中包括设置、权限、企业权限、网络活动和设备的位置信息）。"</string>
@@ -5666,7 +5700,7 @@
     <string name="mobile_network_sim_name_label" msgid="1452440641628369625">"名称"</string>
     <string name="mobile_network_sim_color_label" msgid="5293944087609632340">"颜色（由兼容应用使用）"</string>
     <string name="mobile_network_sim_name_rename" msgid="5967588549571582924">"保存"</string>
-    <string name="mobile_network_use_sim_on" msgid="5333182776279917886">"使用此 SIM 卡"</string>
+    <string name="mobile_network_use_sim_on" msgid="5333182776279917886">"启用此 SIM 卡"</string>
     <string name="mobile_network_use_sim_off" msgid="6303281166199670639">"关闭"</string>
     <string name="mobile_network_disable_sim_explanation" msgid="7182341033728911879">"若要关闭这张 SIM 卡，请移除它"</string>
     <string name="mobile_network_tap_to_activate" msgid="5280456487243915465">"点按即可激活您的<xliff:g id="CARRIER">%1$s</xliff:g> SIM 卡"</string>
@@ -6083,7 +6117,7 @@
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"缺少电话号码。"</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"确定"</string>
     <string name="enable_2g_title" msgid="5657132300321750181">"2G 网络保护"</string>
-    <string name="enable_2g_summary" msgid="6194875539424151678">"此设置会避免使用安全性较低的 2G 网络。在某些地方，这可能会导致设备无法联网。您随时都能使用 2G 网络拨打紧急求助电话，但在国际漫游时可能无法接通。"</string>
+    <string name="enable_2g_summary" msgid="6194875539424151678">"开启此设置可避免使用安全性较低的 2G 网络，但这可能会导致在部分地方无法联网。您随时都能使用 2G 网络拨打紧急求助电话，但在国际漫游时可能无法接通。"</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"必须启用 2G 网络才能使用<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g>的服务"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"只允许使用加密网络"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"这样虽然更安全，但可能导致移动网络连接在某些地方受限。紧急呼叫服务则随时可用，不受任何影响。"</string>
@@ -6688,7 +6722,7 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"应用锁会使用生物识别信息或屏锁来保护您的应用"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"应用锁设置"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM 卡安全性"</string>
-    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"为 SIM 卡设置 PIN 码保护，这样 SIM 卡一旦从这部设备中取出，就必须输入 PIN 码才能解锁"</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"为 SIM 卡开启 PIN 码保护，这样 SIM 卡一旦从本机取出，须输入 PIN 码才能解锁"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"返回、主屏幕、最近。"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近、主屏幕、返回。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自动解锁功能不可用"</string>
@@ -6697,7 +6731,7 @@
     <string name="auracast_mic_title" msgid="2015331236629572453">"语音广播"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"使用设备麦克风向附近的用户广播您的语音"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私密频道"</string>
-    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"开启此设置后，用户将需要输入密码"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"开启此设置后，用户需输入密码才能加入"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"广播名称"</string>
     <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"清除广播名称"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"密码"</string>

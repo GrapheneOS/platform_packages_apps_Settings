@@ -800,7 +800,7 @@
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Ekran kilidi seçin"</string>
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Yeni ekran kilidi seçin"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"İş uygulamaları için kilit seçin"</string>
-    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Yeni iş kilidi seçin"</string>
+    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Yeni iş profili kilidi seçin"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Daha fazla güvenlik için yedek ekran kilidi ayarlayın"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Yedek ekran kilitleme yönteminizi seçin."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"İş uygulamalarınız için ayrı bir kilit ayarlayın"</string>
@@ -1953,20 +1953,20 @@
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"İş PIN\'i ayarlayın"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"Desen oluşturun"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"Ekstra güvenlik için desenle kilit açmayı kullanın"</string>
-    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"İş deseni oluşturun"</string>
+    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"İş profili deseni oluşturun"</string>
     <string name="lockpassword_choose_your_password_header_for_fingerprint" msgid="3167261267229254090">"Parmak izi için şifre ayarlayın"</string>
     <string name="lockpassword_choose_your_pattern_header_for_fingerprint" msgid="4707788269512303400">"Parmak izi için desen ayarlayın"</string>
     <string name="lockpassword_choose_your_pin_message" msgid="7230665212172041837">"Güvenlik için PIN oluşturun"</string>
     <string name="lockpassword_choose_your_pin_header_for_fingerprint" msgid="2783879743691792556">"Parmak izi için PIN ayarlayın"</string>
     <string name="lockpassword_confirm_your_password_header" msgid="4988519671035171367">"Cihazınızın şifresini girin"</string>
     <string name="lockpassword_reenter_your_password_header" msgid="7257189484651655897">"Şifrenizi yeniden girin"</string>
-    <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"İş şifrenizi tekrar girin"</string>
+    <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"İş profili şifrenizi tekrar girin"</string>
     <string name="lockpassword_confirm_your_work_password_header" msgid="4647071231702288305">"İş şifrenizi girin"</string>
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"Cihazınızın desenini girin"</string>
-    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"İş deseninizi girin"</string>
+    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"İş profili deseninizi girin"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"Cihazınızın PIN\'ini girin"</string>
     <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"PIN\'inizi yeniden girin"</string>
-    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"İş PIN\'inizi tekrar girin"</string>
+    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"İş profili PIN\'inizi tekrar girin"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"İş PIN\'inizi girin"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"Şifreler eşleşmiyor"</string>
     <string name="lockpassword_confirm_pins_dont_match" msgid="1103699575489401030">"PIN\'ler eşleşmiyor"</string>
@@ -2584,7 +2584,7 @@
     <string name="accessibility_screen_magnification_navbar_title" msgid="480853328665484528">"Kısayolla büyütme"</string>
     <string name="accessibility_screen_magnification_state_navbar_gesture" msgid="8067042663897802231">"Kısayolla ve üç kez dokunarak büyütme"</string>
     <string name="accessibility_introduction_title" msgid="8834950581512452348">"<xliff:g id="SERVICE">%1$s</xliff:g> hakkında"</string>
-    <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"Görüntü ve metin boyutu"</string>
+    <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"Görüntü boyutu ve metin"</string>
     <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"Yazı tipi boyutu, görüntü boyutu, kalın metin, metin çerçevesi"</string>
     <string name="accessibility_text_reading_options_suggestion_title" msgid="2492155642665312733">"Metnin nasıl görüntüleneceğini belirleyin"</string>
     <string name="accessibility_text_reading_preview_mail_subject" msgid="4597374768612733616">"Konu: Sıcak hava balonu tasarımları"</string>
@@ -3024,14 +3024,14 @@
     <string name="power_usage_level_and_status" msgid="821521456989429593">"<xliff:g id="LEVEL">%1$s</xliff:g> - <xliff:g id="STATUS">%2$s</xliff:g>"</string>
     <string name="power_discharge_remaining" msgid="6997529817917076536">"<xliff:g id="REMAIN">%1$s</xliff:g> kaldı"</string>
     <string name="power_charge_remaining" msgid="7046064326172265116">"Şarj olmasına <xliff:g id="UNTIL_CHARGED">%1$s</xliff:g> var"</string>
-    <string name="power_usage_detail_screen_time" msgid="6027274749498485283">"Ekran başında kalma süresi"</string>
+    <string name="power_usage_detail_screen_time" msgid="6027274749498485283">"Ekran süresi"</string>
     <string name="power_usage_detail_background_time" msgid="3661437083554322691">"Arka planda kullanım süresi"</string>
     <string name="low_battery_summary" msgid="4458925347316501953">"Pil seviyesi düşük"</string>
     <string name="background_activity_summary" msgid="3817376868497046016">"Uygulamanın arka planda çalışmasına izin verin"</string>
     <string name="background_activity_warning_dialog_title" msgid="3449566823290744823">"Arka plan etkinliği sınırlansın mı?"</string>
     <string name="background_activity_warning_dialog_text" msgid="8202776985767701095">"Uygulama için arka plan etkinliğini sınırlarsanız hatalı davranabilir"</string>
     <string name="background_activity_disabled_dialog_text" msgid="4053170297325882494">"Uygulama, pili optimize etmek için ayarlanmadığından kısıtlanamaz.\n\nUygulamayı kısıtlamak için önce pil optimizasyonunu açın."</string>
-    <string name="manager_battery_usage_category_title" msgid="1493303237531629961">"Pil kullanımını yönetme"</string>
+    <string name="manager_battery_usage_category_title" msgid="1493303237531629961">"Pil kullanımını yönetin"</string>
     <string name="manager_battery_usage_allow_background_usage_settings_title" msgid="8150026934645052635">"Arka planda kullanıma izin ver"</string>
     <string name="manager_battery_usage_allow_background_usage_title" msgid="6294649996820358852">"Arka planda kullanıma izin ver"</string>
     <string name="manager_battery_usage_allow_background_usage_summary" msgid="8021153755201340819">"Etkinleştirerek gerçek zamanlı güncellemeler alın, pil tasarrufu yapmak için devre dışı bırakın"</string>
@@ -3279,7 +3279,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Ağ güvenliği işlemleri hakkında bilgi"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> güvenlik bilgileri"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Bu, SIM üzerinden mevcut bağlantının şifreleme şifrelerine genel bir bakıştır. Belirli bir ağ nesli kullanılarak bağlantı kurulmadıysa şifreler eksik olabilir."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Mevcut SIM bağlantınız için şifreleme ve bütünlük doğrulaması ayrıntıları. Yalnızca son yeniden başlatma işleminden sonra kurulan bağlantılar gösterilir."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G şifreleme"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G şifreleme"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G şifreleme"</string>
@@ -3297,32 +3297,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Ağ güvenliği zaman çizelgesi"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Mobil ağ bağlantılarınızda güvenlik işlemleri algılandı."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Tüm SIM\'ler"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Şüpheli bilinmeyen kayıt"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Şüpheli IMSI kaydı"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Şüpheli IMEI kaydı"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Şüpheli SUCI kaydı"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Bilinmeyen hücresel tanımlayıcı kaydedildi"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI kaydedildi"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI kaydedildi"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI kaydedildi"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Şifrelenmemiş ağa bağlanıldı"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Ağ sürümünün düşürülmesi"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Ağın 2G\'ye düşürülmesi"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Ağın 3G\'ye düşürülmesi"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Ağın 4G\'ye düşürülmesi"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Baz istasyonu kilidi"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Hücresel hizmet engelleme"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Şüpheli baz istasyonu etkinliği"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Ağ girişimi"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Konum izleme"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Doğrulanmamış SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Doğrulanmamış acil durum uyarısı"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"artık algılanmıyor."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"algılandı."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"algılandı ve engellendi."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"algılandı ve önlendi."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"algılandı ve önlendi."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Ağın düşürüldüğü algılandı"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Ağın düşürülmesi artık algılanmıyor"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Ağın düşürülmesi algılandı ve engellendi"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Ağın düşürülmesi algılandı ve önlendi"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Ağın düşürülmesi algılandı ve çözüldü"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Ağın 2G\'ye düşürüldüğü algılandı"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Ağın 2G\'ye düşürülmesi artık algılanmıyor"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Ağın 2G\'ye düşürülmesi algılandı ve engellendi"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Ağın 2G\'ye düşürülmesi algılandı ve önlendi"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Ağın 2G\'ye düşürülmesi algılandı ve çözüldü"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Ağın 3G\'ye düşürüldüğü algılandı"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Ağın 3G\'ye düşürülmesi artık algılanmıyor"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Ağın 3G\'ye düşürülmesi algılandı ve engellendi"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Ağın 3G\'ye düşürülmesi algılandı ve önlendi"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Ağın 3G\'ye düşürülmesi algılandı ve çözüldü"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Ağın 4G\'ye düşürüldüğü algılandı"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Ağın 4G\'ye düşürülmesi artık algılanmıyor"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Ağın 4G\'ye düşürülmesi algılandı ve engellendi"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Ağın 4G\'ye düşürülmesi algılandı ve önlendi"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Ağın 4G\'ye düşürüldüğü algılandı ve çözüldü"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Baz istasyonu kilidi algılandı"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Baz istasyonu kilidi artık algılanmıyor"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Baz istasyonu kilidi algılandı ve engellendi"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Baz istasyonu kilidi algılandı ve önlendi"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Baz istasyonu kilidi algılandı ve çözüldü"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Hücresel hizmet engellemesi algılandı"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Hücresel hizmet engellemesi artık algılanmıyor"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Hücresel hizmet engellemesi algılandı ve engellendi"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Hücresel hizmet engellemesi algılandı ve önlendi"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Hücresel hizmet engellemesi algılandı ve çözüldü"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Şüpheli baz istasyonu etkinliği algılandı"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Şüpheli baz istasyonu etkinliği artık algılanmıyor"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Şüpheli baz istasyonu etkinliği algılandı ve engellendi"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Şüpheli baz istasyonu etkinliği algılandı ve önlendi"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Şüpheli baz istasyonu etkinliği algılandı ve çözüldü"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Ağ paraziti algılandı"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Ağ paraziti artık algılanmıyor"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Ağ paraziti algılandı ve engellendi"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Ağ paraziti algılandı ve önlendi"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Ağ paraziti algılandı ve çözüldü"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Konum izleme algılandı"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Konum izleme artık algılanmıyor"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Konum izleme algılandı ve engellendi"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Konum izleme algılandı ve önlendi"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Konum izleme algılandı ve çözüldü"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Doğrulanmamış SMS algılandı"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Doğrulanmamış SMS artık algılanmıyor"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Doğrulanmamış SMS algılandı ve engellendi"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Doğrulanmamış SMS algılandı ve önlendi"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Doğrulanmamış SMS algılandı ve çözüldü"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Doğrulanmamış acil durum uyarısı algılandı"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Doğrulanmamış acil durum uyarısı artık algılanmıyor"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Doğrulanmamış acil durum uyarısı algılandı ve engellendi"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Doğrulanmamış acil durum uyarısı algılandı ve önlendi"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Doğrulanmamış acil durum uyarısı algılandı ve çözüldü"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Son güvenlik etkinliği yok"</string>
     <string name="today" msgid="4745902324209127449">"Bugün"</string>
     <string name="yesterday" msgid="1333394122332676491">"Dün"</string>
@@ -4733,8 +4769,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"İzin yöneticisi"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Konum için veri paylaşımı güncellemeleri"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Konum verilerinizi paylaşma şekillerini değiştiren uygulamaları inceleyin"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Ajanlar"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Uygulamalarda bilgilere erişebilen veya işlem yapabilen ajanlar"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Otomasyon"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 uygulamaya izin veriliyor}=1{1 uygulamaya izin veriliyor}other{# uygulamaya izin veriliyor}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -5030,7 +5064,7 @@
     <string name="users_summary" msgid="8473589474976307510">"<xliff:g id="USER_NAME">%1$s</xliff:g> olarak oturum açıldı"</string>
     <string name="android_version_summary" msgid="7818952662015042768">"Android <xliff:g id="VERSION">%1$s</xliff:g> sürümüne güncellendi"</string>
     <string name="android_version_pending_update_summary" msgid="5404532347171027730">"Uygulama güncellendi"</string>
-    <string name="disabled_by_policy_title" msgid="6852347040813204503">"İş politikanız tarafından engellendi"</string>
+    <string name="disabled_by_policy_title" msgid="6852347040813204503">"İşletme politikanız tarafından engellendi"</string>
     <string name="disabled_by_policy_title_adjust_volume" msgid="1669689058213728099">"Ses düzeyi değiştirilemez"</string>
     <string name="disabled_by_policy_title_outgoing_calls" msgid="400089720689494562">"Arama yapılamıyor"</string>
     <string name="disabled_by_policy_title_sms" msgid="8951840850778406831">"SMS mesajları gönderilemiyor"</string>
@@ -5154,7 +5188,7 @@
     <string name="battery_saver_on_summary" msgid="4605146593966255848">"Açık"</string>
     <string name="battery_saver_off_scheduled_summary" msgid="2193875981740829819">"<xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> düzeyinde açılacak"</string>
     <string name="battery_saver_off_summary" msgid="4411561435493109261">"Kapalı"</string>
-    <string name="app_battery_usage_title" msgid="346558380609793334">"Uygulamaların pil kullanımı"</string>
+    <string name="app_battery_usage_title" msgid="346558380609793334">"Uygulamanın pil kullanımı"</string>
     <string name="app_battery_usage_summary" msgid="6349965904306339539">"Uygulamalar için pil kullanımını ayarlayın"</string>
     <string name="battery_tips_card_action_button" msgid="4897793527424711648">"Ayarları Göster"</string>
     <string name="battery_tips_card_action_button_check" msgid="1535140204105479318">"Kontrol Et"</string>
@@ -6386,7 +6420,7 @@
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Ses sisteminiz"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Uyumlu kulaklık bağlayın"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"Yakındaki ses yayınları"</string>
-    <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"QR kodunu tara"</string>
+    <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"QR kodunu tarayın"</string>
     <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"Bir yayının QR kodunu tarayarak dinlemeye başlayın"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"Yayını dinle"</string>
     <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> adlı cihazda dinlemek için ses yayını QR kodunu tarayın"</string>

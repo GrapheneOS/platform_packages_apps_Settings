@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"নেটওয়ার্ক নিরাপত্তা ইভেন্ট সম্পর্কে জানুন"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-এর নিরাপত্তা সংক্রান্ত তথ্য"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"এই সিমের বর্তমান কানেকশনে ব্যবহৃত এনক্রিপশন সাইফারের ওভারভিউ এখানে দেওয়া হয়েছে। নির্দিষ্ট কোনও নেটওয়ার্ক জেনারেশন ব্যবহার করে আগে কোনও কানেকশন তৈরি না হয়ে থাকলে, সেক্ষেত্রে সাইফার খুঁজে পাওয়া নাও যেতে পারে।"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"আপনার বর্তমান সিম কানেকশনের জন্য এনক্রিপশন ও ইন্টিগ্রিটি যাচাইকরণ সংক্রান্ত বিবরণ। আপনি শেষবার রিস্টার্ট করার পর থেকে যেসব কানেকশন করা হয়েছে শুধু সেগুলিই দেখানো হয়।"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G এনক্রিপশন"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G এনক্রিপশন"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G এনক্রিপশন"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"নেটওয়ার্ক সুরক্ষার টাইমলাইন"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"আপনার মোবাইল নেটওয়ার্ক কানেকশনে নিরাপত্তা সংক্রান্ত ঘটনা শনাক্ত করা হয়েছে।"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"সব সিম"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"সন্দেহজনক অজানা রেকর্ডিং"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"সন্দেহজনক IMSI রেকর্ডিং"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"সন্দেহজনক IMEI রেকর্ডিং"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"সন্দেহজনক SUCI রেকর্ডিং"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"কী রেকর্ড করা হয়েছে কিনা তা জানা নেই"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI রেকর্ড করা হয়েছে"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI রেকর্ড করা হয়েছে"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI রেকর্ড করা হয়েছে"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"এনক্রিপটেড নয় এমন নেটওয়ার্কের সাথে কানেক্ট করা রয়েছে"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"নেটওয়ার্ক ডাউনগ্রেড"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"নেটওয়ার্ক 2G-তে ডাউনগ্রেড করা হয়েছে"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"নেটওয়ার্ক 3G-তে ডাউনগ্রেড করা হয়েছে"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"নেটওয়ার্ক 4G-তে ডাউনগ্রেড করা হয়েছে"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"সেল টাওয়ার লক"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"সেলুলার পরিষেবা ব্লক করা"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"সন্দেহজনক মোবাইল টাওয়ার অ্যাক্টিভিটি"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"নেটওয়ার্ক জ্যামিং"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"লোকেশন ট্র্যাকিং"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"যাচাই না করা এসএমএস"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"যাচাই না করা জরুরি সতর্কতা"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"আর শনাক্ত করা যাচ্ছে না।"</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"শনাক্ত করা হয়েছে।"</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"শনাক্ত ও ব্লক করা হয়েছে।"</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"শনাক্ত করা এবং এড়িয়ে যাওয়া হয়েছে।"</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"শনাক্ত করা এবং এড়িয়ে যাওয়া হয়েছে।"</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"নেটওয়ার্ক ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"নেটওয়ার্ক ডাউনগ্রেড হয়েছে বলে আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"নেটওয়ার্ক ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"নেটওয়ার্ক ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"নেটওয়ার্ক ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"নেটওয়ার্ক 2G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"নেটওয়ার্ক 2G-তে ডাউনগ্রেড হয়েছে বলে আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"নেটওয়ার্ক 2G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"নেটওয়ার্ক 2G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"নেটওয়ার্ক 2G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"নেটওয়ার্ক 3G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"নেটওয়ার্ক 3G-তে ডাউনগ্রেড হয়েছে বলে আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"নেটওয়ার্ক 3G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"নেটওয়ার্ক 3G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"নেটওয়ার্ক 3G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"নেটওয়ার্ক 4G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"নেটওয়ার্ক 4G-তে ডাউনগ্রেড হয়েছে বলে আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"নেটওয়ার্ক 4G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"নেটওয়ার্ক 4G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"নেটওয়ার্ক 4G-তে ডাউনগ্রেড হয়েছে বলে শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"মোবাইল টাওয়ার লক শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"মোবাইল টাওয়ার লক আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"মোবাইল টাওয়ার লক শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"মোবাইল টাওয়ার লক শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"মোবাইল টাওয়ার লক শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"মোবাইল পরিষেবা ব্লক করা হচ্ছে বলে শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"মোবাইল পরিষেবা ব্লক করা হচ্ছে বলে আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"মোবাইল পরিষেবা ব্লক করা হচ্ছে বলে শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"মোবাইল পরিষেবা ব্লক করা হচ্ছে বলে শনাক্ত হয়েছে এবং সেটি এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"মোবাইল পরিষেবা ব্লক করা হচ্ছে বলে শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"সন্দেহজনক মোবাইল টাওয়ার অ্যাক্টিভিটি শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"সন্দেহজনক মোবাইল টাওয়ার অ্যাক্টিভিটি আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"সন্দেহজনক মোবাইল টাওয়ার অ্যাক্টিভিটি শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"সন্দেহজনক মোবাইল টাওয়ার অ্যাক্টিভিটি শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"সন্দেহজনক মোবাইল টাওয়ার অ্যাক্টিভিটি শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"নেটওয়ার্কে বিঘ্ন শনাক্ত করা হয়েছে"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"নেটওয়ার্কে বিঘ্ন আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"নেটওয়ার্কে বিঘ্ন শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"নেটওয়ার্কে বিঘ্ন শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"নেটওয়ার্কে বিঘ্ন শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"লোকেশন ট্র্যাকিং শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"লোকেশন ট্র্যাকিং আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"লোকেশন ট্র্যাকিং শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"লোকেশন ট্র্যাকিং শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"লোকেশন ট্র্যাকিং শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"যাচাই না করা এসএমএস শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"যাচাই না করা এসএমএস আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"যাচাই না করা এসএমএস শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"যাচাই না করা এসএমএস শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"যাচাই না করা এসএমএস শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"যাচাই না করা জরুরি সতর্কতা শনাক্ত হয়েছে"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"যাচাই না করা জরুরি সতর্কতা আর শনাক্ত হয়নি"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"যাচাই না করা জরুরি সতর্কতা শনাক্ত হয়েছে এবং তা ব্লক করা হয়েছে"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"যাচাই না করা জরুরি সতর্কতা শনাক্ত হয়েছে এবং তা এড়িয়ে যাওয়া হয়েছে"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"যাচাই না করা জরুরি সতর্কতা শনাক্ত হয়েছে এবং তা সমাধান করা হয়েছে"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"সম্প্রতি কোনও নিরাপত্তা সংক্রান্ত ঘটনা ঘটেনি"</string>
     <string name="today" msgid="4745902324209127449">"আজ"</string>
     <string name="yesterday" msgid="1333394122332676491">"গতকাল"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"অনুমতি ম্যানেজার"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"লোকেশনের জন্য ডেটা শেয়ার করা সম্পর্কিত আপডেট"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"আপনার লোকেশন ডেটা শেয়ার করার উপায় পরিবর্তন করে এমন অ্যাপ পর্যালোচনা করুন"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"এজেন্ট"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"যেসব এজেন্ট অ্যাপের মধ্যে তথ্য অ্যাক্সেস করতে বা অ্যাকশন নিতে পারে"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"অটোমেশন"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{কোনও অ্যাপের অনুমতি নেই}=1{১টি অ্যাপকে অনুমতি দেওয়া হয়েছে}one{#টি অ্যাপকে অনুমতি দেওয়া হয়েছে}other{#টি অ্যাপকে অনুমতি দেওয়া হয়েছে}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

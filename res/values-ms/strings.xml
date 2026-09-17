@@ -1557,7 +1557,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Perlindungan SIM"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"Anda boleh melindungi SIM anda dengan memerlukan PIN untuk membuka kunci SIM apabila SIM dialih keluar daripada peranti ini"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM tidak boleh dialih keluar daripada peranti ini"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Apabila anda melindungi kad SIM anda dengan PIN, kad SIM akan dikunci apabila anda memulakan semula, melakukan tetapan semula kilang atau mengalih keluar SIM. Secara lalai, peranti anda akan membuka kunci SIM anda secara automatik apabila anda membuka kunci peranti anda.\n\nAnda juga boleh memilih untuk membuka kunci kad SIM anda secara manual dengan memasukkan PIN. Perlindungan manual juga tersedia untuk eSIM.\n\nPanggilan kecemasan tersedia walaupun SIM anda dikunci."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Apabila anda melindungi kad SIM dengan PIN, kad SIM akan dikunci apabila anda memulakan semula peranti, melakukan tetapan semula kilang atau mengeluarkan SIM. Secara lalai, peranti akan membuka kunci SIM secara automatik apabila anda membuka kunci peranti.\n\nAnda juga boleh memilih untuk membuka kunci kad SIM secara manual dengan memasukkan PIN. Perlindungan manual juga tersedia untuk eSIM.\n\nPanggilan kecemasan tersedia walaupun SIM dikunci."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Kunci SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Tukar PIN SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Tetapkan PIN baharu untuk kad SIM anda"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Ketahui perihal peristiwa keselamatan rangkaian"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Maklumat keselamatan <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ikhtisar ini ialah sifer penyulitan untuk sambungan semasa melalui SIM ini. Jika sambungan menggunakan generasi rangkaian tertentu tidak pernah diwujudkan, sifer mungkin tiada."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Butiran pengesahan penyulitan dan integriti untuk sambungan SIM semasa anda. Hanya sambungan yang dibuat sejak anda memulakan semula peranti anda yang terakhir ditunjukkan."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Penyulitan 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Penyulitan 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Penyulitan 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Garis masa keselamatan rangkaian"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Peristiwa keselamatan dikesan pada sambungan rangkaian mudah alih anda."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Semua SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Rakaman tidak diketahui yang mencurigakan"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Rakaman IMSI yang mencurigakan"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Rakaman IMEI yang mencurigakan"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Rakaman SUCI yang mencurigakan"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Pengecam tidak diketahui direkodkan"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI direkodkan"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI direkodkan"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI direkodkan"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Disambungkan kepada rangkaian yang tidak disulitkan"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Penurunan taraf rangkaian"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Penurunan taraf Rangkaian 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Penurunan taraf Rangkaian 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Penurunan taraf 4G rangkaian"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Kunci menara sel"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Penyekatan perkhidmatan selular"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Aktiviti menara sel yang mencurigakan"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Gangguan Rangkaian"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Penjejakan lokasi"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS tidak disahkan"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Amaran kecemasan yang tidak disahkan"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"tidak dikesan lagi."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"dikesan."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"dikesan dan disekat."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"dikesan dan dielakkan."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"dikesan dan dielakkan."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Penurunan taraf rangkaian dikesan"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Penurunan taraf rangkaian tidak dikesan lagi"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Penurunan taraf rangkaian dikesan dan disekat"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Penurunan taraf rangkaian dikesan dan dielakkan"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Penurunan taraf rangkaian dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Penurunan taraf Rangkaian 2G dikesan"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Penurunan taraf Rangkaian 2G tidak dikesan lagi"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Penurunan taraf Rangkaian 2G dikesan dan disekat"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Penurunan taraf Rangkaian 2G dikesan dan dielakkan"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Penurunan taraf Rangkaian 2G dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Penurunan taraf Rangkaian 3G dikesan"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Penurunan taraf Rangkaian 3G tidak dikesan lagi"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Penurunan taraf Rangkaian 3G dikesan dan disekat"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Penurunan taraf Rangkaian 3G dikesan dan dielakkan"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Penurunan taraf Rangkaian 3G dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Penurunan taraf Rangkaian 4G dikesan"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Penurunan taraf Rangkaian 4G tidak dikesan lagi"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Penurunan taraf Rangkaian 4G dikesan dan disekat"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Penurunan taraf Rangkaian 4G dikesan dan dielakkan"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Penurunan taraf Rangkaian 4G dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Kunci menara sel dikesan"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Kunci menara sel tidak dikesan lagi"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Kunci menara sel dikesan dan disekat"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Kunci menara sel dikesan dan dielakkan"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Kunci menara sel dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Penyekatan perkhidmatan selular dikesan"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Penyekatan perkhidmatan selular tidak dikesan lagi"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Penyekatan perkhidmatan selular dikesan dan disekat"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Penyekatan perkhidmatan selular dikesan dan dielakkan"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Penyekatan perkhidmatan selular dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Aktiviti menara sel yang mencurigakan dikesan"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Aktiviti menara sel yang mencurigakan tidak dikesan lagi"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Aktiviti menara sel yang mencurigakan dikesan dan disekat"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Aktiviti menara sel yang mencurigakan dikesan dan dielakkan"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Aktiviti menara sel yang mencurigakan dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Gangguan rangkaian dikesan"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Gangguan rangkaian tidak dikesan lagi"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Gangguan rangkaian dikesan dan disekat"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Gangguan rangkaian dikesan dan dielakkan"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Gangguan rangkaian dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Penjejakan lokasi dikesan"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Penjejakan lokasi tidak dikesan lagi"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Penjejakan lokasi dikesan dan disekat"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Penjejakan lokasi dikesan dan dielakkan"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Penjejakan lokasi dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"SMS tidak disahkan dikesan"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"SMS tidak disahkan tidak dikesan lagi"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"SMS tidak disahkan dikesan dan disekat"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"SMS tidak disahkan dikesan dan dielakkan"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"SMS tidak disahkan dikesan dan diselesaikan"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Amaran kecemasan yang tidak disahkan dikesan"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Amaran kecemasan yang tidak disahkan tidak dikesan lagi"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Amaran kecemasan yang tidak disahkan dikesan dan disekat"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Amaran kecemasan yang tidak disahkan dikesan dan dielakkan"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Amaran kecemasan yang tidak disahkan dikesan dan diselesaikan"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Tiada peristiwa keselamatan terbaharu"</string>
     <string name="today" msgid="4745902324209127449">"Hari ini"</string>
     <string name="yesterday" msgid="1333394122332676491">"Semalam"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Pengurus kebenaran"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Kemaskinian perkongsian data lokasi"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Semak apl yang mengubah cara apl itu boleh berkongsi data lokasi anda"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Ejen"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Ejen yang boleh mengakses maklumat atau mengambil tindakan pada apl"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automasi"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apl dibenarkan}=1{1 apl dibenarkan}other{# apl dibenarkan}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -6688,7 +6722,7 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Kunci apl melindungi apl anda dengan biometrik atau kunci skrin anda"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Tetapan kunci apl"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Keselamatan SIM"</string>
-    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Lindungi SIM anda dengan memerlukan PIN untuk membuka kunci SIM apabila SIM dialih keluar daripada peranti ini"</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Lindungi SIM anda dengan mewajibkan PIN untuk membuka kunci SIM apabila SIM dikeluarkan daripada peranti ini"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Kembali, Skrin Utama, Terbaharu."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Terbaharu, Skrin Utama, Kembali."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Buka kunci automatik tidak tersedia"</string>

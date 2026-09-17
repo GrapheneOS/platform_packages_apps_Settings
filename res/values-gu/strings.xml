@@ -1042,7 +1042,7 @@
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"મીરર"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"વાયરલેસ ડિસ્પ્લે સક્ષમ કરો"</string>
-    <string name="wifi_display_no_devices_found" msgid="7904877793677102805">"કોઈ નજીકના ડિવાઇસ મળ્યાં નથી"</string>
+    <string name="wifi_display_no_devices_found" msgid="7904877793677102805">"નજીકનું કોઈ ડિવાઇસ મળ્યું નથી."</string>
     <string name="wifi_display_status_connecting" msgid="530880182560077334">"કનેક્ટ થઈ રહ્યું છે"</string>
     <string name="wifi_display_status_connected" msgid="2189925211258519539">"કનેક્ટ કર્યું"</string>
     <string name="wifi_display_status_in_use" msgid="5904009697167947449">"ઉપયોગમાં છે"</string>
@@ -1620,7 +1620,7 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# પ્રયાસ બાકી}one{# પ્રયાસ બાકી}other{# પ્રયાસ બાકી}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{ચાલુ રાખવા માટે તમારા સિમ કાર્ડનો પિન દાખલ કરો (# પ્રયાસ બાકી).}one{ચાલુ રાખવા માટે તમારા સિમ કાર્ડનો પિન દાખલ કરો (# પ્રયાસ બાકી).}other{ચાલુ રાખવા માટે તમારા સિમ કાર્ડનો પિન દાખલ કરો (# પ્રયાસ બાકી).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"તમારા સિમ કાર્ડનો નવો પિન દાખલ કરો"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"તમારા સિમ કાર્ડનો નવો પિન ફરીથી દાખલ કરો"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"સિમ કાર્ડનો નવો પિન ફરીથી દાખલ કરો"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"તમારો વર્તમાન સિમ કાર્ડનો પિન દાખલ કરો"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"પહેલા સિમ કાર્ડનો સ્લૉટ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"બીજા સિમ કાર્ડનો સ્લૉટ"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"નેટવર્ક સુરક્ષા ઇવેન્ટ વિશે જાણો"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>ની સુરક્ષા સંબંધિત માહિતી"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"આ સિમ કાર્ડ પરના વર્તમાન કનેક્શન માટે એન્ક્રિપ્શન સાઇફરનો ઓવરવ્યૂ છે. જો અમુક ચોક્કસ નેટવર્ક જનરેશનનો ઉપયોગ કરીને કનેક્શન ક્યારેય સ્થાપિત કરવામાં આવ્યું ન હોય, તો સાઇફર ખૂટતા હોઈ શકે છે."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"તમારા વર્તમાન સિમ કાર્ડ કનેક્શન માટે એન્ક્રિપ્શન અને સંપૂર્ણતાની ચકાસણીની વિગતો. તમે છેલ્લે ડિવાઇસ ફરી શરૂ કર્યું ત્યારથી બનાવેલા કનેક્શન જ બતાવવામાં આવે છે."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G એન્ક્રિપ્શન"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G એન્ક્રિપ્શન"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G એન્ક્રિપ્શન"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"નેટવર્ક સુરક્ષા સંબંધિત ટાઇમલાઇન"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"તમારા મોબાઇલ નેટવર્ક કનેક્શન પર સુરક્ષા ઇવેન્ટની ભાળ મળી."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"બધા સિમ કાર્ડ"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"શંકાસ્પદ અજાણ્યું રેકોર્ડિંગ"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"શંકાસ્પદ IMSI રેકોર્ડિંગ"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"શંકાસ્પદ IMEI રેકોર્ડિંગ"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"શંકાસ્પદ SUCI રેકોર્ડિંગ"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"અજાણ્યા ઓળખકર્તા રેકોર્ડ કરવામાં આવ્યા"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI રેકોર્ડ કરવામાં આવી"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI રેકોર્ડ કરવામાં આવી"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI રેકોર્ડ કરવામાં આવી"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"એન્ક્રિપ્ટ કર્યા ન હોય તેવા નેટવર્ક સાથે કનેકટેડ છે"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"નેટવર્ક ડાઉનગ્રેડ કરો"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"નેટવર્ક 2G પર ડાઉનગ્રેડ કરો"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"નેટવર્ક 3G પર ડાઉનગ્રેડ કરો"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"નેટવર્ક 4G પર ડાઉનગ્રેડ કરો"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"સેલ ટાવર લૉક"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"સેલ્યુલર સેવા બ્લૉક કરવી"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"શંકાસ્પદ સેલ ટાવર ઍક્ટિવિટી"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"નેટવર્કમાં અવરોધ"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"લોકેશન ટ્રૅકિંગ"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"ચકાસણી ન કરાયેલો SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"ચકાસણી ન કરાયેલું ઇમર્જન્સી અલર્ટ"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"હવે ભાળ મળતી નથી."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"ભાળ મળી."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"ભાળ મળી અને બ્લૉક કર્યું."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"ભાળ મળી અને ટાળવામાં આવ્યું."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"ભાળ મળી અને ટાળવામાં આવ્યું."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"નેટવર્ક ડાઉનગ્રેડની ભાળ મળી"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"નેટવર્ક ડાઉનગ્રેડની ભાળ હવે મળી નથી"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"નેટવર્ક ડાઉનગ્રેડની ભાળ મળી અને તેને બ્લૉક કર્યું"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"નેટવર્ક ડાઉનગ્રેડની ભાળ મળી અને ટાળવામાં આવ્યું"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"નેટવર્ક ડાઉનગ્રેડની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"નેટવર્ક 2G પર ડાઉનગ્રેડ થયું હોવાની ભાળ મળી"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"હવે નેટવર્ક 2G પર ડાઉનગ્રેડ થવાની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"નેટવર્ક 2G પર ડાઉનગ્રેડ થવાની ભાળ મળી અને તેને બ્લૉક કર્યું"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"નેટવર્ક 2G પર ડાઉનગ્રેડ થવાની ભાળ મળી અને ટાળવામાં આવ્યું"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"નેટવર્ક 2G પર ડાઉનગ્રેડ થયાની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"નેટવર્ક 3G પર ડાઉનગ્રેડ થયું હોવાની ભાળ મળી"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"હવે નેટવર્ક 3G પર ડાઉનગ્રેડ થયું હોવાની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"નેટવર્ક 3G પર ડાઉનગ્રેડ થવાની ભાળ મળી અને તેને બ્લૉક કર્યું"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"નેટવર્ક 3G પર ડાઉનગ્રેડ થયાની ભાળ મળી અને ટાળવામાં આવ્યું"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"નેટવર્ક 3G પર ડાઉનગ્રેડ થયું હોવાની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"નેટવર્ક 4G પર ડાઉનગ્રેડ થયું હોવાની ભાળ મળી"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"હવે નેટવર્ક 4G પર ડાઉનગ્રેડ થયું હોવાની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"નેટવર્ક 4G પર ડાઉનગ્રેડ થયાની ભાળ મળી અને બ્લૉક કર્યું"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"નેટવર્ક 4G પર ડાઉનગ્રેડ થવાની ભાળ મળી અને ટાળવામાં આવ્યું"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"નેટવર્ક 4G પર ડાઉનગ્રેડ થયું હોવાની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"સેલ ટાવર લૉકની ભાળ મળી"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"હવે સેલ ટાવર લૉકની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"સેલ ટાવર લૉકની ભાળ મળી અને તેને બ્લૉક કર્યું"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"સેલ ટાવર લૉકની ભાળ મળી અને ટાળવામાં આવ્યું"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"સેલ ટાવર લૉકની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"સેલ્યુલર સેવા બ્લૉક થવાની ભાળ મળી"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"હવે સેલ્યુલર સેવા બ્લૉક થવાની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"સેલ્યુલર સેવા બ્લૉક થવાની ભાળ મળી અને તેને બ્લૉક કરી"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"સેલ્યુલર સેવા બ્લૉક થવાની ભાળ મળી અને ટાળવામાં આવ્યું"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"સેલ્યુલર સેવા બ્લૉક થવાની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"શંકાસ્પદ સેલ ટાવર ઍક્ટિવિટીની ભાળ મળી"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"હવે શંકાસ્પદ સેલ ટાવર ઍક્ટિવિટીની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"શંકાસ્પદ સેલ ટાવર ઍક્ટિવિટીની ભાળ મળી અને તેને બ્લૉક કરવામાં આવી"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"શંકાસ્પદ સેલ ટાવર ઍક્ટિવિટીની ભાળ મળી અને તેને ટાળવામાં આવી"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"શંકાસ્પદ સેલ ટાવર ઍક્ટિવિટીની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"નેટવર્કમાં અવરોધની ભાળ મળી"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"હવે નેટવર્કમાં અવરોધની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"નેટવર્કમાં અવરોધની ભાળ મળી અને તેને બ્લૉક કરવામાં આવ્યો"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"નેટવર્કમાં અવરોધની ભાળ મળી અને તેને ટાળવામાં આવ્યો"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"નેટવર્કમાં અવરોધની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"લોકેશન ટ્રૅકિંગની ભાળ મળી"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"હવે લોકેશન ટ્રૅકિંગની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"લોકેશન ટ્રૅકિંગની ભાળ મળી અને તેને બ્લૉક કર્યું"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"લોકેશન ટ્રૅકિંગની ભાળ મળી અને ટાળવામાં આવ્યું"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"લોકેશન ટ્રૅકિંગની ભાળ મળી અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"ચકાસણી ન કરાયેલા SMSની ભાળ મળી"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"હવે ચકાસણી ન કરાયેલા SMSની કોઈ ભાળ મળતી નથી"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"ચકાસણી ન કરાયેલા SMSની ભાળ મળી અને તેને બ્લૉક કરવામાં આવ્યો"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"ચકાસણી ન કરાયેલા SMSની ભાળ મળી અને ટાળવામાં આવ્યો"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"ચકાસણી ન કરાયેલો SMS મળ્યો અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"ચકાસણી ન કરાયેલું ઇમર્જન્સી અલર્ટ મળ્યું"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"હવે ચકાસણી ન કરાયેલા ઇમર્જન્સી અલર્ટની કોઈ ભાળ મળી નથી"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"ચકાસણી ન કરાયેલું ઇમર્જન્સી અલર્ટ મળ્યું અને બ્લૉક કરવામાં આવ્યું"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"ચકાસણી ન કરાયેલા ઇમર્જન્સી અલર્ટની ભાળ મળી અને તેને ટાળવામાં આવ્યું"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"ચકાસણી ન કરાયેલું ઇમર્જન્સી અલર્ટ મળ્યું અને તેનું નિરાકરણ કરવામાં આવ્યું"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"કોઇ તાજેતરની સુરક્ષા ઇવેન્ટ નથી"</string>
     <string name="today" msgid="4745902324209127449">"આજે"</string>
     <string name="yesterday" msgid="1333394122332676491">"ગઈકાલે"</string>
@@ -3557,7 +3593,7 @@
     <string name="vpn_menu_delete" msgid="4455966182219039928">"પ્રોફાઇલ કાઢી નાખો"</string>
     <string name="vpn_menu_lockdown" msgid="5284041663859541007">"હંમેશા ચાલુ VPN"</string>
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"કોઈ VPN ઉમેર્યાં નથી"</string>
-    <string name="vpn_always_on_summary" msgid="2171252372476858166">"હંમેશાં VPN સાથે કનેક્ટ કરેલ રાખો"</string>
+    <string name="vpn_always_on_summary" msgid="2171252372476858166">"હંમેશાં VPN સાથે કનેક્ટ કરેલું રાખો"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"આ ઍપ્લિકેશન દ્વારા સમર્થિત નથી"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"હંમેશાં ચાલુ"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"સુરક્ષિત નથી"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"પરવાનગી મેનેજર"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"લોકેશન માટે ડેટા શેરિંગ સંબંધિત અપડેટ"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"તે ઍપનો રિવ્યૂ કરો જેમણે તમારા લોકેશન ડેટાને શેર કરવાની રીત બદલી છે"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"એજન્ટ"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"માહિતી ઍક્સેસ કરી શકે અથવા ઍપમાં પગલાં લઈ શકે તેવા એજન્ટ"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"ઑટોમેશન"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 ઍપને મંજૂરી છે}=1{1 ઍપને મંજૂરી છે}one{# ઍપને મંજૂરી છે}other{# ઍપને મંજૂરી છે}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

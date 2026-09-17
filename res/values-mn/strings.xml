@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Сүлжээний аюулгүй байдлын үйлдлийн тухай мэдэж ав"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-н аюулгүй байдлын мэдээлэл"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Энэ нь энэ SIM-р дамжуулан хийсэн одоогийн холболтын шифрлэлтийн шифрүүдийн тойм юм. Сүлжээний тодорхой үеийг ашиглан холболт хийж байгаагүй бол шифрүүд байхгүй байж болно."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Таны одоогийн SIM холболтын шифрлэлт болон бүрэн бүтэн байдлын баталгаажуулалтын дэлгэрэнгүй мэдээлэл. Таны сүүлд дахин эхлүүлснээс хойш хийсэн холболтуудыг л харуулна."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G шифрлэлт"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G шифрлэлт"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G шифрлэлт"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Сүлжээний аюулгүй байдлын он цагийн хэлхээс"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Таны хөдөлгөөнт холбооны сүлжээний холболтууд дээр аюулгүй байдлын үйлдэл илэрсэн."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Бүх SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Сэжигтэй тодорхойгүй бүртгэл"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Сэжигтэй IMSI-н бүртгэл"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Сэжигтэй IMEI-н бүртгэл"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Сэжигтэй SUCI-н бүртгэл"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Тодорхойгүй бүртгэл"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI-г бүртгэсэн"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI-г бүртгэсэн"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI-г бүртгэсэн"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Шифрлэгдээгүй сүлжээнд холбогдсон"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Сүлжээг бууруулах"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Сүлжээг 2G болгож бууруулах"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Сүлжээг 3G болгож бууруулах"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Сүлжээг 4G болгож бууруулах"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Үүрэн холбооны цамхгийн түгжээ"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Үүрэн холбооны үйлчилгээг блоклох"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Үүрэн холбооны цамхгийн сэжигтэй үйл ажиллагаа"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Сүлжээний интерференц"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Байршлын хяналт"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Баталгаажаагүй SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Утасгүй яаралтай тусламжийн баталгаажаагүй сэрэмжлүүлэг"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"илрэхээ больсон."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"илэрсэн."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"илэрсэн бөгөөд блоклосон."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"илэрсэн бөгөөд зайлсхийсэн."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"илэрсэн бөгөөд зайлсхийсэн."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Сүлжээ бууруулах өөрчлөлтийг илрүүлсэн"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Сүлжээ бууруулах өөрчлөлтийг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Сүлжээ бууруулах өөрчлөлтийг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Сүлжээ бууруулах өөрчлөлтийг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Сүлжээ бууруулах өөрчлөлтийг илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Сүлжээг 2G болгож бууруулах өөрчлөлтийг илрүүлсэн"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Сүлжээг 2G болгож бууруулах өөрчлөлтийг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Сүлжээг 2G болгож бууруулах өөрчлөлтийг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Сүлжээг 2G болгож бууруулах өөрчлөлтийг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Сүлжээг 2G болгож бууруулах өөрчлөлтийг илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Сүлжээг 3G болгож бууруулах өөрчлөлтийг илрүүлсэн"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Сүлжээг 3G болгож бууруулах өөрчлөлтийг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Сүлжээг 3G болгож бууруулах өөрчлөлтийг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Сүлжээг 3G болгож бууруулах өөрчлөлтийг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Сүлжээг 3G болгож бууруулах өөрчлөлтийг илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Сүлжээг 4G болгож бууруулах өөрчлөлтийг илрүүлсэн"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Сүлжээг 4G болгож бууруулах өөрчлөлтийг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Сүлжээг 4G болгож бууруулах өөрчлөлтийг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"4G сүлжээний зэрэглэлийг бууруулах өөрчлөлтийг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Сүлжээг 4G болгож бууруулах өөрчлөлтийг илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Үүрэн холбооны цамхгийн түгжээг илрүүлсэн"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Үүрэн холбооны цамхгийн түгжээг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Үүрэн холбооны цамхгийн түгжээг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Үүрэн холбооны цамхгийн түгжээг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Үүрэн холбооны цамхгийн түгжээг илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Үүрэн холбооны үйлчилгээг блоклож байгааг илрүүлсэн"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Үүрэн холбооны үйлчилгээг блоклож байгааг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Үүрэн холбооны үйлчилгээг блоклож байгааг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Үүрэн холбооны үйлчилгээг блоклож байгааг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Үүрэн холбооны үйлчилгээг блоклож байгааг илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Үүрэн холбооны цамхгийн сэжигтэй үйл ажиллагааг илрүүлсэн"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Үүрэн холбооны цамхгийн сэжигтэй үйл ажиллагааг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Үүрэн холбооны цамхгийн сэжигтэй үйл ажиллагааг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Үүрэн холбооны цамхгийн сэжигтэй үйл ажиллагааг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Үүрэн холбооны цамхгийн сэжигтэй үйл ажиллагааг илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Сүлжээний интерференц илэрсэн"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Сүлжээний интерференц илрэхээ больсон"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Сүлжээний интерференц илэрсэн бөгөөд блоклосон"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Сүлжээний интерференц илэрсэн бөгөөд зайлсхийсэн"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Сүлжээний интерференц илэрсэн бөгөөд шийдвэрлэсэн"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Байршил хянахыг илрүүлсэн"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Байршил хянахыг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Байршил хянахыг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Байршил хянахыг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Байршил хянахыг илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Баталгаажаагүй SMS-г илрүүлсэн"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Баталгаажаагүй SMS-г илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Баталгаажуулаагүй SMS-г илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Баталгаажаагүй SMS-г илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Баталгаажаагүй SMS-г илрүүлж, шийдвэрлэсэн"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Утасгүй яаралтай тусламжийн баталгаажаагүй сэрэмжлүүлэг илрүүлсэн"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Утасгүй яаралтай тусламжийн баталгаажаагүй сэрэмжлүүлгийг илрүүлэхээ больсон"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Утасгүй яаралтай тусламжийн баталгаажаагүй сэрэмжлүүлгийг илрүүлж, блоклосон"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Утасгүй яаралтай тусламжийн баталгаажаагүй сэрэмжлүүлгийг илрүүлж, зайлсхийсэн"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Утасгүй яаралтай тусламжийн баталгаажаагүй сэрэмжлүүлгийг илрүүлж, шийдвэрлэсэн"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Саяхны аюулгүй байдлын үйлдэл байхгүй"</string>
     <string name="today" msgid="4745902324209127449">"Өнөөдөр"</string>
     <string name="yesterday" msgid="1333394122332676491">"Өчигдөр"</string>
@@ -3544,7 +3580,7 @@
     <string name="vpn_forget_long" msgid="729132269203870205">"VPN-г мартах"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"Энэ VPN-г солих уу?"</string>
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"VPN-г тогтмол асаалттайгаар тохируулах уу?"</string>
-    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Энэ тохиргоо асаалттай үед та VPN-г амжилттай холбох хүртэл интернетэд холбогдохгүй"</string>
+    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Энэ тохиргоо асаалттай үед та VPN-г амжилттай холбох хүртэл интернэтийн холболтгүй байна"</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"Таны одоогийн VPN-г солих бөгөөд та VPN-г амжилттай холбох хүртэл интернетэд холбогдохгүй"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Та аль хэдийн тогтмол асаалттай VPN-д холбогдсон байна. Хэрэв та өөр холболтод холбогдвол таны одоогийн VPN-г сольж, тогтмол асаалттай горим унтрах болно."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Та аль хэдийн VPN-д холбогдсон байна. Хэрэв та өөр холболтод холбогдвол одоогийн ашиглаж байгаа VPN-г солих болно."</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Зөвшөөрлийн менежер"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Байршлын өгөгдөл хуваалцах шинэчлэлтүүд"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Таны байршлын өгөгдлийг хуваалцдаг аргыг өөрчилсөн аппуудыг шалгана уу"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агентууд"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Апп дахь мэдээлэлд хандах, үйлдэл хийх боломжтой агентууд"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Автоматжуулалт"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 аппыг зөвшөөрсөн}=1{1 аппыг зөвшөөрсөн}other{# аппыг зөвшөөрсөн}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

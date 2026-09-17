@@ -393,7 +393,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"画面が自動消灯してからロックまでの時間"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"タイムアウトから <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"画面消灯の直後にロック（<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>がロック解除を管理している場合を除く）"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"画面が自動的に消灯してから <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>後にロック（<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>がロック解除を管理している場合を除く）"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"画面が自動的に消灯してから <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>後（<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>によるロック解除の場合を除く）"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"ロック画面にテキストを追加"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"なし"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"例: 佐藤のAndroid"</string>
@@ -1583,7 +1583,7 @@
     <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"SIM PIN を保存できません"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM の保護設定"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN を必須にする"</string>
-    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN を必要とする"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN を必須にする"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android で管理されます"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android で管理されません"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"登録しました"</string>
@@ -1619,9 +1619,9 @@
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"SIM PIN を入力してください"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{あと # 回試行できます}other{あと # 回試行できます}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{続行するには SIM PIN を入力してください（あと # 回試行できます）。}other{続行するには SIM PIN を入力してください（あと # 回試行できます）。}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"新しい SIM PIN を入力してください"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"新しい SIM PIN を再入力してください"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"現在の SIM PIN を入力してください"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"新しい SIM PIN を入力"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"新しい SIM PIN を再入力"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"現在の SIM PIN を入力"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"1 番目の SIM カードスロット"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"2 番目の SIM カードスロット"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM PIN を以前の PIN に戻しました"</string>
@@ -1953,20 +1953,20 @@
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"仕事用 PIN を設定してください"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"パターンを設定"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"セキュリティ強化のため、デバイスをロック解除するためのパターンを設定してください"</string>
-    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"仕事用パターンを設定してください"</string>
+    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"仕事用パターンを設定"</string>
     <string name="lockpassword_choose_your_password_header_for_fingerprint" msgid="3167261267229254090">"指紋認証にはパスワードが必要です"</string>
     <string name="lockpassword_choose_your_pattern_header_for_fingerprint" msgid="4707788269512303400">"指紋認証にはパターンが必要です"</string>
     <string name="lockpassword_choose_your_pin_message" msgid="7230665212172041837">"セキュリティ強化のため、PIN を設定してください"</string>
     <string name="lockpassword_choose_your_pin_header_for_fingerprint" msgid="2783879743691792556">"指紋認証には PIN が必要です"</string>
     <string name="lockpassword_confirm_your_password_header" msgid="4988519671035171367">"デバイスのパスワードを入力"</string>
     <string name="lockpassword_reenter_your_password_header" msgid="7257189484651655897">"パスワードをもう一度入力してください"</string>
-    <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"仕事用パスワードをもう一度入力してください"</string>
+    <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"仕事用パスワードを再入力"</string>
     <string name="lockpassword_confirm_your_work_password_header" msgid="4647071231702288305">"仕事用のパスワードを入力"</string>
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"デバイスのパターンを入力"</string>
-    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"仕事用のパターンを入力"</string>
+    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"仕事用パターンを入力"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"デバイスの PIN を入力"</string>
     <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"PIN をもう一度入力してください"</string>
-    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"仕事用 PIN をもう一度入力してください"</string>
+    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"仕事用 PIN を再入力"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"仕事用の PIN を入力"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"パスワードが一致しません"</string>
     <string name="lockpassword_confirm_pins_dont_match" msgid="1103699575489401030">"PIN が一致しません"</string>
@@ -2038,7 +2038,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"プロファイルのパターンを表示する"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"タップ操作時のバイブ"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"電源ボタンですぐにロックする"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>がロック解除を管理している場合を除く"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>によるロック解除の場合を除く"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"ロック解除パターン設定"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"パターンの変更"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"ロック解除パターンの描き方"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ネットワーク セキュリティ イベントの詳細"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> のセキュリティ情報"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"この SIM を介した現在の接続の暗号化方式についての概要です。特定のネットワーク世代を使用した接続が一度も確立されていない場合、暗号は表示されない可能性があります。"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"現在の SIM 接続の暗号化と完全性検証の詳細。前回の再起動以降に確立された接続のみが表示されます。"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G 暗号化"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G 暗号化"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G 暗号化"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ネットワーク セキュリティのタイムライン"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"モバイル ネットワーク接続で検出されたセキュリティ イベント。"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"すべての SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"不審な記録（不明）"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"不審な IMSI の記録"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"不審な IMEI の記録"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"不審な SUCI の記録"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"不明な識別番号を記録しました"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI を記録しました"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI を記録しました"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI を記録しました"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"接続先のネットワークが暗号化されていません"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"ネットワークのダウングレード"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"ネットワークの 2G へのダウングレード"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"ネットワークの 3G へのダウングレード"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"ネットワークの 4G へのダウングレード"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"基地局ロック"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"モバイル サービスのブロック"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"基地局の不審なアクティビティ"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"ネットワーク干渉"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"位置情報の追跡"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"未確認の SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"未確認の緊急速報メール"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"が検出されなくなりました。"</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"が検出されました。"</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"が検出され、ブロックされました。"</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"が検出され、回避されました。"</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"が検出され、回避されました。"</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"ネットワークのダウングレードが検出されました"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"ネットワークのダウングレードは検出されなくなりました"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"ネットワークのダウングレードが検出され、ブロックされました"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"ネットワークのダウングレードが検出され、回避されました"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"ネットワークのダウングレードが検出され、解決されました"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"ネットワークの 2G へのダウングレードが検出されました"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"ネットワークの 2G へのダウングレードは検出されなくなりました"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"ネットワークの 2G へのダウングレードが検出され、ブロックされました"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"ネットワークの 2G へのダウングレードが検出され、回避されました"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"ネットワークの 2G へのダウングレードが検出され、解決されました"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"ネットワークの 3G へのダウングレードが検出されました"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"ネットワークの 3G へのダウングレードは検出されなくなりました"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"ネットワークの 3G へのダウングレードが検出され、ブロックされました"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"ネットワークの 3G へのダウングレードが検出され、回避されました"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"ネットワークの 3G へのダウングレードが検出され、解決されました"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"ネットワークの 4G へのダウングレードが検出されました"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"ネットワークの 4G へのダウングレードは検出されなくなりました"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"ネットワークの 4G へのダウングレードが検出され、ブロックされました"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"ネットワークの 4G へのダウングレードが検出され、回避されました"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"ネットワークの 4G へのダウングレードが検出され、解決されました"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"基地局ロックが検出されました"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"基地局ロックは検出されなくなりました"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"基地局ロックが検出され、ブロックされました"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"基地局ロックが検出され、回避されました"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"基地局ロックが検出され、解決されました"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"モバイル サービスのブロックが検出されました"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"モバイル サービスのブロックは検出されなくなりました"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"モバイル サービスのブロックが検出され、ブロックされました"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"モバイル サービスのブロックが検出され、回避されました"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"モバイル サービスのブロックが検出され、解決されました"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"基地局の不審なアクティビティが検出されました"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"基地局の不審なアクティビティは検出されなくなりました"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"基地局の不審なアクティビティが検出され、ブロックされました"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"基地局の不審なアクティビティが検出され、回避されました"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"基地局の不審なアクティビティが検出され、解決されました"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"ネットワーク干渉が検出されました"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"ネットワーク干渉は検出されなくなりました"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"ネットワーク干渉が検出され、ブロックされました"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"ネットワーク干渉が検出され、回避されました"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"ネットワーク干渉が検出され、解決されました"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"位置情報の追跡が検出されました"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"位置情報の追跡は検出されなくなりました"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"位置情報の追跡が検出され、ブロックされました"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"位置情報の追跡が検出され、回避されました"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"位置情報の追跡が検出され、解決されました"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"未確認の SMS が検出されました"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"未確認の SMS は検出されなくなりました"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"未確認の SMS が検出され、ブロックされました"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"未確認の SMS が検出され、回避されました"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"未確認の SMS が検出され、解決されました"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"未確認の緊急速報メールが検出されました"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"未確認の緊急速報メールは検出されなくなりました"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"未確認の緊急速報メールが検出され、ブロックされました"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"未確認の緊急速報メールが検出され、回避されました"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"未確認の緊急速報メールが検出され、解決されました"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"最近のセキュリティ イベントはありません"</string>
     <string name="today" msgid="4745902324209127449">"今日"</string>
     <string name="yesterday" msgid="1333394122332676491">"昨日"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"権限マネージャー"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"位置情報を共有する方法の更新"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ユーザーの位置情報を共有する方法が変更されたアプリを確認"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"エージェント"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"アプリで情報にアクセスし、操作できるエージェント"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"自動化"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{許可されているアプリはありません}=1{1 個のアプリが許可されています}other{# 個のアプリが許可されています}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

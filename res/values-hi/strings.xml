@@ -393,7 +393,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"स्क्रीन टाइमआउट के बाद लॉक होने की सुविधा"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"टाइम आउट के बाद <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"टाइम आउट के तुरंत बाद, अगर <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> ने लॉक न कर रखा हो"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> बाद लॉक हो जाए. हालांकि, <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> चालू रहे, तो ऐसा न हो"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> बाद लॉक हो जाए, लेकिन <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> चालू रहे, तो ऐसा न हो"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"लॉक स्क्रीन पर टेक्स्ट जोड़ें"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"कोई नहीं"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"उदाहरण, जो का Android."</string>
@@ -668,7 +668,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"निजता"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"वर्क प्रोफ़ाइल"</string>
     <string name="private_space_title" msgid="1752064212078238723">"प्राइवेट स्पेस"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"डिवाइस शेयर करने के दौरान भी ऐप्लिकेशन छिपाने के लिए, एक अलग स्पेस बनाएं"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"जिस डिवाइस को कोई और भी इस्तेमाल करता है, उस पर अपने ऐप्लिकेशन छिपाने के लिए अलग स्पेस बनाने की सुविधा"</string>
     <string name="private_space_description" msgid="4059594203775816136">"निजी ऐप्लिकेशन ऐसी जगह पर रखें जहां आप उन्हें लॉक कर सकें या छिपा सकें"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"प्राइवेट स्पेस बनाने की अनुमति एडमिन से ली जानी चाहिए. साथ ही, प्रोफ़ाइल बनाने की तय सीमा पूरी नहीं होनी चाहिए"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"एडमिन ने प्राइवेट स्पेस बनाने की सुविधा बंद कर दी है"</string>
@@ -804,7 +804,7 @@
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"ज़्यादा सुरक्षा के लिए, अनलॉक करने का एक और तरीका सेट अप करें"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"स्क्रीन लॉक का एक और तरीका चुनें"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"वर्क प्रोफ़ाइल के लिए एक अलग लॉक सेट करें"</string>
-    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"यह लॉक याद न रहने पर, अपने आईटी एडमिन से इसे रीसेट करने के लिए कहें"</string>
+    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"याद न रहने पर, आईटी एडमिन से इसे रीसेट करने के लिए कहें"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"स्क्रीन लॉक की सेटिंग"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"स्क्रीन लॉक के विकल्प"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"स्क्रीन लॉक के विकल्प"</string>
@@ -882,7 +882,7 @@
     <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{पासवर्ड कम से कम # वर्ण का होना चाहिए}one{पासवर्ड कम से कम # वर्ण का होना चाहिए}other{पासवर्ड कम से कम # वर्णों का होना चाहिए}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{अगर सिर्फ़ नंबरों का इस्तेमाल किया जा रहा है, तो पासवर्ड कम से कम एक अंक का होना चाहिए}one{अगर सिर्फ़ नंबरों का इस्तेमाल किया जा रहा है, तो पासवर्ड कम से कम # अंक का होना चाहिए}other{अगर सिर्फ़ नंबरों का इस्तेमाल किया जा रहा है, तो पासवर्ड कम से कम # अंकों का होना चाहिए}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{पिन कम से कम # अंक का होना चाहिए}one{पिन कम से कम # अंक का होना चाहिए}other{पिन कम से कम # अंकों का होना चाहिए}}"</string>
-    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{पिन कम से कम # अंक का होना चाहिए. हालांकि, हमारा सुझाव है कि ज़्यादा सुरक्षा के लिए {minAutoConfirmLen} अंकों का पिन सेट करें}one{पिन कम से कम # अंक का होना चाहिए. हालांकि, हमारा सुझाव है कि ज़्यादा सुरक्षा के लिए {minAutoConfirmLen} अंकों का पिन सेट करें}other{पिन कम से कम # अंकों का होना चाहिए. हालांकि, हमारा सुझाव है कि ज़्यादा सुरक्षा के लिए {minAutoConfirmLen} अंकों का पिन सेट करें}}"</string>
+    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{पिन कम से कम # अंक का होना चाहिए. ज़्यादा सुरक्षा के लिए {minAutoConfirmLen} अंकों का पिन सेट करें}one{पिन कम से कम # अंक का होना चाहिए. ज़्यादा सुरक्षा के लिए {minAutoConfirmLen} अंकों का पिन सेट करें}other{पिन कम से कम # अंकों का होना चाहिए. ज़्यादा सुरक्षा के लिए {minAutoConfirmLen} अंकों का पिन सेट करें}}"</string>
     <string name="lockpassword_password_too_long" msgid="1940345313260498308">"{count,plural, =1{पासवर्ड # वर्ण से छोटा होना चाहिए}one{पासवर्ड # वर्ण से छोटा होना चाहिए}other{पासवर्ड # वर्ण से छोटा होना चाहिए}}"</string>
     <string name="lockpassword_pin_too_long" msgid="1678212054564388576">"{count,plural, =1{पिन # अंक से छोटा होना चाहिए}one{पिन # अंक से छोटा होना चाहिए}other{पिन # अंक से छोटा होना चाहिए}}"</string>
     <string name="lockpassword_pin_recently_used" msgid="6650277060998923465">"डिवाइस व्यवस्थापक हाल ही के पिन का उपयोग करने की अनुमति नहीं देता"</string>
@@ -1555,9 +1555,9 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"सिम की सुरक्षा"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"सिम लॉक"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"सिम की सुरक्षा"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"अपने सिम को सुरक्षित रखने के लिए पिन सेट किया जा सकता है, ताकि इस डिवाइस से सिम निकालकर किसी दूसरे डिवाइस में डालने पर, उसे अनलॉक करने के लिए पिन डालना पड़े"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"सिम की सुरक्षा के लिए पिन सेट किया जा सकता है. ऐसा करने पर, इस डिवाइस से सिम निकालकर किसी दूसरे डिवाइस में डालने पर, उसे अनलॉक करने के लिए पिन डालना पड़ेगा"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"इस डिवाइस से ई-सिम नहीं हटाया जा सकता"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"अगर सिम कार्ड को पिन की मदद से सुरक्षित किया गया है, तो डिवाइस को रीस्टार्ट करने, फ़ैक्ट्री रीसेट करने या सिम कार्ड निकालने पर वह लॉक हो जाएगा. डिफ़ॉल्ट रूप से, डिवाइस अनलॉक करने पर आपका सिम अपने-आप अनलॉक हो जाएगा.\n\nपिन डालकर, सिम कार्ड को मैन्युअल तरीके से भी अनलॉक किया जा सकता है. ई-सिम, मैन्युअल तरीके से भी सुरक्षित किए जा सकते हैं.\n\nसिम लॉक होने पर भी, आपातकालीन कॉल करने की सुविधा उपलब्ध रहती है."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"अगर सिम की सुरक्षा के लिए पिन सेट किया जाता है, तो इस डिवाइस से सिम को निकालने, इसे रीस्टार्ट या फ़ैक्ट्री रीसेट करने पर सिम लॉक हो जाएगा. डिफ़ॉल्ट रूप से, अगर सिम इसी डिवाइस में लगा रहता है, तो इसे अनलॉक करने पर आपका सिम भी अपने-आप अनलॉक हो जाएगा.\n\nपिन डालकर, सिम कार्ड को मैन्युअल तरीके से भी अनलॉक किया जा सकता है. ई-सिम भी मैन्युअल तरीके से  सुरक्षित किए जा सकते हैं.\n\nसिम लॉक होने पर भी, आपातकालीन कॉल करने की सुविधा उपलब्ध रहती है."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"सिम लॉक करें"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"सिम का पिन बदलें"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"अपने सिम कार्ड के लिए नया पिन सेट करें"</string>
@@ -1598,7 +1598,7 @@
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"सिम का इस्तेमाल करने के लिए पिन ज़रूरी नहीं है"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"सिम को अनलॉक करने के लिए, डिवाइस अनलॉक करें"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"सिम को अनलॉक करने के लिए पिन डालें"</string>
-    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"सिम की सुरक्षा सुविधा चालू करने के लिए पिन डालें"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"सिम की सुरक्षा की सुविधा चालू करने के लिए पिन डालें"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"सिम का पिन कहां मिलेगा"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"जारी रखने के लिए अपने मौजूदा सिम का पिन डालें"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"सिम की सुरक्षा सुविधा बंद करने के लिए पिन डालें"</string>
@@ -1611,7 +1611,7 @@
     <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"जारी रखने के लिए अपने सिम का पिन डालें."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"आपका डिवाइस अपने-आप सिम के लिए एक पिन सेट करता है और जब डिवाइस को अनलॉक किया जाता है, तो वह सिम कार्ड को भी अनलॉक कर देता है"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"सिम के लिए नया पिन सेट करें"</string>
-    <string name="provide_new_sim_pin" msgid="6135811999970321977">"सिम के पिन में 4 से 8 अंक होने चाहिए"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"सिम के पिन में चार से आठ अंक होने चाहिए"</string>
     <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"सिम के पिन में चार से आठ अंक होने चाहिए"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"अपने सिम का पिन फिर से डालें"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"पिन मेल नहीं खा रहे हैं"</string>
@@ -1975,9 +1975,9 @@
     <string name="lockpassword_password_set_toast" msgid="6615759749393973795">"पासवर्ड सेट कर दिया गया है"</string>
     <string name="lockpassword_pin_set_toast" msgid="5415783847198570890">"पिन सेट कर दिया गया है"</string>
     <string name="lockpassword_pattern_set_toast" msgid="3090582314362416762">"आकार सेट कर दिया गया है"</string>
-    <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"फ़ेस या फ़िंगरप्रिंट अनलॉक इस्तेमाल करने के लिए पासवर्ड सेट करें"</string>
+    <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"फ़ेस या फ़िंगरप्रिंट अनलॉक के लिए पासवर्ड सेट करें"</string>
     <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"फ़ेस अनलॉक या फ़िंगरप्रिंट अनलॉक की सुविधा इस्तेमाल करने के लिए, एक पैटर्न सेट करें"</string>
-    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"फ़ेस या फ़िंगरप्रिंट अनलॉक इस्तेमाल करने के लिए पिन सेट करें"</string>
+    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"फ़ेस या फ़िंगरप्रिंट अनलॉक के लिए पिन सेट करें"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"अपना पासवर्ड भूल गए हैं?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"अपना पैटर्न भूल गए हैं?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"पिन याद नहीं है?"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"नेटवर्क की सुरक्षा की गतिविधियों के बारे में जानें"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> की सुरक्षा से जुड़ी जानकारी"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"यह इस सिम पर मौजूदा कनेक्शन के लिए, एन्क्रिप्ट (सुरक्षित) करने वाले साइफ़र की खास जानकारी है. अगर किसी नेटवर्क जनरेशन का इस्तेमाल करके कभी भी कनेक्शन नहीं बनाया गया, तो हो सकता है कि साइफ़र मौजूद न हों."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"आपके मौजूदा सिम कनेक्शन के लिए, एन्क्रिप्ट करने का तरीका और इंटेग्रिटी की पुष्टि करने की जानकारी. सिर्फ़ वे कनेक्शन दिखाए जाते हैं जो पिछली बार रीस्टार्ट करने के बाद बनाए गए हैं."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G एन्क्रिप्शन"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G एन्क्रिप्शन"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G एन्क्रिप्शन"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"नेटवर्क की सुरक्षा से जुड़ी टाइमलाइन"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"आपके मोबाइल नेटवर्क कनेक्शन पर, सुरक्षा से जुड़ी गतिविधियों का पता चला है."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"सभी सिम"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"संदिग्ध तरीके से अज्ञात आइडेंटिफ़ायर की रिकॉर्डिंग की गई"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"संदिग्ध तरीके से IMSI रिकॉर्डिंग की गई"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"संदिग्ध तरीके से आईएमईआई रिकॉर्डिंग की गई"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"संदिग्ध तरीके से एसयूसीआई रिकॉर्डिंग की गई"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"अज्ञात आइडेंटिफ़ायर रिकॉर्ड किया गया"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI रिकॉर्ड किया गया"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"आईएमईआई रिकॉर्ड किया गया"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"एसयूसीआई रिकॉर्ड किया गया"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"ऐसे नेटवर्क से कनेक्ट किया गया जो सुरक्षित नहीं है"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"नेटवर्क को डाउनग्रेड किया गया"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"2G नेटवर्क पर डाउनग्रेड किया गया"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"3G नेटवर्क पर डाउनग्रेड किया गया"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"4G नेटवर्क पर डाउनग्रेड किया गया"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"सेल टॉवर लॉक किया गया"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"सेल्युलर सेवा को ब्लॉक किया गया"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"सेल टावर से जुड़ी संदिग्ध गतिविधि"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"नेटवर्क में रुकावट आई"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"जगह की जानकारी ट्रैक की गई"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"ऐसा एसएमएस जिसकी पुष्टि नहीं हुई है"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"खतरे की ऐसी चेतावनी जिसकी पुष्टि नहीं हुई है"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"यह अब नहीं दिख रहा है."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"का पता चला."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"का पता चला और उसे ब्लॉक किया गया."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"इसका पता चला है और इसे बायपास कर दिया गया है."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"इसका पता चला है और इसे बायपास कर दिया गया है."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"नेटवर्क के डाउनग्रेड होने का पता चला"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"अब नेटवर्क के डाउनग्रेड होने की सूचना नहीं दिख रही है"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"नेटवर्क के डाउनग्रेड होने का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"नेटवर्क के डाउनग्रेड होने का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"नेटवर्क के डाउनग्रेड होने का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"2G नेटवर्क पर डाउनग्रेड होने का पता चला"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"अब 2G नेटवर्क पर डाउनग्रेड होने की सूचना नहीं दिख रही है"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"2G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"2G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"2G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"3G नेटवर्क पर डाउनग्रेड होने का पता चला"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"अब 3G नेटवर्क पर डाउनग्रेड होने की सूचना नहीं दिख रही है"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"3G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"3G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"3G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"4G नेटवर्क पर डाउनग्रेड होने का पता चला"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"अब 4G नेटवर्क पर डाउनग्रेड होने की सूचना नहीं दिख रही है"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"4G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"4G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"4G नेटवर्क पर डाउनग्रेड होने का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"सेल टावर के लॉक होने का पता चला"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"अब सेल टॉवर के लॉक होने की सूचना नहीं दिख रही है"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"सेल टावर के लॉक होने का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"सेल टावर के लॉक होने का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"सेल टावर के लॉक होने का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"मोबाइल और इंटरनेट सेवा देने वाली कंपनी के नेटवर्क को ब्लॉक किए जाने का पता चला"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"अब मोबाइल और इंटरनेट सेवा देने वाली कंपनी के नेटवर्क को ब्लॉक किए जाने की सूचना नहीं दिख रही है"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"मोबाइल और इंटरनेट सेवा देने वाली कंपनी के नेटवर्क को ब्लॉक किए जाने का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"मोबाइल और इंटरनेट सेवा देने वाली कंपनी के नेटवर्क को ब्लॉक किए जाने का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"मोबाइल और इंटरनेट सेवा देने वाली कंपनी के नेटवर्क को ब्लॉक किए जाने का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"सेल टावर से जुड़ी संदिग्ध गतिविधि का पता चला"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"अब सेल टावर से जुड़ी कोई संदिग्ध गतिविधि नहीं दिख रही है"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"सेल टावर से जुड़ी संदिग्ध गतिविधि का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"सेल टावर से जुड़ी संदिग्ध गतिविधि का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"सेल टावर से जुड़ी संदिग्ध गतिविधि का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"नेटवर्क में रुकावट का पता चला"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"अब नेटवर्क में कोई रुकावट नहीं आ रही है"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"नेटवर्क में रुकावट का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"नेटवर्क में रुकावट का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"नेटवर्क में रुकावट का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"जगह की जानकारी ट्रैक होने का पता चला"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"अब जगह की जानकारी ट्रैक होने की सूचना नहीं दिख रही है"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"जगह की जानकारी ट्रैक होने का पता चला और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"जगह की जानकारी ट्रैक होने का पता चला और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"जगह की जानकारी ट्रैक होने का पता चला और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"ऐसे एसएमएस का पता चला जिसकी पुष्टि नहीं हुई है"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"अब ऐसे एसएमएस की सूचना नहीं दिख रही है जिसकी पुष्टि नहीं हुई है"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"ऐसे एसएमएस का पता चला जिसकी पुष्टि नहीं हुई है और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"ऐसे एसएमएस का पता चला जिसकी पुष्टि नहीं हुई है और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"ऐसे एसएमएस का पता चला जिसकी पुष्टि नहीं हुई है और इसे ठीक किया गया"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"खतरे की ऐसी चेतावनी का पता चला जिसकी पुष्टि नहीं हुई है"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"अब खतरे की ऐसी चेतावनी नहीं दिख रही है जिसकी पुष्टि नहीं हुई है"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"खतरे की ऐसी चेतावनी का पता चला जिसकी पुष्टि नहीं हुई है और इसे ब्लॉक किया गया"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"खतरे की ऐसी चेतावनी का पता चला जिसकी पुष्टि नहीं हुई है और इसे बायपास किया गया"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"खतरे की ऐसी चेतावनी का पता चला जिसकी पुष्टि नहीं हुई है और इसे ठीक किया गया"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"सुरक्षा से जुड़ी हाल की कोई गतिविधि नहीं है"</string>
     <string name="today" msgid="4745902324209127449">"आज"</string>
     <string name="yesterday" msgid="1333394122332676491">"बीता हुआ कल"</string>
@@ -3544,7 +3580,7 @@
     <string name="vpn_forget_long" msgid="729132269203870205">"इस वीपीएन नेटवर्क को हटाएं"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"मौजूदा वीपीएन को बदलें?"</string>
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"हमेशा-चालू VPN सेट करें?"</string>
-    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"यह सेटिंग चालू होने पर, आपके पास तब तक इंटरनेट कनेक्शन नहीं होगा, जब तक कि वीपीएन अच्छी तरह कनेक्ट नहीं हो जाता"</string>
+    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"यह सेटिंग चालू होने पर, वीपीएन कनेक्ट होने तक आपका इंटरनेट कनेक्शन काम नहीं करेगा"</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"आपका मौजूदा VPN बदल दिया जाएगा. आपके पास तब तक इंटरनेट कनेक्शन नहीं होगा, जब तक कि VPN कनेक्ट नहीं हो जाता"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"आप हमेशा चालू रहने वाले किसी वीपीएन से पहले से कनेक्ट हैं. किसी दूसरे से कनेक्ट होने पर, मौजूदा वीपीएन बदल दिया जाएगा और हमेशा-चालू मोड बंद हो जाएगा."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"आप पहले से ही किसी VPN से कनेक्ट हैं. अगर आप किसी दूसरे से कनेक्ट करते हैं, तो आपका माैजूदा VPN बदल दिया जाएगा."</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"अनुमतियों को मैनेज करें"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"जगह की जानकारी का डेटा शेयर करने के तरीके के बारे में अपडेट"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ऐसे ऐप्लिकेशन देखें जिनमें आपकी जगह की जानकारी के डेटा को शेयर करने का तरीका बदल दिया है"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"एजेंट"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"वे एजेंट जो ऐप्लिकेशन में जानकारी ऐक्सेस कर सकते हैं या कार्रवाइयां कर सकते हैं"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"ऑटोमेशन"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{किसी भी ऐप्लिकेशन को अनुमति नहीं दी गई है}=1{1 ऐप्लिकेशन को अनुमति दी गई है}one{# ऐप्लिकेशन को अनुमति दी गई है}other{# ऐप्लिकेशन को अनुमति दी गई है}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -4966,7 +5000,7 @@
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"सभी ऐप्लिकेशन हटाएं"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"हमेशा इस्तेमाल करने की अनुमति है"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमति नहीं है"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"स्क्रीन ऑटोमेशन का इस्तेमाल करने के लिए, <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को अपने असिस्टेंट के तौर पर सेट करें"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"स्क्रीन ऑटोमेशन के लिए, <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को असिस्टेंट के तौर पर सेट करें"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट करने पर, ये सेटिंग लागू होंगी"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant की सेटिंग"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"हर बार पूछें"</string>
@@ -6381,7 +6415,7 @@
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Auracast ब्रॉडकास्ट सुनें"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"ऑडियो स्ट्रीम खोजने के लिए, ऑडियो शेयर करने की सुविधा बंद करें"</string>
     <string name="audio_streams_main_page_title" msgid="1838380471076527639">"कोई ऑडियो स्ट्रीम खोजें"</string>
-    <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"उस डिवाइस पर सुनें जिससे ऑडियो शेयर किया जा रहा है या आस-पास हो रहा Auracast ब्रॉडकास्ट सुनें"</string>
+    <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"किसी डिवाइस से शेयर किया जा रहा ऑडियो या आस-पास स्ट्रीम हो रहा Auracast ब्रॉडकास्ट सुनें"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"आपका ऑडियो डिवाइस"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"डिवाइस के साथ काम करने वाले हेडफ़ोन कनेक्ट करें"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"आस-पास हो रही ऑडियो स्ट्रीम"</string>
@@ -6529,13 +6563,13 @@
     <string name="identity_check_watch_promo_card_title" msgid="8159072228404620911">"पहचान की पुष्टि करने की सुविधा और स्मार्टवॉच"</string>
     <string name="identity_check_promo_card_watch_summary" msgid="830666785343476988">"अपडेट:\n"<ul><li>"स्मार्टवॉच कनेक्ट करके, भरोसेमंद जगह पर न होने के दौरान ऐप्लिकेशन ऐक्सेस करने के लिए, बायोमेट्रिक डेटा या पिन का इस्तेमाल किया जा सकता है"</li>\n<li>"समय के साथ, पहचान की पुष्टि करने की सुविधा, डिवाइस पर मौजूद ऐप्लिकेशन सुरक्षित रखने और पहचान की पुष्टि करने के और तरीके जोड़ सकती है. "<a href="https://support.google.com/android?p=identity_check">"जानें कि आपको कब और कहां सुरक्षा मिलती है"</a></li></ul></string>
     <string name="more_security_privacy_category_title" msgid="6107292123094705732">"अन्य सेटिंग"</string>
-    <string name="more_security_privacy_summary" msgid="8049801531406061219">"ऑटोमैटिक तरीके से भरने की सुविधा, सूचनाएं वगैरह"</string>
+    <string name="more_security_privacy_summary" msgid="8049801531406061219">"जानकारी अपने-आप भरने की सुविधा, सूचनाएं वगैरह"</string>
     <string name="privacy_sources_title" msgid="7648842637181479352">"निजता सेटिंग"</string>
     <string name="privacy_sources_summary" msgid="8795612902105833258">"अनुमतियां, कंट्रोल वगैरह"</string>
     <string name="app_security_subpage_title" msgid="397183486243670441">"ऐप्लिकेशन की सुरक्षा"</string>
     <string name="device_unlock_subpage_title" msgid="8619367783572270468">"डिवाइस अनलॉक करने की सुविधा"</string>
     <string name="account_security_subpage_title" msgid="3676085534746127966">"खाते की सुरक्षा"</string>
-    <string name="device_finders_subpage_title" msgid="2635718540485825070">"डिवाइस खोने पर डेटा को सुरक्षित रखने की सेटिंग"</string>
+    <string name="device_finders_subpage_title" msgid="2635718540485825070">"डिवाइस खोने पर डेटा की सुरक्षा"</string>
     <string name="system_and_updates_subpage_title" msgid="5274185686741552322">"सिस्टम और अपडेट"</string>
     <string name="location_settings" msgid="6833222354060094170">"जगह की जानकारी का ऐक्सेस"</string>
     <string name="location_settings_subtitle" msgid="8471780117911010030">"उन ऐप्लिकेशन और सेवाओं को देखें जिनके पास जगह की जानकारी का ऐक्सेस है"</string>
@@ -6688,7 +6722,7 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"ऐप्लिकेशन लॉक की सुविधा, आपके ऐप्लिकेशन को बायोमेट्रिक डेटा या स्क्रीन लॉक की मदद से सुरक्षित रखती है"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"ऐप्लिकेशन लॉक की सेटिंग"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"सिम की सुरक्षा"</string>
-    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"इस डिवाइस से सिम को निकालने पर, उसे अनलॉक करने के लिए पिन सेट करें. इससे आपका सिम सुरक्षित रहता है"</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"सिम की सुरक्षा के लिए पिन सेट करना ज़रूरी है. इससे, अगर सिम को इस डिवाइस से निकालकर किसी दूसरे डिवाइस में डाला जाएगा, तो बिना पिन डाले सिम को अनलॉक नहीं किया जा सकेगा"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"वापस जाएं, होम, हाल ही में इस्तेमाल किए गए ऐप्लिकेशन."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"हाल ही में इस्तेमाल किए गए ऐप्लिकेशन, होम, वापस जाएं."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"अपने-आप अनलॉक होने की सुविधा उपलब्ध नहीं है"</string>

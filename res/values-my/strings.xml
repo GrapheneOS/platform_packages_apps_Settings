@@ -1882,7 +1882,7 @@
     <string name="sms_change_default_no_previous_dialog_text" msgid="6215622785087181275">"<xliff:g id="NEW_APP">%s</xliff:g> ကို သင်၏စာတိုပို့ရန် အပလီကေးရှင်းအဖြစ် သုံးမည်လား ?"</string>
     <string name="network_scorer_change_active_dialog_title" msgid="7005220310238618141">"ကြိုးမဲ့ ကူညီပေးသူကို ပြောင်းမလား?"</string>
     <string name="network_scorer_change_active_dialog_text" msgid="7006057749370850706">"သင်၏ ကွန်ရက် ချိတ်ဆက်မှုများကို စီမံကွပ်ကဲရန် <xliff:g id="NEW_APP">%1$s</xliff:g>ကို <xliff:g id="CURRENT_APP">%2$s</xliff:g>၏အစား သုံးရမလား?"</string>
-    <string name="network_scorer_change_active_no_previous_dialog_text" msgid="680685773455072321">"သင်၏ ကွန်ရက် ချိတ်ဆက်မှုများကို စီမံကွပ်ကဲရန် <xliff:g id="NEW_APP">%s</xliff:g>ကို သုံးရမလား?{"</string>
+    <string name="network_scorer_change_active_no_previous_dialog_text" msgid="680685773455072321">"သင်၏ ကွန်ရက် ချိတ်ဆက်မှုများကို စီမံကွပ်ကဲရန် <xliff:g id="NEW_APP">%s</xliff:g>ကို သုံးရမလား?"</string>
     <string name="location_category_recent_location_requests" msgid="2205900488782832082">"လတ်တလောတည်နေရာ တောင်းခံမှုများ"</string>
     <string name="managed_profile_location_switch_title" msgid="1265007506385460066">"အလုပ်ပရိုဖိုင်အတွက် တည်နေရာ"</string>
     <string name="private_profile_location_switch_title" msgid="4127119143109855789">"သီးသန့်နေရာအတွက် တည်နေရာ"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ကွန်ရက်လုံခြုံရေးဆိုင်ရာ ဖြစ်ရပ်များကို လေ့လာရန်"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> လုံခြုံရေးအချက်အလက်"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"၎င်းသည် ဤဆင်းမ်ကတ်မှတစ်ဆင့် လက်ရှိချိတ်ဆက်မှုအတွက် အသွင်ဝှက်စာဝှက်များ၏ အနှစ်ချုပ်ဖြစ်သည်။ ကွန်ရက်မျိုးဆက်အချို့ကို သုံး၍ ချိတ်ဆက်မှု မပြုလုပ်ရသေးပါက စာဝှက်များ လိုအပ်နိုင်သည်။"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"သင်၏ လက်ရှိဆင်းမ်ကတ်ချိတ်ဆက်မှုအတွက် အသွင်ဝှက်ခြင်းနှင့် စစ်မှန်မှုအတည်ပြုခြင်းဆိုင်ရာ အသေးစိတ်အချက်များ။ သင်နောက်ဆုံးပြန်စပြီးနောက် ပြုလုပ်ထားသော ချိတ်ဆက်မှုများကိုသာ ပြထားသည်။"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G အသွင်ဝှက်ခြင်း"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G အသွင်ဝှက်ခြင်း"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G အသွင်ဝှက်ခြင်း"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ကွန်ရက်လုံခြုံရေး အချိန်မှတ်တမ်း"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"သင်၏ မိုဘိုင်းကွန်ရက်ချိတ်ဆက်မှုများတွင် လုံခြုံရေးဆိုင်ရာ ဖြစ်ရပ်များ တွေ့ရှိသည်။"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"ဆင်းမ်ကတ်အားလုံး"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"သံသယဖြစ်ဖွယ် အမျိုးအမည်မသိ မှတ်တမ်းတင်ခြင်း"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"သံသယဖြစ်ဖွယ် IMSI မှတ်တမ်းတင်ခြင်း"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"သံသယဖြစ်ဖွယ် IMEI မှတ်တမ်းတင်ခြင်း"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"သံသယဖြစ်ဖွယ် SUCI မှတ်တမ်းတင်ခြင်း"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"အမျိုးအမည်မသိ မှတ်တမ်းတင်ထားသည်"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI မှတ်တမ်းတင်ထားသည်"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI မှတ်တမ်းတင်ထားသည်"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI မှတ်တမ်းတင်ထားသည်"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"အသွင်ဝှက်မထားသော ကွန်ရက်သို့ ချိတ်ဆက်ထားသည်"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"ကွန်ရက် အဆင့်နှိမ့်ခြင်း"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"ကွန်ရက် 2G အဆင့်နှိမ့်ခြင်း"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"ကွန်ရက် 3G အဆင့်နှိမ့်ခြင်း"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"ကွန်ရက် 4G အဆင့်နှိမ့်ခြင်း"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"ဆဲလ်တာဝါတိုင် လော့ခ်ချခြင်း"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"ဆယ်လူလာဝန်ဆောင်မှု ပိတ်ထားခြင်း"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"သံသယဖြစ်ဖွယ် ဆဲလ်တာဝါတိုင် လုပ်ဆောင်ချက်"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"ကွန်ရက်အနှောင့်အယှက်"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"တည်နေရာ ခြေရာခံခြင်း"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"အတည်ပြုမထားသော SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"အတည်ပြုမထားသော အရေးပေါ် သတိပေးချက်"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"မတွေ့ရှိတော့ပါ။"</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"တွေ့ရှိသည်။"</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"တွေ့ရှိပြီး ပိတ်ထားသည်။"</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"တွေ့ရှိပြီး ရှောင်ရှားထားသည်။"</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"တွေ့ရှိပြီး ရှောင်ရှားထားသည်။"</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"ကွန်ရက်အဆင့်နှိမ့်ခြင်း တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"ကွန်ရက်အဆင့်နှိမ့်ခြင်းကို မတွေ့တော့ပါ"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"ကွန်ရက်အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"ကွန်ရက်အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"ကွန်ရက်အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"ကွန်ရက် 2G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"ကွန်ရက် 2G အဆင့်နှိမ့်ခြင်းကို မတွေ့တော့ပါ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"ကွန်ရက် 2G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"ကွန်ရက် 2G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"ကွန်ရက် 2G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"ကွန်ရက် 3G အဆင့်နှိမ့်ခြင်း တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"ကွန်ရက် 3G အဆင့်နှိမ့်ခြင်းကို မတွေ့ရတော့ပါ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"ကွန်ရက် 3G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"ကွန်ရက် 3G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"ကွန်ရက် 3G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"ကွန်ရက် 4G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"ကွန်ရက် 4G အဆင့်နှိမ့်ခြင်းကို မတွေ့တော့ပါ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"ကွန်ရက် 4G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"ကွန်ရက် 4G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"ကွန်ရက် 4G အဆင့်နှိမ့်ခြင်းကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"ဆဲလ်တာဝါတိုင် လော့ခ်ချခြင်းကို တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"ဆဲလ်တာဝါတိုင် လော့ခ်ချခြင်းကို မတွေ့တော့ပါ"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"ဆဲလ်တာဝါတိုင် လော့ခ်ချခြင်းကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"ဆဲလ်တာဝါတိုင် လော့ခ်ချခြင်းကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"ဆဲလ်တာဝါတိုင် လော့ခ်ချခြင်းကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"ဆယ်လူလာဝန်ဆောင်မှု ပိတ်ထားခြင်းကို တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"ဆယ်လူလာဝန်ဆောင်မှု ပိတ်ထားခြင်းကို မတွေ့တော့ပါ"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"ဆယ်လူလာဝန်ဆောင်မှု ပိတ်ထားခြင်းကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"ဆယ်လူလာဝန်ဆောင်မှု ပိတ်ထားခြင်းကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"ဆယ်လူလာဝန်ဆောင်မှု ပိတ်ထားခြင်းကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"သံသယဖြစ်ဖွယ် ဆဲလ်တာဝါတိုင် လုပ်ဆောင်ချက် တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"သံသယဖြစ်ဖွယ် ဆဲလ်တာဝါတိုင် လုပ်ဆောင်ချက်ကို မတွေ့ရတော့ပါ"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"သံသယဖြစ်ဖွယ် ဆဲလ်တာဝါတိုင် လုပ်ဆောင်ချက်ကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"သံသယဖြစ်ဖွယ် ဆဲလ်တာဝါတိုင် လုပ်ဆောင်ချက်ကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"သံသယဖြစ်ဖွယ် ဆဲလ်တာဝါတိုင် လုပ်ဆောင်ချက်ကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"ကွန်ရက်အနှောင့်အယှက် တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"ကွန်ရက်အနှောင့်အယှက်ကို မတွေ့တော့ပါ"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"ကွန်ရက်အနှောင့်အယှက် တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"ကွန်ရက်အနှောင့်အယှက် တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"ကွန်ရက်အနှောင့်အယှက် တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"တည်နေရာခြေရာခံခြင်းကို တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"တည်နေရာခြေရာခံခြင်းကို မတွေ့တော့ပါ"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"တည်နေရာခြေရာခံခြင်းကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"တည်နေရာခြေရာခံခြင်းကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"တည်နေရာခြေရာခံခြင်းကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"အတည်ပြုမထားသော SMS တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"အတည်ပြုမထားသော SMS ကို မတွေ့ရှိတော့ပါ"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"အတည်ပြုမထားသော SMS ကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"အတည်ပြုမထားသော SMS တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"အတည်ပြုမထားသော SMS ကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"အတည်ပြုမထားသော အရေးပေါ် သတိပေးချက်ကို တွေ့ရှိသည်"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"အတည်ပြုမထားသော အရေးပေါ် သတိပေးချက်ကို မတွေ့တော့ပါ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"အတည်ပြုမထားသော အရေးပေါ် သတိပေးချက်ကို တွေ့ရှိပြီး ပိတ်ထားသည်"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"အတည်ပြုမထားသော အရေးပေါ် သတိပေးချက်ကို တွေ့ရှိပြီး ရှောင်ရှားထားသည်"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"အတည်ပြုမထားသော အရေးပေါ် သတိပေးချက်ကို တွေ့ရှိပြီး ဖြေရှင်းထားသည်"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"လတ်တလော လုံခြုံရေးဆိုင်ရာ ဖြစ်ရပ် မရှိပါ"</string>
     <string name="today" msgid="4745902324209127449">"ယနေ့"</string>
     <string name="yesterday" msgid="1333394122332676491">"မနေ့က"</string>
@@ -3544,7 +3580,7 @@
     <string name="vpn_forget_long" msgid="729132269203870205">"VPN ကိုမေ့လိုက်ပါ"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"ရှိပြီးသား VPN ကိုအစားထိုးမလား။"</string>
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"VPN ကို အမြဲတမ်းဖွင့်ထားရန် သတ်မှတ်မလား။"</string>
-    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"ဤဆက်တင်ဖွင့်ထားသည့်အခါ VPN ကို အောင်မြင်စွာချိတ်ဆက်မှု မပြုမချင်း သင်အင်တာနက် ရရှိမည်မဟုတ်ပါ"</string>
+    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"ဤဆက်တင်ဖွင့်ထားသည့်အခါ VPN ချိတ်ဆက်မှုအောင်မြင်မှသာ သင်သည် အင်တာနက် ရရှိပါမည်"</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"သင်၏ လက်ရှိ VPN ကို အစားထိုးသွားမည်ဖြစ်၍ VPN အောင်မြင်စွာ ချိတ်ဆက်မှု မပြုမချင်း သင်အင်တာနက် ရရှိမည်မဟုတ်ပါ"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"သင်သည် အမြဲတမ်းဖွင့်ထားရသော VPN နှင့် ချိတ်ဆက်ပြီးသားဖြစ်သည်။ အခြားတစ်ခုနှင့် ချိတ်ဆက်လိုက်လျှင် လက်ရှိ VPN ကို အစားထိုးသွားမည်ဖြစ်၍ အမြဲဖွင့်ထားရသော မုဒ်သည် ပိတ်သွားပါမည်။"</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"VPN သို့ ချိတ်ဆက်ပြီးသား ဖြစ်ပါသည်။ အခြားတစ်ခုသို့ ချိတ်ဆက်လျှင် လက်ရှိ VPN ကိုအစားထိုးသွားပါမည်။"</string>
@@ -3561,8 +3597,8 @@
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"ဤအက်ပ်က ပံ့ပိုးမထားပါ"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"အမြဲတမ်း ဖွင့်ထားရန်"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"လုံခြုံမှုမရှိပါ"</string>
-    <string name="vpn_require_connection" msgid="1027347404470060998">"VPN မပါသည့် ချိတ်ဆက်မှုများကို ပိတ်ဆို့ရန်"</string>
-    <string name="vpn_require_connection_title" msgid="4186758487822779039">"VPN ချိတ်ဆက်မှု လိုအပ်ပါသလား။"</string>
+    <string name="vpn_require_connection" msgid="1027347404470060998">"VPN မပါသည့် ချိတ်ဆက်မှုများကို ပိတ်ထားရန်"</string>
+    <string name="vpn_require_connection_title" msgid="4186758487822779039">"VPN ချိတ်ဆက်မှု လိုအပ်သလား"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"လုံခြုံမှုမရှိပါ။ IKEv2 VPN သို့ အပ်ဒိတ်လုပ်ပါ"</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"ပံ့ပိုးမထားသော VPN စတင်၍မရပါ။"</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"VPN ကိုယ်ရေးအချက်အလက်ကို အမြဲတမ်းချိတ်ဆက်ထားလျက် ရှိနေရန် ရွေးပါ။ ၎င်းသည် VPN ကို ချိတ်ဆက်ထားသောအခါမှသာ ကွန်ရက်အသွားအလာကို ခွင့်ပြုလိမ့်မည်။"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"ခွင့်ပြုချက် မန်နေဂျာ"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"တည်နေရာအတွက် ဒေတာမျှဝေခြင်း အပ်ဒိတ်များ"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"သင်၏ တည်နေရာဒေတာ မျှဝေသည့်ပုံစံ ပြောင်းထားနိုင်သော အက်ပ်များကို စိစစ်သည်"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"အေးဂျင့်များ"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"အက်ပ်များတွင် အချက်အလက်သုံးနိုင် (သို့) လုပ်ဆောင်နိုင်သော အေးဂျင့်များ"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"အလိုအလျောက်စနစ်"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{အက်ပ် ၀ ခု ခွင့်ပြုထားသည်}=1{အက်ပ် ၁ ခု ခွင့်ပြုထားသည်}other{အက်ပ် # ခု ခွင့်ပြုထားသည်}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -6258,7 +6292,7 @@
     <string name="grammatical_gender_title" msgid="8584242850477270828">"သဒ္ဒါနည်းကျ လိင်အမျိုးအစား"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"သဒ္ဒါနည်းကျ လိင်အမျိုးအစား ရွေးရန်"</string>
     <string name="content_protection_preference_title" msgid="5069260032659193074">"လှည့်စားတတ်သော အက်ပ်များ ရှာရန် စကင်ဖတ်ခြင်း"</string>
-    <string name="content_protection_preference_summary" msgid="2252393849408445391">"အယောင်ဆောင် ဖြားယောင်းခြင်းအတွက် အက်ပ်အသုံးပြုမှုကို စစ်ဆေးရန်"</string>
+    <string name="content_protection_preference_summary" msgid="2252393849408445391">"အယောင်ဆောင် ဖြားယောင်းခြင်းအတွက် အက်ပ်အသုံးပြုမှုကို စစ်ဆေးသည်"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"‘လှည့်စားတတ်သော အက်ပ်များ ရှာရန် စကင်ဖတ်ခြင်း’ သုံးရန်"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"အလုပ်အတွက် ‘လှည့်စားတတ်သော အက်ပ်များ ရှာရန် စကင်ဖတ်ခြင်း’ သုံးရန်"</string>
     <string name="content_protection_preference_subpage_summary" msgid="3595621220981703364"></string>
@@ -6384,7 +6418,7 @@
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"အသံမျှဝေသည့် စက် (သို့) အနီးတစ်ဝိုက်ရှိ Auracast ထုတ်လွှင့်မှုတွင် နားထောင်ပါ"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"သင့်အသံစက်ပစ္စည်း"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"တွဲသုံးနိုင်သော နားကြပ်ကို ချိတ်ဆက်ရန်"</string>
-    <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"အနီးတစ်ဝိုက်ရှိ အသံ ထုတ်လွှင့်ခြင်း"</string>
+    <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"အနီးတဝိုက်ရှိ အသံထုတ်လွှင့်မှုများ"</string>
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"QR ကုဒ် စကင်ဖတ်ရန်"</string>
     <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"ထုတ်လွှင့်မှု၏ QR ကုဒ်ကို စကင်ဖတ်၍ စတင်နားထောင်ရန်"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"ထုတ်လွှင့်မှုကို နားထောင်ရန်"</string>
@@ -6695,7 +6729,7 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"အော်တိုလော့ခ်ဖွင့်ခြင်း မရနိုင်ပါ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"အော်တိုလော့ခ်ဖွင့်ခြင်းဖြင့် ဆင်းမ်ကတ်ကာကွယ်ရေးသုံးရန် စခရင်လော့ခ် လိုအပ်သည်။ ဆင်းမ်ကတ်ကို ကာကွယ်ရန် ကိုယ်တိုင်လော့ခ်ဖွင့်ခြင်းကို သုံးနိုင်ပါသေးသည်။"</string>
     <string name="auracast_mic_preview" msgid="6423571139142895268">"အစမ်းကြည့်ရှုခြင်း"</string>
-    <string name="auracast_mic_title" msgid="2015331236629572453">"အသံချဲ့လွှင့်ခြင်း"</string>
+    <string name="auracast_mic_title" msgid="2015331236629572453">"အသံလွှင့်ခြင်း"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"သင့်စက်၏ မိုက်ခရိုဖုန်းဖြင့် အနီးရှိ အသုံးပြုသူများထံ အသံလွှင့်နိုင်သည်"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"သီးသန့်ချန်နယ်"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"၎င်းကိုဖွင့်ပါက အသုံးပြုသူများသည် စကားဝှက်ထည့်ရမည်"</string>
@@ -6705,7 +6739,7 @@
     <string name="auracast_mic_clear_password" msgid="1355933941309578461">"စကားဝှက် ရှင်းထုတ်ရန်"</string>
     <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"စက်၏မိုက်"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"ကြိုးသွယ်မိုက်"</string>
-    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"အသံချဲ့လွှင့်ခြင်း"</string>
+    <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"အသံလွှင့်ခြင်း"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"သင်၏စကားဝှက်တွင် စာလုံး ၄-၁၆ လုံး ပါဝင်ရမည်ဖြစ်ပြီး အက္ခရာ၊ နံပါတ်နှင့် သင်္ကေတများကိုသာ သုံးပါ"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"ထုတ်လွှင့်မှု စတင်ရန်"</string>
     <string name="auracast_mic_end_btn" msgid="8806096534358286380">"ထုတ်လွှင့်မှု ရပ်ရန်"</string>

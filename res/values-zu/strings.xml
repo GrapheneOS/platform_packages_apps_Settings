@@ -3279,7 +3279,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Funda ngemicimbi yokuvikeleka kwenethiwekhi"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Imininingwane yokuvikeleka kwe-<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Lesi yisifinyezo sama-cipher okubethela okuxhumana kwamanje kule SIM. Uma uxhumo olusebenzisa esizukulwaneni esithile senethiwekhi lungakaze lusungulwe, kungenzeka amakhodi awekho."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Imininingwane yokubethela nokuqinisekisa ubuqotho boxhumo lwakho lwe-SIM lwamanje. Kuboniswa ukuxhuma okwenziwe ukusukela ngesikhathi owaqala kabusha ngaso okokugcina kuphela."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Ukubethela kwe-2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Ukubethela kwe-3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Ukubethela kwe-4G"</string>
@@ -3297,32 +3297,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Uchungechunge lwesikhathi sokuphepha kwenethiwekhi"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Imicimbi yezokuphepha itholwe ekuxhumeni kwakho kwenethiwekhi yeselula."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Wonke ama-SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Ukurekhoda okungaziwa okusolisayo"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Ukurekhoda kwe-IMSI okusolisayo"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Ukurekhoda kwe-IMEI okusolisayo"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Ukurekhoda kwe-SUCI okusolisayo"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Okurekhodiwe okungaziwa"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"I-IMSI irekhodiwe"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"I-IMEI irekhodiwe"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"I-SUCI irekhodiwe"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Ixhumeke kunethiwekhi engabetheliwe"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Ukwehliswa kwenethiwekhi"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Ukwehliswa kwenethiwekhi ye-2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Ukwehliswa kwenethiwekhi ye-3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Ukwehliswa kwe-4G yenethiwekhi"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Ukukhiya umbhoshongo weselula"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Ukuvinjelwa kwesevisi yeselula"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Umsebenzi osolisayo wombhoshongo weselula"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Ukuphazamiseka Kwenethiwekhi"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Ukulandela indawo"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"I-SMS engaqinisekisiwe"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Isexwayiso esiphuthumayo esingaqinisekisiwe"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"ayisatholakali."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"kutholiwe."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"kutholiwe futhi kwavinjelwa."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"kutholiwe futhi kwagwenywa."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"kutholiwe futhi kwagwenywa."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Kubonakale okwehlisa inethiwekhi"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Okwehlisa inethiwekhi akusabonakali"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Kubonakale okwehlisa inethiwekhi futhi kwavinjwa"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Kubonakale okwehlisa inethiwekhi futhi kwagwenywa"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Kubonakale okwehlisa inethiwekhi futhi kwaxazululwa"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Kubonakala okwehlisa inethiwekhi ye-2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Okwehlisa inethiwekhi ye-2G akusabonakali"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Kubonakale okwehlisa inethiwekhi ye-2G futhi kwavinjelwa"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Kubonakale okwehlisa inethiwekhi ye-2G futhi kwagwenywa"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Kubonakale okwehlisa inethiwekhi ye-2G futhi kwaxazululwa"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Kubonakale okwehlisa inethiwekhi ye-3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Okwehlisa inethiwekhi ye-3G akusabonakali"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Kubonakale okwehlisa inethiwekhi ye-3G futhi kwavinjelwa"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Kubonakale okwehlisa inethiwekhi ye-3G futhi kwagwenywa"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Kubonakale okwehlisa inethiwekhi ye-3G futhi kwaxazululwa"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Kubonakale okwehlisa inethiwekhi ye-4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Okwehlisa inethiwekhi ye-4G akusabonakali"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Kubonakale okwehlisa inethiwekhi ye-4G futhi kwavinjelwa"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Kubonakale okwehlisa inethiwekhi ye-4G futhi kwagwenywa"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Kubonakale okwehlisa inethiwekhi ye-4G futhi kwaxazululwa"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Kubonakale okukhiya umbhoshongo weselula"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Okukhiya umbhoshongo weselula akusabonakali"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Kubonakale okukhiya umbhoshongo weselula futhi kwavinjwa"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Kubonakale okukhiya umbhoshongo weselula futhi kwagwenywa"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Kubonakale okukhiya umbhoshongo weselula futhi kwaxazululwa"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Kubonakala okuthiya amasevisi eselula"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Okuthiya amasevisi eselula akusabonakali"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Kubonakala okuthiya amasevisi eselula futhi kwavinjwa"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Kubonakala okuthiya amasevisi eselula futhi kwagwenywa"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Kubonakala okuthiya amasevisi eselula futhi kwaxazululwa"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Kubonakala okusolisayo embhoshongweni weselula"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Okusolisayo embhoshongweni weselula akusabonakali"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Kubonakala okusolisayo embhoshongweni weselula futhi kwavinjwa"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Kubonakala okusolisayo embhoshongweni weselula futhi kwagwenywa"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Kubonakala okusolisayo embhoshongweni weselula futhi kwaxazululwa"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Kutholwe ukuphazamiseka kwenethiwekhi"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Ukuphazamiseka kwenethiwekhi akusatholakali"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Kutholwe ukuphazamiseka kwenethiwekhi futhi kwavinjelwa"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Kutholwe ukuphazamiseka kwenethiwekhi futhi kwagwenywa"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Ukuphazamiseka kwenethiwekhi kutholiwe futhi kwaxazululwa"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Kubonakale ukulandelelwa kwendawo"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Ukulandelelwa kwendawo akusabonakali"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Kubonakale ukulandelelwa kwendawo futhi kwavinjwa"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Kubonakale ukulandelelwa kwendawo futhi kwagwenywa"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Kubonakale ukulandelelwa kwendawo futhi kwaxazululwa"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Kubonakale i-SMS engaqinisekisiwe"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"I-SMS engaqinisekisiwe ayisabonakali"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Kubonakale i-SMS engaqinisekisiwe futhi yavinjwa"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Kubonakale i-SMS engaqinisekisiwe futhi yagwenywa"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Kubonakale i-SMS engaqinisekisiwe futhi yaxazululwa"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Kubonakale isexwayiso esiphuthumayo esingaqinisekisiwe"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Isexwayiso esiphuthumayo esingaqinisekisiwe asisabonakali"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Kubonakale isexwayiso esiphuthumayo esingaqinisekisiwe futhi savinjwa"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Kubonakale isexwayiso esiphuthumayo esingaqinisekisiwe futhi sagwenywa"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Kubonakale isexwayiso esiphuthumayo esingaqinisekisiwe futhi saxazululwa"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Ayikho imicimbi yezokuvikela yakamuva"</string>
     <string name="today" msgid="4745902324209127449">"Namuhla"</string>
     <string name="yesterday" msgid="1333394122332676491">"Izolo"</string>
@@ -4733,8 +4769,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Isiphathi semvume"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Izibuyekezo zokwabelana ngedatha zendawo"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Buyekeza ama-app aguqule indlela angabelana ngayo ngedatha yendawo yakho"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Abenzeli"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Abenzeli abangafinyelela olwazini noma bathathe isinyathelo kuma-app"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Okuzenzekelayo"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Ama-app angu-0 avunyelwe}=1{I-app e-1 ivunyelwe}one{Ama-app angu-# avunyelwe}other{Ama-app angu-# avunyelwe}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

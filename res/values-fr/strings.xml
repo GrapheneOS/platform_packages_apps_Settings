@@ -800,7 +800,7 @@
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Méthode de déverrouillage de l\'écran"</string>
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Nouvelle méthode de déverrouillage"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Déverrouillage des applis pro"</string>
-    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Choisir un autre déverrouillage du profil pro"</string>
+    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Déverrouillage du profil pro"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Pour plus de sécurité, définissez une méthode de secours pour déverrouiller l\'écran"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Choisissez une méthode secondaire de déverrouillage de l\'écran"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Définir un autre verrouillage pour le profil pro"</string>
@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Saisissez le code PIN de votre SIM pour continuer (# tentative restante).}one{Saisissez le code PIN de votre SIM pour continuer (# tentative restante).}other{Saisissez le code PIN de votre SIM pour continuer (# tentatives restantes).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Saisissez le nouveau code PIN de votre SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Ressaisissez le nouveau code PIN de votre SIM"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Saisir le code PIN actuel de votre SIM"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Saisissez votre code PIN actuel"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Emplacement de la première carte SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Emplacement de la deuxième carte SIM"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Le code PIN précédent de la carte SIM a été rétabli"</string>
@@ -1966,7 +1966,7 @@
     <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Tracez le schéma de votre profil professionnel"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"Saisissez le code de votre appareil"</string>
     <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Saisissez de nouveau votre code"</string>
-    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"Confirmez votre code (profile pro)"</string>
+    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"Confirmez votre code (profil pro)"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"Saisissez votre code (profil pro)"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"Les mots de passe ne correspondent pas"</string>
     <string name="lockpassword_confirm_pins_dont_match" msgid="1103699575489401030">"Les codes ne correspondent pas"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Plus d\'infos sur les événements de sécurité réseau"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informations sur la sécurité de <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Un aperçu des algorithmes de chiffrement pour la connexion actuelle via cette SIM. Si aucune connexion utilisant une génération de réseau spécifique n\'a été établie par le passé, il se peut que des algorithmes de chiffrement soient manquants."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Détails du chiffrement et de la vérification de l\'intégrité pour votre connexion SIM actuelle. Seules les connexions établies depuis votre dernier redémarrage sont affichées."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Chiffrement 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Chiffrement 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Chiffrement 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Chronologie de la sécurité réseau"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Événements liés à la sécurité détectés sur vos connexions réseau mobiles."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Toutes les SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Enregistrement inconnu suspect"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Enregistrement d\'IMSI suspect"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Enregistrement de code IMEI suspect"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Enregistrement de SUCI suspect"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Identifiant inconnu enregistré"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI enregistré"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Code IMEI enregistré"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI enregistré"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connecté à un réseau non chiffré"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Rétrogradation du réseau"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Rétrogradation du réseau vers la 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Rétrogradation du réseau vers la 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Rétrogradation du réseau vers la 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Verrouillage à une antenne-relais"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blocage du service cellulaire"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Activité suspecte d\'une antenne-relais"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Interférence réseau"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Suivi de la position"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS non validé"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Alerte d\'urgence non validée"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"plus détecté(e)."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"détecté(e)."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"détecté(e) et bloqué(e)."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"détecté(e) et évité(e)."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"détecté(e) et évité(e)."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Tentative de rétrogradation du réseau détectée"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Plus aucune tentative de rétrogradation du réseau détectée"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Tentative de rétrogradation du réseau détectée et bloquée"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Tentative de rétrogradation du réseau détectée et évitée"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Tentative de rétrogradation du réseau détectée et résolue"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Tentative de rétrogradation du réseau vers la 2G détectée"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Plus aucune tentative de rétrogradation du réseau vers la 2G détectée"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Tentative de rétrogradation du réseau vers la 2G détectée et bloquée"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Tentative de rétrogradation du réseau vers la 2G détectée et évitée"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Tentative de rétrogradation du réseau vers la 2G détectée et résolue"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Tentative de rétrogradation du réseau vers la 3G détectée"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Plus aucune tentative de rétrogradation du réseau vers la 3G détectée"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Tentative de rétrogradation du réseau vers la 3G détectée et bloquée"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Tentative de rétrogradation du réseau vers la 3G détectée et évitée"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Tentative de rétrogradation du réseau vers la 3G détectée et résolue"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Tentative de rétrogradation du réseau vers la 4G détectée"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Plus aucune tentative de rétrogradation du réseau vers la 4G détectée"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Tentative de rétrogradation du réseau vers la 4G détectée et bloquée"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Tentative de rétrogradation du réseau vers la 4G détectée et évitée"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Tentative de rétrogradation du réseau vers la 4G détectée et résolue"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Tentative de verrouillage à une antenne-relais détectée"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Plus aucune tentative de verrouillage à une antenne-relais détectée"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Tentative de verrouillage à une antenne-relais détectée et bloquée"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Tentative de verrouillage à une antenne-relais détectée et évitée"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Tentative de verrouillage à une antenne-relais détectée et résolue"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Tentative de blocage du service mobile détectée"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Plus aucune tentative de blocage du service cellulaire détectée"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Tentative de blocage du service mobile détectée et interceptée"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Tentative de blocage du service mobile détectée et évitée"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Tentative de blocage du service cellulaire détectée et résolue"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Activité suspecte d\'une antenne-relais détectée"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Plus aucune activité suspecte d\'une antenne-relais détectée"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Activité suspecte d\'une antenne-relais détectée et bloquée"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Activité suspecte d\'une antenne-relais détectée et évitée"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Activité suspecte d\'une antenne-relais détectée et résolue"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Tentative d\'interférence réseau détectée"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Plus aucune tentative d\'interférence réseau détectée"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Tentative d\'interférence réseau détectée et bloquée"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Tentative d\'interférence réseau détectée et évitée"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Tentative d\'interférence réseau détectée et résolue"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Tentative de suivi de la position détectée"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Plus aucune tentative de suivi de la position détectée"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Tentative de suivi de la position détectée et bloquée"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Tentative de suivi de la position détectée et évitée"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Tentative de suivi de la position détectée et résolue"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"SMS non validé détecté"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Plus aucun SMS non validé détecté"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"SMS non validé détecté et bloqué"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"SMS non validé détecté et évité"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"SMS non validé détecté et résolu"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Alerte d\'urgence non validée détectée"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Plus aucune alerte d\'urgence non validée détectée"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Alerte d\'urgence non validée détectée et bloquée"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Alerte d\'urgence non validée détectée et évitée"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Alerte d\'urgence non validée détectée et résolue"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Aucun événement récent lié à la sécurité"</string>
     <string name="today" msgid="4745902324209127449">"Aujourd\'hui"</string>
     <string name="yesterday" msgid="1333394122332676491">"Hier"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Gestionnaire d\'autorisations"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Mises à jour du partage de données pour la localisation"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Consulter les applis qui ont modifié la manière dont elles peuvent partager vos données de localisation"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agents pouvant accéder aux infos ou effectuer des actions dans les applis"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatisation"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 appli autorisée}=1{1 appli autorisée}one{# appli autorisée}other{# applis autorisées}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

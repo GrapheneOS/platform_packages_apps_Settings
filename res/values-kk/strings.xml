@@ -1620,7 +1620,7 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# мүмкіндік қалды.}other{# мүмкіндік қалды.}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Жалғастыру үшін SIM картасының PIN кодын енгізіңіз (# мүмкіндік қалды).}other{Жалғастыру үшін SIM картасының PIN кодын енгізіңіз (# мүмкіндік қалды).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Жаңа SIM PIN кодын енгізіңіз"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Жаңа SIM PIN кодын қайта енгізіңіз"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Жаңа SIM PIN қайта енгізіңіз"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Қазіргі SIM PIN кодын енгізіңіз"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Бірінші SIM картасының ұясы"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Екінші SIM картасының ұясы"</string>
@@ -1982,7 +1982,7 @@
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Өрнекті қалдыңыз ба?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"PIN кодын ұмытып қалдыңыз ба?"</string>
     <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Жалғастыру үшін PIN кодын енгізіңіз"</string>
-    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Жалғастыру үшін құпия сөзді енгізіңіз"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Жалғастыру үшін құпия сөзді енгізіңіз."</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Өрнек арқылы жеке басыңызды растай аласыз."</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN коды арқылы жеке басыңызды растай аласыз."</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Құпия сөз арқылы жеке басыңызды растай аласыз."</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Желі қауіпсіздігі оқиғалары туралы ақпарат"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> провайдерінің қауіпсіздік ақпараты"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Бұл – осы SIM картасы арқылы орнатылған қазіргі байланыстың шифрлау алгоритмдері туралы жалпы ақпарат. Белгілі бір желі буыны арқылы бұрын байланыс орнатылмаса, оның шифрлары болмауы мүмкін."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Қазіргі SIM картасы байланысының шифрлау және тұтастықты растау мәліметтері. Соңғы рет өшіріп қосқаннан кейін орнатылған байланыстар ғана көрсетіледі."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G шифры"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G шифры"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G шифры"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Желі қауіпсіздігінің хронологиясы"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Мобильдік желі байланыстарында қауіпсіздік оқиғалары анықталды."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Барлық SIM картасы"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Күдікті белгісіз жазба"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Күдікті IMSI жазбасы"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Күдікті IMEI жазбасы"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Күдікті SUCI жазбасы"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Белгісіз жазба"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI жазбасы"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI жазбасы"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI жазбасы"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Шифрланбаған желіге қосылды."</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Желі деңгейін төмендету"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Желіні 2G-ге төмендету"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Желіні 3G-ге төмендету"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Желіні 4G-ге төмендету"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Ұялы байланыс мұнарасын құлыптау"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Ұялы байланыс қызметін блоктау"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Күдікті ұялы байланыс мұнарасының әрекеті"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Желі кедергісі"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Локацияны бақылау"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Расталмаған SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Расталмаған шұғыл хабарландыру"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"енді анықталмады."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"анықталды."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"анықталып, блокталды."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"анықталды және алдын алу шаралары қолданылды."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"анықталды және алдын алу шаралары қолданылды."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Желі деңгейін төмендету әрекеті анықталды."</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Желі деңгейін төмендету әрекеті бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Желі деңгейін төмендету әрекеті анықталып, блокталды."</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Желі деңгейін төмендету әрекеті анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Желі деңгейін төмендету әрекеті анықталып, шешілді."</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Желіні 2G-ге төмендету әрекеті анықталды."</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Желіні 2G-ге төмендету әрекеті бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Желіні 2G-ге төмендету әрекеті анықталып, блокталды."</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Желіні 2G-ге төмендету әрекеті анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Желіні 2G-ге төмендету анықталып, шешілді."</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Желіні 3G-ге төмендету әрекеті анықталды."</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Желіні 3G-ге төмендету әрекеті бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Желіні 3G-ге төмендету анықталып, блокталды."</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Желіні 3G-ге төмендету әрекеті анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Желіні 3G-ге төмендету әрекеті анықталып, шешілді."</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Желіні 4G-ге төмендету әрекеті анықталды."</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Желіні 4G-ге төмендету әрекеті бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Желіні 4G-ге төмендету әрекеті анықталып, блокталды."</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Желіні 4G-ге төмендету әрекеті анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Желіні 4G-ге төмендету әрекеті анықталып, шешілді."</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Ұялы байланыс мұнарасын құлыптау әрекеті анықталды."</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Ұялы байланыс мұнарасын құлыптау бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Ұялы байланыс мұнарасын құлыптау әрекеті анықталып, блокталды."</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Ұялы байланыс мұнарасын құлыптау әрекеті анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Ұялы байланыс мұнарасын құлыптау әрекеті анықталып, шешілді."</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Ұялы байланыс қызметін блоктау әрекеті анықталды."</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Ұялы байланыс қызметін блоктау әрекеті бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Ұялы байланыс қызметін блоктау әрекеті анықталып, блокталды."</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Ұялы байланыс қызметін блоктау әрекеті анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Ұялы байланыс қызметін блоктау әрекеті анықталып, шешілді."</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Күдікті ұялы байланыс мұнарасының әрекеті анықталды."</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Күдікті ұялы байланыс мұнарасының әрекеті бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Күдікті ұялы байланыс мұнарасының әрекеті анықталып, блокталды."</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Күдікті ұялы байланыс мұнарасының әрекеті анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Күдікті ұялы байланыс мұнарасының әрекеті анықталып, шешілді."</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Желі кедергісі анықталды."</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Желі кедергісі бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Желі кедергісі анықталып, блокталды."</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Желі кедергісі анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Желі кедергісі анықталып, жойылды."</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Локацияны бақылау әрекеті анықталды."</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Локацияны бақылау әрекеті бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Локацияны бақылау әрекеті анықталып, блокталды."</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Локацияны бақылау әрекеті анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Локацияны бақылау әрекеті анықталып, шешілді."</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Расталмаған SMS анықталды."</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Расталмаған SMS бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Расталмаған SMS анықталып, блокталды."</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Расталмаған SMS анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Расталмаған SMS анықталып, шешілді."</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Расталмаған шұғыл хабарландыру анықталды."</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Расталмаған шұғыл хабарландыру бұдан былай анықталмайды."</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Расталмаған шұғыл хабарландыру анықталып, блокталды."</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Расталмаған шұғыл хабарландыру анықталып, алдын алу шаралары қолданылды."</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Расталмаған шұғыл хабарландыру анықталып, шешілді."</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Соңғы қауіпсіздік оқиғалары жоқ"</string>
     <string name="today" msgid="4745902324209127449">"Бүгін"</string>
     <string name="yesterday" msgid="1333394122332676491">"Кеше"</string>
@@ -3544,7 +3580,7 @@
     <string name="vpn_forget_long" msgid="729132269203870205">"VPN ұмыту"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"Бар VPN қолданбасын ауыстыру керек пе?"</string>
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"Әрқашан қосулы VPN режимін орнату"</string>
-    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Бұл параметр қосулы кезде, VPN қосылмайынша, интернетпен байланыс орнатылмайды"</string>
+    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Бұл параметр қосулы кезде, VPN қосылмайынша, интернетпен байланыс орнатылмайды."</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"Қолданыстағы VPN желісі ауыстырылады және VPN қосылмайынша, интернетпен байланыс орнатылмайды"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Сіз әрқашан қосулы VPN желісіне қосылдыңыз. Егер басқа желіге қосылсаңыз, қолданыстағы VPN желісі алмастырылады және әрқашан қосулы режим өшіріледі."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Сіз VPN желісіне қосылдыңыз. Егер басқа желіге қосылсаңыз, қолданыстағы VPN желісі алмастырылады."</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Рұқсат менеджері"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Локация деректерін бөлісудегі өзгерістер"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Локация деректеріңізді бөлісу жолын өзгерткен қолданбаларды тексеру"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенттер"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Қолданбаларда ақпаратты пайдалана алатын немесе әрекетке кірісе алатын агенттер"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Автоматтандырылған әрекеттер"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 қолданбаға рұқсат берілген.}=1{1 қолданбаға рұқсат берілген.}other{# қолданбаға рұқсат берілген.}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -6698,7 +6732,7 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Құрылғы микрофоны арқылы дауысыңызды маңайдағы пайдаланушыларға таратыңыз."</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Жеке арна"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Бұл параметр қосылса, пайдаланушылардан құпия сөз енгізу талап етіледі."</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Тарату хабарының атауы"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Трансляция атауы"</string>
     <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Тарату хабарының атауын өшіру"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Құпия сөз"</string>
     <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Құпия сөзді өшіру"</string>

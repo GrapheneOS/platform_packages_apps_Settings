@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Lue lisää verkon tietoturvatapahtumista"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Turvallisuustiedot: <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Tämä on yhteenveto SIM-kortin nykyisen yhteyden salausmenetelmistä. Jos tietyn verkkosukupolven yhteyttä ei ole koskaan muodostettu, salaukset voivat puuttua."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Nykyisen SIM-yhteyden salaus- ja eheystiedot. Vain viimeisimmän uudelleenkäynnistyksen jälkeen muodostetut yhteydet näkyvät."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-salaus"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-salaus"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-salaus"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Verkkoturvallisuuden aikajana"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Mobiiliverkkoyhteyksissä havaitut tietoturvatapahtumat."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Kaikki SIM-kortit"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Epäilyttävä tuntematon tallennus"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Epäilyttävä IMSI-tallennus"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Epäilyttävä IMEI-tallennus"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Epäilyttävä SUCI-tallennus"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Tuntematon tallennettu"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI tallennettu"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI tallennettu"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI tallennettu"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Yhdistetty salaamattomaan verkkoon"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Verkon vanhempi versio"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Verkon alentaminen 2G:hen"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Verkon alentaminen 3G:hen"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Verkon 4G-alentaminen"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Linkkitornin lukitus"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Mobiilipalvelun esto"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Epäilyttävää linkkitornitoimintaa"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Verkkohäiriö"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Sijainnin seuraaminen"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Vahvistamaton tekstiviesti"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Vahvistamaton hätävaroitus"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"ei enää havaittavissa."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"havaittu."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"havaittu ja estetty."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"havaittu ja vältetty."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"havaittu ja vältetty."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Verkon vanhempi versio havaittu"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Verkon vanhempaa versiota ei enää havaita"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Verkon vanhempi versio havaittu ja estetty"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Verkon vanhempi versio havaittu ja vältetty"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Verkon vanhempi versio havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Verkon alentaminen 2G:hen havaittu"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Verkon alentamista 2G:hen ei enää havaita"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Verkon alentaminen 2G:hen havaittu ja estetty"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Verkon alentaminen 2G:hen havaittu ja vältetty"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Verkon alentaminen 2G:hen havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Verkon alentaminen 3G:hen havaittu"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Verkon alentamista 3G:hen ei enää havaita"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Verkon alentaminen 3G:hen havaittu ja estetty"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Verkon alentaminen 3G:hen havaittu ja vältetty"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Verkon alentaminen 3G:hen havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Verkon alentaminen 4G:hen havaittu"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Verkon alentamista 4G:hen ei enää havaita"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Verkon alentaminen 4G:hen havaittu ja estetty"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Verkon alentaminen 4G:hen havaittu ja vältetty"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Verkon alentaminen 4G:hen havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Linkkitornin lukitus havaittu"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Linkkitornin lukitusta ei enää havaita"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Linkkitornin lukitus havaittu ja estetty"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Linkkitornin lukitus havaittu ja vältetty"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Linkkitornin lukitus havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Mobiilipalvelun esto havaittu"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Mobiilipalvelun estoa ei enää havaita"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Mobiilipalvelun esto havaittu ja estetty"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Mobiilipalvelun esto havaittu ja vältetty"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Mobiilipalvelun esto havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Epäilyttävää linkkitornitoimintaa havaittu"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Epäilyttävää linkkitornitoimintaa ei enää havaita"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Epäilyttävää linkkitornitoimintaa havaittu ja estetty"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Epäilyttävää linkkitornitoimintaa havaittu ja vältetty"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Epäilyttävää linkkitornitoimintaa havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Verkkohäiriö havaittu"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Verkkohäiriöitä ei enää havaita"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Verkkohäiriö havaittu ja estetty"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Verkkohäiriö havaittu ja vältetty"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Verkkohäiriö havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Sijainnin seuranta havaittu"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Sijainnin seurantaa ei enää havaita"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Sijainnin seuranta havaittu ja estetty"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Sijainnin seuranta havaittu ja vältetty"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Sijainnin seuranta havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Vahvistamaton tekstiviesti havaittu"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Vahvistamatonta tekstiviestiä ei enää havaita"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Vahvistamaton tekstiviesti havaittu ja estetty"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Vahvistamaton tekstiviesti havaittu ja vältetty"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Vahvistamaton tekstiviesti havaittu ja ratkaistu"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Vahvistamaton hätävaroitus havaittu"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Vahvistamatonta hätävaroitusta ei enää havaita"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Vahvistamaton hätävaroitus havaittu ja estetty"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Vahvistamaton hätävaroitus havaittu ja vältetty"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Vahvistamaton hätävaroitus havaittu ja ratkaistu"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Ei viimeaikaisia tietoturvatapahtumia"</string>
     <string name="today" msgid="4745902324209127449">"Tänään"</string>
     <string name="yesterday" msgid="1333394122332676491">"Eilen"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Lupienhallinta"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Sijainnin datan jakamisen päivitykset"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Tarkista sovellukset, jotka ovat muuttaneet tapaa, jolla ne voivat jakaa sijaintitietoja"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agentit"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agentit, joilla on pääsy tietoihin ja jotka voivat tehdä toimintoja sovelluksissa"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automaatio"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 sovellusta sallittu}=1{1 sovellus sallittu}other{# sovellusta sallittu}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

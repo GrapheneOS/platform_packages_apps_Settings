@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ស្វែងយល់អំពីព្រឹត្តិការណ៍ទាក់ទងនឹងសុវត្ថិភាពបណ្ដាញ"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"ព័ត៌មានសុវត្ថិភាព <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"នេះគឺជាទិដ្ឋភាពរួមនៃសាយហ្វើអ៊ីនគ្រីបសម្រាប់ការតភ្ជាប់បច្ចុប្បន្នតាមរយៈស៊ីមនេះ។ ប្រសិនបើការតភ្ជាប់ដោយប្រើការបង្កើតបណ្ដាញជាក់លាក់មិនត្រូវបានបង្កើតទេ នោះអាចនឹងបាត់សាយហ្វើ។"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"ព័ត៌មានលម្អិតអំពីការផ្ទៀងផ្ទាត់សុក្រឹតភាព និងការអ៊ីនគ្រីបសម្រាប់ការតភ្ជាប់ស៊ីមបច្ចុប្បន្នរបស់អ្នក។ មានតែការតភ្ជាប់ដែលបានធ្វើឡើងចាប់តាំងពីការចាប់ផ្ដើមឡើងវិញចុងក្រោយរបស់អ្នកប៉ុណ្ណោះទើបបង្ហាញ។"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"ការ​អ៊ីនគ្រីប 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"ការ​អ៊ីនគ្រីប 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"ការ​អ៊ីនគ្រីប 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"បន្ទាត់ពេលវេលាសុវត្ថិភាពបណ្ដាញ"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"បានរកឃើញព្រឹត្តិការណ៍ទាក់ទងនឹងសុវត្ថិភាពនៅលើការតភ្ជាប់បណ្ដាញ​ទូរសព្ទ​ចល័តរបស់អ្នក។"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"ស៊ីមទាំងអស់"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"ការថតដែលមិនស្គាល់គួរឱ្យសង្ស័យ"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"ការថត IMSI ដែលគួរឱ្យសង្ស័យ"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"ការថត IMEI ដែលគួរឱ្យសង្ស័យ"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"ការថត SUCI ដែលគួរឱ្យសង្ស័យ"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"បានកត់ត្រាអ្វីដែលមិនស្គាល់"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"បានកត់ត្រា IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"បានកត់ត្រា IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"បានកត់ត្រា SUCI"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"បានភ្ជាប់ទៅបណ្ដាញដែលមិនបានអ៊ីនគ្រីប"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"ការបន្ទាបកំណែបណ្ដាញ"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"ការបន្ទាបកំណែបណ្ដាញទៅ 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"ការបន្ទាបកំណែបណ្ដាញទៅ 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"ការបន្ទាបកំណែបណ្ដាញទៅ 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"ការចាក់សោអង់តែនទូរសព្ទ"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"ការទប់ស្កាត់សេវាទូរសព្ទចល័ត"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"សកម្មភាពអង់តែនទូរសព្ទគួរឱ្យសង្ស័យ"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"ការរំខានបណ្ដាញ"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"ការតាមដានទីតាំង"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS ដែលមិនបានផ្ទៀងផ្ទាត់"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"ការប្រកាសអាសន្នដែលមិនបានផ្ទៀងផ្ទាត់"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"លែងចាប់ដឹងទៀតហើយ។"</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"បានរកឃើញ។"</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"បានរកឃើញ និងទប់ស្កាត់។"</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"បានរកឃើញ និងជៀសវាង។"</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"បានរកឃើញ និងជៀសវាង។"</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"បានរកឃើញការបន្ទាបកំណែបណ្ដាញ"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"លែងរកឃើញថាមានការបន្ទាបកំណែបណ្ដាញទៀតហើយ"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"បានរកឃើញ និងទប់ស្កាត់ការបន្ទាបកំណែបណ្ដាញ"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"បានរកឃើញ និងជៀសវាងការបន្ទាបកំណែបណ្ដាញ"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"បានរកឃើញ និងដោះស្រាយការបន្ទាបកំណែបណ្ដាញ"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"បានរកឃើញការបន្ទាបកំណែបណ្ដាញទៅ 2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"លែងរកឃើញថាមានការបន្ទាបកំណែបណ្ដាញទៅ 2G ទៀតហើយ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"បានរកឃើញ និងទប់ស្កាត់ការបន្ទាបកំណែបណ្ដាញទៅ 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"បានរកឃើញ និងជៀសវាងការបន្ទាបកំណែបណ្ដាញទៅ 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"បានរកឃើញ និងដោះស្រាយការបន្ទាបកំណែបណ្ដាញទៅ 2G"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"បានរកឃើញការបន្ទាបកំណែបណ្ដាញទៅ 3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"លែងរកឃើញថាមានការបន្ទាបកំណែបណ្ដាញទៅ 3G ទៀតហើយ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"បានរកឃើញ និងទប់ស្កាត់ការបន្ទាបកំណែបណ្ដាញទៅ 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"បានរកឃើញ និងជៀសវាងការបន្ទាបកំណែបណ្ដាញទៅ 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"បានរកឃើញ និងដោះស្រាយការបន្ទាបកំណែបណ្ដាញទៅ 3G"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"បានរកឃើញការបន្ទាបកំណែបណ្ដាញទៅ 4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"លែងរកឃើញថាមានការបន្ទាបកំណែបណ្ដាញទៅ 4G ទៀតហើយ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"បានរកឃើញ និងទប់ស្កាត់ការបន្ទាបកំណែបណ្ដាញទៅ 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"បានរកឃើញ និងជៀសវាងការបន្ទាបកំណែបណ្ដាញទៅ 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"បានរកឃើញ និងដោះស្រាយការបន្ទាបកំណែបណ្ដាញទៅ 4G"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"បានរកឃើញការចាក់សោអង់តែនទូរសព្ទ"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"លែងរកឃើញថាមានការចាក់សោអង់តែនទូរសព្ទទៀតហើយ"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"បានរកឃើញ និងទប់ស្កាត់ការចាក់សោអង់តែនទូរសព្ទ"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"បានរកឃើញ និងជៀសវាងការចាក់សោអង់តែនទូរសព្ទ"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"បានរកឃើញ និងដោះស្រាយការចាក់សោអង់តែនទូរសព្ទ"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"បានរកឃើញការទប់ស្កាត់សេវាទូរសព្ទចល័ត"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"លែងរកឃើញថាមានការទប់ស្កាត់សេវាទូរសព្ទចល័តទៀតហើយ"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"បានរកឃើញ និងទប់ស្កាត់ការទប់ស្កាត់សេវាទូរសព្ទចល័ត"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"បានរកឃើញ និងជៀសវាងការទប់ស្កាត់សេវាទូរសព្ទចល័ត"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"បានរកឃើញ និងដោះស្រាយការទប់ស្កាត់សេវាទូរសព្ទចល័ត"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"បានរកឃើញសកម្មភាពអង់តែនទូរសព្ទគួរឱ្យសង្ស័យ"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"លែងរកឃើញថាមានសកម្មភាពអង់តែនទូរសព្ទគួរឱ្យសង្ស័យទៀតហើយ"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"បានរកឃើញ និងទប់ស្កាត់សកម្មភាពអង់តែនទូរសព្ទគួរឱ្យសង្ស័យ"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"បានរកឃើញ និងជៀសវាងសកម្មភាពអង់តែនទូរសព្ទគួរឱ្យសង្ស័យ"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"បានរកឃើញ និងដោះស្រាយសកម្មភាពអង់តែនទូរសព្ទគួរឱ្យសង្ស័យ"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"បានរកឃើញការរំខានបណ្ដាញ"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"លែងរកឃើញថាមានការរំខានបណ្ដាញទៀតហើយ"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"បានរកឃើញ និងទប់ស្កាត់ការរំខានបណ្ដាញ"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"បានរកឃើញ និងជៀសវាងការរំខានបណ្ដាញ"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"បានរកឃើញ និងដោះស្រាយការរំខានបណ្ដាញ"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"បានរកឃើញការតាមដានទីតាំង"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"លែងរកឃើញថាមានការតាមដានទីតាំងទៀតហើយ"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"បានរកឃើញ និងទប់ស្កាត់ការតាមដានទីតាំង"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"បានរកឃើញ និងជៀសវាងការតាមដានទីតាំង"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"បានរកឃើញ និងដោះស្រាយការតាមដានទីតាំង"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"បានរកឃើញ SMS ដែលមិនបានផ្ទៀងផ្ទាត់"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"លែងរកឃើញថាមាន SMS ដែលមិនបានផ្ទៀងផ្ទាត់ទៀតហើយ"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"បានរកឃើញ និងទប់ស្កាត់ SMS ដែលមិនបានផ្ទៀងផ្ទាត់"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"បានរកឃើញ និងជៀសវាង SMS ដែលមិនបានផ្ទៀងផ្ទាត់"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"បានរកឃើញ និងដោះស្រាយ SMS ដែលមិនបានផ្ទៀងផ្ទាត់"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"បានរកឃើញការប្រកាសអាសន្នដែលមិនបានផ្ទៀងផ្ទាត់"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"លែងរកឃើញថាមានការប្រកាសអាសន្នដែលមិនបានផ្ទៀងផ្ទាត់ទៀតហើយ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"បានរកឃើញ និងទប់ស្កាត់ការប្រកាសអាសន្នដែលមិនបានផ្ទៀងផ្ទាត់"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"បានរកឃើញ និងជៀសវាងការប្រកាសអាសន្នដែលមិនបានផ្ទៀងផ្ទាត់"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"បានរកឃើញ និងដោះស្រាយការប្រកាសអាសន្នដែលមិនបានផ្ទៀងផ្ទាត់"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"គ្មានព្រឹត្តិការណ៍ទាក់ទងនឹងសុវត្ថិភាពថ្មីៗទេ"</string>
     <string name="today" msgid="4745902324209127449">"ថ្ងៃនេះ"</string>
     <string name="yesterday" msgid="1333394122332676491">"ម្សិលមិញ"</string>
@@ -3561,8 +3597,8 @@
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"កម្មវិធីនេះមិនស្គាល់វាទេ"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"បើក​ជានិច្ច"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"គ្មាន​សុវត្ថិភាព"</string>
-    <string name="vpn_require_connection" msgid="1027347404470060998">"ទប់ស្កាត់ការ​តភ្ជាប់​ដោយ​មិនចាំបាច់ប្រើ VPN ទេ"</string>
-    <string name="vpn_require_connection_title" msgid="4186758487822779039">"តម្រូវឲ្យ​មាន​ការ​តភ្ជាប់ VPN ?"</string>
+    <string name="vpn_require_connection" msgid="1027347404470060998">"ទប់ស្កាត់ការតភ្ជាប់បើគ្មាន VPN"</string>
+    <string name="vpn_require_connection_title" msgid="4186758487822779039">"តម្រូវឱ្យមានការតភ្ជាប់ VPN ឬ?"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"គ្មានសុវត្ថិភាពទេ។ សូមដំឡើងកំណែទៅ IKEv2 VPN"</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"មិនអាចចាប់ផ្ដើម VPN ដែលមិនស្គាល់បានទេ។"</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"ជ្រើស​ប្រវត្តិរូប VPN តភ្ជាប់​ជា​និច្ច។ ចរាចរណ៍​បណ្ដាញ​នឹង​ត្រូវ​បាន​អនុញ្ញាត​ ពេល​តភ្ជាប់​ទៅ VPN នេះ។"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"កម្មវិធីគ្រប់គ្រង​ការអនុញ្ញាត"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"ការធ្វើបច្ចុប្បន្នភាពការចែករំលែកទិន្នន័យសម្រាប់ទីតាំង"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ពិនិត្យមើលកម្មវិធីដែលបានផ្លាស់ប្ដូររបៀបដែលកម្មវិធីទាំងនោះអាចចែករំលែកទិន្នន័យទីតាំងរបស់អ្នក"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ភ្នាក់ងារ"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"ភ្នាក់ងារដែលអាចចូលប្រើព័ត៌មាន ឬធ្វើសកម្មភាពនៅក្នុងកម្មវិធីបាន"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"ស្វ័យប្រវត្តិកម្ម"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{បានអនុញ្ញាត​កម្មវិធី 0}=1{បាន​អនុញ្ញាត​កម្មវិធី 1}other{បានអនុញ្ញាត​កម្មវិធី #}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -4968,7 +5002,7 @@
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"មិនបានអនុញ្ញាត"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"កំណត់ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ជាជំនួយការរបស់អ្នក ដើម្បីប្រើស្វ័យប្រវត្តិកម្មអេក្រង់"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"ការកំណត់ទាំងនេះនឹងត្រូវបានអនុវត្ត ពេល <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ជាជំនួយការឌីជីថលលំនាំដើមរបស់អ្នក"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ការ​កំណត់ Google Assistant"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ការកំណត់ជំនួយការ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"សួរគ្រប់ពេល"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"អនុញ្ញាត​ជានិច្ច"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"មិនអនុញ្ញាត"</string>

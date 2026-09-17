@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Flere oplysninger om netværkssikkerhedshændelser"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-sikkerhedsoplysninger"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Dette er en oversigt over krypteringsalgoritmer for den aktuelle forbindelse via dette SIM. Hvis der aldrig er oprettet forbindelse ved hjælp af en bestemt netværksgenerering, mangler der muligvis krypteringsalgoritmer."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Oplysninger om kryptering og integritetsverificering for din aktuelle SIM-forbindelse. Der vises kun forbindelser, der er oprettet siden din seneste genstart."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-kryptering"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-kryptering"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-kryptering"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Tidslinje for netværkssikkerhed"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Der er registreret sikkerhedshændelser på dine mobilnetværksforbindelser."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Alle SIM-kort"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Mistænkelig ukendt registrering"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Mistænkelig IMSI-registrering"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Mistænkelig IMEI-registrering"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Mistænkelig SUCI-registrering"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Ukendt id er registreret"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI er registreret"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI er registreret"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI er registreret"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Der er oprettet forbindelse til et ikke-krypteret netværk"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Netværksnedgradering"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Nedgradering af netværk til 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Nedgradering af netværk til 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Nedgradering af netværk til 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Låsning til mobilmast"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blokering af mobiltjeneste"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Mistænkelig mobilmastaktivitet"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Netværksinterferens"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Lokationssporing"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Ikke-verificeret sms"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Ikke-verificeret varsling"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"registreres ikke længere."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"er registreret."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"er registreret og blokeret."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"er registreret og undgået."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"er registreret og undgået."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Nedgradering af netværk er registreret"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Nedgradering af netværk registreres ikke længere"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Nedgradering af netværk er registreret og blokeret"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Nedgradering af netværk er registreret og undgået"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Nedgradering af netværk er registreret og løst"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Nedgradering af netværk til 2G er registreret"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Nedgradering af netværk til 2G registreres ikke længere"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Nedgradering af netværk til 2G er registreret og blokeret"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Nedgradering af netværk til 2G er registreret og undgået"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Nedgradering af netværk til 2G er registreret og løst"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Nedgradering af netværket til 3G er registreret"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Nedgradering af netværk til 3G registreres ikke længere"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Nedgradering af netværk til 3G er registreret og blokeret"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Nedgradering af netværk til 3G er registreret og undgået"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Nedgradering af netværk til 3G er registreret og løst"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Nedgradering af netværket til 4G er registreret"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Nedgradering af netværk til 4G registreres ikke længere"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Nedgradering af netværk til 4G er registreret og blokeret"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Nedgradering af netværk til 4G er registreret og undgået"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Nedgradering af netværk til 4G er registreret og løst"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Låsning til mobilmast er registreret"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Låsning til mobilmast registreres ikke længere"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Låsning til mobilmast er registreret og blokeret"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Låsning til mobilmast er registreret og undgået"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Låsning til mobilmast er registreret og løst"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Blokering af mobiltjeneste er registreret"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blokering af mobiltjeneste registreres ikke længere"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Blokering af mobiltjeneste er registreret og blokeret"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blokering af mobiltjeneste er registreret og undgået"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blokering af mobiltjeneste er registreret og løst"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Mistænkelig mobilmastaktivitet er registreret"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Mistænkelig mobilmastaktivitet registreres ikke længere"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Mistænkelig mobilmastaktivitet er registreret og blokeret"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Mistænkelig mobilmastaktivitet er registreret og undgået"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Mistænkelig mobilmastaktivitet er registreret og løst"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Netværksinterferens er registreret"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Netværksinterferens registreres ikke længere"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Netværksinterferens er registreret og blokeret"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Netværksinterferens er registreret og undgået"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Netværksinterferens er registreret og løst"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Lokationssporing er registreret"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Lokationssporing registreres ikke længere"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Lokationssporing er registreret og blokeret"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Lokationssporing er registreret og undgået"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Lokationssporing er registreret og løst"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Ikke-verificeret sms er registreret"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Ikke-verificeret sms registreres ikke længere"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Ikke-verificeret sms er registreret og blokeret"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Ikke-verificeret sms er registreret og undgået"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Ikke-verificeret sms er registreret og løst"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Ikke-verificeret varsling er registreret"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Ikke-verificeret varsling registreres ikke længere"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Ikke-verificeret varsling er registreret og blokeret"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Ikke-verificeret varsling er registreret og undgået"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Ikke-verificeret varsling er registreret og løst"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Ingen nylige sikkerhedshændelser"</string>
     <string name="today" msgid="4745902324209127449">"I dag"</string>
     <string name="yesterday" msgid="1333394122332676491">"I går"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Tilladelsesadministrator"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Opdateringer af datadeling for lokation"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Gennemse apps, der har ændret måden, de kan dele dine lokationsdata på"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenter"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenter, der kan tilgå oplysninger eller foretage handlinger i apps"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatisering"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apps er tilladt}=1{1 app er tilladt}one{# app er tilladt}other{# apps er tilladt}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

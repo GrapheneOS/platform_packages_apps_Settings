@@ -801,7 +801,7 @@
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"ଏକ ନୂଆ ସ୍କ୍ରିନ ଲକ ବାଛନ୍ତୁ"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"ୱାର୍କ ଆପ୍ସ ପାଇଁ ଏକ ଲକ ବାଛନ୍ତୁ"</string>
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"ଏକ ନୂଆ ୱାର୍କ ଲକ ବାଛନ୍ତୁ"</string>
-    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"ଅତିରିକ୍ତ ସୁରକ୍ଷା ପାଇଁ, ଏକ ବେକଅପ ସ୍କ୍ରିନ ଲକ ସେଟ କରନ୍ତୁ"</string>
+    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"ଅତିରିକ୍ତ ସିକ୍ୟୁରିଟି ପାଇଁ, ଏକ ବେକଅପ ସ୍କ୍ରିନ ଲକ ସେଟ କରନ୍ତୁ"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"ଆପଣଙ୍କ ବେକଅପ ସ୍କ୍ରିନ ଲକ ପଦ୍ଧତି ବାଛନ୍ତୁ"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"ଏକ ଅଲଗା ୱାର୍କ ଲକ ସେଟ କର"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"ଆପଣ ଏହି ଲକଟି ଭୁଲିଗଲେ, ଏହାକୁ ରିସେଟ କରିବାକୁ ଆପଣଙ୍କ IT ଆଡମିନଙ୍କୁ କୁହନ୍ତୁ"</string>
@@ -1953,7 +1953,7 @@
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"ଏକ ୱାର୍କ PIN ସେଟ କରନ୍ତୁ"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"ଏକ ପାଟର୍ନ ସେଟ କରନ୍ତୁ"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"ଅତିରିକ୍ତ ସିକ୍ୟୁରିଟି ପାଇଁ ଡିଭାଇସ ଅନଲକ କରିବାକୁ ଏକ ପାଟର୍ନ ସେଟ କରନ୍ତୁ"</string>
-    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"ଏକ ୱାର୍କ ପାଟର୍ନ ସେଟ୍ କରନ୍ତୁ"</string>
+    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"ଏକ ୱାର୍କ ପାଟର୍ନ ସେଟ କରନ୍ତୁ"</string>
     <string name="lockpassword_choose_your_password_header_for_fingerprint" msgid="3167261267229254090">"ଟିପଚିହ୍ନ ବ୍ୟବହାର କରିବା ପାଇଁ ପାସ୍‌ୱାର୍ଡ ସେଟ୍‌ କରନ୍ତୁ"</string>
     <string name="lockpassword_choose_your_pattern_header_for_fingerprint" msgid="4707788269512303400">"ଟିପଚିହ୍ନ ବ୍ୟବହାର କରିବା ପାଇଁ ପାଟର୍ନ ସେଟ୍‌ କରନ୍ତୁ"</string>
     <string name="lockpassword_choose_your_pin_message" msgid="7230665212172041837">"ସୁରକ୍ଷା ପାଇଁ PIN ସେଟ୍ କରନ୍ତୁ"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ନେଟୱାର୍କ ସିକ୍ୟୁରିଟି ଇଭେଣ୍ଟଗୁଡ଼ିକ ବିଷୟରେ ଜାଣନ୍ତୁ"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> ସିକ୍ୟୁରିଟି ସୂଚନା"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"ଏହି SIM ମାଧ୍ୟମରେ ବର୍ତ୍ତମାନର କନେକ୍ସନ ପାଇଁ ଏନକ୍ରିପସନ ସାଇଫରର ଏହା ଓଭରଭ୍ୟୁ ଅଟେ। ଯଦି ନିର୍ଦ୍ଦିଷ୍ଟ ନେଟୱାର୍କ ଜେନେରେସନ ବ୍ୟବହାର କରି ଏକ କନେକ୍ସନ କେବେ ବି ସ୍ଥାପନ ହୋଇନାହିଁ, ତେବେ ସାଇଫର ଉପଲବ୍ଧ ହୋଇନପାରେ।"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"ଆପଣଙ୍କ ବର୍ତ୍ତମାନର SIM କନେକ୍ସନ ପାଇଁ ଏନକ୍ରିପସନ ଏବଂ ଇଣ୍ଟିଗ୍ରିଟି ଯାଞ୍ଚକରଣ ବିବରଣୀ। ଆପଣଙ୍କ ଗତ ରିଷ୍ଟାର୍ଟ ପରଠାରୁ କରାଯାଇଥିବା କନେକ୍ସନଗୁଡ଼ିକ କେବଳ ଦେଖାଯାଏ।"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G ଏନକ୍ରିପସନ"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G ଏନକ୍ରିପସନ"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G ଏନକ୍ରିପସନ"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ନେଟୱାର୍କ ସିକ୍ୟୁରିଟି ଟାଇମଲାଇନ"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"ଆପଣଙ୍କ ମୋବାଇଲ ନେଟୱାର୍କ କନେକ୍ସନଗୁଡ଼ିକରେ ସିକ୍ୟୁରିଟି ଇଭେଣ୍ଟଗୁଡ଼ିକ ଚିହ୍ନଟ କରାଯାଇଛି।"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"ସମସ୍ତ SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"ସନ୍ଦେହଜନକ ଅଜଣା ରେକର୍ଡିଂ"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"ସନ୍ଦେହଜନକ IMSI ରେକର୍ଡିଂ"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"ସନ୍ଦେହଜନକ IMEI ରେକର୍ଡିଂ"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"ସନ୍ଦେହଜନକ SUCI ରେକର୍ଡିଂ"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"ଅଜଣା ରେକର୍ଡ କରାଯାଇଛି"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI ରେକର୍ଡ କରାଯାଇଛି"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI ରେକର୍ଡ କରାଯାଇଛି"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI ରେକର୍ଡ କରାଯାଇଛି"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"ଏନକ୍ରିପ୍ଟ କରାଯାଇନଥିବା ନେଟୱାର୍କ ସହ କନେକ୍ଟ କରାଯାଇଛି"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"ନେଟୱାର୍କ ଡାଉନଗ୍ରେଡ"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"ନେଟୱାର୍କ 2G ଡାଉନଗ୍ରେଡ"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"ନେଟୱାର୍କ 3G ଡାଉନଗ୍ରେଡ"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"ନେଟୱାର୍କ 4G ଡାଉନଗ୍ରେଡ"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"ସେଲ ଟାୱାର ଲକ"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"ସେଲୁଲାର ସର୍ଭିସ ବ୍ଲକିଂ"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"ସନ୍ଦେହଜନକ ସେଲ ଟାୱାର କାର୍ଯ୍ୟକଳାପ"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"ନେଟୱାର୍କ ଇଣ୍ଟରଫିଅରେନ୍ସ"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"ଲୋକେସନ ଟ୍ରାକିଂ"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"ଯାଞ୍ଚ କରାଯାଇନଥିବା SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"ଯାଞ୍ଚ କରାଯାଇନଥିବା ଜରୁରୀକାଳୀନ ଆଲର୍ଟ"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ।"</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"ଚିହ୍ନଟ କରାଯାଇଛି।"</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି।"</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି।"</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି।"</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"ନେଟୱାର୍କ ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"ନେଟୱାର୍କ ଡାଉନଗ୍ରେଡ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"ନେଟୱାର୍କ ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"ନେଟୱାର୍କ ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"ନେଟୱାର୍କ ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"ନେଟୱାର୍କ 2G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"ନେଟୱାର୍କ 2G ଡାଉନଗ୍ରେଡ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"ନେଟୱାର୍କ 2G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"ନେଟୱାର୍କ 2G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"ନେଟୱାର୍କ 2G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"ନେଟୱାର୍କ 3G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"ନେଟୱାର୍କ 3G ଡାଉନଗ୍ରେଡ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"ନେଟୱାର୍କ 3G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"ନେଟୱାର୍କ 3G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"ନେଟୱାର୍କ 3G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"ନେଟୱାର୍କ 4G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"ନେଟୱାର୍କ 4G ଡାଉନଗ୍ରେଡ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"ନେଟୱାର୍କ 4G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"ନେଟୱାର୍କ 4G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"ନେଟୱାର୍କ 4G ଡାଉନଗ୍ରେଡ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"ସେଲ ଟାୱାର ଲକ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"ସେଲ ଟାୱାର ଲକ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"ସେଲ ଟାୱାର ଲକ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"ସେଲ ଟାୱାର ଲକ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"ସେଲ ଟାୱାର ଲକ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"ସେଲୁଲାର ସର୍ଭିସ ବ୍ଲକିଂ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"ସେଲୁଲାର ସର୍ଭିସ ବ୍ଲକିଂ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"ସେଲୁଲାର ସର୍ଭିସ ବ୍ଲକିଂ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"ସେଲୁଲାର ସର୍ଭିସ ବ୍ଲକିଂ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"ସେଲୁଲାର ସର୍ଭିସ ବ୍ଲକିଂ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"ସନ୍ଦେହଜନକ ସେଲ ଟାୱାର କାର୍ଯ୍ୟକଳାପ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"ସନ୍ଦେହଜନକ ସେଲ ଟାୱାର କାର୍ଯ୍ୟକଳାପ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"ସନ୍ଦେହଜନକ ସେଲ ଟାୱାର କାର୍ଯ୍ୟକଳାପ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"ସନ୍ଦେହଜନକ ସେଲ ଟାୱାର କାର୍ଯ୍ୟକଳାପ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"ସନ୍ଦେହଜନକ ସେଲ ଟାୱାର କାର୍ଯ୍ୟକଳାପ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"ନେଟୱାର୍କ ଇଣ୍ଟରଫିଅରେନ୍ସ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"ନେଟୱାର୍କ ଇଣ୍ଟରଫିଅରେନ୍ସ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"ନେଟୱାର୍କ ଇଣ୍ଟରଫିଅରେନ୍ସ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"ନେଟୱାର୍କ ଇଣ୍ଟରଫିଅରେନ୍ସ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"ନେଟୱାର୍କ ଇଣ୍ଟରଫିଅରେନ୍ସ ଚିହ୍ନଟ ଏବଂ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"ଲୋକେସନ ଟ୍ରାକିଂ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"ଲୋକେସନ ଟ୍ରାକିଂ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"ଲୋକେସନ ଟ୍ରାକିଂ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"ଲୋକେସନ ଟ୍ରାକିଂ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"ଲୋକେସନ ଟ୍ରାକିଂ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"ଯାଞ୍ଚ କରାଯାଇନଥିବା SMS ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"ଯାଞ୍ଚ କରାଯାଇନଥିବା SMS ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"ଯାଞ୍ଚ କରାଯାଇନଥିବା SMS ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"ଯାଞ୍ଚ କରାଯାଇନଥିବା SMS ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"ଯାଞ୍ଚ କରାଯାଇନଥିବା SMS ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"ଯାଞ୍ଚ କରାଯାଇନଥିବା ଜରୁରୀକାଳୀନ ଆଲର୍ଟ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"ଯାଞ୍ଚ କରାଯାଇନଥିବା ଜରୁରୀକାଳୀନ ଆଲର୍ଟ ଆଉ ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"ଯାଞ୍ଚ କରାଯାଇନଥିବା ଜରୁରୀକାଳୀନ ଆଲର୍ଟ ଚିହ୍ନଟ କରାଯାଇ ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"ଯାଞ୍ଚ କରାଯାଇନଥିବା ଜରୁରୀକାଳୀନ ଆଲର୍ଟ ଚିହ୍ନଟ କରାଯାଇ ଏଡ଼ାଯାଇଛି"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"ଯାଞ୍ଚ କରାଯାଇନଥିବା ଜରୁରୀକାଳୀନ ଆଲର୍ଟ ଚିହ୍ନଟ କରାଯାଇ ସମାଧାନ କରାଯାଇଛି"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"ବର୍ତ୍ତମାନର କୌଣସି ସିକ୍ୟୁରିଟି ଇଭେଣ୍ଟ ନାହିଁ"</string>
     <string name="today" msgid="4745902324209127449">"ଆଜି"</string>
     <string name="yesterday" msgid="1333394122332676491">"ଗତକାଲି"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"ଅନୁମତି ପରିଚାଳକ"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"ଲୋକେସନ ପାଇଁ ଡାଟା ସେୟାରିଂ ଅପଡେଟଗୁଡ଼ିକ"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ଆପଣଙ୍କ ଲୋକେସନ ଡାଟା ସେୟାର କରିବାର ଉପାୟକୁ ପରିବର୍ତ୍ତନ କରିଥିବା ଆପ୍ସର ରିଭ୍ୟୁ କରନ୍ତୁ"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ଏଜେଣ୍ଟ"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"ଆପ୍ସରେ ସୂଚନାକୁ ଆକ୍ସେସ କରିପାରୁଥିବା କିମ୍ବା ପଦକ୍ଷେପ ନେଇପାରୁଥିବା ଏଜେଣ୍ଟ"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"ଅଟୋମେସନ"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 ଆପ୍ସକୁ ଅନୁମତି ଦିଆଯାଇଛି}=1{1 ଆପକୁ ଅନୁମତି ଦିଆଯାଇଛି}other{# ଆପ୍ସକୁ ଅନୁମତି ଦିଆଯାଇଛି}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
