@@ -14954,9 +14954,9 @@
     </plurals>
 
     <!-- Lock screen tile privacy preference title. Clicking quick setting tiles will require authentication. [CHAR LIMIT=None] -->
-    <string name="lockscreen_privacy_tiles_switch_title">Require unlock for Quick Settings</string>
+    <string name="lockscreen_privacy_tiles_switch_title">Lock Quick Settings connectivity</string>
     <!-- Lock screen tile privacy preference summary. Clicking quick setting tiles will require authentication.  [CHAR LIMIT=None] -->
-    <string name="lockscreen_privacy_tiles_switch_summary">To prevent unauthorized changes, you must unlock your device to use Wi-Fi, Bluetooth, Mobile Data, and Airplane Mode.</string>
+    <string name="lockscreen_privacy_tiles_switch_summary">Require unlock to change Wi-Fi, Bluetooth, Airplane mode, or mobile data tiles</string>
 
     <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
     <string name="rtt_settings_title"></string>
