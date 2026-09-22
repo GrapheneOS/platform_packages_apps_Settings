@@ -15748,7 +15748,7 @@
     <!-- Title for calls and alarms device on audio sharing page [CHAR LIMIT=none]-->
     <string name="calls_and_alarms_device_title">Calls and alarms</string>
     <!-- Description for audio sharing page [CHAR LIMIT=none]-->
-    <string name="audio_sharing_description">Let people listen to your media along with you. Listeners need their own LE Audio headphones.</string>
+    <string name="audio_sharing_description">Let people listen to your audio along with you. Listeners need their own LE Audio headphones.</string>
     <!-- Title for audio sharing device group [CHAR LIMIT=none]-->
     <string name="audio_sharing_device_group_title">Active media devices</string>
     <!-- Title for call audio on audio sharing page [CHAR LIMIT=none]-->
