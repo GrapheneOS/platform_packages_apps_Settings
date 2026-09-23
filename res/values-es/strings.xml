@@ -745,7 +745,7 @@
     <string name="private_space_set_lock_label" msgid="1790408277477408475">"Elegir nuevo bloqueo"</string>
     <string name="private_space_wait_screen_title" msgid="1535431437075585381">"Un segundo…"</string>
     <string name="private_space_success_title" msgid="4351904015352046118">"¡Todo listo!"</string>
-    <string name="private_space_access_text" msgid="4433988836344567888">"Para acceder a tu espacio privado, ve a la lista de apps y desliza hacia abajo"</string>
+    <string name="private_space_access_text" msgid="4433988836344567888">"Para acceder a tu espacio privado, ve a la lista de apps y desplázate hacia abajo"</string>
     <string name="private_space_done_label" msgid="1020482651595246071">"Hecho"</string>
     <string name="private_space_scrolldown_to_access" msgid="4820954877349434545">"Desliza hacia abajo para encontrar un espacio privado"</string>
     <string name="private_space_retry_signin_title" msgid="8090276618867918844">"Iniciar sesión"</string>
@@ -804,7 +804,7 @@
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Para mayor seguridad, crea un bloqueo de pantalla alternativo"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Selecciona un método de bloqueo de pantalla alternativo"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Establece un bloqueo de trabajo separado"</string>
-    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Si olvidas este bloqueo, puedes pedirle a tu administrador de TI que lo cambie"</string>
+    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Si olvidas este bloqueo, puedes pedirle a tu administrador de TI que lo restablezca"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Ajustes de bloqueo de pantalla"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Opciones de bloqueo de pantalla"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Opciones de bloqueo de pantalla"</string>
@@ -844,9 +844,9 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Contraseña"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"¿Quitar bloqueo de pantalla?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Si quitas el bloqueo de pantalla, puede que a otras personas les resulte más fácil acceder a tus datos.\n\nPuede que las funciones y aplicaciones que requieren autenticación no funcionen correctamente. Por ejemplo, la protección antirrobo, tu cartera o el pago sin contacto."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Si quitas el bloqueo de pantalla, puede que a otras personas les resulte más fácil acceder a tus datos.\n\nLas funciones y aplicaciones que requieren autenticación, como la protección antirrobo, tu cartera o el pago sin contacto, podrían no funcionar correctamente."</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Si quitas el bloqueo de pantalla, se desactivará Desbloqueo facial. Puede que a otras personas les resulte más fácil acceder a tus datos.\n\nPuede que las funciones y aplicaciones que requieren autenticación, como la protección antirrobo, tu cartera o el pago sin contacto, no funcionen correctamente."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Si quitas el bloqueo de pantalla, se desactivará Desbloqueo con huella digital. Puede que a otras personas les resulte más fácil acceder a tus datos.\n\nPuede que las funciones y aplicaciones que requieren autenticación, como la protección antirrobo, tu cartera o el pago sin contacto, no funcionen correctamente."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Si quitas el bloqueo de pantalla, se desactivará Desbloqueo con huella digital. Puede que a otras personas les resulte más fácil acceder a tus datos.\n\nLas funciones y aplicaciones que requieren autenticación, como la protección antirrobo, tu cartera o el pago sin contacto, podrían no funcionar correctamente."</string>
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Si quitas el bloqueo de pantalla, se desactivarán Desbloqueo facial y Desbloqueo con huella digital. Puede que a otras personas les resulte más fácil acceder a tus datos.\n\nPuede que las funciones y aplicaciones que requieren autenticación, como la protección antirrobo, tu cartera o el pago sin contacto, no funcionen correctamente."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"¿Quitar la protección del perfil?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Las funciones de protección del dispositivo no funcionarán sin tu bloqueo de pantalla."</string>
@@ -1555,9 +1555,9 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"Protección de la SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Bloqueo de SIM"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Protección de la SIM"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"Puedes proteger tu SIM solicitando un PIN para desbloquearla cuando se extraiga de este dispositivo"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Puedes hacer que se solicite un PIN para desbloquear la SIM cuando se extraiga de este dispositivo"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"La eSIM no se puede quitar de este dispositivo"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Si proteges tu tarjeta SIM con un PIN, se bloqueará cuando reinicies o restablezcas el estado de fábrica del dispositivo, o cuando quites la SIM. De forma predeterminada, tu dispositivo desbloqueará automáticamente tu SIM cuando lo desbloquees.\n\nTambién puedes elegir desbloquear manualmente tu tarjeta SIM introduciendo un PIN. La protección manual también está disponible para las eSIMs.\n\nLlamada de emergencia está disponible aunque la SIM esté bloqueada."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Si proteges tu tarjeta SIM con un PIN, se bloqueará cuando reinicies o restablezcas el estado de fábrica del dispositivo, o cuando quites la SIM. De forma predeterminada, tu dispositivo desbloqueará automáticamente la SIM cuando lo desbloquees.\n\nPor otro lado, puedes optar por el desbloqueo manual de la tarjeta SIM con un PIN. La protección manual también está disponible para las eSIMs.\n\nSe pueden hacer llamadas de emergencia incluso con la SIM bloqueada."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Cambiar PIN de la SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Configura un PIN nuevo para tu tarjeta SIM"</string>
@@ -1600,7 +1600,7 @@
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Introduce el PIN para desbloquear la SIM"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Introduce el PIN para activar la protección de la SIM"</string>
     <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Dónde encontrar el PIN de tu SIM"</a></string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"Introduce el PIN actual de tu SIM para continuar"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Introduce el PIN de tu SIM para continuar"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Introduce el PIN para desactivar la protección de la SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar el del operador"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Elige el modo de protección de la SIM"</string>
@@ -1610,7 +1610,7 @@
     <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"¿Cambiar a desbloqueo automático?"</string>
     <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Introduce el PIN de tu SIM para continuar."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Tu dispositivo establece un PIN para la SIM y la desbloquea cuando desbloqueas el dispositivo"</string>
-    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Configura un nuevo PIN de la SIM"</string>
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Establece un nuevo PIN para la SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"El PIN de la SIM debe tener entre 4 y 8 dígitos"</string>
     <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"El PIN de la SIM debe tener entre 4 y 8 dígitos"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintroduce el PIN de la SIM"</string>
@@ -1953,19 +1953,19 @@
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"Establece un PIN para el trabajo"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"Crea un patrón"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"Para mayor seguridad, crea un patrón para desbloquear el dispositivo"</string>
-    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"Crea un patrón de trabajo"</string>
+    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"Crea un patrón para el trabajo"</string>
     <string name="lockpassword_choose_your_password_header_for_fingerprint" msgid="3167261267229254090">"Para usar una huella, establece un patrón"</string>
     <string name="lockpassword_choose_your_pattern_header_for_fingerprint" msgid="4707788269512303400">"Para usar una huella, establece un patrón"</string>
     <string name="lockpassword_choose_your_pin_message" msgid="7230665212172041837">"Por seguridad, establece un PIN"</string>
     <string name="lockpassword_choose_your_pin_header_for_fingerprint" msgid="2783879743691792556">"Para usar una huella, establece un patrón"</string>
     <string name="lockpassword_confirm_your_password_header" msgid="4988519671035171367">"Introduce la contraseña de tu dispositivo"</string>
-    <string name="lockpassword_reenter_your_password_header" msgid="7257189484651655897">"Vuelve a introducir tu contraseña"</string>
+    <string name="lockpassword_reenter_your_password_header" msgid="7257189484651655897">"Vuelve a introducir la contraseña"</string>
     <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"Confirma tu contraseña para el trabajo"</string>
     <string name="lockpassword_confirm_your_work_password_header" msgid="4647071231702288305">"Escribe tu contraseña de trabajo"</string>
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"Introduce el patrón de tu dispositivo"</string>
-    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Dibuja tu patrón de trabajo"</string>
+    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Dibuja tu patrón para el trabajo"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"Introduce el PIN de tu dispositivo"</string>
-    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Vuelve a introducir tu PIN"</string>
+    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Vuelve a introducir el PIN"</string>
     <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"Confirma tu PIN para el trabajo"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"Introduce tu PIN del trabajo"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"Las contraseñas no coinciden"</string>
@@ -1981,9 +1981,9 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"¿Has olvidado la contraseña?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"¿Has olvidado el patrón?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"¿Has olvidado el PIN?"</string>
-    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Introduce tu PIN para continuar"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Introduce el PIN para continuar"</string>
     <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Introduce tu contraseña para continuar"</string>
-    <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Tu patrón sirve para verificar que eres tú"</string>
+    <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"El patrón sirve para verificar que eres tú"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Tu PIN sirve para demostrar que eres tú"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Tu contraseña sirve para verificar que eres tú"</string>
     <string name="lockpassword_confirm_your_pattern_generic_profile" msgid="2552062474449423029">"Tu patrón de trabajo sirve para verificar que eres tú"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Información sobre los eventos de seguridad de redes"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Información de seguridad de <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Aquí tienes un resumen de los algoritmos de cifrado de la conexión actual a través de esta SIM. Si nunca se ha establecido una conexión con una generación de red determinada, pueden faltar algoritmos de cifrado."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Detalles de cifrado y verificación de la integridad de tu conexión SIM actual. Solo se muestran las conexiones realizadas desde el último reinicio."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Cifrado 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Cifrado 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Cifrado 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Historial de seguridad de red"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Eventos de seguridad detectados en tus conexiones de red móvil."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Todas las SIMs"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Registro desconocido sospechoso"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Registro de IMSI sospechoso"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Registro de IMEI sospechoso"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Registro de SUCI sospechoso"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Elemento desconocido registrado"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI registrado"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI registrado"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI registrado"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Conectado a una red no cifrada"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Cambio a red inferior"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Cambio de red a 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Cambio de red a 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Cambio de red a 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Bloqueo de torre de telefonía móvil"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Bloqueo del servicio de telefonía móvil"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Actividad sospechosa de torre de telefonía móvil"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Interferencia de red"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Seguimiento de la ubicación"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS no verificado"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Alerta de emergencia no verificada"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"(ya no se detecta)"</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"(se ha detectado)"</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"(se ha detectado y bloqueado)"</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"(se ha detectado y evitado)"</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"(se ha detectado y evitado)"</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Cambio a red inferior detectado"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Ya no se detecta ningún cambio a una red inferior"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Cambio a red inferior detectado y bloqueado"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Cambio a red inferior detectado y evitado"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Cambio a red inferior detectado y resuelto"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Cambio de red a 2G detectado"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Ya no se detecta ningún cambio de red a 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Cambio de red a 2G detectado y bloqueado"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Cambio de red a 2G detectado y evitado"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Cambio de red a 2G detectado y resuelto"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Cambio de red a 3G detectado"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Ya no se detecta ningún cambio de red a 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Cambio de red a 3G detectado y bloqueado"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Cambio de red a 3G detectado y evitado"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Cambio de red a 3G detectado y resuelto"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Cambio de red a 4G detectado"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Ya no se detecta ningún cambio de red a 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Cambio de red a 4G detectado y bloqueado"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Cambio de red a 4G detectado y evitado"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Cambio de red a 4G detectado y resuelto"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Bloqueo de torre de telefonía móvil detectado"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Ya no se detecta ningún bloqueo de torre de telefonía móvil"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Bloqueo de torre de telefonía móvil detectado y bloqueado"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Bloqueo de torre de telefonía móvil detectado y evitado"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Bloqueo de torre de telefonía móvil detectado y resuelto"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Bloqueo del servicio de telefonía móvil detectado"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Ya no se detecta el bloqueo del servicio de telefonía móvil"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Bloqueo del servicio de telefonía móvil detectado y bloqueado"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Bloqueo del servicio de telefonía móvil detectado y evitado"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Bloqueo del servicio de telefonía móvil detectado y resuelto"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Actividad sospechosa de torre de telefonía móvil detectada"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Ya no se detecta actividad sospechosa de torre de telefonía móvil"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Actividad sospechosa de torre de telefonía móvil detectada y bloqueada"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Actividad sospechosa de torre de telefonía móvil detectada y evitada"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Actividad sospechosa de torre de telefonía móvil detectada y resuelta"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Interferencias de red detectadas"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Ya no se detectan interferencias de red"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Interferencias de red detectadas y bloqueadas"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Interferencias de red detectadas y evitadas"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Interferencias de red detectadas y resueltas"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Seguimiento de ubicación detectado"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Ya no se detecta ningún seguimiento de ubicación"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Seguimiento de ubicación detectado y bloqueado"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Seguimiento de ubicación detectado y evitado"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Seguimiento de ubicación detectado y resuelto"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"SMS no verificado detectado"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Ya no se detecta ningún SMS no verificado"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"SMS no verificado detectado y bloqueado"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"SMS no verificado detectado y evitado"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"SMS no verificado detectado y resuelto"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Alerta de emergencia no verificada detectada"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Ya no se detecta ninguna alerta de emergencia no verificada"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Alerta de emergencia no verificada detectada y bloqueada"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Alerta de emergencia no verificada detectada y evitada"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Alerta de emergencia no verificada detectada y resuelta"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"No hay eventos de seguridad recientes"</string>
     <string name="today" msgid="4745902324209127449">"Hoy"</string>
     <string name="yesterday" msgid="1333394122332676491">"Ayer"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Gestor de permisos"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Cambios en la compartición de datos de ubicación"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Revisa las aplicaciones que han cambiado cómo pueden compartir tus datos de ubicación"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agentes"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agentes que pueden acceder a información o realizar acciones en aplicaciones"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatización"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 aplicaciones permitidas}=1{1 aplicación permitida}other{# aplicaciones permitidas}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -5029,7 +5063,7 @@
     <string name="users_summary" msgid="8473589474976307510">"Sesión iniciada como <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
     <string name="android_version_summary" msgid="7818952662015042768">"Actualizado a Android <xliff:g id="VERSION">%1$s</xliff:g>"</string>
     <string name="android_version_pending_update_summary" msgid="5404532347171027730">"Actualización disponible"</string>
-    <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloqueado por política del trabajo"</string>
+    <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloqueado por la política del trabajo"</string>
     <string name="disabled_by_policy_title_adjust_volume" msgid="1669689058213728099">"No se puede cambiar el volumen"</string>
     <string name="disabled_by_policy_title_outgoing_calls" msgid="400089720689494562">"No se puede llamar"</string>
     <string name="disabled_by_policy_title_sms" msgid="8951840850778406831">"No se pueden enviar SMS"</string>
@@ -6083,7 +6117,7 @@
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"Falta el número de teléfono."</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"Aceptar"</string>
     <string name="enable_2g_title" msgid="5657132300321750181">"Protección de redes 2G"</string>
-    <string name="enable_2g_summary" msgid="6194875539424151678">"Evita las redes 2G, que son menos seguras. Esto puede limitar la conectividad en algunos lugares. Siempre se permite el 2G para las llamadas de emergencia, pero es posible que las llamadas no se conecten si estás en roaming internacional."</string>
+    <string name="enable_2g_summary" msgid="6194875539424151678">"Evita las redes 2G, que son menos seguras. Esto puede limitar la conectividad en algunos lugares. Siempre se permite el 2G para las llamadas de emergencia, pero es posible que estas no se conecten si estás en roaming internacional."</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> necesita una conexión 2G para estar disponible"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"Permitir solo redes cifradas"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"Es una opción más segura, pero puede limitar tu conexión de red móvil en algunas ubicaciones. Las llamadas de emergencia están permitidas siempre."</string>
@@ -6381,7 +6415,7 @@
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Escuchar emisión de Auracast"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"Desactiva Compartir audio para encontrar streams de audio"</string>
     <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Encontrar un stream de audio"</string>
-    <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Escucha el audio compartido de un dispositivo o un stream de Auracast cercano"</string>
+    <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Escucha el audio compartido de un dispositivo o una emisión de Auracast cercana"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Tu dispositivo de audio"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Conectar auriculares compatibles"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"Streams de audio cercanos"</string>
@@ -6688,7 +6722,7 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"El acceso protegido a aplicaciones mantiene seguras tus aplicaciones con tus datos biométricos o tu método de desbloqueo de pantalla"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Acceso protegido a apps"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Seguridad de la SIM"</string>
-    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Protege tu SIM solicitando un PIN para desbloquearla cuando se extraiga de este dispositivo"</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Solicita un PIN para desbloquear la SIM cuando se extraiga de este dispositivo"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Atrás, Inicio y Recientes."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recientes, Inicio y Atrás."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Desbloqueo automático no disponible"</string>

@@ -1977,7 +1977,7 @@
     <string name="lockpassword_pattern_set_toast" msgid="3090582314362416762">"Sequenza impostata"</string>
     <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"Imposta password per Sblocco con il Volto o con l\'Impronta"</string>
     <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"Imposta sequenza per Sblocco con il Volto o con l\'impronta"</string>
-    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"Imposta un PIN per Sblocco con il Volto o con l\'impronta"</string>
+    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"Imposta un PIN per Sblocco con il Volto o con l\'Impronta"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Hai dimenticato la password?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Hai dimenticato la sequenza?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Hai dimenticato il PIN?"</string>
@@ -2000,7 +2000,7 @@
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"Verifica password"</string>
     <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"Verifica la tua identità"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"Inserisci la sequenza dell\'altro dispositivo per un trasferimento sicuro degli Account Google, delle impostazioni e altro ancora. La tua sequenza è criptata."</string>
-    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Inserisci il PIN dell\'altro dispositivo per un trasferimento sicuro degli Account Google, delle impostazioni e altro ancora. Il tuo PIN è criptato."</string>
+    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Inserisci il PIN dell\'altro dispositivo per trasferire gli Account Google, le impostazioni e altro ancora. Il tuo PIN è crittografato."</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Inserisci la password dell\'altro dispositivo per un trasferimento sicuro degli Account Google, delle impostazioni e altro ancora. La tua password è criptata."</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"Usa la stessa sequenza per sbloccare questo dispositivo"</string>
     <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Usa lo stesso PIN per sbloccare questo dispositivo"</string>
@@ -3051,7 +3051,7 @@
     <string name="history_details_title" msgid="8628584613889559355">"Dettagli cronologia"</string>
     <string name="advanced_battery_preference_title" msgid="3790901207877260883">"Utilizzo della batteria"</string>
     <string name="advanced_battery_preference_summary_with_hours" msgid="954091349133320955">"Visualizza utilizzo delle ultime 24 ore"</string>
-    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"Esamina uso da ultima ricarica completa"</string>
+    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"Vedi l\'uso dall\'ultima ricarica completa"</string>
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
@@ -3163,7 +3163,7 @@
     <string name="battery_percentage_description" msgid="2321465139126125541">"Mostra la percentuale di carica della batteria nella barra di stato"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"Livello della batteria dall\'ultima ricarica completa"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"Livello della batteria nelle ultime 24 ore"</string>
-    <string name="battery_app_usage" msgid="8976453608783133770">"Utilizzo delle app dall\'ultima ricarica completa"</string>
+    <string name="battery_app_usage" msgid="8976453608783133770">"Utilizzo dell\'app dall\'ultima ricarica completa"</string>
     <string name="battery_app_usage_for_past_24" msgid="1234770810563940656">"Utilizzo da parte delle app nelle ultime 24 ore"</string>
     <string name="battery_system_usage" msgid="1395943945140097585">"Utilizzo del sistema dall\'ultima ricarica completa"</string>
     <string name="battery_system_usage_for_past_24" msgid="3341520273114616263">"Utilizzo da parte del sistema nelle ultime 24 ore"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Scopri di più sugli eventi di sicurezza della rete"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informazioni sulla sicurezza di <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Questa è una panoramica delle crittografie per la connessione attuale su questa SIM. Se non è mai stata stabilita una connessione che utilizza una determinata generazione di rete, potrebbero mancare dei cifrari."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Dettagli sulla crittografia e sulla verifica dell\'integrità per la connessione SIM corrente. Vengono mostrate solo le connessioni stabilite a partire dall\'ultimo riavvio."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Crittografia 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Crittografia 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Crittografia 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Cronologia della sicurezza di rete"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Eventi di sicurezza rilevati sulle connessioni di rete mobile."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Tutte le SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Registrazione sconosciuta sospetta"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Registrazione IMSI sospetta"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Registrazione IMEI sospetta"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Registrazione SUCI sospetta"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Registrazione sconosciuta"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI registrato"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI registrato"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI registrato"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connesso a una rete non criptata"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Downgrade di rete"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Downgrade di rete a 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Downgrade di rete a 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Downgrade di rete a 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Blocco torre cellulare"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blocco del servizio cellulare"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Attività sospetta della torre cellulare"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Interferenza di rete"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Monitoraggio posizione"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS non verificato"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Avviso di emergenza non verificato"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"non viene più rilevato."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"rilevata."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"rilevata e bloccata."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"rilevato ed evitato."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"rilevato ed evitato."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Downgrade di rete rilevato"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Downgrade di rete non più rilevato"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Downgrade di rete rilevato e bloccato"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Downgrade di rete rilevato ed evitato"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Downgrade di rete rilevato e risolto"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Rilevato downgrade di rete a 2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Downgrade di rete a 2G non più rilevato"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Downgrade di rete a 2G rilevato e bloccato"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Downgrade di rete a 2G rilevato ed evitato"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Downgrade di rete a 2G rilevato e risolto"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Rilevato downgrade di rete a 3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Downgrade di rete a 3G non più rilevato"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Downgrade di rete a 3G rilevato e bloccato"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Downgrade di rete a 3G rilevato ed evitato"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Downgrade di rete a 3G rilevato e risolto"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Rilevato downgrade di rete a 4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Downgrade di rete a 4G non più rilevato"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Downgrade di rete a 4G rilevato e bloccato"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Downgrade di rete a 4G rilevato ed evitato"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Downgrade di rete a 4G rilevato e risolto"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Blocco torre cellulare rilevato"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Blocco torre cellulare non più rilevato"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Blocco torre cellulare rilevato e bloccato"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Blocco torre cellulare rilevato ed evitato"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Blocco torre cellulare rilevato e risolto"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Rilevato blocco del servizio cellulare"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blocco del servizio cellulare non più rilevato"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Blocco del servizio cellulare rilevato e bloccato"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blocco del servizio cellulare rilevato ed evitato"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blocco del servizio cellulare rilevato e risolto"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Attività sospetta della torre cellulare rilevata"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Attività sospetta della torre cellulare non più rilevata"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Attività sospetta della torre cellulare rilevata e bloccata"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Attività sospetta della torre cellulare rilevata ed evitata"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Attività sospetta della torre cellulare rilevata e risolta"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Interferenza di rete rilevata"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Interferenza di rete non più rilevata"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Interferenza di rete rilevata e bloccata"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Interferenza di rete rilevata ed evitata"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Interferenza di rete rilevata e risolta"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Monitoraggio della posizione rilevato"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Monitoraggio della posizione non più rilevato"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Monitoraggio della posizione rilevato e bloccato"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Monitoraggio della posizione rilevato ed evitato"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Monitoraggio della posizione rilevato e risolto"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"SMS non verificato rilevato"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"SMS non verificato non più rilevato"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"SMS non verificato rilevato e bloccato"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"SMS non verificato rilevato ed evitato"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"SMS non verificato rilevato e risolto"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Avviso di emergenza non verificato rilevato"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Avviso di emergenza non verificato non più rilevato"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Avviso di emergenza non verificato rilevato e bloccato"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Avviso di emergenza non verificato rilevato ed evitato"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Avviso di emergenza non verificato rilevato e risolto"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Nessun evento di sicurezza recente"</string>
     <string name="today" msgid="4745902324209127449">"Oggi"</string>
     <string name="yesterday" msgid="1333394122332676491">"Ieri"</string>
@@ -3647,7 +3683,7 @@
     <string name="other_user_category_title" msgid="7089976887307643217">"Altri utenti"</string>
     <string name="remove_guest_on_exit" msgid="8202972371459611066">"Elimina attività ospite"</string>
     <string name="remove_guest_on_exit_summary" msgid="3969962695703280353">"Elimina tutti i dati e le app dell\'ospite quando esci dalla modalità Ospite"</string>
-    <string name="add_guests_from_signin" msgid="7216948985431552154">"Consenti all\'ospite l\'uso"</string>
+    <string name="add_guests_from_signin" msgid="7216948985431552154">"Consenti l\'uso agli ospiti"</string>
     <string name="add_guests_from_signin_summary" msgid="5247734217614267234">"Tutti i dati e le app dell\'ospite verranno eliminati quando esci dalla modalità ospite"</string>
     <string name="add_guests_from_signin_keywords" msgid="9148491870475695341">"aggiungi, ospite"</string>
     <string name="remove_guest_on_exit_dialog_title" msgid="2310442892536079416">"Vuoi eliminare l\'attività Ospite?"</string>
@@ -3938,7 +3974,7 @@
     <string name="keywords_nr_advanced_calling" msgid="4157823099610141014">"vo5g, vonr, chiamate avanzate, chiamate 5g"</string>
     <string name="keywords_add_language" msgid="1882751300359939436">"aggiungere lingua, aggiungere una lingua"</string>
     <string name="keywords_font_size" msgid="1643198841815006447">"dimensioni del testo, stampa grande, carattere grande, testo grande, ipovedente, ingrandimento del testo, ingranditore di carattere, ingrandimento di carattere"</string>
-    <string name="keywords_always_show_time_info" msgid="1066752498285497595">"display Ambient sempre acceso, AOD"</string>
+    <string name="keywords_always_show_time_info" msgid="1066752498285497595">"display Ambient sempre attivo, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tag, lettore"</string>
     <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"tastiera, feedback aptico, vibrazione, digitazione, feedback"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"display esterno, display connesso, display esteso, secondo display, display integrato, disposizione display, mirroring, dimensioni display, rotazione, risoluzione, frequenza di aggiornamento"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Gestione autorizzazioni"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Aggiornamenti alla condivisione dei dati per la posizione"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Controlla le app che hanno cambiato la modalità di condivisione dei tuoi dati sulla posizione"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenti"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenti che possono accedere alle informazioni o eseguire azioni nelle app"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automazione"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 app consentite}=1{1 app consentita}other{# app consentite}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -5029,7 +5063,7 @@
     <string name="users_summary" msgid="8473589474976307510">"Accesso eseguito come <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
     <string name="android_version_summary" msgid="7818952662015042768">"Aggiornato ad Android <xliff:g id="VERSION">%1$s</xliff:g>"</string>
     <string name="android_version_pending_update_summary" msgid="5404532347171027730">"Aggiornamento disponibile"</string>
-    <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloccata dalle norme di lavoro"</string>
+    <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloccata dalle policy di lavoro"</string>
     <string name="disabled_by_policy_title_adjust_volume" msgid="1669689058213728099">"Impossibile modificare il volume"</string>
     <string name="disabled_by_policy_title_outgoing_calls" msgid="400089720689494562">"Impossibile effettuare chiamate"</string>
     <string name="disabled_by_policy_title_sms" msgid="8951840850778406831">"Impossibile inviare SMS"</string>

@@ -804,7 +804,7 @@
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Stel een extra schermvergrendeling in voor betere beveiliging"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Kies een extra methode voor schermvergrendeling"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Afzonderlijke vergrendeling voor werk instellen"</string>
-    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Als je deze vergrendeling vergeet, kan je IT-beheerder deze resetten"</string>
+    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Als je deze vergrendeling vergeten bent, kan je IT-beheerder deze voor je resetten"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Instellingen voor schermvergrendeling"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Schermvergrendelingsopties"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Schermvergrendelingsopties"</string>
@@ -1552,14 +1552,14 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Formaatopties"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Stijlopties"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Instellingen voor simlock"</string>
-    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Simbeveiliging"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Simkaartbeveiliging"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Simlock"</string>
-    <string name="sim_protection_title" msgid="5847083181754796539">"Simbeveiliging"</string>
+    <string name="sim_protection_title" msgid="5847083181754796539">"Simkaartbeveiliging"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"Bescherm je simkaart door een pincode te vereisen om de kaart te ontgrendelen als deze uit dit apparaat is verwijderd"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"De e-simkaart kan niet van dit apparaat worden verwijderd"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Als je je simkaart beveiligt met een pincode, wordt deze vergrendeld als je je apparaat opnieuw opstart, de fabrieksinstellingen terugzet of de simkaart verwijdert. Je apparaat ontgrendelt je simkaart standaard automatisch als je je apparaat ontgrendelt.\n\nJe kunt er ook voor kiezen om je simkaart handmatig te ontgrendelen door een pincode in te voeren. Handmatige beveiliging is ook beschikbaar voor e-simkaarten.\n\nNoodoproepen zijn beschikbaar, zelfs als je simkaart is vergrendeld."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Simkaart vergrendelen"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Pincode van simkaart wijzigen"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"Sim-pincode wijzigen"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Stel een nieuwe pincode in voor je simkaart"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"Pincode van simkaart"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Simkaart vergrendelen"</string>
@@ -1599,7 +1599,7 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Ontgrendel het apparaat om de simkaart te ontgrendelen"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Voer de pincode in om de simkaart te ontgrendelen"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Pincode invoeren om simkaartbeveiliging aan te zetten"</string>
-    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Waar je de pincode van je simkaart kunt vinden"</a></string>
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Waar je de sim-pincode kunt vinden"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Voer de huidige pincode van je simkaart in om door te gaan"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Pincode invoeren om simkaartbeveiliging uit te zetten"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Standaard van provider gebruiken"</string>
@@ -1612,16 +1612,16 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Je apparaat stelt een pincode voor de sim in en ontgrendelt de simkaart als je het apparaat ontgrendelt"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nieuwe pincode voor simkaart instellen"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"De pincode van de simkaart moet 4 tot 8 cijfers bevatten"</string>
-    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"De pincode van de sim moet 4 tot 8 cijfers bevatten"</string>
-    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Pincode van je simkaart opnieuw invoeren"</string>
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"De sim-pincode moet 4 tot 8 cijfers bevatten"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Sim-pincode opnieuw invoeren"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Pincodes komen niet overeen"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Onjuiste pincode. Nog # poging.}other{Onjuiste pincode. Nog # pogingen.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Voer pincode simkaart in"</string>
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Voer je sim-pincode in"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Nog # poging}other{Nog # pogingen}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Voer de pincode van je simkaart in om door te gaan (nog # poging).}other{Voer de pincode van je simkaart in om door te gaan (nog # pogingen).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Voer nieuwe sim-pincode in"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Voer de nieuwe pincode van je simkaart opnieuw in"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Voer de huidige pincode van je simkaart in"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Voer de nieuwe sim-pincode opnieuw in"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Voer je huidige sim-pincode in"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Eerste simkaartsleuf"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Tweede simkaartsleuf"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Pincode van simkaart teruggezet naar vorige pincode"</string>
@@ -1965,7 +1965,7 @@
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"Voer je apparaatpatroon in"</string>
     <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Teken het patroon van je werkprofiel"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"Voer de pincode van je apparaat in"</string>
-    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Geef je pincode opnieuw op"</string>
+    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Voer je pincode opnieuw in"</string>
     <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"Voer de pincode van je werkprofiel opnieuw in"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"Voer de pincode van je werkprofiel in"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"Wachtwoorden komen niet overeen"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Meer informatie over netwerkbeveiligingsgebeurtenissen"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Beveiligingsinformatie voor <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Dit is een overzicht van versleutelingscoderingen voor de huidige verbinding via deze sim. Als er nooit verbinding met een bepaalde netwerkgeneratie is gemaakt, ontbreken er misschien coderingen."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Informatie over versleuteling en integriteitsverificatie voor je huidige simverbinding. Alleen verbindingen die zijn gemaakt sinds de laatste keer dat je het apparaat opnieuw hebt opgestart, worden getoond."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-versleuteling"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-versleuteling"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-versleuteling"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Tijdlijn van netwerkbeveiliging"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Beveiligingsgebeurtenissen die zijn gedetecteerd voor je mobiele netwerkverbindingen."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Alle simkaarten"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Verdachte onbekende registratie"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Verdachte IMSI-registratie"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Verdachte IMEI-registratie"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Verdachte SUCI-registratie"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Onbekende ID geregistreerd"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI geregistreerd"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI geregistreerd"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI geregistreerd"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Verbonden met een niet-versleuteld netwerk"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Netwerkdowngrade"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Netwerkdowngrade naar 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Netwerkdowngrade naar 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Netwerkdowngrade naar 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Zendmastvergrendeling"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Mobiele service blokkeren"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Verdachte activiteit van zendmast"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Netwerkstoring"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Locatietracking"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Niet-geverifieerde sms"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Niet-geverifieerde noodmelding"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"niet meer gedetecteerd."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"gedetecteerd."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"gedetecteerd en geblokkeerd."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"gedetecteerd en vermeden."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"gedetecteerd en vermeden."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Netwerkdowngrade waargenomen"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Netwerkdowngrade niet meer waargenomen"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Netwerkdowngrade waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Netwerkdowngrade waargenomen en vermeden"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Netwerkdowngrade waargenomen en opgelost"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Netwerkdowngrade naar 2G waargenomen"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Netwerkdowngrade naar 2G niet meer waargenomen"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Netwerkdowngrade naar 2G waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Netwerkdowngrade naar 2G waargenomen en vermeden"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Netwerkdowngrade naar 2G waargenomen en opgelost"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Netwerkdowngrade naar 3G waargenomen"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Netwerkdowngrade naar 3G niet meer waargenomen"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Netwerkdowngrade naar 3G waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Netwerkdowngrade naar 3G waargenomen en vermeden"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Netwerkdowngrade naar 3G waargenomen en opgelost"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Netwerkdowngrade naar 4G waargenomen"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Netwerkdowngrade naar 4G niet meer waargenomen"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Netwerkdowngrade naar 4G waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Netwerkdowngrade naar 4G waargenomen en vermeden"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Netwerkdowngrade naar 4G waargenomen en opgelost"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Zendmastvergrendeling waargenomen"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Zendmastvergrendeling niet meer waargenomen"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Zendmastvergrendeling waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Zendmastvergrendeling waargenomen en vermeden"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Zendmastvergrendeling waargenomen en opgelost"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Blokkering van mobiele service waargenomen"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blokkering van mobiele service niet meer waargenomen"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Blokkering van mobiele service waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blokkering van mobiele service waargenomen en vermeden"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blokkering van mobiele service waargenomen en opgelost"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Verdachte activiteit van zendmast waargenomen"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Geen verdachte activiteit van zendmast meer waargenomen"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Verdachte activiteit van zendmast waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Verdachte activiteit van zendmast waargenomen en vermeden"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Verdachte activiteit van zendmast waargenomen en opgelost"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Netwerkstoring waargenomen"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Netwerkstoring niet meer waargenomen"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Netwerkstoring waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Netwerkstoring waargenomen en vermeden"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Netwerkstoring waargenomen en opgelost"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Locatietracking waargenomen"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Locatietracking niet meer waargenomen"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Locatietracking waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Locatietracking waargenomen en vermeden"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Locatietracking waargenomen en opgelost"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Niet-geverifieerde sms waargenomen"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Niet-geverifieerde sms niet meer waargenomen"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Niet-geverifieerde sms waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Niet-geverifieerde sms waargenomen en vermeden"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Niet-geverifieerde sms waargenomen en opgelost"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Niet-geverifieerde noodmelding waargenomen"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Niet-geverifieerde noodmelding niet meer waargenomen"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Niet-geverifieerde noodmelding waargenomen en geblokkeerd"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Niet-geverifieerde noodmelding waargenomen en vermeden"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Niet-geverifieerde noodmelding waargenomen en opgelost"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Geen recente beveiligingsgebeurtenissen"</string>
     <string name="today" msgid="4745902324209127449">"Vandaag"</string>
     <string name="yesterday" msgid="1333394122332676491">"Gisteren"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Rechten­beheer"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Updates voor het delen van locatiegegevens"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Controleer de apps die de manier hebben veranderd waarop ze je locatiegegevens delen"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agents die toegang hebben tot informatie of acties kunnen uitvoeren in apps"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatisering"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apps toegestaan}=1{1 app toegestaan}other{# apps toegestaan}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -6381,14 +6415,14 @@
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Luister naar Auracast-uitzending"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"Zet audio delen uit om audiostreams te vinden"</string>
     <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Een audiostream zoeken"</string>
-    <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Luister naar een apparaat dat audio deelt of luister naar een Auracast-uitzending in de buurt"</string>
+    <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Luister naar een apparaat dat audio deelt of naar een Auracast-uitzending in de buurt"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Je audio-apparaat"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Een geschikte koptelefoon verbinden"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"Audiostreams in de buurt"</string>
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"QR-code scannen"</string>
     <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"Begin met luisteren door de QR-code van een stream te scannen"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"Luisteren naar stream"</string>
-    <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"Scan de QR-code van een audiostream om mee te luisteren met <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
+    <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"Scan de QR-code van een audiostream om ernaar te luisteren met <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_streams_main_page_password_dialog_cannot_edit" msgid="9020898619297520153">"Kan wachtwoord niet bewerken tijdens het delen. Als je het wachtwoord wilt wijzigen, zet je audio delen eerst uit."</string>
     <string name="audio_streams_main_page_password_dialog_format_alert" msgid="4129498127640454717">"Je wachtwoord moet 4-16 tekens bevatten en mag alleen letters, cijfers en symbolen bevatten"</string>
     <string name="audio_streams_main_page_name_dialog_format_alert" msgid="6797839340871206774">"De naam van je audiostream moet 4 tot 32 tekens bevatten en mag alleen uit letters, cijfers en symbolen bestaan"</string>
@@ -6695,7 +6729,7 @@
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Er is een schermvergrendeling vereist om simkaartbeveiliging met automatisch ontgrendelen te gebruiken. Je kunt nog steeds handmatig ontgrendelen gebruiken om je simkaart te beveiligen."</string>
     <string name="auracast_mic_preview" msgid="6423571139142895268">"Voorbeeld"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Spraakuitzending"</string>
-    <string name="auracast_mic_subheader" msgid="4086409139832855583">"Zend je stem uit naar gebruikers in de buurt met de microfoon van je apparaat"</string>
+    <string name="auracast_mic_subheader" msgid="4086409139832855583">"Gebruik de microfoon van je apparaat om je stem uit te zenden naar gebruikers in de buurt"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privékanaal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Als je dit aanzet, moeten gebruikers een wachtwoord invoeren"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Naam van uitzending"</string>

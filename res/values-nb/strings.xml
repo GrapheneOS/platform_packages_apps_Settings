@@ -801,7 +801,7 @@
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Velg en ny skjermlås"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Velg en lås for jobbapper"</string>
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Velg en ny jobblås"</string>
-    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Angi en skjermlås i reserve for bedre sikkerhet"</string>
+    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Angi en reserveskjermlås for bedre sikkerhet"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Velg hva slags reserveskjermlås du vil bruke"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Angi en egen jobblås"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Hvis du glemmer denne låsen, kan du be IT-administratoren om å tilbakestille den"</string>
@@ -844,9 +844,9 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN-kode"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Passord"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Vil du fjerne skjermlåsen?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Hvis du fjerner skjermlåsen, kan det bli lettere for andre å få tilgang til dataene dine.\n\nFunksjoner og apper som krever autentisering, fungerer kanskje ikke som de skal. Dette kan omfatte tyveribeskyttelse, lommeboken eller kontaktløs betaling."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Hvis du fjerner skjermlåsen, kan det bli lettere for andre å få tilgang til dataene dine.\n\nFunksjoner og apper som krever autentisering, fungerer kanskje ikke som de skal. Dette kan omfatte tyveribeskyttelse, lommeboken din eller kontaktløs betaling."</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Hvis du fjerner skjermlåsen, blir ansiktslås slått av. Det kan bli lettere for andre å få tilgang til dataene dine.\n\nFunksjoner og apper som krever autentisering, for eksempel tyveribeskyttelse, lommeboken eller kontaktløs betaling, fungerer kanskje ikke som de skal."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Hvis du fjerner skjermlåsen, blir opplåsing med fingeravtrykk slått av. Det kan bli lettere for andre å få tilgang til dataene dine.\n\nFunksjoner og apper som krever autentisering, for eksempel tyveribeskyttelse, lommeboken eller kontaktløs betaling, fungerer kanskje ikke som de skal."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Hvis du fjerner skjermlåsen, blir opplåsing med fingeravtrykk slått av. Det kan bli lettere for andre å få tilgang til dataene dine.\n\nFunksjoner og apper som krever autentisering, for eksempel tyveribeskyttelse, lommeboken din eller kontaktløs betaling, fungerer kanskje ikke som de skal."</string>
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Hvis du fjerner skjermlåsen, blir ansiktslås og opplåsing med fingeravtrykk slått av. Det kan bli lettere for andre å få tilgang til dataene dine.\n\nFunksjoner og apper som krever autentisering, for eksempel tyveribeskyttelse, lommeboken eller kontaktløs betaling, fungerer kanskje ikke som de skal."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Vil du fjerne profilbeskyttelsen?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Funksjoner for enhetsbeskyttelse kommer ikke til å fungere uten skjermlåsen din."</string>
@@ -1965,7 +1965,7 @@
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"Legg inn enhetsmønsteret ditt"</string>
     <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Tegn jobbmønsteret"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"Skriv PIN-koden for enheten din"</string>
-    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Angi PIN-koden på nytt"</string>
+    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Skriv inn PIN-koden på nytt"</string>
     <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"Skriv inn jobb-PIN-koden på nytt"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"Skriv inn jobb-PIN-koden din"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"Passordene er ikke like"</string>
@@ -1981,7 +1981,7 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Har du glemt passordet ditt?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Har du glemt mønsteret ditt?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Har du glemt PIN-koden din?"</string>
-    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Oppgi PIN-koden din for å fortsette"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Skriv inn PIN-koden din for å fortsette"</string>
     <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Oppgi passordet ditt for å fortsette"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Mønsteret ditt bekrefter at det er deg"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN-koden din bekrefter at det er deg"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Mer om hendelser knyttet til nettverkssikkerhet"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-sikkerhetsinformasjon"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Dette er en oversikt over krypteringschiffere for den aktive tilkoblingen via dette SIM-kortet. Hvis en tilkobling med en bestemt nettverksgenerasjon aldri er opprettet, kan det hende at noen chiffere mangler."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Detaljer om kryptering og integritetsbekreftelse for den aktive SIM-tilkoblingen. Bare tilkoblinger som er opprettet siden forrige omstart, vises."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-kryptering"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-kryptering"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-kryptering"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Tidslinje for nettverkssikkerhet"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Sikkerhetshendelser som er registrert på mobilnettverkstilkoblingene dine."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Alle SIM-kort"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Mistenkelig ukjent registrering"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Mistenkelig IMSI-registrering"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Mistenkelig IMEI-registrering"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Mistenkelig SUCI-registrering"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Ukjent er registrert"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI er registrert"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI er registrert"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI er registrert"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Koblet til et ukryptert nettverk"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Nedgradering av nettverk"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Nedgradering til 2G-nettverk"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Nedgradering til 3G-nettverk"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Nedgradering til 4G-nettverk"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Mobilmastlås"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blokkering av mobiltjeneste"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Mistenkelig aktivitet med mobilmast"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Nettverksforstyrrelser"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Posisjonssporing"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Ubekreftet SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Uverifisert nødvarsel"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"ikke oppdaget lenger."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"oppdaget."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"oppdaget og blokkert."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"oppdaget og unngått."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"oppdaget og unngått."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Nedgradering av nettverk er oppdaget"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Nedgradering av nettverk registreres ikke lenger"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Nedgradering av nettverk er oppdaget og blokkert"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Nedgradering av nettverk er oppdaget og unngått"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Nedgradering av nettverk er oppdaget og løst"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Nedgradering til 2G-nettverk er oppdaget"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Nedgradering til 2G-nettverk registreres ikke lenger"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Nedgradering til 2G-nettverk er oppdaget og blokkert"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Nedgradering til 2G-nettverk er oppdaget og unngått"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Nedgradering til 2G-nettverk er oppdaget og løst"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Nedgradering til 3G-nettverk er oppdaget"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Nedgradering til 3G-nettverk registreres ikke lenger"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Nedgradering til 3G-nettverk er oppdaget og blokkert"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Nedgradering til 3G-nettverk er oppdaget og unngått"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Nedgradering til 3G-nettverk er oppdaget og løst"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Nedgradering til 4G-nettverk er oppdaget"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Nedgradering til 4G-nettverk registreres ikke lenger"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Nedgradering til 4G-nettverk er oppdaget og blokkert"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Nedgradering til 4G-nettverk er oppdaget og unngått"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Nedgradering til 4G-nettverk er oppdaget og løst"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Mobilmastlås er oppdaget"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Mobilmastlås registreres ikke lenger"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Mobilmastlås er oppdaget og blokkert"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Mobilmastlås er oppdaget og unngått"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Mobilmastlås er oppdaget og løst"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Blokkering av mobiltjeneste er oppdaget"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blokkering av mobiltjeneste registreres ikke lenger"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Blokkering av mobiltjeneste er oppdaget og blokkert"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blokkering av mobiltjeneste er oppdaget og unngått"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blokkering av mobiltjeneste er oppdaget og løst"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Mistenkelig aktivitet med mobilmast er oppdaget"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Mistenkelig aktivitet med mobilmast registreres ikke lenger"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Mistenkelig aktivitet med mobilmast er oppdaget og blokkert"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Mistenkelig aktivitet med mobilmast er oppdaget og unngått"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Mistenkelig aktivitet med mobilmast er oppdaget og løst"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Nettverksforstyrrelse er oppdaget"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Nettverksforstyrrelse registreres ikke lenger"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Nettverksforstyrrelse er oppdaget og blokkert"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Nettverksforstyrrelse er oppdaget og unngått"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Nettverksforstyrrelse er oppdaget og løst"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Posisjonssporing er oppdaget"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Posisjonssporing registreres ikke lenger"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Posisjonssporing er oppdaget og blokkert"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Posisjonssporing er oppdaget og unngått"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Posisjonssporing er oppdaget og løst"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Ubekreftet SMS er oppdaget"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Ubekreftet SMS registreres ikke lenger"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Ubekreftet SMS er oppdaget og blokkert"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Ubekreftet SMS er oppdaget og unngått"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Ubekreftet SMS er oppdaget og løst"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Uverifisert nødvarsel er oppdaget"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Uverifisert nødvarsel registreres ikke lenger"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Uverifisert nødvarsel er oppdaget og blokkert"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Uverifisert nødvarsel er oppdaget og unngått"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Uverifisert nødvarsel er oppdaget og løst"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Ingen nylige sikkerhetshendelser"</string>
     <string name="today" msgid="4745902324209127449">"I dag"</string>
     <string name="yesterday" msgid="1333394122332676491">"I går"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Behandle tillatelser"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Oppdateringer av datadeling for posisjon"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Gå gjennom apper med endringer i hvordan de deler posisjonsdata"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenter"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenter som kan lese informasjon eller utføre handlinger i apper"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatisering"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 apper er tillatt}=1{1 app er tillatt}other{# apper er tillatt}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Intelligent enhetslagring"</string>

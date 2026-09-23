@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"نیٹ ورک سیکیورٹی ایونٹس کے بارے میں جانیں"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"‫<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> سیکیورٹی کی معلومات"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"‏یہ اس SIM پر موجودہ کنکشن کے لیے مرموز کاری سائفرز کا مجموعی جائزہ ہے۔ اگر کسی مخصوص نیٹ ورک جنریشن کا استعمال کرتے ہوئے کنکشن کبھی قائم نہیں ہوا تو ممکن ہے کہ سائفرز غائب ہوں۔"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"‏آپ کے موجودہ SIM کنکشن کے لیے مرموز کاری اور درستگی کی توثیق کی تفصیلات۔ صرف آپ کے آخری ری اسٹارٹ کے بعد سے بنائے گئے کنکشنز دکھائے جاتے ہیں۔"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"‏‫2G مرموز کاری"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"‏‫3G مرموز کاری"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"‏‫4G مرموز کاری"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"نیٹ ورک سیکیورٹی ٹائم لائن"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"آپ کے موبائل نیٹ ورک کنکشنز پر سیکیورٹی ایونٹس کا پتا چلا۔"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"‏تمام SIMs"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"مشکوک نامعلوم ریکارڈنگ"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"‏مشکوک IMSI ریکارڈنگ"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"‏مشکوک IMEI ریکارڈنگ"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"‏مشکوک SUCI ریکارڈنگ"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"نامعلوم ریکارڈ کردہ"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"‏‫IMSI ریکارڈ کیا گیا"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"‏‫IMEI ریکارڈ کیا گیا"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"‏‫SUCI ریکارڈ کیا گیا"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"غیر مرموز کردہ نیٹ ورک سے منسلک ہے"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"نیٹ ورک ڈاؤن گریڈ"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"‏نیٹ ورک کو 2G میں ڈاؤن گریڈ کریں"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"‏نیٹ ورک کو 3G میں ڈاؤن گریڈ کریں"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"‏نیٹ ورک کو 4G ڈاؤن گریڈ کریں"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"سیل ٹاور لاک"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"سیلولر سروس کو بلاک کرنا"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"مشکوک سیل ٹاور کی سرگرمی"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"نیٹ ورک کی مداخلت"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"مقام کی ٹریکنگ"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"‏غیر توثیق شدہ SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"غیر تصدیق شدہ ایمرجنسی الرٹ"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"کا مزید پتا نہیں چلا۔"</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"پتہ چلا۔"</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"پتا چلا اور بلاک کر دیا گیا۔"</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"پتا چلا اور اس سے بچا گیا۔"</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"پتا چلا اور اس سے بچا گیا۔"</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"نیٹ ورک ڈاؤن گریڈ کا پتہ چلا"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"نیٹ ورک ڈاؤن گریڈ کا اب مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"نیٹ ورک ڈاؤن گریڈ کا پتا چلا اور بلاک کیا گیا"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"نیٹ ورک ڈاؤن گریڈ کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"نیٹ ورک ڈاؤن گریڈ کا پتہ چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"‏نیٹ ورک 2G ڈاؤن گریڈ کا پتا چلا"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"‏نیٹ ورک 2G ڈاؤن گریڈ کا مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"‏نیٹ ورک 2G ڈاؤن گریڈ کا پتا چلا اور اسے بلاک کیا گیا"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"‏نیٹ ورک 2G ڈاؤن گریڈ کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"‏نیٹ ورک 2G ڈاؤن گریڈ کا پتا چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"‏نیٹ ورک 3G ڈاؤن گریڈ کا پتا چلا"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"‏نیٹ ورک 3G ڈاؤن گریڈ کا مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"‏نیٹ ورک 3G ڈاؤن گریڈ کا پتا چلا اور بلاک کیا گیا"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"‏نیٹ ورک 3G ڈاؤن گریڈ کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"‏نیٹ ورک 3G ڈاؤن گریڈ کا پتا چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"‏نیٹ ورک 4G ڈاؤن گریڈ کا پتا چلا"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"‏نیٹ ورک 4G ڈاؤن گریڈ کا اب مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"‏نیٹ ورک 4G ڈاؤن گریڈ کا پتا چلا اور بلاک کیا گیا"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"‏نیٹ ورک 4G ڈاؤن گریڈ کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"‏نیٹ ورک 4G ڈاؤن گریڈ کا پتا چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"سیل ٹاور لاک کا پتا چلا"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"سیل ٹاور لاک کا مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"سیل ٹاور لاک کا پتا چلا اور بلاک کیا گیا"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"سیل ٹاور لاک کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"سیل ٹاور لاک کا پتہ چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"سیلولر سروس کو بلاک کرنے کا پتہ چلا"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"سیلولر سروس کو بلاک کرنے کا مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"سیلولر سروس کو بلاک کرنے کا پتا چلا اور اسے بلاک کیا گیا"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"سیلولر سروس کو بلاک کرنے کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"سیلولر سروس بلاکنگ کا پتا چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"مشکوک سیل ٹاور کی سرگرمی کا پتا چلا"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"مشکوک سیل ٹاور کی سرگرمی کا مزید پتہ نہیں چلا"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"مشکوک سیل ٹاور کی سرگرمی کا پتہ چلا اور اسے بلاک کیا گیا"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"مشکوک سیل ٹاور کی سرگرمی کا پتہ چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"مشکوک سیل ٹاور کی سرگرمی کا پتہ چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"نیٹ ورک کی مداخلت کا پتا چلا"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"نیٹ ورک کی مداخلت کا مزید پتہ نہیں چلا"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"نیٹ ورک کی مداخلت کا پتا چلا اور اسے بلاک کر دیا گیا"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"نیٹ ورک کی مداخلت کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"نیٹ ورک کی مداخلت کا پتہ چلا اور اسے حل کر دیا گیا"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"مقام کی ٹریکنگ کا پتا چلا"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"مقام کی ٹریکنگ کا اب مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"مقام کی ٹریکنگ کا پتا چلا اور اسے بلاک کیا گیا"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"مقام کی ٹریکنگ کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"مقام کی ٹریکنگ کا پتا چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"‏غیر توثیق شدہ SMS کا پتا چلا"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"‏غیر توثیق شدہ SMS کا مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"‏غیر توثیق شدہ SMS کا پتا چلا اور اسے بلاک کیا گیا"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"‏غیر توثیق شدہ SMS کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"‏غیر توثیق شدہ SMS کا پتا چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"غیر تصدیق شدہ ایمرجنسی الرٹ کا پتا چلا"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"غیر تصدیق شدہ ایمرجنسی الرٹ کا مزید پتا نہیں چلا"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"غیر تصدیق شدہ ایمرجنسی الرٹ کا پتا چلا اور اسے بلاک کیا گیا"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"غیر تصدیق شدہ ایمرجنسی الرٹ کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"غیر تصدیق شدہ ایمرجنسی الرٹ کا پتا چلا اور اسے حل کیا گیا"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"کوئی حالیہ سیکیورٹی ایونٹ نہیں ہے"</string>
     <string name="today" msgid="4745902324209127449">"آج"</string>
     <string name="yesterday" msgid="1333394122332676491">"گزشتہ کل"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"اجازتوں کا مینیجر"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"مقام کیلئے ڈیٹا کے اشتراک کی اپ ڈیٹس"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ان ایپس کا جائزہ لیں جنہوں نے آپ کے مقام کے ڈیٹا کے اشتراک کے اپنے ممکنہ طریقے کو تبدیل کر دیا"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ایجنٹس"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"وہ ایجنٹس جو ایپس میں معلومات تک رسائی حاصل کر سکتے ہیں یا کارروائیاں کر سکتے ہیں"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"آٹومیشن"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{‫0 ایپس کو اجازت دی گئی}=1{‫1 ایپ کو اجازت دی گئی}other{‫# ایپس کی اجازت ہے}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"پرائیویٹ کمپیوٹر کور"</string>

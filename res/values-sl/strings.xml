@@ -668,7 +668,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Zasebnost"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Delovni profil"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Zasebni prostor"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"Ustvarite ločen prostor, da skrijete aplikacije, tudi ko napravo delite z drugimi"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"Ustvarjanje ločenega prostora za skrivanje aplikacij tudi med deljenjem z drugimi"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Zasebne aplikacije ohranite v ločenem prostoru, ki ga lahko skrijete ali zaklenete."</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Skrbnik mora dovoliti ustvarjanje zasebnih prostorov in omejitev ustvarjanja profilov ne sme biti dosežena"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Skrbnik je onemogočil ustvarjanje zasebnih prostorov"</string>
@@ -752,7 +752,7 @@
     <string name="private_space_retry_summary" msgid="1920444015972648774">"Prijavite se v račun, ki ga želite uporabljati z zasebnim prostorom"</string>
     <string name="private_space_skip_login_label" msgid="7078019409056628192">"Ne zdaj"</string>
     <string name="private_space_continue_login_label" msgid="7779965766333065391">"Naprej"</string>
-    <string name="private_space_lock_setup_title" msgid="6541564212199510787">"Izbira zaklepanja za zasebni prostor"</string>
+    <string name="private_space_lock_setup_title" msgid="6541564212199510787">"Zaklep. za zasebni prostor"</string>
     <string name="private_space_lock_setup_description" msgid="423405593476300918">"Zasebni prostor lahko odklenete s prstnim odtisom. Zaradi varnosti ta možnost zahteva uporabo nadomestnega načina zaklepanja."</string>
     <string name="private_space_choose_your_pin_header" msgid="4560802934975898265">"Nastavite kodo PIN za svoj zasebni prostor"</string>
     <string name="private_space_choose_your_password_header" msgid="7660259341095044434">"Nastavite geslo za svoj zasebni prostor"</string>
@@ -800,7 +800,7 @@
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Izberite zaklepanje zaslona"</string>
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Izbira novega zaklepanja zaslona"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Izbira zaklepanja za delovne aplikacije"</string>
-    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Izbira novega zaklepanja za službo"</string>
+    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Novo zaklep. za del. profil"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Zaradi večje varnosti nastavite nadomestni način zaklepanja zaslona."</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Izberite nadomestni način zaklepanja zaslona."</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Nastavite ločeno zaklepanje za delovni profil."</string>
@@ -1619,8 +1619,8 @@
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Vnesite kodo PIN kartice SIM"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Na voljo imate še # poskus}one{Na voljo imate še # poskus}two{Na voljo imate še # poskusa}few{Na voljo imate še # poskuse}other{Na voljo imate še # poskusov}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Če želite nadaljevati, vnesite kodo PIN za kartico SIM (še # poskus).}one{Če želite nadaljevati, vnesite kodo PIN za kartico SIM (še # poskus).}two{Če želite nadaljevati, vnesite kodo PIN za kartico SIM (še # poskusa).}few{Če želite nadaljevati, vnesite kodo PIN za kartico SIM (še # poskusi).}other{Če želite nadaljevati, vnesite kodo PIN za kartico SIM (še # poskusov).}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Vnesite novo kodo PIN za kartico SIM"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Znova vnesite novo kodo PIN za kartico SIM"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Vnesite nov PIN za kartico SIM"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Znova vnesite nov PIN za SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Vnesite trenutni PIN za SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Prva reža za kartico SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Druga reža za kartico SIM"</string>
@@ -1953,7 +1953,7 @@
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"Nastavitev kode PIN za službo"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"Nastavite vzorec"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"Za večjo varnost nastavite vzorec za odklepanje naprave."</string>
-    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"Nastavitev vzorca za službo"</string>
+    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"Nastavitev vzorca za del. profil"</string>
     <string name="lockpassword_choose_your_password_header_for_fingerprint" msgid="3167261267229254090">"Nastavite geslo za prstni odtis"</string>
     <string name="lockpassword_choose_your_pattern_header_for_fingerprint" msgid="4707788269512303400">"Nastavite vzorec za prstni odtis"</string>
     <string name="lockpassword_choose_your_pin_message" msgid="7230665212172041837">"Zaradi varnosti nastavite kodo PIN."</string>
@@ -1981,9 +1981,9 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Ste pozabili geslo?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Ste pozabili vzorec?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Ste pozabili svoj PIN?"</string>
-    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Če želite nadaljevati, vnesite kodo PIN"</string>
-    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Če želite nadaljevati, vnesite geslo"</string>
-    <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Z vzorcem potrdite svojo identiteto"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Če želite nadaljevati, vnesite kodo PIN."</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Če želite nadaljevati, vnesite geslo."</string>
+    <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Z vzorcem potrdite svojo identiteto."</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"S kodo PIN potrdite svojo identiteto"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Z geslom potrdite svojo identiteto"</string>
     <string name="lockpassword_confirm_your_pattern_generic_profile" msgid="2552062474449423029">"Z vzorcem za delovni profil potrdite svojo identiteto"</string>
@@ -2023,7 +2023,7 @@
     <string name="lockpattern_recording_inprogress" msgid="7268008332694009191">"Ko končate, dvignite prst."</string>
     <string name="lockpattern_recording_inprogress_click" msgid="8502597789237564270">"Povežite vsaj toliko pik: <xliff:g id="NUMBER">%d</xliff:g>"</string>
     <string name="lockpattern_recording_incorrect_too_short" msgid="3351522018450593723">"Povežite vsaj toliko pik: <xliff:g id="NUMBER">%d</xliff:g>. Poskusite znova."</string>
-    <string name="lockpattern_pattern_entered_header" msgid="7709618312713127249">"Vzorec je shranjen."</string>
+    <string name="lockpattern_pattern_entered_header" msgid="7709618312713127249">"Vzorec je shranjen"</string>
     <string name="lockpattern_need_to_confirm" msgid="6489499109451714360">"Znova narišite vzorec, da ga potrdite."</string>
     <string name="lockpattern_pattern_confirmed_header" msgid="2969990617475456153">"Vaš novi vzorec za odklepanje."</string>
     <string name="lockpattern_confirm_button_text" msgid="6122815520373044089">"Potrdi"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Več o omrežnih varnostnih dogodkih"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Varnostne informacije operaterja <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"To je pregled šifriranih šifer za trenutno povezavo prek te kartice SIM. Če povezava z določeno generacijo omrežja ni bila nikoli vzpostavljena, šifre morda niso navedene."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Podrobnosti o šifriranju in preverjanju celovitosti za trenutno povezavo s kartico SIM. Prikazane so samo povezave, vzpostavljene od zadnjega vnovičnega zagona."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Šifriranje 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Šifriranje 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Šifriranje 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Časovnica varnosti omrežja"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"V povezavah z mobilnim omrežjem so bili zaznani varnostni dogodki."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Vse kartice SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Sumljivo beleženje neznanega identifikatorja"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Sumljivo beleženje številke IMSI"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Sumljivo beleženje številke IMEI"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Sumljivo beleženje identifikatorja SUCI"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Neznan identifikator je zabeležen"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Številka IMSI je zabeležena"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Številka IMEI je zabeležena"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Identifikator SUCI je zabeležen"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Povezano z nešifriranim omrežjem"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Znižanje varnostne ravni omrežja"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Znižanje varnostne ravni omrežja na 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Znižanje varnostne ravni omrežja na 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Znižanje varnostne ravni omrežja na 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Zaklep telekomunikacijskega stolpa"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Blokiranje mobilne storitve"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Sumljivo delovanje telekomunikacijskega stolpa"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Motenje omrežja"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Spremljanje lokacije"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Nepreverjeno sporočilo SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Nepreverjeno nujno opozorilo"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"– ni več zaznano."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"– zaznano."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"– zaznano in blokirano."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"– zaznano in preprečeno."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"– zaznano in preprečeno."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Zaznano je znižanje varnostne ravni omrežja"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Znižanje varnostne ravni omrežja ni več zaznano"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Zaznano in blokirano je znižanje varnostne ravni omrežja"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Zaznano in preprečeno je znižanje varnostne ravni omrežja"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Zaznano in odpravljeno je znižanje varnostne ravni omrežja"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Zaznano je znižanje varnostne ravni omrežja na 2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Znižanje varnostne ravni omrežja na 2G ni več zaznano"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Zaznano in blokirano je znižanje varnostne ravni omrežja na 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Zaznano in preprečeno je znižanje varnostne ravni omrežja na 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Zaznano in odpravljeno je znižanje varnostne ravni omrežja na 2G"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Zaznano je znižanje varnostne ravni omrežja na 3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Znižanje varnostne ravni omrežja na 3G ni več zaznano"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Zaznano in blokirano je znižanje varnostne ravni omrežja na 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Zaznano in preprečeno je znižanje varnostne ravni omrežja na 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Zaznano in odpravljeno je znižanje varnostne ravni omrežja na 3G"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Zaznano je znižanje varnostne ravni omrežja na 4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Znižanje varnostne ravni omrežja na 4G ni več zaznano"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Zaznano in blokirano je znižanje varnostne ravni omrežja na 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Zaznano in preprečeno je znižanje varnostne ravni omrežja na 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Zaznano in odpravljeno je znižanje varnostne ravni omrežja na 4G"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Zaznan je zaklep telekomunikacijskega stolpa"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Zaklep telekomunikacijskega stolpa ni več zaznan"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Zaznan in blokiran je zaklep telekomunikacijskega stolpa"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Zaznan in preprečen je zaklep telekomunikacijskega stolpa"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Zaznan in odpravljen je zaklep telekomunikacijskega stolpa"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Zaznano je blokiranje mobilne storitve"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blokiranje mobilne storitve ni več zaznano"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Zaznano in blokirano je blokiranje mobilne storitve"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Zaznano in preprečeno je blokiranje mobilne storitve"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Zaznano in odpravljeno je blokiranje mobilne storitve"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Zaznano je sumljivo delovanje telekomunikacijskega stolpa"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Sumljivo delovanje telekomunikacijskega stolpa ni več zaznano"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Zaznano in blokirano je sumljivo delovanje telekomunikacijskega stolpa"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Zaznano in preprečeno je sumljivo delovanje telekomunikacijskega stolpa"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Zaznano in odpravljeno je sumljivo delovanje telekomunikacijskega stolpa"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Zaznano je motenje omrežja"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Motenje omrežja ni več zaznano"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Zaznano in blokirano je motenje omrežja"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Zaznano in preprečeno je motenje omrežja"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Zaznano in odpravljeno je motenje omrežja"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Zaznano je spremljanje lokacije"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Spremljanje lokacije ni več zaznano"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Zaznano in blokirano je spremljanje lokacije"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Zaznano in preprečeno je spremljanje lokacije"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Zaznano in odpravljeno je spremljanje lokacije"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Zaznano je nepreverjeno sporočilo SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Nepreverjeno sporočilo SMS ni več zaznano"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Zaznano in blokirano je nepreverjeno sporočilo SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Zaznano in preprečeno je nepreverjeno sporočilo SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Zaznano in odpravljeno je nepreverjeno sporočilo SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Zaznano je nepreverjeno nujno opozorilo"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Nepreverjeno nujno opozorilo ni več zaznano"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Zaznano in blokirano je nepreverjeno nujno opozorilo"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Zaznano in preprečeno je nepreverjeno nujno opozorilo"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Zaznano in odpravljeno je nepreverjeno nujno opozorilo"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Ni nedavnih varnostnih dogodkov"</string>
     <string name="today" msgid="4745902324209127449">"Danes"</string>
     <string name="yesterday" msgid="1333394122332676491">"Včeraj"</string>
@@ -3544,7 +3580,7 @@
     <string name="vpn_forget_long" msgid="729132269203870205">"Pozabi omrežje VPN"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"Želite zamenjati obstoječe omrežje VPN?"</string>
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"Ali želite, da je omrežje VPN stalno vklopljeno?"</string>
-    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Ko je ta nastavitev vklopljena, ne boste imeli internetne povezave, dokler se ne vzpostavi povezava z omrežjem VPN."</string>
+    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Ko je ta nastavitev vklopljena, ne boste imeli internetne povezave, dokler se ne vzpostavi povezava z VPN-jem."</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"Vaše obstoječe omrežje VPN bo zamenjano in ne boste imeli internetne povezave, dokler se ne vzpostavi povezava z omrežjem VPN."</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"S stalno vklopljenim omrežjem VPN ste že povezani. Če se povežete z drugim, bo obstoječe omrežje VPN zamenjano in stalno vklopljeni način se bo izklopil."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Z omrežjem VPN ste že povezani. Če se povežete z drugim, bo obstoječe omrežje VPN zamenjano."</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Upravitelj dovoljenj"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Posodobitve deljenja podatkov o lokaciji"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Pregled aplikacij s spremembami v načinu deljenja vaših lokacijskih podatkov."</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agenti"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agenti, ki lahko dostopajo do informacij ali izvajajo dejanja v aplikacijah"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Avtomatizacija"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 dovoljenih aplikacij}=1{Ena dovoljena aplikacija}one{# dovoljena aplikacija}two{# dovoljeni aplikaciji}few{# dovoljene aplikacije}other{# dovoljenih aplikacij}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Zasebno računsko jedro"</string>
@@ -6382,7 +6416,7 @@
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"Za poslušanje pretočnega predvajanja <xliff:g id="STREAM_NAME">%1$s</xliff:g> lahko druge osebe povežejo združljive slušalke s svojo napravo Android. Nato lahko optično preberejo to kodo QR."</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Poslušanje oddajanja Auracast"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"Izklopite deljenje zvoka, če želite poiskati pretočna predvajanja zvoka"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Iskanje pretočnega predvajanja zvoka"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Iskanje zvočnega toka"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Poslušajte napravo, ki deli zvok, ali oddajanje Auracast v bližini."</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Vaša naprava za zvok"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Povežite združljive slušalke"</string>

@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Сазнајте више о безбедносним догађајима на мрежи"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> безбедносне информације"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ово је преглед алгоритама за шифровање за тренутну везу преко овог SIM-а. Ако веза помоћу одређене генерације мреже никада није успостављена, шифре можда недостају."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Детаљи о шифровању и верификацији интегритета за актуелну SIM везу. Приказују се само везе успостављене од последњег рестартовања."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G шифровање"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G шифровање"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G шифровање"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Хронологија безбедности на мрежи"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Безбедносни догађаји откривени на везама са мобилном мрежом."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Све SIM картице"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Сумњиво непознато евидентирање"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Сумњиво евидентирање IMSI-ја"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Сумњиво евидентирање IMEI-ја"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Сумњиво евидентирање SUCI-ја"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Непознато је евидентирано"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI је евидентиран"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI је евидентиран"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI је евидентиран"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Повезани сте на нешифровану мрежу"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Прелазак на нижу верзију мреже"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Прелазак на нижу 2G верзију мреже"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Прелазак на нижу 3G верзију мреже"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Прелазак на нижу 4G верзију мреже"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Закључавање мобилног репетитора"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Блокирање мобилне услуге"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Сумњива активност мобилног репетитора"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Ометање мреже"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Праћење локације"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Неверификован SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Непотврђено упозорење о хитном случају"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"више се не открива."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"откривено."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"откривено и блокирано."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"откривено и избегнуто."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"откривено и избегнуто."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%2$s %1$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Откривен је прелазак на нижу верзију мреже"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Прелазак на нижу верзију мреже више није откривен"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Откривен је и блокиран прелазак на нижу верзију мреже"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Откривен је и избегнут прелазак на нижу верзију мреже"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Откривен је и решен прелазак на нижу верзију мреже"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Откривен је прелазак на нижу 2G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Прелазак на нижу 2G верзију мреже више није откривен"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Откривен је и блокиран прелазак на нижу 2G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Откривен је и избегнут прелазак на нижу 2G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Откривен је и решен прелазак на нижу 2G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Откривен је прелазак на нижу 3G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Прелазак на нижу 3G верзију мреже више није откривен"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Откривен је и блокиран прелазак на нижу 3G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Откривен је и избегнут прелазак на нижу 3G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Откривен је и решен прелазак на нижу 3G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Откривен је прелазак на нижу 4G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Прелазак на нижу 4G верзију мреже више није откривен"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Откривен је и блокиран прелазак на нижу 4G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Откривен је и избегнут прелазак на нижу 4G верзију мреже"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Откривен је и решен прелазак на нижу 4G верзију мреже"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Откривено је закључавање мобилног репетитора"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Закључавање мобилног репетитора више није откривено"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Откривено је и блокирано закључавање мобилног репетитора"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Откривено је и избегнуто закључавање мобилног репетитора"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Откривено је и решено закључавање мобилног репетитора"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Откривено је блокирање мобилне услуге"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Блокирање мобилне услуге више није откривено"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Откривено је и блокирано блокирање мобилне услуге"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Откривено је и избегнуто блокирање мобилне услуге"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Откривено је и решено блокирање мобилне услуге"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Откривена је сумњива активност мобилног репетитора"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Сумњива активност мобилног репетитора више није откривена"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Откривена је и блокирана сумњива активност мобилног репетитора"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Откривена је и избегнута сумњива активност мобилног репетитора"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Откривена је и решена сумњива активност мобилног репетитора"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Откривено је ометање мреже"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Ометање мреже више није откривено"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Откривено је и блокирано ометање мреже"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Откривено је и избегнуто ометање мреже"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Откривено је и решено ометање мреже"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Откривено је праћење локације"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Праћење локације више није откривено"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Откривено је и блокирано праћење локације"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Откривено је и избегнуто праћење локације"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Откривено је и решено праћење локације"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Откривен је неверификован SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Неверификован SMS више није откривен"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Откривен је и блокиран неверификован SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Откривен је и избегнут неверификован SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Откривен је и решен неверификован SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Откривено је непотврђено упозорење о хитном случају"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Непотврђено упозорење о хитном случају више није откривено"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Откривено је и блокирано непотврђено упозорење о хитном случају"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Откривено је и избегнуто непотврђено упозорење о хитном случају"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Откривено је и решено непотврђено упозорење о хитном случају"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Нема недавних безбедносних догађаја"</string>
     <string name="today" msgid="4745902324209127449">"Данас"</string>
     <string name="yesterday" msgid="1333394122332676491">"Јуче"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Менаџер дозвола"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Ажурирања дељења података за локацију"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Прегледајте апликације које су промениле начин на који могу да деле податке о локацији"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Агенти"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Агенти који могу да приступају информацијама или предузимају радње у апликацијама"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Аутоматизација"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Дозвољено је 0 апликација}=1{Дозвољена је 1 апликација}one{Дозвољена је # апликација}few{Дозвољене су # апликације}other{Дозвољено је # апликација}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Приватно рачунско језгро"</string>

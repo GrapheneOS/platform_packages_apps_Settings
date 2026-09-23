@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"מידע על אירועי אבטחה ברשת"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"‏‫%1$s עד %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"פרטי האבטחה של <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"‏זוהי סקירה כללית של הצפנות הנתונים בחיבור הנוכחי דרך כרטיס ה-SIM הזה. אם לא נוצר מעולם חיבור באמצעות דור מסוים של רשת, יכול להיות שחסרות הצפנות."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"‏פרטי ההצפנה ואימות התקינות של החיבור הנוכחי לכרטיס ה-SIM. מוצגים רק חיבורים שנוצרו מאז ההפעלה מחדש האחרונה."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"‏הצפנה ברשתות 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"‏הצפנה ברשתות 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"‏הצפנה ברשתות 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ציר הזמן של אבטחת הרשת"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"זוהו אירועי אבטחה בחיבורים שלך לרשת הסלולרית."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"‏כל כרטיסי ה-SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"רישום חשוד לא ידוע"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"‏נרשם IMSI חשוד"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"‏נרשם IMEI חשוד"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"‏נרשם SUCI חשוד"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"נרשם מזהה לא ידוע"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"‏ה-IMSI נרשם"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"‏ה-IMEI נרשם"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"‏ה-SUCI נרשם"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"יש חיבור לרשת לא מוצפנת"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"שנמוך מאולץ של הרשת"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"‏שנמוך מאולץ לרשת 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"‏שנמוך מאולץ לרשת 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"‏שנמוך מאולץ לרשת 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"נעילה של מגדל תקשורת"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"חסימת שירות סלולרי"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"פעילות חשודה של מגדל תקשורת"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"הפרעות ברשת"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"מעקב אחרי מיקום"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"‏‫SMS לא מאומת"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"התרעה על מקרה חירום שלא אומתה"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">": לא מזוהה יותר."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"‫: מזוהה."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"‫: בוצעו זיהוי וחסימה."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"‫: בוצעו זיהוי ומניעה."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"‫: בוצעו זיהוי ומניעה."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"זוהה שנמוך מאולץ של הרשת"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"המערכת כבר לא מזהה שנמוך מאולץ של הרשת"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"זוהה ונחסם שנמוך מאולץ של הרשת"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"זוהה ונמנע שנמוך מאולץ של הרשת"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"זוהה שנמוך מאולץ של הרשת והבעיה נפתרה"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"‏זוהה שנמוך מאולץ לרשת 2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"‏המערכת כבר לא מזהה שנמוך מאולץ לרשת 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"‏זוהה ונחסם שנמוך מאולץ לרשת 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"‏זוהה ונמנע שנמוך מאולץ לרשת 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"‏זוהה שנמוך מאולץ לרשת 2G והבעיה נפתרה"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"‏זוהה שנמוך מאולץ לרשת 3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"‏המערכת כבר לא מזהה שנמוך מאולץ לרשת 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"‏זוהה ונחסם שנמוך מאולץ לרשת 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"‏זוהה ונמנע שנמוך מאולץ לרשת 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"‏זוהה שנמוך מאולץ לרשת 3G והבעיה נפתרה"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"‏זוהה שנמוך מאולץ לרשת 4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"‏המערכת כבר לא מזהה שנמוך מאולץ לרשת 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"‏זוהה ונחסם שנמוך מאולץ לרשת 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"‏זוהה ונמנע שנמוך מאולץ לרשת 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"‏זוהה שנמוך מאולץ לרשת 4G והבעיה נפתרה"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"זוהתה נעילה של מגדל תקשורת"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"המערכת כבר לא מזהה נעילה של מגדל תקשורת"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"זוהתה ונחסמה נעילה של מגדל תקשורת"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"זוהתה ונמנעה נעילה של מגדל תקשורת"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"זוהתה נעילה של מגדל תקשורת והבעיה נפתרה"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"זוהתה חסימה של השירות הסלולרי"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"המערכת כבר לא מזהה חסימה של השירות הסלולרי"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"זוהתה ונעצרה חסימה של השירות הסלולרי"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"זוהתה ונמנעה חסימה של השירות הסלולרי"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"זוהתה חסימה של השירות הסלולרי והבעיה נפתרה"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"זוהתה פעילות חשודה של מגדל תקשורת"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"המערכת כבר לא מזהה פעילות חשודה של מגדל תקשורת"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"זוהתה ונחסמה פעילות חשודה של מגדל תקשורת"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"זוהתה פעילות חשודה של מגדל תקשורת והניסיון נמנע"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"זוהתה פעילות חשודה של מגדל תקשורת והבעיה נפתרה"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"זוהתה הפרעה ברשת"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"המערכת כבר לא מזהה הפרעה ברשת"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"הפרעה ברשת זוהתה ונחסמה"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"הפרעה ברשת זוהתה ונמנעה"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"הפרעה ברשת זוהתה ונפתרה"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"זוהה מעקב אחרי המיקום"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"המערכת כבר לא מזהה מעקב אחרי המיקום"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"זוהה ונחסם מעקב אחרי המיקום"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"זוהה ונמנע מעקב אחרי המיקום"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"זוהה מעקב אחרי המיקום והבעיה נפתרה"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"‏זוהתה הודעת SMS לא מאומתת"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"‏המערכת כבר לא מזהה הודעות SMS לא מאומתות"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"‏זוהתה ונחסמה הודעת SMS לא מאומתת"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"‏זוהתה ונמנעה הודעת SMS לא מאומתת"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"‏זוהתה הודעת SMS לא מאומתת והבעיה נפתרה"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"זוהתה התרעה לא מאומתת על מקרה חירום"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"המערכת כבר לא מזהה התרעה לא מאומתת על מקרה חירום"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"זוהתה ונחסמה התרעה לא מאומתת על מקרה חירום"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"זוהתה ונמנעה התרעה לא מאומתת על מקרה חירום"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"זוהתה התרעה לא מאומתת על מקרה חירום והבעיה נפתרה"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"אין אירועי אבטחה מהזמן האחרון"</string>
     <string name="today" msgid="4745902324209127449">"היום"</string>
     <string name="yesterday" msgid="1333394122332676491">"אתמול"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"מנהל הרשאות"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"עדכונים לגבי שיתוף נתוני מיקום"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"בדיקת אפליקציות ששינו את האופן שבו הן עשויות לשתף את נתוני המיקום"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"סוכנים"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"סוכנים שיכולים לגשת למידע או לבצע פעולות באפליקציות"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"פעולות אוטומטיות"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{אין אפליקציות עם הרשאה}=1{אפליקציה אחת קיבלה הרשאה}one{‫# אפליקציות קיבלו הרשאה}two{‫# אפליקציות קיבלו הרשאה}other{‫# אפליקציות קיבלו הרשאה}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -6722,7 +6756,7 @@
     <string name="associated_device_title" msgid="846877069350712209">"מכשירים נלווים"</string>
     <string name="associated_devices_summary" msgid="4286726434566736766">"שליטה בתכונות כמו משימות אוטומטיות במסך"</string>
     <string name="associated_device_screen_automation_title" msgid="3515602289652448224">"משימות אוטומטיות במסך במכשירים מקושרים אחרים"</string>
-    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"‏מתן הרשאה לאוטומציה בעזרת AI בהתאם להקשר"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4262343074306587688">"‏אישור לאוטומציה בעזרת AI בהתאם להקשר"</string>
     <string name="associated_device_screen_automation_subtitle" msgid="5102973360236426289">"‏מתן הרשאה לעוזרים אישיים מבוססי-AI ב-<xliff:g id="REMOTE_DEVICE_NAME">%1$s</xliff:g> לבצע משימות ב-<xliff:g id="LOCAL_DEVICE_NAME">%2$s</xliff:g> כשהוא נעול"</string>
     <string name="associated_device_proactive_assistance_title" msgid="2087322568845777424">"הצעות שימושיות"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"סנכרון נתוני ההקשר לשירותים בהתאמה אישית"</string>

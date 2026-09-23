@@ -843,7 +843,7 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"पॅटर्न"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"पिन"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"पासवर्ड"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"स्क्रीन लॉक काढायचा?"</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"स्क्रीन लॉक काढायचे?"</string>
     <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"तुम्ही तुमचे स्क्रीन लॉक काढून टाकल्यास, तुमचा डेटा ॲक्सेस करणे इतरांसाठी सोपे होऊ शकते.\n\nऑथेंटिकेशनची आवश्यकता असलेली वैशिष्ट्ये आणि ॲप्स कदाचित योग्यरीत्या काम करणार नाहीत. यामध्ये चोरीपासून संरक्षण, तुमचे वॉलेट किंवा संपर्करहित पद्धतीने पेमेंट करणे यांचा समावेश असू शकतो."</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"तुम्ही तुमचे स्क्रीन लॉक काढून टाकल्यास, फेस अनलॉक बंद केले जाईल. यामुळे तुमचा डेटा ॲक्सेस करणे इतरांसाठी सोपे होऊ शकते.\n\nचोरीपासून संरक्षण, तुमचे वॉलेट किंवा संपर्करहित पद्धतीने पेमेंट करणे यांसारखी ऑथेंटिकेशनची आवश्यकता असलेली वैशिष्ट्ये आणि ॲप्स कदाचित योग्यरीत्या काम करणार नाहीत."</string>
     <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"तुम्ही तुमचे स्क्रीन लॉक काढून टाकल्यास, फिंगरप्रिंट अनलॉक बंद केले जाईल. यामुळे तुमचा डेटा ॲक्सेस करणे इतरांसाठी सोपे होऊ शकते.\n\nचोरीपासून संरक्षण, तुमचे वॉलेट किंवा संपर्करहित पद्धतीने पेमेंट करणे यांसारखी ऑथेंटिकेशनची आवश्यकता असलेली वैशिष्ट्ये आणि ॲप्स कदाचित योग्यरीत्या काम करणार नाहीत."</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"नेटवर्क सुरक्षेशी संबंधित इव्हेंटबद्दल जाणून घ्या"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> सुरक्षेसंबंधित माहिती"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"या सिमवरील सद्य कनेक्शनसाठी एन्क्रिप्शन सायफरचे हे अवलोकन आहे. विशिष्ट नेटवर्क जनरेशन वापरून कनेक्शन कधीही स्थापित केले नसल्यास, सायफर उपलब्ध नसू शकतात."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"तुमच्या सद्य सिम कनेक्शनसाठी एन्क्रिप्शन आणि इंटेग्रिटी पडताळणीचे तपशील. तुम्ही शेवटचे रीस्टार्ट केल्यापासून केलेली कनेक्शनच दाखवली जातात."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G एन्क्रिप्शन"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G एन्क्रिप्शन"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G एन्क्रिप्शन"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"नेटवर्क सुरक्षेची टाइमलाइन"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"तुमच्या मोबाइल नेटवर्क कनेक्शनवर सुरक्षा इव्हेंट आढळले आहेत."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"सर्व सिम"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"संशयास्पद अज्ञात रेकॉर्डिंग"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"संशयास्पद IMSI रेकॉर्डिंग"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"संशयास्पद IMEI रेकॉर्डिंग"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"संशयास्पद SUCI रेकॉर्डिंग"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"अज्ञात रेकॉर्ड केले आहे"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI रेकॉर्ड केला आहे"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI रेकॉर्ड केला आहे"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI रेकॉर्ड केला आहे"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"एन्क्रिप्ट न केलेल्या नेटवर्कशी कनेक्ट केले आहे"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"नेटवर्क डाउनग्रेड करणे"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"नेटवर्क 2G वर डाउनग्रेड करणे"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"नेटवर्क 3G वर डाउनग्रेड करणे"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"नेटवर्क 4G डाउनग्रेड करणे"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"सेल टॉवर लॉक"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"मोबाइल सेवा ब्लॉक करणे"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"संशयास्पद सेल टॉवर अ‍ॅक्टिव्हिटी"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"नेटवर्कमधील व्यत्यय"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"स्थान ट्रॅकिंग"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"पडताळणी न केलेला एसएमएस"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"पडताळणी न केलेला आणीबाणी इशारा"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"आता डिटेक्ट केले जात नाही."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"डिटेक्ट केले आहे."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"डिटेक्ट केले आहे आणि ब्लॉक केले आहे."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"डिटेक्ट केले आहे आणि टाळले आहे."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"डिटेक्ट केले आहे आणि टाळले आहे."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"नेटवर्क डाउनग्रेड करणे डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"नेटवर्क डाउनग्रेड करणे यापुढे डिटेक्ट केले जाणार नाही"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"नेटवर्क डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"नेटवर्क डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते टाळले आहे"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"नेटवर्क डाउनग्रेड केल्याचे डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"नेटवर्क 2G वर डाउनग्रेड केल्याचे डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"नेटवर्क 2G वर डाउनग्रेड केल्याचे यापुढे डिटेक्ट केले जाणार नाही"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"नेटवर्क 2G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"नेटवर्क 2G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते टाळले आहे"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"नेटवर्क 2G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"नेटवर्क 3G वर डाउनग्रेड केल्याचे डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"नेटवर्क 3G वर डाउनग्रेड केल्याचे यापुढे डिटेक्ट केले जाणार नाही"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"नेटवर्क 3G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"नेटवर्क 3G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते टाळले आहे"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"नेटवर्क 3G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"नेटवर्क 4G वर डाउनग्रेड डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"नेटवर्क 4G वर डाउनग्रेड केल्याचे यापुढे डिटेक्ट केले जाणार नाही"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"नेटवर्क 4G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"नेटवर्क 4G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते टाळले आहे"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"नेटवर्क 4G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"सेल टॉवर लॉक डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"सेल टॉवर लॉक यापुढे डिटेक्ट केले जाणार नाही"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"सेल टॉवर लॉक डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"सेल टॉवर लॉक डिटेक्ट केले असून, ते टाळले आहे"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"सेल टॉवर लॉक डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"मोबाइल सेवा ब्लॉक केल्याचे डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"मोबाइल सेवा ब्लॉक करणे यापुढे डिटेक्ट केले जाणार नाही"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"मोबाइल सेवा ब्लॉक केल्याचे डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"मोबाइल सेवा ब्लॉक केल्याचे डिटेक्ट केले असून, ते टाळले आहे"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"मोबाइल सेवा ब्लॉक केल्याचे डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"संशयास्पद सेल टॉवर अ‍ॅक्टिव्हिटी डिटेक्ट केली आहे"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"संशयास्पद सेल टॉवर अ‍ॅक्टिव्हिटी यापुढे डिटेक्ट केली जाणार नाही"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"संशयास्पद सेल टॉवर अ‍ॅक्टिव्हिटी डिटेक्ट केली असून, ती ब्लॉक केली आहे"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"संशयास्पद सेल टॉवर अ‍ॅक्टिव्हिटी डिटेक्ट केली असून, ती टाळली आहे"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"संशयास्पद सेल टॉवर अ‍ॅक्टिव्हिटी डिटेक्ट केली असून, तिचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"नेटवर्कमध्ये अडथळे डिटेक्ट केले आहेत"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"नेटवर्कमध्ये आता कोणतेही अडथळे डिटेक्ट केलेले नाहीत"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"नेटवर्कमध्ये अडथळे डिटेक्ट केले असून, ते ब्लॉक केले आहेत"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"नेटवर्कमध्ये अडथळे डिटेक्ट केले असून, ते टाळले आहेत"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"नेटवर्कमध्ये अडथळे डिटेक्ट केले असून, त्यांचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"स्थान ट्रॅकिंग डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"स्थान ट्रॅकिंग यापुढे डिटेक्ट केले जाणार नाही"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"स्थान ट्रॅकिंग डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"स्थान ट्रॅकिंग डिटेक्ट केले असून, ते टाळले आहे"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"स्थान ट्रॅकिंग डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"पडताळणी न केलेला एसएमएस डिटेक्ट केला आहे"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"पडताळणी न केलेला एसएमएस यापुढे डिटेक्ट केला जाणार नाही"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"पडताळणी न केलेला एसएमएस डिटेक्ट केला असून, तो ब्लॉक केला आहे"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"पडताळणी न केलेला एसएमएस डिटेक्ट केला असून, तो टाळला आहे"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"पडताळणी न केलेला एसएमएस डिटेक्ट केला असून, त्याचे निराकरण केले आहे"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"पडताळणी न केलेला आणीबाणी इशारा डिटेक्ट केला आहे"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"पडताळणी न केलेला आणीबाणी इशारा यापुढे डिटेक्ट केला जाणार नाही"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"पडताळणी न केलेला आणीबाणी इशारा डिटेक्ट केला असून, तो ब्लॉक केला आहे"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"पडताळणी न केलेला आणीबाणी इशारा डिटेक्ट केला असून, तो टाळला आहे"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"पडताळणी न केलेला आणीबाणी इशारा डिटेक्ट केला असून, त्याचे निराकरण केले"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"अलीकडील कोणतेही सुरक्षा इव्हेंट नाहीत"</string>
     <string name="today" msgid="4745902324209127449">"आज"</string>
     <string name="yesterday" msgid="1333394122332676491">"काल"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"परवानगी व्यवस्थापक"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"स्थानासाठी डेटा शेअरिंगसंबंधित अपडेट"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ज्या अ‍ॅप्सनी तुमचा स्थान डेटा शेअर करण्याची त्यांची पद्धत बदलली अशा अ‍ॅप्सचे पुनरावलोकन करा"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"एजंट"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"या अ‍ॅप्समधील माहिती अ‍ॅक्सेस करू शकणारे आणि कृती करू शकणारे एजंट"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"ऑटोमेशन"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{० ॲपना अनुमती दिली आहे}=1{१ ॲपला अनुमती दिली आहे}other{# ॲपना अनुमती दिली आहे}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -6697,7 +6731,7 @@
     <string name="auracast_mic_title" msgid="2015331236629572453">"व्हॉइस ब्रॉडकास्ट"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"तुमच्या डिव्हाइसचा मायक्रोफोन वापरून जवळपासच्या वापरकर्त्यांना तुमचा आवाज ब्रॉडकास्ट करा"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"खाजगी चॅनल"</string>
-    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"हे सुरू केल्यामुळे वापरकर्त्यांना पासवर्ड एंटर करावा लागेल"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"हे सुरू करण्यासाठी वापरकर्त्यांना पासवर्ड एंटर करावा लागेल"</string>
     <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"ब्रॉडकास्टचे नाव"</string>
     <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"ब्रॉडकास्टचे नाव साफ करा"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"पासवर्ड"</string>

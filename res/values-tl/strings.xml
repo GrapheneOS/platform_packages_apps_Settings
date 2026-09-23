@@ -393,7 +393,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"I-lock pagkatapos mag-time out ng screen"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pagkatapos mag-time out"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Pagkatapos na pagkatapos mag-time out, maliban kung pinapanatiling naka-unlock ng <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pagkatapos mag-time out, maliban kung pinapanatiling naka-unlock ng <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pagkatapos mag-time out, maliban na lang kung pinapanatiling naka-unlock ng <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Magdagdag ng text sa lock screen"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Wala"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Hal., Android ni Joe."</string>
@@ -668,7 +668,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Privacy"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Profile sa trabaho"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Pribadong space"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"Gumawa ng hiwalay na space para mag-hide ng mga app kahit kapag nagshe-share ng device"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"Gumawa ng hiwalay na space para mag-hide ng mga app kahit kapag nagse-share ng device"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Ilagay ang mga pribadong app sa hiwalay na space na puwede mong itago o i-lock"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Dapat payagan ng administrator ang paggawa ng Pribadong Space at hindi dapat maubos ang limitasyon sa paggawa ng profile"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Na-disable ng administrator ang paggawa ng Pribadong Space"</string>
@@ -752,7 +752,7 @@
     <string name="private_space_retry_summary" msgid="1920444015972648774">"Mag-sign in sa isang account na gagamitin sa iyong pribadong space"</string>
     <string name="private_space_skip_login_label" msgid="7078019409056628192">"Huwag muna"</string>
     <string name="private_space_continue_login_label" msgid="7779965766333065391">"Magpatuloy"</string>
-    <string name="private_space_lock_setup_title" msgid="6541564212199510787">"Pumili ng lock para sa iyong pribadong space"</string>
+    <string name="private_space_lock_setup_title" msgid="6541564212199510787">"Lock ng pribadong space"</string>
     <string name="private_space_lock_setup_description" msgid="423405593476300918">"Puwede mong i-unlock ang iyong pribadong space gamit ang fingerprint mo. Para sa seguridad, kailangan ng backup na lock para sa opsyong ito."</string>
     <string name="private_space_choose_your_pin_header" msgid="4560802934975898265">"Magtakda ng PIN para sa pribadong space"</string>
     <string name="private_space_choose_your_password_header" msgid="7660259341095044434">"Magtakda ng password sa pribadong space"</string>
@@ -798,10 +798,10 @@
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Magdagdag ng fingerprint para ma-unlock"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Pumili ng screen lock"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Pumili ng lock ng screen"</string>
-    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Pumili ng bagong lock ng screen"</string>
+    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Pumili ng new screen lock"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Pumili ng lock para sa app sa trabaho"</string>
-    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Pumili ng bagong lock sa trabaho"</string>
-    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Para sa pinaigting na seguridad, magtakda ng backup na lock ng screen"</string>
+    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Pumili ng bagong work lock"</string>
+    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Para sa karagdagang seguridad, magtakda ng backup na screen lock"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Piliin ang iyong backup na paraan ng pag-lock ng screen"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Magtakda ng hiwalay na lock para sa trabaho"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Kung makalimutan mo ang lock na ito, ipa-reset ito sa iyong IT admin"</string>
@@ -882,7 +882,7 @@
     <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{Dapat maglaman ng kahit # character man lang}one{Hindi dapat bababa sa # character}other{Hindi dapat bababa sa # na character}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{Kung mga numero lang ang ginagamit, dapat ay may kahit man lang 1 digit}one{Kung mga numero lang ang ginagamit, dapat ay may kahit man lang # digit}other{Kung mga numero lang ang ginagamit, dapat ay may kahit man lang # na digit}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{Dapat maglaman ang PIN ng kahit # digit man lang}one{Dapat ay may hindi bababa sa # digit ang PIN}other{Dapat ay may hindi bababa sa # na digit ang PIN}}"</string>
-    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{Dapat may kahit man lang # digit ang PIN, pero inirerekomenda ang {minAutoConfirmLen}-digit PIN para sa dagdag na seguridad}one{Dapat may kahit man lang # digit ang PIN, pero inirerekomenda ang {minAutoConfirmLen}-digit PIN para sa dagdag na seguridad}other{Dapat may kahit man lang # na digit ang PIN, pero inirerekomenda ang {minAutoConfirmLen}-digit PIN para sa dagdag na seguridad}}"</string>
+    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{Dapat may kahit man lang # digit ang PIN, pero inirerekomenda ang {minAutoConfirmLen} (na) digit na PIN para sa karagdagang seguridad}one{Dapat may kahit man lang # digit ang PIN, pero inirerekomenda ang {minAutoConfirmLen} (na) digit na PIN para sa karagdagang seguridad}other{Dapat may kahit man lang # na digit ang PIN, pero inirerekomenda ang {minAutoConfirmLen} (na) digit na PIN para sa karagdagang seguridad}}"</string>
     <string name="lockpassword_password_too_long" msgid="1940345313260498308">"{count,plural, =1{Mas kaunti dapat sa # character}one{Mas kaunti dapat sa # character}other{Mas kaunti dapat sa # na character}}"</string>
     <string name="lockpassword_pin_too_long" msgid="1678212054564388576">"{count,plural, =1{Mas kaunti dapat sa # digit}one{Mas kaunti dapat sa # digit}other{Mas kaunti dapat sa # na digit}}"</string>
     <string name="lockpassword_pin_recently_used" msgid="6650277060998923465">"Hindi pinapayagan ng admin ng device ang paggamit ng kamakailang PIN"</string>
@@ -1552,14 +1552,14 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Mga opsyon sa laki"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Mga opsyon sa istilo"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Mga setting ng pag-lock ng SIM"</string>
-    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Proteksyon sa SIM"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Proteksyon ng SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Pag-lock ng SIM"</string>
-    <string name="sim_protection_title" msgid="5847083181754796539">"Proteksyon sa SIM"</string>
+    <string name="sim_protection_title" msgid="5847083181754796539">"Proteksyon ng SIM"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"Puwede mong protektahan ang iyong SIM sa pamamagitan ng pag-require ng PIN para ma-unlock ito kapag inalis ito sa device na ito"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Hindi maaalis ang eSIM sa device na ito"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Kapag pinrotektahan mo ang iyong SIM card gamit ang PIN, magla-lock ito kapag ni-restart, na-factory reset, o inalis mo ang SIM. Bilang default, awtomatikong ia-unlock ng iyong device ang SIM mo kapag na-unlock mo ang iyong device.\n\nPuwede mo ring piliing manual na i-unlock ang iyong SIM card sa pamamagitan ng paglalagay ng PIN. Available rin ang manual na proteksyon para sa mga eSIM.\n\nAvailable ang emergency na pagtawag kahit naka-lock ang iyong SIM."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"I-lock ang SIM"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Palitan ang PIN ng SIM"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"Baguhin ang PIN ng SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Magtakda ng bagong PIN para sa iyong SIM card"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN ng SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"I-lock ang SIM"</string>
@@ -1570,7 +1570,7 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"PIN ng SIM"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Mag-type ng PIN na 4 hanggang 8 numero"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"Hindi tugma ang mga PIN"</string>
-    <string name="sim_change_succeeded" msgid="2959530013369404100">"Pinalitan ang PIN ng SIM"</string>
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"Nabago ang PIN ng SIM"</string>
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Hindi ma-off ang Pag-lock ng SIM"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Hindi ma-on ang Pag-lock ng SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
@@ -1595,7 +1595,7 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Hindi nakuha ang PIN"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN ng SIM ng <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nHuwag i-share sa kahit na sino ang PIN na ito."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Hindi kailangan ng PIN para magamit ang SIM"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Hindi nagre-require ng PIN para magamit ang SIM"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"I-unlock ang device para ma-unlock ang SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Ilagay ang PIN para i-unlock ang SIM"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Ilagay ang PIN para i-on ang proteksyon ng SIM"</string>
@@ -1620,8 +1620,8 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# pagsubok na lang}one{# pagsubok na lang}other{# na pagsubok na lang}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Ilagay ang iyong PIN ng SIM para magpatuloy (# pagsubok na lang).}one{Ilagay ang iyong PIN ng SIM para magpatuloy (# pagsubok na lang).}other{Ilagay ang iyong PIN ng SIM para magpatuloy (# na pagsubok na lang).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Ilagay ang bagong SIM PIN"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Ilagay ulit ang bagong SIM PIN"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Ilagay ang kasalukuyan mong PIN ng SIM"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Ilagay ulit ang new SIM PIN"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Ilagay ang iyong SIM PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Unang SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Pangalawang SIM card slot"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Na-reset ang PIN ng SIM sa dating PIN"</string>
@@ -1983,7 +1983,7 @@
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Nakalimutan ang iyong PIN?"</string>
     <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Ilagay ang iyong PIN para magpatuloy"</string>
     <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Ilagay ang iyong password para magpatuloy"</string>
-    <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Vine-verify ng iyong pattern na ikaw iyan"</string>
+    <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Vine-verify ng iyong pattern na ikaw ito"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Vine-verify ng iyong PIN na ikaw iyan"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Vine-verify ng iyong password na ikaw iyan"</string>
     <string name="lockpassword_confirm_your_pattern_generic_profile" msgid="2552062474449423029">"Vine-verify ng iyong pattern sa trabaho na ikaw iyan"</string>
@@ -2038,7 +2038,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Gawing nakikita ang pattern ng profile"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Mag-vibrate kapag na-tap"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Instant lock sa power button"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Maliban na lang kung pinanatiling naka-unlock ng <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Maliban na lang kung pinapanatiling naka-unlock ng <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Itakda ang naka-unlock na pattern"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Baguhin ang naka-unlock na pattern"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"Paano kumuha ng isang naka-unlock na pattern"</string>
@@ -3042,7 +3042,7 @@
     <string name="manager_battery_usage_optimized_summary" msgid="1332545476428039900">"Naka-optimize batay sa iyong paggamit. Inirerekomenda para sa karamihan ng mga app."</string>
     <string name="manager_battery_usage_restricted_summary" msgid="8324695640704416905">"Paghigpitan ang paggamit ng baterya habang nasa background. Posibleng hindi gumana ang app gaya ng inaasahan. Posibleng maantala ang mga notification."</string>
     <string name="manager_battery_usage_footer" msgid="2635906573922553766">"Puwedeng maapektuhan ang performance ng isang app kapag binago ang paraan ng paggamit nito sa iyong baterya."</string>
-    <string name="manager_battery_usage_footer_limited" msgid="5180776148877306780">"Nangangailangan ang app na ito ng <xliff:g id="STATE">%1$s</xliff:g> na paggamit ng baterya."</string>
+    <string name="manager_battery_usage_footer_limited" msgid="5180776148877306780">"Nagre-require ang app na ito ng <xliff:g id="STATE">%1$s</xliff:g> na paggamit ng baterya."</string>
     <string name="manager_battery_usage_unrestricted_only" msgid="3646162131339418216">"hindi pinaghihigpitan"</string>
     <string name="manager_battery_usage_optimized_only" msgid="7121785281913056432">"naka-optimize"</string>
     <string name="manager_battery_usage_link_a11y" msgid="374918091821438564">"Matuto pa tungkol sa mga opsyon sa paggamit ng baterya"</string>
@@ -3163,7 +3163,7 @@
     <string name="battery_percentage_description" msgid="2321465139126125541">"Ipakita ang porsyento ng baterya sa status bar"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"Level ng baterya mula noong huling napuno ang baterya"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"Level ng baterya sa huling 24 na oras"</string>
-    <string name="battery_app_usage" msgid="8976453608783133770">"Paggamit ng app mula noong huling napuno ang baterya"</string>
+    <string name="battery_app_usage" msgid="8976453608783133770">"Paggamit ng app matapos huling ma-full charge"</string>
     <string name="battery_app_usage_for_past_24" msgid="1234770810563940656">"Paggamit ng app sa huling 24 na oras"</string>
     <string name="battery_system_usage" msgid="1395943945140097585">"Paggamit ng system mula noong huling napuno ang baterya"</string>
     <string name="battery_system_usage_for_past_24" msgid="3341520273114616263">"Paggamit ng system sa huling 24 na oras"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Alamin ang mga event tungkol sa seguridad ng network"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Impormasyon sa seguridad ng <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ito ang pangkalahatang-ideya ng mga cipher ng pag-encrypt para sa kasalukuyang koneksyon sa SIM na ito. Kung hindi kailanman nakabuo ng koneksyon gamit ang isang partikular na generation ng network, posibleng may mga nawawalang cipher."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Mga detalye ng pag-encrypt at pag-verify ng integrity para sa kasalukuyan mong koneksyon sa SIM. Ang mga koneksyong ginawa lang mula noong huli mong pag-restart ang ipinapakita."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G na pag-encrypt"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G na pag-encrypt"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G na pag-encrypt"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Timeline ng seguridad ng network"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"May mga na-detect na event tungkol sa seguridad sa iyong mga koneksyon sa mobile network."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Lahat ng SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Kahina-hinalang hindi alam na pag-record"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Kahina-hinalang pag-record ng IMSI"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Kahina-hinalang pag-record ng IMEI"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Kahina-hinalang pag-record ng SUCI"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Hindi alam na na-record"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Na-record ang IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Na-record ang IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Na-record ang SUCI"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Nakakonekta sa hindi naka-encrypt na network"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Pag-downgrade ng network"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Pag-downgrade ng network sa 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Pag-downgrade ng network sa 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Pag-downgrade ng network sa 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Lock ng cell tower"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Pag-block ng serbisyo ng cellular"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Kahina-hinalang aktibidad sa cell tower"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Interference sa Network"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Pagsubaybay sa lokasyon"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Hindi na-verify na SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Hindi na-verify na alertong pang-emergency"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"hindi na nade-detect."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"na-detect."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"na-detect at na-block."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"na-detect at naiwasan."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"na-detect at naiwasan."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"May na-detect na pag-downgrade ng network"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Hindi na nade-detect ang pag-downgrade ng network"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"May na-detect at na-block na pag-downgrade ng network"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"May na-detect at naiwasang pag-downgrade ng network"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"May na-detect at nalutas na pag-downgrade ng network"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"May na-detect na pag-downgrade ng network sa 2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Hindi na nade-detect ang pag-downgrade ng network sa 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"May na-detect at na-block ang pag-downgrade ng network sa 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"May na-detect at naiwasan ang pag-downgrade ng network sa 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"May na-detect at nalutas na pag-downgrade ng network sa 2G"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"May na-detect na pag-downgrade ng network sa 3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Hindi na nade-detect ang pag-downgrade ng network sa 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"May na-detect at na-block ang pag-downgrade ng network sa 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"May na-detect at naiwasang pag-downgrade ng network sa 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"May na-detect at nalutas na pag-downgrade ng network sa 3G"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"May na-detect na pag-downgrade ng network sa 4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Hindi na nade-detect ang pag-downgrade ng network sa 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"May na-detect at na-block na pag-downgrade ng network sa 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"May na-detect at naiwasan ang pag-downgrade ng network sa 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"May na-detect at nalutas ang pag-downgrade ng network sa 4G"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"May na-detect na lock ng cell tower"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Hindi na nade-detect ang lock ng cell tower"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"May na-detect at na-block na lock ng cell tower"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"May na-detect at naiwasan na lock ng cell tower"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"May na-detect at nalutas na lock ng cell tower"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"May na-detect na pag-block ng serbisyo ng cellular"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Hindi na nade-detect ang pag-block ng serbisyo ng cellular"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"May na-detect at na-block na pag-block ng serbisyo ng cellular"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"May na-detect at naiwasan ang pag-block ng serbisyo ng cellular"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"May na-detect at nalutas na pag-block ng serbisyo ng cellular"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"May na-detect na kahina-hinalang aktibidad sa cell tower"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Hindi na nade-detect ang kahina-hinalang aktibidad sa cell tower"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"May na-detect at na-block na kahina-hinalang aktibidad sa cell tower"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"May na-detect at naiwasang kahina-hinalang aktibidad sa cell tower"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"May na-detect at nalutas na kahina-hinalang aktibidad sa cell tower"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"May na-detect na interference sa network"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Hindi na nade-detect ang interference sa network"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"May na-detect at na-block na interference sa network"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"May na-detect at naiwasang interference sa network"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"May na-detect at nalutas na interference sa network"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"May na-detect na pagsubaybay sa lokasyon"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Hindi na nade-detect ang pagsubaybay sa lokasyon"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"May na-detect at na-block ang pagsubaybay sa lokasyon"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"May na-detect at naiwasang pagsubaybay sa lokasyon"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"May na-detect at nalutas na pagsubaybay sa lokasyon"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"May na-detect na hindi na-verify na SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Hindi na nade-detect ang hindi na-verify na SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"May na-detect at na-block na hindi na-verify na SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"May na-detect at naiwasang hindi na-verify na SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"May na-detect at nalutas na hindi na-verify na SMS"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"May na-detect na hindi na-verify na alertong pang-emergency"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Hindi na nade-detect ang hindi na-verify na alertong pang-emergency"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"May na-detect at na-block na hindi na-verify na alertong pang-emergency"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"May na-detect at naiwasang hindi na-verify na alertong pang-emergency"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"May na-detect at nalutas na hindi na-verify na alertong pang-emergency"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Walang kamakailang event tungkol sa seguridad"</string>
     <string name="today" msgid="4745902324209127449">"Ngayon"</string>
     <string name="yesterday" msgid="1333394122332676491">"Kahapon"</string>
@@ -3555,14 +3591,14 @@
     <string name="vpn_create" msgid="7546073242936894638">"Idagdag ang profile sa VPN"</string>
     <string name="vpn_menu_edit" msgid="5100387853773792379">"I-edit ang profile"</string>
     <string name="vpn_menu_delete" msgid="4455966182219039928">"I-delete ang profile"</string>
-    <string name="vpn_menu_lockdown" msgid="5284041663859541007">"Always-on VPN"</string>
+    <string name="vpn_menu_lockdown" msgid="5284041663859541007">"VPN na palaging naka-on"</string>
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"Walang naidagdag na VPN"</string>
     <string name="vpn_always_on_summary" msgid="2171252372476858166">"Palaging manatiling nakakonekta sa VPN"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"Hindi sinusuportahan ng app na ito"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Palaging naka-on"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"Hindi secure"</string>
     <string name="vpn_require_connection" msgid="1027347404470060998">"I-block ang mga koneksyong walang VPN"</string>
-    <string name="vpn_require_connection_title" msgid="4186758487822779039">"Gawing mandatoryo ang pagkonekta sa VPN?"</string>
+    <string name="vpn_require_connection_title" msgid="4186758487822779039">"I-require ang koneksyon sa VPN?"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"Hindi secure. Mag-update sa IKEv2 VPN"</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"Hindi nasimulan ang hindi sinusuportahang VPN."</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"Pumili ng VPN profile kung saan palaging mananatiling nakakonekta. Papayagan lang ang trapiko ng network kapag nakakonekta sa VPN na ito."</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Manager ng pahintulot"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Mga update sa pagshe-share ng data para sa lokasyon"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Suriin ang mga app na nagbago sa paraan kung paano nila puwedeng ibahagi ang iyong data ng lokasyon"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Mga Agent"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Mga agent na makaka-access ng impormasyon o makakagawa ng aksyon sa mga app"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automation"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 app ang pinapayagan}=1{1 app ang pinapayagan}one{# app ang pinapayagan}other{# na app ang pinapayagan}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -5042,7 +5076,7 @@
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Para baguhin ang setting na ito, kailangang baguhin ito ng taong nag-set up ng mga kontrol para sa iyong device o account para sa iyo."</string>
     <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Na-block ng parental controls"</string>
     <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Kasalukuyang naka-block ang setting na ito ng parental controls sa device na ito. Para baguhin ang setting na ito, kailangang baguhin ito ng taong namamahala sa parental controls para sa iyo."</string>
-    <string name="default_admin_support_msg" msgid="8816296554831532033">"Para sa higit pang impormasyon, makipag-ugnayan sa inyong IT admin"</string>
+    <string name="default_admin_support_msg" msgid="8816296554831532033">"Para sa higit pang impormasyon, makipag-ugnayan sa iyong IT admin"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Higit pang mga detalye"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Masusubaybayan at mapamamahalaan ng iyong admin ang mga app at data na nauugnay sa iyong profile sa trabaho, kabilang ang mga setting, pahintulot, access ng kumpanya, aktibidad ng network, at impormasyon ng lokasyon ng device."</string>
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"Masusubaybayan at mapamamahalaan ng iyong admin ang mga app at data na nauugnay sa user na ito, kabilang ang mga setting, pahintulot, access ng kumpanya, aktibidad ng network, at impormasyon ng lokasyon ng device."</string>
@@ -6257,8 +6291,8 @@
     <string name="about_phone_device_name_warning" msgid="3243226572404472381">"Nakikita ang pangalan ng device sa mga app na na-install mo. Puwede rin itong makita ng ibang tao kapag ikaw ay kumonekta sa mga Bluetooth device, kumonekta sa Wi-Fi network, o nag-set up ng Wi-Fi hotspot."</string>
     <string name="grammatical_gender_title" msgid="8584242850477270828">"Kasarian para sa grammar"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"Pumili ng Kasarian para sa grammar"</string>
-    <string name="content_protection_preference_title" msgid="5069260032659193074">"Nagsa-scan para sa mga mapanlinlang na app"</string>
-    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Suriin ang aktibidad sa app para mag-detect ng phishing"</string>
+    <string name="content_protection_preference_title" msgid="5069260032659193074">"Pag-scan para sa mga mapanlinlang na app"</string>
+    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Suriin ang aktibidad sa app kung may phishing"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"Gumamit ng pag-scan para sa mga mapanlinlang na app"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"Gumamit ng pag-scan para sa mga mapanlinlang na app para sa trabaho"</string>
     <string name="content_protection_preference_subpage_summary" msgid="3595621220981703364"></string>
@@ -6694,7 +6728,7 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Hindi available ang awtomatikong pag-unlock"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Kinakailangan ang screen lock para magamit ang proteksyon ng SIM na may awtomatikong pag-unlock. Puwede mo pa ring gamitin ang manual na pag-unlock para protektahan ang iyong SIM."</string>
     <string name="auracast_mic_preview" msgid="6423571139142895268">"Preview"</string>
-    <string name="auracast_mic_title" msgid="2015331236629572453">"Pag-broadcast ng boses"</string>
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Voice broadcast"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"I-broadcast ang iyong boses sa mga kalapit na user gamit ang mikropono ng device mo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Pribadong channel"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Kapag ini-on ito, ire-require ang mga user na maglagay ng password"</string>

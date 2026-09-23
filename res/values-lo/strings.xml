@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"ສຶກສາກ່ຽວກັບເຫດການຄວາມປອດໄພເຄືອຂ່າຍ"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"ຂໍ້ມູນດ້ານຄວາມປອດໄພຂອງ <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"ນີ້ແມ່ນພາບຮວມການເຂົ້າລະຫັດສຳລັບການເຊື່ອມຕໍ່ປັດຈຸບັນຜ່ານຊິມນີ້. ຫາກບໍ່ເຄີຍມີການເຊື່ອມຕໍ່ໂດຍໃຊ້ເຄືອຂ່າຍບາງຮຸ່ນ, ອາດບໍ່ມີຂໍ້ມູນການເຂົ້າລະຫັດ."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"ລາຍລະອຽດການເຂົ້າລະຫັດ ແລະ ການຢັ້ງຢືນຄວາມສົມບູນສຳລັບການເຊື່ອມຕໍ່ຊິມປັດຈຸບັນຂອງທ່ານ. ລະບົບຈະສະແດງສະເພາະການເຊື່ອມຕໍ່ທີ່ເກີດຂຶ້ນນັບຕັ້ງແຕ່ການຣີສະຕາດເທື່ອຫຼ້າສຸດຂອງທ່ານ."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"ການເຂົ້າລະຫັດ 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"ການເຂົ້າລະຫັດ 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"ການເຂົ້າລະຫັດ 4G"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"ທາມລາຍຄວາມປອດໄພເຄືອຂ່າຍ"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"ເຫດການຄວາມປອດໄພທີ່ກວດພົບໃນການເຊື່ອມຕໍ່ເຄືອຂ່າຍມືຖືຂອງທ່ານ."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"ຊິມທັງໝົດ"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"ການບັນທຶກທີ່ບໍ່ຮູ້ຈັກທີ່ໜ້າສົງໄສ"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"ການບັນທຶກ IMSI ທີ່ໜ້າສົງໄສ"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"ການບັນທຶກ IMEI ທີ່ໜ້າສົງໄສ"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"ການບັນທຶກ SUCI ທີ່ໜ້າສົງໄສ"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"ບັນທຶກຕົວລະບຸທີ່ບໍ່ຮູ້ຈັກແລ້ວ"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"ບັນທຶກ IMSI ແລ້ວ"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"ບັນທຶກ IMEI ແລ້ວ"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"ບັນທຶກ SUCI ແລ້ວ"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍທີ່ບໍ່ໄດ້ຖືກເຂົ້າລະຫັດແລ້ວ"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"ມີການດາວເກຣດເຄືອຂ່າຍ"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"ມີການດາວເກຣດເຄືອຂ່າຍເປັນ 2G"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"ມີການດາວເກຣດເຄືອຂ່າຍເປັນ 3G"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"ມີການດາວເກຣດເຄືອຂ່າຍເປັນ 4G"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"ມີການລັອກເສົາສັນຍານມືຖື"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"ການບລັອກບໍລິການອິນເຕີເນັດມືຖື"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"ກິດຈະກຳທີ່ໜ້າສົງໄສຂອງເສົາສັນຍານມືຖື"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"ມີການລົບກວນເຄືອຂ່າຍ"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"ມີການຕິດຕາມສະຖານທີ່"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"SMS ທີ່ບໍ່ໄດ້ຢັ້ງຢືນ"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"ແຈ້ງເຕືອນເຫດສຸກເສີນທີ່ບໍ່ໄດ້ຢັ້ງຢືນ"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"ກວດບໍ່ພົບອີກຕໍ່ໄປ."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"ກວດພົບ."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"ກວດພົບ ແລະ ບລັອກແລ້ວ."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"ກວດພົບ ແລະ ຫຼີກເວັ້ນແລ້ວ."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"ກວດພົບ ແລະ ຫຼີກເວັ້ນແລ້ວ."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"ກວດພົບການດາວເກຣດເຄືອຂ່າຍ"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"ກວດບໍ່ພົບການດາວເກຣດເຄືອຂ່າຍອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"ກວດພົບ ແລະ ບລັອກການດາວເກຣດເຄືອຂ່າຍແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການດາວເກຣດເຄືອຂ່າຍແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"ກວດພົບ ແລະ ແກ້ໄຂການດາວເກຣດເຄືອຂ່າຍແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"ກວດພົບການດາວເກຣດເຄືອຂ່າຍເປັນ 2G"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"ກວດບໍ່ພົບການດາວເກຣດເຄືອຂ່າຍເປັນ 2G ອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"ກວດພົບ ແລະ ບລັອກການດາວເກຣດເຄືອຂ່າຍເປັນ 2G ແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການດາວເກຣດເຄືອຂ່າຍເປັນ 2G ແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"ກວດພົບ ແລະ ແກ້ໄຂການດາວເກຣດເຄືອຂ່າຍເປັນ 2G ແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"ກວດພົບການດາວເກຣດເຄືອຂ່າຍເປັນ 3G"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"ກວດບໍ່ພົບການດາວເກຣດເຄືອຂ່າຍເປັນ 3G ອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"ກວດພົບ ແລະ ບລັອກການດາວເກຣດເຄືອຂ່າຍເປັນ 3G ແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການດາວເກຣດເຄືອຂ່າຍເປັນ 3G ແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"ກວດພົບ ແລະ ແກ້ໄຂການດາວເກຣດເຄືອຂ່າຍເປັນ 3G ແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"ກວດພົບການດາວເກຣດເຄືອຂ່າຍເປັນ 4G"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"ກວດບໍ່ພົບການດາວເກຣດເຄືອຂ່າຍເປັນ 4G ອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"ກວດພົບ ແລະ ບລັອກການດາວເກຣດເຄືອຂ່າຍເປັນ 4G ແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການດາວເກຣດເຄືອຂ່າຍເປັນ 4G ແລ້ວ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"ກວດພົບ ແລະ ແກ້ໄຂການດາວເກຣດເຄືອຂ່າຍເປັນ 4G ແລ້ວ"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"ກວດພົບການລັອກເສົາສັນຍານມືຖື"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"ກວດບໍ່ພົບການລັອກເສົາສັນຍານມືຖືອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"ກວດພົບ ແລະ ບລັອກການລັອກເສົາສັນຍານມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການລັອກເສົາສັນຍານມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"ກວດພົບ ແລະ ແກ້ໄຂການລັອກເສົາສັນຍານມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"ກວດພົບການບລັອກບໍລິການເຄືອຂ່າຍມືຖື"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"ກວດບໍ່ພົບການບລັອກບໍລິການເຄືອຂ່າຍມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"ກວດພົບ ແລະ ບລັອກການບລັອກບໍລິການເຄືອຂ່າຍມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການບລັອກບໍລິການເຄືອຂ່າຍມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"ກວດພົບ ແລະ ແກ້ໄຂການບລັອກບໍລິການເຄືອຂ່າຍມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"ກວດພົບກິດຈະກຳທີ່ໜ້າສົງໄສຂອງເສົາສັນຍານມືຖື"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"ບໍ່ພົບກິດຈະກຳທີ່ໜ້າສົງໄສຂອງເສົາສັນຍານມືຖືອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"ກວດພົບ ແລະ ບລັອກກິດຈະກຳທີ່ໜ້າສົງໄສຂອງເສົາສັນຍານມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"ກວດພົບ ແລະ ຫຼີກເວັ້ນກິດຈະກຳທີ່ໜ້າສົງໄສຂອງເສົາສັນຍານມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"ກວດພົບ ແລະ ແກ້ໄຂກິດຈະກຳທີ່ໜ້າສົງໄສຂອງເສົາສັນຍານມືຖືແລ້ວ"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"ກວດພົບການລົບກວນເຄືອຂ່າຍ"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"ກວດບໍ່ພົບການລົບກວນເຄືອຂ່າຍອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"ກວດພົບ ແລະ ບລັອກການລົບກວນເຄືອຂ່າຍແລ້ວ"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການລົບກວນເຄືອຂ່າຍແລ້ວ"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"ກວດພົບ ແລະ ແກ້ໄຂການລົບກວນເຄືອຂ່າຍແລ້ວ"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"ກວດພົບການຕິດຕາມສະຖານທີ່"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"ກວດບໍ່ພົບການຕິດຕາມສະຖານທີ່ອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"ກວດພົບ ແລະ ບລັອກການຕິດຕາມສະຖານທີ່ແລ້ວ"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການຕິດຕາມສະຖານທີ່ແລ້ວ"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"ກວດພົບ ແລະ ແກ້ໄຂການຕິດຕາມສະຖານທີ່ແລ້ວ"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"ກວດພົບ SMS ທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນ"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"ກວດບໍ່ພົບ SMS ທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນອີກຕໍ່ໄປ"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"ກວດພົບ ແລະ ບລັອກ SMS ທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນແລ້ວ"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"ກວດພົບ ແລະ ຫຼີກເວັ້ນ SMS ທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນແລ້ວ"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"ກວດພົບ ແລະ ແກ້ໄຂ SMS ທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນແລ້ວ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"ກວດພົບການແຈ້ງເຕືອນເຫດສຸກເສີນທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"ກວດບໍ່ພົບການແຈ້ງເຕືອນເຫດສຸກເສີນທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນແລ້ວ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"ກວດພົບ ແລະ ບລັອກການແຈ້ງເຕືອນເຫດສຸກເສີນທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນແລ້ວ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"ກວດພົບ ແລະ ຫຼີກເວັ້ນການແຈ້ງເຕືອນເຫດສຸກເສີນທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນແລ້ວ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"ກວດພົບ ແລະ ແກ້ໄຂການແຈ້ງເຕືອນເຫດສຸກເສີນທີ່ຍັງບໍ່ໄດ້ຢັ້ງຢືນແລ້ວ"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"ບໍ່ມີເຫດການຄວາມປອດໄພຫຼ້າສຸດ"</string>
     <string name="today" msgid="4745902324209127449">"ມື້ນີ້"</string>
     <string name="yesterday" msgid="1333394122332676491">"ມື້ວານ"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"ຕົວຈັດການສິດອະນຸຍາດ"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"ອັບເດດການແບ່ງປັນຂໍ້ມູນສຳລັບສະຖານທີ່"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ກວດສອບແອັບທີ່ປ່ຽນແປງວິທີການແບ່ງປັນຂໍ້ມູນສະຖານທີ່ຂອງທ່ານ"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ຕົວແທນ"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"ຕົວແທນທີ່ສາມາດເຂົ້າເຖິງຂໍ້ມູນ ຫຼື ດຳເນີນການໃນແອັບໄດ້"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"ລະບົບອັດຕະໂນມັດ"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{ອະນຸຍາດ 0 ແອັບ}=1{ອະນຸຍາດ 1 ແອັບ}other{ອະນຸຍາດ # ແອັບ}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

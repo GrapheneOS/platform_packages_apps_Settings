@@ -791,8 +791,8 @@
     <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"対応デバイスの接続"</string>
     <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"音質を下げることで、補聴器などのデバイスを接続できるようになります"</string>
     <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"音質を下げることで、補聴器などのデバイスを接続できるようになります"</string>
-    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"バッテリー駆動時間は概算値であり、使用状況によって変わります"</string>
-    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"バッテリー駆動時間は概算値であり、使用状況によって変わります"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"バッテリー残量は概算値であり、使用状況によって変わる場合があります"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"バッテリー残量は概算値であり、使用状況によって変わる場合があります"</string>
     <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"次回のいつもの充電前にバッテリーが切れる可能性がある場合、バッテリー セーバーが ON になります"</string>
     <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"次回のいつもの充電前にバッテリーが切れる可能性がある場合、バッテリー セーバーが ON になります"</string>
     <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"バッテリーの充電率が <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> を超えたらバッテリー セーバーを OFF にします"</string>

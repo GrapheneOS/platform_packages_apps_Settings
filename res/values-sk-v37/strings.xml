@@ -17,5 +17,5 @@
 
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="permissions_usage_summary" msgid="7149337548896728827">"Aktivita aplikácie a asistenta s umelou inteligenciou"</string>
+    <string name="permissions_usage_summary" msgid="7149337548896728827">"Aktivita v aplikáciách a pomocou asistenta s umelou inteligenciou"</string>
 </resources>

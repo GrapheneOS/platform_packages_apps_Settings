@@ -800,7 +800,7 @@
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Válasszon képernyőzárat"</string>
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Válasszon új képernyőzárat"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Válasszon zárolást a munkahelyi appokhoz"</string>
-    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Válasszon új munkahelyi képernyőzárat"</string>
+    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Új munkahelyi képernyőzár"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"A nagyobb biztonság érdekében állítson be másodlagos képernyőzárat"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Válassza ki a másodlagos képernyőzárolási módszert"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Külön munkahelyi zár megadása"</string>
@@ -1619,9 +1619,9 @@
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Adja meg a SIM PIN-kódját"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# próbálkozás maradt}other{# próbálkozás maradt}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{A folytatáshoz adja meg a SIM PIN-kódját (# próbálkozás maradt).}other{A folytatáshoz adja meg a SIM PIN-kódját (# próbálkozás maradt).}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Adja meg az új SIM PIN-kódját"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Adja meg újra az új SIM PIN-kódját"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Adja meg a jelenlegi SIM PIN-kódját"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Adja meg az új  PIN-t"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Adja meg újra az új PIN-t"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Adja meg a jelenlegi PIN-t"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Első SIM-kártya-nyílás"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Második SIM-kártya-nyílás"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"A SIM PIN-kódja visszaállítva az előző PIN-kódra"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"További információ a hálózatbiztonsági eseményekről"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> – biztonsági információ"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Ez a SIM-en keresztüli aktuális kapcsolat titkosítási rejtjelezéseinek áttekintése. Ha soha nem jött létre kapcsolat egy adott hálózati generáció használatával, hiányozhatnak a rejtjelezések."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Az aktuális SIM-kapcsolat titkosítási és integritás-ellenőrzési adatai. Csak a legutóbbi újraindítás óta létesített kapcsolatok jelennek meg."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-titkosítás"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-titkosítás"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-titkosítás"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Hálózati biztonsági idővonal"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"A mobilhálózati kapcsolatain észlelt biztonsági események."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Összes SIM"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Gyanús ismeretlen rögzítés"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Gyanús IMSI-rögzítés"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Gyanús IMEI-rögzítés"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Gyanús SUCI-rögzítés"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Ismeretlen rögzítve"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI rögzítve"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI rögzítve"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI rögzítve"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Nem titkosított hálózathoz csatlakozik"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Hálózat visszaváltása"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Hálózat 2G-re való visszaváltása"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Hálózat 3G-re való visszaváltása"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Hálózat 4G-re való visszaváltása"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Mobilhálózati bázisállomás zárolása"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Mobilhálózati szolgáltatás letiltása"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Gyanús mobilhálózati bázisállomás-tevékenység"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Hálózati interferencia"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Helymeghatározás"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Nem ellenőrzött SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Nem ellenőrzött vészjelzés"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"már nem észlelhető."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"észlelve."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"észlelve és letiltva."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"észlelve és elkerülve."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"észlelve és elkerülve."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"A hálózat visszaváltása észlelve"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"A rendszer már nem észleli a hálózat visszaváltását"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"A hálózat visszaváltása észlelve és letiltva"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"A hálózat visszaváltása észlelve és elkerülve"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"A hálózat visszaváltása észlelve és megoldva"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"A hálózat 2G-re való visszaváltása észlelve"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"A rendszer már nem észleli a hálózat 2G-re való visszaváltását"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"A hálózat 2G-re való visszaváltása észlelve és letiltva"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"A hálózat 2G-re való visszaváltása észlelve és elkerülve"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"A hálózat 2G-re való visszaváltása észlelve és megoldva"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"A hálózat 3G-re való visszaváltása észlelve"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"A rendszer már nem észleli a hálózat 3G-re való visszaváltását"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"A hálózat 3G-re való visszaváltása észlelve és letiltva"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"A hálózat 3G-re való visszaváltása észlelve és elkerülve"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"A hálózat 3G-re való visszaváltása észlelve és megoldva"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"A hálózat 4G-re való visszaváltása észlelve"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"A rendszer már nem észleli a hálózat 4G-re való visszaváltását"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"A hálózat 4G-re való visszaváltása észlelve és letiltva"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"A hálózat 4G-re való visszaváltása észlelve és elkerülve"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"A hálózat 4G-re való visszaváltása észlelve és megoldva"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"A mobilhálózati bázisállomás zárolása észlelve"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"A rendszer már nem észleli a mobilhálózati bázisállomás zárolását"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"A mobilhálózati bázisállomás zárolása észlelve és letiltva"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"A mobilhálózati bázisállomás zárolása észlelve és elkerülve"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"A mobilhálózati bázisállomás zárolása észlelve és megoldva"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Mobilhálózati szolgáltatás letiltása észlelve"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"A rendszer már nem észleli a mobilhálózati szolgáltatás letiltását"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Mobilhálózati szolgáltatás letiltása észlelve és letiltva"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Mobilhálózati szolgáltatás letiltása észlelve és elkerülve"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Mobilhálózati szolgáltatás letiltása észlelve és megoldva"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Gyanús mobilhálózati bázisállomással kapcsolatos tevékenység észlelhető"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"A rendszer már nem észlel gyanús mobilhálózati bázisállomással kapcsolatos tevékenységet"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Gyanús mobilhálózati bázisállomással kapcsolatos tevékenység észlelve és letiltva"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Gyanús mobilhálózati bázisállomással kapcsolatos tevékenység észlelve és elkerülve"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Gyanús mobilhálózati bázisállomással kapcsolatos tevékenység észlelve és megoldva"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Hálózati interferencia észlelve"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"A hálózati interferencia már nem észlelhető"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Hálózati interferencia észlelve és letiltva"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Hálózati interferencia észlelve és elkerülve"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Hálózati interferencia észlelve és megoldva"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Helykövetés észlelve"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"A rendszer már nem észlel helykövetést"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Helykövetés észlelve és letiltva"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Helykövetés észlelve és elkerülve"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Helykövetés észlelve és megoldva"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Nem ellenőrzött SMS észlelve"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"A rendszer már nem észlel nem ellenőrzött SMS-t"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Nem ellenőrzött SMS észlelve és letiltva"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Nem ellenőrzött SMS észlelve és elkerülve"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Nem ellenőrzött SMS észlelve és megoldva"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Nem ellenőrzött vészjelzés észlelve"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"A rendszer már nem észlel nem ellenőrzött vészjelzést"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Nem ellenőrzött vészjelzés észlelve és letiltva"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Nem ellenőrzött vészjelzés észlelve és elkerülve"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Nem ellenőrzött vészjelzés észlelve és megoldva"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Nincsenek közelmúltbeli biztonsági események"</string>
     <string name="today" msgid="4745902324209127449">"Ma"</string>
     <string name="yesterday" msgid="1333394122332676491">"Tegnap"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Engedélykezelő"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"A helyadatok megosztását érintő frissítések"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Áttekintheti az appokat, amelyek módosították, hogy hogyan oszthatják meg a helyadatait"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Ügynökök"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Ügynökök, amelyek hozzáférhetnek az információkhoz, és műveleteket végezhetnek az alkalmazásokban."</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatizálás"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{0 alkalmazás engedélyezve}=1{1 alkalmazás engedélyezve}other{# alkalmazás engedélyezve}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>
@@ -6695,7 +6729,7 @@
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A SIM-védelem automatikus feloldással való használatához képernyőzár szükséges. A SIM védelmére továbbra is használhatja a manuális feloldást."</string>
     <string name="auracast_mic_preview" msgid="6423571139142895268">"Előnézet"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"Digitális megafon"</string>
-    <string name="auracast_mic_subheader" msgid="4086409139832855583">"Közvetítheti a hangját a közeli felhasználóknak az eszközének a mikrofonjával."</string>
+    <string name="auracast_mic_subheader" msgid="4086409139832855583">"Közvetítheti a hangját a közeli felhasználóknak az eszköze mikrofonjával."</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privát csatorna"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Ha bekapcsolja ezt a beállítást, a felhasználóknak jelszót kell megadniuk."</string>
     <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Közvetítés neve"</string>

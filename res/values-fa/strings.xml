@@ -393,7 +393,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"قفل شدن پس‌از پایان مهلت صفحه‌نمایش"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> بعد از درنگ"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"بلافاصله بعداز درنگ، به‌جز وقتی‌که <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> قفل صفحه را باز نگه می‌دارد"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> بعداز درنگ، به‌جز وقتی‌که <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> قفل صفحه را باز نگه دارد"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> بعد از مهلت، به‌جز وقتی‌که «<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>» قفل صفحه را باز نگه دارد"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"افزودن نوشتار در صفحه قفل"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"خالی"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"‏مثلاً Android امیر."</string>
@@ -1981,8 +1981,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"گذرواژه را فراموش کردید؟"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"الگو را فراموش کردید؟"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"پین را فراموش کرده‌اید؟"</string>
-    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"برای ادامه، پین را وارد کنید"</string>
-    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"برای ادامه، گذرواژه را وارد کنید"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"برای ادامه دادن پین را وارد کنید"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"برای ادامه دادن گذرواژه را وارد کنید"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"الگوی شما هویتتان را درستی‌سنجی می‌کند"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"پین شما هویتتان را درستی‌سنجی می‌کند"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"گذرواژه شما هویتتان را درستی‌سنجی می‌کند"</string>
@@ -2038,7 +2038,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"الگوی نمایه مرئی باشد"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"لرزش هنگام ضربه"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"قفل‌شدن فوری با دکمه روشن/خاموش"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"به‌جز وقتی‌که <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> قفل صفحه را باز نگه دارد"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"به‌جز وقتی‌که «<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>» قفل صفحه را باز نگه دارد"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"تنظیم الگوی بازگشایی قفل"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"تغییر الگوی بازگشایی قفل"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"نحوه ترسیم الگوی بازگشایی قفل"</string>
@@ -2114,7 +2114,7 @@
     <string name="reset_app_preferences_title" msgid="8935136792316050759">"بازنشانی اولویت‌های برنامه؟"</string>
     <string name="reset_app_preferences_desc" msgid="8550782670650158299">"با این کار همه اولویت‌های موارد زیر بازنشانی می‌شود:\n\n"<li>"برنامه‌های غیرفعال‌شده"</li>\n<li>"اعلان‌های برنامه‌های غیرفعال‌شده"</li>\n<li>"برنامه‌های پیش‌فرض برای کنش‌ها"</li>\n<li>"محدودیت‌های داده‌های پس‌زمینه برنامه‌ها"</li>\n<li>"همه محدودیت‌های اجازه‌ها"</li>\n<li>"تنظیمات مصرف باتری"</li>\n\n"هیچ داده برنامه‌ای را ازدست نخواهید داد."</string>
     <string name="reset_app_preferences_button" msgid="2591318711372850058">"بازنشانی برنامه‌ها"</string>
-    <string name="filter" msgid="9039576690686251462">"فیلتر"</string>
+    <string name="filter" msgid="9039576690686251462">"فیلتر کردن"</string>
     <string name="filter_dlg_title" msgid="3086282431958601338">"انتخاب گزینه‌های فیلتر"</string>
     <string name="filter_apps_all" msgid="5705421199299914620">"همه برنامه‌ها"</string>
     <string name="filter_apps_disabled" msgid="5068011814871004105">"برنامه‌های غیرفعال‌شده"</string>
@@ -2602,10 +2602,8 @@
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"برای بزرگ‌نمایی، روی دکمه‌ای تک‌ضرب بزنید"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"به‌سرعت صفحه را بزرگ کنید تا محتوا درشت‌تر نمایش داده شود"</string>
     <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"‏&lt;b&gt;برای زوم‌پیش کردن:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. برای فعال کردن درشت‌نمایی، از میان‌بر استفاده کنید&lt;br/&gt; {1,number,integer}. روی صفحه تک‌ضرب بزنید&lt;br/&gt; {2,number,integer}. برای حرکت کردن در صفحه، ۲ انگشت را بکشید&lt;br/&gt; {3,number,integer}. برای تنظیم کردن زوم، ۲ انگشت را ازهم دور یا به‌هم نزدیک کنید&lt;br/&gt; {4,number,integer}. برای توقف درشت‌نمایی از میان‌براستفاده کنید&lt;br/&gt;&lt;br/&gt; &lt;b&gt;برای زوم‌پیش موقت:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. مطمئن شوید نوع درشت‌نمایی روی تمام‌صفحه تنظیم شده باشد&lt;br/&gt; {1,number,integer}. برای فعال کردن درشت‌نمایی، از میان‌بر استفاده کنید&lt;br/&gt; {2,number,integer}. جایی از صفحه را لمس کنید و نگه دارید&lt;br/&gt; {3,number,integer}. برای حرکت کردن در صفحه، انگشت را بکشید&lt;br/&gt; {4,number,integer}. برای متوقف کردن درشت‌نمایی، انگشتتان را بردارید"</string>
-    <!-- syntax error in translation for accessibility_screen_magnification_keyboard_summary (5376202602229533488) org.xmlpull.v1.XmlPullParserException: attr value delimiter missing! (position:START_TAG <xliff:g id='accessibility_screen_magnification_keyboard_summary'>@1:238 in     <string name="accessibility_screen_magnification_keyboard_summary" msgid="5376202602229533488">"‏&lt;b&gt;برای بزرگ‌نمایی کردن:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. برای شروع بزرگ‌نمایی، از کلید میانبر استفاده کنید یا <xliff:g id=meta>%1$s</xliff:g> + <xliff:g id=alt>%2$s</xliff:g> + M را فشار دهید&lt;br/&gt; {1,number,integer}. برای حرکت در صفحه، دکمه <xliff:g id=meta>%1$s</xliff:g> + <xliff:g id=alt>%2$s</xliff:g> + کلیدهای جهت‌نما را فشار دهید&lt;br/&gt; {2,number,integer}. برای تنظیم بزرگ‌نمایی، کلید <xliff:g id=meta>%1$s</xliff:g> + <xliff:g id=alt>%2$s</xliff:g> و \"+\" یا \"-\" را فشار دهید&lt;br/&gt; {3,number,integer}. از میان‌بُر استفاده کنید یا <xliff:g id=meta>%1$s</xliff:g> + <xliff:g id=alt>%2$s</xliff:g> + M را بزنید تا بزرگ‌نمایی متوقف شود"</string>
-)  -->
-    <!-- syntax error in translation for accessibility_screen_magnification_keyboard_touch_summary (7623681880843239997) org.xmlpull.v1.XmlPullParserException: attr value delimiter missing! (position:START_TAG <xliff:g id='accessibility_screen_magnification_keyboard_touch_summary'>@1:232 in     <string name="accessibility_screen_magnification_keyboard_touch_summary" msgid="7623681880843239997">"‏&lt;b&gt;صفحه‌کلید&lt;/b&gt;&lt;br/&gt; {0,number,integer}. برای شروع درشت‌نمایی، از کلید میانبر استفاده کنید یا <xliff:g id=meta>%1$s</xliff:g> + <xliff:g id=alt>%2$s</xliff:g> + M را فشار دهید&lt;br/&gt; {1,number,integer}. دکمهٔ <xliff:g id=meta>%1$s</xliff:g> + <xliff:g id=alt>%2$s</xliff:g> + کلیدهای جهت‌نما را فشار دهید تا در صفحه جابه‌جا شوید&lt;br/&gt; {2,number,integer}. برای تنظیم بزرگ‌نمایی، کلید <xliff:g id=meta>%1$s</xliff:g> + <xliff:g id=alt>%2$s</xliff:g> و \"+\" یا \"-\" را فشار دهید&lt;br/&gt; {3,number,integer}. از میان‌بُر استفاده کنید یا <xliff:g id=meta>%1$s</xliff:g> + <xliff:g id=alt>%2$s</xliff:g> + M را بزنید تا درشت‌نمایی متوقف شود&lt;br/&gt;&lt;br/&gt; &lt;b&gt;صفحه‌نمایش لمسی&lt;/b&gt;&lt;br/&gt; برای بزرگ‌نمایی کردن:&lt;br/&gt; {0,number,integer}. برای فعال کردن درشت‌نمایی، از میان‌بر استفاده کنید&lt;br/&gt; {1,number,integer}. روی صفحه ضربه بزنید&lt;br/&gt; {2,number,integer}. دو انگشت خود را بکشید تا در صفحه جابه‌جا شوید&lt;br/&gt; {3,number,integer}. با نزدیک یا دور کردن انگشتان میزان بزرگ‌نمایی را تنظیم کنید&lt;br/&gt; {4,number,integer}. از میان‌بُر استفاده کنید تا درشت‌نمایی متوقف شود&lt;br/&gt;&lt;br/&gt; برای بزرگ‌نمایی کردن موقت:&lt;br/&gt; {0,number,integer}. مطمئن شوید که نوع درشت‌نمایی شما روی تمام صفحه تنظیم شده است&lt;br/&gt; {1,number,integer}. برای فعال کردن درشت‌نمایی، از میان‌بر استفاده کنید&lt;br/&gt; {2,number,integer}. جایی از صفحه را لمس کنید و نگه دارید&lt;br/&gt; {3,number,integer}. برای حرکت کردن در صفحه، انگشت را بکشید&lt;br/&gt; {4,number,integer}. برای متوقف کردن درشت‌نمایی، انگشتتان را بردارید"</string>
-)  -->
+    <string name="accessibility_screen_magnification_keyboard_summary" msgid="5376202602229533488">"‏&lt;b&gt;برای بزرگ‌نمایی کردن:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. برای شروع درشت‌نمایی، از کلید میان‌بر استفاده کنید یا &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M را فشار دهید&lt;br/&gt; {1,number,integer}. برای حرکت در صفحه، کلید &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + کلیدهای جهت‌نما را فشار دهید&lt;br/&gt; {2,number,integer}. برای میزان کردن بزرگ‌نمایی، کلید &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; و «+» یا «-» را فشار دهید&lt;br/&gt; {3,number,integer}. برای متوقف کردن درشت‌نمایی، از میان‌بر استفاده کنید یا &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M را فشار دهید"</string>
+    <string name="accessibility_screen_magnification_keyboard_touch_summary" msgid="7623681880843239997">"‏&lt;b&gt;صفحه‌کلید&lt;/b&gt;&lt;br/&gt; {0,number,integer}. برای شروع درشت‌نمایی، از کلید میان‌بر استفاده کنید یا &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M را فشار دهید&lt;br/&gt; {1,number,integer}. کلید &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + کلیدهای جهت‌نما را فشار دهید تا در صفحه جابه‌جا شوید&lt;br/&gt; {2,number,integer}. برای میزان کردن بزرگ‌نمایی، کلید &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; و «+» یا «-» را فشار دهید&lt;br/&gt; {3,number,integer}. از میان‌بر استفاده کنید یا &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M را فشار دهید تا درشت‌نمایی را متوقف کنید&lt;br/&gt;&lt;br/&gt; &lt;b&gt;صفحه‌نمایش لمسی&lt;/b&gt;&lt;br/&gt; برای بزرگ‌نمایی کردن:&lt;br/&gt; {0,number,integer}. برای فعال کردن درشت‌نمایی، از میان‌بر استفاده کنید&lt;br/&gt; {1,number,integer}. روی صفحه تک‌ضرب بزنید&lt;br/&gt; {2,number,integer}. دو انگشت خود را بکشید تا در صفحه جابه‌جا شوید&lt;br/&gt; {3,number,integer}. برای میزان کردن بزرگ‌نمایی، با ۲ انگشت نیشگون لمسی بگیرید&lt;br/&gt; {4,number,integer}. از میان‌بر استفاده کنید تا درشت‌نمایی را متوقف کنید&lt;br/&gt;&lt;br/&gt; برای موقتاً زوم‌پیش کردن:&lt;br/&gt; {0,number,integer}. مطمئن شوید که نوع درشت‌نمایی شما روی تمام صفحه تنظیم شده است&lt;br/&gt; {1,number,integer}. برای فعال کردن درشت‌نمایی، از میان‌بر استفاده کنید&lt;br/&gt; {2,number,integer}. جایی از صفحه را لمس کنید و نگه دارید&lt;br/&gt; {3,number,integer}. انگشتتان را بکشید تا در صفحه جابه‌جا شوید&lt;br/&gt; {4,number,integer}. انگشتتان را بردارید تا درشت‌نمایی را متوقف کنید"</string>
     <string name="accessibility_screen_magnification_summary_one_finger_panning_off" msgid="1779959623535122324">"‏&lt;b&gt;برای زوم‌پیش کردن:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. برای فعال کردن درشت‌نمایی، از میان‌بر استفاده کنید&lt;br/&gt; {1,number,integer}. روی صفحه تک‌ضرب بزنید&lt;br/&gt; {2,number,integer}. برای حرکت کردن در صفحه، ۲ انگشت را بکشید&lt;br/&gt; {3,number,integer}. برای تنظیم بزرگ‌نمایی، ۲ انگشت را ازهم دور یا به‌هم نزدیک کنید&lt;br/&gt; {4,number,integer}. از میان‌بر برای متوقف کردن درشت‌نمایی استفاده کنید&lt;br/&gt;&lt;br/&gt; همچنین می‌توانید موقتاً زوم‌پیش کنید و کارهای دیگری انجام دهید."</string>
     <string name="accessibility_screen_magnification_summary_one_finger_panning_on" msgid="7323930759240678965">"‏&lt;b&gt;برای زوم‌پیش کردن:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. برای فعال کردن درشت‌نمایی، از میان‌بر استفاده کنید&lt;br/&gt; {1,number,integer}. روی صفحه تک‌ضرب بزنید&lt;br/&gt; {2,number,integer}. برای حرکت کردن در صفحه، ۱ یا ۲ انگشت را بکشید&lt;br/&gt; {3,number,integer}. برای تنظیم بزرگ‌نمایی، ۲ انگشت را ازهم دور یا به‌هم نزدیک کنید&lt;br/&gt; {4,number,integer}. از میان‌بر برای متوقف کردن درشت‌نمایی استفاده کنید&lt;br/&gt;&lt;br/&gt; همچنین می‌توانید موقتاً زوم‌پیش کنید و کارهای دیگری انجام دهید."</string>
     <string name="accessibility_screen_magnification_navbar_summary" msgid="807985499898802296">"با روشن کردن درشت‌نمایی، می‌توانید روی صفحه زوم‌پیش کنید.\n\n"<b>"برای زوم کردن"</b>"، درشت‌نمایی را روشن کنید و روی جایی از صفحه تک‌ضرب بزنید.\n"<ul><li>"برای پیمایش، دو یا چند انگشتتان را روی صفحه بکشید "</li>\n<li>"برای تنظیم کردن زوم، دو یا چند انگشتتان را به‌هم نزدیک کنید"</li></ul>\n\n<b>"برای زوم موقت"</b>"، درشت‌نمایی را روشن کنید، سپس جایی از صفحه را لمس کنید و نگه‌دارید.\n"<ul><li>"برای حرکت در صفحه، انگشتتان را روی صفحه بکشید"</li>\n<li>"برای زوم‌پس کردن، انگشتتان را بردارید"</li></ul>\n\n"نمی‌توانید صفحه‌کلید یا نوار پیمایش را کوچک کنید."</string>
@@ -3280,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"آشنا شدن با رویدادهای امنیتی شبکه"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"اطلاعات امنیتی <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"این نمای کلی رمزهای رمزگذاری برای اتصال کنونی ازطریق این سیم‌کارت است. اگر اتصالی بااستفاده از نسل شبکه خاصی هرگز برقرار نشده باشد، ممکن است رمز وجود نداشته باشد."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"جزئیات مربوط به درستی‌سنجی تمامیت و رمزگذاری ویژه اتصال سیم‌کارت کنونی شما. فقط اتصال‌هایی که پس از آخرین بازراه‌اندازی برقرار شده‌اند نشان داده می‌شوند."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"‏رمزگذاری 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"‏رمزگذاری 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"‏رمزگذاری 4G"</string>
@@ -3298,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"خط زمان امنیت شبکه"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"چند رویداد امنیتی در اتصال‌های شبکه تلفن همراه شما شناسایی شد."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"همه سیم‌کارت‌ها"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"ضبط مشکوک مورد نامشخص"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"‏ضبط مشکوک IMSI"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"‏ضبط مشکوک IMEI"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"‏ضبط مشکوک SUCI"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"مورد نامشخصی ضبط شد"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"‏‫IMSI ضبط شد"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"‏‫IMEI ضبط شد"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"‏‫SUCI ضبط شد"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"به شبکه رمزگذاری‌نشده متصل هستید"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"تنزل دادن شبکه"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"تنزل دادن شبکه به نسل دوم"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"تنزل دادن شبکه به نسل سوم"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"تنزل دادن شبکه به نسل چهارم"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"قفل شدن برج سلولی"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"مسدود کردن سرویس شبکه تلفن همراه"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"فعالیت مشکوک در برج سلولی"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"تداخل شبکه"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"ردگیری مکان"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"پیامک درستی‌سنجی‌نشده"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"هشدار اضطراری درستی‌سنجی‌نشده"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"دیگر شناسایی نشد."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"شناسایی شد."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"شناسایی و مسدود شد."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"شناسایی و از آن اجتناب شد."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"شناسایی و از آن اجتناب شد."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"‏‫%1$s‏ %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"تنزل دادن شبکه شناسایی شد"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"دیگر تنزل دادن شبکه شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"تنزل دادن شبکه شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"تنزل دادن شبکه شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"تنزل دادن شبکه شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"تنزل دادن شبکه به نسل دوم شناسایی شد"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"دیگر تنزل دادن شبکه به نسل دوم شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"تنزل دادن شبکه به نسل دوم شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"تنزل دادن شبکه به نسل دوم شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"تنزل دادن شبکه به نسل دوم شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"تنزل دادن شبکه به نسل سوم شناسایی شد"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"دیگر تنزل دادن شبکه به نسل سوم شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"تنزل دادن شبکه به نسل سوم شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"تنزل دادن شبکه به نسل سوم شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"تنزل دادن شبکه به نسل سوم شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"تنزل دادن شبکه به نسل چهارم شناسایی شد"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"تنزل دادن شبکه به نسل چهارم دیگر شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"تنزل دادن شبکه به نسل چهارم شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"تنزل دادن شبکه به نسل چهارم شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"تنزل دادن شبکه به نسل چهارم شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"قفل شدن برج سلولی شناسایی شد"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"دیگر قفل شدن برج سلولی شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"قفل شدن برج سلولی شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"قفل شدن برج سلولی شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"قفل شدن برج سلولی شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"مسدود کردن سرویس شبکه تلفن همراه شناسایی شد"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"دیگر مسدود کردن سرویس شبکه تلفن همراه شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"مسدود کردن سرویس شبکه تلفن همراه شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"مسدود کردن سرویس شبکه تلفن همراه شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"مسدود کردن سرویس شبکه تلفن همراه شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"فعالیت مشکوک در برج سلولی شناسایی شد"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"دیگر فعالیت مشکوکی در برج سلولی شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"فعالیت مشکوک در برج سلولی شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"فعالیت مشکوک در برج سلولی شناسایی شد و از آن اجتناب شد"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"فعالیت مشکوک در برج سلولی شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"تداخل شبکه شناسایی شد"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"دیگر تداخل شبکه شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"تداخل شبکه شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"تداخل شبکه شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"تداخل شبکه شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"ردیابی مکان شناسایی شد"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"دیگر ردیابی مکان شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"ردیابی مکان شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"ردیابی مکان شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"ردیابی مکان شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"پیامک درستی‌سنجی‌نشده شناسایی شد"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"دیگر پیامک درستی‌سنجی‌نشده‌ای شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"پیامک درستی‌سنجی‌نشده شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"پیامک درستی‌سنجی‌نشده شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"پیامک درستی‌سنجی‌نشده شناسایی و برطرف شد"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"هشدار اضطراری درستی‌سنجی‌نشده شناسایی شد"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"دیگر هشدار اضطراری درستی‌سنجی‌نشده‌ای شناسایی نمی‌شود"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"هشدار اضطراری درستی‌سنجی‌نشده شناسایی و مسدود شد"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"هشدار اضطراری درستی‌سنجی‌نشده شناسایی و از آن اجتناب شد"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"هشدار اضطراری درستی‌سنجی‌نشده شناسایی و برطرف شد"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"رویداد امنیتی جدیدی وجود ندارد"</string>
     <string name="today" msgid="4745902324209127449">"امروز"</string>
     <string name="yesterday" msgid="1333394122332676491">"دیروز"</string>
@@ -4734,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"مدیر اجازه‌ها"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"به‌روزرسانی‌های هم‌رسانی داده برای مکان"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"برنامه‌هایی که روش هم‌رسانی داده‌های مکان شما را تغییر داده‌اند مرور کنید"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"عامل‌ها"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"عامل‌ها می‌توانند در برنامه‌ها اقدام انجام دهند یا به اطلاعات دسترسی داشته باشند"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"خودکارسازی"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{به ۰ برنامه اجازه داده شد}=1{به ۱ برنامه اجازه داده شد}one{به # برنامه اجازه داده شد}other{به # برنامه اجازه داده شد}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"هسته رایانش خصوصی"</string>

@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Sužinokite apie tinklo saugos įvykius"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informacija apie <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> saugą"</string>
-    <string name="cellular_security_information_summary" msgid="7479436427999943285">"Tai yra dabartinio ryšio per šią SIM kortelę šifravimo šifrų apžvalga. Jei ryšys naudojant tam tikros kartos tinklą niekada nebuvo užmegztas, gali trūkti šifrų."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Išsami dabartinio SIM ryšio šifravimo ir vientisumo patikros informacija. Rodomi tik ryšiai, užmegzti po paskutinio paleidimo iš naujo."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G šifruotė"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G šifruotė"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G šifruotė"</string>
@@ -3296,32 +3296,68 @@
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Tinklo saugos laiko juosta"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Saugos įvykiai, aptikti jungiantis prie mobiliojo ryšio tinklo."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Visos SIM kortelės"</string>
-    <string name="cellular_identifier_suspicious_unknown_recording" msgid="8241838342734432186">"Įtartinas nežinomo identifikatoriaus fiksavimas"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Įtartinas IMSI fiksavimas"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Įtartinas IMEI fiksavimas"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Įtartinas SUCI fiksavimas"</string>
-    <string name="cellular_identifier_unknown_recorded" msgid="5928169209170011820">"Užfiksuotas nežinomas identifikatorius"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI užfiksuotas"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI užfiksuotas"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI užfiksuotas"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Prisijungta prie nešifruoto tinklo"</string>
-    <string name="network_security_alert_downgrade" msgid="3031228692438000752">"Perjungimas į senesnės kartos tinklą"</string>
-    <string name="network_security_alert_downgrade_2g" msgid="6689365295653127398">"Perjungimas į 2G tinklą"</string>
-    <string name="network_security_alert_downgrade_3g" msgid="1605695371035190200">"Perjungimas į 3G tinklą"</string>
-    <string name="network_security_alert_downgrade_4g" msgid="3630885381590703772">"Perjungimas į 4G tinklą"</string>
-    <string name="network_security_alert_imprisonment" msgid="7894318649553749930">"Užrakinimas prie mobiliojo ryšio bokšto"</string>
-    <string name="network_security_alert_dos_attack" msgid="7711905542727103472">"Mobiliojo ryšio paslaugos blokavimas"</string>
-    <string name="network_security_alert_attractive_cell" msgid="1680581474078212419">"Įtartina mobiliojo ryšio bokšto veikla"</string>
-    <string name="network_security_alert_jamming" msgid="6329917155847195984">"Tinklo trukdžiai"</string>
-    <string name="network_security_alert_location_tracking" msgid="9184240632674479690">"Vietovės stebėjimas"</string>
-    <string name="network_security_alert_unauthenticated_sms" msgid="9150828274315545653">"Nepatvirtintas SMS"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg" msgid="7595269109965935669">"Nepatvirtintas įspėjimas apie kritinę padėtį"</string>
-    <string name="network_security_alert_not_detected" msgid="3034041019140937952">"nebeaptinkama."</string>
-    <string name="network_security_alert_detected" msgid="6710336717861644561">"aptikta."</string>
-    <string name="network_security_alert_detected_blocked" msgid="4949696504668375552">"aptikta ir užblokuota."</string>
-    <string name="network_security_alert_mitigated_cell_deprioritized" msgid="2543891551118899220">"aptikta ir išvengta."</string>
-    <string name="network_security_alert_mitigated_unspecified" msgid="1334295652127309796">"aptikta ir išvengta."</string>
-    <string name="network_security_alert_format" msgid="3230879994172589137">"%1$s %2$s"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Aptiktas perjungimas į senesnės kartos tinklą"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Perjungimas į senesnės kartos tinklą nebeaptinkamas"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Aptiktas ir užblokuotas perjungimas į senesnės kartos tinklą"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Aptiktas perjungimas į senesnės kartos tinklą ir jo išvengta"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Aptiktas perjungimas į senesnės kartos tinklą ir problema išspręsta"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Aptiktas perjungimas į 2G tinklą"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Perjungimas į 2G tinklą nebeaptinkamas"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Aptiktas ir užblokuotas perjungimas į 2G tinklą"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Aptiktas perjungimas į 2G tinklą ir jo išvengta"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Aptiktas perjungimas į 2G tinklą ir problema išspręsta"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Aptiktas perjungimas į 3G tinklą"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Perjungimas į 3G tinklą nebeaptinkamas"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Aptiktas ir užblokuotas perjungimas į 3G tinklą"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Aptiktas perjungimas į 3G tinklą ir jo išvengta"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Aptiktas perjungimas į 3G tinklą ir problema išspręsta"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Aptiktas perjungimas į 4G tinklą"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Perjungimas į 4G tinklą nebeaptinkamas"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Aptiktas ir užblokuotas perjungimas į 4G tinklą"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Aptiktas perjungimas į 4G tinklą ir jo išvengta"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Aptiktas perjungimas į 4G tinklą ir problema išspręsta"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Aptiktas užrakinimas prie mobiliojo ryšio bokšto"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Užrakinimas prie mobiliojo ryšio bokšto nebeaptinkamas"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Aptiktas ir užblokuotas užrakinimas prie mobiliojo ryšio bokšto"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Aptiktas užrakinimas prie mobiliojo ryšio bokšto ir jo išvengta"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Aptiktas užrakinimas prie mobiliojo ryšio bokšto ir problema išspręsta"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Aptiktas mobiliojo ryšio paslaugos blokavimas"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Mobiliojo ryšio paslaugos blokavimas nebeaptinkamas"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Aptiktas mobiliojo ryšio paslaugos blokavimas ir jis sustabdytas"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Aptiktas mobiliojo ryšio paslaugos blokavimas ir jo išvengta"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Aptiktas mobiliojo ryšio paslaugos blokavimas ir problema išspręsta"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Aptikta įtartina mobiliojo ryšio bokšto veikla"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Įtartina mobiliojo ryšio bokšto veikla nebeaptinkama"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Aptikta ir užblokuota įtartina mobiliojo ryšio bokšto veikla"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Aptikta įtartina mobiliojo ryšio bokšto veikla ir jos išvengta"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Aptikta įtartina mobiliojo ryšio bokšto veikla ir problema išspręsta"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Aptikti tinklo trukdžiai"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Tinklo trukdžiai nebeaptinkami"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Aptikti ir užblokuoti tinklo trukdžiai"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Aptikti tinklo trukdžiai ir jų išvengta"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Aptikti tinklo trukdžiai ir problema išspręsta"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Aptiktas vietovės stebėjimas"</string>
+    <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Vietovės stebėjimas nebeaptinkamas"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Vietovės stebėjimas aptiktas ir užblokuotas"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Aptiktas vietovės stebėjimas ir jo išvengta"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Aptiktas vietovės stebėjimas ir problema išspręsta"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Aptiktas nepatvirtintas SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Nepatvirtintas SMS nebeaptinkamas"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Aptiktas ir užblokuotas nepatvirtintas SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Aptiktas nepatvirtintas SMS ir jo išvengta"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Aptiktas nepatvirtintas SMS ir problema išspręsta"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Aptiktas nepatvirtintas įspėjimas apie kritinę padėtį"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Nepatvirtintas įspėjimas apie kritinę padėtį nebeaptinkamas"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Aptiktas ir užblokuotas nepatvirtintas įspėjimas apie kritinę padėtį"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Aptiktas nepatvirtintas įspėjimas apie kritinę padėtį ir jo išvengta"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Aptiktas nepatvirtintas įspėjimas apie kritinę padėtį ir problema išspręsta"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Pastaruoju metu saugos įvykių nebuvo"</string>
     <string name="today" msgid="4745902324209127449">"Šiandien"</string>
     <string name="yesterday" msgid="1333394122332676491">"Vakar"</string>
@@ -4732,8 +4768,6 @@
     <string name="app_permissions" msgid="8666537659217653626">"Leidimų tvarkytuvė"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Duomenų bendrinimo atnaujinimai pagal vietovę"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Peržiūrėkite programas, kuriose pakeisti vietovės duomenų bendrinimo metodai"</string>
-    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Tarpininkai"</string>
-    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Tarpininkai, kurie gali pasiekti informaciją arba imtis veiksmų programose"</string>
     <string name="manage_agent_app_interaction_access_settings_title" msgid="3792823961448764914">"Automatizavimas"</string>
     <string name="manage_agent_app_interaction_access_settings_summary" msgid="446631913655727415">"{count,plural, =0{Leidžiama 0 programų}=1{Leidžiama viena programa}one{Leidžiama # programa}few{Leidžiamos # programos}many{Leidžiama # programos}other{Leidžiama # programų}}"</string>
     <string name="pcc_audit_log_dashboard_title" msgid="2619580522474554974">"Private Compute Core"</string>

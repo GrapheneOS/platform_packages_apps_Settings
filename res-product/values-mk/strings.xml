@@ -791,8 +791,8 @@
     <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"Поврзете компатибилен уред"</string>
     <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"Им помага на некои уреди, како слушните помагала, да се поврзат така што го намалува квалитетот на аудиото"</string>
     <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"Им помага на некои уреди, како слушните помагала, да се поврзат така што го намалува квалитетот на аудиото"</string>
-    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"Преостанатото траење на батеријата е приближно и може да се менува во зависност од употребата"</string>
-    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"Преостанатото траење на батеријата е приближно и може да се менува во зависност од употребата"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"Преостанатото траење на батеријата е приближно и може да се менува во зависност од користењето"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"Преостанатото траење на батеријата е приближно и може да се менува во зависност од користењето"</string>
     <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"„Штедачот на батерија“ се вклучува ако е веројатно дека батеријата ќе се испразни пред следното вообичаено време на полнење"</string>
     <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"„Штедачот на батерија“ се вклучува ако е веројатно дека батеријата ќе се испразни пред следното вообичаено време на полнење"</string>
     <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"„Штедачот на батерија“ ќе се исклучи кога батеријата ќе се наполни над <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
