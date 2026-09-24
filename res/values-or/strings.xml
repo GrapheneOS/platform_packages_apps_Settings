@@ -3266,7 +3266,7 @@
     <string name="cellular_security_title" msgid="5562899485544677941">"ମୋବାଇଲ ନେଟୱାର୍କ ସୁରକ୍ଷା"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"ନେଟୱାର୍କ ପ୍ରକାର, ଏନକ୍ରିପସନ, ବିଜ୍ଞପ୍ତି ନିୟନ୍ତ୍ରଣଗୁଡ଼ିକ"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"ଏହି ସେଟିଂସ ଆପଣଙ୍କ କଲ, ମେସେଜ ଏବଂ ଡାଟାକୁ ପୁରୁଣା କିମ୍ୱା ଏନକ୍ରିପ୍ଟ କରାଯାଇନଥିବା ନେଟୱାର୍କରୁ ସୁରକ୍ଷିତ ରଖିବାରେ ସହାୟତା କରେ ଯାହା ଆପଣଙ୍କ ପାଇଁ ଡାଟା ଚୋରି କିମ୍ୱା ସର୍ଭେଲାନ୍ସର ବିପଦ ସୃଷ୍ଟି କରିପାରେ।"</string>
-    <string name="cellular_security_settings_title" msgid="7779141923670352595">"ମୋବାଇଲ ନେଟୱାର୍କ ସୁରକ୍ଷା"</string>
+    <string name="cellular_security_settings_title" msgid="7779141923670352595">"ମୋବାଇଲ ନେଟୱାର୍କ ସିକ୍ୟୁରିଟି"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"ବିଜ୍ଞପ୍ତି ଏବଂ ସିକ୍ୟୁରିଟି"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"ନେଟୱାର୍କ ବିଜ୍ଞପ୍ତି"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"ଆପଣଙ୍କ ଡିଭାଇସ ଏକ ଏନକ୍ରିପ୍ଟ କରାଯାଇନଥିବା ନେଟୱାର୍କ ସହ କନେକ୍ଟ ହେଲେ କିମ୍ବା ଏକ ନେଟୱାର୍କ ଆପଣଙ୍କ ସ୍ୱତନ୍ତ୍ର ଡିଭାଇସ ବା SIM ID ରେକର୍ଡ କରିବା ସମୟରେ ସୂଚନା ପାଆନ୍ତୁ"</string>
@@ -4203,8 +4203,8 @@
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"ଲମ୍ବା ମେସେଜଗୁଡ଼ିକର କ୍ୱିକ ରିକେପ ପାଆନ୍ତୁ"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"ସମସ୍ତ ପ୍ରଯୁଜ୍ୟ ଆପ୍ସ ବର୍ତ୍ତମାନ ବିଜ୍ଞପ୍ତି ସାରାଂଶ ବ୍ୟବହାର କରୁଛି"</string>
     <string name="notification_intelligence_title" msgid="5107908098658839413">"ବିଜ୍ଞପ୍ତି ଇଣ୍ଟେଲିଜେନ୍ସ"</string>
-    <string name="notification_intelligence_summary" msgid="2166340448797352206">"ସାରାଂଶ, ଆୟୋଜକ ଏବଂ ଅନ୍ୟ AI ଫିଚର"</string>
-    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"ସାରାଂଶ, ଆୟୋଜକ ଏବଂ ଅନ୍ୟ AI ଫିଚର"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"ସାରାଂଶ, ଅର୍ଗାନାଇଜର ଏବଂ ଅନ୍ୟ AI ଫିଚର"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"ସାରାଂଶ, ଅର୍ଗାନାଇଜର ଏବଂ ଅନ୍ୟ AI ଫିଚର"</string>
     <string name="notification_intelligence_switch" msgid="5706026906607197337">"ବିଜ୍ଞପ୍ତି ଇଣ୍ଟେଲିଜେନ୍ସ ବ୍ୟବହାର କରନ୍ତୁ"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"ବିଜ୍ଞପ୍ତି ଅର୍ଗାନାଇଜର"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ବଣ୍ଡଲ କରି ହାଇଲାଇଟ କରନ୍ତୁ"</string>
@@ -5390,7 +5390,7 @@
     <string name="oem_lock_info_message" msgid="8843145669619429197">"ଡିଭାଇସ୍‌ର ସୁରକ୍ଷା ବୈଶିଷ୍ଟ୍ୟକୁ ସକ୍ରିୟ କରିବା ପାଇଁ ଡିଭାଇସ୍‌କୁ ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ"</string>
     <string name="automatic_storage_manager_freed_bytes" msgid="706230592123831676">"<xliff:g id="SIZE">%1$s</xliff:g> ସମୁଦାୟ ଉପଲବ୍ଧ କରାଯାଇଛି\n\n<xliff:g id="DATE">%2$s</xliff:g>ରେ ଗତଥର ଚାଲିଥିଲା"</string>
     <string name="web_action_enable_title" msgid="6654581786741216382">"ଇନ୍‌ଷ୍ଟାଣ୍ଟ୍ ଆପ୍‍"</string>
-    <string name="web_action_enable_summary" msgid="2658930257777545990">"ଆପ୍‌ରେ ଲିଙ୍କଗୁଡ଼ିକୁ ଖୋଲନ୍ତୁ; ସେଗୁଡ଼ିକ ଇନ୍‌ଷ୍ଟଲ୍‌ ନ ହୋଇଥିଲେ ମଧ୍ୟ"</string>
+    <string name="web_action_enable_summary" msgid="2658930257777545990">"ଇନଷ୍ଟଲ ନ ହୋଇଥିଲେ ମଧ୍ୟ ଆପ୍ସରେ ଲିଙ୍କଗୁଡ଼ିକୁ ଖୋଲନ୍ତୁ"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"ଇନଷ୍ଟାଣ୍ଟ୍ ଆପ୍ସ"</string>
     <string name="instant_apps_settings" msgid="4280942494969957858">"ଇନ୍‌ଷ୍ଟାଣ୍ଟ ଆପ୍‌ ପସନ୍ଦ"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"ଇନଷ୍ଟଲ ହୋଇଥିବା ଆପ"</string>

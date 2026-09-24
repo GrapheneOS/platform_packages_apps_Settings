@@ -882,7 +882,7 @@
     <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{Lösenordet måste innehålla minst # tecken}other{Måste vara minst # tecken}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{Om du bara använder siffror måste det innehålla minst 1 siffra}other{Om du bara använder siffror måste det innehålla minst # siffror}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{Pinkoden måste innehålla minst # siffra}other{Pinkoden måste innehålla minst # siffror}}"</string>
-    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{Pinkoden måste innehålla minst # siffra, men en {minAutoConfirmLen}-siffrig pinkod rekommenderas för ökad säkerhet.}other{Pinkoden måste innehålla minst # siffor, men en {minAutoConfirmLen}-siffrig pinkod rekommenderas för ökad säkerhet.}}"</string>
+    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{Pinkoden måste innehålla minst # siffra, men en {minAutoConfirmLen}-siffrig pinkod rekommenderas för ökad säkerhet}other{Pinkoden måste innehålla minst # siffor, men en {minAutoConfirmLen}-siffrig pinkod rekommenderas för ökad säkerhet}}"</string>
     <string name="lockpassword_password_too_long" msgid="1940345313260498308">"{count,plural, =1{Lösenordet måste vara kortare än # tecken}other{Lösenordet måste vara kortare än # tecken}}"</string>
     <string name="lockpassword_pin_too_long" msgid="1678212054564388576">"{count,plural, =1{Lösenordet får inte innehålla fler än # siffra}other{Lösenordet får inte innehålla fler än # siffror}}"</string>
     <string name="lockpassword_pin_recently_used" msgid="6650277060998923465">"Enhetsadministratören tillåter inte att en pinkod som använts nyligen används igen"</string>
@@ -2895,7 +2895,7 @@
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Röd-grön, nedsatt känslighet för grönt"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Rödgrönt (deuteranomali)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Röd-grön, nedsatt känslighet för rött"</string>
-    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Rödgrönt filter (protanomali)"</string>
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Rödgrönt (protanomali)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Gul–blå"</string>
     <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Blågult (tritanomali)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Gråskala"</string>
@@ -3269,7 +3269,7 @@
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobilnätverkssäkerhet"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Aviseringar och säkerhet"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Nätverksaviseringar"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Få en avisering när enheten ansluts till ett okrypterat nätverk eller när ett nätverk loggar ditt unika enhets- eller SIM-id."</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Få en avisering när enheten ansluts till ett okrypterat nätverk eller när ett nätverk loggar ditt unika enhets- eller SIM-id"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Nätverksgenerationer"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-nätverksskyddet undviker 2G-nätverk, som är mindre säkra. Detta kan begränsa anslutningen på vissa platser. 2G är alltid tillåtet för nödsamtal, men samtal kanske inte kopplas om du använder roaming utomlands."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-nätverksskydd"</string>
@@ -3324,7 +3324,7 @@
     <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Nedgradering av 4G-nätverk har identifierats och undvikits"</string>
     <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Nedgradering av 4G-nätverk har identifierats och åtgärdats"</string>
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Låsning av basstation har identifierats"</string>
-    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Låsning av basstation har inte längre identifierats"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Låsning av basstation identifieras inte längre"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Låsning av basstation har identifierats och blockerats"</string>
     <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Låsning av basstation har identifierats och undvikits"</string>
     <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Låsning av basstation har identifierats och åtgärdats"</string>
@@ -3357,7 +3357,7 @@
     <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Overifierad varning om nödsituation identifieras inte längre"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Overifierad varning om nödsituation har identifierats och blockerats"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Overifierad varning om nödsituation har identifierats och undvikits"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Overifierad varning om nödsituation har identifierats och lösts"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Overifierad varning om nödsituation har identifierats och åtgärdats"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Inga nya säkerhetshändelser"</string>
     <string name="today" msgid="4745902324209127449">"I dag"</string>
     <string name="yesterday" msgid="1333394122332676491">"I går"</string>
@@ -6728,7 +6728,7 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisk upplåsning är inte tillgängligt"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Skärmlås krävs för att använda SIM-skydd med automatisk upplåsning. Du kan fortfarande använda manuell upplåsning för att skydda SIM-kortet."</string>
     <string name="auracast_mic_preview" msgid="6423571139142895268">"Förhandsgranska"</string>
-    <string name="auracast_mic_title" msgid="2015331236629572453">"Röstutsändning"</string>
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Röst­utsändning"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Sänd ut din röst till användare i närheten med enhetens mikrofon"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Om du aktiverar detta måste användarna ange ett lösenord"</string>

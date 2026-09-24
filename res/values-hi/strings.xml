@@ -2648,7 +2648,7 @@
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"क्विक सेटिंग"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"आवाज़ वाले बटन"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"आवाज़ बटन"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"आवाज़ बटन को दबाकर रखें"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"आवाज़ वाले बटन को दबाकर रखें"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"तीन बार टैप करें"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"स्क्रीन पर फटाफट तीन बार टैप करें. इससे हो सकता है कि आपका डिवाइस धीमे काम करे."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"तीन बार टैप"</string>
@@ -2886,7 +2886,7 @@
     <string name="enable_quick_setting" msgid="6648073323202243604">"त्वरित सेटिंग में दिखाएं"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"इससे, स्क्रीन पर रंगों के दिखने के तरीके को अडजस्ट किया जाता है, ताकि कलर विज़न से जुड़ी समस्याओं वाले लोगों को मदद मिल सके"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"सुधार के टाइप"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"रंग में सुधार करने की सेटिंग से स्क्रीन के रंगों में बदलाव किया जाता है, ताकि अलग-अलग रंगों में अंतर किया जा सके. यह सुविधा खास तौर पर उन लोगों के लिए बनाई गई है जिन्हें रंगों को पहचानने में समस्या होती है. इसका मकसद सामान्य तौर पर डिसप्ले को बेहतर बनाना नहीं है."</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"रंग में सुधार करने की सुविधा से स्क्रीन के रंगों में बदलाव किया जाता है, ताकि अलग-अलग रंगों में अंतर किया जा सके. यह सुविधा खास तौर पर उन लोगों के लिए बनाई गई है जिन्हें रंगों को पहचानने में समस्या होती है. इसका मकसद सामान्य तौर पर डिसप्ले को बेहतर बनाना नहीं है."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"सैंपल फ़ोटो"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"सैंपल मैप"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"सैंपल ईमेल"</string>
@@ -3265,7 +3265,7 @@
     <string name="adaptive_connectivity_mobile_network_switch_summary" msgid="8336459750352233615">"बैटरी लाइफ़ बढ़ाने के लिए, यह सुविधा अपने-आप सबसे अच्छा इंटरनेट कनेक्शन चुनती है"</string>
     <string name="cellular_security_title" msgid="5562899485544677941">"मोबाइल नेटवर्क की सुरक्षा"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"नेटवर्क टाइप, एन्क्रिप्शन, सूचनाएं कंट्रोल करने की सेटिंग"</string>
-    <string name="cellular_security_top_intro" msgid="4190908521080878539">"ये सेटिंग आपके कॉल, मैसेज, और डेटा को पुराने पड़ चुके या ऐसे नेटवर्क से सुरक्षित रखती हैं जिनमें एन्क्रिप्शन की सुविधा नहीं होती. ऐसे नेटवर्क से कनेक्ट होने पर, आपका डेटा चोरी होने या आपकी निगरानी होने का खतरा हो सकता है."</string>
+    <string name="cellular_security_top_intro" msgid="4190908521080878539">"ये सेटिंग आपके कॉल, मैसेज, और डेटा को पुराने या बिना एन्क्रिप्शन वाले नेटवर्क से सुरक्षित रखती हैं. ऐसे नेटवर्क से कनेक्ट होने पर, आपका डेटा चोरी होने या आपकी जासूसी होने का खतरा होता है."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"मोबाइल नेटवर्क की सुरक्षा"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"सूचनाएं और सुरक्षा"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"नेटवर्क से जुड़ी सूचनाएं"</string>
@@ -3358,7 +3358,7 @@
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"खतरे की ऐसी चेतावनी का पता चला जिसकी पुष्टि नहीं हुई है और इसे ब्लॉक किया गया"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"खतरे की ऐसी चेतावनी का पता चला जिसकी पुष्टि नहीं हुई है और इसे बायपास किया गया"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"खतरे की ऐसी चेतावनी का पता चला जिसकी पुष्टि नहीं हुई है और इसे ठीक किया गया"</string>
-    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"सुरक्षा से जुड़ी हाल की कोई गतिविधि नहीं है"</string>
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"सुरक्षा से जुड़ी हाल की कोई गतिविधि नहीं मिली"</string>
     <string name="today" msgid="4745902324209127449">"आज"</string>
     <string name="yesterday" msgid="1333394122332676491">"बीता हुआ कल"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"एन्क्रिप्शन"</string>
@@ -6445,7 +6445,7 @@
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"स्क्रीन पर दिख रहे कॉन्टेंट की मदद से कुछ खोजने के लिए, टास्कबार पर मौजूद ऐक्शन बटन को दबाकर रखें या ऐक्शन बटन + A दबाएं"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. डिवाइस की जानकारी कॉन्फ़िगर करें."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"माता-पिता के कंट्रोल"</string>
-    <string name="supervision_settings_summary" msgid="6304257872307136073">"बच्चों के लिए डिवाइस को इस्तेमाल करने के बुनियादी नियम और स्क्रीन टाइम के लिए तय की गई समयसीमाएं"</string>
+    <string name="supervision_settings_summary" msgid="6304257872307136073">"बच्चों के लिए डिवाइस को इस्तेमाल करने के बुनियादी नियम और स्क्रीन टाइम की समयसीमा तय करें"</string>
     <string name="supervision_intro_title" msgid="2686370837216266390">"इस डिवाइस पर माता-पिता के कंट्रोल की सेटिंग के लिए पिन बनाएं"</string>
     <string name="supervision_intro_description" msgid="101353421249918460">"इस पिन का इस्तेमाल करके, इस डिवाइस पर माता-पिता के कंट्रोल की सेटिंग और ऐप्लिकेशन मैनेज किए जा सकेंगे.\n\nAndroid की सेटिंग और माता-पिता के कंट्रोल पर जाकर पिन बदलें या मिटाएं."</string>
     <string name="supervision_intro_content_description" msgid="246960664721689995">"इस पिन का इस्तेमाल करके, माता-पिता के कंट्रोल की सेटिंग और इस डिवाइस में मौजूद ऐप्लिकेशन मैनेज किए जा सकेंगे. पिन बदलने या मिटाने के लिए, Android डिवाइस में \'सेटिंग\' और फिर \'माता-पिता के कंट्रोल\' पर जाएं."</string>

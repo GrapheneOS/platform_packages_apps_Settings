@@ -745,7 +745,7 @@
     <string name="private_space_set_lock_label" msgid="1790408277477408475">"اختيار قفل جديد"</string>
     <string name="private_space_wait_screen_title" msgid="1535431437075585381">"يُرجى الانتظار قليلاً…"</string>
     <string name="private_space_success_title" msgid="4351904015352046118">"اكتملت عملية الإعداد"</string>
-    <string name="private_space_access_text" msgid="4433988836344567888">"للعثور على المساحة الخاصة، انتقِل إلى قائمة التطبيقات ثم مرِّر سريعًا للأسفل"</string>
+    <string name="private_space_access_text" msgid="4433988836344567888">"للعثور على مساحتك الخاصة، يُرجى الانتقال إلى قائمة التطبيقات ثم التمرير سريعًا للأسفل"</string>
     <string name="private_space_done_label" msgid="1020482651595246071">"تم"</string>
     <string name="private_space_scrolldown_to_access" msgid="4820954877349434545">"انتقِل للأسفل للعثور على مساحة خاصة"</string>
     <string name="private_space_retry_signin_title" msgid="8090276618867918844">"تسجيل الدخول"</string>
@@ -798,13 +798,13 @@
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"إضافة بصمة الإصبع لإلغاء القفل"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"اختيار قفل الشاشة"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"اختَر قفل شاشة"</string>
-    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"اختَر قفل شاشة جديد"</string>
+    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"اختَر قفل شاشة جديدًا"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"اختيار قفل لتطبيقات العمل"</string>
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"اختيار قفل جديد لتطبيقات العمل"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"لتعزيز أمان الجهاز، يجب إعداد قفل شاشة احتياطي"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"يُرجى اختيار الطريقة الاحتياطية لقفل الشاشة"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"ضبط قفل شاشة منفصل لتطبيقات العمل"</string>
-    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"لإعادة ضبط هذا القفل في حال نسيانه، يجب طلب المساعدة من مشرف تقنية المعلومات"</string>
+    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"لإعادة ضبط هذا القفل في حال نسيانه، يجب طلب المساعدة من مشرف تكنولوجيا المعلومات"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"إعدادات قفل الشاشة"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"خيارات قفل الشاشة"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"خيارات قفل الشاشة"</string>
@@ -821,7 +821,7 @@
     <string name="unlock_set_unlock_launch_picker_title_profile" msgid="7631371082326055429">"قفل ملف العمل"</string>
     <string name="unlock_set_unlock_off_title" msgid="2831957685685921667">"بدون قفل"</string>
     <string name="unlock_set_unlock_none_title" msgid="2844029875174409728">"التمرير السريع"</string>
-    <string name="unlock_set_unlock_pattern_title" msgid="8224895208452995332">"النقش"</string>
+    <string name="unlock_set_unlock_pattern_title" msgid="8224895208452995332">"نقش"</string>
     <string name="unlock_set_unlock_pin_title" msgid="5283636759362880407">"رقم تعريف شخصي"</string>
     <string name="unlock_set_unlock_password_title" msgid="2559842616268607041">"كلمة مرور"</string>
     <string name="unlock_set_do_later_title" msgid="6565575303676064364">"ليس الآن"</string>
@@ -844,9 +844,9 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"رقم التعريف الشخصي"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"كلمة مرور"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"إزالة قفل الشاشة؟"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"إذا أزلت قفل الشاشة، فقد يسهّل ذلك على الآخرين الوصول إلى بياناتك.\n\nقد لا تعمل بشكلٍ صحيح الميزات والتطبيقات التي تتطلّب المصادقة، مثل ميزة \"الحماية من السرقة\" أو محفظتك أو ميزة \"الدفع بدون تلامس\"."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"إذا أزلت قفل الشاشة، قد يسهّل ذلك على الآخرين الوصول إلى بياناتك.\n\nقد لا تعمل بشكلٍ صحيح الميزات والتطبيقات التي تتطلّب المصادقة، مثل ميزة \"الحماية من السرقة\" أو محفظتك أو ميزة \"الدفع بدون تلامس\"."</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"إذا أزلت قفل الشاشة، فسيتم إيقاف ميزة \"فتح الجهاز ببصمة الوجه\"، وقد يسهّل ذلك على الآخرين الوصول إلى بياناتك.\n\nقد لا تعمل بشكلٍ صحيح الميزات والتطبيقات التي تتطلب المصادقة، مثل ميزة \"الحماية من السرقة\" أو محفظتك أو ميزة \"الدفع بدون تلامس\"."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"إذا أزلت قفل الشاشة، فسيتم إيقاف ميزة \"فتح الجهاز ببصمة الإصبع\"، وقد يسهّل ذلك على الآخرين الوصول إلى بياناتك.\n\nقد لا تعمل بشكلٍ صحيح الميزات والتطبيقات التي تتطلب المصادقة، مثل ميزة \"الحماية من السرقة\" أو محفظتك أو ميزة \"الدفع بدون تلامس\"."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"إذا أزلت قفل الشاشة، سيتم إيقاف ميزة \"فتح الجهاز ببصمة الإصبع\"، وقد يسهّل ذلك على الآخرين الوصول إلى بياناتك.\n\nقد لا تعمل بشكلٍ صحيح الميزات والتطبيقات التي تتطلب المصادقة، مثل ميزة \"الحماية من السرقة\" أو محفظتك أو ميزة \"الدفع بدون تلامس\"."</string>
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"إذا أزلت قفل الشاشة، فسيتم إيقاف ميزتَي \"فتح الجهاز ببصمة الوجه\" و\"فتح الجهاز ببصمة الإصبع\"، وقد يسهّل ذلك على الآخرين الوصول إلى بياناتك.\n\nقد لا تعمل بشكلٍ صحيح الميزات والتطبيقات التي تتطلب المصادقة، مثل ميزة \"الحماية من السرقة\" أو محفظتك أو ميزة \"الدفع بدون تلامس\"."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"هل تريد إزالة حماية الملف الشخصي؟"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"لن تعمل ميزات حماية الجهاز بدون قفل الشاشة."</string>
@@ -1042,7 +1042,7 @@
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"انعكاس"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"تفعيل عرض شاشة لاسلكي"</string>
-    <string name="wifi_display_no_devices_found" msgid="7904877793677102805">"لم يتم العثور على أجهزة قريبة"</string>
+    <string name="wifi_display_no_devices_found" msgid="7904877793677102805">"لم يتم العثور على أجهزة قريبة."</string>
     <string name="wifi_display_status_connecting" msgid="530880182560077334">"جارٍ الاتصال"</string>
     <string name="wifi_display_status_connected" msgid="2189925211258519539">"متّصل"</string>
     <string name="wifi_display_status_in_use" msgid="5904009697167947449">"قيد الاستخدام"</string>
@@ -1523,7 +1523,7 @@
     <string name="lift_to_wake_title" msgid="8994218158737714046">"الرفع لتنبيه الجهاز"</string>
     <string name="screensaver_restrict_to_wireless_charging_title" msgid="8016059995446029358">"البدء فقط عند الشحن لاسلكيًا"</string>
     <string name="blur_switch" msgid="1391073945502754948">"تقليل تأثيرات التمويه"</string>
-    <string name="blur_switch_summary" msgid="5025895302219948597">"تسهيل رؤية الخلفيات واللوحات"</string>
+    <string name="blur_switch_summary" msgid="5025895302219948597">"يسهل ذلك رؤية الخلفيات واللوحات"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"تم الإيقاف مؤقتًا بسبب تفعيل ميزة \"توفير شحن البطارية\""</string>
     <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"استخدام \"وضع الإضاءة المنخفضة\""</string>
     <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"اختيار ما يظهر في \"وضع الإضاءة المنخفضة\""</string>
@@ -1557,7 +1557,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"‏حماية شريحة SIM"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"‏يمكنك حماية شريحة SIM من خلال طلب إدخال رقم تعريف شخصي لفتح قفلها عند إزالتها من هذا الجهاز"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"‏لا يمكن إزالة شريحة eSIM من هذا الجهاز"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"‏عند حماية شريحة SIM باستخدام رقم تعريف شخصي، سيتم قفلها عند إعادة تشغيل الجهاز أو إعادة ضبطه على الإعدادات الأصلية أو إزالة الشريحة. وبشكل تلقائي، سيفتح جهازك قفل شريحة SIM عند فتح قفله.\n\nيمكنك أيضًا اختيار فتح قفل شريحة SIM يدويًا من خلال إدخال رقم تعريف شخصي. تتوفّر أيضًا إمكانية الحماية اليدوية لشرائح eSIM.\n\nوتتوفّر ميزة \"الاتصال بخدمات الطوارئ\" حتى إذا كانت شريحة SIM مقفلة."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"‏عند حماية شريحة SIM باستخدام رقم تعريف شخصي، سيتم قفلها عند إعادة تشغيل الجهاز أو إعادة ضبطه على الإعدادات الأصلية أو إزالة الشريحة. وسيفتح جهازك قفل شريحة SIM تلقائيًا عند فتحك قفله.\n\nيمكنك أيضًا اختيار فتح قفل شريحة SIM يدويًا من خلال إدخال رقم تعريف شخصي. يتوفّر أيضًا خيار الحماية اليدوية لشرائح eSIM.\n\nتتوفّر ميزة \"الاتصال بخدمات الطوارئ\" حتى إذا كانت شريحة SIM مقفلة."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"‏قفل شريحة SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"‏تغيير رقم التعريف الشخصي لشريحة SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"‏ضبط رقم تعريف شخصي جديد لشريحة SIM"</string>
@@ -1599,7 +1599,7 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"‏يجب فتح الجهاز لفتح قفل شريحة SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"‏يجب إدخال رقم التعريف الشخصي لفتح قفل شريحة SIM"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"‏يُرجى إدخال رقم التعريف الشخصي لتفعيل حماية شريحة SIM"</string>
-    <string name="where_to_find_sim_pin" msgid="935824044156940500">"‏"<a href="https://support.google.com/android?p=protect_sim">"مكان العثور على رقم التعريف الشخصي لشريحة SIM"</a></string>
+    <string name="where_to_find_sim_pin" msgid="935824044156940500">"‏"<a href="https://support.google.com/android?p=protect_sim">"كيفية العثور على رقم التعريف الشخصي لشريحة SIM"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"‏للمتابعة، يجب إدخال رقم التعريف الشخصي الحالي لشريحة SIM"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"‏يُرجى إدخال رقم التعريف الشخصي لإيقاف حماية شريحة SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"استخدام رقم التعريف الشخصي التلقائي لمشغّل شبكة الجوّال"</string>
@@ -1619,9 +1619,9 @@
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"‏يُرجى إدخال رقم PIN لشريحة SIM"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{تتبقّى محاولة واحدة}zero{تتبقّى # محاولة}two{تتبقّى محاولتان}few{تتبقّى # محاولات}many{تتبقّى # محاولة}other{تتبقّى # محاولة}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى محاولة واحدة).}zero{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}two{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى محاولتان).}few{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولات).}many{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}other{‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة (تتبقّى # محاولة).}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"‏يُرجى إدخال رقم التعريف الشخصي الجديد لشريحة SIM"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"‏يُرجى إعادة إدخال رقم التعريف الشخصي الجديد لشريحة SIM"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏يُرجى إدخال رقم التعريف الشخصي الحالي لشريحة SIM"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"‏إدخال رقم PIN الجديد لشريحة SIM"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"‏إعادة إدخال رقم PIN الجديد لشريحة SIM"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏إدخال رقم PIN الحالي لشريحة SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏فتحة شريحة SIM الأولى"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏فتحة شريحة SIM الثانية"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"‏تمت إعادة ضبط رقم التعريف الشخصي لشريحة SIM على الرقم السابق"</string>
@@ -1653,7 +1653,7 @@
     <string name="storage_settings" msgid="7472188817781592677">"مساحة التخزين"</string>
     <string name="storage_settings_for_app" msgid="229425418984637483">"مساحة التخزين وذاكرة التخزين المؤقت"</string>
     <string name="storage_settings_title" msgid="486118156723194815">"إعدادات وحدة التخزين"</string>
-    <string name="status_eid" msgid="3588471107671992684">"E​ID"</string>
+    <string name="status_eid" msgid="3588471107671992684">"‏معرّف شريحة SIM المضمّنة (EID)"</string>
     <string name="eid_multi_sim" msgid="3054468215477777096">"‏\"معرّف شريحة SIM المضمّنة\" (E​ID) <xliff:g id="EID_SLOT_ID">%1$d</xliff:g>"</string>
     <string name="imei_multi_sim" msgid="6990044568468728075">"‏رقم IMEI‏ <xliff:g id="IMEI_ID">%1$d</xliff:g>"</string>
     <string name="view_saved_network" msgid="1232387673095080910">"‏لعرض عنوان MAC، اختَر شبكة محفوظة"</string>
@@ -1960,13 +1960,13 @@
     <string name="lockpassword_choose_your_pin_header_for_fingerprint" msgid="2783879743691792556">"لاستخدام بصمة الإصبع، يُرجى إعداد رقم تعريف شخصي"</string>
     <string name="lockpassword_confirm_your_password_header" msgid="4988519671035171367">"أدخلِ كلمة مرور جهازك"</string>
     <string name="lockpassword_reenter_your_password_header" msgid="7257189484651655897">"أعِد إدخال كلمة المرور"</string>
-    <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"أعِد إدخال كلمة مرور ملف العمل"</string>
+    <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"يُرجى إعادة إدخال كلمة مرور ملف العمل"</string>
     <string name="lockpassword_confirm_your_work_password_header" msgid="4647071231702288305">"أدخِل كلمة مرور ملف العمل"</string>
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"أدخِل نقش جهازك"</string>
-    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"أدخِل نقش ملف العمل"</string>
+    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"يُرجى إدخال نقش ملف العمل"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"أدخِل رقم التعريف الشخصي لفتح قفل جهازك"</string>
     <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"أعِد إدخال رقم التعريف الشخصي"</string>
-    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"أعِد إدخال رقم التعريف الشخصي لملف العمل"</string>
+    <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"‏يجب إعادة إدخال رقم PIN لملف العمل"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"أدخِل رقم التعريف الشخصي لملف العمل"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"كلمتا المرور غير متطابقتَين"</string>
     <string name="lockpassword_confirm_pins_dont_match" msgid="1103699575489401030">"رقما التعريف الشخصي غير متطابقَين"</string>
@@ -1975,9 +1975,9 @@
     <string name="lockpassword_password_set_toast" msgid="6615759749393973795">"تم ضبط كلمة المرور"</string>
     <string name="lockpassword_pin_set_toast" msgid="5415783847198570890">"‏تم ضبط رمز PIN"</string>
     <string name="lockpassword_pattern_set_toast" msgid="3090582314362416762">"تم ضبط النقش"</string>
-    <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"اضبط كلمة مرور لفتح جهازك ببصمة إصبعك أو وجهك"</string>
+    <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"يُرجى ضبط كلمة مرور لفتح جهازك ببصمة إصبعك أو وجهك"</string>
     <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"يجب ضبط نقش لفتح جهازك ببصمة الإصبع أو بالتعرف على الوجه"</string>
-    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"‏اضبط رقم PIN لفتح جهازك ببصمة الإصبع أو الوجه"</string>
+    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"‏يُرجى ضبط رقم PIN لفتح جهازك ببصمة الإصبع أو الوجه"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"هل نسيت كلمة المرور؟"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"هل نسيت النقش؟"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"هل نسيت رقم التعريف الشخصي؟"</string>
@@ -2584,7 +2584,7 @@
     <string name="accessibility_screen_magnification_navbar_title" msgid="480853328665484528">"التكبير باستخدام الاختصار"</string>
     <string name="accessibility_screen_magnification_state_navbar_gesture" msgid="8067042663897802231">"التكبير باستخدام الزر والنقر الثلاثي"</string>
     <string name="accessibility_introduction_title" msgid="8834950581512452348">"لمحة عن <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
-    <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"حجم العرض والنص"</string>
+    <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"النص وحجم العرض"</string>
     <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"حجم الخط وحجم العرض وتغميق النص والنص المفرَّغ"</string>
     <string name="accessibility_text_reading_options_suggestion_title" msgid="2492155642665312733">"تغيير كيفية عرض النص"</string>
     <string name="accessibility_text_reading_preview_mail_subject" msgid="4597374768612733616">"الموضوع: تصاميم لمنطاد الهواء الساخن"</string>
@@ -2632,7 +2632,7 @@
     <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"إيماءة تسهيل الاستخدام"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"التمرير بسرعة إلى الأعلى بإصبعين"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"التمرير بسرعة إلى الأعلى بثلاثة أصابع"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"زر أدوات تسهيل الاستخدام"</string>
+    <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"زر تسهيل الاستخدام"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"النقر على الزر العائم"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"إيماءة تسهيل الاستخدام"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"انقر على رمز زر \"أدوات تسهيل الاستخدام\" <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> في أسفل الشاشة. للتبديل بين الميزات، انقر مع الاستمرار على زر أدوات تسهيل الاستخدام."</string>
@@ -3289,8 +3289,8 @@
     <string name="call_data_encryption_title" msgid="3706805816419381138">"بيانات المكالمة (بروتوكول النقل في الوقت الفعلي)"</string>
     <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"بدء مكالمة طوارئ (بروتوكول بدء الجلسة)"</string>
     <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"بيانات مكالمة الطوارئ (بروتوكول النقل في الوقت الفعلي)"</string>
-    <string name="data_authentication_encryption_title" msgid="207829004187122085">"مصادقة البيانات (التخزين الشبكي)"</string>
-    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"نقل البيانات (بروتوكول طبقة الوصول)"</string>
+    <string name="data_authentication_encryption_title" msgid="207829004187122085">"مصادقة البيانات (طبقة عدم الوصول)"</string>
+    <string name="data_transfer_encryption_title" msgid="2336551072624947713">"نقل البيانات (طبقة الوصول)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"التشفير: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nالتحقّق: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"لا ينطبق"</string>
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"المخطط الزمني لأمان الشبكة"</string>
@@ -3303,56 +3303,56 @@
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"‏تم تسجيل رقم IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"‏تم تسجيل المعرِّف المخفيّ للاشتراك (SUCI)"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"تم الاتصال بشبكة غير مشفَّرة"</string>
-    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"تم رصد عملية رجوع إلى إصدار سابق من الشبكة"</string>
-    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"لم تعُد عملية الرجوع إلى إصدار سابق من الشبكة مرصودة"</string>
-    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"تم رصد عملية رجوع إلى إصدار سابق من الشبكة والتصدي لها"</string>
-    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"تم رصد عملية رجوع إلى إصدار سابق من الشبكة وتجنُّبها"</string>
-    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"تم رصد عملية رجوع إلى إصدار سابق من الشبكة ومعالجتها"</string>
-    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"تم رصد عملية رجوع إلى شبكة الجيل الثاني"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"تم رصد محاولة خفض مستوى الشبكة"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"لم يُعد خفض مستوى الشبكة مرصودًا"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"تم رصد وحظر محاولة خفض مستوى الشبكة"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"تم رصد وتجنّب محاولة خفض مستوى الشبكة"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"تم رصد ومعالجة محاولة خفض مستوى الشبكة"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"تم رصد خفض مستوى شبكة الجيل الثاني"</string>
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"لم تعُد عملية الرجوع إلى شبكة الجيل الثاني مرصودة"</string>
-    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"تم رصد عملية رجوع إلى شبكة الجيل الثاني والتصدي لها"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"تم رصد وحظر محاولة خفض مستوى شبكة الجيل الثاني"</string>
     <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"تم رصد عملية رجوع إلى شبكة الجيل الثاني وتجنُّبها"</string>
     <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"تم رصد عملية رجوع إلى شبكة الجيل الثاني ومعالجتها"</string>
-    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"تم رصد عملية رجوع إلى شبكة الجيل الثالث"</string>
-    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"لم تعُد عملية الرجوع إلى شبكة الجيل الثالث مرصودة"</string>
-    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"تم رصد عملية رجوع إلى شبكة الجيل الثالث والتصدي لها"</string>
-    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"تم رصد عملية رجوع إلى شبكة الجيل الثالث وتجنُّبها"</string>
-    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"تم رصد عملية رجوع إلى شبكة الجيل الثالث ومعالجتها"</string>
-    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"تم رصد عملية رجوع إلى شبكة الجيل الرابع"</string>
-    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"لم تعُد عملية الرجوع إلى شبكة الجيل الرابع مرصودة"</string>
-    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"تم رصد عملية رجوع إلى شبكة الجيل الرابع والتصدي لها"</string>
-    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"تم رصد عملية رجوع إلى شبكة الجيل الرابع وتجنُّبها"</string>
-    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"تم رصد عملية رجوع إلى شبكة الجيل الرابع ومعالجتها"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"تم رصد محاولة خفض مستوى شبكة الجيل الثالث"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"لم يُعد خفض مستوى شبكة الجيل الثالث مرصودًا"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"تم رصد وحظر محاولة خفض مستوى شبكة الجيل الثالث"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"تم رصد وتجنّب محاولة خفض مستوى شبكة الجيل الثالث"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"تم رصد ومعالجة محاولة خفض مستوى شبكة الجيل الثالث"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"تم رصد محاولة خفض مستوى شبكة الجيل الرابع"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"لم يُعد خفض مستوى شبكة الجيل الرابع مرصودًا"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"تم رصد وحظر محاولة خفض مستوى شبكة الجيل الرابع"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"تم رصد وتجنّب محاولة خفض مستوى شبكة الجيل الرابع"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"تم رصد ومعالجة محاولة خفض مستوى شبكة الجيل الرابع"</string>
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"تم رصد عملية قفل لبرج الاتصالات"</string>
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"لم تعُد عملية قفل برج الاتصالات مرصودة"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"تم رصد عملية قفل لبرج الاتصالات والتصدي لها"</string>
-    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"تم رصد عملية قفل لبرج الاتصالات وتجنُّبها"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"تم رصد وتجنُّب محاولة قفل برج الاتصالات"</string>
     <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"تم رصد عملية قفل لبرج الاتصالات ومعالجتها"</string>
-    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"تم رصد هجوم لحظر خدمة شبكة الجوّال"</string>
-    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"لم يعُد هجوم حظر خدمة شبكة الجوال مرصودًا"</string>
-    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"تم رصد هجوم لحظر خدمة شبكة الجوّال والتصدي له"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"تم رصد محاولة حظر خدمة شبكة الجوال"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"لم يُعد حظر خدمة شبكة الجوال مرصودًا"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"تم رصد ومنع محاولة حظر خدمة شبكة الجوال"</string>
     <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"تم رصد هجوم لحظر خدمة شبكة الجوّال وتجنُّبه"</string>
-    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"تم رصد هجوم لحظر خدمة شبكة الجوّال ومعالجته"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"تم رصد ومعالجة حظر خدمة شبكة الجوال"</string>
     <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"تم رصد نشاط مريب لبرج الاتصالات"</string>
     <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"لم يعُد النشاط المريب لبرج الاتصالات مرصودًا"</string>
     <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"تم رصد نشاط مريب لبرج الاتصالات والتصدي له"</string>
     <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"تم رصد نشاط مريب لبرج الاتصالات وتجنُّبه"</string>
-    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"تم رصد نشاط مريب لبرج الاتصالات ومعالجته"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"تم رصد ومعالجة نشاط مريب لبرج الاتصالات"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"تم رصد تداخل في الشبكة"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"لم يعُد تداخل الشبكة مرصودًا"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"تم رصد تداخل في الشبكة والتصدي له"</string>
-    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"تم رصد تداخل في الشبكة وتجنُّبه"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"تم رصد وتجنُّب تداخل في الشبكة"</string>
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"تم رصد تداخل في الشبكة ومعالجته"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"تم رصد عملية تتبُّع للموقع الجغرافي"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"لم تعُد عملية تتبُّع الموقع الجغرافي مرصودة"</string>
-    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"تم رصد عملية تتبُّع للموقع الجغرافي والتصدي لها"</string>
-    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"تم رصد عملية تتبُّع للموقع الجغرافي وتجنُّبها"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"تم رصد وحظر محاولة تتبُّع الموقع الجغرافي"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"تم رصد وتجنّب محاولة تتبُّع الموقع الجغرافي"</string>
     <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"تم رصد عملية تتبُّع للموقع الجغرافي ومعالجتها"</string>
     <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"‏تم رصد رسائل SMS غير متحقَّق منها"</string>
     <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"‏لم تعُد رسائل SMS غير المتحقَّق منها مرصودة"</string>
-    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"‏تم رصد رسائل SMS غير متحقَّق منها وحظرها"</string>
-    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"‏تم رصد رسائل SMS غير متحقَّق منها وتجنُّبها"</string>
-    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"‏تم رصد رسائل SMS غير متحقَّق منها ومعالجتها"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"‏تم رصد وحظر رسائل SMS غير متحقَّق منها"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"‏تم رصد وتجنّب رسائل SMS غير متحقَّق منها"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"‏تم رصد ومعالجة رسائل SMS غير متحقَّق منها"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"تم رصد تنبيه طوارئ غير متحقّق منه"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"لم يعُد تنبيه الطوارئ غير المتحقَّق منه مرصودًا"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"تم رصد تنبيه طوارئ غير متحقَّق منه وحظره"</string>
@@ -3495,7 +3495,7 @@
     <string name="delete" msgid="8330605554706263775">"حذف"</string>
     <string name="select_all" msgid="7898929601615536401">"اختيار الكل"</string>
     <string name="data_usage_summary_title" msgid="394067070764360142">"استخدام البيانات"</string>
-    <string name="data_usage_app_summary_title" msgid="4933742247928064178">"‏بيانات الجوّال وWi‑Fi"</string>
+    <string name="data_usage_app_summary_title" msgid="4933742247928064178">"‏بيانات الجوّال وWi-Fi"</string>
     <string name="account_settings_menu_auto_sync_personal" msgid="2905595464540145671">"مزامنة البيانات الشخصية تلقائيًا"</string>
     <string name="account_settings_menu_auto_sync_work" msgid="8561102487795657789">"مزامنة بيانات العمل تلقائيًا"</string>
     <string name="account_settings_menu_auto_sync_private" msgid="2315144351530596228">"مزامنة البيانات الخاصة تلقائيًا"</string>
@@ -3593,12 +3593,12 @@
     <string name="vpn_menu_delete" msgid="4455966182219039928">"حذف الملف الشخصي"</string>
     <string name="vpn_menu_lockdown" msgid="5284041663859541007">"‏شبكة VPN قيد التشغيل دائمًا"</string>
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"‏لم تتم إضافة أي شبكات VPN"</string>
-    <string name="vpn_always_on_summary" msgid="2171252372476858166">"‏متابعة الاتصال بشبكة VPN في جميع الأوقات"</string>
+    <string name="vpn_always_on_summary" msgid="2171252372476858166">"‏البقاء على اتصال بشبكة VPN في جميع الأوقات"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"عدم التوافق مع هذا التطبيق"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"التشغيل دائمًا"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"هذا التطبيق غير آمن"</string>
     <string name="vpn_require_connection" msgid="1027347404470060998">"‏حظر أي اتصالات بدون شبكة VPN"</string>
-    <string name="vpn_require_connection_title" msgid="4186758487822779039">"‏أيتطلب الأمر اتصالاً عبر شبكة VPN؟"</string>
+    <string name="vpn_require_connection_title" msgid="4186758487822779039">"‏فرض الاتصال عبر شبكة VPN؟"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"‏هذا التطبيق غير آمن. يُرجى التحديث إلى شبكة VPN باستخدام بروتوكول IKEv2."</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"‏تعذَّر تفعيل شبكة VPN غير متوافقة."</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"‏حدد ملفًا شخصيًا لشبكة VPN للاتصال الدائم بها. لن يتم السماح بحركة مرور الشبكة إلا عند الاتصال بهذه شبكة VPN."</string>
@@ -4176,7 +4176,7 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"التحكّم في رموز النظام والإشعارات في شريط الحالة"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"المساعد الرقمي"</string>
     <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"المساعد الرقمي في شريط الحالة"</string>
-    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"يمكنك إظهار أو إخفاء الرمز والتحديثات من المساعد الرقمي التلقائي في أعلى الشاشة"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"يمكنك إظهار أو إخفاء الرمز والإشعارات من المساعد الرقمي التلقائي في أعلى الشاشة"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"الكل"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"الأولوية فقط"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"بدون"</string>
@@ -4185,11 +4185,11 @@
     <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"عدم عرض رموز الإشعارات"</string>
     <string name="notification_icons_category" msgid="8289751970713488602">"رموز الإشعارات"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"رموز النظام"</string>
-    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"عرض مستوى البطارية"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"سيتم عرض مستوى البطارية"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"كتم الصوت"</string>
-    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"الإظهار عند كتم صوت الجهاز"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"سيظهر رمز عند كتم صوت الجهاز"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"الاهتزاز"</string>
-    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"الإظهار عندما يكون الجهاز في وضع الاهتزاز"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"سيظهر رمز عندما يكون الجهاز في وضع الاهتزاز"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"ملخّصات الإشعارات"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"الحصول على ملخّص سريع للرسائل الطويلة"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"استخدام ملخّصات الإشعارات"</string>
@@ -4321,7 +4321,7 @@
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{حوالي إشعار واحد في الأسبوع}zero{ما من إشعارات في الأسبوع}two{حوالي إشعارَين في الأسبوع}few{حوالي # إشعارات في الأسبوع}many{حوالي # إشعارًا في الأسبوع}other{حوالي # إشعار في الأسبوع}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"أبدًا"</string>
     <string name="manage_notification_access_title" msgid="4154723216570646451">"قراءة الإشعارات والردّ عليها والتحكّم فيها"</string>
-    <string name="manage_notification_access_summary" msgid="2907135226478903997">"تحديد التطبيقات والأجهزة التي يمكنها قراءة الإشعارات"</string>
+    <string name="manage_notification_access_summary" msgid="2907135226478903997">"يمكنك تحديد التطبيقات والأجهزة التي يمكنها قراءة الإشعارات"</string>
     <string name="work_profile_notification_access_blocked_summary" msgid="8643809206612366067">"الوصول إلى إشعارات ملف العمل محظور"</string>
     <string name="notification_assistant_title" msgid="5889201903272393099">"الإشعارات المحسّنة"</string>
     <string name="notification_assistant_summary" msgid="1957783114840908887">"الحصول على الردود والإجراءات المقترحة والمزيد"</string>
@@ -4646,7 +4646,7 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"لاحقًا"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"مزيد من المعلومات عن ميزة \"الحماية المتقدمة للذاكرة\""</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"‏التحقّق من نظام التشغيل Android"</string>
-    <string name="binary_transparency_summary" msgid="4266308932196309959">"التحقّق من أمان رقم الإصدار وحالته لجهازك"</string>
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"التحقّق من أمان رقم الإصدار وحالة الإصدار في جهازك"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"تحقُّق، شفافية، برنامج ثنائي، أمان، إصدار"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"‏تتأكّد ميزة \"التحقّق من نظام التشغيل Android\" من أنّ جهازك يعمل بإصدار رسمي وآمن من Android.\n\nلتعزيز مستوى الأمان، يمكنك استخدام جهاز ثانٍ موثوق به لإجراء عملية تحقُّق مستقلة."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"لا تتوفّر أي معلومات."</string>
@@ -5016,7 +5016,7 @@
     <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ما مِن مساعدين رقميين"</string>
     <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"عند ضبط تطبيق ليكون مساعدك الرقمي التلقائي، يمكنه الاطّلاع على محتوى شاشة \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\" والتفاعل معه لمساعدتك في إكمال المهام."</string>
     <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"ليس لديك تطبيقات يمكنها استخدام ميزة \"التفاعل الآلي مع الشاشة\" مع \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
-    <string name="full_screen_intent_title" msgid="5888548315628268674">"عرض الإشعارات بملء الشاشة"</string>
+    <string name="full_screen_intent_title" msgid="5888548315628268674">"عرض الإشعارات في وضع ملء الشاشة"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"السماح بعرض الإشعارات ملء الشاشة من هذا التطبيق"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"يتم السماح لهذا التطبيق بعرض إشعارات بملء الشاشة عندما يكون الجهاز مُقفَلاً. قد تستخدم التطبيقات هذا الإذن لإبراز المنبّهات أو المكالمات الواردة أو غيرها من الإشعارات العاجلة."</string>
     <string name="write_system_preferences_page_title" msgid="4775435310385611055">"كتابة الإعدادات المفضّلة للنظام"</string>
@@ -6121,7 +6121,7 @@
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"رقم الهاتف مفقود."</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"حسنًا"</string>
     <string name="enable_2g_title" msgid="5657132300321750181">"الحماية من شبكات الجيل الثاني"</string>
-    <string name="enable_2g_summary" msgid="6194875539424151678">"يؤدي هذا الخيار إلى تجنُّب شبكات الجيل الثاني كونها أقل أمانًا، ما قد يحدّ من إمكانية الاتصال في بعض الأماكن. ويُسمح باستخدام شبكات الجيل الثاني دائمًا لإجراء مكالمات الطوارئ، ولكن قد لا تنجح في حال التجوال بالهاتف دوليًا."</string>
+    <string name="enable_2g_summary" msgid="6194875539424151678">"يؤدي هذا الخيار إلى تجنُّب شبكات الجيل الثاني كونها أقل أمانًا، ما قد يحدّ من إمكانية الاتصال في بعض الأماكن. ويُسمح باستخدام شبكات الجيل الثاني دائمًا لإجراء مكالمات الطوارئ، ولكن قد يتعذّر ذلك في حال التجوال بالهاتف دوليًا."</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"يطلب مشغّل شبكة الجوال <xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> توفّر شبكة الجيل الثاني"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"السماح بالشبكات المشفَّرة فقط"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"إجراء أكثر أمانًا، ولكن قد يؤدي إلى الحد من إمكانية الاتصال بشبكة الجوّال في بعض المواقع الجغرافية، ويُسمح بإجراء مكالمات الطوارئ دائمًا"</string>
@@ -6426,9 +6426,9 @@
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"مسح رمز الاستجابة السريعة ضوئيًا"</string>
     <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"يمكنك مسح الرمز الخاص بالبث للاستماع إليه"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"الاستماع إلى البث"</string>
-    <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"عليك أن تمسح ضوئيًا رمز الاستجابة السريعة للبث الصوتي للاستماع إليه باستخدام \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\""</string>
+    <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"يُرجى مسح الرمز الخاص بالبث الصوتي للاستماع إليه باستخدام \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\""</string>
     <string name="audio_streams_main_page_password_dialog_cannot_edit" msgid="9020898619297520153">"لا يمكن تعديل كلمة المرور أثناء المشاركة. ولتعديلها، عليك أولاً إيقاف ميزة \"مشاركة الصوت\"."</string>
-    <string name="audio_streams_main_page_password_dialog_format_alert" msgid="4129498127640454717">"يجب أن تحتوي كلمة المرور على 4 إلى 16 حرفًا، وأن تتضمّن أحرفًا وأرقامًا ورموزًا فقط"</string>
+    <string name="audio_streams_main_page_password_dialog_format_alert" msgid="4129498127640454717">"يجب أن تتألّف كلمة المرور من ٤ إلى ١٦ حرفًا، وأن تتضمّن أحرفًا وأرقامًا ورموزًا فقط"</string>
     <string name="audio_streams_main_page_name_dialog_format_alert" msgid="6797839340871206774">"يجب أن يكون طول اسم البث الصوتي بين 4 و32 حرفًا، وأن يتضمّن أحرفًا وأرقامًا ورموزًا فقط"</string>
     <string name="audio_streams_qr_code_scanner_label" msgid="8799703301071378034">"الماسح الضوئي لرمز الاستجابة السريعة"</string>
     <string name="audio_streams_qr_code_help_with_link" msgid="5542328067190486479"><annotation id="link">"هل أنت بحاجة إلى مساعدة؟"</annotation></string>
@@ -6445,7 +6445,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"يُرجى إضافة حساب للبدء"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"مكان حفظ جهات الاتصال"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"دائرة البحث"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"انقر مع الاستمرار على زر الشاشة الرئيسية أو مؤشر التنقُّل للبحث باستخدام المحتوى الذي يظهر على شاشتك."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"انقر مع الاستمرار على زر الشاشة الرئيسية أو شريط التنقُّل للبحث باستخدام المحتوى الذي يظهر على شاشتك."</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"‏يمكنك البحث استنادًا إلى محتوى شاشتك عن طريق الضغط مع الاستمرار على زر الإجراء في \"شريط التطبيقات\" أو الضغط على مفتاح الإجراء + A"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. ضبط تفاصيل الجهاز"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"أدوات رقابة الأهل"</string>
@@ -6725,7 +6725,7 @@
     <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"يحمي \"قفل التطبيقات\" تطبيقاتك من خلال ميزتَي \"فتح الجهاز ببصمة الإصبع\" أو \"فتح الجهاز ببصمة الوجه\" أو كلمة المرور"</string>
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"يحمي \"قفل التطبيقات\" تطبيقاتك من خلال مقاييسك الحيوية أو قفل الشاشة"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"إعدادات قفل التطبيقات"</string>
-    <string name="sim_security_category_title" msgid="4735020574255896556">"‏حماية شرائح SIM"</string>
+    <string name="sim_security_category_title" msgid="4735020574255896556">"‏أمان شرائح SIM"</string>
     <string name="sim_protection_preference_summary" msgid="6987897142917123579">"‏يمكنك حماية شريحة SIM من خلال طلب إدخال رقم تعريف شخصي لفتح قفلها عند إزالتها من هذا الجهاز"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"رجوع، الشاشة الرئيسية، الأحدث"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"الأحدث، الشاشة الرئيسية، رجوع"</string>
@@ -6743,7 +6743,7 @@
     <string name="auracast_mic_default_built_in_mic_name" msgid="2867110201524937789">"ميكروفون الجهاز"</string>
     <string name="auracast_mic_default_wired_mic_name" msgid="2166548715496773331">"ميكروفون سلكي"</string>
     <string name="auracast_mic_umo_artist" msgid="2304334523582996257">"بث الصوت"</string>
-    <string name="auracast_mic_password_error" msgid="7572616420308407315">"يجب أن يكون طول كلمة المرور بين ٤ و١٦ حرفًا، وأن تتضمّن أحرفًا وأرقامًا ورموزًا فقط"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"يجب أن تتألّف كلمة المرور من ٤ إلى ١٦ حرفًا، وأن تتضمّن أحرفًا وأرقامًا ورموزًا فقط"</string>
     <string name="auracast_mic_start_btn" msgid="2569000273311416630">"بدء البث"</string>
     <string name="auracast_mic_end_btn" msgid="8806096534358286380">"إيقاف البث"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"كتم الصوت"</string>

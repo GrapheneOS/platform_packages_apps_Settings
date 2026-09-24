@@ -240,7 +240,7 @@
     <string name="desc_app_locale_disclaimer" msgid="5295933110644789052">"Taal kan verskil van tale wat in die app beskikbaar is. Sommige apps steun dalk nie hierdie instelling nie."</string>
     <string name="desc_app_locale_selection_supported" msgid="7363315876602221125">"Kies die taal vir elke app."</string>
     <string name="desc_app_locale_selection_supported_with_disclaimer" msgid="7622217531143496788">"Kies die taal vir elke app. Taal kan dalk verskil van tale wat in die app beskikbaar is. Sekere apps kan dalk nie hierdie instelling steun nie."</string>
-    <string name="desc_introduction_of_language_picker" msgid="2164004945569753730">"Jou toestel, apps en webwerwe gebruik die eerste gesteunde taal uit jou lys voorkeurtale."</string>
+    <string name="desc_introduction_of_language_picker" msgid="2164004945569753730">"Jou toestel, apps en webwerwe gebruik die eerste gesteunde taal op jou lys voorkeurtale."</string>
     <string name="desc_notice_of_language_picker" msgid="3449290526457925447">"Gaan na apptaalinstellings vir elke app om ’n taal te kies."</string>
     <string name="desc_locale_helper_footer_general" msgid="6112153921151780303">"Meer inligting oor apptale"</string>
     <string name="title_change_system_region" msgid="9196602029960380112">"Verander streek na %s?"</string>
@@ -2629,12 +2629,12 @@
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type" msgid="8041105223988170653">"Meer opsies"</string>
     <string name="accessibility_shortcut_title" msgid="8125867833704517463">"<xliff:g id="SERVICE">%1$s</xliff:g>kortpad"</string>
     <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"toeganklikheidknoppie"</string>
-    <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"toeganklikheidsgebaar"</string>
+    <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"toeganklikheidgebaar"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Swiep op met 2 vingers"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Swiep op met 3 vingers"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Toeganklikheidknoppie"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Kies die swewende knoppie"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Toeganklikheidsgebaar"</string>
+    <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Toeganklikheidgebaar"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Tik op die toeganklikheidknoppie <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> onderaan jou skerm. Raak en hou die toeganklikheidknoppie om tussen kenmerke te wissel."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Swiep van die onderkant van jou skerm af op. Swiep op en hou om tussen kenmerke te wissel.}other{Swiep met # vingers van die onderkant van jou skerm af op. Swiep met # vingers op en hou om tussen kenmerke te wissel.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"Meer opsies"</annotation></string>
@@ -2713,7 +2713,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Uitgebreide donkertema maak meer apps outomaties donkerder vir beter leesbaarheid.\n\nHou ’n app se wisselaar aan om uitgebreide donkertema te gebruik. As ’n app nie reg lyk nie, kan jy sy wisselaar afskakel om die app se eie tema te gebruik."</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Verwyder animasies"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Verminder beweging op die skerm"</string>
-    <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Flitsing van teksskermpyltjie"</string>
+    <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Flikkering van teksskermpyltjie"</string>
     <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Verstel teksskermpyltjie se flitsspoed of skakel flitsing af. Word dalk nie op alle apps op webwerwe gesteun nie."</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"Verminder flitsspoed"</string>
     <string name="accessibility_text_cursor_blink_rate_faster_desc" msgid="5236406089575390876">"Vermeerder flitsspoed"</string>
@@ -2777,13 +2777,13 @@
     <string name="accessibility_autoclick_navigation_message" msgid="4985375526457764240">"Gebruik 3-knoppienavigasie pleks van gebaarnavigasie om maklik terug te gaan na die tuisblad en apps te wissel wanneer jy outoklik gebruik"</string>
     <string name="accessibility_autoclick_keep_gesture_navigation" msgid="5403212927837555942">"Behou gebaarnavigasie"</string>
     <string name="accessibility_autoclick_navigation_settings" msgid="26376319288642658">"Navigasie-instellings"</string>
-    <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"Vibrasie en fisiese terugvoer"</string>
+    <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"Vibrasie en tasbare terugvoer"</string>
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Beheer die vibrasiesterkte vir verskillende gebruike"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Aan / Beheer vibrasievlakke vir oproepe, kennisgewings en wekkers"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Af / Beheer vibrasievlakke vir oproepe, kennisgewings en wekkers"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Oproepe"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Kennisgewings en wekkers"</string>
-    <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Interaktiewe fisiese terugvoer"</string>
+    <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Interaktiewe tasbare terugvoer"</string>
     <string name="accessibility_vibration_primary_switch_title" msgid="6162579254864450592">"Gebruik vibrasie en fisiese terugvoer"</string>
     <string name="accessibility_alarm_vibration_title" msgid="4661294337828522745">"Wekkervibrasie"</string>
     <string name="accessibility_media_vibration_title" msgid="1372073715403945428">"Mediavibrasie"</string>
@@ -3271,11 +3271,11 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Netwerkkennisgewings"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Kry ’n kennisgewing wanneer jou toestel aan ’n ongeënkripteerde netwerk verbind of wanneer ’n netwerk jou unieke toestel- of SIM-ID aanteken"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Netwerkgenerasies"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-netwerkbeskerming vermy 2G-netwerke wat minder veilig is. Dit kan konnektiwiteit in sommige plekke beperk. 2G word altyd toegelaat vir noodoproepe, maar oproepe sal dalk nie verbind as jy internasionaal swerf nie."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-netwerkbeskerming vermy 2G-netwerke, wat minder veilig is. Dit kan konnektiwiteit op sommige plekke beperk. 2G word altyd toegelaat vir noodoproepe, maar oproepe sal dalk nie verbind as jy internasionaal swerf nie."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-netwerkbeskerming"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Sien sekuriteitsgevalle op jou selnetwerkverbinding"</string>
-    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Kry meer inligting oor netwerksekuriteitgevalle"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Sien sekuriteitsgevalle in jou selnetwerkverbinding"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Kry meer inligting oor netwerksekuriteitsgevalle"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-sekuriteitinligting"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Enkripsie- en integriteitverifikasiebesonderhede vir jou huidige SIM-verbinding. Slegs verbindings wat sedert jou laaste herbegin gemaak is, word gewys."</string>
@@ -3291,10 +3291,10 @@
     <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Noodoproepdata (RTP)"</string>
     <string name="data_authentication_encryption_title" msgid="207829004187122085">"Datastawing (NAS)"</string>
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Dataoordrag (AS)"</string>
-    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Syfer: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerifikasie: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
+    <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Kode: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerifikasie: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"NVT"</string>
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Netwerksekuriteittydlyn"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Sekuriteitgevalle is op jou selnetwerkverbindings bespeur."</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Sekuriteitsgevalle is in jou selnetwerkverbindings bespeur."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Alle SIM-kaarte"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Verdagte IMSI-aantekening"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Verdagte IMEI-aantekening"</string>
@@ -4320,7 +4320,7 @@
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Omtrent # kennisgewing per dag}other{Omtrent # kennisgewings per dag}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Omtrent # kennisgewing per week}other{Omtrent # kennisgewings per week}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"Nooit"</string>
-    <string name="manage_notification_access_title" msgid="4154723216570646451">"Lees, beantwoording en kontrole van kennisgewings"</string>
+    <string name="manage_notification_access_title" msgid="4154723216570646451">"Lees, beantwoording en beheer van kennisgewings"</string>
     <string name="manage_notification_access_summary" msgid="2907135226478903997">"Beheer watter apps en toestelle kennisgewings kan lees"</string>
     <string name="work_profile_notification_access_blocked_summary" msgid="8643809206612366067">"Toegang tot werkprofielkennisgewings is geblokkeer"</string>
     <string name="notification_assistant_title" msgid="5889201903272393099">"Verbeterde kennisgewings"</string>
@@ -4328,7 +4328,7 @@
     <string name="no_notification_assistant" msgid="2533323397091834096">"Geen"</string>
     <string name="no_notification_listeners" msgid="2839354157349636000">"Geen geïnstalleerde programme het kennisgewingtoegang versoek nie."</string>
     <string name="notification_access_detail_switch" msgid="46386786409608330">"Laat kennisgewingtoegang toe"</string>
-    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Verbeterde kennisgewings het Android se aanpasbare kennisgewings in Android 12 vervang. Hierdie kenmerk wys voorgestelde handelinge en antwoorde en organiseer jou kennisgewings. \n\nVerbeterde kennisgewings het toegang tot kennisgewinginhoud, insluitend persoonlike inligting soos kontakname en boodskappe. Hierdie kenmerk kan ook kennisgewings toemaak of daarop antwoord, soos om foonoproepe te beantwoord en Moenie Steur Nie te beheer."</string>
+    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Gevorderde kennisgewings het Android se aanpasbare kennisgewings in Android 12 vervang. Hierdie kenmerk wys voorgestelde handelinge en antwoorde en organiseer jou kennisgewings. \n\nGevorderde kennisgewings het toegang tot kennisgewinginhoud, insluitend persoonlike inligting soos kontakname en boodskappe. Hierdie kenmerk kan ook kennisgewings toemaak of daarop antwoord, soos om foonoproepe te beantwoord en Moenie Steur Nie te beheer."</string>
     <string name="notification_listener_security_warning_title" msgid="5791700876622858363">"Laat kennisgewingtoegang vir <xliff:g id="SERVICE">%1$s</xliff:g> toe?"</string>
     <string name="nls_warning_prompt" msgid="1486887096703743841">"Die <xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g>-app sal die volgende kan doen:"</string>
     <string name="nls_feature_read_title" msgid="7629713268744220437">"Lees jou kennisgewings"</string>
@@ -6244,8 +6244,8 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Vingerafdruksensor"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Flitskennisgewings"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Meer oor flitskennisgewings"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Af / Ontvang waarskuwings met ’n kamera of skermflits vir kennisgewings en wekkers"</string>
-    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Aan / Ontvang waarskuwings met ’n kamera of skermflits vir kennisgewings en wekkers"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Af / Ontvang waarskuwings met ’n kamera- of skermflits vir kennisgewings en wekkers"</string>
+    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Aan / Ontvang waarskuwings met ’n kamera- of skermflits vir kennisgewings en wekkers"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Flits die skerm wanneer jy kennisgewings ontvang of wanneer wekkers lui"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Gebruik flitskennisgewings versigtig as jy ligsensitief is"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"flits, lig, hardhorend, gehoorverlies"</string>

@@ -2633,7 +2633,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Deslizar para cima com dois dedos"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Deslizar para cima com três dedos"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Botão de acessibilidade"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Selecionar o botão flutuante"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Selecione o botão flutuante"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Gesto de acessibilidade"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Toque no botão de acessibilidade <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> na parte de baixo da tela. Para trocar de recurso, mantenha o botão de acessibilidade pressionado."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Deslize de baixo para cima na tela. Para trocar de recurso, deslize de baixo para cima e mantenha a tela pressionada.}one{Deslize com # dedo de baixo para cima na tela. Para trocar de recurso, deslize de baixo para cima com # dedo e mantenha a tela pressionada.}other{Deslize com # dedos de baixo para cima na tela. Para trocar de recurso, deslize de baixo para cima com # dedos e mantenha a tela pressionada.}}"</string>
@@ -2648,7 +2648,7 @@
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Configurações Rápidas"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Teclas de volume"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"teclas de volume"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Tocar e pressionar as duas teclas de volume"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Toque e pressione as duas teclas de volume"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Toque triplo"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Toque rapidamente na tela 3 vezes. Isso pode deixar o dispositivo mais lento."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"toque triplo"</string>
@@ -2998,7 +2998,7 @@
     <string name="print_no_printers_found" msgid="4833082484646109486">"Nenhuma impressora encontrada"</string>
     <string name="print_menu_item_settings" msgid="8202755044784599740">"Configurações"</string>
     <string name="print_menu_item_add_printers" msgid="7958192149202584039">"Adicionar impressoras"</string>
-    <string name="print_feature_state_on" msgid="7132063461008624685">"Ativada"</string>
+    <string name="print_feature_state_on" msgid="7132063461008624685">"Ativado"</string>
     <string name="print_feature_state_off" msgid="1466195699995209446">"Desativado"</string>
     <string name="print_menu_item_add_service" msgid="1549091062463044676">"Adicionar serviço"</string>
     <string name="print_menu_item_add_printer" msgid="8711630848324870892">"Adicionar impressora"</string>
@@ -3269,7 +3269,7 @@
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Segurança da rede móvel"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Notificações e segurança"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notificações de rede"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Receber uma notificação quando seu dispositivo se conectar a uma rede não criptografada ou quando uma rede registrar o ID do seu dispositivo ou do chip"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Receba uma notificação quando seu dispositivo se conectar a uma rede não criptografada ou quando uma rede registrar o ID do seu dispositivo ou do chip"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Gerações de redes"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"A proteção contra as vulnerabilidades do 2G evita o uso dessas redes, que são menos seguras. Isso pode limitar a conectividade em alguns lugares. O 2G sempre é permitido para chamadas de emergência, mas pode não funcionar em roaming internacional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Proteção contra rede 2G"</string>
@@ -3302,7 +3302,7 @@
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI registrado"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI registrado"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI registrado"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Conectado à uma rede não criptografada"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Conectado a uma rede não criptografada"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Downgrade de rede detectado"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"O downgrade de rede não é mais detectado"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Downgrade de rede detectado e bloqueado"</string>
@@ -4357,15 +4357,15 @@
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Mais configurações estão disponíveis neste app"</string>
     <string name="notification_polite_title" msgid="6121016426991791557">"Atenuar notificações"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Atenuar notificações"</string>
-    <string name="notification_polite_description" msgid="6137533404978878957">"Se chegarem muitas notificações em um curto período, o dispositivo vai diminuir o volume e minimizar alertas por até 1 minuto. Isso não afeta ligações, alarmes nem conversas prioritárias. \n\nAs notificações recebidas durante esse período podem ser encontradas ao se deslizar de cima para baixo na tela."</string>
+    <string name="notification_polite_description" msgid="6137533404978878957">"Se chegarem muitas notificações em um curto período, o dispositivo vai diminuir o volume e minimizar alertas por até 1 minuto. Isso não afeta ligações, alarmes nem conversas prioritárias. \n\nPara encontrar as notificações recebidas durante esse período, basta deslizar de cima para baixo na tela."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Aplicar a perfis de trabalho"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Aplique em apps do perfil de trabalho"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"Organizador de notificações"</string>
-    <string name="notification_bundle_summary" msgid="8924550009829960969">"Agrupar e silenciar notificações de prioridade mais baixa"</string>
+    <string name="notification_bundle_summary" msgid="8924550009829960969">"Agrupe e silencie notificações de prioridade mais baixa"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"Usar o organizador de notificações"</string>
     <string name="notification_bundle_description" msgid="4202633316211056848">"Escolha os tipos de notificação que você quer silenciar e agrupar para minimizar interrupções.\n\nO organizador usa IA no seu dispositivo, que pode cometer erros às vezes. Suas notificações nunca são enviadas ao Google."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organizador de notificações"</string>
-    <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Agrupar e silenciar notificações de prioridade mais baixa"</string>
+    <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Agrupe e silencie notificações de prioridade mais baixa"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Gerenciar apps para o organizador de notificações"</string>
     <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Expansão do pacote"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automático"</string>
@@ -5392,7 +5392,7 @@
     <string name="web_action_enable_title" msgid="6654581786741216382">"Apps instantâneos"</string>
     <string name="web_action_enable_summary" msgid="2658930257777545990">"Abre links em apps, mesmo que eles não estejam instalados"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"Apps instantâneos"</string>
-    <string name="instant_apps_settings" msgid="4280942494969957858">"Preferências do Instant Apps"</string>
+    <string name="instant_apps_settings" msgid="4280942494969957858">"Preferências dos Apps Instantâneos"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Apps instalados"</string>
     <string name="automatic_storage_manager_activation_warning" msgid="170508173207142665">"Seu armazenamento está sendo controlado pelo gerenciador de armazenamento"</string>
     <string name="account_for_section_header" msgid="7466759342105251096">"Contas de <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
@@ -6219,7 +6219,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Desinstalar app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps instalados no último # mês}one{Apps instalados no último # mês}other{Apps instalados nos últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps instalados há mais de # mês}one{Apps instalados há mais de # mês}other{Apps instalados há mais de # meses}}"</string>
-    <string name="ai_assist_category" msgid="3045843855759015186">"Assistência Proativa"</string>
+    <string name="ai_assist_category" msgid="3045843855759015186">"Assistência proativa"</string>
     <string name="personal_context_title" msgid="3572588451312430079">"Usar o conteúdo do app para sugestões"</string>
     <string name="personal_context_switch_summary" msgid="1767089121898477343">"Permitir que este app compartilhe o conteúdo da tela e as notificações com a Assistência Proativa para receber sugestões"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Proporção"</string>
@@ -6566,7 +6566,7 @@
     <string name="more_security_privacy_summary" msgid="8049801531406061219">"Preenchimento automático, notificações e mais"</string>
     <string name="privacy_sources_title" msgid="7648842637181479352">"Controles de privacidade"</string>
     <string name="privacy_sources_summary" msgid="8795612902105833258">"Permissões, controles"</string>
-    <string name="app_security_subpage_title" msgid="397183486243670441">"Segurança de apps"</string>
+    <string name="app_security_subpage_title" msgid="397183486243670441">"Segurança dos apps"</string>
     <string name="device_unlock_subpage_title" msgid="8619367783572270468">"Desbloqueio do dispositivo"</string>
     <string name="account_security_subpage_title" msgid="3676085534746127966">"Segurança da conta"</string>
     <string name="device_finders_subpage_title" msgid="2635718540485825070">"Proteção para disp. perdido"</string>
@@ -6795,7 +6795,7 @@
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Notificações"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Local"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Saiba mais sobre os recursos que usam a Assistência Proativa"</string>
-    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Usar a Assistência Proativa"</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Usar assistência proativa"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"O dispositivo precisa ser compatível com a Assistência Proativa"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"A Assistência Proativa não está disponível neste dispositivo"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Usar o conteúdo do app para sugestões"</string>

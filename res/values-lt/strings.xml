@@ -1616,11 +1616,11 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Iš naujo įveskite SIM kortelės PIN kodą"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN kodai nesutampa"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Netinkamas PIN kodas. Liko # bandymas.}one{Netinkamas PIN kodas. Liko # bandymas.}few{Netinkamas PIN kodas. Liko # bandymai.}many{Netinkamas PIN kodas. Liko # bandymo.}other{Netinkamas PIN kodas. Liko # bandymų.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Įveskite SIM kortelės PIN kodą"</string>
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Įveskite SIM kortelės PIN"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Liko # bandymas}one{Liko # bandymų}few{Liko # bandymai}many{Liko # bandymų}other{Liko # bandymai}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymas).}one{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymų).}few{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymai).}many{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymų).}other{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymų).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Įveskite naują SIM kortelės PIN kodą"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Iš naujo įveskite naują SIM kortelės PIN kodą"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Įveskite naują SIM PIN vėl"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Įveskite dabartinį SIM kortelės PIN kodą"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmas SIM kortelės lizdas"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Antras SIM kortelės lizdas"</string>
@@ -1963,7 +1963,7 @@
     <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"Pakartotinai įveskite darbo slaptažodį"</string>
     <string name="lockpassword_confirm_your_work_password_header" msgid="4647071231702288305">"Įveskite darbo profilio slaptažodį"</string>
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"Įveskite įrenginio atrakinimo piešinį"</string>
-    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Nubr. darbo prof. atr. piešinį"</string>
+    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Nubr. darbo atrakinimo piešinį"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"Įveskite įrenginio PIN kodą."</string>
     <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Įveskite PIN kodą iš naujo"</string>
     <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"Pakartotinai įveskite PIN kodą"</string>
@@ -3323,11 +3323,11 @@
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Aptiktas ir užblokuotas perjungimas į 4G tinklą"</string>
     <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Aptiktas perjungimas į 4G tinklą ir jo išvengta"</string>
     <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Aptiktas perjungimas į 4G tinklą ir problema išspręsta"</string>
-    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Aptiktas užrakinimas prie mobiliojo ryšio bokšto"</string>
-    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Užrakinimas prie mobiliojo ryšio bokšto nebeaptinkamas"</string>
-    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Aptiktas ir užblokuotas užrakinimas prie mobiliojo ryšio bokšto"</string>
-    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Aptiktas užrakinimas prie mobiliojo ryšio bokšto ir jo išvengta"</string>
-    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Aptiktas užrakinimas prie mobiliojo ryšio bokšto ir problema išspręsta"</string>
+    <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Aptiktas priverstinis prisijungimas prie mobiliojo ryšio bokšto"</string>
+    <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Priverstinis prisijungimas prie mobiliojo ryšio bokšto nebeaptinkamas"</string>
+    <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Aptiktas ir užblokuotas priverstinis prisijungimas prie mobiliojo ryšio bokšto"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Aptiktas priverstinis prisijungimas prie mobiliojo ryšio bokšto ir jo išvengta"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Aptiktas priverstinis prisijungimas prie mobiliojo ryšio bokšto ir problema išspręsta"</string>
     <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Aptiktas mobiliojo ryšio paslaugos blokavimas"</string>
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Mobiliojo ryšio paslaugos blokavimas nebeaptinkamas"</string>
     <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Aptiktas mobiliojo ryšio paslaugos blokavimas ir jis sustabdytas"</string>

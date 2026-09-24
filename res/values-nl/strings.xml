@@ -367,8 +367,8 @@
     <string name="time_format_24_hour" msgid="8284408904130498347">"24‑uursnotatie"</string>
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"Tijdzone"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"Tijdzone thuis"</string>
-    <string name="home_time_zone_select_title" msgid="9158012099148340770">"Een tijdzone selecteren"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"Stel een tijdzone voor thuis in voor als je afwezig bent"</string>
+    <string name="home_time_zone_select_title" msgid="9158012099148340770">"Tijdzone selecteren"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"Stel een tijdzone voor thuis in voor wanneer je van huis bent"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"Tijdzone thuis gebruiken"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Suggesties"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"Tijdzone selecteren"</string>
@@ -390,17 +390,17 @@
     <string name="keywords_time_feedback_category" msgid="4553921538559830393">"feedback, bug, tijd, zone, tijdzone"</string>
     <string name="time_feedback_title" msgid="7720948068042783614">"Feedback sturen over tijd"</string>
     <string name="keywords_time_feedback" msgid="929965356597294030">"feedback, bug, tijd, zone, tijdzone"</string>
-    <string name="lock_after_timeout" msgid="8682769000437403444">"Vergrendelen na time-out voor scherm"</string>
+    <string name="lock_after_timeout" msgid="8682769000437403444">"Vergrendelen na time-out van scherm"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> na time-out"</string>
-    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Onmiddellijk na time-out, behalve wanneer ontgrendeld gehouden door <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> na time-out, behalve wanneer ontgrendeld gehouden door <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
+    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Direct na time-out, behalve wanneer het apparaat ontgrendeld blijft door <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> na time-out, behalve wanneer het apparaat ontgrendeld blijft door <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Tekst op vergrendelscherm"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Geen"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Bijvoorbeeld \'Android van Jan\'."</string>
     <string name="location_settings_title" msgid="8375074508036087178">"Locatie"</string>
     <string name="location_settings_primary_switch_title" msgid="8849081766644685127">"Locatie gebruiken"</string>
     <string name="location_settings_summary_location_off" msgid="4797932754681162262">"Uit"</string>
-    <string name="location_settings_summary_location_on" msgid="4273299717586679786">"{count,plural, =1{Aan/# app heeft toegang tot de locatie}other{Aan/# apps hebben toegang tot de locatie}}"</string>
+    <string name="location_settings_summary_location_on" msgid="4273299717586679786">"{count,plural, =1{Aan / # app heeft toegang tot de locatie}other{Aan / # apps hebben toegang tot de locatie}}"</string>
     <string name="location_settings_loading_app_permission_stats" msgid="6054103701535557342">"Laden…"</string>
     <string name="location_settings_footer_general" msgid="3447585552176173502">"Apps met rechten voor apparaten in de buurt kunnen de relatieve positie van verbonden apparaten bepalen."</string>
     <string name="location_settings_footer_location_off_with_telephony" msgid="5600725945541382556">"Toegang tot de locatie staat uit voor apps en services. De locatie van je apparaat kan nog steeds naar hulpverleners worden gestuurd als je contact opneemt met een alarmnummer."</string>
@@ -724,14 +724,14 @@
     <string name="private_space_setup_title" msgid="2272968244329821450">"Privégedeelte"</string>
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Verberg of vergrendel privé-apps in een afzonderlijk gedeelte. Gebruik voor extra beveiliging een apart Google-account."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Hoe het werkt"</string>
-    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Maak een Google account voor je gedeelte"</b>\n"Een afzonderlijk account gebruiken helpt voorkomen dat gesynchroniseerde bestanden, foto\'s en e-mails buiten je gedeelte verschijnen"</string>
+    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Maak een Google-account voor je privégedeelte"</b>\n"Als je een apart account gebruikt, voorkom je dat gesynchroniseerde bestanden, foto\'s en e-mails buiten je privégedeelte verschijnen"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Stel een vergrendeling in"</b>\n"Vergrendel je privégedeelte, zodat anderen het niet kunnen openen"</string>
-    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Installeer apps"</b>\n"Installeer apps die je privé wilt houden in je gedeelte"</string>
+    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Installeer apps"</b>\n"Installeer apps die je wilt afschermen in je privégedeelte"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Goed om te weten"</string>
-    <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Apps stoppen als je je gedeelte vergrendelt"</b>\n"Als je je gedeelte vergrendelt, worden apps in je gedeelte gestopt en krijg je geen meldingen van de apps"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Privégedeelten zijn niet geschikt voor apps die op de achtergrond moeten worden uitgevoerd of die kritieke meldingen sturen, zoals medische apps. Dit komt omdat meldingen en achtergrondactiviteit worden gestopt als je gedeelte is vergrendeld.\n\nApps in je privégedeelte verschijnen niet in rechtenbeheer, het privacydashboard en andere instellingen als je privégedeelte is vergrendeld.\n\nJe privégedeelte kan niet worden verplaatst naar een nieuw apparaat. Je moet een nieuw privégedeelte instellen als je dit wilt gebruiken op een ander apparaat.\n\nIedereen die je apparaat aan een computer koppelt of schadelijke apps op je apparaat installeert, heeft mogelijk toegang tot je privégedeelte."</string>
+    <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Apps stoppen wanneer je je privégedeelte vergrendelt"</b>\n"Apps in je privégedeelte stoppen wanneer je het vergrendelt en je krijgt geen meldingen van deze apps"</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Het privégedeelte is niet geschikt voor apps die op de achtergrond moeten worden uitgevoerd of die kritieke meldingen sturen, zoals medische apps. Dit komt omdat meldingen en achtergrondactiviteit worden gestopt als het privégedeelte is vergrendeld.\n\nApps in je privégedeelte verschijnen niet in rechtenbeheer, het privacydashboard en andere instellingen als je privégedeelte is vergrendeld.\n\nJe privégedeelte kan niet worden verplaatst naar een nieuw apparaat. Je moet een nieuw privégedeelte instellen als je het op een ander apparaat wilt gebruiken.\n\nIedereen die je apparaat op een computer aansluit of schadelijke apps op je apparaat installeert, heeft mogelijk toegang tot je privégedeelte."</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"Privégedeelten zijn niet geschikt voor apps die op de achtergrond moeten worden uitgevoerd of die kritieke meldingen sturen, zoals medische apps. Dit komt omdat meldingen en achtergrondactiviteit worden gestopt als je gedeelte is vergrendeld.\n\nApps in je privégedeelte verschijnen niet in rechtenbeheer, het privacydashboard en andere instellingen als het privégedeelte is vergrendeld.\n\nJe privégedeelte kan niet worden hersteld op een nieuw apparaat. Je moet een nieuw gedeelte instellen als je dit wilt gebruiken op een ander apparaat.\n\nIemand die je apparaat aan een computer koppelt of schadelijke apps op je apparaat installeert, kan toegang hebben tot je privégedeelte."</string>
-    <string name="private_space_learn_more_text" msgid="5314198983263277586">"Meer informatie over privégedeelte"</string>
+    <string name="private_space_learn_more_text" msgid="5314198983263277586">"Meer informatie over het privégedeelte"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"Dit duurt even"</string>
     <string name="private_space_setting_up_text" msgid="8458035555212009528">"Privégedeelte instellen…"</string>
     <string name="private_space_error_screen_title" msgid="739381738044418346">"Kan privégedeelte niet instellen"</string>
@@ -953,7 +953,7 @@
     <string name="bluetooth_device_keyboard_settings_preference_title" msgid="3411693160917620519">"Toetsenbordinstellingen"</string>
     <string name="bluetooth_device_game_controller_settings_preference_title" msgid="291778307796320923">"Instellingen voor gamecontroller"</string>
     <string name="bluetooth_device_more_settings_preference_title" msgid="6034482566541746500">"Meer instellingen"</string>
-    <string name="bluetooth_device_more_settings_preference_summary" msgid="7639584132778245426">"Firmware-updates, over en meer"</string>
+    <string name="bluetooth_device_more_settings_preference_summary" msgid="7639584132778245426">"Firmware-updates, informatie en meer"</string>
     <string name="bluetooth_device_tip_support" msgid="6072338493592606897">"Tips en support"</string>
     <string name="bluetooth_device_mac_address" msgid="4873325074786732703">"Bluetooth-adres van je apparaat: <xliff:g id="ADDRESS">%1$s</xliff:g>"</string>
     <string name="bluetooth_multuple_devices_mac_address" msgid="4974301550897923376">"Bluetooth-adres van apparaat:\n<xliff:g id="ADDRESS">%1$s</xliff:g>"</string>
@@ -1522,7 +1522,7 @@
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Modus voor weinig licht"</string>
     <string name="lift_to_wake_title" msgid="8994218158737714046">"Optillen om te activeren"</string>
     <string name="screensaver_restrict_to_wireless_charging_title" msgid="8016059995446029358">"Beperken tot draadloos opladen"</string>
-    <string name="blur_switch" msgid="1391073945502754948">"Vervagingseffecten verminderen"</string>
+    <string name="blur_switch" msgid="1391073945502754948">"Vervaging verminderen"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Maak achtergronden en deelvensters beter zichtbaar"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Tijdelijk uit vanwege Batterijbesparing"</string>
     <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Modus voor weinig licht gebruiken"</string>
@@ -1599,7 +1599,7 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Ontgrendel het apparaat om de simkaart te ontgrendelen"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Voer de pincode in om de simkaart te ontgrendelen"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Pincode invoeren om simkaartbeveiliging aan te zetten"</string>
-    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Waar je de sim-pincode kunt vinden"</a></string>
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Waar je de pincode van je simkaart vindt"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Voer de huidige pincode van je simkaart in om door te gaan"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Pincode invoeren om simkaartbeveiliging uit te zetten"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Standaard van provider gebruiken"</string>
@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Voer de pincode van je simkaart in om door te gaan (nog # poging).}other{Voer de pincode van je simkaart in om door te gaan (nog # pogingen).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Voer nieuwe sim-pincode in"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Voer de nieuwe sim-pincode opnieuw in"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Voer je huidige sim-pincode in"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Voer je huidige pincode in"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Eerste simkaartsleuf"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Tweede simkaartsleuf"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Pincode van simkaart teruggezet naar vorige pincode"</string>
@@ -2038,7 +2038,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Profielpatroon zichtbaar maken"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Trillen bij tikken"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Aan/uit-knop vergrendelt direct"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Behalve wanneer ontgrendeld gehouden door <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Behalve wanneer het apparaat ontgrendeld blijft door <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Ontgrendelingspatroon instellen"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Ontgrendelingspatroon wijzigen"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"Je tekent als volgt een ontgrendelingspatroon"</string>
@@ -2218,8 +2218,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Deze spellingcontrole verzamelt mogelijk alle tekst die je typt, inclusief persoonsgegevens zoals wachtwoorden en creditcardnummers. De service is afkomstig uit de app <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Wil je deze spellingcontrole gebruiken?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Instellingen"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Taal"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"De knop voor de toetsenbordkiezer tonen"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"De knop voor de toetsenbordkiezer tonen in de navigatiebalk als een invoerveld is geselecteerd"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Knop voor toetsenbordkiezer tonen"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Toon de knop voor de toetsenbordkiezer in de navigatiebalk als een invoerveld is geselecteerd"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Toetsenbord-apps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Taal- en app-instellingen voor <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="6327299584806558596">"invoermethoden, toetsenbord-apps, toetsenbordtalen, toetsenbordindelingen"</string>
@@ -2270,7 +2270,7 @@
     <string name="mouse_pointer_speed_make_faster_desc" msgid="7764518379488092305">"Cursor sneller maken"</string>
     <string name="mouse_pointer_speed_make_slower_desc" msgid="5833674987434163839">"Cursor langzamer maken"</string>
     <string name="mouse_swap_primary_button" msgid="4798006242525441304">"Primaire muisknop omwisselen"</string>
-    <string name="mouse_swap_primary_button_summary" msgid="3276638019321067902">"Gebruik de linkermuisknop als je rechtermuisknop"</string>
+    <string name="mouse_swap_primary_button_summary" msgid="3276638019321067902">"Gebruik de linkermuisknop als rechtermuisknop"</string>
     <string name="mouse_pointer_acceleration" msgid="388336576055293329">"Cursorversnelling"</string>
     <string name="mouse_pointer_acceleration_summary" msgid="6954407061360045792">"Snellere bewegingen met je muis laten de cursor verder bewegen"</string>
     <string name="mouse_key_main_page_title" msgid="8051692181770475257">"Muistoetsen voor <xliff:g id="KEYBOARD_NAME">%s</xliff:g>"</string>
@@ -2551,7 +2551,7 @@
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Toetsenbord vergroten"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Zoom in op het toetsenbord om emoji\'s en letters te zien als je vergroting op volledig scherm gebruikt"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Niet beschikbaar als alleen een deel van het scherm wordt vergroot"</string>
-    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Aanlaten bij wisselen van apps"</string>
+    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Aan laten bij wisselen van apps"</string>
     <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Het vergrootglas blijft aan en zoomt uit als je van app wisselt"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"Niet beschikbaar als alleen een deel van het scherm wordt vergroot"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Joystick"</string>
@@ -2601,7 +2601,7 @@
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"Tik drie keer om te zoomen"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"Zoomen door te tikken op een knop"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"Zoom snel in op het scherm om content groter te maken"</string>
-    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;Zo zoom je in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Gebruik de snelkoppeling om de vergroting te starten&lt;br/&gt; {1,number,integer}. Tik op het scherm&lt;br/&gt; {2,number,integer}. Sleep met 2 vingers om te navigeren op het scherm&lt;br/&gt; {3,number,integer}. Knijp met 2 vingers om het zoomniveau aan te passen&lt;br/&gt; {4,number,integer}. Gebruik de snelkoppeling om de vergroting te stoppen&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Zo zoom je tijdelijk in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Zorg dat je vergrotingstype is ingesteld op volledig scherm&lt;br/&gt; {1,number,integer}. Gebruik de snelkoppeling om de vergroting te starten&lt;br/&gt; {2,number,integer}. Houd je vinger op het scherm&lt;br/&gt; {3,number,integer}. Sleep met je vinger om te navigeren op het scherm&lt;br/&gt; {4,number,integer}. Haal je vinger van het scherm om de vergroting te stoppen"</string>
+    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;Zo zoom je in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Gebruik de snelkoppeling om de vergroting te starten.&lt;br/&gt; {1,number,integer}. Tik op het scherm.&lt;br/&gt; {2,number,integer}. Sleep met 2 vingers om te navigeren op het scherm.&lt;br/&gt; {3,number,integer}. Knijp met 2 vingers om het zoomniveau aan te passen.&lt;br/&gt; {4,number,integer}. Gebruik de snelkoppeling om de vergroting te stoppen.&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Zo zoom je tijdelijk in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Zorg dat het vergrotingstype is ingesteld op volledig scherm.&lt;br/&gt; {1,number,integer}. Gebruik de snelkoppeling om de vergroting te starten.&lt;br/&gt; {2,number,integer}. Houd je vinger op het scherm.&lt;br/&gt; {3,number,integer}. Sleep met je vinger om te navigeren op het scherm.&lt;br/&gt; {4,number,integer}. Haal je vinger van het scherm om de vergroting te stoppen."</string>
     <string name="accessibility_screen_magnification_keyboard_summary" msgid="5376202602229533488">"&lt;b&gt;Zo zoom je in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Gebruik de snelkoppeling of druk op &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M om de vergroting te starten&lt;br/&gt; {1,number,integer}. Druk op &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + de pijltoetsen om te navigeren op het scherm&lt;br/&gt; {2,number,integer}. Druk op &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; en + of - om de zoom aan te passen&lt;br/&gt; {3,number,integer}. Gebruik de snelkoppeling of &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M om de vergroting te stoppen"</string>
     <string name="accessibility_screen_magnification_keyboard_touch_summary" msgid="7623681880843239997">"&lt;b&gt;Toetsenbord&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Gebruik de snelkoppeling of druk op &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M om de vergroting te starten&lt;br/&gt; {1,number,integer}. Druk op &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + de pijltoetsen om te navigeren op het scherm&lt;br/&gt; {2,number,integer}. Druk op &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; en + of - om de zoom aan te passen&lt;br/&gt; {3,number,integer}. Gebruik de snelkoppeling of &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M om de vergroting te stoppen&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Touchscreen&lt;/b&gt;&lt;br/&gt; Zo zoom je in:&lt;br/&gt; {0,number,integer}. Gebruik de snelkoppeling om de vergroting te starten&lt;br/&gt; {1,number,integer}. Tik op het scherm&lt;br/&gt; {2,number,integer}. Sleep met 2 vingers om te navigeren op het scherm&lt;br/&gt; {3,number,integer}. Knijp met 2 vingers om het zoomniveau aan te passen&lt;br/&gt; {4,number,integer}. Gebruik de snelkoppeling om de vergroting te stoppen&lt;br/&gt;&lt;br/&gt; Zo zoom je tijdelijk in:&lt;br/&gt; {0,number,integer}. Zorg dat je vergrotingstype is ingesteld op volledig scherm&lt;br/&gt; {1,number,integer}. Gebruik de snelkoppeling om de vergroting te starten&lt;br/&gt; {2,number,integer}. Tik ergens op het scherm en houd vast&lt;br/&gt; {3,number,integer}. Sleep met een vinger om te navigeren op het scherm&lt;br/&gt; {4,number,integer}. Haal je vinger van het scherm om de vergroting te stoppen"</string>
     <string name="accessibility_screen_magnification_summary_one_finger_panning_off" msgid="1779959623535122324">"&lt;b&gt;Zo zoom je in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Gebruik de snelkoppeling om de vergroting te starten.&lt;br/&gt; {1,number,integer}. Tik op het scherm.&lt;br/&gt; {2,number,integer}. Sleep met 2 vingers om te navigeren op het scherm.&lt;br/&gt; {3,number,integer}. Knijp met 2 vingers om het zoomniveau aan te passen.&lt;br/&gt; {4,number,integer}. Gebruik de snelkoppeling om de vergroting te stoppen.&lt;br/&gt;&lt;br/&gt; Je kunt ook tijdelijk inzoomen en meer."</string>
@@ -2633,7 +2633,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Met twee vingers omhoog swipen"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Met 3 vingers omhoog swipen"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Toegankelijkheidsknop"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Selecteer de zwevende knop"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Selecteer de zwevende knop."</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Toegankelijkheidsgebaar"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Tik onderaan het scherm op de knop Toegankelijkheid <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g>. Houd je vinger op de knop om tussen functies te wisselen."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Swipe omhoog vanaf de onderkant van het scherm. Swipe omhoog en houd je vinger op het scherm om tussen functies te wisselen.}other{Swipe met # vingers omhoog vanaf de onderkant van het scherm. Swipe met # vingers omhoog en houd je vingers op het scherm om tussen functies te wisselen.}}"</string>
@@ -2648,7 +2648,7 @@
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Snelle instellingen"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Volumeknoppen"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"volumeknoppen"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Houd beide volumeknoppen ingedrukt"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Houd beide volumeknoppen ingedrukt."</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Tik 3 keer"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Tik snel 3 keer op het scherm. Hierdoor kan je apparaat langzamer worden."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"Tik 3 keer"</string>
@@ -2886,7 +2886,7 @@
     <string name="enable_quick_setting" msgid="6648073323202243604">"Tonen in Snelle instellingen"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Past aan hoe kleuren worden getoond om te helpen bij kleurenblindheid"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Correctietypen"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"Met kleurcorrectie worden de schermkleuren aangepast, zodat je makkelijker onderscheid kunt maken tussen verschillende tinten. Deze functie is ontworpen voor mensen die kleurenblind zijn en is niet bedoeld voor algemene weergaveverbetering."</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Met kleurcorrectie worden de schermkleuren aangepast, zodat je makkelijker onderscheid kunt maken tussen verschillende tinten. Deze functie is ontworpen voor mensen die kleurenblind zijn en is niet bedoeld om de algemene weergave te verbeteren."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Voorbeeldfoto"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Voorbeeldkaart"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Voorbeeldmail"</string>
@@ -2905,12 +2905,12 @@
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Niet beschikbaar voor de modus Grijstinten of als kleurcorrectie uitstaat"</string>
     <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Pas de instellingen aan totdat de voorbeeldafbeeldingen duidelijk zijn voor jou"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomalie"</string>
-    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Overlappende groene, rode en bruine kleuren scheiden"</string>
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Scheid overlappende groene, rode en bruine kleuren"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomalie"</string>
-    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Zwakke rode kleuren helderder maken en scheiden van groene kleuren"</string>
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Maak zwakke rode kleuren helderder en scheid ze van groene kleuren"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalie"</string>
-    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Overlappende blauwe, groene en gele kleuren scheiden"</string>
-    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Alle kleuren verwijderen"</string>
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Scheid overlappende blauwe, groene en gele kleuren"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Verwijder alle kleuren"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Extra dimmen"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Scherm extra dimmen"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Snelkoppeling voor extra dimmen"</string>
@@ -3094,7 +3094,7 @@
     <string name="battery_tip_unrestrict_app_dialog_ok" msgid="7940183167721998470">"Verwijderen"</string>
     <string name="battery_tip_unrestrict_app_dialog_cancel" msgid="4968135709160207507">"Annuleren"</string>
     <string name="battery_tip_charge_to_full_button" msgid="6599920924910821386">"Toch opladen"</string>
-    <string name="battery_tip_incompatible_charging_title" msgid="1567827436103364999">"Oplaadaccessoire checken"</string>
+    <string name="battery_tip_incompatible_charging_title" msgid="1567827436103364999">"Controleer je oplaadaccessoire"</string>
     <string name="battery_tip_incompatible_charging_content_description" msgid="355668467640367701">"Meer informatie over opladen met een incompatibele oplader"</string>
     <string name="smart_battery_manager_title" msgid="3677620516657920364">"Batterijbeheer"</string>
     <string name="smart_battery_title" msgid="9095903608520254254">"Apps automatisch beheren"</string>
@@ -3265,7 +3265,7 @@
     <string name="adaptive_connectivity_mobile_network_switch_summary" msgid="8336459750352233615">"Selecteert automatisch de beste netwerkverbinding om de batterijduur te verlengen"</string>
     <string name="cellular_security_title" msgid="5562899485544677941">"Beveiliging mobiel netwerk"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"Netwerktype, versleuteling, beheeropties voor meldingen"</string>
-    <string name="cellular_security_top_intro" msgid="4190908521080878539">"Met deze instellingen kun je je gesprekken, berichten en gegevens beschermen tegen verouderde of niet-versleutelde netwerken die je misschien blootstellen aan gegevensdiefstal of toezicht."</string>
+    <string name="cellular_security_top_intro" msgid="4190908521080878539">"Met deze instellingen bescherm je je gesprekken, berichten en gegevens tegen verouderde of niet-versleutelde netwerken die je misschien blootstellen aan gegevensdiefstal of toezicht."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Beveiliging mobiel netwerk"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Meldingen en beveiliging"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Netwerkmeldingen"</string>
@@ -3278,7 +3278,7 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Meer informatie over netwerkbeveiligingsgebeurtenissen"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Beveiligingsinformatie voor <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Informatie over versleuteling en integriteitsverificatie voor je huidige simverbinding. Alleen verbindingen die zijn gemaakt sinds de laatste keer dat je het apparaat opnieuw hebt opgestart, worden getoond."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Informatie over versleuteling en integriteitsverificatie van je huidige simverbinding. Er worden alleen verbindingen getoond die na het opnieuw opstarten zijn gemaakt."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-versleuteling"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-versleuteling"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-versleuteling"</string>
@@ -3294,7 +3294,7 @@
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Codering: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerificatie: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N.v.t."</string>
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Tijdlijn van netwerkbeveiliging"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Beveiligingsgebeurtenissen die zijn gedetecteerd voor je mobiele netwerkverbindingen."</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Beveiligingsgebeurtenissen die zijn gedetecteerd op je mobiele netwerkverbindingen."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Alle simkaarten"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Verdachte IMSI-registratie"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Verdachte IMEI-registratie"</string>
@@ -3302,61 +3302,61 @@
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI geregistreerd"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI geregistreerd"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI geregistreerd"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Verbonden met een niet-versleuteld netwerk"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Verbonden met niet-versleuteld netwerk"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Netwerkdowngrade waargenomen"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Netwerkdowngrade niet meer waargenomen"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Netwerkdowngrade waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Netwerkdowngrade waargenomen en vermeden"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Netwerkdowngrade waargenomen en voorkomen"</string>
     <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Netwerkdowngrade waargenomen en opgelost"</string>
     <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Netwerkdowngrade naar 2G waargenomen"</string>
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Netwerkdowngrade naar 2G niet meer waargenomen"</string>
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Netwerkdowngrade naar 2G waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Netwerkdowngrade naar 2G waargenomen en vermeden"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Netwerkdowngrade naar 2G waargenomen en voorkomen"</string>
     <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Netwerkdowngrade naar 2G waargenomen en opgelost"</string>
     <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Netwerkdowngrade naar 3G waargenomen"</string>
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Netwerkdowngrade naar 3G niet meer waargenomen"</string>
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Netwerkdowngrade naar 3G waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Netwerkdowngrade naar 3G waargenomen en vermeden"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Netwerkdowngrade naar 3G waargenomen en voorkomen"</string>
     <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Netwerkdowngrade naar 3G waargenomen en opgelost"</string>
     <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Netwerkdowngrade naar 4G waargenomen"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Netwerkdowngrade naar 4G niet meer waargenomen"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Netwerkdowngrade naar 4G waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Netwerkdowngrade naar 4G waargenomen en vermeden"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Netwerkdowngrade naar 4G waargenomen en voorkomen"</string>
     <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Netwerkdowngrade naar 4G waargenomen en opgelost"</string>
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Zendmastvergrendeling waargenomen"</string>
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Zendmastvergrendeling niet meer waargenomen"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Zendmastvergrendeling waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Zendmastvergrendeling waargenomen en vermeden"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Zendmastvergrendeling waargenomen en voorkomen"</string>
     <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Zendmastvergrendeling waargenomen en opgelost"</string>
     <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Blokkering van mobiele service waargenomen"</string>
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blokkering van mobiele service niet meer waargenomen"</string>
     <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Blokkering van mobiele service waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blokkering van mobiele service waargenomen en vermeden"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blokkering van mobiele service waargenomen en voorkomen"</string>
     <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blokkering van mobiele service waargenomen en opgelost"</string>
     <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Verdachte activiteit van zendmast waargenomen"</string>
     <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Geen verdachte activiteit van zendmast meer waargenomen"</string>
     <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Verdachte activiteit van zendmast waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Verdachte activiteit van zendmast waargenomen en vermeden"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Verdachte activiteit van zendmast waargenomen en voorkomen"</string>
     <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Verdachte activiteit van zendmast waargenomen en opgelost"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Netwerkstoring waargenomen"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Netwerkstoring niet meer waargenomen"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Netwerkstoring waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Netwerkstoring waargenomen en vermeden"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Netwerkstoring waargenomen en voorkomen"</string>
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Netwerkstoring waargenomen en opgelost"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Locatietracking waargenomen"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Locatietracking niet meer waargenomen"</string>
     <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Locatietracking waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Locatietracking waargenomen en vermeden"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Locatietracking waargenomen en voorkomen"</string>
     <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Locatietracking waargenomen en opgelost"</string>
     <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Niet-geverifieerde sms waargenomen"</string>
     <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Niet-geverifieerde sms niet meer waargenomen"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Niet-geverifieerde sms waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Niet-geverifieerde sms waargenomen en vermeden"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Niet-geverifieerde sms waargenomen en voorkomen"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Niet-geverifieerde sms waargenomen en opgelost"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Niet-geverifieerde noodmelding waargenomen"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Niet-geverifieerde noodmelding niet meer waargenomen"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Niet-geverifieerde noodmelding waargenomen en geblokkeerd"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Niet-geverifieerde noodmelding waargenomen en vermeden"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Niet-geverifieerde noodmelding waargenomen en voorkomen"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Niet-geverifieerde noodmelding waargenomen en opgelost"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Geen recente beveiligingsgebeurtenissen"</string>
     <string name="today" msgid="4745902324209127449">"Vandaag"</string>
@@ -3691,7 +3691,7 @@
     <string name="remove_guest_on_exit_keywords" msgid="4961310523576166193">"verwijderen, gast, activiteit, wissen, gegevens, bezoeker, weggooien"</string>
     <string name="enable_guest_calling" msgid="4620657197834392094">"Gast toestaan te bellen"</string>
     <string name="enable_guest_calling_summary" msgid="4748224917641204782">"De gespreksgeschiedenis wordt met de gastgebruiker gedeeld"</string>
-    <string name="user_enable_calling_sms" msgid="8546430559552381324">"Telefoonoproepen en sms aanzetten"</string>
+    <string name="user_enable_calling_sms" msgid="8546430559552381324">"Bellen en sms aanzetten"</string>
     <string name="user_grant_admin" msgid="5942118263054572074">"Deze gebruiker beheerder maken"</string>
     <string name="user_remove_user" msgid="8468203789739693845">"Gebruiker verwijderen"</string>
     <string name="user_enable_calling_and_sms_confirm_title" msgid="4041510268838725520">"Telefoonoproepen en sms aanzetten?"</string>
@@ -4180,16 +4180,16 @@
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Alle"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Alleen prioriteit"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Geen"</string>
-    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Alle meldingsiconen tonen"</string>
-    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Alleen prioriteitsmeldingen tonen"</string>
-    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Geen meldingsiconen tonen"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Toon alle meldingsiconen"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Toon alleen prioriteitsmeldingen"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Toon geen meldingsiconen"</string>
     <string name="notification_icons_category" msgid="8289751970713488602">"Meldingsiconen"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Systeemiconen"</string>
-    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Batterijniveau tonen"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Toon het batterijniveau"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Geluid uitzetten"</string>
-    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Tonen als het apparaat op stil staat"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Toon als het apparaat op stil staat"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Trillen"</string>
-    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Tonen als het apparaat is ingesteld op trillen"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Toon als het apparaat is ingesteld op trillen"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Meldingssamenvattingen"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Krijg korte samenvattingen van langere berichten"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Meldingssamenvattingen gebruiken"</string>
@@ -4198,7 +4198,7 @@
     <string name="notification_summarization_excluded_description" msgid="5819160700526641394">"Meldingen van deze apps worden niet samengevat"</string>
     <string name="notification_summarization_manage_excluded_apps" msgid="1691177835156220384">"Apps beheren"</string>
     <string name="notification_summarization_manage_excluded_apps_title" msgid="8021261855337614327">"Apps beheren voor meldingssamenvattingen"</string>
-    <string name="notification_excluded_apps" msgid="317898848790046528">"Deze apps niet opnemen"</string>
+    <string name="notification_excluded_apps" msgid="317898848790046528">"Deze apps uitsluiten"</string>
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Meldingssamenvattingen"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Krijg korte samenvattingen van langere berichten"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Alle toepasselijke apps gebruiken op dit moment meldingssamenvattingen"</string>
@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Als je bubbels gebruikt voor deze app, worden bubbels ook gebruikt voor je apparaat.\n\nDit is van invloed op andere apps of gesprekken die als bubbel mogen worden getoond."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Aanzetten"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Annuleren"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Aan/Gesprekken kunnen als zwevende iconen worden getoond"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Aan / Gesprekken kunnen als zwevende iconen worden getoond"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Toestaan dat apps bubbels tonen"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Sommige gesprekken worden bovenop andere apps weergegeven als zwevende iconen"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Alle gesprekken kunnen als bubbel worden getoond"</string>
@@ -4328,7 +4328,7 @@
     <string name="no_notification_assistant" msgid="2533323397091834096">"Geen"</string>
     <string name="no_notification_listeners" msgid="2839354157349636000">"Er zijn geen geïnstalleerde apps die toegang tot meldingen hebben aangevraagd."</string>
     <string name="notification_access_detail_switch" msgid="46386786409608330">"Toegang tot meldingen toestaan"</string>
-    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"In Android 12 hebben verbeterde meldingen aanpasbare Android-meldingen vervangen. Deze functie toont voorgestelde acties en antwoorden, en ordent je meldingen. \n\nVerbeterde meldingen hebben toegang tot meldingsinhoud, waaronder persoonlijke informatie zoals contactnamen en berichten. Deze functie kan ook meldingen sluiten of erop reageren, zoals telefoongesprekken aannemen, en Niet storen beheren."</string>
+    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"In Android 12 hebben verbeterde meldingen de aanpasbare Android-meldingen vervangen. Deze functie toont voorgestelde acties en antwoorden, en ordent je meldingen. \n\nVerbeterde meldingen hebben toegang tot de inhoud van meldingen, waaronder persoonlijke informatie zoals contactnamen en berichten. Deze functie kan ook meldingen sluiten of beantwoorden (zoals telefoongesprekken aannemen) en Niet storen beheren."</string>
     <string name="notification_listener_security_warning_title" msgid="5791700876622858363">"Toegang tot meldingen toestaan voor <xliff:g id="SERVICE">%1$s</xliff:g>?"</string>
     <string name="nls_warning_prompt" msgid="1486887096703743841">"De <xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g>-app kan:"</string>
     <string name="nls_feature_read_title" msgid="7629713268744220437">"Je meldingen lezen"</string>
@@ -4357,17 +4357,17 @@
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Er zijn meer instellingen beschikbaar in deze app"</string>
     <string name="notification_polite_title" msgid="6121016426991791557">"Afkoelperiode van meldingen"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Afkoelperiode van meldingen gebruiken"</string>
-    <string name="notification_polite_description" msgid="6137533404978878957">"Als je in korte tijd veel meldingen krijgt, wordt het volume op je apparaat lager gezet en worden meldingen geminimaliseerd gedurende maximaal één minuut. Dit is niet van invloed op gesprekken, wekkers en prioriteitsgesprekken. \n\nJe kunt meldingen die je tijdens de afkoelperiode krijgt, vinden door omlaag te swipen vanaf de bovenkant van het scherm."</string>
+    <string name="notification_polite_description" msgid="6137533404978878957">"Als je in korte tijd veel meldingen krijgt, verlaagt je apparaat het volume en worden meldingen maximaal 1 minuut geminimaliseerd. Dit is niet van invloed op gesprekken, wekkers en prioriteitsgesprekken. \n\nMeldingen die je tijdens de afkoelperiode krijgt, vind je door vanaf de bovenkant van het scherm omlaag te swipen."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Toepassen op werkprofielen"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Pas deze instelling toe op apps in werkprofielen"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"Meldingsorteerder"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"Bundel meldingen met lagere prioriteit en zet ze op stil"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"Meldingsorganisator gebruiken"</string>
-    <string name="notification_bundle_description" msgid="4202633316211056848">"Kies welke typen meldingen je op stil wilt zetten en wilt bundelen om onderbrekingen te minimaliseren.\n\nDe organisator gebruikt AI op je apparaat, die soms fouten kan maken. Je meldingen worden nooit naar Google gestuurd."</string>
+    <string name="notification_bundle_description" msgid="4202633316211056848">"Kies welke typen meldingen je op stil wilt zetten en wilt bundelen om onderbrekingen te beperken.\n\nDe sorteerder gebruikt AI op je apparaat. AI kan soms fouten maken. Je meldingen worden nooit naar Google gestuurd."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Meldingsorteerder"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Bundel meldingen met lagere prioriteit en zet ze op stil"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Apps beheren voor Meldingsorteerder"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Bundeluitbreiding"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Bundels uitvouwen"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatisch"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Altijd uitvouwen"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nooit uitvouwen"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Blokkeer afleidingen of onderbrekingen van je apparaat zodat je je beter kunt focussen"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Elimineer afleidingen voor een rustige omgeving"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personaliseer apparaatfuncties en -instellingen voor verschillende gebruikers"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Gebruik tijdens het reizen met het openbaar vervoer automatische functies zoals volume aanpassen en bluetooth"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Reis prettiger met het openbaar vervoer dankzij automatische functies zoals volumeaanpassing en bluetooth"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Zorg dat je zo min mogelijk gestoord wordt door alleen bereikbaar te zijn voor belangrijke mensen en apps"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Stel een modus in die een vast schema volgt"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Houd je apparaat gesynchroniseerd met je dagelijkse afspraken"</string>
@@ -4762,7 +4762,7 @@
     <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Ga naadloos verder waar je gebleven was op andere apparaten"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Alle apps"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Geïnstalleerde apps"</string>
-    <string name="filter_instant_apps" msgid="2292108467020380068">"Instant-apps"</string>
+    <string name="filter_instant_apps" msgid="2292108467020380068">"Instant apps"</string>
     <string name="filter_notif_blocked_apps" msgid="1065653868850012325">"Uitgezet"</string>
     <string name="advanced_apps" msgid="7643010673326578815">"Geavanceerd"</string>
     <string name="app_permissions" msgid="8666537659217653626">"Rechten­beheer"</string>
@@ -4829,7 +4829,7 @@
     <string name="pcc_audit_log_no_entries" msgid="4188409445198844137">"Geen logboekitems geregistreerd"</string>
     <string name="pcc_audit_log_zero_bytes" msgid="6405133904353782756">"0 B"</string>
     <string name="pcc_passcode_required_msg" msgid="3370304911113815106">"Stel een schermvergrendeling in om door te gaan"</string>
-    <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Laat verifiëren dat jij het bent"</string>
+    <string name="pcc_passcode_verification_subtitle" msgid="1067413089818222364">"Laten verifiëren dat jij het bent"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tikken om te activeren"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Dubbeltikken op het scherm om het apparaat te activeren"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Links openen"</string>
@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"Contacten beheren"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"contacten, personen, adresboek"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Toegang geven om alle contacten te beheren"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Sta toe dat deze app alle contacten op dit apparaat, inclusief gekoppelde opslagvolumes, kan lezen, aanpassen en verwijderen. Deze app kan ook toegang krijgen tot informatie over je contacten die door apps is verstrekt. Als je dit recht geeft, kan deze app op elk moment toegang tot contacten krijgen."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Sta deze app toe om alle contacten op dit apparaat, inclusief gekoppelde opslagvolumes, te lezen, te bewerken en te verwijderen. Deze app kan ook toegang krijgen tot informatie over je contacten die door apps is verstrekt. Als je dit recht verleent, kan deze app op elk moment toegang tot contacten krijgen."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Toegang geven om alle bestanden te beheren"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sta toe dat deze app alle bestanden op dit apparaat of gekoppelde opslagvolumes kan lezen, aanpassen of verwijderen. Als je dit toestaat, kan de app zonder jouw medeweten toegang tot bestanden krijgen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mag toegang tot alle bestanden hebben"</string>
@@ -5019,7 +5019,7 @@
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Meldingen op volledig scherm"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Meldingen op volledig scherm van deze app toestaan"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Sta toe dat deze app meldingen op het volledige scherm toont als het apparaat is vergrendeld. Apps kunnen zo wekkers, inkomende gesprekken of andere urgente meldingen onder de aandacht brengen."</string>
-    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Systeemvoorkeuren schrijven"</string>
+    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Systeemvoorkeuren aanpassen"</string>
     <string name="write_system_preferences_switch_title" msgid="213522354119233085">"Toestaan dat deze app namens jou systeemvoorkeuren aanpast"</string>
     <string name="write_system_preferences_footer_description" msgid="8645052087619752514">"Met dit recht kan een app de belangrijkste systeemvoorkeuren aanpassen."</string>
     <string name="media_management_apps_title" msgid="8222942355578724582">"Apps voor mediabeheer"</string>
@@ -5045,7 +5045,7 @@
     <string name="external_source_always_allow" msgid="8295755876016144844">"Altijd toestaan"</string>
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Altijd vragen"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Deze instellingen kunnen niet worden gewijzigd tijdens een actief gesprek."</string>
-    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Als je deze bron toestaat apps te installeren, kunnen je apparaat en gegevens risico lopen."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Als je deze bron toestaat apps te installeren, lopen je apparaat en gegevens mogelijk risico."</string>
     <string name="install_apps" msgid="8377745566047304320">"Apps installeren"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Twee keer draaien voor camera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Open de camera-app door je pols twee keer te draaien"</string>
@@ -5085,7 +5085,7 @@
     <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Beperkt door Geavanceerde beveiliging"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Uit veiligheidsoverwegingen vereist Geavanceerde beveiliging dat deze instelling blijft aanstaan"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Uit veiligheidsoverwegingen vereist Geavanceerde beveiliging dat deze instelling blijft uitstaan"</string>
-    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Uit veiligheidsoverwegingen voorkomt Geavanceerde beveiliging deze actie"</string>
+    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Uit veiligheidsoverwegingen blokkeert Geavanceerde beveiliging deze actie"</string>
     <string name="disabled_by_advanced_protection_help_button_title" msgid="6539346613660731777">"Instellingen"</string>
     <string name="wifi_autojoin_disabled_title" msgid="2367026291219253993">"Automatisch verbinding maken wordt niet aanbevolen"</string>
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Voor de beveiliging van je apparaat raadt Geavanceerde beveiliging je aan niet automatisch verbinding te maken met zulke niet-beveiligde netwerken."</string>
@@ -5389,10 +5389,10 @@
     <string name="oem_unlock_enable_disabled_summary_sim_locked_device" msgid="168124660162907358">"Niet beschikbaar op door provider vergrendelde apparaten"</string>
     <string name="oem_lock_info_message" msgid="8843145669619429197">"Start het apparaat opnieuw op om de apparaatbeveiliging aan te zetten."</string>
     <string name="automatic_storage_manager_freed_bytes" msgid="706230592123831676">"<xliff:g id="SIZE">%1$s</xliff:g> in totaal beschikbaar gemaakt\n\nLaatst uitgevoerd op <xliff:g id="DATE">%2$s</xliff:g>"</string>
-    <string name="web_action_enable_title" msgid="6654581786741216382">"Instant-apps"</string>
+    <string name="web_action_enable_title" msgid="6654581786741216382">"Instant apps"</string>
     <string name="web_action_enable_summary" msgid="2658930257777545990">"Open links in apps, zelfs als deze niet zijn geïnstalleerd"</string>
-    <string name="web_action_section_title" msgid="994717569424234098">"Instant-apps"</string>
-    <string name="instant_apps_settings" msgid="4280942494969957858">"Voorkeuren voor instant-apps"</string>
+    <string name="web_action_section_title" msgid="994717569424234098">"Instant apps"</string>
+    <string name="instant_apps_settings" msgid="4280942494969957858">"Voorkeuren voor instant apps"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Geïnstalleerde apps"</string>
     <string name="automatic_storage_manager_activation_warning" msgid="170508173207142665">"Je opslag wordt nu beheerd door de opslagbeheerder"</string>
     <string name="account_for_section_header" msgid="7466759342105251096">"Accounts voor <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
@@ -5523,7 +5523,7 @@
     <string name="account_dashboard_title_with_passkeys" msgid="648242372086733541">"Wachtwoorden, toegangssleutels en accounts"</string>
     <string name="dashboard_title_passwords_passkeys" msgid="1811104856434785799">"Wachtwoorden en toegangssleutels"</string>
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"Accounts en back-up"</string>
-    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Back-up van gegevens maken, gegevens van een ander apparaat kopiëren"</string>
+    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Maak back-ups van gegevens en kopieer gegevens van een ander apparaat"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"Accounts beheren"</string>
     <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Gegevens opslaan als backup of kopiëren"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;Alle services uitzetten?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Wachtwoorden, toegangssleutels en andere opgeslagen informatie worden niet automatisch ingevuld als je inlogt."</string>
@@ -6200,7 +6200,7 @@
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Smartwatch"</string>
     <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Smartbrillen"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Apparaattype selecteren"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Als je een apparaattype selecteert, kun je audio doorsturen als er meerdere apparaten zijn verbonden"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Als je een apparaattype selecteert en er meerdere apparaten zijn verbonden, kun je audio doorsturen"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limiet voor downloadsnelheid van netwerk"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Stel een limiet in voor inkomend verkeer voor de netwerkbandbreedte. Deze wordt toegepast op alle netwerken die internetconnectiviteit bieden."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Limiet voor downloadsnelheid van netwerk instellen"</string>
@@ -6244,8 +6244,8 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Vingerafdruksensor"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Meldingen met flits"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Over meldingen met flits"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Uit/Krijg een camera- of schermflits bij meldingen en alarmen"</string>
-    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Aan/Krijg een camera- of schermflits bij meldingen en alarmen"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Uit / Krijg een camera- of schermflits bij meldingen en alarmen"</string>
+    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Aan / Krijg een camera- of schermflits bij meldingen en alarmen"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Laat het scherm flitsen als je meldingen krijgt of als er alarmen klinken"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Wees voorzichtig met het gebruik van meldingen met flits als je gevoelig bent voor licht"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"flitsen, licht, slechthorend, gehoorverlies"</string>
@@ -6414,7 +6414,7 @@
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"Andere mensen kunnen een geschikte koptelefoon met hun Android-apparaat verbinden als ze naar <xliff:g id="STREAM_NAME">%1$s</xliff:g> willen luisteren. Daarna moeten ze deze QR-code scannen."</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Luister naar Auracast-uitzending"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"Zet audio delen uit om audiostreams te vinden"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Een audiostream zoeken"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Audiostream zoeken"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Luister naar een apparaat dat audio deelt of naar een Auracast-uitzending in de buurt"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Je audio-apparaat"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Een geschikte koptelefoon verbinden"</string>

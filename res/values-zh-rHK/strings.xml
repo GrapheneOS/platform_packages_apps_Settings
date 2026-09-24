@@ -400,7 +400,7 @@
     <string name="location_settings_title" msgid="8375074508036087178">"位置"</string>
     <string name="location_settings_primary_switch_title" msgid="8849081766644685127">"使用位置資料"</string>
     <string name="location_settings_summary_location_off" msgid="4797932754681162262">"關閉"</string>
-    <string name="location_settings_summary_location_on" msgid="4273299717586679786">"{count,plural, =1{開啟/ # 個應用程式可存取位置資訊}other{開啟/ # 個應用程式可存取位置資訊}}"</string>
+    <string name="location_settings_summary_location_on" msgid="4273299717586679786">"{count,plural, =1{開啟/# 個應用程式可存取位置資訊}other{開啟/# 個應用程式可存取位置資訊}}"</string>
     <string name="location_settings_loading_app_permission_stats" msgid="6054103701535557342">"正在載入…"</string>
     <string name="location_settings_footer_general" msgid="3447585552176173502">"應用程式如可存取附近的裝置，就能判斷已連接裝置的相對位置。"</string>
     <string name="location_settings_footer_location_off_with_telephony" msgid="5600725945541382556">"應用程式和服務的位置權限已關閉。當你致電緊急電話號碼時，系統仍可能會將你的裝置位置傳送給緊急救援人員。"</string>
@@ -1555,7 +1555,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM 卡保護"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM 卡鎖定"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM 卡保護"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"設定在 SIM 卡從此裝置移除時須輸入 PIN 才能解鎖，可以保護 SIM 卡安全"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"為保護 SIM 卡安全，你可以設定 SIM 卡從此裝置移除後，必須輸入 PIN 才能解鎖"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"無法從此裝置移除 eSIM 卡"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"當你使用 PIN 保護 SIM 卡時，在重新開機、將裝置回復原廠設定或移除 SIM 卡時，SIM 卡就會鎖定。根據預設，當你解鎖裝置時，裝置也會自動解鎖 SIM 卡。\n\n你也可以選擇手動解鎖 SIM 卡，即每次均須輸入 PIN。eSIM 卡亦支援手動保護功能。\n\n即使 SIM 卡已鎖定，你仍可撥打緊急電話。"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"鎖定 SIM 卡"</string>
@@ -1615,7 +1615,7 @@
     <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM 卡 PIN 必須為 4 至 8 位數字"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"請重新輸入 SIM 卡 PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN 不符"</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 錯誤。剩餘嘗試次數：# 次。}other{PIN 錯誤。剩餘嘗試次數：# 次。}}"</string>
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 錯誤。還可以再試 # 次。}other{PIN 錯誤。還可以再試 # 次。}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"請輸入 SIM 卡 PIN"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{剩餘嘗試次數：# 次}other{剩餘嘗試次數：# 次}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{輸入 SIM 卡 PIN 以繼續 (剩餘嘗試次數：# 次)。}other{輸入 SIM 卡 PIN 以繼續 (剩餘嘗試次數：# 次)。}}"</string>
@@ -2886,7 +2886,7 @@
     <string name="enable_quick_setting" msgid="6648073323202243604">"在「快速設定」中顯示"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"調整顏色顯示方式，協助色覺辨認障礙使用者"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"修正類型"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"色彩校正功能會修改螢幕顏色，協助你區分不同色調。此功能專為色弱人士而設，不適用於一般用途的螢幕強化。"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"色彩校正功能會修改螢幕顏色，協助你區分不同色調。此功能專為色弱人士而設，不適用於提升一般顯示效果。"</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"範例相片"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"範例地圖"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"電郵範例"</string>
@@ -3274,7 +3274,7 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G 網絡保護功能會避免使用安全性較低的 2G 網絡，從而導致你在某些位置無法連線。2G 可隨時用來撥打緊急電話，但使用國際漫遊時則可能無法接通。"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G 網絡保護措施"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM 卡 %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"查看你的流動網絡連線的安全事件"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"查看流動網絡連線上發生的安全事件"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"瞭解網絡安全事件"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> 安全性資料"</string>
@@ -3294,15 +3294,15 @@
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"加密方式：<xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\n驗證：<xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"不適用"</string>
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"網絡安全時間軸"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"你的流動網絡連線偵測到安全事件。"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"在流動網絡連線上偵測到的安全事件。"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"所有 SIM 卡"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"可疑的 IMSI 記錄"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"可疑的 IMEI 記錄"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"可疑的 SUCI 記錄"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"已記錄 IMSI"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"已記錄 IMEI"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"已記錄 SUCI"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"已連線至未加密的網絡"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"記錄了 IMSI"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"記錄了 IMEI"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"記錄了 SUCI"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"連線至未加密的網絡"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"偵測到網絡降級"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"沒有再偵測到網絡降級"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"偵測到網絡降級，並已禁止"</string>
@@ -5185,7 +5185,7 @@
     <string name="suggestion_additional_fingerprints" msgid="4726777300101156208">"加入其他指紋"</string>
     <string name="suggestion_additional_fingerprints_summary" msgid="2825364645039666674">"使用另一個指紋解鎖"</string>
     <string name="battery_saver_on_summary" msgid="4605146593966255848">"開啟"</string>
-    <string name="battery_saver_off_scheduled_summary" msgid="2193875981740829819">"將會在電量為 <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> 時開啟"</string>
+    <string name="battery_saver_off_scheduled_summary" msgid="2193875981740829819">"將會在電量剩餘 <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> 時開啟"</string>
     <string name="battery_saver_off_summary" msgid="4411561435493109261">"關閉"</string>
     <string name="app_battery_usage_title" msgid="346558380609793334">"應用程式電池用量"</string>
     <string name="app_battery_usage_summary" msgid="6349965904306339539">"為應用程式設定電池用量"</string>
@@ -6244,7 +6244,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"指紋感應器"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"閃光燈通知"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"關於閃光燈通知"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"關閉/在收到通知或鬧鐘響起時，相機閃光燈或螢幕會閃動"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"關閉 / 在收到通知或鬧鐘響起時，相機閃光燈或螢幕會閃動"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"開/透過相機或螢幕閃光接收通知和鬧鐘警示"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"收到通知或鬧鐘響起時閃爍螢幕"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"如對光敏感，請小心使用閃光燈通知"</string>

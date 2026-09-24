@@ -285,7 +285,7 @@
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Magtakda ng mga kagustuhan sa mga yunit at numero"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Ipaalam sa mga app kung ano ang mga panrehiyong preference mo para ma-personalize ng mga ito ang iyong experience."</string>
     <string name="regional_preferences_option_page_sub_title" msgid="8303661099255197036">"Gagamitin ng mga app ang iyong mga panrehiyong preference kapag posible."</string>
-    <string name="regional_preferences_category_title" msgid="6754667410178749022">"Mga rehiyonal na preference"</string>
+    <string name="regional_preferences_category_title" msgid="6754667410178749022">"Mga preference sa rehiyon"</string>
     <string name="temperature_preferences_title" msgid="5009881556503629058">"Temperatura"</string>
     <string name="first_day_of_week_preferences_title" msgid="1971850087589599553">"Unang araw ng linggo"</string>
     <string name="numbers_preferences_title" msgid="8197418984391195446">"Mga kagustuhan sa mga numero"</string>
@@ -1522,7 +1522,7 @@
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Low light mode"</string>
     <string name="lift_to_wake_title" msgid="8994218158737714046">"Angatin upang paganahin"</string>
     <string name="screensaver_restrict_to_wireless_charging_title" msgid="8016059995446029358">"Limitahan sa wireless na pag-charge"</string>
-    <string name="blur_switch" msgid="1391073945502754948">"Bawasan ang mga effect na pag-blur"</string>
+    <string name="blur_switch" msgid="1391073945502754948">"Bawasan ang mga blur effect"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Gawing mas madaling makita ang mga background at panel"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Pansamantalang na-disable dahil sa Pantipid ng Baterya"</string>
     <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Gamitin ang low light mode"</string>
@@ -2461,7 +2461,7 @@
     <string name="phone_information_v2_title" msgid="3373745314543222111">"Impormasyon ng Telepono V2"</string>
     <string name="accessibility_settings" msgid="4713215774904704682">"Accessibility"</string>
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Mga setting ng pagiging maa-access"</string>
-    <string name="accessibility_settings_summary" msgid="2366627644570558503">"Display, pakikipag-ugnayan, audio"</string>
+    <string name="accessibility_settings_summary" msgid="2366627644570558503">"Display, interaction, audio"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Mga Vision Setting"</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Baguhin ang laki ng font"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Screen reader"</string>
@@ -2636,11 +2636,11 @@
     <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Piliin ang naka-float na button"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Galaw para sa accessibility"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"I-tap ang button ng accessibility <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> sa ibaba ng screen. Para magpalipat-lipat sa mga feature, pindutin nang matagal ang button ng accessibility."</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Mag-swipe pataas mula sa ibabang bahagi ng screen. Para magpalipat-lipat sa mga feature, mag-swipe pataas at i-hold ito.}one{Mag-swipe pataas gamit ang # daliri mula sa ibaba ng screen. Para magpalipat-lipat sa mga feature, mag-swipe pataas gamit ang # daliri at i-hold ito.}other{Mag-swipe pataas gamit ang # na daliri mula sa ibaba ng screen. Para magpalipat-lipat sa mga feature, mag-swipe pataas gamit ang # na daliri at i-hold ito.}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Mag-swipe pataas mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas at i-hold ito.}one{Mag-swipe pataas gamit ang # daliri mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas gamit ang # daliri at i-hold ito.}other{Mag-swipe pataas gamit ang # na daliri mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas gamit ang # na daliri at i-hold ito.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"Higit pang opsyon"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"Matuto pa tungkol sa <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Mga Mabilisang Setting"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Mag-swipe pababa mula sa itaas ng screen}one{Mag-swipe pababa gamit ang # daliri mula sa itaas ng screen.}other{Mag-swipe pababa gamit ang # na daliri mula sa itaas ng screen.}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Mag-swipe pababa mula sa itaas ng iyong screen}one{Mag-swipe pababa gamit ang # daliri mula sa itaas ng iyong screen}other{Mag-swipe pababa gamit ang # na daliri mula sa itaas ng iyong screen}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Mag-swipe pababa mula sa itaas ng screen. Magiging available ang shortcut na ito pagkatapos mong tapusin ang pag-set up ng device.}one{Mag-swipe pababa gamit ang # daliri mula sa itaas ng iyong screen. Magiging available ang shortcut na ito pagkatapos mong tapusin ang pag-set up ng device.}other{Mag-swipe pababa gamit ang # na daliri mula sa itaas ng iyong screen. Magiging available ang shortcut na ito pagkatapos mong tapusin ang pag-set up ng device.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"Key ng row sa itaas"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"Pindutin ang Accessibility key sa itaas na row ng iyong keyboard"</string>
@@ -2789,7 +2789,7 @@
     <string name="accessibility_media_vibration_title" msgid="1372073715403945428">"Pag-vibrate ng media"</string>
     <string name="accessibility_keyboard_vibration_title" msgid="7559967730626765441">"Pag-vibrate ng keyboard"</string>
     <string name="accessibility_ring_vibration_title" msgid="4689811297654320885">"Pag-vibrate kapag nag-ring"</string>
-    <string name="accessibility_notification_vibration_title" msgid="6205679908785776478">"Pag-vibrate kapag may notification"</string>
+    <string name="accessibility_notification_vibration_title" msgid="6205679908785776478">"Pag-vibrate ng notification"</string>
     <string name="accessibility_touch_vibration_title" msgid="533931451319110741">"Feedback sa pagpindot"</string>
     <string name="accessibility_service_primary_switch_title" msgid="437610853412159406">"Gamitin ang <xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>"</string>
     <string name="accessibility_service_primary_open_title" msgid="8655108684769091154">"Buksan ang <xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>"</string>
@@ -2807,7 +2807,7 @@
     <string name="accessibility_font_scaling_auto_added_qs_tooltip_content" msgid="7229921960884718332">"Idinagdag ang laki ng font sa Mga Mabilisang Setting. Mag-swipe pababa para baguhin ang laki ng font kahit kailan."</string>
     <string name="accessibility_quick_settings_tooltip_dismiss" msgid="3269120277643884190">"I-dismiss"</string>
     <string name="accessibility_daltonizer_primary_switch_title" msgid="32064721588910540">"Gumamit ng pagtatama ng kulay"</string>
-    <string name="accessibility_daltonizer_shortcut_title" msgid="7480360363995502369">"Shortcut ng pagtatama ng kulay"</string>
+    <string name="accessibility_daltonizer_shortcut_title" msgid="7480360363995502369">"Shortcut ng color correction"</string>
     <string name="accessibility_daltonizer_about_title" msgid="6063650804116981287">"Tungkol sa pagtatama ng kulay"</string>
     <string name="accessibility_daltonizer_footer_learn_more_content_description" msgid="2091679253892040910">"Matuto pa tungkol sa pagtatama ng kulay"</string>
     <string name="accessibility_color_inversion_about_title" msgid="8275754480247040136">"Tungkol sa pag-invert ng kulay"</string>
@@ -2885,7 +2885,7 @@
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Button ng accessibility, shortcut ng volume key"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Ipakita sa Mga Mabilisang Setting"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Ina-adjust kung paano ipinapakita ang mga kulay para makatulong sa mga taong may kahirapan sa pagkilala ng mga kulay"</string>
-    <string name="color_correction_type_title" msgid="4441249620682402155">"Mga uri ng pagwawasto"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Mga uri ng pagtatama"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"Binabago ng pagtatama ng kulay ang mga kulay ng screen para makatulong na matukoy ang pagkakaiba sa pagitan ng iba\'t ibang kulay. Idinisenyo ang feature na ito para sa mga taong may kahirapan sa pagkilala ng mga kulay at hindi ito nilalayon para sa pangkalahatang pagpapaganda ng display."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Sample na Larawan"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Sample na Mapa"</string>
@@ -2907,9 +2907,9 @@
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomaly"</string>
     <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Paghiwalayin ang mga nag-o-overlap na berde, pula, at brown"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomaly"</string>
-    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Gawing mas maliwanag ang malalabong pula at paghiwalayin ang mga ito sa mga berde"</string>
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Gawing mas maliwanag ang malalabong pula at ihiwalay ang mga ito sa mga berde"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomaly"</string>
-    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Paghiwa-hiwalayin ang mga nag-o-overlap na asul, berde, at dilaw"</string>
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Paghiwalayin ang mga nag-o-overlap na asul, berde, at dilaw"</string>
     <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Alisin ang lahat ng kulay"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Extra dim"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Gawing extra dim ang screen"</string>
@@ -3269,7 +3269,7 @@
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Seguridad ng mobile network"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Mga notification at seguridad"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Mga notification sa network"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Maabisuhan kapag kumonekta ang iyong device sa isang hindi naka-encrypt na network, o kapag na-record ng network ang iyong natatanging device o SIM ID"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Maabisuhan kapag kumonekta ang iyong device sa isang hindi naka-encrypt na network, o kapag na-record ng network ang natatangi mong device o SIM ID"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Mga generation ng network"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Iniiwasan ng proteksyon sa 2G network ang mga 2G network, na hindi gaanong secure. Posibleng malimitahan nito ang pagkakonekta sa ilang lugar. Palaging pinapayagan ang 2G para sa mga emergency na tawag, pero posibleng hindi kumonekta ang mga tawag kung naka-roaming ka sa ibang bansa."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Proteksyon sa 2G network"</string>
@@ -3277,8 +3277,8 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Tingnan ang mga event tungkol sa seguridad sa iyong koneksyon sa mobile network"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Alamin ang mga event tungkol sa seguridad ng network"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"Impormasyon sa seguridad ng <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
-    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Mga detalye ng pag-encrypt at pag-verify ng integrity para sa kasalukuyan mong koneksyon sa SIM. Ang mga koneksyong ginawa lang mula noong huli mong pag-restart ang ipinapakita."</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Info sa seguridad ng <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Mga detalye ng pag-encrypt at pag-verify ng integrity para sa iyong kasalukuyang koneksyon sa SIM. Ang mga koneksyong ginawa lang mula noong huli mong pag-restart ang ipinapakita."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G na pag-encrypt"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G na pag-encrypt"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G na pag-encrypt"</string>
@@ -3293,7 +3293,7 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Paglilipat ng data (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cipher: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nPag-verify: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Timeline ng seguridad ng network"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Timeline ng network security"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"May mga na-detect na event tungkol sa seguridad sa iyong mga koneksyon sa mobile network."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Lahat ng SIM"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Kahina-hinalang pag-record ng IMSI"</string>
@@ -3310,28 +3310,28 @@
     <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"May na-detect at nalutas na pag-downgrade ng network"</string>
     <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"May na-detect na pag-downgrade ng network sa 2G"</string>
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Hindi na nade-detect ang pag-downgrade ng network sa 2G"</string>
-    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"May na-detect at na-block ang pag-downgrade ng network sa 2G"</string>
-    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"May na-detect at naiwasan ang pag-downgrade ng network sa 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"May na-detect at na-block na pag-downgrade ng network sa 2G"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"May na-detect at naiwasang pag-downgrade ng network sa 2G"</string>
     <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"May na-detect at nalutas na pag-downgrade ng network sa 2G"</string>
     <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"May na-detect na pag-downgrade ng network sa 3G"</string>
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Hindi na nade-detect ang pag-downgrade ng network sa 3G"</string>
-    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"May na-detect at na-block ang pag-downgrade ng network sa 3G"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"May na-detect at na-block na pag-downgrade ng network sa 3G"</string>
     <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"May na-detect at naiwasang pag-downgrade ng network sa 3G"</string>
     <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"May na-detect at nalutas na pag-downgrade ng network sa 3G"</string>
     <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"May na-detect na pag-downgrade ng network sa 4G"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Hindi na nade-detect ang pag-downgrade ng network sa 4G"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"May na-detect at na-block na pag-downgrade ng network sa 4G"</string>
-    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"May na-detect at naiwasan ang pag-downgrade ng network sa 4G"</string>
-    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"May na-detect at nalutas ang pag-downgrade ng network sa 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"May na-detect at naiwasang pag-downgrade ng network sa 4G"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"May na-detect at nalutas na pag-downgrade ng network sa 4G"</string>
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"May na-detect na lock ng cell tower"</string>
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Hindi na nade-detect ang lock ng cell tower"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"May na-detect at na-block na lock ng cell tower"</string>
-    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"May na-detect at naiwasan na lock ng cell tower"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"May na-detect at naiwasang lock ng cell tower"</string>
     <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"May na-detect at nalutas na lock ng cell tower"</string>
     <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"May na-detect na pag-block ng serbisyo ng cellular"</string>
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Hindi na nade-detect ang pag-block ng serbisyo ng cellular"</string>
     <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"May na-detect at na-block na pag-block ng serbisyo ng cellular"</string>
-    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"May na-detect at naiwasan ang pag-block ng serbisyo ng cellular"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"May na-detect at naiwasang pag-block ng serbisyo ng cellular"</string>
     <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"May na-detect at nalutas na pag-block ng serbisyo ng cellular"</string>
     <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"May na-detect na kahina-hinalang aktibidad sa cell tower"</string>
     <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Hindi na nade-detect ang kahina-hinalang aktibidad sa cell tower"</string>
@@ -3345,7 +3345,7 @@
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"May na-detect at nalutas na interference sa network"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"May na-detect na pagsubaybay sa lokasyon"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Hindi na nade-detect ang pagsubaybay sa lokasyon"</string>
-    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"May na-detect at na-block ang pagsubaybay sa lokasyon"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"May na-detect at na-block na pagsubaybay sa lokasyon"</string>
     <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"May na-detect at naiwasang pagsubaybay sa lokasyon"</string>
     <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"May na-detect at nalutas na pagsubaybay sa lokasyon"</string>
     <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"May na-detect na hindi na-verify na SMS"</string>
@@ -4000,7 +4000,7 @@
     <string name="notification_unknown_sound_title" msgid="1319708450698738980">"Tunog mula sa app"</string>
     <string name="notification_sound_default" msgid="8630353701915294299">"Default na tunog ng notification"</string>
     <string name="alarm_ringtone_title" msgid="6680761007731764726">"Default na tunog ng alarm"</string>
-    <string name="vibrate_when_ringing_option_ramping_ringer" msgid="2798848945803840348">"Mag-vibrate muna at mag-ring"</string>
+    <string name="vibrate_when_ringing_option_ramping_ringer" msgid="2798848945803840348">"Mag-vibrate muna at unti-unting mag-ring"</string>
     <string name="spatial_audio_title" msgid="1775370104206884711">"Spatial Audio"</string>
     <string name="dial_pad_tones_title" msgid="3536945335367914892">"Mga tono ng dial pad"</string>
     <string name="screen_locking_sounds_title" msgid="5695030983872787321">"Tunog ng pag-lock ng screen"</string>
@@ -4191,7 +4191,7 @@
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Pag-vibrate"</string>
     <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Ipakita kapag nakatakdang mag-vibrate ang device"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Mga buod ng notification"</string>
-    <string name="notification_summarization_summary" msgid="1963425736716175590">"Kumuha ng maiikling recap ng mahahabang mensahe"</string>
+    <string name="notification_summarization_summary" msgid="1963425736716175590">"Makakuha ng maiikling recap ng mahahabang mensahe"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Gumamit ng mga buod ng notification"</string>
     <string name="notification_summarization_description" msgid="3185465631219791854">"Ibuod ang mahahabang mensahe at igrupo ang mga pag-uusap para makakuha ng maiikling recap.\n\nGumagamit ang mga buod ng AI sa iyong device, na kung minsan ay posibleng magkamali. Hindi kailanman ipinapadala sa Google ang iyong mga mensahe."</string>
     <string name="notification_summarization_description_with_apps" msgid="3914029781564962054">"Magbuod ng mga mahabang mensahe at panggrupong pag-uusap para makakuha ng maiikling recap.\n\nAng mga buod ay ibinibigay ng mga app o AI sa iyong device at posibleng may mga pagkakamali. Hindi kailanman ipinapadala sa Google ang iyong mga mensahe."</string>
@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Kapag na-on ang mga bubble para sa app na ito, mao-on din ang mga bubble para sa iyong device.\n\nMaaapektuhan nito ang iba pang app o pag-uusap na pinapayagang lumabas bilang bubble notification."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"I-on"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Kanselahin"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Naka-on / Puwedeng lumabas ang mga pag-uusap bilang mga nakalutang na icon"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Naka-on / Puwedeng lumabas ang mga pag-uusap bilang mga naka-float na icon"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Payagan ang mga app na magpakita ng mga bubble"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Lalabas ang ilang pag-uusap bilang mga nakalutang na icon sa ibabaw ng iba pang app"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Puwedeng lumabas bilang bubble ang lahat ng pag-uusap"</string>
@@ -4328,7 +4328,7 @@
     <string name="no_notification_assistant" msgid="2533323397091834096">"Wala"</string>
     <string name="no_notification_listeners" msgid="2839354157349636000">"Walang mga naka-install na app ang humiling ng access sa notification."</string>
     <string name="notification_access_detail_switch" msgid="46386786409608330">"Payagan ang pag-access sa notification"</string>
-    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Pinalitan ng Mga pinahusay na notification ang Mga Adaptive na Notification ng Android sa Android 12. Nagpapakita ang feature na ito ng mga iminumungkahing pagkilos at sagot, at isinasaayos nito ang iyong mga notification. \n\nMaa-access ng Mga pinahusay na notification ang content ng notification, kabilang ang personal na impormasyon gaya ng mga pangalan ng contact at mensahe. Magagawa rin ng feature na ito na i-dismiss o tugunan ang mga notification, gaya ng pagsagot sa mga tawag sa telepono, at kontrolin ang Huwag Istorbohin."</string>
+    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Pinalitan ng Mga pinahusay na notification ang Mga Adaptive na Notification ng Android sa Android 12. Nagpapakita ang feature na ito ng mga iminumungkahing aksyon at sagot, at isinasaayos nito ang iyong mga notification. \n\nMaa-access ng Mga pinahusay na notification ang content ng notification, kabilang ang personal na impormasyon tulad ng mga pangalan ng contact at mensahe. Magagawa rin ng feature na ito na i-dismiss o tugunan ang mga notification, gaya ng pagsagot sa mga tawag sa telepono, at kontrolin ang Huwag Istorbohin."</string>
     <string name="notification_listener_security_warning_title" msgid="5791700876622858363">"Payagan ang pag-access sa notification para sa <xliff:g id="SERVICE">%1$s</xliff:g>?"</string>
     <string name="nls_warning_prompt" msgid="1486887096703743841">"Magagawa ng <xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> app na:"</string>
     <string name="nls_feature_read_title" msgid="7629713268744220437">"Basahin ang iyong mga notification"</string>
@@ -4762,7 +4762,7 @@
     <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Walang kahirap-hirap na magpatuloy kung saan ka huminto sa iba pang device"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Lahat ng app"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Mga naka-install na app"</string>
-    <string name="filter_instant_apps" msgid="2292108467020380068">"Mga instant na app"</string>
+    <string name="filter_instant_apps" msgid="2292108467020380068">"Mga instant app"</string>
     <string name="filter_notif_blocked_apps" msgid="1065653868850012325">"Naka-off"</string>
     <string name="advanced_apps" msgid="7643010673326578815">"Advanced"</string>
     <string name="app_permissions" msgid="8666537659217653626">"Manager ng pahintulot"</string>
@@ -5389,9 +5389,9 @@
     <string name="oem_unlock_enable_disabled_summary_sim_locked_device" msgid="168124660162907358">"Hindi available sa mga naka-lock sa carrier na device"</string>
     <string name="oem_lock_info_message" msgid="8843145669619429197">"Paki-restart ang device upang i-enable ang feature na proteksyon ng device."</string>
     <string name="automatic_storage_manager_freed_bytes" msgid="706230592123831676">"<xliff:g id="SIZE">%1$s</xliff:g> sa kabuuan ang naging available\n\nHuling pinagana noong <xliff:g id="DATE">%2$s</xliff:g>"</string>
-    <string name="web_action_enable_title" msgid="6654581786741216382">"Mga instant na app"</string>
+    <string name="web_action_enable_title" msgid="6654581786741216382">"Mga instant app"</string>
     <string name="web_action_enable_summary" msgid="2658930257777545990">"Magbukas ng mga link sa mga app, kahit na hindi naka-install ang mga ito"</string>
-    <string name="web_action_section_title" msgid="994717569424234098">"Mga instant na app"</string>
+    <string name="web_action_section_title" msgid="994717569424234098">"Mga instant app"</string>
     <string name="instant_apps_settings" msgid="4280942494969957858">"Mga preference sa Instant Apps"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Mga naka-install na app"</string>
     <string name="automatic_storage_manager_activation_warning" msgid="170508173207142665">"Pinamamahalaan na ngayon ng storage manager ang iyong storage"</string>
@@ -6244,7 +6244,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Sensor para sa fingerprint"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Mga flash notification"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Tungkol sa mga flash notification"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Naka-off / Maalerto gamit ang flash ng camera o screen para sa mga notification at alarm"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Naka-off / Makakuha ng alerto gamit ang flash ng camera o screen para sa mga notification at alarm"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Naka-on / Maalerto gamit ang flash ng camera o screen para sa mga notification at alarm"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"I-flash ang screen kapag nakakatanggap ka ng mga notification o kapag tumutunog ang mga alarm"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Mag-ingat sa paggamit ng mga flash notification kung sensitibo ka sa ilaw"</string>
@@ -6445,7 +6445,7 @@
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Pindutin nang matagal ang Action button sa iyong Taskbar o pindutin ang Action key + A para maghanap gamit ang content sa screen mo"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. I-configure ang detalye ng device."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Parental controls"</string>
-    <string name="supervision_settings_summary" msgid="6304257872307136073">"Mga digital na panuntunan at limitasyon sa tagal ng paggamit"</string>
+    <string name="supervision_settings_summary" msgid="6304257872307136073">"Mga digital na panuntunan at limit sa tagal ng paggamit"</string>
     <string name="supervision_intro_title" msgid="2686370837216266390">"Gumawa ng PIN ng parental controls para sa device na ito"</string>
     <string name="supervision_intro_description" msgid="101353421249918460">"Gagamitin mo ang PIN na ito para pamahalaan ang mga setting ng parental controls at app sa device na ito.\n\nPuwede mong i-edit o i-delete ang PIN sa Mga Setting ng Android at Parental Controls."</string>
     <string name="supervision_intro_content_description" msgid="246960664721689995">"Gagamitin mo ang PIN na ito para pamahalaan ang mga setting ng parental controls at app sa device na ito. Puwede mong i-edit o i-delete ang PIN sa Mga Setting ng Android at Parental Controls."</string>

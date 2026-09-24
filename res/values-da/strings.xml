@@ -744,7 +744,7 @@
     <string name="private_space_use_screenlock_label" msgid="9182153443192032782">"Brug skærmlås"</string>
     <string name="private_space_set_lock_label" msgid="1790408277477408475">"Vælg en ny lås"</string>
     <string name="private_space_wait_screen_title" msgid="1535431437075585381">"Vent et øjeblik…"</string>
-    <string name="private_space_success_title" msgid="4351904015352046118">"Det var det hele."</string>
+    <string name="private_space_success_title" msgid="4351904015352046118">"Det var det hele"</string>
     <string name="private_space_access_text" msgid="4433988836344567888">"Du kan finde dit private område ved at gå til din appliste og rulle ned"</string>
     <string name="private_space_done_label" msgid="1020482651595246071">"Udfør"</string>
     <string name="private_space_scrolldown_to_access" msgid="4820954877349434545">"Rul ned for at finde det private område"</string>
@@ -1042,7 +1042,7 @@
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"spejl"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"Aktivér trådløs skærm"</string>
-    <string name="wifi_display_no_devices_found" msgid="7904877793677102805">"Der blev ikke fundet enheder i nærheden."</string>
+    <string name="wifi_display_no_devices_found" msgid="7904877793677102805">"Ingen enheder i nærheden fundet."</string>
     <string name="wifi_display_status_connecting" msgid="530880182560077334">"Tilslutter"</string>
     <string name="wifi_display_status_connected" msgid="2189925211258519539">"Forbundet"</string>
     <string name="wifi_display_status_in_use" msgid="5904009697167947449">"I brug"</string>
@@ -1611,16 +1611,16 @@
     <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Angiv din pinkode til SIM-kortet for at fortsætte."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Din enhed angiver en SIM-pinkode og låser SIM-kortet op, når du låser enheden op"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Angiv en ny pinkode til SIM-kortet"</string>
-    <string name="provide_new_sim_pin" msgid="6135811999970321977">"Pinkoden til SIM-kortet skal være på 4 til 8 cifre"</string>
-    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"Pinkoden til SIM-kortet skal være på 4 til 8 cifre"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM-pinkoden skal være på 4 til 8 cifre"</string>
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM-pinkoden skal være på 4 til 8 cifre"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Angiv pinkoden til dit SIM-kort igen"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Pinkoderne stemmer ikke overens"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Forkert pinkode. Der er # forsøg tilbage.}one{Forkert pinkode. Der er # forsøg tilbage.}other{Forkert pinkode. Der er # forsøg tilbage.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Angiv pinkode til SIM-kort"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Du har # forsøg tilbage}one{Du har # forsøg tilbage}other{Du har # forsøg tilbage}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Angiv din pinkode til SIM-kortet for at fortsætte (# forsøg tilbage).}one{Angiv din pinkode til SIM-kortet for at fortsætte (# forsøg tilbage).}other{Angiv din pinkode til SIM-kortet for at fortsætte (# forsøg tilbage).}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Angiv din nye pinkode til SIM-kortet"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Angiv din nye pinkode til SIM-kortet igen"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Angiv ny SIM-pinkode"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Angiv ny SIM-pinkode igen"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Angiv aktuel pinkode til SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Første SIM-kortbakke"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Anden SIM-kortbakke"</string>
@@ -1965,7 +1965,7 @@
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"Angiv din enheds mønster"</string>
     <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Angiv mønsteret til din arbejdsprofil"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"Angiv din enheds pinkode"</string>
-    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Angiv din pinkode igen"</string>
+    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Angiv pinkode igen"</string>
     <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"Angiv pinkoden til arbejdsprofilen igen"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"Angiv pinkoden til din arbejdsprofil"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"Adgangskoderne matcher ikke"</string>
@@ -3068,7 +3068,7 @@
     <string name="battery_tip_smart_battery_summary" msgid="3592965553502362965">"Aktivér Batteristyring"</string>
     <string name="battery_tip_early_heads_up_title" msgid="4411387863476629452">"Aktivér batterisparefunktionen"</string>
     <string name="battery_tip_early_heads_up_summary" msgid="578523794827443977">"Batteriet aflades muligvis hurtigere end normalt"</string>
-    <string name="battery_tip_early_heads_up_done_title" msgid="7705597228709143337">"Batterisparefunktion – TIL"</string>
+    <string name="battery_tip_early_heads_up_done_title" msgid="7705597228709143337">"Batterisparefunktion aktiveret"</string>
     <string name="battery_saver_link_a11y" msgid="6613079613524512257">"Få flere oplysninger om batterisparefunktionen"</string>
     <string name="battery_tip_early_heads_up_done_summary" msgid="7858923105760361208">"Nogle funktioner kan være begrænsede"</string>
     <string name="battery_tip_high_usage_title" msgid="9110720762506146697">"Højere batteriforbrug"</string>
@@ -3313,12 +3313,12 @@
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Nedgradering af netværk til 2G er registreret og blokeret"</string>
     <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Nedgradering af netværk til 2G er registreret og undgået"</string>
     <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Nedgradering af netværk til 2G er registreret og løst"</string>
-    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Nedgradering af netværket til 3G er registreret"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Nedgradering af netværk til 3G er registreret"</string>
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Nedgradering af netværk til 3G registreres ikke længere"</string>
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Nedgradering af netværk til 3G er registreret og blokeret"</string>
     <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Nedgradering af netværk til 3G er registreret og undgået"</string>
     <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Nedgradering af netværk til 3G er registreret og løst"</string>
-    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Nedgradering af netværket til 4G er registreret"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Nedgradering af netværk til 4G er registreret"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Nedgradering af netværk til 4G registreres ikke længere"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Nedgradering af netværk til 4G er registreret og blokeret"</string>
     <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Nedgradering af netværk til 4G er registreret og undgået"</string>
@@ -5160,7 +5160,7 @@
     <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 app har tilladelse til at bruge ubegrænsede data, når datasparefunktionen er aktiveret}one{# app har tilladelse til at bruge ubegrænsede data, når datasparefunktionen er aktiveret}other{# apps har tilladelse til at bruge ubegrænsede data, når datasparefunktionen er aktiveret}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Primære data"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi-data"</string>
-    <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> og <xliff:g id="ID_2">^2</xliff:g>"</string>
+    <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
     <string name="data_overusage" msgid="3680477320458707259">"Overskredet med <xliff:g id="ID_1">^1</xliff:g>"</string>
     <string name="data_remaining" msgid="6316251496381922837">"Der er <xliff:g id="ID_1">^1</xliff:g> tilbage"</string>
     <string name="data_usage_chart_brief_content_description" msgid="5548074070258881530">"Graf, der viser dataforbrug mellem den <xliff:g id="START_DATE">%1$s</xliff:g> og <xliff:g id="END_DATE">%2$s</xliff:g>."</string>
@@ -6732,7 +6732,7 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Udsend din stemme til brugere i nærheden med din enheds mikrofon"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Hvis du aktiverer dette, skal brugerne angive en adgangskode"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Navn på besked"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Navn på udsendelse"</string>
     <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Ryd navn på besked"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Adgangskode"</string>
     <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Ryd adgangskode"</string>

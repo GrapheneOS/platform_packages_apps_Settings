@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Aplikazio honetan burbuilak aktibatzen badituzu, gailuan ere aktibatuko dira.\n\nBurbuilak erabiltzeko aukera duten beste aplikazio eta elkarrizketei ere aplikatzen zaie aukera."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Aktibatu"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Utzi"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Aktibatuta / Elkarrizketak ikono gainerakor gisa ager daitezke"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Aktibatuta / Baliteke elkarrizketak ikono gainerakor gisa agertzea"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Eman burbuilak erakusteko baimena aplikazioei"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Elkarrizketa batzuk ikono gainerakor gisa agertuko dira beste aplikazio batzuen gainean"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Elkarrizketa guztiak burbuila gisa erakuts daitezke"</string>

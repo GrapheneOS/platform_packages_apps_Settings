@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Үргэлжлүүлэхийн тулд SIM-н ПИН-ээ оруулна уу (# оролдлого үлдсэн).}other{Үргэлжлүүлэхийн тулд SIM-н ПИН-ээ оруулна уу (# оролдлого үлдсэн).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"SIM-н шинэ ПИН-ээ оруулна уу"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"SIM-н шинэ ПИН-ээ дахин оруулна уу"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Одоогийн SIM-н ПИН-ээ оруулна уу"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Одоогийн SIM-н ПИН-ээ оруул"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Эхний SIM картын үүр"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"SIM картын хоёр дахь үүр"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM-н ПИН-г өмнөх ПИН рүү шинэчилсэн"</string>
@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Энэ аппад зориулж бөмбөлгийг асаах нь таны төхөөрөмж дээр бөмбөлгийг мөн асаана.\n\nЭнэ нь бөмбөлгийг зөвшөөрдөг бусад апп эсвэл харилцан ярианд нөлөөлнө."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Асаах"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Болих"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Асаалттай / Харилцан яриа нь хөвөгч дүрс тэмдэг хэлбэрээр харагдах боломжтой"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Асаалттай / харилцан яриа нь хөвөгч дүрс тэмдэг хэлбэрээр харагдах боломжтой"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Аппуудад бөмбөлөг харуулахыг зөвшөөрөх"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Зарим харилцан яриа нь бусад аппын дээд хэсэгт хөвөгч дүрс тэмдэг хэлбэрээр харагдана"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Бүх харилцан яриаг бөмбөлөг болгох боломжтой"</string>

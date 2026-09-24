@@ -2787,7 +2787,7 @@
     <string name="accessibility_vibration_primary_switch_title" msgid="6162579254864450592">"વાઇબ્રેશન અને હેપ્ટિકનો ઉપયોગ કરો"</string>
     <string name="accessibility_alarm_vibration_title" msgid="4661294337828522745">"અલાર્મ વાઇબ્રેશન"</string>
     <string name="accessibility_media_vibration_title" msgid="1372073715403945428">"મીડિયા વાઇબ્રેશન"</string>
-    <string name="accessibility_keyboard_vibration_title" msgid="7559967730626765441">"કીબોર્ડ માટે વાઇબ્રેશન"</string>
+    <string name="accessibility_keyboard_vibration_title" msgid="7559967730626765441">"કીબોર્ડ વાઇબ્રેશન"</string>
     <string name="accessibility_ring_vibration_title" msgid="4689811297654320885">"રિંગ વાઇબ્રેશન"</string>
     <string name="accessibility_notification_vibration_title" msgid="6205679908785776478">"નોટિફિકેશન વાઇબ્રેશન"</string>
     <string name="accessibility_touch_vibration_title" msgid="533931451319110741">"ટચ કરવા પર મળતો પ્રતિસાદ"</string>
@@ -2884,9 +2884,9 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"ઍક્સેસિબિલિટીના શૉર્ટકટ"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"ઍક્સેસિબિલિટી બટન, વૉલ્યૂમ કી શૉર્ટકટ"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"ઝડપી સેટિંગમાં બતાવો"</string>
-    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"રંગ ઓળખવાની ઓછી ક્ષમતા ધરાવતા લોકોને મદદ કરવા માટે, રંગો બતાવવાની રીતમાં ફેરફાર કરે છે"</string>
-    <string name="color_correction_type_title" msgid="4441249620682402155">"સુધારાના પ્રકારો"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"રંગ સુધારણા સ્ક્રીનના રંગોમાં ફેરફાર કરે છે, જેથી તમને વિવિધ રંગો વચ્ચેનો તફાવત ઓળખવામાં મદદ મળે. આ સુવિધા રંગ ઓળખવામાં તકલીફ અનુભવતા લોકો માટે બનાવવામાં આવી છે અને તેનો હેતુ સામાન્ય ઉપયોગ માટે ડિસ્પ્લેને વધુ સારું બનાવવાનો નથી."</string>
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"રંગ ઓળખવાની ઓછી ક્ષમતા ધરાવતા લોકોને મદદ કરવા માટે, રંગો ડિસ્પ્લે કરવાની રીતમાં ફેરફાર કરે છે"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"સુધારણાના પ્રકારો"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"રંગ સુધારણા સ્ક્રીનના રંગોમાં ફેરફાર કરે છે, જેથી તમને વિવિધ રંગો વચ્ચેનો તફાવત ઓળખવામાં મદદ મળે. આ સુવિધા રંગ ઓળખવાની ઓછી ક્ષમતા ધરાવતા લોકો માટે બનાવવામાં આવી છે અને તેનો હેતુ સામાન્ય ઉપયોગ માટે ડિસ્પ્લેને વધુ સારું બનાવવાનો નથી."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"નમૂનાનો ફોટો"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"નમૂનાનો નકશો"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"સેમ્પલ ઇમેઇલ"</string>

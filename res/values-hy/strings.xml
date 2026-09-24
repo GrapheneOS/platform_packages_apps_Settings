@@ -238,7 +238,7 @@
     <string name="preference_of_system_locale_summary" msgid="5612241394431188535">"Կանխադրված"</string>
     <string name="desc_no_available_supported_locale" msgid="7883271726226947273">"Լեզվի ընտրությունն այս հավելվածի համար հասանելի չէ Կարգավորումներում։"</string>
     <string name="desc_app_locale_disclaimer" msgid="5295933110644789052">"Լեզուն կարող է հավելվածում հասանելի լեզուների ցանկում չլինել։ Որոշ հավելվածներ կարող են չաջակցել այս կարգավորումը։"</string>
-    <string name="desc_app_locale_selection_supported" msgid="7363315876602221125">"Լեզու ընտրեք յուրաքանչյուր հավելվածի համար։"</string>
+    <string name="desc_app_locale_selection_supported" msgid="7363315876602221125">"Յուրաքանչյուր հավելվածի համար ընտրեք լեզուն"</string>
     <string name="desc_app_locale_selection_supported_with_disclaimer" msgid="7622217531143496788">"Լեզու ընտրեք յուրաքանչյուր հավելվածի համար։ Լեզուն կարող է հավելվածում հասանելի լեզուների ցանկում չլինել։ Որոշ հավելվածներ կարող են չաջակցել այս կարգավորումը։"</string>
     <string name="desc_introduction_of_language_picker" msgid="2164004945569753730">"Ձեր սարքը, հավելվածները և կայքերն օգտագործում են ընտրված լեզուների ցանկից առաջին աջակցվող լեզուն։"</string>
     <string name="desc_notice_of_language_picker" msgid="3449290526457925447">"Անցեք հավելվածի լեզուների կարգավորումներ՝ ընտրելու լեզու յուրաքանչյուր հավելվածի համար։"</string>
@@ -1522,8 +1522,8 @@
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Թույլ լուսավորության ռեժիմ"</string>
     <string name="lift_to_wake_title" msgid="8994218158737714046">"Բարձրացնել՝ միանալու համար"</string>
     <string name="screensaver_restrict_to_wireless_charging_title" msgid="8016059995446029358">"Միայն անլար լիցքավորման ժամանակ"</string>
-    <string name="blur_switch" msgid="1391073945502754948">"Անջատել շաղման էֆեկտները"</string>
-    <string name="blur_switch_summary" msgid="5025895302219948597">"Ֆոնային տարրերն ու վահանակներն ավելի տեսանելի դարձնել"</string>
+    <string name="blur_switch" msgid="1391073945502754948">"Նվազեցնել շաղման էֆեկտները"</string>
+    <string name="blur_switch_summary" msgid="5025895302219948597">"Ֆոններն ու վահանակներն ավելի տեսանելի դարձնել"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Ժամանակավորապես անջատվել է մարտկոցի տնտեսման համար"</string>
     <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Օգտագործել թույլ լուսավորության ռեժիմը"</string>
     <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Ընտրեք, թե ինչ պետք է ցուցադրվի թույլ լուսավորության ռեժիմում"</string>
@@ -1555,7 +1555,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM քարտի պաշտպանություն"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM Lock կողպում"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM քարտի պաշտպանություն"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"Պաշտպանեք SIM քարտը PIN կոդով, որը պետք է մուտքագրել, եթե քարտը հանվի այս սարքից"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"SIM քարտը պաշտպանելու համար կարող եք PIN կոդ սահմանել, որն անհրաժեշտ կլինի քարտն այս սարքից հեռացնելուց հետո այն ապակողպելու համար"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM քարտը հնարավոր չէ հեռացնել այս սարքից"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Եթե ձեր SIM քարտը պաշտպանեք PIN կոդով, այն կկողպվի վերագործարկելիս, սարքի գործարանային կարգավորումները վերականգնելիս, ինչպես նաև քարտը սարքից հանելու դեպքում։ Ըստ կանխադրման՝ ձեր սարքն ավտոմատ կապակողպի ձեր SIM քարտը, երբ ապակողպեք սարքը։\n\nԿարող եք նաև ձեռքով ապակողպել SIM քարտը՝ մուտքագրելով PIN կոդ։ Ձեռքով պաշտպանությունը հասանելի է նաև eSIM քարտերի համար։\n\nԱրտակարգ իրավիճակների ծառայություններին զանգելու հնարավորությունը հասանելի է, նույնիսկ եթե ձեր SIM քարտը կողպված է։"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Կողպել SIM քարտը"</string>
@@ -2442,7 +2442,7 @@
     <string name="user_dict_settings_all_languages" msgid="8563387437755363526">"Բոլոր լեզուների համար"</string>
     <string name="user_dict_settings_more_languages" msgid="5378870726809672319">"Այլ լեզուներ…"</string>
     <string name="testing" msgid="6294172343766732037">"Թեստավորում"</string>
-    <string name="keyboard_settings_summary" msgid="5513613701144979051">"Ստեղնաշար-հավելվածներ, գործիքներ"</string>
+    <string name="keyboard_settings_summary" msgid="5513613701144979051">"Ստեղնաշարի հավելվածներ, գործիքներ"</string>
     <string name="keyboard_settings_with_physical_keyboard_summary" msgid="449934856451727476">"Ստեղնաշար-հավելվածներ, ֆիզիկական ստեղնաշարեր, գործիքներ"</string>
     <string name="physical_keyboards_list_title" msgid="2062417895303139252">"Ֆիզիկական ստեղնաշարեր"</string>
     <string name="enabled_locales_keyboard_layout" msgid="3939886151098958639">"Դասավորություն"</string>
@@ -2633,7 +2633,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Երկու մատը սահեցնել վերև"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Երեք մատը սահեցրեք վերև"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"«Հատուկ գործառույթներ» կոճակ"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Սեղմեք լողացող կոճակը"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Ընտրեք լողացող կոճակը"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Հատուկ գործառույթների ժեստ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Էկրանի ներքևում հպեք «Հատուկ գործառույթներ» <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> կոճակին։ Մի գործառույթից մյուսին անցնելու համար հպեք «Հատուկ գործառույթներ» կոճակին և պահեք։"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Մատը սահեցրեք էկրանի ներքևից վերև։ Մեկ գործառույթից մյուսին անցնելու համար սահեցրեք վերև և պահեք։}one{Էկրանի ներքևից # մատը սահեցրեք վերև։ Մեկ գործառույթից մյուսին անցնելու համար # մատը սահեցրեք վերև և պահեք։}other{Էկրանի ներքևից # մատը սահեցրեք վերև։ Մեկ գործառույթից մյուսին անցնելու համար # մատը սահեցրեք վերև և պահեք։}}"</string>
@@ -2713,8 +2713,8 @@
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Ընդլայնված մուգ թեման ավտոմատ կերպով մգեցնում է ավելի շատ հավելվածներ՝ ընթեռնելիությունը բարելավելու համար։\n\nՄիացրեք հավելվածի փոխանջատիչը՝ ընդլայնված մուգ թեման օգտագործելու համար։ Եթե հավելվածը ճիշտ չի ցուցադրվում, անջատեք դրա փոխանջատիչը՝ հավելվածի սեփական թեման օգտագործելու համար։"</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Հեռացնել անիմացիաները"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Նվազեցնել շարժումն էկրանին"</string>
-    <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Նշորդի թարթման ինտենսիվությունը"</string>
-    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Կարգավորեք նշորդի թարթման ինտենսիվությունը կամ անջատեք թարթումը։ Կարող է աջակցվել ոչ բոլոր հավելվածներում կամ կայքերում։"</string>
+    <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Տեքստային նշորդի թարթում"</string>
+    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Կարգավորեք տեքստային նշորդի թարթման արագությունը կամ անջատեք թարթումը։ Հնարավոր է՝ որոշ հավելվածներ կամ կայքեր չաջակցեն այս գործառույթը։"</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"Իջեցնել թարթման ինտենսիվությունը"</string>
     <string name="accessibility_text_cursor_blink_rate_faster_desc" msgid="5236406089575390876">"Բարձրացնել թարթման ինտենսիվությունը"</string>
     <string name="accessibility_text_cursor_blink_rate_reset_button_label" msgid="393679766407314372">"Զրոյացնել"</string>
@@ -2884,9 +2884,9 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Հատուկ գործառույթների դյուրանցումներ"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"«Հատուկ գործառույթներ» կոճակ, ձայնի կոճակների դյուրանցում"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Ցույց տալ Արագ կարգավորումներում"</string>
-    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Կարգավորում է գույների ցուցադրումը՝ օգնելու գունային տեսողության խնդիրներ ունեցող մարդկանց"</string>
-    <string name="color_correction_type_title" msgid="4441249620682402155">"Ուղղումների տեսակներ"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"Գունաշտկումը փոխում է էկրանի գույները՝ օգնելու տարբերել զանազան երանգները։ Այս գործառույթը նախատեսված է գունային տեսողության խանգարումներ ունեցող մարդկանց համար և չի բարելավում էկրանի պատկերի որակը։"</string>
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Կարգավորում է գույների ցուցադրումը՝ գունային տեսողության խնդիրներ ունեցող մարդկանց օգնելու համար"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Գունաշտկման տեսակներ"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Գունաշտկումը փոխում է էկրանի գույները՝ տարբեր երանգներն ավելի հեշտ տարբերելու համար։ Այս գործառույթը նախատեսված է գունային տեսողության խնդիրներ ունեցող մարդկանց համար և նախատեսված չէ էկրանի պատկերի ընդհանուր բարելավման համար։"</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Լուսանկարի նմուշ"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Քարտեզի նմուշ"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Էլ․ նամակի նմուշ"</string>
@@ -2905,11 +2905,11 @@
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Հասանելի չէ մոխրագույնի երանգների ռեժիմի համար, կամ երբ գունաշտկումն անջատված է"</string>
     <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Կարգավորեք այնքան, մինչև նմուշների պատկերները պարզ երևան ձեզ համար"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Դեյտերանոմալիա"</string>
-    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Առանձնացրեք հատվող կանաչ, կարմիր և շագանակագույն տարրերը"</string>
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Տարբերակել իրար նմանվող կանաչ, կարմիր և շագանակագույն երանգները"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Պրոտանոմալիա"</string>
-    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Ավելացրեք մուգ կարմիրի պայծառությունը և առանձնացրեք այն կանաչից"</string>
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Ավելի վառ դարձնել խամրած կարմիր երանգները և տարբերակել դրանք կանաչից"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Տրիտանոմալիա"</string>
-    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Առանձնացրեք հատվող կապույտ, կանաչ և դեղին գույները"</string>
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Տարբերակել իրար նմանվող կապույտ, կանաչ և դեղին երանգները"</string>
     <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Հեռացնել բոլոր գույները"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Հավելյալ խամրեցում"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Էկրանի հավելյալ խամրեցում"</string>
@@ -3160,7 +3160,7 @@
     <string name="battery_saver_turn_on_automatically_never" msgid="6194649389871448663">"Երբեք"</string>
     <string name="battery_saver_turn_on_automatically_pct" msgid="4294335680892392449">"մատկոցի <xliff:g id="PERCENT">%1$s</xliff:g> լիցքի դեպքում"</string>
     <string name="battery_percentage" msgid="1779934245963043490">"Մարտկոցի լիցքը"</string>
-    <string name="battery_percentage_description" msgid="2321465139126125541">"Մարտկոցի լիցքը ցույց տալ կարգավիճակի գոտում"</string>
+    <string name="battery_percentage_description" msgid="2321465139126125541">"Մարտկոցի լիցքի տոկոսը ցույց տալ կարգավիճակի տողում"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"Մարտկոցի լիցքի մակարդակը վերջին լրիվ լիցքավորումից հետո"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"Մարտկոցի լիցքի մակարդակը վերջին 24 ժամվա ընթացքում"</string>
     <string name="battery_app_usage" msgid="8976453608783133770">"Հավելվածի օգտագործումը վերջին լրիվ լիցքավորումից հետո"</string>
@@ -3268,17 +3268,17 @@
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Այս կարգավորումները օգնում են պաշտպանել ձեր զանգերը, հաղորդագրությունները և տվյալները հնացած կամ չգաղտնագրված ցանցերից, որոնք կարող են հանգեցնել ձեր տվյալների գողության կամ հետագծման։"</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Բջջային ցանցի անվտանգություն"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Ծանուցումներ և անվտանգություն"</string>
-    <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Ցանցային ծանուցումներ"</string>
+    <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Ցանցի ծանուցումներ"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Ստացեք ծանուցում, երբ ձեր սարքը միանում է չգաղտնագրված ցանցի, կամ երբ ցանցը գրանցում է ձեր սարքի կամ SIM քարտի եզակի նույնացուցիչը"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Ցանցերի սերունդներ"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Երբ 2G ցանցերից պաշտպանությունը միացված է, սարքը խուսափում է 2G ցանցերին միանալուց, քանի որ դրանք պակաս ապահով են։ Արդյունքում բջջային ցանցերի օգտագործումը կարող է որոշ վայրերում սահմանափակվել։ 2G ցանցը միշտ թույլատրված է շտապ կանչերի համար, սակայն դրանք կարող են անհասանելի լինել միջազգային ռոումինգում։"</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ցանցերից պաշտպանությունը թույլ չի տալիս միանալ 2G ցանցերին, որոնք պակաս անվտանգ են։ Դրա պատճառով որոշ վայրերում կապը կարող է սահմանափակվել։ Արտակարգ զանգերի համար 2G ցանցը միշտ թույլատրված է, սակայն միջազգային ռոումինգի դեպքում զանգերը կարող են չմիանալ։"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Պաշտպանություն 2G ցանցերից"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Դիտեք ձեր բջջային կապում անվտանգությանը սպառնացող գործողությունները"</string>
-    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Ցանցի անվտանգության իրադարձությունների մասին"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Դիտեք ձեր բջջային ցանցի միացման անվտանգության հետ կապված դեպքերը"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Իմանալ ավելին ցանցի անվտանգության հետ կապված իրադարձությունների մասին"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Անվտանգության հետ կապված տեղեկություններ <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-ից"</string>
-    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Գաղտնագրման և ամբողջականության ստուգման մանրամասներ ձեր ընթացիկ SIM կապի համար։ Ցուցադրվում են միայն վերջին վերագործարկումից հետո հաստատված կապերը։"</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Ձեր ընթացիկ SIM կապի գաղտնագրման և ամբողջականության ստուգման մանրամասները։ Ցուցադրվում են միայն վերջին վերագործարկումից հետո հաստատված կապերը։"</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G գաղտնագրում"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G գաղտնագրում"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G գաղտնագրում"</string>
@@ -3287,14 +3287,14 @@
     <string name="data_encryption_title" msgid="4266397614929675619">"Տվյալներ (PS)"</string>
     <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Զանգի նախաձեռնում (SIP)"</string>
     <string name="call_data_encryption_title" msgid="3706805816419381138">"Զանգի տվյալներ (RTP)"</string>
-    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Շտապ կանչի նախաձեռնում (SIP)"</string>
-    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Շտապ կանչի մասին տվյալներ (RTP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Արտակարգ զանգի նախաձեռնում (SIP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Արտակարգ զանգի տվյալներ (RTP)"</string>
     <string name="data_authentication_encryption_title" msgid="207829004187122085">"Տվյալների իսկորոշում (NAS)"</string>
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Տվյալների փոխանցում (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Ծածկագիր՝ <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nՀաստատում՝ <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Կիրառելի չէ"</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Ցանցային անվտանգության ժամանակագրություն"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Անվտանգությանը սպառնացող գործողություններ են հայտնաբերվել ձեր բջջային ցանցի միացումներում։"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Ցանցի անվտանգության ժամանակագրություն"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Ձեր բջջային ցանցի միացումներում անվտանգության հետ կապված դեպքեր են հայտնաբերվել:"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Բոլոր SIM քարտերը"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"IMSI-ի կասկածելի գրանցում"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"IMEI-ի կասկածելի գրանցում"</string>
@@ -3303,41 +3303,41 @@
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI-ը գրանցված է"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI-ը գրանցված է"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Միացած է չգաղտնագրված ցանցի"</string>
-    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Հայտնաբերվել է ցանցը ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Ցանցը ցածրացնելու փորձ այլևս չի հայտնաբերվել"</string>
-    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Հայտնաբերվել և արգելափակվել է ցանցը ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Հայտնաբերվել և կանխվել է ցանցը ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Հայտնաբերվել և դադարեցվել է ցանցը ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Հայտնաբերվել է ցանցը մինչև 2G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Ցանցը մինչև 2G ցածրացնելու փորձ այլևս չի հայտնաբերվել"</string>
-    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Հայտնաբերվել և արգելափակվել է ցանցը մինչև 2G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Հայտնաբերվել և կանխվել է ցանցը մինչև 2G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Հայտնաբերվել և դադարեցվել է ցանցը մինչև 2G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Հայտնաբերվել է ցանցը մինչև 3G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Ցանցը մինչև 3G ցածրացնելու փորձ այլևս չի հայտնաբերվել"</string>
-    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Հայտնաբերվել և արգելափակվել է ցանցը մինչև 3G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Հայտնաբերվել և կանխվել է ցանցը մինչև 3G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Հայտնաբերվել և դադարեցվել է ցանցը մինչև 3G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Հայտնաբերվել է ցանցը մինչև 4G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Ցանցը մինչև 4G ցածրացնելու փորձ այլևս չի հայտնաբերվել"</string>
-    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Հայտնաբերվել և արգելափակվել է ցանցը մինչև 4G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Հայտնաբերվել և կանխվել է ցանցը մինչև 4G ցածրացնելու փորձ"</string>
-    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Հայտնաբերվել և դադարեցվել է ցանցը մինչև 4G ցածրացնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Հայտնաբերվել է ցանցի մակարդակի իջեցման փորձ"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Ցանցի մակարդակի իջեցման փորձ այլևս չի հայտնաբերվել"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Հայտնաբերվել և արգելափակվել է ցանցի մակարդակի իջեցման փորձ"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Հայտնաբերվել և կանխվել է ցանցի մակարդակի իջեցման փորձ"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Հայտնաբերվել և վերացվել է ցանցի մակարդակի իջեցման փորձ"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Հայտնաբերվել է ցանցը մինչև 2G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Ցանցը մինչև 2G իջեցնելու փորձ այլևս չի հայտնաբերվել"</string>
+    <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Հայտնաբերվել և արգելափակվել է ցանցը մինչև 2G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Հայտնաբերվել և կանխվել է ցանցը մինչև 2G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Հայտնաբերվել և վերացվել է ցանցը մինչև 2G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Հայտնաբերվել է ցանցը մինչև 3G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Ցանցը մինչև 3G իջեցնելու փորձ այլևս չի հայտնաբերվել"</string>
+    <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Հայտնաբերվել և արգելափակվել է ցանցը մինչև 3G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Հայտնաբերվել և կանխվել է ցանցը մինչև 3G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Հայտնաբերվել և վերացվել է ցանցը մինչև 3G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Հայտնաբերվել է ցանցը մինչև 4G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Ցանցը մինչև 4G իջեցնելու փորձ այլևս չի հայտնաբերվել"</string>
+    <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Հայտնաբերվել և արգելափակվել է ցանցը մինչև 4G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Հայտնաբերվել և կանխվել է ցանցը մինչև 4G իջեցնելու փորձ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Հայտնաբերվել և վերացվել է ցանցը մինչև 4G իջեցնելու փորձ"</string>
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Հայտնաբերվել է բջջային կապի աշտարակի արգելափակման փորձ"</string>
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Բջջային կապի աշտարակի արգելափակման փորձ այլևս չի հայտնաբերվել"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Հայտնաբերվել և արգելափակվել է բջջային կապի աշտարակի արգելափակման փորձ"</string>
     <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Հայտնաբերվել և կանխվել է բջջային կապի աշտարակի արգելափակման փորձ"</string>
-    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Հայտնաբերվել և դադարեցվել է բջջային կապի աշտարակի արգելափակման փորձ"</string>
-    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Հայտնաբերվել է բջջային ցանցի արգելափակման փորձ"</string>
-    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Բջջային ցանցի արգելափակման փորձ այլևս չի հայտնաբերվել"</string>
-    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Հայտնաբերվել և արգելափակվել է բջջային ցանցի արգելափակման փորձ"</string>
-    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Հայտնաբերվել և կանխվել է բջջային ցանցի արգելափակման փորձ"</string>
-    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Հայտնաբերվել և դադարեցվել է բջջային ցանցի արգելափակման փորձ"</string>
-    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Հայտնաբերվել է բջջային կապի աշտարակի կասկածելի գործողություն"</string>
-    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Բջջային կապի աշտարակի կասկածելի գործողություն այլևս չի հայտնաբերվել"</string>
-    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Հայտնաբերվել և արգելափակվել է բջջային կապի աշտարակի կասկածելի գործողություն"</string>
-    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Հայտնաբերվել և կանխվել է բջջային կապի աշտարակի կասկածելի գործողություն"</string>
-    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Հայտնաբերվել և դադարեցվել է բջջային կապի աշտարակի կասկածելի գործողություն"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Հայտնաբերվել և վերացվել է բջջային կապի աշտարակի արգելափակման փորձ"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Հայտնաբերվել է բջջային կապի արգելափակման փորձ"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Բջջային կապի արգելափակում այլևս չի հայտնաբերվել"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Հայտնաբերվել և արգելափակվել է բջջային կապի արգելափակման փորձ"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Հայտնաբերվել և կանխվել է բջջային կապի արգելափակման փորձ"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Հայտնաբերվել և վերացվել է բջջային կապի արգելափակման փորձ"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Հայտնաբերվել է բջջային կապի աշտարակի կասկածելի գործունեություն"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Բջջային կապի աշտարակի կասկածելի գործունեություն այլևս չի հայտնաբերվել"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Հայտնաբերվել և արգելափակվել է բջջային կապի աշտարակի կասկածելի գործունեություն"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Հայտնաբերվել և կանխվել է բջջային կապի աշտարակի կասկածելի գործունեություն"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Հայտնաբերվել և վերացվել է բջջային կապի աշտարակի կասկածելի գործունեություն"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Ցանցում խանգարումներ են հայտնաբերվել"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Ցանցում խանգարումներ այլևս չեն հայտնաբերվել"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Ցանցում խանգարումներ են հայտնաբերվել և արգելափակվել"</string>
@@ -3347,18 +3347,18 @@
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Տեղադրության հետագծման փորձ այլևս չի հայտնաբերվել"</string>
     <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Հայտնաբերվել և արգելափակվել է տեղադրության հետագծման փորձ"</string>
     <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Հայտնաբերվել և կանխվել է տեղադրության հետագծման փորձ"</string>
-    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Հայտնաբերվել և դադարեցվել է տեղադրության հետագծման փորձ"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Հայտնաբերվել և վերացվել է տեղադրության հետագծման փորձ"</string>
     <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Հայտնաբերվել է չստուգված SMS"</string>
     <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Չստուգված SMS-ներ այլևս չեն հայտնաբերվել"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Հայտնաբերվել և արգելափակվել է չստուգված SMS"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Հայտնաբերվել և կանխվել է չստուգված SMS"</string>
-    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Հայտնաբերվել և դադարեցվել է չստուգված SMS"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Հայտնաբերվել և վերացվել է չստուգված SMS"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Հայտնաբերվել է արտակարգ իրավիճակի մասին չստուգված ծանուցում"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Արտակարգ իրավիճակի մասին չստուգված ծանուցում այլևս չի հայտնաբերվել"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Հայտնաբերվել և արգելափակվել է արտակարգ իրավիճակի մասին չստուգված ծանուցում"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Հայտնաբերվել և կանխվել է արտակարգ իրավիճակի մասին չստուգված ծանուցում"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Հայտնաբերվել և դադարեցվել է արտակարգ իրավիճակի մասին չստուգված ծանուցում"</string>
-    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Անվտանգությանը սպառնացող վերջին գործողություններ չկան"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Հայտնաբերվել և վերացվել է արտակարգ իրավիճակի մասին չստուգված ծանուցում"</string>
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Անվտանգության հետ կապված վերջին դեպքեր չկան"</string>
     <string name="today" msgid="4745902324209127449">"Այսօր"</string>
     <string name="yesterday" msgid="1333394122332676491">"Երեկ"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Գաղտնագրում"</string>
@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Եթե այս հավելվածի համար միացնեք ամպիկները, դրանք կմիանան նաև ձեր սարքի համար։\n\nԴա կանդրադառնա մյուս հավելվածների վրա, որոնցում թույլատրված են ամպիկները։"</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Միացնել"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Չեղարկել"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Միացնել / Զրույցները կցուցադրվեն լողացող պատկերակների տեսքով"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Միացված է / Զրույցները կարող են ցուցադրվել լողացող պատկերակների տեսքով"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Թույլատրել հավելվածներին ցուցադրել ամպիկներ"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Որոշ զրույցներ կցուցադրվեն լողացող պատկերակների տեսքով՝ այլ հավելվածների վրայից"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Բոլոր զրույցները կարող են ցուցադրվել ամպիկներում"</string>
@@ -4328,7 +4328,7 @@
     <string name="no_notification_assistant" msgid="2533323397091834096">"Չկա"</string>
     <string name="no_notification_listeners" msgid="2839354157349636000">"Տեղադրված հավելվածներից ոչ մեկը հարցում չի ուղարկել"</string>
     <string name="notification_access_detail_switch" msgid="46386786409608330">"Հասանելի դարձնել ծանուցումները"</string>
-    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Android 12-ում ընդլայնված ծանուցումները փոխարինում են Android-ի հարմարվող ծանուցումներին։ Այս գործառույթը դասավորում է ձեր բոլոր ծանուցումները և առաջարկում գործողություններ և պատասխաններ։ \n\nԸնդլայնված ծանուցումներին հասանելի է բոլոր ծանուցումների պարունակությունը, այդ թվում՝ անձնական տվյալները, օրինակ՝ կոնտակտների անուններն ու հաղորդագրությունները։ Այս գործառույթը կարող է նաև փակել ծանուցումները կամ սեղմել դրանցում առկա կոճակները, այդ թվում՝ պատասխանել հեռախոսազանգերի և կառավարել «Չանհանգստացնել» ռեժիմը։"</string>
+    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Android 12-ում ընդլայնված ծանուցումները փոխարինել են Android-ի հարմարվող ծանուցումներին։ Այս գործառույթն առաջարկում է գործողություններ և պատասխաններ, ինչպես նաև դասավորում է ձեր ծանուցումները։ \n\nԸնդլայնված ծանուցումները կարող են հասանելիություն ստանալ ծանուցումների բովանդակությանը, այդ թվում՝ անձնական տեղեկություններին, օրինակ՝ կոնտակտների անուններին և հաղորդագրություններին։ Այս գործառույթը կարող է նաև փակել ծանուցումները կամ արձագանքել դրանց, օրինակ՝ պատասխանել հեռախոսազանգերին, ինչպես նաև կառավարել «Չանհանգստացնել» ռեժիմը։"</string>
     <string name="notification_listener_security_warning_title" msgid="5791700876622858363">"Թույլատրե՞լ <xliff:g id="SERVICE">%1$s</xliff:g>-ին օգտագործել ծանուցումները"</string>
     <string name="nls_warning_prompt" msgid="1486887096703743841">"<xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> հավելվածը կկարողանա՝"</string>
     <string name="nls_feature_read_title" msgid="7629713268744220437">"Կարդալ ձեր ծանուցումները"</string>
@@ -4357,7 +4357,7 @@
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Լրացուցիչ կարգավորումները հասանելի են հավելվածում"</string>
     <string name="notification_polite_title" msgid="6121016426991791557">"Ծանուցումների ձայնի իջեցում"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Օգտագործել ծանուցումների ձայնի իջեցումը"</string>
-    <string name="notification_polite_description" msgid="6137533404978878957">"Երբ կարճ ժամանակում ստանաք բազմաթիվ ծանուցումներ, ձեր սարքը մեկ րոպեով կիջեցնի ձայնը և նվազագույնի կհասցնի ծանուցումները։ Դա չի ազդի զանգերի, զարթուցիչների և կարևոր զրույցների վրա։ \n\nԾանուցումների ձայնի իջեցման ռեժիմում ստացված ծանուցումները կարելի է գտնել՝ էկրանի վերևի եզրից սահեցնելով ներքև։"</string>
+    <string name="notification_polite_description" msgid="6137533404978878957">"Երբ կարճ ժամանակահատվածում բազմաթիվ ծանուցումներ ստանաք, ձեր սարքը մինչև 1 րոպեով կնվազեցնի ձայնի ուժգնությունը և ծանուցումների ազդանշանները։ Դա չի ազդի զանգերի, զարթուցիչների և կարևոր զրույցների վրա։ \n\nԾանուցումների ձայնի իջեցման ռեժիմում ստացված ծանուցումները կարելի է գտնել՝ էկրանի վերևի եզրից սահեցնելով ներքև։"</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Կիրառել աշխատանքային պրոֆիլների համար"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Կիրառել աշխատանքային պրոֆիլի հավելվածների նկատմամբ"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"Ծանուցումների կազմակերպիչ"</string>
@@ -4410,7 +4410,7 @@
     <string name="manage_zen_modes_access_title" msgid="2520680004915648824">"Ռեժիմների հասանելիություն"</string>
     <string name="zen_modes_access_detail_switch" msgid="4060429747631111299">"Հասանելի դարձնել ռեժիմները"</string>
     <string name="zen_modes_access_empty_text" msgid="8750927923904377110">"Տեղադրված հավելվածներից ոչ մեկը ռեժիմների հասանելիություն չի հայցել"</string>
-    <string name="app_notifications_off_desc" msgid="2484843759466874201">"Դուք չեք թույլատրել ծանուցումներ այս հավելվածից"</string>
+    <string name="app_notifications_off_desc" msgid="2484843759466874201">"Դուք չեք թույլատրել այս հավելվածի ծանուցումները"</string>
     <string name="channel_notifications_off_desc" msgid="6202042207121633488">"Դուք անջատել եք ծանուցումների այս կատեգորիան"</string>
     <string name="channel_group_notifications_off_desc" msgid="9096417708500595424">"Դուք անջատել եք ծանուցումների այս խումբը"</string>
     <string name="app_notifications_not_send_desc" msgid="5683060986735070528">"Այս հավելվածը ծանուցումներ չի ուղարկում"</string>
@@ -4968,7 +4968,7 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Թույլատրել հավելվածին փոխել մեդիա արտածումը"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Թույլատրել այս հավելվածին ընտրել, թե որ կապակցված սարքը աուդիո կամ վիդեո նվագարկի այլ հավելվածներից։ Թույլտվության դեպքում այս հավելվածը կկարողանա բացել հասանելի սարքերի, օրինակ՝ ականջակալների և բարձրախոսների ցանկը և ընտրել, թե արտածման որ սարքն օգտագործվի աուդիո կամ վիդեո հեռարձակելու համար։"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Բոլոր ֆայլերի հասանելիություն"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Կառավարել օգնականի աուդիոն"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Կառավարել օգնականի ձայնը"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"օգնական, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Թույլատրել օգնականի ձայնի կառավարումը"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Թույլատրեք այս հավելվածին կառավարել օգնականի ձայնն այս սարքում։"</string>
@@ -5019,7 +5019,7 @@
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Ծանուցումներ լիաէկրան ռեժիմում"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Թույլատրել այս հավելվածին ցույց տալ ծանուցումներ լիաէկրան ռեժիմում"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Թույլատրել այս հավելվածին ցույց տալ ծանուցումներ լիաէկրան ռեժիմում, երբ սարքը կողպված է։ Հավելվածները կարող են օգտագործել այս գործառույթը՝ զարթուցիչներ, մուտքային զանգեր և այլ շտապ ծանուցումներ ցուցադրելու համար։"</string>
-    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Գրել համակարգի կարգավորումներ"</string>
+    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Փոփոխել համակարգի կարգավորումները"</string>
     <string name="write_system_preferences_switch_title" msgid="213522354119233085">"Թույլ տալ հավելվածին ձեր փոխարեն փոփոխել համակարգի կարգավորումները"</string>
     <string name="write_system_preferences_footer_description" msgid="8645052087619752514">"Այս թույլտվությունը հնարավորություն է տալիս հավելվածին փոփոխել համակարգի հիմնական կարգավորումները"</string>
     <string name="media_management_apps_title" msgid="8222942355578724582">"Մեդիա ֆայլերի կառավարման հավելվածներ"</string>
@@ -6124,7 +6124,7 @@
     <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"Անջատե՞լ 2G պաշտպանությունը"</string>
     <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"2G ցանցերը պակաս ապահով են, և եթե անջատեք այս գործառույթը, ձեր զանգերը, հաղորդագրությունները և տվյալները խոցելի կդառնան գաղտնալսման կամ գողության տեսանկյունից"</string>
     <string name="network_protection_2g_alert_dialog_turn_off_btn" msgid="4730685657471161010">"Անջատել"</string>
-    <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"Պաշտպանություն 2G ցանցերից"</string>
+    <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"2G ցանցերից պաշտպանություն"</string>
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G պաշտպանությունը միացված է"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Այս գործառույթը կարող եք անջատել Կարգավորումներում, սակայն 2G ցանցը պակաս ապահով է և կարող է վտանգի ենթարկել ձեր տվյալները"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Կարգավորումներ"</string>
@@ -6244,7 +6244,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Մատնահետքերի սկաներ"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Թարթող ծանուցումներ"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Թարթող ծանուցումների մասին"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Անջատված է / Ծանուցումների մասին տեղեկացեք տեսախցիկի կամ էկրանի թարթման միջոցով"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Անջատված է / Ծանուցումների և զարթուցիչների մասին տեղեկացեք տեսախցիկի կամ էկրանի թարթման միջոցով"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Միացված է / Ծանուցումների մասին տեղեկացեք տեսախցիկի կամ էկրանի թարթման միջոցով"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Էկրանը թարթում է, երբ ծանուցումներ եք ստանում, կամ զարթուցիչի ազդանշանն է հնչում"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Զգուշորեն օգտագործեք թարթող ծանուցումները, եթե լուսազգայուն եք"</string>
@@ -6441,7 +6441,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Սկսելու համար ավելացրեք հաշիվ"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Որտեղ պահել կոնտակտները"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Շրջագծել որոնելու համար"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Հպեք և պահեք գլխավոր էկրանի կոճակը կամ նավիգացիայի նշիչը, որպեսզի որոնեք՝ օգտագործելով ձեր էկրանի բովանդակությունը։"</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Հպեք և պահեք գլխավոր էկրանի կոճակը կամ նավիգացիայի նշիչը՝ էկրանի բովանդակությամբ որոնելու համար։"</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Սեղմած պահեք գործողության կոճակը հավելվածների վահանակի վրա կամ սեղմեք գործողության ստեղնը + A՝ ձեր էկրանի բովանդակության միջոցով որոնելու համար"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>։ Կարգավորեք սարքի տվյալները"</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Ծնողական վերահսկողություն"</string>

@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Inserisci il PIN della SIM per continuare (# tentativo rimasto).}other{Inserisci il PIN della SIM per continuare (# tentativi rimasti).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Inserisci nuovo PIN della SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Reinserisci nuovo PIN della SIM"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Inserisci PIN della SIM attuale"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"PIN della SIM attuale"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primo slot per scheda SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Secondo slot per la scheda SIM"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN della SIM reimpostato sul PIN precedente"</string>
@@ -2884,9 +2884,9 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Scorciatoie di accessibilità"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Pulsante Accessibilità, scorciatoia tasti volume"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Mostra in Impostazioni rapide"</string>
-    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Regola la visualizzazione dei colori per aiutare in caso di daltonismo"</string>
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Regola la visualizzazione dei colori per aiutare in caso di alterazione della percezione dei colori"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Tipi di correzione"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"La correzione del colore modifica i colori dello schermo per aiutare a distinguere le diverse tonalità. Questa funzionalità è progettata per le persone con daltonismo e non è destinata al miglioramento della visualizzazione per uso generico."</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"La correzione del colore modifica i colori dello schermo per aiutare a distinguere le diverse tonalità. Questa funzionalità è progettata per le persone con alterazione della percezione dei colori e non è destinata al miglioramento della visualizzazione per uso generico."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Foto di esempio"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Mappa di esempio"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Email di esempio"</string>
@@ -3265,11 +3265,11 @@
     <string name="adaptive_connectivity_mobile_network_switch_summary" msgid="8336459750352233615">"Seleziona automaticamente la migliore connessione di rete per prolungare la durata della batteria."</string>
     <string name="cellular_security_title" msgid="5562899485544677941">"Sicurezza di rete mobile"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"Tipo di rete, crittografia, controlli di notifica"</string>
-    <string name="cellular_security_top_intro" msgid="4190908521080878539">"Queste impostazioni ti aiutano a proteggere le tue chiamate, i tuoi messaggi e i tuoi dati da reti obsolete o non criptate che potrebbero esporti a furti di dati o sorveglianza."</string>
+    <string name="cellular_security_top_intro" msgid="4190908521080878539">"Queste impostazioni ti aiutano a proteggere le tue chiamate, i tuoi messaggi e i tuoi dati da reti obsolete o non crittografate che potrebbero esporti a furti di dati o sorveglianza."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Sicurezza di rete mobile"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Notifiche e sicurezza"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notifiche della rete"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Ricevi una notifica quando il tuo dispositivo si connette a una rete non criptata o quando una rete registra l\'ID univoco del dispositivo o della SIM"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Ricevi una notifica quando il tuo dispositivo si connette a una rete non crittografata o quando una rete registra l\'ID univoco del dispositivo o della SIM"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Generazioni della rete"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La Protezione rete 2G evita le reti 2G, che sono meno sicure. Questo potrebbe limitare la connettività in alcune località. La rete 2G è sempre consentita per le chiamate di emergenza, ma le chiamate potrebbero non connettersi se hai attivato il roaming internazionale."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protezione rete 2G"</string>
@@ -3277,7 +3277,7 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Visualizza gli eventi di sicurezza sulla tua connessione di rete mobile"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Scopri di più sugli eventi di sicurezza della rete"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"Informazioni sulla sicurezza di <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>: informazioni sulla sicurezza"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Dettagli sulla crittografia e sulla verifica dell\'integrità per la connessione SIM corrente. Vengono mostrate solo le connessioni stabilite a partire dall\'ultimo riavvio."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Crittografia 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Crittografia 3G"</string>
@@ -3293,7 +3293,7 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Trasferimento di dati (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cifrario: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerifica: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Cronologia della sicurezza di rete"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Cronologia sicurezza di rete"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Eventi di sicurezza rilevati sulle connessioni di rete mobile."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Tutte le SIM"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Registrazione IMSI sospetta"</string>
@@ -3302,7 +3302,7 @@
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI registrato"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI registrato"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI registrato"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connesso a una rete non criptata"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Connesso a una rete non crittografata"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Downgrade di rete rilevato"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Downgrade di rete non più rilevato"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Downgrade di rete rilevato e bloccato"</string>
@@ -3580,7 +3580,7 @@
     <string name="vpn_forget_long" msgid="729132269203870205">"Elimina VPN"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"Sostituire la rete VPN esistente?"</string>
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"Impostare la rete VPN sempre attiva?"</string>
-    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Quando questa impostazione è attiva, la connessione Internet non sarà disponibile fino a quando la rete VPN sarà connessa correttamente"</string>
+    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Quando questa impostazione è attiva, la connessione a internet non sarà disponibile fino a quando la rete VPN non sarà connessa correttamente"</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"La rete VPN attuale sarà sostituita e la connessione Internet non sarà disponibile fino a quando la rete VPN sarà connessa correttamente"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Hai già effettuato la connessione a una rete VPN sempre attiva. Se ti connetti a un\'altra rete, la rete VPN attuale verrà sostituita e la modalità sempre attiva verrà disattivata."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Hai già eseguito la connessione a una rete VPN. Se ti connetti a un\'altra rete, la VPN attuale verrà sostituita."</string>

@@ -801,7 +801,7 @@
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"انتخاب قفل صفحه جدید"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"انتخاب قفل برای برنامه کاری"</string>
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"انتخاب قفل کاری جدید"</string>
-    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"برای امنیت بیشتر، قفل صفحه پشتیبانی تنظیم کنید"</string>
+    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"برای امنیت بیشتر، قفل صفحه پشتیبان تنظیم کنید"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"روش پشتیبان قفل صفحه را انتخاب کنید"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"قفل کاری مجزایی تنظیم کنید"</string>
     <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"اگر این قفل را فراموش کردید، از سرپرست فناوری اطلاعات بخواهید آن را بازنشانی کند"</string>
@@ -1197,7 +1197,7 @@
     <string name="wifi_dpp_wifi_password" msgid="4992986319806934381">"‏گذرواژه Wi-Fi: ‏<xliff:g id="PASSWORD">%1$s</xliff:g>"</string>
     <string name="wifi_dpp_hotspot_password" msgid="688464342650820420">"گذرواژه نقطه اتصال: <xliff:g id="PASSWORD">%1$s</xliff:g>"</string>
     <string name="wifi_auto_connect_title" msgid="1890342051674657892">"اتصال خودکار"</string>
-    <string name="wifi_auto_connect_summary" msgid="1707702705345670370">"اجازه اتصال دادن به این شبکه (وقتی در محدوده باشد)"</string>
+    <string name="wifi_auto_connect_summary" msgid="1707702705345670370">"درصورت قرار گرفتن در محدوده، اجازه اتصال به این شبکه را می‌دهد"</string>
     <string name="wifi_dpp_add_device" msgid="8695656122114721335">"افزودن دستگاه"</string>
     <string name="wifi_dpp_connect_network_using_qr_code" msgid="6975258007798254937">"برای افزودن دستگاه به این شبکه، از رمزینه پاسخ‌سریع استفاده کنید"</string>
     <string name="wifi_dpp_qr_code_is_not_valid_format" msgid="5190689503019328279">"رمزینه پاسخ‌سریع، قالب معتبری نیست"</string>
@@ -3294,7 +3294,7 @@
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"رمز: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nدرستی‌سنجی: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"موجود نیست"</string>
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"خط زمان امنیت شبکه"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"چند رویداد امنیتی در اتصال‌های شبکه تلفن همراه شما شناسایی شد."</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"رویدادهای امنیتی که در اتصال‌های شبکه تلفن همراه شما شناسایی شده‌اند."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"همه سیم‌کارت‌ها"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"‏ضبط مشکوک IMSI"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"‏ضبط مشکوک IMEI"</string>
@@ -3302,7 +3302,7 @@
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"‏‫IMSI ضبط شد"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"‏‫IMEI ضبط شد"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"‏‫SUCI ضبط شد"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"به شبکه رمزگذاری‌نشده متصل هستید"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"به شبکه رمزگذاری‌نشده متصل شدید"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"تنزل دادن شبکه شناسایی شد"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"دیگر تنزل دادن شبکه شناسایی نمی‌شود"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"تنزل دادن شبکه شناسایی و مسدود شد"</string>
@@ -5905,7 +5905,7 @@
     <string name="wfc_disclaimer_location_desc_text" msgid="1417004513415772582">"هنگامی که از این سرویس برای تماس‌های اضطراری استفاده می‌کنید، ممکن است شرکت مخابراتی‌تان اطلاعات مکان شما را جمع‌آوری کند.\n\nبرای دریافت جزئیات، به خط‌مشی رازداری شرکت مخابراتی‌تان مراجعه کنید."</string>
     <string name="forget_passpoint_dialog_message" msgid="2433875063907365760">"ممکن است دسترسی به زمان یا داده‌های باقی‌مانده را از دست بدهید. پیش از برداشتن، با ارائه‌دهنده تماس بگیرید."</string>
     <string name="content_capture" msgid="868372905432812238">"محتوای برنامه"</string>
-    <string name="content_capture_summary" msgid="49720773699715531">"‏به برنامه‌ها برای پخش محتوا به سیستم Android اجازه داده می‌شود"</string>
+    <string name="content_capture_summary" msgid="49720773699715531">"‏به برنامه‌ها برای ارسال محتوا به سیستم Android اجازه داده می‌شود"</string>
     <string name="capture_system_heap_dump_title" msgid="9210974110606886455">"ثبت رونوشت حافظه آزاد سیستم"</string>
     <string name="development_memtag_page_title" msgid="3546667618748029188">"Memory Tagging Extension"</string>
     <string name="development_memtag_intro" msgid="8032596625527637164">"‏‫Memory Tagging Extension پیدا کردن مشکلات ایمنی حافظه را در برنامه‌تان آسان‌تر می‌کند و کد بومی موجود در آن را امن‌تر می‌کند."</string>
@@ -6291,7 +6291,7 @@
     <string name="about_phone_device_name_warning" msgid="3243226572404472381">"‏نام دستگاه شما برای برنامه‌هایی که نصب کرده‌اید قابل‌مشاهده است. همچنین ممکن است هنگام اتصال به دستگاه‌های بلوتوث، اتصال به شبکه Wi-Fi، یا راه‌اندازی نقطه اتصال Wi-Fi، برای افراد دیگر قابل‌مشاهده باشد."</string>
     <string name="grammatical_gender_title" msgid="8584242850477270828">"جنسیت دستوری"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"انتخاب جنسیت دستوری"</string>
-    <string name="content_protection_preference_title" msgid="5069260032659193074">"اسکن برای یافتن برنامه‌های گمراه‌کننده"</string>
+    <string name="content_protection_preference_title" msgid="5069260032659193074">"اسکن کردن برای یافتن برنامه‌های گمراه‌کننده"</string>
     <string name="content_protection_preference_summary" msgid="2252393849408445391">"فعالیت برنامه را ازنظر طعمه‌گذاری بررسی کنید"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"استفاده از «اسکن برای یافتن برنامه‌های گمراه‌کننده»"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"استفاده از «اسکن برای یافتن برنامه‌های گمراه‌کننده در نمایه کاری»"</string>
@@ -6401,7 +6401,7 @@
     <string name="audio_streams_listening_now" msgid="4205614429222949176">"درحال گوش دادن"</string>
     <string name="audio_streams_present_now" msgid="7519818719382756366">"جاری‌سازی موقتاً متوقف شد"</string>
     <string name="audio_streams_media_service_notification_leave_broadcast_text" msgid="4938656134300913647">"توقف گوش دادن"</string>
-    <string name="audio_streams_dialog_no_le_device_title" msgid="3931163990976742282">"متصل کردن هدفون سازگار"</string>
+    <string name="audio_streams_dialog_no_le_device_title" msgid="3931163990976742282">"هدفون سازگار متصل کنید"</string>
     <string name="audio_streams_dialog_turn_off_talkback_title" msgid="6824585115302786690">"‏‫TalkBack را موقتاً خاموش کنید"</string>
     <string name="audio_streams_dialog_turn_off_talkback_subtitle" msgid="2394295776096273919">"‏هنگام گوش دادن به جاری‌سازی صوتی نمی‌توان از TalkBack استفاده کرد. برای گوش دادن، TalkBack را خاموش کنید."</string>
     <string name="audio_streams_dialog_turn_off_talkback_button" msgid="8049097689955037626">"خاموش کردن"</string>
@@ -6417,7 +6417,7 @@
     <string name="audio_streams_main_page_title" msgid="1838380471076527639">"پیدا کردن جاری‌سازی صوتی"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"‏گوش دادن به دستگاهی که درحال هم‌رسانی صدا است یا گوش دادن به همه‌فرستی Auracast در این اطراف"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"دستگاه صوتی شما"</string>
-    <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"متصل کردن هدفون سازگار"</string>
+    <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"هدفون سازگار متصل کنید"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"جاری‌سازی‌های صوتی اطراف"</string>
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"اسکن رمزینه پاسخ‌سریع"</string>
     <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"با اسکن کردن رمزینه پاسخ‌سریع جاری‌سازی، گوش دادن را شروع کنید"</string>

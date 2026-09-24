@@ -2714,7 +2714,7 @@
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Отстрани анимации"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Го намалува движењето на екранот"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Трепкање на курсорот за текст"</string>
-    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Приспособете ја брзината на трепкање на курсорот за текст или исклучете го трепкањето. Може да не е поддржано на сите апликации или веб-сајтови."</string>
+    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Приспособете ја брзината на трепкање на курсорот за текст или исклучете го трепкањето. Може да не е поддржано на сите апликации или вебсајтови."</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"Намали ја брзината на трепкање"</string>
     <string name="accessibility_text_cursor_blink_rate_faster_desc" msgid="5236406089575390876">"Зголеми ја брзината на трепкање"</string>
     <string name="accessibility_text_cursor_blink_rate_reset_button_label" msgid="393679766407314372">"Ресетирај"</string>
@@ -3288,7 +3288,7 @@
     <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Започнување повик (SIP)"</string>
     <string name="call_data_encryption_title" msgid="3706805816419381138">"Податоци за повици (RTP)"</string>
     <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Започнување итен повик (SIP)"</string>
-    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Податоци за итен повик (RTP)"</string>
+    <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Податоци за итни повици (RTP)"</string>
     <string name="data_authentication_encryption_title" msgid="207829004187122085">"Автентикација на податоци (NAS)"</string>
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Пренос на податоци (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Алгоритам: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nПотврда: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>

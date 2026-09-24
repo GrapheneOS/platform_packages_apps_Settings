@@ -2885,7 +2885,7 @@
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"अ‍ॅक्सेसिबिलिटी बटण, व्हॉल्यूम की शॉर्टकट"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"द्रुत सेटिंग्जमध्ये दर्शवा"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"रंग दृष्टी न्यूनता यांबाबत मदत करण्यासाठी रंग कसे दाखवले जातात हे ॲडजस्ट करते"</string>
-    <string name="color_correction_type_title" msgid="4441249620682402155">"दुरुस्तीचे प्रकार"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"सुधारणेचे प्रकार"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"रंग सुधारणामुळे वेगवेगळ्या छटांमध्ये फरक करण्यात मदत करण्यासाठी स्क्रीनवरील रंग बदलले जातात. हे वैशिष्ट्य रंगदृष्टीमधील कमतरता असलेल्या लोकांसाठी डिझाइन केले आहे आणि सर्वसाधारण उद्देशाच्या डिस्प्ले वर्धनासाठी नाही."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"नमुना फोटो"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"नमुना नकाशा"</string>
@@ -3265,11 +3265,11 @@
     <string name="adaptive_connectivity_mobile_network_switch_summary" msgid="8336459750352233615">"तुमची बॅटरी लाइफ वाढवण्यासाठी आपोआप सर्वोत्तम नेटवर्क कनेक्शन निवडते"</string>
     <string name="cellular_security_title" msgid="5562899485544677941">"मोबाइल नेटवर्क सुरक्षा"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"नेटवर्क प्रकार, एन्क्रिप्शन, नोटिफिकेशन नियंत्रणे"</string>
-    <string name="cellular_security_top_intro" msgid="4190908521080878539">"या सेटिंग्ज तुमचा डेटा चोरू शकणाऱ्या किंवा तुमच्यावर लक्ष ठेवणाऱ्या कालबाह्य अथवा एन्क्रिप्ट न केलेल्या नेटवर्कपासून तुमचे कॉल, मेसेज आणि डेटा यांचे संरक्षण करण्यात मदत करतात."</string>
+    <string name="cellular_security_top_intro" msgid="4190908521080878539">"ही सेटिंग्ज तुमचा डेटा चोरू शकणाऱ्या किंवा तुमच्यावर लक्ष ठेवणाऱ्या कालबाह्य अथवा एन्क्रिप्ट न केलेल्या नेटवर्कपासून तुमचे कॉल, मेसेज आणि डेटा यांचे संरक्षण करण्यात मदत करतात."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"मोबाइल नेटवर्क सुरक्षा"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"नोटिफिकेशन आणि सुरक्षा"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"नेटवर्कसंबंधित नोटिफिकेशन"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"तुमचे डिव्हाइस एन्क्रिप्ट न केलेल्या नेटवर्कशी कनेक्ट केल्यास किंवा एखाद्या नेटवर्कने तुमचा युनिक डिव्हाइस आयडी अथवा सिम आयडी रेकॉर्ड केल्यास, सूचना मिळवा"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"तुमचे डिव्हाइस एन्क्रिप्ट न केलेल्या नेटवर्कशी कनेक्ट केल्यास किंवा एखाद्या नेटवर्कने तुमचा युनिक डिव्हाइस आयडी अथवा सिम आयडी रेकॉर्ड केल्यास, तुम्हाला सूचित केले जाईल"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"नेटवर्क जनरेशन"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G नेटवर्क संरक्षण कमी सुरक्षित असलेली 2G नेटवर्क टाळते. यामुळे काही ठिकाणी कनेक्टिव्हिटी मर्यादित असू शकते. आणीबाणीच्या कॉलसाठी 2G ला नेहमीच अनुमती दिलेली आहे, पण तुम्ही आंतरराष्ट्रीय रोमिंगमध्ये असल्यास कॉल कदाचित कनेक्ट होऊ शकत नाहीत."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G नेटवर्क संरक्षण"</string>
@@ -3303,8 +3303,8 @@
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI रेकॉर्ड केला आहे"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI रेकॉर्ड केला आहे"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"एन्क्रिप्ट न केलेल्या नेटवर्कशी कनेक्ट केले आहे"</string>
-    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"नेटवर्क डाउनग्रेड करणे डिटेक्ट केले आहे"</string>
-    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"नेटवर्क डाउनग्रेड करणे यापुढे डिटेक्ट केले जाणार नाही"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"नेटवर्क डाउनग्रेड केल्याचे डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"नेटवर्क डाउनग्रेड केल्याचे यापुढे डिटेक्ट केले जाणार नाही"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"नेटवर्क डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
     <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"नेटवर्क डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते टाळले आहे"</string>
     <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"नेटवर्क डाउनग्रेड केल्याचे डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
@@ -3318,7 +3318,7 @@
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"नेटवर्क 3G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
     <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"नेटवर्क 3G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते टाळले आहे"</string>
     <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"नेटवर्क 3G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, त्याचे निराकरण केले आहे"</string>
-    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"नेटवर्क 4G वर डाउनग्रेड डिटेक्ट केले आहे"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"नेटवर्क 4G वर डाउनग्रेड केल्याचे डिटेक्ट केले आहे"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"नेटवर्क 4G वर डाउनग्रेड केल्याचे यापुढे डिटेक्ट केले जाणार नाही"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"नेटवर्क 4G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते ब्लॉक केले आहे"</string>
     <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"नेटवर्क 4G वर डाउनग्रेड केल्याचे डिटेक्ट केले असून, ते टाळले आहे"</string>
@@ -3339,7 +3339,7 @@
     <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"संशयास्पद सेल टॉवर अ‍ॅक्टिव्हिटी डिटेक्ट केली असून, ती टाळली आहे"</string>
     <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"संशयास्पद सेल टॉवर अ‍ॅक्टिव्हिटी डिटेक्ट केली असून, तिचे निराकरण केले आहे"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"नेटवर्कमध्ये अडथळे डिटेक्ट केले आहेत"</string>
-    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"नेटवर्कमध्ये आता कोणतेही अडथळे डिटेक्ट केलेले नाहीत"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"नेटवर्कमधील अडथळे यापुढे डिटेक्ट केले जाणार नाहीत"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"नेटवर्कमध्ये अडथळे डिटेक्ट केले असून, ते ब्लॉक केले आहेत"</string>
     <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"नेटवर्कमध्ये अडथळे डिटेक्ट केले असून, ते टाळले आहेत"</string>
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"नेटवर्कमध्ये अडथळे डिटेक्ट केले असून, त्यांचे निराकरण केले आहे"</string>

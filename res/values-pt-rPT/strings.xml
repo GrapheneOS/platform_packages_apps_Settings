@@ -1557,7 +1557,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Proteção do SIM"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"Pode proteger o seu SIM exigindo um PIN para o desbloquear quando este for removido deste dispositivo"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Não é possível remover o eSIM deste dispositivo"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Quando protege o cartão SIM com um PIN, este é bloqueado quando reinicia ou faz uma reposição de fábrica, ou quando remove o SIM. Por predefinição, o dispositivo desbloqueia automaticamente o SIM quando desbloqueia o dispositivo.\n\nTambém pode optar por desbloquear manualmente o cartão SIM introduzindo um PIN. A proteção manual também está disponível para eSIMs.\n\nAs chamadas de emergência estão disponíveis mesmo que o SIM esteja bloqueado."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Quando protege o cartão SIM com um PIN, este é bloqueado quando reinicia, uma reposição de fábrica ou remove o SIM. Por predefinição, o dispositivo desbloqueia automaticamente o SIM quando desbloqueia o dispositivo.\n\nTambém pode optar por desbloquear manualmente o cartão SIM introduzindo um PIN. A proteção manual também está disponível para eSIMs.\n\nAs chamadas de emergência estão disponíveis mesmo que o SIM esteja bloqueado."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Alterar PIN do SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Defina um novo PIN para o seu cartão SIM"</string>
@@ -1983,7 +1983,7 @@
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Esqueceu-se do seu PIN?"</string>
     <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Introduza o PIN para continuar"</string>
     <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Introduza a palavra-passe para continuar"</string>
-    <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"O seu padrão valida a sua identidade"</string>
+    <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"O padrão valida a sua identidade"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"O PIN valida a sua identidade"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"A sua palavra-passe valida a sua identidade"</string>
     <string name="lockpassword_confirm_your_pattern_generic_profile" msgid="2552062474449423029">"O seu padrão de trabalho valida a sua identidade"</string>
@@ -2633,10 +2633,10 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Deslize rapidamente para cima com 2 dedos"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Deslize rapidamente para cima com 3 dedos"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Botão Acessibilidade"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Selecionar botão flutuante"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Selecione o botão flutuante"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Gesto de acessibilidade"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Toque no botão Acessibilidade <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> na parte inferior do ecrã. Para alternar entre funcionalidades, toque sem soltar no botão Acessibilidade."</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Deslize rapidamente para cima a partir da parte inferior do ecrã. Para alternar entre funcionalidades, deslize rapidamente para cima sem soltar.}other{Deslize rapidamente para cima com # dedos a partir da parte inferior do ecrã. Para alternar entre funcionalidades, deslize rapidamente com # dedos para cima sem soltar.}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Deslize para cima a partir da parte inferior do ecrã. Para alternar entre funcionalidades, deslize para cima sem soltar.}other{Deslize para cima com # dedos a partir da parte inferior do ecrã. Para alternar entre funcionalidades, deslize com # dedos para cima sem soltar.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"Mais opções"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"Saiba mais sobre <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Definições rápidas"</string>
@@ -2910,7 +2910,7 @@
     <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Aumente o brilho dos vermelhos escuros e separe-os dos verdes"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalia"</string>
     <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Separe os tons de azul, verde e amarelo sobrepostos"</string>
-    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Remover toda a cor"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Remova toda a cor"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Escurecimento extra"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Ativar escurecimento extra"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Atalho do escurecimento extra"</string>
@@ -3293,7 +3293,7 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transferência de dados (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Cifra: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nValidação: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Linha cronológica da segurança de redes"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Cronologia da segurança de redes"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Eventos de segurança detetados nas suas ligações de rede móvel."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Todos os SIMs"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Registo de IMSI suspeito"</string>
@@ -3345,7 +3345,7 @@
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Interferência de rede detetada e resolvida"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Acompanhemento da localização detetado"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Acompanhamento da localização já não detetado"</string>
-    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Acompanhemento da localização detetado e bloqueado"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Acompanhamento da localização detetado e bloqueado"</string>
     <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Acompanhemento da localização detetado e evitado"</string>
     <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Acompanhamento da localização detetado e resolvido"</string>
     <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"SMS não validada detetada"</string>
@@ -3593,7 +3593,7 @@
     <string name="vpn_menu_delete" msgid="4455966182219039928">"Eliminar perfil"</string>
     <string name="vpn_menu_lockdown" msgid="5284041663859541007">"VPN sempre ativa"</string>
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"Nenhuma VPN adicionada"</string>
-    <string name="vpn_always_on_summary" msgid="2171252372476858166">"Manter-se sempre ligado à VPN"</string>
+    <string name="vpn_always_on_summary" msgid="2171252372476858166">"Manter sempre a ligação à VPN"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"Incompatível com esta aplicação"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Sempre ativada"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"Não segura"</string>
@@ -4180,16 +4180,16 @@
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Tudo"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Apenas prioridade"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Nenhum"</string>
-    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Mostrar todos os ícones de notificações"</string>
-    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Mostrar apenas notificações prioritárias"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Mostre todos os ícones de notificações"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Mostre apenas notificações prioritárias"</string>
     <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Não mostrar ícones de notificações"</string>
     <string name="notification_icons_category" msgid="8289751970713488602">"Ícones de notificação"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Ícones do sistema"</string>
-    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Mostrar nível da bateria"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Mostre o nível da bateria"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Desativar som"</string>
-    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Mostrar quando o dispositivo tem o som desativado"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Mostre quando o dispositivo tem o som desativado"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Vibrar"</string>
-    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Mostrar quando o dispositivo está definido para vibrar"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Mostre quando o dispositivo está definido para vibrar"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Resumos de notificações"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Receba resumos rápidos de mensagens mais longas"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Use os resumos de notificações"</string>
@@ -5063,7 +5063,7 @@
     <string name="users_summary" msgid="8473589474976307510">"Sessão iniciada como <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
     <string name="android_version_summary" msgid="7818952662015042768">"Atualizado para o Android <xliff:g id="VERSION">%1$s</xliff:g>"</string>
     <string name="android_version_pending_update_summary" msgid="5404532347171027730">"Atualização disponível."</string>
-    <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloqueada por Polít. Trabalho"</string>
+    <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloqueada pela política de trabalho"</string>
     <string name="disabled_by_policy_title_adjust_volume" msgid="1669689058213728099">"Impossível alterar o volume"</string>
     <string name="disabled_by_policy_title_outgoing_calls" msgid="400089720689494562">"Não é possível fazer chamadas"</string>
     <string name="disabled_by_policy_title_sms" msgid="8951840850778406831">"Não é possível enviar mensagens SMS"</string>
@@ -5184,10 +5184,10 @@
     <string name="home_app" msgid="6056850504746902747">"Aplicação Página inicial"</string>
     <string name="suggestion_additional_fingerprints" msgid="4726777300101156208">"Adic. outra impressão digital"</string>
     <string name="suggestion_additional_fingerprints_summary" msgid="2825364645039666674">"Desbloquear com um dedo diferente"</string>
-    <string name="battery_saver_on_summary" msgid="4605146593966255848">"Ativado"</string>
+    <string name="battery_saver_on_summary" msgid="4605146593966255848">"Ativada"</string>
     <string name="battery_saver_off_scheduled_summary" msgid="2193875981740829819">"É ativada quando a bateria estiver a <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="battery_saver_off_summary" msgid="4411561435493109261">"Desativada"</string>
-    <string name="app_battery_usage_title" msgid="346558380609793334">"Utilização da bateria pelas apps"</string>
+    <string name="app_battery_usage_title" msgid="346558380609793334">"Utilização da bateria pela app"</string>
     <string name="app_battery_usage_summary" msgid="6349965904306339539">"Definir a utilização da bateria para apps"</string>
     <string name="battery_tips_card_action_button" msgid="4897793527424711648">"Ver definições"</string>
     <string name="battery_tips_card_action_button_check" msgid="1535140204105479318">"Selecionar"</string>
@@ -5390,7 +5390,7 @@
     <string name="oem_lock_info_message" msgid="8843145669619429197">"Reinicie o dispositivo para ativar a funcionalidade de proteção do mesmo."</string>
     <string name="automatic_storage_manager_freed_bytes" msgid="706230592123831676">"Foi disponibilizado um total de <xliff:g id="SIZE">%1$s</xliff:g>\n\nÚltima execução: <xliff:g id="DATE">%2$s</xliff:g>"</string>
     <string name="web_action_enable_title" msgid="6654581786741216382">"Apps instantâneas"</string>
-    <string name="web_action_enable_summary" msgid="2658930257777545990">"Abrir links nas apps, mesmo que não estejam instaladas"</string>
+    <string name="web_action_enable_summary" msgid="2658930257777545990">"Abra links nas apps, mesmo que não estejam instaladas"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"Apps instantâneas"</string>
     <string name="instant_apps_settings" msgid="4280942494969957858">"Preferências das Apps instantâneas"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Apps instaladas"</string>
@@ -6026,7 +6026,7 @@
     <string name="media_controls_show_player" msgid="8504571042365814021">"Mostrar leitor"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"multimédia"</string>
     <string name="camera_extensions_fallback_title" msgid="3604579046777004989">"Permitir extensões do software da câmara"</string>
-    <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"Permite a implementação do software predefinido de funcionalidades de câmara avançadas, como HDR, Noturna ou outras extensões da câmara."</string>
+    <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"Permite a implementação do software predefinido de funcionalidades de câmara avançadas, como HDR, Noturna ou outras extensões da câmara"</string>
     <string name="connected_device_see_all_summary" msgid="2056010318537268108">"O Bluetooth será ativado"</string>
     <string name="provider_internet_settings" msgid="3831259474776313323">"Internet"</string>
     <string name="provider_network_settings_title" msgid="2624756136016346774">"SIMs"</string>
@@ -6732,7 +6732,7 @@
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Transmita a sua voz para utilizadores próximos com o microfone do dispositivo"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privado"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Se ativar esta opção, os utilizadores têm de introduzir uma palavra-passe"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Nome do anúncio"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Nome da transmissão"</string>
     <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Limpar nome do anúncio"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Palavra-passe"</string>
     <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Limpar palavra-passe"</string>

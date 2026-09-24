@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"Keď uvidíte túto ikonu, overte svoju totožnosť odtlačkom prsta (napríklad keď sa prihlasujete do aplikácií alebo schvaľujete nákup)"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"Upozornenie"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"Ako to funguje"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Odomknutie odtlačkom prsta vytvorí jedinečný model odtlačku vášho prsta, ktorým overíte svoju totožnosť. Počas nastavovania nasnímajte svoj prst z rôznych pozícií, aby bolo možné tento model odtlačku prsta vytvoriť."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Funkcia odomknutia odtlačkom prsta vytvorí jedinečný model odtlačku prsta na overovanie vašej totožnosti. Počas nastavovania sa budú snímať rôzne časti vášho prsta. Zo snímok bude vytvorený tento model odtlačku prsta."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"Odomknutie odtlačkom prsta vytvorí jedinečný model odtlačku prsta vášho dieťaťa, ktorým overí svoju totožnosť. Počas nastavovania nasnímajte jeho prst z rôznych pozícií, aby bolo možné tento model odtlačku prsta vytvoriť."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"Najlepšie výsledky dosiahnete, keď použijete ochranu obrazovky s certifikátom Made for Google. S inými ochranami obrazovky nemusí odtlačok prsta fungovať."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"Najlepšie výsledky dosiahnete, keď použijete ochranu obrazovky s certifikátom Made for Google. S inými ochranami obrazovky nemusí odtlačok prsta vášho dieťa fungovať."</string>
@@ -844,10 +844,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Heslo"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Chcete odstrániť zámku obrazovky?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Ak odstránite zámku obrazovky, pre iných ľudí môže byť jednoduchšie získať prístup k vašim údajom.\n\nFunkcie a aplikácie, ktoré vyžadujú overenie, nemusia pracovať správne. Môže ísť napríklad o ochranu v prípade krádeže, peňaženku alebo bezkontaktné platby."</string>
-    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Ak odstránite zámku obrazovky, odomknutie tvárou sa vypne. Iní ľudia môžu mať ľahší prístup k vašim údajom.\n\nFunkcie a aplikácie, ktoré vyžadujú overenie, napríklad ochrana v prípade krádeže, peňaženka alebo bezkontaktné platby, nemusia pracovať správne."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Ak odstránite zámku obrazovky, odomknutie odtlačkom prsta sa vypne. Pre iných ľudí môže byť jednoduchšie získať prístup k vašim údajom.\n\nFunkcie a aplikácie, ktoré vyžadujú overenie, napríklad ochrana v prípade krádeže, peňaženka alebo bezkontaktné platby, nemusia pracovať správne."</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Ak odstránite zámku obrazovky, odomknutie tvárou a odtlačkom prsta sa vypne. Iní ľudia môžu mať k vašim údajom ľahší prístup.\n\nFunkcie a aplikácie, ktoré vyžadujú overenie, ako sú ochrana v prípade krádeže, peňaženka alebo bezkontaktné platby, nemusia pracovať správne."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Ak odstránite zámku obrazovky, iní ľudia sa budú môcť ľahšie dostať k vašim údajom.\n\nFunkcie a aplikácie, ktoré vyžadujú overenie, nemusia fungovať správne. Takými sú napríklad ochrana v prípade krádeže, peňaženka či bezkontaktné platby."</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Ak odstránite zámku obrazovky, odomknutie tvárou sa vypne. Iní ľudia sa budú môcť ľahšie dostať k vašim údajom.\n\nFunkcie a aplikácie, ktoré vyžadujú overenie, napríklad ochrana v prípade krádeže, peňaženka či bezkontaktné platby, nemusia fungovať správne."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Ak odstránite zámku obrazovky, odomknutie odtlačkom prsta sa vypne. Iní ľudia sa budú môcť ľahšie dostať k vašim údajom.\n\nFunkcie a aplikácie, ktoré vyžadujú overenie, napríklad ochrana v prípade krádeže, peňaženka či bezkontaktné platby, nemusia fungovať správne."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Ak odstránite zámku obrazovky, odomknutie tvárou a odtlačkom prsta sa vypne. Iní ľudia sa budú môcť ľahšie dostať k vašim údajom.\n\nFunkcie a aplikácie, ktoré vyžadujú overenie, ako sú ochrana v prípade krádeže, peňaženka či bezkontaktné platby, nemusia fungovať správne."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Odstrániť ochranu profilu?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Funkcie ochrany zariadenia nebudú fungovať bez vašej zámky obrazovky."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Funkcie ochrany zariadenia nebudú fungovať bez zámky obrazovky.<xliff:g id="EMPTY_LINE">
@@ -1555,9 +1555,9 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"Ochrana SIM karty"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Zámka SIM karty"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Ochrana SIM karty"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"SIM kartu môžete chrániť vyžadovaním kódu PIN na jej odomknutie, keď ju z tohto zariadenia vyberiete"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"SIM kartu môžete chrániť kódom PIN, ktorý sa po jej vybraní zo zariadenia bude vyžadovať na jej odomknutie"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM karta sa nedá z tohto zariadenia odstrániť"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Keď SIM kartu zabezpečíte kódom PIN, uzamkne sa, keď zariadenie reštartujete, obnovíte jeho výrobné nastavenia alebo z neho SIM kartu vyberiete. Zariadenie predvolene automaticky odomkne SIM kartu, keď ho odomknete.\n\nMôžete sa rozhodnúť SIM kartu odomykať aj manuálne zadaním kódu PIN. Pre eSIM karty je k dispozícii aj manuálna ochrana.\n\nTiesňové volanie je k dispozícii, aj keď je SIM karta uzamknutá."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Keď SIM kartu zabezpečíte kódom PIN, uzamkne sa, keď zariadenie reštartujete, obnovíte jeho výrobné nastavenia alebo z neho SIM kartu vyberiete. SIM karta sa predvolene odomyká odomknutím zariadenia.\n\nSIM kartu môžete prípadne odomykať manuálne zadaním kódu PIN. Manuálna ochrana je k dispozícii aj pre eSIM karty.\n\nTiesňové volanie je možné aj s uzamknutou SIM kartou."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Zamykať SIM kartu"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Zmeniť PIN SIM karty"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Nastavte nový kód PIN SIM karty"</string>
@@ -1583,7 +1583,7 @@
     <string name="sim_pin_saving_generic_error" msgid="4608004268991658534">"PIN SIM karty sa nedá uložiť"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Nastavenia ochrany SIM karty"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Vyžadovať kód PIN SIM karty"</string>
-    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Vyžadovať kód PIN eSIM karty"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Vyžadovať PIN eSIM karty"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Spravované Androidom"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Nespravuje Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registrácia bola úspešná"</string>
@@ -1597,9 +1597,9 @@
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nS nikým ho nezdieľajte."</string>
     <string name="sim_choose_protection_mode_title" msgid="6184872905506263064">"Na používanie SIM karty sa nevyžaduje PIN"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Ak chcete odomknúť SIM kartu, odomknite zariadenie"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Ak chcete odomknúť SIM kartu, zadajte PIN"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"SIM kartu odomykať kódom PIN"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Zadajte PIN a zapnite tak ochranu SIM karty"</string>
-    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Kde nájdete kód PIN SIM karty"</a></string>
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Kde nájdete PIN SIM karty"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Ak chcete pokračovať, zadajte PIN aktuálnej SIM karty"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Zadajte PIN a vypnite tak ochranu SIM karty"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Použiť predvolené nastavenie operátora"</string>
@@ -1610,7 +1610,7 @@
     <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Chcete zmeniť na automatické odomykanie?"</string>
     <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Ak chcete pokračovať, zadajte PIN SIM karty."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Zariadenie nastaví PIN SIM karty a odomkne SIM kartu, keď odomknete zariadenie"</string>
-    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nastavte nový kód PIN SIM karty"</string>
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nastavte nový PIN SIM karty"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN SIM karty musí mať štyri až osem číslic"</string>
     <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"PIN SIM karty musí mať štyri až osem číslic"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Znova zadajte PIN SIM karty"</string>
@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Ak chcete pokračovať, zadajte PIN SIM karty (zostáva # pokus).}few{Ak chcete pokračovať, zadajte PIN SIM karty (zostávajú # pokusy).}many{Enter your SIM PIN to continue (# attempts left).}other{Ak chcete pokračovať, zadajte PIN SIM karty (zostáva # pokusov).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Zadajte nový PIN SIM karty"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Opäť zadajte nový PIN SIM karty"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Zadajte aktuálny kód PIN SIM karty"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Zadajte aktuálny PIN SIM karty"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Prvá priehradka na SIM kartu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Priehradka na druhú SIM kartu"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN SIM karty bol resetovaný na predchádzajúci PIN"</string>
@@ -2633,7 +2633,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Potiahnutie dvoma prstami nahor"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Potiahnite troma prstami nahor"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Tlačidlo dostupnosti"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Vybrať plávajúce tlačidlo"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Vyberte plávajúce tlačidlo"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Gesto dostupnosti"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Klepnite na tlačidlo dostupnosti <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> dole na obrazovke. Medzi jednotlivými funkciami môžete prepínať jeho pridržaním."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Potiahnite zdola obrazovky nahor. Funkcie prepnete potiahnutím nahor a pridržaním.}few{Potiahnite # prstami zdola obrazovky nahor. Funkcie prepnete potiahnutím # prstami nahor a pridržaním.}many{Swipe up with # fingers from the bottom of your screen. To switch between features, swipe up with # fingers and hold.}other{Potiahnite # prstami zdola obrazovky nahor. Funkcie prepnete potiahnutím # prstami nahor a pridržaním.}}"</string>
@@ -3051,7 +3051,7 @@
     <string name="history_details_title" msgid="8628584613889559355">"Podrobnosti histórie"</string>
     <string name="advanced_battery_preference_title" msgid="3790901207877260883">"Spotreba batérie"</string>
     <string name="advanced_battery_preference_summary_with_hours" msgid="954091349133320955">"Zobraziť spotrebu za posledných 24 h"</string>
-    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"Pozrite si využitie od posledného úplného dobitia"</string>
+    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"Pozrite si spotrebu od posledného úplného dobitia"</string>
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
@@ -3272,7 +3272,7 @@
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Dostávať upozornenia, keď sa zariadenie pripojí k nešifrovanej sieti alebo sieť zaznamená jedinečný identifikátor vášho zariadenia či SIM karty"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Generácie sietí"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Ochrana v sieti 2G blokuje siete 2G, ktoré sú menej zabezpečené. Na niektorých miestach môže byť preto pripojenie obmedzené. Sieť 2G je vždy povolená pre tiesňové volania, ale hovory sa nemusia spojiť pri medzinárodnom roamingu."</string>
-    <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Ochrana v sieti 2G"</string>
+    <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Ochrana pre rizikami sietí 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"%1$s. SIM"</string>
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Zobrazte si bezpečnostné udalosti v pripojení k mobilnej sieti"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Ďalšie informácie o udalostiach zabezpečenia sietí"</string>
@@ -3598,7 +3598,7 @@
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Vždy zapnuté"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"Nezabezpečené"</string>
     <string name="vpn_require_connection" msgid="1027347404470060998">"Blokovať pripojenia bez siete VPN"</string>
-    <string name="vpn_require_connection_title" msgid="4186758487822779039">"Vyžadovať pripojenie VPN?"</string>
+    <string name="vpn_require_connection_title" msgid="4186758487822779039">"Má sa vyžadovať pripojenie VPN?"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"Nezabezpečené. Aktualizujte na IKEv2 VPN."</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"Nepodporovanú sieť VPN sa nepodarilo spustiť."</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"Vyberte profil VPN, ku ktorému chcete mať vždy pripojenie. Sieťová premávka bude povolená len v prípade pripojenia k tejto sieti VPN."</string>
@@ -4189,7 +4189,7 @@
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Vypnutý zvuk"</string>
     <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Zobrazené, keď má zariadenie vypnutý zvuk"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Nastavené na vibrácie"</string>
-    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Zobrazené, keď je zariadenie nastavené na vibrovanie"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Zobrazovať, keď je zariadenie nastavené na vibrovanie"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Zhrnutia upozornení"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Získajte rýchle súhrny dlhších správ"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Používanie zhrnutí upozornení"</string>
@@ -4361,7 +4361,7 @@
     <string name="notification_polite_work" msgid="8823596456640216391">"Používať na pracovné profily"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Používať na aplikácie v pracovnom profile"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"Organizér upozornení"</string>
-    <string name="notification_bundle_summary" msgid="8924550009829960969">"Zoskupiť upozornenia s nižšou prioritou a vypnúť ich zvuk"</string>
+    <string name="notification_bundle_summary" msgid="8924550009829960969">"Zoskupte upozornenia s nižšou prioritou a vypnite ich zvuk"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"Používať organizér upozornení"</string>
     <string name="notification_bundle_description" msgid="4202633316211056848">"Vyberte typy upozornení, ktorých zvuk chcete vypnúť a ktoré chcete zoskupiť, aby ste minimalizovali prerušenia.\n\nNástroj na usporiadenie využíva umelú inteligenciu vo vašom zariadení, ktorá niekedy robí chyby. Vaše upozornenia sa nikdy neodosielajú Googlu."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organizér upozornení"</string>
@@ -5525,7 +5525,7 @@
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"Účty a zálohovanie"</string>
     <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Zálohovanie údajov, prenos údajov z iného zariadenia"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"Spravovať účty"</string>
-    <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Zálohovanie alebo kopírovanie údajov"</string>
+    <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Zálohovanie alebo kopírovanie dát"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;Chcete vypnúť všetky služby?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Keď sa prihlásite, heslá, prístupové kľúče a ďalšie uložené informácie nebudú pre automatické dopĺňanie k dispozícii."</string>
     <string name="credman_autofill_confirmation_message_new_ui" msgid="6222139222478822267">"&lt;b&gt;Chcete zmeniť preferovanú službu na &lt;xliff:g id=app_name example=Provider&gt;%1$s&lt;/xliff:g&gt;?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Nové heslá, prístupové kľúče a ďalšie informácie sa budú odteraz ukladať tu. &lt;xliff:g id=app_name example=Provider&gt;%1$s&lt;/xliff:g&gt; môže určovať, čo treba automaticky doplniť, pomocou obsahu na obrazovke."</string>
     <string name="credman_enable_confirmation_message_title" msgid="1037501792652277829">"Chcete používať %1$s?"</string>
@@ -5597,7 +5597,7 @@
     <string name="my_device_info_legal_category_title" msgid="7732792841537995127">"Právne a regulačné informácie"</string>
     <string name="my_device_info_device_details_category_title" msgid="4848438695638348680">"Podrobnosti o zariadení"</string>
     <string name="my_device_info_device_identifiers_category_title" msgid="2197063484127704153">"Identifikátory zariadenia"</string>
-    <string name="change_wifi_state_title" msgid="5629648102837821525">"Ovládanie Wi-Fi"</string>
+    <string name="change_wifi_state_title" msgid="5629648102837821525">"Ovládanie Wi‑Fi"</string>
     <string name="change_wifi_state_app_detail_switch" msgid="1385358508267180745">"Povoliť aplikácii ovládať Wi-Fi"</string>
     <string name="change_wifi_state_app_detail_summary" msgid="8230854855584217111">"Toto povolenie umožňuje tejto aplikácii zapínať a vypínať Wi-Fi, hľadať siete Wi-Fi a pripájať sa k nim, pridávať a odstraňovať siete alebo vytvárať miestny hotspot"</string>
     <string name="change_nfc_tag_apps_title" msgid="91514009058149617">"Spustenie cez NFC"</string>
@@ -6118,7 +6118,7 @@
     <string name="smart_forwarding_input_mdn_dialog_title" msgid="7542216086697868415">"Zadajte telefónne číslo"</string>
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"Chýba telefónne číslo."</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"OK"</string>
-    <string name="enable_2g_title" msgid="5657132300321750181">"Ochrana v sieti 2G"</string>
+    <string name="enable_2g_title" msgid="5657132300321750181">"Ochrana pre rizikami sietí 2G"</string>
     <string name="enable_2g_summary" msgid="6194875539424151678">"Blokuje siete 2G, ktoré sú menej zabezpečené. Na niektorých miestach môže byť preto pripojenie obmedzené. Sieť 2G je vždy povolená pre tiesňové volania, ale hovory sa nemusia spojiť pri medzinárodnom roamingu."</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> vyžaduje dostupnosť siete 2G"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"Povoliť iba šifrované siete"</string>
@@ -6294,7 +6294,7 @@
     <string name="grammatical_gender_title" msgid="8584242850477270828">"Gramatický rod"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"Výber gramatického rodu"</string>
     <string name="content_protection_preference_title" msgid="5069260032659193074">"Detekcia klamlivých aplikácií"</string>
-    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Kontrolovať aktivitu v aplikácii, či nedochádza k phishingu"</string>
+    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Kontrolovať aktivitu aplikácií a zisťovať phishing"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"Používať detekciu klamlivých aplikácií"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"Používať detekciu klamlivých pracovných aplikácií"</string>
     <string name="content_protection_preference_subpage_summary" msgid="3595621220981703364"></string>
@@ -6422,7 +6422,7 @@
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Pripojte kompatibilné slúchadlá"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"Zvukové streamy v okolí"</string>
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"Naskenovať QR kód"</string>
-    <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"Začnite počúvať naskenovaním QR kódu streamu"</string>
+    <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"Naskenujte QR kód streamu a začnite počúvať"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"Počúvať stream"</string>
     <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"Naskenujte QR kód zvukového streamu a počúvajte pomocou zariadenia <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_streams_main_page_password_dialog_cannot_edit" msgid="9020898619297520153">"Heslo sa nedá upraviť počas zdieľania. Ak ho chcete zmeniť, najprv vypnite zdieľanie zvuku."</string>
@@ -6724,7 +6724,7 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Zámka aplikácie zabezpečí vaše aplikácie pomocou biometrie alebo zámky obrazovky"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Nastavenia zámky aplikácie"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Zabezpečenie SIM karty"</string>
-    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Chráňte svoju SIM kartu vyžadovaním kódu PIN na jej odomknutie, keď ju z tohto zariadenia vyberiete"</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Chráňte svoju SIM kartu kódom PIN, ktorý sa po jej vybraní zo zariadenia bude vyžadovať na jej odomknutie"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Späť, Plocha, Nedávne."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nedávne, Plocha, Späť."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatické odomykanie nie je k dispozícii"</string>

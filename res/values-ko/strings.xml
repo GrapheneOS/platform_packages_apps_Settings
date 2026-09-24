@@ -2636,11 +2636,11 @@
     <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"플로팅 버튼을 선택합니다"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"접근성 동작"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"화면 하단의 접근성 버튼 <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g>을 탭합니다. 기능 간에 전환하려면 접근성 버튼을 길게 터치합니다."</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{화면 하단에서 위로 스와이프합니다. 기능 간에 전환하려면 위로 스와이프한 후 잠시 기다립니다.}other{화면 하단에서 손가락 #개를 사용하여 위로 스와이프합니다. 기능 간에 전환하려면 손가락 #개를 사용하여 위로 스와이프한 다음 잠시 기다립니다.}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{화면 하단에서 위로 스와이프합니다. 기능 간에 전환하려면 위로 스와이프한 후 잠시 기다립니다}other{화면 하단에서 손가락 #개를 사용하여 위로 스와이프합니다. 기능 간에 전환하려면 손가락 #개를 사용하여 위로 스와이프한 다음 잠시 기다립니다}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"옵션 더보기"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"<xliff:g id="SERVICE">%1$s</xliff:g> 자세히 알아보기"</string>
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"빠른 설정"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{화면 상단에서 아래로 스와이프합니다.}other{화면 상단에서 손가락 #개를 사용하여 아래로 스와이프합니다.}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{화면 상단에서 아래로 스와이프합니다}other{화면 상단에서 손가락 #개를 사용하여 아래로 스와이프합니다}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{화면 상단에서 아래로 스와이프합니다. 기기 설정을 완료하면 이 바로가기를 사용할 수 있습니다.}other{화면 상단에서 손가락 #개를 사용하여 아래로 스와이프합니다. 기기 설정을 완료하면 이 바로가기를 사용할 수 있습니다.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"상단 행 키"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"키보드 상단 행에 있는 접근성 키를 누릅니다"</string>
@@ -2910,7 +2910,7 @@
     <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"어두운 빨간색을 밝게 하고 초록색과 구분합니다"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"청색약"</string>
     <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"겹치는 파란색, 초록색, 노란색을 구분합니다"</string>
-    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"모든 색상 제거"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"모든 색상을 제거합니다"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"더 어둡게"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"화면 더 어둡게 하기"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"더 어둡게 바로가기"</string>
@@ -3274,7 +3274,7 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G 네트워크 보호는 보안 수준이 낮은 2G 네트워크를 사용하지 않습니다. 이로 인해 일부 지역에서 연결이 제한될 수 있습니다. 긴급 전화의 경우 2G가 항상 허용되지만, 국제 로밍 중인 경우 통화가 연결되지 않을 수 있습니다."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G 네트워크 보호"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"모바일 네트워크 연결의 보안 이벤트 확인"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"모바일 네트워크 연결의 보안 이벤트를 확인합니다."</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"네트워크 보안 이벤트 알아보기"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> 보안 정보"</string>
@@ -4191,7 +4191,7 @@
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"진동"</string>
     <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"기기가 진동으로 설정된 경우 표시"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"알림 요약"</string>
-    <string name="notification_summarization_summary" msgid="1963425736716175590">"긴 메시지의 요약을 빠르게 확인할 수 있습니다."</string>
+    <string name="notification_summarization_summary" msgid="1963425736716175590">"긴 메시지의 요약을 빠르게 확인"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"알림 요약 사용"</string>
     <string name="notification_summarization_description" msgid="3185465631219791854">"긴 메시지와 그룹 대화를 요약하여 빠르게 내용을 확인하세요.\n\n요약은 기기의 AI를 사용하며, 때때로 오류가 발생할 수 있습니다. 메시지는 Google로 전송되지 않습니다."</string>
     <string name="notification_summarization_description_with_apps" msgid="3914029781564962054">"긴 메시지와 그룹 대화를 요약하여 빠르게 내용을 확인하세요.\n\n앱이나 기기의 AI에서 요약을 제공하며, 오류가 있을 수 있습니다. 메시지는 Google로 전송되지 않습니다."</string>
@@ -6722,14 +6722,14 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"앱 잠금은 생체 인식 데이터 또는 화면 잠금으로 앱을 보호합니다."</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"앱 잠금 설정"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM 보안"</string>
-    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"이 기기에서 SIM을 분리했을 때 PIN을 입력해야 SIM이 잠금 해제되도록 설정하여 SIM을 보호하세요."</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"이 기기에서 SIM을 분리했을 때 PIN을 입력해야 SIM이 잠금 해제되도록 설정하여 SIM을 보호할 수 있습니다."</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"뒤로, 홈, 최근 항목"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"최근 항목, 홈, 뒤로"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"자동 잠금 해제를 사용할 수 없음"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"자동 잠금 해제를 통해 SIM을 보호하려면 화면 잠금이 필요합니다. 수동 잠금 해제를 사용하여 SIM을 보호할 수 있습니다."</string>
     <string name="auracast_mic_preview" msgid="6423571139142895268">"미리보기"</string>
     <string name="auracast_mic_title" msgid="2015331236629572453">"음성 방송"</string>
-    <string name="auracast_mic_subheader" msgid="4086409139832855583">"기기 마이크로 근처 사용자에게 음성을 브로드캐스트합니다"</string>
+    <string name="auracast_mic_subheader" msgid="4086409139832855583">"기기 마이크로 근처 사용자에게 음성을 방송합니다"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"비공개 채널"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"이 기능을 사용 설정하면 사용자가 비밀번호를 입력해야 합니다."</string>
     <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"방송 이름"</string>

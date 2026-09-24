@@ -1619,9 +1619,9 @@
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Introdueix el PIN de la SIM"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Queda # intent}other{Queden # intents}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Introdueix el PIN de la SIM per continuar (queda # intent).}other{Introdueix el PIN de la SIM per continuar (queden # intents).}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Introdueix el PIN nou de la SIM"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Torna a introduir el PIN nou de la SIM"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Introdueix el PIN actual de la SIM"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Introdueix el PIN nou"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Torna a introduir el PIN nou"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Introdueix el PIN de la SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primera ranura de la targeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segona ranura de la targeta SIM"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"El PIN de la SIM s\'ha restablert al PIN anterior"</string>
@@ -3053,7 +3053,7 @@
     <string name="history_details_title" msgid="8628584613889559355">"Detalls de l\'historial"</string>
     <string name="advanced_battery_preference_title" msgid="3790901207877260883">"Ús de la bateria"</string>
     <string name="advanced_battery_preference_summary_with_hours" msgid="954091349133320955">"Consulta l\'ús de les 24 darreres hores"</string>
-    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"Consulta l\'ús des d\'última càrrega completa"</string>
+    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"Consulta l\'ús des de l\'última càrrega completa"</string>
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
@@ -6028,7 +6028,7 @@
     <string name="media_controls_show_player" msgid="8504571042365814021">"Mostra el reproductor"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"multimèdia"</string>
     <string name="camera_extensions_fallback_title" msgid="3604579046777004989">"Permet les extensions de programari de la càmera"</string>
-    <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"Activa la implementació predeterminada de programari de funcions avançades de la càmera, com ara l\'HDR, Visió nocturna o altres extensions de la càmera."</string>
+    <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"Activa la implementació predeterminada de programari de funcions avançades de la càmera, com ara l\'HDR, Visió nocturna o altres extensions de la càmera"</string>
     <string name="connected_device_see_all_summary" msgid="2056010318537268108">"S\'activarà el Bluetooth"</string>
     <string name="provider_internet_settings" msgid="3831259474776313323">"Internet"</string>
     <string name="provider_network_settings_title" msgid="2624756136016346774">"Targetes SIM"</string>
@@ -6730,7 +6730,7 @@
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"El desbloqueig automàtic no està disponible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Cal un bloqueig de pantalla per utilitzar la protecció de la SIM amb desbloqueig automàtic. Tot i així, pots utilitzar el desbloqueig manual per protegir la SIM."</string>
     <string name="auracast_mic_preview" msgid="6423571139142895268">"Previsualitza"</string>
-    <string name="auracast_mic_title" msgid="2015331236629572453">"Difusió de missatges de veu"</string>
+    <string name="auracast_mic_title" msgid="2015331236629572453">"Difusió de veu"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Emet la teva veu als usuaris propers amb el micròfon del dispositiu"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privat"</string>
     <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Si actives aquesta opció, els usuaris hauran d\'introduir una contrasenya"</string>

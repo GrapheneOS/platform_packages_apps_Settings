@@ -843,8 +843,8 @@
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"קו פתיחת נעילה"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"קוד סודי"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"סיסמה"</string>
-    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"להסיר את נעילת המסך?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"אם נעילת המסך תבוטל, יכול להיות שלאנשים אחרים יהיה קל יותר לגשת לנתונים שלך.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות לא יפעלו כמו שצריך, למשל \"אמצעי הגנה למקרה גניבה\", הארנק שלך או תשלום בטאץ\'."</string>
+    <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"לבטל את נעילת המסך?"</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"אם נעילת המסך תבוטל, לאנשים אחרים יכול להיות קל יותר לגשת לנתונים שלך.\n\nיכול להיות שתכונות ואפליקציות שדורשות אימות לא יפעלו כמו שצריך, למשל \"אמצעי הגנה למקרה גניבה\", הארנק שלך או תשלום בטאץ\'."</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"אם נעילת המסך תבוטל, התכונה \"פתיחה בזיהוי פנים\" תושבת. יכול להיות שלאחרים יהיה קל יותר לגשת לנתונים שלך.\n\nתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, הארנק שלך או תשלום בטאץ\', אולי לא יפעלו כמו שצריך."</string>
     <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"אם נעילת המסך תבוטל, התכונה \"פתיחה בטביעת אצבע\" תושבת. יכול להיות שלאחרים יהיה קל יותר לגשת לנתונים שלך.\n\nתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, הארנק שלך או תשלום בטאץ\', אולי לא יפעלו כמו שצריך."</string>
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"אם נעילת המסך תבוטל, \"פתיחה בזיהוי פנים\" ו\"פתיחה בטביעת אצבע\" יושבתו. יכול להיות שלאחרים יהיה קל יותר לגשת לנתונים שלך.\n\nתכונות ואפליקציות שדורשות אימות, כמו אמצעי הגנה למקרה גניבה, הארנק שלך או תשלום בטאץ\', אולי לא יפעלו כמו שצריך."</string>
@@ -1555,9 +1555,9 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"‏הגנה על כרטיס ה-SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"‏נעילת כרטיס SIM"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"‏הגנה על כרטיס ה-SIM"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"‏אפשר להגן על כרטיס ה-SIM באמצעות הגדרת קוד סודי לפתיחת הנעילה שלו אם הוא יוסר מהמכשיר הזה"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"‏אפשר להגן על כרטיס ה-SIM באמצעות הגדרת קוד סודי לפתיחת הנעילה שלו אם מוציאים אותו מהמכשיר הזה"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"‏אי אפשר להסיר את ה-eSIM מהמכשיר הזה"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"‏כשמגדירים קוד סודי לכרטיס ה-SIM, הוא ננעל כשמפעילים מחדש את המכשיר, מאפסים אותו להגדרות המקוריות או מוציאים ממנו את הכרטיס. כברירת מחדל, הנעילה של כרטיס ה-SIM נפתחת באופן אוטומטי כשפותחים את נעילת המכשיר.\n\nאפשר גם להגדיר דרישה לקוד סודי כדי לפתוח את כרטיס ה-SIM באופן ידני. האפשרות הזו זמינה גם לכרטיסי eSIM.\n\nאפשר לבצע שיחות חירום גם כשכרטיס ה-SIM נעול."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"‏כשמגדירים קוד סודי לכרטיס ה-SIM, הוא ננעל כשמפעילים מחדש את המכשיר, כשמאפסים אותו להגדרות המקוריות או כשמוציאים ממנו את הכרטיס. כברירת מחדל, הנעילה של כרטיס ה-SIM נפתחת באופן אוטומטי כשפותחים את נעילת המכשיר.\n\nאפשר גם להגדיר דרישה לקוד סודי כדי לפתוח את כרטיס ה-SIM באופן ידני. האפשרות הזו זמינה גם לכרטיסי eSIM.\n\nאפשר לבצע שיחות חירום גם כשכרטיס ה-SIM נעול."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"‏נעילת כרטיס ה-SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"‏שינוי הקוד הסודי של ה-SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"‏הגדרת קוד סודי חדש לכרטיס ה-SIM"</string>
@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{‏כדי להמשיך, צריך להקליד את הקוד הסודי של כרטיס ה-SIM (נשאר ניסיון אחד).}one{‏כדי להמשיך, צריך להקליד את הקוד הסודי של כרטיס ה-SIM (נשארו # ניסיונות).}two{‏כדי להמשיך, צריך להקליד את הקוד הסודי של כרטיס ה-SIM (נשארו # ניסיונות).}other{‏כדי להמשיך, צריך להקליד את הקוד הסודי של כרטיס ה-SIM (נשארו # ניסיונות).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"כאן מקלידים את הקוד החדש"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"כאן מקלידים שוב את הקוד החדש"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏צריך להקליד את הקוד הסודי הנוכחי של כרטיס ה-SIM"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏מה הקוד הסודי של ה-SIM הנוכחי?"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏החריץ של כרטיס ה-SIM הראשון"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏החריץ של כרטיס ה-SIM השני"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"‏הקוד הסודי של כרטיס ה-SIM אופס לקוד הקודם"</string>
@@ -2020,7 +2020,7 @@
     <string name="lockpattern_change_lock_pin_label" msgid="7327409886587802756">"שינוי קוד גישה לביטול נעילה"</string>
     <string name="lockpattern_recording_intro_header" msgid="8325736706877916560">"מהו קו ביטול הנעילה שלך?"</string>
     <string name="lockpattern_recording_intro_footer" msgid="2656868858594487197">"לקבלת עזרה יש ללחוץ על \'תפריט\'."</string>
-    <string name="lockpattern_recording_inprogress" msgid="7268008332694009191">"לסיום רק צריך להרים את האצבע"</string>
+    <string name="lockpattern_recording_inprogress" msgid="7268008332694009191">"לסיום צריך להרים את האצבע"</string>
     <string name="lockpattern_recording_inprogress_click" msgid="8502597789237564270">"צריך לחבר לפחות <xliff:g id="NUMBER">%d</xliff:g> נקודות"</string>
     <string name="lockpattern_recording_incorrect_too_short" msgid="3351522018450593723">"יש לחבר לפחות <xliff:g id="NUMBER">%d</xliff:g> נקודות. אפשר לנסות שוב."</string>
     <string name="lockpattern_pattern_entered_header" msgid="7709618312713127249">"קו פתיחת הנעילה נשמר"</string>
@@ -2037,7 +2037,7 @@
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"השבתת האנימציות כשלוחצים את הקוד הסודי"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"הפיכת קו ביטול הנעילה של הפרופיל לגלוי"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"רטט בעת לחיצה"</string>
-    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"נעילה מיידית של כפתור ההפעלה"</string>
+    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"כפתור ההפעלה נועל בלחיצה"</string>
     <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"אלא אם הנעילה נמנעת על ידי <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"הגדרת קו ביטול נעילה"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"שינוי קו ביטול הנעילה"</string>
@@ -3271,7 +3271,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"התראות רשת"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"‏קבלת התראה כשהמכשיר מתחבר לרשת לא מוצפנת, או כשרשת מתעדת את המזהה הייחודי של המכשיר או של כרטיס ה-SIM"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"דורות של רשתות"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"‏התכונה \"הגנה ברשתות 2G\" מונעת חיבור לרשתות פחות מאובטחות. הפעלת שלה עלולה להגביל את הקישוריות במקומות מסוימים. תמיד אפשר להשתמש ברשת 2G לשיחות חירום, אבל בחו\"ל יכול להיות שלא תהיה אפשרות להתחבר לשיחות במצב \"נדידה\"."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"‏התכונה \"הגנה ברשתות 2G\" מונעת חיבור לרשתות פחות מאובטחות. הפעלה שלה עלולה להגביל את הקישוריות במקומות מסוימים. תמיד אפשר להשתמש ברשת 2G לשיחות חירום, אבל בחו\"ל יכול להיות שלא תהיה אפשרות להתחבר לשיחות במצב \"נדידה\"."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"‏הגנה ברשתות 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"‏כרטיס SIM ‫%1$s"</string>
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"הצגת אירועי האבטחה בחיבור לרשת הסלולרית"</string>
@@ -6222,7 +6222,7 @@
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{האפליקציות הותקנו לפני יותר מחודש אחד (#)}one{האפליקציות הותקנו לפני יותר מ-# חודשים}two{האפליקציות הותקנו לפני יותר מחודשיים (#)}other{האפליקציות הותקנו לפני יותר מ-# חודשים}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"הצעות שימושיות"</string>
     <string name="personal_context_title" msgid="3572588451312430079">"שימוש בתוכן מהאפליקציה כדי לקבל הצעות"</string>
-    <string name="personal_context_switch_summary" msgid="1767089121898477343">"מתן הרשאה לאפליקציה הזו לשתף את תוכן המסך וההתראות עם התכונה \"הצעות שימושיות\" כדי לתת לך הצעות"</string>
+    <string name="personal_context_switch_summary" msgid="1767089121898477343">"האפליקציה הזו תוכל לשתף את תוכן המסך וההתראות עם התכונה \"הצעות שימושיות\" כדי לתת לך הצעות"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"יחס גובה-רוחב"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש. יש אפליקציות שלא עובדות טוב ביחסי גובה-רוחב מסוימים."</string>
@@ -6421,7 +6421,7 @@
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"חיבור אוזניות תואמות"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"שידורי אודיו באזור"</string>
     <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"‏סריקת קוד QR"</string>
-    <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"‏כדי להתחיל להאזין, צריך לסרוק את קוד ה-QR של השידור"</string>
+    <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"‏אפשר להתחיל להאזין על ידי סריקת קוד ה-QR של השידור"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"האזנה לשידור"</string>
     <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"‏צריך לסרוק קוד QR של שידור אודיו כדי להאזין עם <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_streams_main_page_password_dialog_cannot_edit" msgid="9020898619297520153">"אי אפשר לערוך את הסיסמה בזמן השיתוף. כדי לשנות את הסיסמה, קודם צריך להשבית את שיתוף האודיו."</string>
@@ -6723,7 +6723,7 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות הנתונים הביומטריים או השיטה לפתיחת הנעילה שהגדרת"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"להגדרות של נעילת אפליקציות"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"‏אבטחת כרטיס ה-SIM"</string>
-    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"‏אם רוצים להגן על כרטיס ה-SIM, אפשר להגדיר דרישה לקוד סודי כדי לפתוח את הנעילה שלו כשמסירים אותו מהמכשיר הזה"</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"‏אם רוצים להגן על כרטיס ה-SIM, אפשר להגדיר דרישה לקוד סודי כדי לפתוח את הנעילה שלו כשמוציאים אותו מהמכשיר הזה"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"חזרה, מסך הבית, אפליקציות אחרונות"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"אפליקציות אחרונות, מסך הבית, חזרה"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"אי אפשר להשתמש בפתיחת נעילה אוטומטית"</string>
@@ -6799,13 +6799,13 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"הפעלת ההצעות השימושיות"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"המכשיר חייב לתמוך בתכונה \"הצעות שימושיות\""</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"התכונה \"הצעות שימושיות\" לא זמינה במכשיר הזה"</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"שימוש בתוכן מהאפליקציה כדי לקבל הצעות"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"אפשר לבחור אילו אפליקציות יוכלו לשתף את תוכן המסך וההתראות עם התכונה \"הצעות שימושיות\" כדי לתת הצעות"</string>
-    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"אפליקציות עזרה"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"שימוש בתוכן מאפליקציות כדי לקבל הצעות"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"אילו אפליקציות יוכלו לשתף את תוכן המסך וההתראות עם התכונה \"הצעות שימושיות\" כדי לתת הצעות?"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"אפליקציות עוזר אישי"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"העוזר האישי שמוגדר כברירת מחדל"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"שינוי העוזר האישי שמוגדר כברירת מחדל"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"המידע שמשמש להצעות"</string>
-    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"כשהתכונה \"הצעות שימושיות\" מושבתת, היא לא יכולה להשתמש בנתונים שלך כדי לתת לך הצעות"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"כשהתכונה \"הצעות שימושיות\" מושבתת, היא לא יכולה לתת לך הצעות לפי הנתונים שלך"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"פרטי החנות"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"תנאים, מדיניות ותמיכה לגבי החנות"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"‏חנות האפליקציות הזו רשומה ב-Android ויכולה להתקין ולנהל אפליקציות במכשיר שלך המפתח מנהל את כל הביקורות, ההורדות והעדכונים של האפליקציה."</string>

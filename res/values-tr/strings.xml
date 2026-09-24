@@ -1557,7 +1557,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM koruması"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"SIM kart bu cihazdan çıkarıldığında kilidinin açılması için PIN girilmesini isteyerek SIM\'inizi koruyabilirsiniz"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM bu cihazdan kaldırılamaz"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"SIM kartınıza PIN koyarsanız cihazınızı yeniden başlatma, fabrika ayarlarına sıfırlama veya SIM\'i çıkarma gibi işlemleri yaparken pin kodu istenir. Cihazınız, varsayılan olarak cihazınızın kilidini açtığınızda SIM\'inizin kilidini otomatik olarak açar.\n\nAyrıca, PIN girerek SIM kartınızın kilidini manuel olarak açmayı da seçebilirsiniz. eSIM\'ler için manuel koruma da kullanılabilir.\n\nSIM\'iniz kilitli olsa bile acil durum araması yapabilirsiniz."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"SIM kartınıza PIN koyarsanız cihazınızı yeniden başlatma, fabrika ayarlarına sıfırlama veya SIM\'i çıkarma gibi işlemleri yaparken PIN kodu istenir. Varsayılan olarak, cihazınızın kilidini açtığınızda SIM kartınızın kilidi de otomatik olarak açılır.\n\nAyrıca, PIN girerek SIM kartınızın kilidini manuel olarak açmayı da seçebilirsiniz. eSIM\'ler için manuel koruma da kullanılabilir.\n\nSIM\'iniz kilitli olsa bile acil durum araması yapabilirsiniz."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM\'i kilitle"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN\'ini değiştirin"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM kartınız için yeni bir PIN oluşturun."</string>
@@ -3304,26 +3304,26 @@
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI kaydedildi"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI kaydedildi"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Şifrelenmemiş ağa bağlanıldı"</string>
-    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Ağın düşürüldüğü algılandı"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Ağın düşürülmesi algılandı"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Ağın düşürülmesi artık algılanmıyor"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Ağın düşürülmesi algılandı ve engellendi"</string>
     <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Ağın düşürülmesi algılandı ve önlendi"</string>
     <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Ağın düşürülmesi algılandı ve çözüldü"</string>
-    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Ağın 2G\'ye düşürüldüğü algılandı"</string>
+    <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Ağın 2G\'ye düşürülmesi algılandı"</string>
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Ağın 2G\'ye düşürülmesi artık algılanmıyor"</string>
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Ağın 2G\'ye düşürülmesi algılandı ve engellendi"</string>
     <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Ağın 2G\'ye düşürülmesi algılandı ve önlendi"</string>
     <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Ağın 2G\'ye düşürülmesi algılandı ve çözüldü"</string>
-    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Ağın 3G\'ye düşürüldüğü algılandı"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Ağın 3G\'ye düşürülmesi algılandı"</string>
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Ağın 3G\'ye düşürülmesi artık algılanmıyor"</string>
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Ağın 3G\'ye düşürülmesi algılandı ve engellendi"</string>
     <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Ağın 3G\'ye düşürülmesi algılandı ve önlendi"</string>
     <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Ağın 3G\'ye düşürülmesi algılandı ve çözüldü"</string>
-    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Ağın 4G\'ye düşürüldüğü algılandı"</string>
+    <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Ağın 4G\'ye düşürülmesi algılandı"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Ağın 4G\'ye düşürülmesi artık algılanmıyor"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Ağın 4G\'ye düşürülmesi algılandı ve engellendi"</string>
     <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Ağın 4G\'ye düşürülmesi algılandı ve önlendi"</string>
-    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Ağın 4G\'ye düşürüldüğü algılandı ve çözüldü"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Ağın 4G\'ye düşürülmesi algılandı ve çözüldü"</string>
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Baz istasyonu kilidi algılandı"</string>
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Baz istasyonu kilidi artık algılanmıyor"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Baz istasyonu kilidi algılandı ve engellendi"</string>
@@ -3359,7 +3359,7 @@
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Doğrulanmamış acil durum uyarısı algılandı ve engellendi"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Doğrulanmamış acil durum uyarısı algılandı ve önlendi"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Doğrulanmamış acil durum uyarısı algılandı ve çözüldü"</string>
-    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Son güvenlik etkinliği yok"</string>
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Yakın zamanda güvenlik işlemi yok"</string>
     <string name="today" msgid="4745902324209127449">"Bugün"</string>
     <string name="yesterday" msgid="1333394122332676491">"Dün"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Şifreleme"</string>
@@ -3594,12 +3594,12 @@
     <string name="vpn_menu_delete" msgid="4455966182219039928">"Profili sil"</string>
     <string name="vpn_menu_lockdown" msgid="5284041663859541007">"Her zaman açık VPN"</string>
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"Henüz VPN eklenmedi"</string>
-    <string name="vpn_always_on_summary" msgid="2171252372476858166">"VPN\'ye her zaman bağlı kal"</string>
+    <string name="vpn_always_on_summary" msgid="2171252372476858166">"VPN\'e her zaman bağlı kal"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"Bu uygulama tarafından desteklenmiyor"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Her zaman açık"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"Güvenli değil"</string>
-    <string name="vpn_require_connection" msgid="1027347404470060998">"VPN\'si olmayan bağlantıları engelle"</string>
-    <string name="vpn_require_connection_title" msgid="4186758487822779039">"VPN bağlantısı gerekiyor mu?"</string>
+    <string name="vpn_require_connection" msgid="1027347404470060998">"VPN kullanılmayan bağlantıları engelle"</string>
+    <string name="vpn_require_connection_title" msgid="4186758487822779039">"VPN bağlantısı zorunlu olsun mu?"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"Güvenli değil. IKEv2 VPN\'e güncelle"</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"Desteklenmeyen VPN başlatılamadı."</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"Her zaman bağlı kalacak bir VPN profili seçin. Ağ trafiğine yalnızca bu VPN\'ye bağlanıldığında izin verilir."</string>

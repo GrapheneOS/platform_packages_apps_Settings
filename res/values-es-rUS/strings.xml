@@ -361,14 +361,14 @@
     <string name="time_more_settings_category_title" msgid="8304427350974443921">"Más parámetros de configuración"</string>
     <string name="time_format_subtitle" msgid="7291642514630113614">"Las aplicaciones usarán tu formato de hora según este parámetro de configuración"</string>
     <string name="time_format_options_category_title" msgid="8323377746209428543">"Selecciona un formato de hora"</string>
-    <string name="time_format_automatic" msgid="8627801531369181488">"Formato automático"</string>
+    <string name="time_format_automatic" msgid="8627801531369181488">"Automático"</string>
     <string name="time_format_automatic_summary" msgid="4373100143829400876">"Las apps usan el formato de 12 o 24 horas según el idioma de la app"</string>
     <string name="time_format_12_hour" msgid="4212243396629600426">"Formato de 12 horas"</string>
     <string name="time_format_24_hour" msgid="8284408904130498347">"Formato de 24 horas"</string>
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"Zona horaria"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"Zona horaria local"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"Selecciona una zona horaria"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"Establece una zona horaria local para cuando no estés"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"Establece una zona horaria local para cuando estés en otra ubicación"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"Usar zona horaria local"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Sugerencias"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"Zona horaria"</string>
@@ -726,11 +726,11 @@
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Cómo funciona"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Crea una Cuenta de Google para tu espacio"</b>\n"Usa una cuenta exclusiva para evitar que aparezcan archivos, fotos y correos electrónicos sincronizados fuera de tu espacio"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Configura un bloqueo"</b>\n"Bloquea tu espacio privado para que nadie más pueda abrirlo"</string>
-    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Instala apps"</b>\n"Instala apps que quieres mantener privadas en tu espacio"</string>
+    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Instala apps"</b>\n"Instala las apps que quieras mantener privadas en tu espacio"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Importante"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Las apps se detienen cuando bloqueas tu espacio"</b>\n"Cuando bloquees tu espacio, las apps en él se detendrán, y no recibirás notificaciones de ellas"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"No se recomienda el uso de espacios privados para apps que necesitan ejecutarse en segundo plano o enviar notificaciones críticas, como apps médicas. Esto se debe a que las notificaciones y la actividad en segundo plano se detienen cuando el espacio está bloqueado.\n\nLas apps del espacio privado no se mostrarán en el administrador de permisos, el panel de privacidad ni en otras secciones de configuración cuando el espacio privado esté bloqueado.\n\nNo se puede transferir el espacio privado a un dispositivo nuevo. Deberás configurar un espacio privado nuevo si quieres usar la función en otro dispositivo.\n\nCualquier persona que conecte tu dispositivo a una computadora o le instale apps dañinas podría acceder a tu espacio privado."</string>
-    <string name="private_space_settings_footer_text" msgid="3742468470394835356">"No se recomienda el uso de espacios privados para apps que necesitan ejecutarse en segundo plano o enviar notificaciones críticas, como apps médicas. Esto se debe a que las notificaciones y la actividad en segundo plano se detienen cuando el espacio está bloqueado.\n\nLas apps del espacio privado no se mostrarán en el administrador de permisos, el panel de privacidad ni en otras secciones de configuración cuando el espacio privado esté bloqueado.\n\nNo se puede restablecer el espacio privado en un dispositivo nuevo. Deberás configurar otro espacio si quieres usarlo en otro dispositivo.\n\nCualquier persona que conecte tu dispositivo a una computadora o le instale apps maliciosas podría acceder a tu espacio privado."</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"No se recomienda usar espacios privados para apps que necesiten ejecutarse en segundo plano o enviar notificaciones críticas (como apps médicas) porque las notificaciones y la actividad en segundo plano se detienen cuando el espacio está bloqueado.\n\nCuando el espacio privado esté bloqueado, sus apps no aparecerán en el administrador de permisos, el panel de privacidad ni en otras secciones de la configuración.\n\nNo se puede transferir el espacio privado a un dispositivo nuevo. Deberás configurar otro espacio si quieres usar la función en otro dispositivo.\n\nCualquier persona que conecte tu dispositivo a una computadora o le instale apps dañinas podría acceder a tu espacio privado."</string>
+    <string name="private_space_settings_footer_text" msgid="3742468470394835356">"No se recomienda usar espacios privados para apps que necesiten ejecutarse en segundo plano o enviar notificaciones críticas (como apps médicas) porque las notificaciones y la actividad en segundo plano se detienen cuando el espacio está bloqueado.\n\nCuando el espacio privado esté bloqueado, sus apps no aparecerán en el administrador de permisos, el panel de privacidad ni en otras secciones de la configuración.\n\nNo se puede restablecer el espacio privado en un dispositivo nuevo. Deberás configurar otro espacio si quieres usar la función en otro dispositivo.\n\nCualquier persona que conecte tu dispositivo a una computadora o le instale apps maliciosas podría acceder a tu espacio privado."</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"Más información sobre el espacio privado"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"El proceso tardará unos minutos"</string>
     <string name="private_space_setting_up_text" msgid="8458035555212009528">"Configurando espacio privado…"</string>
@@ -924,7 +924,7 @@
     <string name="bluetooth_paring_group_msg" msgid="2455293929036668131">"Confirma para vincular con el dispositivo de audio"</string>
     <string name="bluetooth_pairing_shares_phonebook" msgid="4329325125260724843">"Permitir el acceso a tus contactos y al historial de llamadas"</string>
     <string name="bluetooth_pairing_phonebook_toggle_text" msgid="2474015367387690034">"También permitir acceder a los contactos y el historial de llamadas"</string>
-    <string name="bluetooth_pairing_phonebook_toggle_details" msgid="1367197978487212581">"La información se usará para anuncios de llamadas y otras funciones"</string>
+    <string name="bluetooth_pairing_phonebook_toggle_details" msgid="1367197978487212581">"La información se usará para anunciar llamadas y más"</string>
     <string name="bluetooth_pairing_confirmation_title" msgid="3359642089708714808">"Verifica los códigos de vinculación"</string>
     <string name="bluetooth_pairing_again_confirmation_title" msgid="838944639700876861">"Volver a vincular"</string>
     <string name="bluetooth_pairing_confirmation_msg" msgid="8204761740738350792">"Verifica si este código coincide con el que aparece en <xliff:g id="DEVICE_NAME">%1$s</xliff:g>.\n\nPor tu seguridad, no ingreses este código en ningún lugar."</string>
@@ -961,7 +961,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Quitar asociación"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"¿Quieres desconectar la app?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"La app de <xliff:g id="APP_NAME">%1$s</xliff:g> ya no se conectará con <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Admite el uso compartido de audio, Auracast y juegos de baja latencia"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Admite el uso compartido de audio, Auracast y el modo de juego de baja latencia"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batería"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batería, carga"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Activa el modo de vinculación en el dispositivo <xliff:g id="DEVICE_NAME">%1$s</xliff:g> y vuelve a intentarlo.\n\nSi este dispositivo no está cerca, no tienes que hacer nada."</string>
@@ -2472,7 +2472,7 @@
     <string name="accessibility_color_and_motion_title" msgid="1085072332445818494">"Color y movimiento"</string>
     <string name="accessibility_color_and_motion_subtext" msgid="1150281881647191503">"Tema oscuro, corrección de colores, quitar animaciones"</string>
     <string name="accessibility_pointer_and_touchpad_title" msgid="5703454643194245909">"Accesibilidad del cursor y del panel táctil"</string>
-    <string name="accessibility_pointer_and_touchpad_summary" msgid="8588221231953604340">"Tamaño, color, tipo"</string>
+    <string name="accessibility_pointer_and_touchpad_summary" msgid="8588221231953604340">"Tamaño, color y tipo"</string>
     <string name="accessibility_pointer_color_customization_title" msgid="2841888132681075999">"Color del cursor"</string>
     <string name="accessibility_pointer_title" msgid="7427650233669997010">"Cursor"</string>
     <string name="accessibility_touchpad_title" msgid="5798458334122685642">"Panel táctil"</string>
@@ -2534,7 +2534,7 @@
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Acerca de las preferencias de subtitulado"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"Más información sobre las preferencias de subtítulos"</string>
     <string name="accessibility_screen_magnification_title" msgid="1211169976144629087">"Ampliación"</string>
-    <string name="accessibility_screen_magnification_shortcut_title" msgid="2387963646377987780">"Atajo para ampliación"</string>
+    <string name="accessibility_screen_magnification_shortcut_title" msgid="2387963646377987780">"Atajo de ampliación"</string>
     <string name="accessibility_magnification_cursor_following_title" msgid="29531257984012743">"Seguimiento del cursor"</string>
     <string name="accessibility_magnification_cursor_following_header" msgid="7283095798622223509">"Elige cómo la ampliación sigue el cursor."</string>
     <string name="accessibility_magnification_cursor_following_unavailable_summary" msgid="1683880243856242269">"No disponible mientras se amplía parte de la pantalla"</string>
@@ -2655,7 +2655,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_keyboard" msgid="6563958384189884131">"Combinación de teclas"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_keyboard" msgid="8755352177645189254">"Presiona <xliff:g id="ID_1">%1$s</xliff:g> + <xliff:g id="ID_2">%2$s</xliff:g> + <xliff:g id="ID_3">%3$s</xliff:g> para usar <xliff:g id="ID_4">%4$s</xliff:g>"</string>
     <string name="accessibility_shortcut_keyboard_keyword" msgid="7354208869208311654">"combinación de teclas"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_advance" msgid="4567868630655591506">"Avanzada"</string>
+    <string name="accessibility_shortcut_edit_dialog_title_advance" msgid="4567868630655591506">"Opciones avanzadas"</string>
     <string name="accessibility_screen_magnification_navbar_configuration_warning" msgid="266736851606791552">"El botón de Accesibilidad está configurado para <xliff:g id="SERVICE">%1$s</xliff:g>. Para ampliar, mantén presionado el botón y, luego, selecciona ampliación."</string>
     <string name="accessibility_screen_magnification_gesture_navigation_warning" msgid="991017769735632046">"El gesto de accesibilidad se configuró en <xliff:g id="SERVICE">%1$s</xliff:g>. Para usar la ampliación, desliza dos dedos hacia arriba desde la parte inferior de la pantalla y mantén presionado. Luego, selecciona la ampliación."</string>
     <string name="accessibility_global_gesture_preference_title" msgid="8866765674372344850">"Combinación de teclas de volumen"</string>
@@ -2886,7 +2886,7 @@
     <string name="enable_quick_setting" msgid="6648073323202243604">"Mostrar en Configuración rápida"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Ajusta la forma en que se muestran los colores para ayudar a las personas que padecen daltonismo"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Tipos de corrección"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"La corrección de colores modifica los colores de la pantalla y permite distinguir diferentes tonos. Esta función está diseñada para personas que padecen daltonismo y no está destinada a mejorar la pantalla de uso general."</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"La corrección de colores modifica los colores de la pantalla y permite distinguir diferentes tonos. Esta función está diseñada para personas que padecen daltonismo y no está destinada a mejorar la visualización para fines generales."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Foto de muestra"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Mapa de muestra"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Correo electrónico de ejemplo"</string>
@@ -3094,7 +3094,7 @@
     <string name="battery_tip_unrestrict_app_dialog_ok" msgid="7940183167721998470">"Quitar"</string>
     <string name="battery_tip_unrestrict_app_dialog_cancel" msgid="4968135709160207507">"Cancelar"</string>
     <string name="battery_tip_charge_to_full_button" msgid="6599920924910821386">"Cargar de todas formas"</string>
-    <string name="battery_tip_incompatible_charging_title" msgid="1567827436103364999">"Verifica el accesorio de carga"</string>
+    <string name="battery_tip_incompatible_charging_title" msgid="1567827436103364999">"Revisa el accesorio de carga"</string>
     <string name="battery_tip_incompatible_charging_content_description" msgid="355668467640367701">"Más información sobre la carga no compatible"</string>
     <string name="smart_battery_manager_title" msgid="3677620516657920364">"Administrador de batería"</string>
     <string name="smart_battery_title" msgid="9095903608520254254">"Administra apps automáticamente"</string>
@@ -3160,7 +3160,7 @@
     <string name="battery_saver_turn_on_automatically_never" msgid="6194649389871448663">"Nunca"</string>
     <string name="battery_saver_turn_on_automatically_pct" msgid="4294335680892392449">"con <xliff:g id="PERCENT">%1$s</xliff:g> de batería"</string>
     <string name="battery_percentage" msgid="1779934245963043490">"Porcentaje de batería"</string>
-    <string name="battery_percentage_description" msgid="2321465139126125541">"Se muestra el porcentaje de batería en la barra de estado"</string>
+    <string name="battery_percentage_description" msgid="2321465139126125541">"Muestra el porcentaje de batería en la barra de estado"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"Nivel de batería desde la última carga completa"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"Nivel de batería en las últimas 24 h"</string>
     <string name="battery_app_usage" msgid="8976453608783133770">"Uso de la app desde la última carga completa"</string>
@@ -3269,9 +3269,9 @@
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Seguridad de redes móviles"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Notificaciones y seguridad"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notificaciones de red"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Recibe una notificación cuando tu dispositivo se conecta con una red no encriptada o cuando una red registra el ID único de tu dispositivo o SIM"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Recibe una notificación cuando tu dispositivo se conecte a una red no encriptada o cuando una red registre el ID único de tu dispositivo o SIM"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Generaciones de redes"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protección contra redes 2G evita las redes 2G, que son menos seguras. Esto puede limitar la conectividad en algunos lugares. Se permite en todo momento el uso de redes 2G para llamadas de emergencia, pero es posible que estas llamadas no se puedan realizar si utilizas roaming internacional."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protección contra redes 2G evita este tipo de redes menos seguras, pero puede limitar la conectividad en algunos lugares. Las llamadas de emergencia a través de 2G están permitidas en todo momento, pero podrían fallar si usas roaming internacional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protección contra redes 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Consulta los eventos de seguridad en tu conexión de red móvil"</string>
@@ -3285,9 +3285,9 @@
     <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"Encriptación 5G"</string>
     <string name="call_sms_encryption_title" msgid="7256542653650698571">"Llamadas y SMS (CS)"</string>
     <string name="data_encryption_title" msgid="4266397614929675619">"Datos (PS)"</string>
-    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Inicio de llamada (SIP)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Inicio de llamadas (SIP)"</string>
     <string name="call_data_encryption_title" msgid="3706805816419381138">"Datos de llamadas (RTP)"</string>
-    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Inicio de llamada de emergencia (SIP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Inicio de llamadas de emergencia (SIP)"</string>
     <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Datos de llamadas de emergencia (RTP)"</string>
     <string name="data_authentication_encryption_title" msgid="207829004187122085">"Autenticación de datos (NAS)"</string>
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transferencia de datos (AS)"</string>
@@ -3302,7 +3302,7 @@
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Se registró el IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Se registró el IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Se registró el SUCI"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Conexión con una red no encriptada"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Se conectó a una red no encriptada"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Se detectó un cambio a una red inferior"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Ya no se detecta un cambio a una red inferior"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Se detectó y bloqueó el cambio a una red inferior"</string>
@@ -3313,7 +3313,7 @@
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Se detectó y bloqueó el cambio a una red 2G"</string>
     <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Se detectó y evitó el cambio a una red 2G"</string>
     <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Se detectó y resolvió el cambio a una red 2G"</string>
-    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Se detectó un cambio a una red 3g"</string>
+    <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Se detectó un cambio a una red 3G"</string>
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Ya no se detecta el cambio a una red 3G"</string>
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Se detectó y bloqueó el cambio a una red 3G"</string>
     <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Se detectó y evitó el cambio a una red 3G"</string>
@@ -3338,10 +3338,10 @@
     <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Se detectó y bloqueó la actividad sospechosa de una torre de telefonía celular"</string>
     <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Se detectó y evitó la actividad sospechosa de una torre la telefonía celular"</string>
     <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Se detectó y resolvió la actividad sospechosa de una torre de telefonía celular"</string>
-    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Se detectó una interferencia en la red"</string>
+    <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Se detectó interferencia en la red"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Ya no se detectan interferencias en la red"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Se detectó y se bloqueó una interferencia en la red"</string>
-    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Se detectó y se evitó una interferencia en la red"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Se detectó y se evitó interferencia en la red"</string>
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Se detectó y se resolvió una interferencia en la red"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Se detectó un seguimiento de ubicación"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Ya no se detecta un seguimiento de ubicación"</string>
@@ -3825,7 +3825,7 @@
     <string name="network_dashboard_title" msgid="788543070557731240">"Internet y redes"</string>
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi y hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Dispositivos conectados"</string>
-    <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, vinculación"</string>
+    <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth y vinculación"</string>
     <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Cómo transmitir, imprimir y compartir en servicios multidispositivo"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, modo Conducción, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, modo Conducción"</string>
@@ -3867,7 +3867,7 @@
     <string name="cloned_app_created_summary" msgid="7277912971544890710">"Clonada"</string>
     <string name="cloned_app_creation_toast_summary" msgid="3854494347144867870">"Creando una clonación de <xliff:g id="PACKAGE_LABEL">%1$s</xliff:g>"</string>
     <string name="cloned_app_created_toast_summary" msgid="755225403495544163">"Se creó una clonación de <xliff:g id="PACKAGE_LABEL">%1$s</xliff:g>"</string>
-    <string name="system_dashboard_summary" msgid="1189068922734915013">"Idiomas, gestos, hora"</string>
+    <string name="system_dashboard_summary" msgid="1189068922734915013">"Idiomas, gestos y hora"</string>
     <string name="languages_setting_summary" msgid="2650807397396180351">"Idiomas del sistema, idiomas de las apps, preferencias regionales, voz"</string>
     <string name="keywords_wifi" msgid="8156528242318351490">"Wi-Fi, wi-fi, conexión de red, Internet, inalámbrico, datos, wifi"</string>
     <string name="keywords_wifi_notify_open_networks" msgid="6580896556389306636">"notificación de Wi-Fi, notificación de wifi"</string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Ninguno}=1{1 programa establecido}other{# programas establecidos}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"No interrumpir"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Modos"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimiza las distracciones y gestiona tu atención con modos de sueño, trabajo, conducción y otras situaciones"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimiza las distracciones y decide en qué enfocarte con modos de sueño, trabajo, conducción y otras situaciones"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"Crear tu propio modo"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Solo recibe notificaciones de las personas y apps que más te interesan"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Establecer un programa"</string>
@@ -4047,7 +4047,7 @@
     <string name="zen_mode_select_schedule_time_example" msgid="2690518300573994725">"\"De 9 a.m. a 5 p.m. los días de semana\""</string>
     <string name="zen_mode_select_schedule_calendar" msgid="8098396764270136497">"Eventos de calendario"</string>
     <string name="zen_modes_summary_some_active" msgid="4780578487747956559">"{count,plural,offset:2 =0{}=1{{mode_1} está activo}=2{{mode_1} y {mode_2} están activos}=3{{mode_1}, {mode_2} y {mode_3} están activos}other{{mode_1}, {mode_2} y # modos más están activos}}"</string>
-    <string name="zen_modes_summary" msgid="2576893588489258390">"{count,plural, =0{No interrumpir}=1{{mode_1}}=2{{mode_1}, {mode_2}}other{{mode_1}, {mode_2}, {mode_3}}}"</string>
+    <string name="zen_modes_summary" msgid="2576893588489258390">"{count,plural, =0{No interrumpir}=1{{mode_1}}=2{{mode_1} y {mode_2}}other{{mode_1}, {mode_2} y {mode_3}}}"</string>
     <string name="zen_mode_active_text" msgid="5002406772481439437">"ACTIVADO"</string>
     <string name="zen_mode_disabled_needs_setup" msgid="389269759040103728">"Sin establecer"</string>
     <string name="zen_mode_disabled_by_user" msgid="138592173630683253">"Inhabilitado"</string>
@@ -4136,7 +4136,7 @@
     <string name="work_sync_dialog_yes" msgid="5785488304957707534">"Confirmar"</string>
     <string name="work_sync_dialog_message" msgid="5066178064994040223">"Tu perfil de trabajo usará los mismos sonidos que el perfil personal"</string>
     <string name="configure_notification_settings" msgid="1492820231694314376">"Notificaciones"</string>
-    <string name="notification_dashboard_summary" msgid="7530169251902320652">"Historial de notificaciones, conversaciones"</string>
+    <string name="notification_dashboard_summary" msgid="7530169251902320652">"Conversaciones e historial de notificaciones"</string>
     <string name="conversation_notifs_category" msgid="2549844862379963273">"Conversación"</string>
     <string name="general_notification_header" msgid="3669031068980713359">"Administrar"</string>
     <string name="app_notification_field" msgid="3208079070539894909">"Notificaciones de las apps"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organizador de notificaciones"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Agrupa y silencia las notificaciones de menor prioridad"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Administra apps para el organizador de notificaciones"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Expansión de paquetes"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Expansión de grupos"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automática"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Expandir siempre"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"No expandir nunca"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloquea las distracciones o interrupciones de tu dispositivo para aumentar la concentración"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Elimina todas las distracciones para un entorno tranquilo"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personaliza la experiencia y la configuración del dispositivo para los distintos usuarios"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Disfruta de tu viaje en transporte público con las funciones automáticas, como el ajuste del volumen, el Bluetooth y más"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Disfruta de tu viaje en transporte público con funciones automáticas como el ajuste del volumen, el Bluetooth y más"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Para minimizar las interrupciones, permite que solo las personas y apps importantes se comuniquen contigo"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Establece un modo para seguir un programa habitual"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Mantén tu dispositivo sincronizado con los eventos del día"</string>
@@ -4757,14 +4757,14 @@
     <string name="unused_apps_switch_summary" msgid="2171098908014596802">"Quitar permisos, borrar archivos temporales y detener notificaciones"</string>
     <string name="unused_apps_switch_v2" msgid="7464060328451454469">"Administrar la app si no se usa"</string>
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Quitar permisos, borrar archivos temporales, detener notificaciones y archivar la app"</string>
-    <string name="task_continuity_category" msgid="3736049711007817178">"Continuidad de la tarea"</string>
-    <string name="continue_across_devices_switch" msgid="3276869201367526007">"Tareas de la app"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Continúa sin problemas desde donde dejaste en otros dispositivos"</string>
+    <string name="task_continuity_category" msgid="3736049711007817178">"Continuidad de tareas"</string>
+    <string name="continue_across_devices_switch" msgid="3276869201367526007">"Retomar"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Continúa actividades en otros dispositivos de manera fluida desde donde las dejaste"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Todas las apps"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Apps instaladas"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Apps instantáneas"</string>
     <string name="filter_notif_blocked_apps" msgid="1065653868850012325">"Desactivadas"</string>
-    <string name="advanced_apps" msgid="7643010673326578815">"Avanzado"</string>
+    <string name="advanced_apps" msgid="7643010673326578815">"Configuración avanzada"</string>
     <string name="app_permissions" msgid="8666537659217653626">"Administrador de permisos"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Actualizaciones de los datos compartidos de ubicación"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Revisa las apps que cambiaron la forma en que comparten tus datos de ubicación"</string>
@@ -4843,7 +4843,7 @@
     <string name="open_supported_links_footer" msgid="3188808142432787933">"La app indica que procesa los siguientes vínculos:"</string>
     <string name="assist_and_voice_input_title" msgid="6317935163145135914">"Asistencia y entrada de voz"</string>
     <string name="default_assist_title" msgid="1182435129627493758">"App de asistente digital"</string>
-    <string name="default_digital_assistant_title" msgid="5654663086385490838">"App de asistente digital predeterminada"</string>
+    <string name="default_digital_assistant_title" msgid="5654663086385490838">"App de asistente digital prefijada"</string>
     <string name="assistant_security_warning_agree" msgid="9013334158753473359">"Aceptar"</string>
     <string name="default_browser_title" msgid="8342074390782390458">"Navegador"</string>
     <string name="default_phone_title" msgid="7616730756650803827">"Teléfono"</string>
@@ -4968,9 +4968,9 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Permite a las apps cambiar salidas multimedia"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Permite que esa app elija el dispositivo conectado que reproduce audio o video de otras apps. Si lo permites, esta app podrá acceder a listas de dispositivos disponibles, como auriculares y bocinas, y elegir el dispositivo de salida que se usa para transmitir audio o video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Acceso a todos los archivos"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Administra el audio del asistente"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Administrar el audio del asistente"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asistente, llm"</string>
-    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Permite administración de audio del asistente"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Permitir administración de audio del asistente"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Permite que esta app administre el audio del asistente en este dispositivo."</string>
     <string name="manage_contacts_title" msgid="3597149426290234565">"Administrar contactos"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"contactos, personas, libreta de direcciones"</string>
@@ -5046,7 +5046,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Preguntar siempre"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"No se puede cambiar esta configuración durante una llamada activa."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Permitir que esta fuente instale apps podría poner en riesgo tu dispositivo y tus datos."</string>
-    <string name="install_apps" msgid="8377745566047304320">"Instala apps"</string>
+    <string name="install_apps" msgid="8377745566047304320">"Instalar apps"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Gira la muñeca dos veces para la cámara"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Gira la muñeca dos veces para abrir la aplicación de la cámara"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Tamaño de visualización"</string>
@@ -5390,7 +5390,7 @@
     <string name="oem_lock_info_message" msgid="8843145669619429197">"Reinicia el dispositivo para habilitar la función de protección correspondiente."</string>
     <string name="automatic_storage_manager_freed_bytes" msgid="706230592123831676">"Espacio que se liberó: <xliff:g id="SIZE">%1$s</xliff:g>\n\nÚltima vez que se ejecutó: <xliff:g id="DATE">%2$s</xliff:g>"</string>
     <string name="web_action_enable_title" msgid="6654581786741216382">"Apps instantáneas"</string>
-    <string name="web_action_enable_summary" msgid="2658930257777545990">"Abre vínculos en apps, incluso aunque no estén instaladas"</string>
+    <string name="web_action_enable_summary" msgid="2658930257777545990">"Abre vínculos en apps, aunque no estén instaladas"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"Apps instantáneas"</string>
     <string name="instant_apps_settings" msgid="4280942494969957858">"Preferencias de las Apps instantáneas"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Apps instaladas"</string>
@@ -5600,7 +5600,7 @@
     <string name="change_wifi_state_title" msgid="5629648102837821525">"Control de Wi-Fi"</string>
     <string name="change_wifi_state_app_detail_switch" msgid="1385358508267180745">"Permitir que la app controle la conexión Wi-Fi"</string>
     <string name="change_wifi_state_app_detail_summary" msgid="8230854855584217111">"Permite que esta app active o desactive la conexión Wi-Fi, busque y se conecte a redes Wi-Fi, agregue o quite redes, o inicie un hotspot de acceso exclusivamente local."</string>
-    <string name="change_nfc_tag_apps_title" msgid="91514009058149617">"Iniciar mediante NFC"</string>
+    <string name="change_nfc_tag_apps_title" msgid="91514009058149617">"Iniciar a través de NFC"</string>
     <string name="change_nfc_tag_apps_detail_switch" msgid="240286205725043561">"Permitir inicio al escanear NFC"</string>
     <string name="change_nfc_tag_apps_detail_summary" msgid="3338220223868942195">"Permite que se inicie esta app cuando se escanee una etiqueta NFC.\nSi se activa este permiso, la app estará disponible como opción siempre que se detecte una etiqueta."</string>
     <string name="media_output_title" msgid="8283629315159510680">"Reproducir contenido multimedia en"</string>
@@ -6194,8 +6194,8 @@
     <string name="bluetooth_details_audio_device_type_unknown" msgid="5299284975435974206">"Sin establecer"</string>
     <string name="bluetooth_details_audio_device_type_speaker" msgid="3706227767994792124">"Bocina"</string>
     <string name="bluetooth_details_audio_device_type_headphones" msgid="7644588291215033798">"Auriculares"</string>
-    <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Dispositivos auditivos"</string>
-    <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automóvil"</string>
+    <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Dispositivo auditivo"</string>
+    <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Otro"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Reloj"</string>
     <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Lentes"</string>
@@ -6220,7 +6220,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps instaladas en el último # mes}other{Apps instaladas en los últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps instaladas hace más de # mes}other{Apps instaladas hace más de # meses}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"Asistencia proactiva"</string>
-    <string name="personal_context_title" msgid="3572588451312430079">"Recibe sugerencias con el contenido de la app"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Recibir sugerencias basadas en el contenido de tus apps"</string>
     <string name="personal_context_switch_summary" msgid="1767089121898477343">"Permitir que esta app comparta el contenido de la pantalla y las notificaciones con la Asistencia proactiva para obtener sugerencias"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Relación de aspecto"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Prueba una relación de aspecto nueva para ver esta app si no se diseñó para adaptarse a tu <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6790,17 +6790,17 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Finalizó la transmisión de audio"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Asistencia proactiva"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Sugerencias personalizadas en el momento oportuno"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Puedes usar la Asistencia proactiva para obtener sugerencias personalizadas en el momento adecuado. La Asistencia proactiva puede acceder a información como la siguiente:"</string>
-    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Qué hay en tu pantalla"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"La Asistencia proactiva puede ofrecerte sugerencias personalizadas en el momento oportuno accediendo a información como la siguiente:"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Contenido en pantalla"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Notificaciones"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Ubicación"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Más información sobre las funciones que usan la Asistencia proactiva"</string>
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Usar Asistencia proactiva"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"El dispositivo debe admitir la Asistencia proactiva"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"La Asistencia proactiva no está disponible en este dispositivo"</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Recibe sugerencias con el contenido de la app"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Recibe sugerencias basadas en tus apps"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Elige qué apps pueden compartir el contenido de la pantalla y las notificaciones con la Asistencia proactiva para recibir sugerencias"</string>
-    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Apps del Asistente"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Apps de asistentes"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Asistente digital predeterminado"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Cambia tu asistente digital predeterminado"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Información utilizada para sugerencias"</string>
