@@ -791,8 +791,8 @@
     <string name="audio_sharing_confirm_dialog_title" product="desktop" msgid="509115326949889865">"डिवाइस के साथ काम करने वाले डिवाइस से कनेक्ट करें"</string>
     <string name="audio_sharing_stream_compatibility_description" product="default" msgid="3727259710447025842">"इससे ऑडियो की क्वालिटी कम करके, कान की मशीन जैसे कुछ डिवाइसों को कनेक्ट करने में मदद मिलती है"</string>
     <string name="audio_sharing_stream_compatibility_description" product="desktop" msgid="3727259710447025842">"इससे ऑडियो की क्वालिटी कम करके, कान की मशीन जैसे कुछ डिवाइसों को कनेक्ट करने में मदद मिलती है"</string>
-    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"बची हुई बैटरी लाइफ़ का सिर्फ़ अनुमान लगाया जाता है और इस्तेमाल के आधार पर इसमें बदलाव हो सकता है"</string>
-    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"बची हुई बैटरी लाइफ़ का सिर्फ़ अनुमान लगाया जाता है और इस्तेमाल के आधार पर इसमें बदलाव हो सकता है"</string>
+    <string name="battery_footer_summary" product="default" msgid="6638230665593997107">"कितनी बैटरी लाइफ़ बची है इसका सिर्फ़ अनुमान मिलता है. इस्तेमाल के आधार पर इसमें बदलाव आ सकता है"</string>
+    <string name="battery_footer_summary" product="desktop" msgid="6638230665593997107">"कितनी बैटरी लाइफ़ बची है इसका सिर्फ़ अनुमान मिलता है. इस्तेमाल के आधार पर इसमें बदलाव आ सकता है"</string>
     <string name="battery_saver_auto_routine_summary" product="default" msgid="8139283707516971579">"अगर आपके अगली बार चार्ज करने के सामान्य समय से पहले बैटरी खत्म होने की संभावना हो, तो बैटरी सेवर चालू हो जाता है"</string>
     <string name="battery_saver_auto_routine_summary" product="desktop" msgid="8139283707516971579">"अगर आपके अगली बार चार्ज करने के सामान्य समय से पहले बैटरी खत्म होने की संभावना हो, तो बैटरी सेवर चालू हो जाता है"</string>
     <string name="battery_saver_sticky_description_new" product="default" msgid="1277312690589020281">"बैटरी <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> से ज़्यादा चार्ज होने पर, बैटरी सेवर बंद हो जाता है"</string>

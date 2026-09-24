@@ -610,7 +610,7 @@
     <string name="audio_sharing_confirm_dialog_content_with_link" product="tablet" msgid="282597208139437138">"Para comenzar a compartir audio, conecta auriculares compatibles con LE Audio a tu tablet. "<annotation id="link">"Más información sobre los dispositivos compatibles"</annotation></string>
     <string name="audio_sharing_confirm_dialog_content_with_link" product="device" msgid="668964968208427465">"Para comenzar a compartir audio, conecta auriculares compatibles con LE Audio a tu dispositivo. "<annotation id="link">"Más información sobre los dispositivos compatibles"</annotation></string>
     <string name="audio_sharing_confirm_dialog_content_with_link" product="desktop" msgid="668964968208427465">"Para comenzar a compartir audio, conecta auriculares compatibles con LE Audio a tu dispositivo. "<annotation id="link">"Más información sobre los dispositivos compatibles"</annotation></string>
-    <string name="network_dashboard_summary_mobile" product="default" msgid="1856501121269595911">"Datos móviles, Wi‑Fi, hotspot"</string>
+    <string name="network_dashboard_summary_mobile" product="default" msgid="1856501121269595911">"Datos móviles, Wi‑Fi y hotspot"</string>
     <string name="network_dashboard_summary_mobile" product="desktop" msgid="8770767156162473221">"Wi-Fi, datos móviles y hotspot"</string>
     <string name="top_intro_region_title" product="default" msgid="915184646302419632">"La región que elijas afecta la forma en que tu teléfono muestra la hora, las fechas, la temperatura y más"</string>
     <string name="top_intro_region_title" product="desktop" msgid="4176286015398594299">"La región que elijas afecta la forma en que tu dispositivo muestra la hora, las fechas, la temperatura y más"</string>
@@ -799,8 +799,8 @@
     <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"El Ahorro de batería se desactiva cuando la batería tiene más del <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> de carga"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"Métodos de desbloqueo"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"Métodos de desbloqueo"</string>
-    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Se conectó a la red encriptada"</string>
-    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Se conectó a la red encriptada"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Se conectó a una red encriptada"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Se conectó a una red encriptada"</string>
     <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"Ilumina la luz de la cámara o de la pantalla cuando recibes notificaciones o cuando suena una alarma"</string>
     <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"Ilumina la luz de la cámara o de la pantalla cuando recibes notificaciones o cuando suena una alarma"</string>
     <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, resolución, 1080p, 1440p"</string>

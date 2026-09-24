@@ -799,8 +799,8 @@
     <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"‏وقتی که شارژ باتری به بیشتر از ‎<xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> برسد، «بهینه‌سازی باتری» خاموش می‌شود"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"روش‌های باز کردن قفل"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"روش‌های باز کردن قفل"</string>
-    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"به شبکه رمزگذاری‌شده متصل هستید"</string>
-    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"به شبکه رمزگذاری‌شده متصل هستید"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"به شبکه رمزگذاری‌شده متصل شدید"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"به شبکه رمزگذاری‌شده متصل شدید"</string>
     <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"با دریافت کردن اعلان یا به‌صدا درآمدن زنگ ساعت، چراغ دوربین یا صفحه‌نمایش چشمک می‌زند"</string>
     <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"با دریافت کردن اعلان یا به‌صدا درآمدن زنگ ساعت، چراغ دوربین یا صفحه‌نمایش چشمک می‌زند"</string>
     <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"‏‫FHD،‏ QHD، وضوح، ۱۰۸۰ پیکسل، ۱۴۴۰ پیکسل"</string>
